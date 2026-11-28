@@ -2333,3 +2333,9 @@ Responde a tres observaciones de la evaluación.
 - **Capítulo 4.** En «La gestión por procesos explica por qué la omisión…» se agrega la causa según Mallar: en la organización por funciones nadie responde del proceso de principio a fin, y el resultado es «la variación y la improvisación». La Ley Marco cierra ese hueco con el superior responsable (art. 28). En los procesos de apoyo, Mallar dice que son necesarios para que los operativos «lleguen a buen fin».
 - **APA 7.** El artículo no tiene paginación, así que se cita por sección. Referencia con la URL estable de Redalyc. Texto cotejado con la versión de SciELO que aportó el autor; el texto no se sube al repositorio.
 - **Índices.** Índice de obras: capítulo 4 (1542 relaciones). Texto, XML e imágenes idénticos en los tomos. Tomo I: 612 páginas en LibreOffice.
+
+## 28-11-2026 — Danilova (2019) y Kohlbacher (2010) (Word final82)
+
+- **Fuente aportada.** El autor aportó una entrada de blog del Instituto Internacional de Ingeniería (3i, 14-9-2026). No se cita: es divulgación comercial y termina con una promoción. Se usaron dos de las fuentes académicas que ese texto menciona, verificadas en su resumen y sus datos bibliográficos.
+- **Capítulo 4.** Danilova (2019), una revisión de 100 artículos y 10 libros, se cita junto al responsable del proceso que exige la Ley Marco (art. 28). Kohlbacher (2010), una revisión de 26 estudios, va con la advertencia sobre la evidencia: predominan los efectos positivos, pero se publican más los éxitos. Las dos se parafrasean, sin citas textuales.
+- **Índices.** Índice de obras: capítulo 4 (1544 relaciones). Tomo I: 613 páginas en LibreOffice.

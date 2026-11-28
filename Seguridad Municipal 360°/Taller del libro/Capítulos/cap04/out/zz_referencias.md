@@ -18,9 +18,13 @@ Contraloría General de la República. (2026b). *Listado de buenas prácticas | 
 
 Cortés García, E. (2026). *Derecho municipal: Impugnación, veto y revisión de actos administrativos*. Tirant lo Blanch.
 
+Danilova, K. B. (2019). Process owners in business process management: A systematic literature review. *Business Process Management Journal*, *25*(6), 1377-1412. https://doi.org/10.1108/BPMJ-05-2017-0123
+
 Decreto Ejecutivo N.° 43952, *Reglamento a la Ley Marco de Empleo Público*. (2023). Poder Ejecutivo de la República de Costa Rica. Sistema Costarricense de Información Jurídica.
 
 Kant, I. (1873). *Principios metafísicos del derecho* (G. Lizárraga, Trad.). Librería de Victoriano Suárez. (Trabajo original publicado en 1797)
+
+Kohlbacher, M. (2010). The effects of process orientation: A literature review. *Business Process Management Journal*, *16*(1), 135-152. https://doi.org/10.1108/14637151011017985
 
 Ley N.° 2, *Código de Trabajo*. (1943). Asamblea Legislativa de la República de Costa Rica. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=8045&param2=150791&param3=1
 

@@ -7,6 +7,8 @@ UNIDADES_FALTANTES={'Decreto Ejecutivo N.° 43952':'capítulo 4','Voto N.° 2003
 NUEVAS=[ # (índice, categoría, nombre, unidades)
  ('Índice de obras y documentos citados',None,'Alarcón Díaz, N., Alarcón Díaz, O., Alarcón Díaz, J. D., & Alarcón Díaz, D. S. (2023). Gestión por procesos en las entidades públicas, una revisión literaria. Podium, (44), 103-118. https://doi.org/10.31095/podium.2023.44.7',['capítulo 4']),
  ('Índice de obras y documentos citados',None,'Mallar, M. Á. (2010). La gestión por procesos: Un enfoque de gestión eficiente. Visión de Futuro, 13(1). https://www.redalyc.org/articulo.oa?id=357935475004',['capítulo 4']),
+ ('Índice de obras y documentos citados',None,'Danilova, K. B. (2019). Process owners in business process management: A systematic literature review. Business Process Management Journal, 25(6), 1377-1412. https://doi.org/10.1108/BPMJ-05-2017-0123',['capítulo 4']),
+ ('Índice de obras y documentos citados',None,'Kohlbacher, M. (2010). The effects of process orientation: A literature review. Business Process Management Journal, 16(1), 135-152. https://doi.org/10.1108/14637151011017985',['capítulo 4']),
  ('Índice de obras y documentos citados',None,'Denhardt, R. B., & Denhardt, J. V. (2000). The New Public Service: Serving rather than steering. Public Administration Review, 60(6), 549-559',['capítulo 3']),
  ('Índice de obras y documentos citados',None,'Heintzman, R., & Marson, B. (2005). People, service and trust: Is there a public sector service value chain? International Review of Administrative Sciences, 71(4), 549-575',['capítulo 3']),
  ('Índice de legislación','Leyes','Ley N.° 5525, Ley de Planificación Nacional (1974)',['capítulo 4']),
