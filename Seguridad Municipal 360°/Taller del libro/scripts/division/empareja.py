@@ -4,7 +4,7 @@ from indices import lee
 from docx import Document
 from collections import defaultdict
 def nz(s): return re.sub(r'\s+',' ',unicodedata.normalize('NFC',s)).strip().lower()
-def carga(docx='/home/claude/Seguridad Municipal 360 (final76).docx'):
+def carga(docx='/home/claude/Seguridad Municipal 360 (final79).docx'):
     D=json.load(open('/home/claude/division/fuentes.json'))
     U=defaultdict(set)
     for a in D['apariciones']:

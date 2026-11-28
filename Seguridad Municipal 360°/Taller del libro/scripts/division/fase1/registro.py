@@ -15,13 +15,15 @@ m=json.load(open('/home/claude/division/modificaciones_fase1.json'))
 filas=[]; n=0
 for x in m:
     u=x['unidad']; n+=1
-    if u=='cap03' and 'Tres casos' in x.get('razon','')+x['original']:
+    if x.get('id','').startswith('F2'):
+        tipo,ap,fu=x['tipo'],x['apartado'],x['fundamento']
+    elif u=='cap03' and 'Tres casos' in x.get('razon','')+x['original']:
         tipo,ap,fu='Compensación de extensión','Tres casos difíciles y un límite','Evita repetir la fórmula literal de la Sala, que ya consta en la sección anterior.'
     elif u=='cap03':
         tipo,ap,fu='Antecedente doctrinal incorporado (control de novedad, §12)',APART[u],FUND[u]
     else: tipo,ap,fu=TIPO[u],APART[u],FUND[u]
     var=len(x['corregido'].split())-len(x['original'].split())
-    filas.append([f'F1-{n:02d}',TOMO[u],u,ap,x['original'],x['corregido'],x['razon'],fu,'Sustantiva delimitada (no cambia la tesis)' if 'Compens' not in tipo else 'Editorial',tipo,var,'Ninguna sobre la tesis; la afirmación queda con su alcance demostrable.' if 'Compens' not in tipo else 'Reduce palabras sin perder contenido: la cita literal subsiste.'])
+    filas.append([x.get('id',f'F1-{n:02d}'),TOMO[u],u,ap,x['original'],x['corregido'],x['razon'],fu,('Sustantiva: demostración y delimitación (no cambia la tesis)' if x.get('id','').startswith('F2') else 'Sustantiva delimitada (no cambia la tesis)') if 'Compens' not in tipo else 'Editorial',tipo,var,'Ninguna sobre la tesis; la afirmación queda con su alcance demostrable.' if 'Compens' not in tipo else 'Reduce palabras sin perder contenido: la cita literal subsiste.'])
 for i,(u,o,c) in enumerate(json.load(open('/tmp/humanizer_edits.json')),1):
     filas.append([f'H-{i:02d}',TOMO[u],u,'Encuadre del tema',o,c,'Humanización: retiro de una fórmula de encuadre repetida (patrón de escritura automática).','Skill humanizer, regla de edición mínima','Estilo','Humanización',len(c.split())-len(o.split()),'Ninguna sobre el fondo.'])
 sys.path.insert(0,'/home/claude/division'); from corrige_indices import NUEVAS,UNIDADES_FALTANTES
@@ -44,7 +46,7 @@ ws.append(['','','','','','','','','','Variación neta',f'=SUM(K2:K{r})',''])
 ws.cell(ws.max_row,10).font=Font(name='Arial',bold=True); ws.cell(ws.max_row,11).font=Font(name='Arial',bold=True)
 a=json.load(open('/home/claude/division/auditoria.json'))
 w2=wb.create_sheet('Integridad documental')
-w2.append(['Comprobación','Original (final78)','Tomos I + II','Resultado'])
+w2.append(['Comprobación','Original (final79)','Tomos I + II','Resultado'])
 for k,lab in [('textos','Párrafos con texto'),('imagenes','Imágenes')]:
     w2.append([lab,a[f'{k}_original'],a[f'{k}_tomos'],'Idéntico' if a['texto_identico' if k=='textos' else 'imagenes_identicas'] else 'Diferente'])
 w2.append(['XML del cuerpo (sin índices ni portadas)','—','—','Idéntico' if a['xml_identico'] else 'Diferente'])
@@ -54,8 +56,8 @@ w2.append(['Palabras',a['palabras'][0],a['palabras'][1],'Idéntico'])
 w2.append(['Caracteres',a['caracteres'][0],a['caracteres'][1],'Idéntico'])
 w2.append(['Relaciones de índice',a['indices_relaciones_original'],'—','Todas conservadas' if not a['indices_relaciones_no_conservadas'] else 'Faltan'])
 w2.append(['Entradas de índice por tomo',a['indices_entradas_original'],f"{a['indices_entradas_TI']} + {a['indices_entradas_TII']} (compartidas {a['indices_compartidas_TI']})",'Las fuentes compartidas figuran en ambos tomos'])
-w2.append(['Páginas (LibreOffice)','1089 antes de la fase','609 + 506','Word pagina menos que LibreOffice (aprox. 8 %); estimado en Word: 560 + 470. Verificar en Word.'])
-w2.append(['Errores de compilación nuevos','—','0','Las seis unidades editadas se reconstruyeron sin errores'])
+w2.append(['Páginas (LibreOffice)','1089 antes de la fase','611 + 506','Word pagina menos que LibreOffice (aprox. 8 %); estimado en Word: 565 + 470. Verificar en Word.'])
+w2.append(['Errores de compilación nuevos','—','0','Las unidades editadas (incluido el capítulo 3 de final79) se reconstruyeron sin errores'])
 for row in w2.iter_rows():
     for c in row: c.font=Font(name='Arial',size=10,bold=(c.row==1)); c.alignment=Alignment(wrap_text=True,vertical='top')
 for i,w in enumerate([40,22,30,60],1): w2.column_dimensions[get_column_letter(i)].width=w

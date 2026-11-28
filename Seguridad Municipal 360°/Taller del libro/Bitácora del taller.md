@@ -2318,3 +2318,4 @@ Responde a tres observaciones de la evaluación.
 - **Verificación.** Citas cotejadas con el texto íntegro de las sentencias; 0 errores de compilación. Cartago está en el considerando IV (el segmentador confunde la numeración de los precedentes transcritos).
 - **Índices.** Capítulo 3 agregado a la Ley 9329 y a los cuatro votos. 1540 relaciones; texto, XML e imágenes idénticos en los tomos.
 - **Páginas (LibreOffice).** Tomo I 611 (+2), Tomo II 506. Falta medirlo en Word.
+- **Documentos de consolidación actualizados a final79.** Dictamen (nueva sección 5, «Prueba de consecuencias»; H1, H2, H13 y H15 revisadas; rúbrica sin cambio de niveles), matriz de trazabilidad (927 fuentes, 7587 apariciones), registro de modificaciones (F2-01 y F2-02, integridad y páginas) e informe para el gremio.

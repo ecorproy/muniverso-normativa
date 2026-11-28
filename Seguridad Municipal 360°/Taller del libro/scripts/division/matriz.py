@@ -7,7 +7,7 @@ from openpyxl.styles import Font,PatternFill,Alignment
 from openpyxl.utils import get_column_letter
 from empareja import carga,empareja
 from unidades_docx import mapa,T
-DOCX='/home/claude/Seguridad Municipal 360 (final76).docx'
+DOCX='/home/claude/Seguridad Municipal 360 (final79).docx'
 import empareja2
 from corrige_indices import UNIDADES_FALTANTES,NUEVAS
 D=json.load(open('/home/claude/division/fuentes.json')); X=json.load(open('/home/claude/division/refs_docx.json'))
@@ -147,7 +147,7 @@ ws=wb.create_sheet('Siglas por unidad'); hoja(ws,['Unidad','Tomo','Sigla','Usos'
 # --- Resumen
 ws=wb.create_sheet('Resumen',0)
 ws.append(['Matriz maestra de trazabilidad jurídica y documental — Seguridad Municipal 360°']); ws['A1'].font=Font(name='Arial',bold=True,size=13)
-ws.append(['Manuscrito: Seguridad Municipal 360° (final76).docx. Unidades del Tomo I: introducción, capítulos 1 a 4 y temas 1 a 18. Unidades del Tomo II: temas 19 a 36, conclusión y anexos.'])
+ws.append(['Manuscrito: Seguridad Municipal 360° (final79).docx. Unidades del Tomo I: introducción, capítulos 1 a 4 y temas 1 a 18. Unidades del Tomo II: temas 19 a 36, conclusión y anexos.'])
 ws.append([])
 filas=[('Fuentes únicas','=COUNTA(Fuentes!A:A)-1'),('Fuentes con presencia en el Tomo I','=COUNTIF(Fuentes!J:J,"?*")-1'),('Fuentes con presencia en el Tomo II','=COUNTIF(Fuentes!K:K,"?*")-1'),
  ('Fuentes compartidas entre tomos','=COUNTIF(Fuentes!L:L,"Sí")'),('Apariciones (citas en el texto)','=COUNTA(Apariciones!A:A)-1'),('Apariciones en el Tomo I','=COUNTIF(Apariciones!C:C,"I")'),
