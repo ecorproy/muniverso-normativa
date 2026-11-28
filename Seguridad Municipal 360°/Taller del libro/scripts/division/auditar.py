@@ -4,9 +4,22 @@ from docx import Document
 from docx.oxml.ns import qn
 from indices import lee
 from lxml import etree
-ORIG='/home/claude/Seguridad Municipal 360 (final77).docx'
+ORIG='/home/claude/Seguridad Municipal 360 (final78).docx'
 TI='/home/claude/division/Seguridad Municipal 360° — Tomo I — Fundamentos, vida y dignidad.docx'
 TII='/home/claude/division/Seguridad Municipal 360° — Tomo II — Protección especial, bienestar y entorno.docx'
+def _limites(els):
+    from docx.oxml.ns import qn as _qn
+    def _T(e): return ''.join(t.text or '' for t in e.iter(_qn('w:t')))
+    def _S(e):
+        s=e.find(_qn('w:pPr')+'/'+_qn('w:pStyle')) if e.tag==_qn('w:p') else None
+        return s.get(_qn('w:val')) if s is not None else ''
+    def _ini(k):
+        while k>0 and els[k-1].tag==_qn('w:bookmarkStart'): k-=1
+        return k
+    c3=_ini(next(i for i,e in enumerate(els) if _S(e)=='Heading1' and _T(e)=='Cuadrante III. Protección especial'))
+    il=_ini(next(i for i,e in enumerate(els) if _S(e)=='Heading1' and _T(e)=='Índice de legislación'))
+    return c3,il
+
 def T(e): return ''.join(t.text or '' for t in e.iter(qn('w:t')))
 def S(e):
     s=e.find(qn('w:pPr')+'/'+qn('w:pStyle')) if e.tag==qn('w:p') else None
@@ -31,7 +44,8 @@ def rango(els,ini_txt,fin_pred):
     while i>0 and els[i-1].tag==qn('w:bookmarkStart'): i-=1
     j=next(k for k,e in enumerate(els) if fin_pred(e))
     return els[i:j]
-O=info(o,oe[5:6008])
+_c3,_il=_limites(oe)
+O=info(o,oe[5:_il])
 A=info(a,rango(ae,'Prólogo',lambda e:T(e)=='Nota de continuidad'))
 B=info(b,rango(be,'Cuadrante III. Protección especial',lambda e:S(e)=='Heading1' and T(e)=='Índice de legislación'))
 res={}

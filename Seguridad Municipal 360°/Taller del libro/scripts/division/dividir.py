@@ -6,11 +6,24 @@ from docx.shared import Cm
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml.ns import qn
 from indices import lee
-ORIG='/home/claude/Seguridad Municipal 360 (final77).docx'
+ORIG='/home/claude/Seguridad Municipal 360 (final78).docx'
 QR='/home/claude/division/qr_leoncortescr.png'
 OUTS={'I':'/home/claude/division/Seguridad Municipal 360° — Tomo I — Fundamentos, vida y dignidad.docx',
       'II':'/home/claude/division/Seguridad Municipal 360° — Tomo II — Protección especial, bienestar y entorno.docx'}
 SUB={'I':'Tomo I. Fundamentos, vida y dignidad','II':'Tomo II. Protección especial, bienestar y entorno'}
+def _limites(els):
+    from docx.oxml.ns import qn as _qn
+    def _T(e): return ''.join(t.text or '' for t in e.iter(_qn('w:t')))
+    def _S(e):
+        s=e.find(_qn('w:pPr')+'/'+_qn('w:pStyle')) if e.tag==_qn('w:p') else None
+        return s.get(_qn('w:val')) if s is not None else ''
+    def _ini(k):
+        while k>0 and els[k-1].tag==_qn('w:bookmarkStart'): k-=1
+        return k
+    c3=_ini(next(i for i,e in enumerate(els) if _S(e)=='Heading1' and _T(e)=='Cuadrante III. Protección especial'))
+    il=_ini(next(i for i,e in enumerate(els) if _S(e)=='Heading1' and _T(e)=='Índice de legislación'))
+    return c3,il
+
 def T(e): return ''.join(t.text or '' for t in e.iter(qn('w:t')))
 def S(e):
     s=e.find(qn('w:pPr')+'/'+qn('w:pStyle')) if e.tag==qn('w:p') else None
@@ -38,8 +51,9 @@ def construir(t):
     idx=lee(els); ent={i:(nombre,uni) for ind,cat,i,nombre,uni in idx}
     # ---------- piezas del original
     portada=els[0:4]; toc=els[4]
-    contenido=els[5:3231] if t=='I' else els[3231:6008]
-    indices=els[6008:-1]
+    C3,IL=_limites(els)
+    contenido=els[5:C3] if t=='I' else els[C3:IL]
+    indices=els[IL:-1]
     # ---------- helpers para párrafos nuevos (se crean al final del cuerpo y luego se mueven)
     def par(texto='',estilo=None,centrado=False,salto=False,cursiva=False):
         p=d.add_paragraph(style=estilo)
@@ -98,7 +112,7 @@ def construir(t):
     nuevos_ind=[]; cat_buf=[]; intro_ind={'Índice de legislación':'Cada norma remite a los capítulos y temas de este tomo en cuyas referencias aparece; cuando también aparece en el otro tomo, la entrada lo indica.',
         'Índice de jurisprudencia y criterios administrativos':'Cada resolución, dictamen u oficio remite a los capítulos y temas de este tomo en cuyas referencias aparece; cuando también aparece en el otro tomo, la entrada lo indica.',
         'Índice de obras y documentos citados':'Doctrina, informes y documentos institucionales que no son normas ni resoluciones. Cada entrada remite a las unidades de este tomo; cuando la obra también se cita en el otro tomo, la entrada lo indica.'}
-    i0=6008; pend_cat=None; actual=None; conserva=[]
+    i0=IL; pend_cat=None; actual=None; conserva=[]
     figs_tomo=[]
     for k,e in enumerate(indices):
         i=i0+k; st=S(e); tx=T(e)

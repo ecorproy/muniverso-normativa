@@ -28,6 +28,8 @@ Tampoco dice que todas las municipalidades deban prestar los mismos servicios ni
 
 No pone a la municipalidad por encima de las instituciones nacionales. La ley ordena que "La municipalidad y los demás órganos y entes de la Administración Pública deberán coordinar sus acciones" [[L:7794:art. 6]], y la Sala ha dicho que esa coordinación se hace "en un plano de igualdad, que den como resultado formas pactadas de coordinación" [[V:1999-005445:considerando X]]. Cuando la titularidad de la competencia es de otro, la municipalidad no la ejerce; su deber es coordinar e instar, sin perjuicio de lo que sí le corresponde.
 
+Tampoco convierte el deber de servicio en una obligación de resultado ni en una responsabilidad automática. Medir por lo que llega a la persona muestra la brecha; para reprocharla hace falta que el deber sea de la municipalidad, y la responsabilidad patrimonial de la Administración cede ante la fuerza mayor, la culpa de la víctima o el hecho de un tercero [[L:6227:art. 190]].
+
 No afirma que su modelo de gestión haya probado su eficacia. El anexo B describe cómo aplicarlo, pero el protocolo no se ha aplicado todavía en una municipalidad. Lo que el libro sostiene como doctrina descansa en normas, sentencias y dictámenes; lo que propone como herramienta de gestión queda por validar con una aplicación real, en los términos que el propio anexo fija.
 
 Y no convierte sus imágenes en fundamento. El micelio, la célula y el método de Holmes sirvieron para explicar. Cada deber que el libro afirma está en una norma, en una sentencia o en un dictamen, y está citado donde se afirma.

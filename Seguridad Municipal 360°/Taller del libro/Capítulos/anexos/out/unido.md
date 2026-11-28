@@ -4,7 +4,7 @@ Cada tema del libro termina con una sección, *Lo que hoy se mide*, que compara 
 
 ## Anexo A. Lo exigible, lo que hoy se mide y la brecha
 
-Cada tema del libro termina con una sección, *Lo que hoy se mide*, que compara el deber jurídico del tema con los instrumentos públicos que evalúan a las municipalidades. Esta matriz reúne esas treinta y seis comparaciones en una sola vista. La segunda columna resume lo que examinan hoy, sobre todo, el Índice de Gestión de Servicios Municipales de la Contraloría y su tabla de datos. La tercera, lo que el deber exige y ningún instrumento registra. La cuarta, un indicador para cerrar la brecha, formulado sobre lo que recibe la persona. Las fuentes de cada fila están citadas en el tema respectivo.
+Cada tema del libro termina con una sección, *Lo que hoy se mide*, que compara el deber jurídico del tema con los instrumentos públicos que evalúan a las municipalidades. Esta matriz reúne esas treinta y seis comparaciones en una sola vista. La segunda columna resume lo que examinan hoy, sobre todo, el Índice de Gestión de Servicios Municipales de la Contraloría y su tabla de datos. La tercera, lo que el deber exige y no registra ninguno de los instrumentos examinados en el tema; que no aparezca en ellos no prueba que nadie lo mida ni que el deber se incumpla. La cuarta, un indicador para cerrar la brecha, formulado sobre lo que recibe la persona. Las fuentes de cada fila están citadas en el tema respectivo.
 
 | Tema | Lo que hoy se mide | Lo que queda sin medir | Indicador propuesto |
 |---|---|---|---|

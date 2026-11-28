@@ -1,0 +1,44 @@
+[
+ {
+  "unidad": "intro",
+  "original": "La falta de recursos no justifica dejar de prestar un servicio; lo exigible es prever (capítulo 4 y conclusión).",
+  "corregido": "La falta de recursos no justifica dejar de prestar un servicio que la municipalidad debe; lo exigible es prever (capítulo 4 y conclusión).",
+  "razon": "Delimitación de una tesis absoluta (§19): la regla rige para servicios debidos, no para cualquier necesidad."
+ },
+ {
+  "unidad": "cap04",
+  "original": "La línea no admite la escasez como excusa: obliga a prever.",
+  "corregido": "La línea no admite la escasez como excusa: obliga a prever. Tampoco exige lo imposible de un día para otro: en Biolley, la misma Sala ordenó una solución temporal en seis meses y una definitiva después [[V:2021-024259:por tanto]].",
+  "razon": "Evita leer la regla como obligación de resultado inmediato (§19); sustento en el por tanto del voto 2021-024259, ya citado en el capítulo."
+ },
+ {
+  "unidad": "conclusion",
+  "original": "No afirma que su modelo de gestión haya probado su eficacia.",
+  "corregido": "Tampoco convierte el deber de servicio en una obligación de resultado ni en una responsabilidad automática. Medir por lo que llega a la persona muestra la brecha; para reprocharla hace falta que el deber sea de la municipalidad, y la responsabilidad patrimonial de la Administración cede ante la fuerza mayor, la culpa de la víctima o el hecho de un tercero [[L:6227:art. 190]].\n\nNo afirma que su modelo de gestión haya probado su eficacia.",
+  "razon": "Delimita «el servicio se cumple cuando llega» (§19): competencia, imputación y eximentes; LGAP 190 verificado en el texto local."
+ },
+ {
+  "unidad": "cap03",
+  "original": "El capítulo 4 desarrolla esta idea con las normas del empleo público y con la jurisprudencia sobre el buen funcionamiento de los servicios públicos. Aquí basta fijarla.",
+  "corregido": "El capítulo 4 desarrolla esta idea con las normas del empleo público y con la jurisprudencia sobre el buen funcionamiento de los servicios públicos. Aquí basta fijarla.\n\nPoner a quien sirve junto a quien recibe el servicio no es una idea nueva en la teoría de la administración. Al formular el nuevo servicio público, Denhardt y Denhardt sostuvieron que quien debe tratar con respeto a la ciudadanía necesita, a su vez, ser tratado con respeto por quienes dirigen la organización (Denhardt y Denhardt, 2000, p. 556), y Heintzman y Marson describieron una cadena de valor del sector público que liga el compromiso del personal con la satisfacción de quienes reciben el servicio y con la confianza en las instituciones (Heintzman y Marson, 2005). Lo que este libro agrega es el plano jurídico. Las dos personas no son eslabones de una cadena de gestión, sino titulares de derechos y deberes que la Constitución y la ley les atribuyen [[CP:art. 56]] [[L:6227:art. 114]], y de esa relación salen consecuencias exigibles, como la que el capítulo 4 extrae para la evaluación: la meta que dependía de medios que la persona servidora no controla no puede cargársele a ella.",
+  "razon": "Reconoce antecedentes de la centralidad dual (§12) y fija la diferencia verificable: categoría jurídica con derechos y deberes, no modelo de gestión."
+ },
+ {
+  "unidad": "t30",
+  "original": "La municipalidad debe vigilar de oficio lo que ocurre en su territorio, aunque el permiso o la concesión sean de otro.",
+  "corregido": "La municipalidad debe vigilar de oficio, con las potestades que tiene sobre su territorio, lo que ocurre en él, aunque el permiso o la concesión sean de otro.",
+  "razon": "Delimita una tesis absoluta (§19) a las potestades municipales; la regla viene de la mayoría del voto 2026-014917, con voto salvado."
+ },
+ {
+  "unidad": "cap03",
+  "original": "La fórmula de la Sala define el interés local como \"todo aquel de naturaleza pública que importa al cantón de manera directa e inmediata\" [[V:2006-017907:considerando III]]. La definición de este libro cambia el sujeto: lo que importa a las personas que habitan el cantón o se encuentran en él. La diferencia parece pequeña, pero se nota en tres casos.",
+  "corregido": "El cambio de sujeto frente a la fórmula de la Sala, señalado en la sección anterior, parece pequeño, pero se nota en tres casos.",
+  "razon": "Compensación de extensión (§5): suprime la repetición de la fórmula de la Sala, ya expuesta con la misma cita en la sección anterior y citada textualmente en otro lugar del capítulo."
+ },
+ {
+  "unidad": "anexos",
+  "original": "La tercera, lo que el deber exige y ningún instrumento registra.",
+  "corregido": "La tercera, lo que el deber exige y no registra ninguno de los instrumentos examinados en el tema; que no aparezca en ellos no prueba que nadie lo mida ni que el deber se incumpla.",
+  "razon": "Delimita la afirmación de ausencia de medición a los instrumentos examinados y separa falta de medición de incumplimiento (§23)."
+ }
+]

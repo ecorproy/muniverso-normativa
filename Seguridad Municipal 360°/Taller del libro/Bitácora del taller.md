@@ -2302,3 +2302,11 @@ Responde a tres observaciones de la evaluación.
 - **Humanización.** Patrones de IA casi ausentes. Se varió la oración de encuadre calcada («La pregunta del tema es cómo hace el gobierno local que…») en los temas 13, 14, 15, 16, 23 y 24.
 - **Dónde quedó.** Cambios aplicados en las fuentes, en Word final77 y en los tomos (regenerados), y como sugerencias en Docs.
 - **Informe.** `notas/Auditoría de incongruencias, inexactitudes y humanización (28-11-2026).md`.
+
+## 28-11-2026 — Protocolo supremo de consolidación científica, fase 1 (Word final78)
+
+- **Correcciones (6 y una compensación).** Delimitación de afirmaciones absolutas en la introducción, el tema 30 y el anexo A; contraejemplo de Biolley (voto 2021-024259) en el capítulo 4; límite de la responsabilidad (LGAP art. 190) en la conclusión; antecedentes de la tesis de las dos personas (Denhardt y Denhardt, 2000; Heintzman y Marson, 2005) en el capítulo 3, compensado en «Tres casos difíciles».
+- **Índices.** Dos entradas nuevas (Denhardt, Heintzman): 927 fuentes y 1535 relaciones. Texto, XML, imágenes, palabras y caracteres idénticos entre final78 y los tomos.
+- **Páginas (LibreOffice).** Tomo I 609, Tomo II 506. Falta verificar en Word el límite de 600.
+- **Entregables.** `Consolidación científica/`: dictamen adversarial, matrices de aportaciones (36 temas), de indicadores (74), de trazabilidad y de modificaciones, e informe para el gremio y la academia. Tomos con el nombre «Versión científicamente consolidada» en `Tomos/`.
+- **Pendiente.** Lectura integral de 24 temas, búsqueda en repositorios universitarios no indexados, revisión de segunda instancia, art. 62 del CM en la introducción, cinco fuentes sin copia local.

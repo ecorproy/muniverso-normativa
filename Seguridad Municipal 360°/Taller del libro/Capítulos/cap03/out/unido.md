@@ -88,7 +88,7 @@ Ninguna de esas construcciones mide el cumplimiento por lo que recibe la persona
 
 ## Tres casos difíciles y un límite
 
-La fórmula de la Sala define el interés local como "todo aquel de naturaleza pública que importa al cantón de manera directa e inmediata" (voto 2006-017907, cons. III). La definición de este libro cambia el sujeto: lo que importa a las personas que habitan el cantón o se encuentran en él. La diferencia parece pequeña, pero se nota en tres casos.
+El cambio de sujeto frente a la fórmula de la Sala, señalado en la sección anterior, parece pequeño, pero se nota en tres casos.
 
 El primero es la persona en situación de calle. Si lo que importa es el cantón entendido como comunidad de vecinos residentes, quien duerme en un parque y no tiene domicilio queda en el borde del concepto, como un dato del entorno. La definición por la persona lo pone en el centro, y la ley le da la razón: el Código dirige las ayudas temporales a los vecinos y vecinas del cantón, pero los albergues a "las personas que se encuentren en situación de abandono y situación de calle" (CM, art. 71). El tema 8 desarrolla las consecuencias.
 
@@ -101,6 +101,8 @@ La definición también tiene un límite. El Sistema de Emergencias 9-1-1 pregun
 ## La persona en el centro
 
 Si lo local se define por lo que importa a las personas que habitan el cantón o se encuentran en él, el centro del concepto es la persona. Más exactamente, son dos personas: la que recibe el servicio y la que lo presta. El servicio importa porque alguien lo recibe, la institución existe porque alguien necesita que el servicio llegue, y el servicio llega porque alguien lo presta. El capítulo 4 desarrolla esta idea con las normas del empleo público y con la jurisprudencia sobre el buen funcionamiento de los servicios públicos. Aquí basta fijarla.
+
+Poner a quien sirve junto a quien recibe el servicio no es una idea nueva en la teoría de la administración. Denhardt y Denhardt sostuvieron que quien debe tratar con respeto a la ciudadanía necesita, a su vez, ser tratado con respeto por quienes dirigen la organización (Denhardt y Denhardt, 2000, p. 556), y Heintzman y Marson describieron una cadena de valor del sector público que liga el compromiso del personal con la satisfacción de quienes reciben el servicio y con la confianza en las instituciones (Heintzman y Marson, 2005). Lo que este libro agrega es el plano jurídico. Las dos personas no son eslabones de una cadena de gestión, sino titulares de derechos y deberes que la Constitución y la ley les atribuyen (CP, art. 56; LGAP, art. 114), y de esa relación salen consecuencias exigibles, como la que el capítulo 4 extrae para la evaluación: la meta que dependía de medios que la persona servidora no controla no puede cargársele a ella.
 
 Este centro tiene una raíz kantiana, que es el marco desde el que el libro lee las normas. Para Kant la libertad es el único derecho innato, "este derecho único, primitivo, propio de cada hombre, por el solo hecho de ser hombre" (Kant, 1797/1873, p. 54), y el ciudadano debe ser considerado "no como simple instrumento sino como fin en sí mismo" (Kant, 1797/1873, p. 217). Nadie queda fuera de esa consideración: "Ningun hombre puede carecer en el Estado de toda dignidad, porque tendria por lo ménos la de ciudadano" (Kant, 1797/1873, p. 192). Kant advertía además contra el gobierno paternal, "el más despótico de todos (siendo allí tratados los ciudadanos como niños)" (Kant, 1797/1873, p. 172). Poner a la persona en el centro significa tratarla como ciudadana con derecho a exigir el servicio. El expediente y la meta existen por ella.
 
@@ -181,6 +183,10 @@ Alfaro Redondo, R. (2025). *El régimen municipal costarricense a inicios del si
 Constitución Política de la República de Costa Rica. (1949). Asamblea Nacional Constituyente. Sistema Costarricense de Información Jurídica.
 
 Decreto Ejecutivo N.° 22266, *Reglamento del Defensor de los Habitantes de la República*. (1993). Poder Ejecutivo de la República de Costa Rica. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=11785&param2=12656&param3=3&param4=68288
+
+Denhardt, R. B., & Denhardt, J. V. (2000). The New Public Service: Serving rather than steering. *Public Administration Review*, *60*(6), 549-559.
+
+Heintzman, R., & Marson, B. (2005). People, service and trust: Is there a public sector service value chain? *International Review of Administrative Sciences*, *71*(4), 549-575.
 
 Kant, I. (1873). *Principios metafísicos del derecho* (G. Lizárraga, Trad.). Librería de Victoriano Suárez. (Trabajo original publicado en 1797)
 

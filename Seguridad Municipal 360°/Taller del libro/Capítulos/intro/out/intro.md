@@ -32,7 +32,7 @@ La segunda es que las personas del cantón no son solo las vecinas residentes. E
 
 La tercera es que la competencia ajena no libera de lo propio. Cuando la titularidad corresponde a otra institución, la municipalidad no ejerce esa competencia, pero conserva sus obligaciones: coordinar, instar y llevar a la persona hasta quien debe atenderla (capítulos 2 y 3, y tema 30).
 
-La cuarta es que la escasez no excusa. La falta de recursos no justifica dejar de prestar un servicio; lo exigible es prever (capítulo 4 y conclusión).
+La cuarta es que la escasez no excusa. La falta de recursos no justifica dejar de prestar un servicio que la municipalidad debe; lo exigible es prever (capítulo 4 y conclusión).
 
 La quinta es que el servicio se cumple cuando llega. La evaluación por productos y servicios que exige la ley de empleo público se lee desde lo que recibe la persona, no desde la actividad de la oficina (capítulo 4).
 
