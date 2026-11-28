@@ -1,5 +1,7 @@
 ## Referencias
 
+Alarcón Díaz, N., Alarcón Díaz, O., Alarcón Díaz, J. D., & Alarcón Díaz, D. S. (2023). Gestión por procesos en las entidades públicas, una revisión literaria. *Podium*, (44), 103-118. https://doi.org/10.31095/podium.2023.44.7
+
 Constitución Política de la República de Costa Rica. (1949). Asamblea Nacional Constituyente. Sistema Costarricense de Información Jurídica.
 
 Contraloría General de la República. (s. f.-a). *Ficha técnica: indicador de eficacia* [Índice de Cumplimiento para la Mejora Pública]. https://sites.google.com/cgr.go.cr/icm/icm2026/metodología-icm-2026

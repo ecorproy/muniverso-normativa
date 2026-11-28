@@ -5,6 +5,7 @@ from docx.oxml.ns import qn
 from indices import lee,T,S
 UNIDADES_FALTANTES={'Decreto Ejecutivo N.° 43952':'capítulo 4','Voto N.° 2003-011382':'capítulo 3','Ley N.° 9329,':'capítulo 3','Voto N.° 2024-032380':'capítulo 3','Voto N.° 2025-012894':'capítulo 3','Voto N.° 2026-000643':'capítulo 3','Voto N.° 2026-009053':'capítulo 3'}
 NUEVAS=[ # (índice, categoría, nombre, unidades)
+ ('Índice de obras y documentos citados',None,'Alarcón Díaz, N., Alarcón Díaz, O., Alarcón Díaz, J. D., & Alarcón Díaz, D. S. (2023). Gestión por procesos en las entidades públicas, una revisión literaria. Podium, (44), 103-118. https://doi.org/10.31095/podium.2023.44.7',['capítulo 4']),
  ('Índice de obras y documentos citados',None,'Denhardt, R. B., & Denhardt, J. V. (2000). The New Public Service: Serving rather than steering. Public Administration Review, 60(6), 549-559',['capítulo 3']),
  ('Índice de obras y documentos citados',None,'Heintzman, R., & Marson, B. (2005). People, service and trust: Is there a public sector service value chain? International Review of Administrative Sciences, 71(4), 549-575',['capítulo 3']),
  ('Índice de legislación','Leyes','Ley N.° 5525, Ley de Planificación Nacional (1974)',['capítulo 4']),

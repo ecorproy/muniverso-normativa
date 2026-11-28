@@ -449,24 +449,17 @@
  },
  {
   "archivo": "cap04.md",
-  "palabras": 64,
-  "fuente": "Medina León et al., 2009 | , p. 69",
-  "estado": "SIN FUENTE LOCAL",
-  "cita": "Secuencia ordenada de actividades repetitivas que se realiza"
- },
- {
-  "archivo": "cap04.md",
   "palabras": 12,
   "fuente": "Medina León et al., 2009 | , p. 68",
   "estado": "SIN FUENTE LOCAL",
-  "cita": "Debe poseer un responsable y ser administrado según el ciclo"
+  "cita": "debe poseer un responsable y ser administrado según el ciclo"
  },
  {
   "archivo": "cap04.md",
   "palabras": 11,
   "fuente": "Medina León et al., 2009 | , p. 68",
   "estado": "SIN FUENTE LOCAL",
-  "cita": "Poseer indicadores que visualicen de forma gráfica la evoluc"
+  "cita": "poseer indicadores que visualicen de forma gráfica la evoluc"
  },
  {
   "archivo": "cap04.md",
@@ -614,6 +607,20 @@
   "fuente": "Vílchez Ordoñez y Sánchez Davila, 2021 | , p. 6465",
   "estado": "SIN FUENTE LOCAL",
   "cita": "brindando un trato adecuado a los clientes sean intrínsecos "
+ },
+ {
+  "archivo": "cap04.md",
+  "palabras": 7,
+  "fuente": "Salimbeni, 2019, como se citó en Alarcón Díaz et al., 2023 | , p. 113",
+  "estado": "OK",
+  "cita": "no es un fin en sí mismo"
+ },
+ {
+  "archivo": "cap04.md",
+  "palabras": 7,
+  "fuente": "Salimbeni, 2019, como se citó en Alarcón Díaz et al., 2023 | , p. 113",
+  "estado": "OK",
+  "cita": "quien es el cliente 'obligado' del estado"
  },
  {
   "archivo": "cap04.md",

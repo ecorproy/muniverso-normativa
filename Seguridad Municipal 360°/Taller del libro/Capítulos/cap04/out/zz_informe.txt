@@ -1,4 +1,4 @@
-CITAS TEXTUALES: 161 | OK: 133
+CITAS TEXTUALES: 162 | OK: 135
   [cap04.md] 16p | D:C-131-2026:estudio general | LITERAL (sin localización que cotejar) | "se complementa con lo regulado en el propio Código Municipal"
   [cap04.md] 18p | D:C-131-2026:estudio general | LITERAL (sin localización que cotejar) | "criterios objetivos sobre la base de indicadores cuantitativ"
   [cap04.md] 12p | Zaratiegui, 1999 | , p. 82 | SIN FUENTE LOCAL | "se pueden definir como secuencias ordenadas y lógicas de act"
@@ -8,9 +8,8 @@ CITAS TEXTUALES: 161 | OK: 133
   [cap04.md] 8p | Zaratiegui, 1999 | , p. 85 | SIN FUENTE LOCAL | "con su objetivo, entradas y salidas, responsable, indicadore"
   [cap04.md] 25p | Zaratiegui, 1999 | , p. 82 | SIN FUENTE LOCAL | "fuerzan a la cooperación y van creando una cultura de empres"
   [cap04.md] 19p | Zaratiegui, 1999 | , p. 82 | SIN FUENTE LOCAL | "Un principio fundamental de la Calidad Total es el papel de "
-  [cap04.md] 64p | Medina León et al., 2009 | , p. 69 | SIN FUENTE LOCAL | "Secuencia ordenada de actividades repetitivas que se realiza"
-  [cap04.md] 12p | Medina León et al., 2009 | , p. 68 | SIN FUENTE LOCAL | "Debe poseer un responsable y ser administrado según el ciclo"
-  [cap04.md] 11p | Medina León et al., 2009 | , p. 68 | SIN FUENTE LOCAL | "Poseer indicadores que visualicen de forma gráfica la evoluc"
+  [cap04.md] 12p | Medina León et al., 2009 | , p. 68 | SIN FUENTE LOCAL | "debe poseer un responsable y ser administrado según el ciclo"
+  [cap04.md] 11p | Medina León et al., 2009 | , p. 68 | SIN FUENTE LOCAL | "poseer indicadores que visualicen de forma gráfica la evoluc"
   [cap04.md] 26p | Medina León et al., 2009 | , p. 68 | SIN FUENTE LOCAL | "Los destinatarios del proceso, internos o externos, son los "
   [cap04.md] 19p | Medina León et al., 2009 | , p. 70 | SIN FUENTE LOCAL | "de ser realizados de conjunto con la Planificación Estratégi"
   [cap04.md] 12p | DE:43952:considerando IX | LITERAL (sin localización que cotejar) | "por violación a la autonomía de gobierno de las municipalida"
@@ -34,7 +33,7 @@ ERRORES (0):
 
 AVISOS (0):
 
-NOTAS DE VOCABULARIO (8):
+NOTAS DE VOCABULARIO (10):
   [cap04.md] vocabulario «destaca»: …). Entre los rasgos del enfoque, la revisión destaca "" (Medina et al., 2019, como se citó…
   [cap04.md] vocabulario «fundamental»: …a que lo presta. La primera tiene un derecho fundamental a que el servicio funcione bien. …
   [cap04.md] vocabulario «fundamental»: …a al servicio también cuenta.  ## Un derecho fundamental al buen funcionamiento  La Consti…
@@ -42,4 +41,6 @@ NOTAS DE VOCABULARIO (8):
   [cap04.md] vocabulario «fundamentales»: …tes públicos debe sujetarse a los principios fundamentales del servicio público "" (LGAP, …
   [cap04.md] vocabulario «fundamental»: …to de los servicios corresponde a un derecho fundamental, y que eso se traduce en la oblig…
   [cap04.md] vocabulario «fundamental»: …de su acera o de su agua, y tiene un derecho fundamental a que el servicio funcione bien (…
+  [cap04.md] vocabulario «fundamental»: … da a esa sujeción su contracara: el derecho fundamental al buen funcionamiento del servic…
   [cap04.md] vocabulario «fundamental»: …de cada servicio, una persona con un derecho fundamental a recibirlo. …
+  [cap04.md] vocabulario «pilares»: …l Perú la gestión por procesos es uno de los pilares de la modernización del Estado y tien…

@@ -2320,3 +2320,10 @@ Responde a tres observaciones de la evaluación.
 - **Páginas (LibreOffice).** Tomo I 611 (+2), Tomo II 506. Falta medirlo en Word.
 - **Documentos de consolidación actualizados a final79.** Dictamen (nueva sección 5, «Prueba de consecuencias»; H1, H2, H13 y H15 revisadas; rúbrica sin cambio de niveles), matriz de trazabilidad (927 fuentes, 7587 apariciones), registro de modificaciones (F2-01 y F2-02, integridad y páginas) e informe para el gremio.
 - **Cotejo con NexusPJ (28-11-2026).** Los votos 2025-012894 y 2024-032380 se descargaron de nuevo desde NexusPJ y coinciden con las copias del repositorio. Las únicas diferencias son la línea «Revisión del Documento», una frase de resumen y correos electrónicos del CONAVI. Las citas de Tucurrique (cons. VI, resultando 6, cons. I) y de El Guarco y Cartago (cons. IV de la Sala) quedan confirmadas. No hay adición ni aclaración.
+
+## 28-11-2026 — Gestión por procesos: Alarcón Díaz et al. (2023) y APA 7 (Word final80)
+
+- **Capítulo 4.** Dos párrafos nuevos tras el de Vílchez Ordoñez y Sánchez Davila. El primero usa la revisión de Alarcón Díaz et al. (2023, *Podium*, 44, 103-118, doi:10.31095/podium.2023.44.7) para el ciudadano como «cliente obligado» y para los indicadores de satisfacción real (Salimbeni, 2019, como se citó en…). El segundo recoge el antecedente peruano (norma técnica de 2018) y la falta de capacitación de las personas servidoras (Flores y Núñez, 2021, como se citó en…), con la advertencia de que la revisión es descriptiva. El párrafo siguiente ahora nombra a Vílchez Ordoñez y Sánchez Davila para que no haya ambigüedad.
+- **APA 7.** Medina León et al. (2009) va con *et al.* desde la primera cita. La cita en bloque va sin comillas y con la referencia después del punto final. Las citas incorporadas empiezan en minúscula.
+- **Verificación.** Citas cotejadas con el PDF que aportó el autor; el texto paginado queda fuera del repositorio. 0 errores de compilación. Índice de obras: capítulo 4 (1541 relaciones). Texto, XML e imágenes idénticos en los tomos.
+- **Páginas (LibreOffice).** Tomo I 612, Tomo II 506.
