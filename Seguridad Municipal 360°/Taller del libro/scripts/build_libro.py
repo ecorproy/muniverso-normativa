@@ -417,6 +417,8 @@ MANUAL.update({
         ref='Alarcón Díaz, N., Alarcón Díaz, O., Alarcón Díaz, J. D., & Alarcón Díaz, D. S. (2023). Gestión por procesos en las entidades públicas, una revisión literaria. *Podium*, (44), 103-118. https://doi.org/10.31095/podium.2023.44.7'),
     'Flores y Núñez, 2021, como se citó en Alarcón Díaz et al., 2023': dict(file='/home/claude/libro/fuentes/doctrina/alarcon_diaz_2023_pag.txt', alias='Alarcón Díaz et al., 2023',
         ref='Alarcón Díaz, N., Alarcón Díaz, O., Alarcón Díaz, J. D., & Alarcón Díaz, D. S. (2023). Gestión por procesos en las entidades públicas, una revisión literaria. *Podium*, (44), 103-118. https://doi.org/10.31095/podium.2023.44.7'),
+    'Mallar, 2010': dict(file='/home/claude/libro/fuentes/doctrina/mallar_2010.txt',
+        ref='Mallar, M. Á. (2010). La gestión por procesos: Un enfoque de gestión eficiente. *Visión de Futuro*, *13*(1). https://www.redalyc.org/articulo.oa?id=357935475004'),
     'Organización Panamericana de la Salud, s. f.': dict(file='/home/claude/libro/fuentes/doctrina/ops_seguridad_humana.txt',
         ref='Organización Panamericana de la Salud. (s. f.). [Resumen del documento de referencia técnico sobre salud y seguridad humana]. https://www.paho.org/sites/default/files/D37404-PAHO-ExecutiveSummary-Spn-WEB.pdf'),
     'Conan Doyle, s. f.': dict(file='/home/claude/libro/fuentes/doctrina/conan_doyle_valle.txt',

@@ -519,6 +519,13 @@
  },
  {
   "archivo": "cap04.md",
+  "palabras": 12,
+  "fuente": "Mallar, 2010 | , sección Arquitectura de Procesos",
+  "estado": "LITERAL (sin localización que cotejar)",
+  "cita": "pero resultan necesarios para que los procesos operativos ll"
+ },
+ {
+  "archivo": "cap04.md",
   "palabras": 30,
   "fuente": "V:2021-017098:considerando XIII",
   "estado": "OK",
@@ -1111,6 +1118,20 @@
   "fuente": "Bendell et al., 1993, como se citó en Medina León et al., 2009 | , p. 66",
   "estado": "SIN FUENTE LOCAL",
   "cita": "los problemas ocurren en el momento del cambio, cuando el te"
+ },
+ {
+  "archivo": "cap04.md",
+  "palabras": 27,
+  "fuente": "Mallar, 2010 | , sección Mapa de Procesos",
+  "estado": "LITERAL (sin localización que cotejar)",
+  "cita": "como nadie es responsable de las actividades desde el inicio"
+ },
+ {
+  "archivo": "cap04.md",
+  "palabras": 5,
+  "fuente": "Mallar, 2010 | , sección Mapa de Procesos",
+  "estado": "LITERAL (sin localización que cotejar)",
+  "cita": "la variación y la improvisación"
  },
  {
   "archivo": "cap04.md",

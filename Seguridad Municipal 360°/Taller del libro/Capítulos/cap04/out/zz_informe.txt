@@ -1,4 +1,4 @@
-CITAS TEXTUALES: 162 | OK: 135
+CITAS TEXTUALES: 165 | OK: 135
   [cap04.md] 16p | D:C-131-2026:estudio general | LITERAL (sin localización que cotejar) | "se complementa con lo regulado en el propio Código Municipal"
   [cap04.md] 18p | D:C-131-2026:estudio general | LITERAL (sin localización que cotejar) | "criterios objetivos sobre la base de indicadores cuantitativ"
   [cap04.md] 12p | Zaratiegui, 1999 | , p. 82 | SIN FUENTE LOCAL | "se pueden definir como secuencias ordenadas y lógicas de act"
@@ -13,6 +13,7 @@ CITAS TEXTUALES: 162 | OK: 135
   [cap04.md] 26p | Medina León et al., 2009 | , p. 68 | SIN FUENTE LOCAL | "Los destinatarios del proceso, internos o externos, son los "
   [cap04.md] 19p | Medina León et al., 2009 | , p. 70 | SIN FUENTE LOCAL | "de ser realizados de conjunto con la Planificación Estratégi"
   [cap04.md] 12p | DE:43952:considerando IX | LITERAL (sin localización que cotejar) | "por violación a la autonomía de gobierno de las municipalida"
+  [cap04.md] 12p | Mallar, 2010 | , sección Arquitectura de Procesos | LITERAL (sin localización que cotejar) | "pero resultan necesarios para que los procesos operativos ll"
   [cap04.md] 27p | Vílchez Ordoñez y Sánchez Davila, 2021 | , p. 6465 | SIN FUENTE LOCAL | "brindando un trato adecuado a los clientes sean intrínsecos "
   [cap04.md] 21p | Cortés García, 2026 | , capítulo 25 | SIN FUENTE LOCAL | "no solo constituye un vicio formal grave, sino que represent"
   [cap04.md] 26p | Cortés García, 2026 | , capítulo 27 | SIN FUENTE LOCAL | "trasciende la corrección jurídica formal para constituirse c"
@@ -24,6 +25,8 @@ CITAS TEXTUALES: 162 | OK: 135
   [cap04.md] 19p | Vílchez Ordoñez y Sánchez Davila, 2021 | , p. 6465 | SIN FUENTE LOCAL | "procesos de mejoras continuas para su personal y como result"
   [cap04.md] 14p | Medina León et al., 2009 | , p. 66 | SIN FUENTE LOCAL | "no es extraño que, frecuentemente, los clientes externos no "
   [cap04.md] 15p | Bendell et al., 1993, como se citó en Medina León et al., 2009 | , p. 66 | SIN FUENTE LOCAL | "los problemas ocurren en el momento del cambio, cuando el te"
+  [cap04.md] 27p | Mallar, 2010 | , sección Mapa de Procesos | LITERAL (sin localización que cotejar) | "como nadie es responsable de las actividades desde el inicio"
+  [cap04.md] 5p | Mallar, 2010 | , sección Mapa de Procesos | LITERAL (sin localización que cotejar) | "la variación y la improvisación"
   [cap04.md] 23p | Cortés García, 2026 | , Introducción | SIN FUENTE LOCAL | "su deber de velar porque, todos los órganos a su cargo conoz"
   [cap04.md] 30p | Cortés García, 2026 | , capítulo 12 | SIN FUENTE LOCAL | "La omisión ilegítima de la administración no puede convertir"
 

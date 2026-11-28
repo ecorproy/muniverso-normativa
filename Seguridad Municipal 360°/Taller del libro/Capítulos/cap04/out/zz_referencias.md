@@ -40,6 +40,8 @@ Ley N.° 8508, *Código Procesal Contencioso-Administrativo*. (2006). Asamblea L
 
 Ley N.° 10159, *Ley Marco de Empleo Público*. (2022). Asamblea Legislativa de la República de Costa Rica. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=96521&param2=145804&param3=1
 
+Mallar, M. Á. (2010). La gestión por procesos: Un enfoque de gestión eficiente. *Visión de Futuro*, *13*(1). https://www.redalyc.org/articulo.oa?id=357935475004
+
 Medina León, A., Nogueira Rivera, D., & Hernández Nariño, A. (2009). Relevancia de la gestión por procesos en la planificación estratégica y la mejora continua. *Eídos*, (2), 65-72.
 
 Organización para la Cooperación y el Desarrollo Económicos. (2024). *Recommendation of the Council on Human-Centred Public Administrative Services* (OECD/LEGAL/0503). https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0503

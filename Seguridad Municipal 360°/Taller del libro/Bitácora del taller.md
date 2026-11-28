@@ -2327,3 +2327,9 @@ Responde a tres observaciones de la evaluación.
 - **APA 7.** Medina León et al. (2009) va con *et al.* desde la primera cita. La cita en bloque va sin comillas y con la referencia después del punto final. Las citas incorporadas empiezan en minúscula.
 - **Verificación.** Citas cotejadas con el PDF que aportó el autor; el texto paginado queda fuera del repositorio. 0 errores de compilación. Índice de obras: capítulo 4 (1541 relaciones). Texto, XML e imágenes idénticos en los tomos.
 - **Páginas (LibreOffice).** Tomo I 612, Tomo II 506.
+
+## 28-11-2026 — Mallar (2010) en la gestión por procesos (Word final81)
+
+- **Capítulo 4.** En «La gestión por procesos explica por qué la omisión…» se agrega la causa según Mallar: en la organización por funciones nadie responde del proceso de principio a fin, y el resultado es «la variación y la improvisación». La Ley Marco cierra ese hueco con el superior responsable (art. 28). En los procesos de apoyo, Mallar dice que son necesarios para que los operativos «lleguen a buen fin».
+- **APA 7.** El artículo no tiene paginación, así que se cita por sección. Referencia con la URL estable de Redalyc. Texto cotejado con la versión de SciELO que aportó el autor; el texto no se sube al repositorio.
+- **Índices.** Índice de obras: capítulo 4 (1542 relaciones). Texto, XML e imágenes idénticos en los tomos. Tomo I: 612 páginas en LibreOffice.
