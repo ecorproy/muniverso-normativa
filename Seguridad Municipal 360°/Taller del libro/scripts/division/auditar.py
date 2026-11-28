@@ -4,7 +4,7 @@ from docx import Document
 from docx.oxml.ns import qn
 from indices import lee
 from lxml import etree
-ORIG='/home/claude/Seguridad Municipal 360 (final76).docx'
+ORIG='/home/claude/Seguridad Municipal 360 (final77).docx'
 TI='/home/claude/division/Seguridad Municipal 360° — Tomo I — Fundamentos, vida y dignidad.docx'
 TII='/home/claude/division/Seguridad Municipal 360° — Tomo II — Protección especial, bienestar y entorno.docx'
 def T(e): return ''.join(t.text or '' for t in e.iter(qn('w:t')))

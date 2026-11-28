@@ -12,7 +12,7 @@ La Municipalidad informó bajo juramento que había construido un corredor acces
 
 Dos magistrados dejaron una nota que explica por qué el caso llegó a la Sala. Ellos suelen salvar el voto cuando se reclama la reparación o la construcción de una obra, porque la inactividad administrativa es asunto de la jurisdicción ordinaria; pero hacen una excepción cuando está de por medio la tutela de grupos en desventaja, y en este caso entraron al fondo por estar involucradas "personas con discapacidad y adultas mayores" (voto 2015-012020, cons. V). Otra magistrada razonó igual: la omisión en una acera es tutelable en amparo cuando las personas con discapacidad reclaman una afectación especialmente intensa en razón de su condición (voto 2015-012020, cons. V).
 
-La nota dice algo que este tema toma como punto de partida. La misma acera rota es un problema de legalidad para un vecino y un problema de derechos para una persona ciega. La diferencia no está en la acera, sino en quién camina por ella. La pregunta del tema es cómo hace el gobierno local que las personas con discapacidad del cantón ejerzan sus derechos, cuando casi todo lo que les impide ejercerlos es una obra, un trámite o un servicio que depende de él.
+La nota dice algo que este tema toma como punto de partida. La misma acera rota es un problema de legalidad para un vecino y un problema de derechos para una persona ciega. La diferencia no está en la acera, sino en quién camina por ella. Casi todo lo que impide a las personas con discapacidad del cantón ejercer sus derechos es una obra, un trámite o un servicio que depende del gobierno local. Por eso la pregunta del tema es qué hace él para que puedan ejercerlos.
 
 ## Qué es la discapacidad para el gobierno local
 

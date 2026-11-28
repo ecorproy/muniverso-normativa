@@ -2294,3 +2294,11 @@ Responde a tres observaciones de la evaluación.
 - **Corrección.** El autor la autorizó y se hizo en los índices de los tomos (`scripts/division/corrige_indices.py`). El final76 no se tocó.
 - **Errores de mi herramienta.** Los supuestos desajustes del Código Municipal y de Lora-Tamayo, y cinco reglamentos «sin entrada», no eran reales.
 - **Resultado.** 925 fuentes y 925 entradas. Las 1533 relaciones coinciden con las listas de referencias. Tomo I: 608 páginas en LibreOffice.
+
+## 28-11-2026 — Auditoría de incongruencias e inexactitudes, humanización (Word final77)
+
+- **Auditoría.** Comprobó remisiones entre temas, cifras, nombres de leyes, terminología y las citas del texto escrito después del 27-11 (capítulo 3 y tema 1): 0 errores.
+- **Pendiente.** Confirmar en el SCIJ si la cita del art. 62 del CM en la introducción es la versión original de 1998.
+- **Humanización.** Patrones de IA casi ausentes. Se varió la oración de encuadre calcada («La pregunta del tema es cómo hace el gobierno local que…») en los temas 13, 14, 15, 16, 23 y 24.
+- **Dónde quedó.** Cambios aplicados en las fuentes, en Word final77 y en los tomos (regenerados), y como sugerencias en Docs.
+- **Informe.** `notas/Auditoría de incongruencias, inexactitudes y humanización (28-11-2026).md`.
