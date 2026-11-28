@@ -22,6 +22,8 @@ Danilova, K. B. (2019). Process owners in business process management: A systema
 
 Decreto Ejecutivo N.° 43952, *Reglamento a la Ley Marco de Empleo Público*. (2023). Poder Ejecutivo de la República de Costa Rica. Sistema Costarricense de Información Jurídica.
 
+Departamento Administrativo de la Función Pública. (2020). *Guía para la gestión por procesos en el marco del modelo integrado de planeación y gestión (MIPG)* (Versión 1).
+
 Kant, I. (1873). *Principios metafísicos del derecho* (G. Lizárraga, Trad.). Librería de Victoriano Suárez. (Trabajo original publicado en 1797)
 
 Kohlbacher, M. (2010). The effects of process orientation: A literature review. *Business Process Management Journal*, *16*(1), 135-152. https://doi.org/10.1108/14637151011017985

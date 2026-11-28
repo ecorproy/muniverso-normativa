@@ -449,6 +449,13 @@
  },
  {
   "archivo": "cap04.md",
+  "palabras": 23,
+  "fuente": "Departamento Administrativo de la Función Pública [Función Pública], 2020 | , p. 41",
+  "estado": "OK",
+  "cita": "secuencia ordenada de actividades interrelacionadas que agre"
+ },
+ {
+  "archivo": "cap04.md",
   "palabras": 12,
   "fuente": "Medina León et al., 2009 | , p. 68",
   "estado": "SIN FUENTE LOCAL",
@@ -474,6 +481,13 @@
   "fuente": "Medina León et al., 2009 | , p. 70",
   "estado": "SIN FUENTE LOCAL",
   "cita": "de ser realizados de conjunto con la Planificación Estratégi"
+ },
+ {
+  "archivo": "cap04.md",
+  "palabras": 23,
+  "fuente": "Función Pública, 2020 | , p. 59",
+  "estado": "OK",
+  "cita": "necesarios para medir y recopilar datos para el análisis del"
  },
  {
   "archivo": "cap04.md",
@@ -1132,6 +1146,13 @@
   "fuente": "Mallar, 2010 | , sección Mapa de Procesos",
   "estado": "LITERAL (sin localización que cotejar)",
   "cita": "la variación y la improvisación"
+ },
+ {
+  "archivo": "cap04.md",
+  "palabras": 10,
+  "fuente": "Función Pública, 2020 | , p. 46",
+  "estado": "OK",
+  "cita": "quienes deben rendir cuentas de la adecuada operación de est"
  },
  {
   "archivo": "cap04.md",

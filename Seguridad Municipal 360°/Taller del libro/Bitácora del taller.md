@@ -2339,3 +2339,13 @@ Responde a tres observaciones de la evaluación.
 - **Fuente aportada.** El autor aportó una entrada de blog del Instituto Internacional de Ingeniería (3i, 14-9-2026). No se cita: es divulgación comercial y termina con una promoción. Se usaron dos de las fuentes académicas que ese texto menciona, verificadas en su resumen y sus datos bibliográficos.
 - **Capítulo 4.** Danilova (2019), una revisión de 100 artículos y 10 libros, se cita junto al responsable del proceso que exige la Ley Marco (art. 28). Kohlbacher (2010), una revisión de 26 estudios, va con la advertencia sobre la evidencia: predominan los efectos positivos, pero se publican más los éxitos. Las dos se parafrasean, sin citas textuales.
 - **Índices.** Índice de obras: capítulo 4 (1544 relaciones). Tomo I: 613 páginas en LibreOffice.
+
+## 28-11-2026 — Guía colombiana de gestión por procesos (Word final83)
+
+- **Fuente.** Departamento Administrativo de la Función Pública (2020), *Guía para la gestión por procesos en el marco del MIPG*, versión 1. Documento oficial de 88 páginas; la página impresa coincide con la del PDF.
+- **Capítulo 4.** Tres incorporaciones:
+  - después de la cita en bloque de Medina León, la definición pública de proceso con el ciudadano como eje (p. 41);
+  - junto a la clasificación del mapa, el cuarto grupo de procesos de evaluación (p. 59);
+  - junto al responsable del proceso, la idea de que también responden quienes rinden cuentas, con el ejemplo de la lista de procesos de una alcaldía (pp. 46-47).
+- **APA 7.** Autor institucional con su abreviatura entre corchetes en la primera cita y la forma corta en las siguientes. Citas cotejadas con el PDF. Se reformularon dos giros que marcó el control de vocabulario.
+- **Índices.** Índice de obras: capítulo 4 (1545 relaciones). Tomo I: 614 páginas en LibreOffice.
