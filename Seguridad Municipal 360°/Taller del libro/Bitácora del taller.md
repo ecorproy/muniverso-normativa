@@ -2355,3 +2355,14 @@ Responde a tres observaciones de la evaluación.
 - **Fuente.** *Guía para una gestión basada en procesos*, parte teórica a cargo del Instituto Andaluz de Tecnología, coeditada por los Centros de Excelencia. La página impresa es la del PDF más uno. Tiene reserva de derechos, así que el PDF y su texto quedan fuera del repositorio.
 - **Capítulo 4.** Junto al superior como propietario del proceso (art. 28 de la Ley Marco), se agrega que el propietario necesita «capacidad de actuación» (p. 30). En «Medir por productos…» se agrega la regla de relativizar los indicadores para poder compararlos en el tiempo (p. 35), en paráfrasis.
 - **Índices.** Índice de obras: capítulo 4 (1546 relaciones). Tomo I: 615 páginas en LibreOffice.
+
+## 28-11-2026 — Figura 9 actualizada y figuras 9 y 10 reubicadas (Word final85)
+
+- **Figura 9, versión 2 (fig9_v2.py).** Se agregaron cuatro cosas:
+  - en el recuadro del responsable, la «capacidad de actuación» (Beltrán Sanz et al., 2002, p. 30);
+  - un recuadro con la ficha de cada proceso (Zaratiegui, 1999, p. 85);
+  - en los indicadores, que sean comparables en el tiempo (Beltrán Sanz et al., 2002, p. 35);
+  - una nota sobre el cuarto grupo de evaluación (Función Pública, 2020, p. 59).
+  La línea de fuentes se actualizó. La altura impresa es la misma que en la versión 1.
+- **Huecos.** El texto agregado en el capítulo 4 había dejado media página en blanco antes de la figura 9 y dos tercios antes de la 10. La figura 9 pasa ahora después de «De ese mismo deber…» y la 10 tres párrafos más abajo, después de «En uno y otro caso…». Las dos siguen antes del texto que las comenta. En LibreOffice queda un tercio de página libre antes de la figura 10, que ocupa una página entera; en Word la paginación será otra.
+- **Integridad.** Texto, XML e imágenes idénticos en los tomos; 1546 relaciones de índice. Tomo I: 615 páginas en LibreOffice.
