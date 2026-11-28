@@ -6,7 +6,7 @@ from docx.shared import Cm
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml.ns import qn
 from indices import lee
-ORIG='/home/claude/Seguridad Municipal 360 (final83).docx'
+ORIG='/home/claude/Seguridad Municipal 360 (final84).docx'
 QR='/home/claude/division/qr_leoncortescr.png'
 OUTS={'I':'/home/claude/division/Seguridad Municipal 360° — Tomo I — Fundamentos, vida y dignidad.docx',
       'II':'/home/claude/division/Seguridad Municipal 360° — Tomo II — Protección especial, bienestar y entorno.docx'}

@@ -2349,3 +2349,9 @@ Responde a tres observaciones de la evaluación.
   - junto al responsable del proceso, la idea de que también responden quienes rinden cuentas, con el ejemplo de la lista de procesos de una alcaldía (pp. 46-47).
 - **APA 7.** Autor institucional con su abreviatura entre corchetes en la primera cita y la forma corta en las siguientes. Citas cotejadas con el PDF. Se reformularon dos giros que marcó el control de vocabulario.
 - **Índices.** Índice de obras: capítulo 4 (1545 relaciones). Tomo I: 614 páginas en LibreOffice.
+
+## 28-11-2026 — Beltrán Sanz et al. (2002) (Word final84)
+
+- **Fuente.** *Guía para una gestión basada en procesos*, parte teórica a cargo del Instituto Andaluz de Tecnología, coeditada por los Centros de Excelencia. La página impresa es la del PDF más uno. Tiene reserva de derechos, así que el PDF y su texto quedan fuera del repositorio.
+- **Capítulo 4.** Junto al superior como propietario del proceso (art. 28 de la Ley Marco), se agrega que el propietario necesita «capacidad de actuación» (p. 30). En «Medir por productos…» se agrega la regla de relativizar los indicadores para poder compararlos en el tiempo (p. 35), en paráfrasis.
+- **Índices.** Índice de obras: capítulo 4 (1546 relaciones). Tomo I: 615 páginas en LibreOffice.

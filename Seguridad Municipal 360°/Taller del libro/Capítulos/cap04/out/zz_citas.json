@@ -477,6 +477,20 @@
  },
  {
   "archivo": "cap04.md",
+  "palabras": 4,
+  "fuente": "Beltrán Sanz et al., 2002 | , p. 30",
+  "estado": "OK",
+  "cita": "obtenga los resultados esperados"
+ },
+ {
+  "archivo": "cap04.md",
+  "palabras": 7,
+  "fuente": "Beltrán Sanz et al., 2002 | , p. 30",
+  "estado": "OK",
+  "cita": "Es necesario que tenga capacidad de actuación"
+ },
+ {
+  "archivo": "cap04.md",
   "palabras": 19,
   "fuente": "Medina León et al., 2009 | , p. 70",
   "estado": "SIN FUENTE LOCAL",
