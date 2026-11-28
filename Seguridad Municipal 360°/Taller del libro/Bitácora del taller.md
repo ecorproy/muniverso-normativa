@@ -2310,3 +2310,11 @@ Responde a tres observaciones de la evaluación.
 - **Páginas (LibreOffice).** Tomo I 609, Tomo II 506. Falta verificar en Word el límite de 600.
 - **Entregables.** `Consolidación científica/`: dictamen adversarial, matrices de aportaciones (36 temas), de indicadores (74), de trazabilidad y de modificaciones, e informe para el gremio y la academia. Tomos con el nombre «Versión científicamente consolidada» en `Tomos/`.
 - **Pendiente.** Lectura integral de 24 temas, búsqueda en repositorios universitarios no indexados, revisión de segunda instancia, art. 62 del CM en la introducción, cinco fuentes sin copia local.
+
+## 28-11-2026 — «Lo que la definición decide» (Word final79)
+
+- **Cambio.** La sección «Tres casos difíciles y un límite» del capítulo 3 se sustituyó por «Lo que la definición decide»: prueba la definición contra lecturas alternativas reales. Calle, nacionalidad y 9-1-1 quedan como coincidencias declaradas; cuatro casos muestran consecuencias propias: absolución condicionada del no titular (Tucurrique 2025-012894 frente a La Unión 2026-000643), titularidad por componente (Grecia 2026-009053, El Guarco 2024-032380), vigilancia de oficio y por conocimiento (Tempisque 2026-014917 y Cartago en 2024-032380) y lectura del art. 4 bis de la Ley 9329 (Ley 10742), presentada como tesis discutible.
+- **Originalidad.** En «Lo que ya estaba dicho…» se declara que los temas, la comparación y la tipología son sistematización y método; la aportación jurídica es el desplazamiento al sujeto, el alcance subjetivo y el reparto de deberes.
+- **Verificación.** Citas cotejadas con el texto íntegro de las sentencias; 0 errores de compilación. Cartago está en el considerando IV (el segmentador confunde la numeración de los precedentes transcritos).
+- **Índices.** Capítulo 3 agregado a la Ley 9329 y a los cuatro votos. 1540 relaciones; texto, XML e imágenes idénticos en los tomos.
+- **Páginas (LibreOffice).** Tomo I 611 (+2), Tomo II 506. Falta medirlo en Word.

@@ -32,6 +32,8 @@ Ley N.° 8422, *Ley contra la Corrupción y el Enriquecimiento Ilícito en la Fu
 
 Ley N.° 8801, *Ley General de transferencia de competencias del Poder Ejecutivo a las Municipalidades*. (2010). Asamblea Legislativa de la República de Costa Rica. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=67855&param2=80560&param3=1
 
+Ley N.° 9329, *Ley Especial para la Transferencia de Competencias: Atención Plena y Exclusiva de la Red Vial Cantonal*. (2015). Asamblea Legislativa de la República de Costa Rica. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=80581&param2=150839&param3=1
+
 Ley N.° 10159, *Ley Marco de Empleo Público*. (2022). Asamblea Legislativa de la República de Costa Rica. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=96521&param2=145804&param3=1
 
 Naciones Unidas, Dependencia de Seguridad Humana. (2016). *Manual de seguridad humana: Un enfoque integrado para la consecución de los Objetivos de Desarrollo Sostenible y los ámbitos de acción prioritarios de la comunidad internacional y el sistema de las Naciones Unidas*. Naciones Unidas.
@@ -63,6 +65,14 @@ Sala Constitucional de la Corte Suprema de Justicia. (2006, 12 de diciembre). *V
 Sala Constitucional de la Corte Suprema de Justicia. (2011, 16 de noviembre). *Voto N.° 2011-015763, de las 9:46 horas* (expediente 11-006691-0007-CO). NexusPJ. https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-530701
 
 Sala Constitucional de la Corte Suprema de Justicia. (2024, 9 de octubre). *Voto N.° 2024-029734, de las 12:30 horas* (expediente 23-011056-0007-CO). NexusPJ.
+
+Sala Constitucional de la Corte Suprema de Justicia. (2024, 1 de noviembre). *Voto N.° 2024-032380, de las 9:20 horas* (expediente 24-025245-0007-CO). NexusPJ. https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1260706
+
+Sala Constitucional de la Corte Suprema de Justicia. (2025, 2 de mayo). *Voto N.° 2025-012894, de las 9:15 horas* (expediente 25-006117-0007-CO). NexusPJ. https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1290082
+
+Sala Constitucional de la Corte Suprema de Justicia. (2026, 9 de enero). *Voto N.° 2026-000643, de las 9:20 horas* (expediente 25-029929-0007-CO). NexusPJ.
+
+Sala Constitucional de la Corte Suprema de Justicia. (2026, 13 de marzo). *Voto N.° 2026-009053, de las 9:30 horas* (expediente 26-000171-0007-CO). NexusPJ.
 
 Sala Constitucional de la Corte Suprema de Justicia. (2026, 28 de abril). *Voto N.° 2026-014917, de las 9:20 horas* (expediente 26-004800-0007-CO). NexusPJ. https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1384798
 

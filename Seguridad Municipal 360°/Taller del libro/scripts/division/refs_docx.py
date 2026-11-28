@@ -17,7 +17,7 @@ if __name__=='__main__':
     D=json.load(open('fuentes.json')); refs={k:v for k,v in D['referencias'].items() if not k.startswith('RECURSO')}
     idx={nz(v)[:120]:k for k,v in refs.items()}
     claves=list(idx)
-    L=listas('/home/claude/Seguridad Municipal 360 (final76).docx')
+    L=listas('/home/claude/Seguridad Municipal 360 (final79).docx')
     nuevas={}; extra=[]; nomatch=0
     for u,t in L:
         n=nz(t)[:120]
