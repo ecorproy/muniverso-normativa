@@ -7,7 +7,8 @@ Proyecto: incorporar a los dos tomos el fundamento epistemológico de la medici�
 - Fase 0: aprobada por el autor (29-11-2026).
 - Fase 1: aprobada en lo esencial (decisiones 7 a 10). Preguntas 5 y 6 (Leiva 2018 en el cap. 2; cap. 12 del ABC como fundamento de la omisión) sin respuesta.
 - Fase 2: aprobada (decisiones 11 a 15).
-- Fase 3 (contrastación): matriz de los 36 temas presentada el 29-11-2026. En espera de respuesta del autor.
+- Fase 3: aprobada (decisiones 16 a 18).
+- Fase 4 (formulación de la séptima tesis): cuatro alternativas presentadas el 29-11-2026. En espera de respuesta del autor.
 - Fase 2: limitada a los instrumentos vigentes, sin reconstrucción histórica (decisión 3).
 - Fases 3 a 10: no iniciadas.
 - Ningún tomo modificado en este proyecto.
@@ -38,6 +39,9 @@ Proyecto: incorporar a los dos tomos el fundamento epistemológico de la medici�
 | 13 | 2 | Fecha de la guía del IGSM | «Sf.» | Citar como s. f. | Referencias | Aprobada |
 | 14 | 1 | Leiva 2018 en el cap. 2 | «Actualiza» | Insertada una oración (Leiva, 2018, como se citó en Cortés García, 2026, cap. 32); verificador 0 errores; pendiente de integrar al Word | Cap. 2 | Ejecutada en la fuente |
 | 15 | 1 | Cap. 12 del ABC (silencio frente a conducta omisiva) como fundamento de la omisión | «Silencio también» | Usarlo en el apartado nuevo del cap. 3 | Cap. 3 | Aprobada, sin redactar |
+| 16 | 3 | Clasificación de la matriz | «No pero luego vemos» | Sin cambios; revisión posterior | Matriz | Pendiente de revisión |
+| 17 | 3 | Ubicación de la matriz | «Fuera del libro» | Documento acompañante; una línea en el anexo A | Anexo A | Aprobada, sin redactar |
+| 18 | 3 | Profundizar (ICM, seguridad ciudadana) | «Solo si te parece necesario» | No necesario: el ICM no se refiere a los temas; la seguridad ciudadana va como contraste breve | — | Aprobada |
 | 6 | 0 | Norte del proyecto (formulado por el autor) | «No basta con medir qué tan bien hacen las municipalidades lo que hacen. También debemos determinar si están haciendo todo aquello que jurídicamente les corresponde hacer» | Criterio rector de todas las fases | Todo | Aprobada |
 
 ## Hallazgos de la fase 1
