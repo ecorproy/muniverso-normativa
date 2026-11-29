@@ -24,6 +24,14 @@ MANUAL.update({
         ref='Vílchez Ordoñez, M., & Sánchez Davila, K. (2021). Gestión por procesos e imagen institucional: En busca de mayor visibilidad municipal para los ciudadanos. *Ciencia Latina Revista Científica Multidisciplinar*, *5*(4), 6444-6468. https://doi.org/10.37811/cl_rcm.v5i4.778'),
     'Kant, 1797/1873': dict(file='/home/claude/libro/fuentes/doctrina/kant_1873_pag.txt',
         ref='Kant, I. (1873). *Principios metafísicos del derecho* (G. Lizárraga, Trad.). Librería de Victoriano Suárez. (Trabajo original publicado en 1797)'),
+    'Leiva Poveda, 2018, como se citó en Cortés García, 2026': dict(file='/home/claude/libro/fuentes/doctrina/cortes_garcia_2026.txt', alias='Cortés García, 2026',
+        ref='Cortés García, E. (2026). *Derecho municipal: Impugnación, veto y revisión de actos administrativos*. Tirant lo Blanch.'),
+    'AERA et al., 2014': dict(file='/home/claude/libro/fuentes/doctrina/aera_2014_pag.txt',
+        ref='American Educational Research Association, American Psychological Association, & National Council on Measurement in Education. (2014). *Standards for educational and psychological testing*. American Educational Research Association.'),
+    'Bonnefoy y Armijo, 2005': dict(file='/home/claude/libro/fuentes/doctrina/bonnefoy_armijo_2005_pag.txt',
+        ref='Bonnefoy, J. C., & Armijo, M. (2005). *Indicadores de desempeño en el sector público* (Serie Manuales N.° 45). Comisión Económica para América Latina y el Caribe, Instituto Latinoamericano y del Caribe de Planificación Económica y Social.'),
+    'Campbell, 1976/2011': dict(file='/home/claude/libro/fuentes/doctrina/campbell_2011_pag.txt',
+        ref='Campbell, D. T. (2011). Assessing the impact of planned social change. *Journal of MultiDisciplinary Evaluation*, *7*(15), 3-43. https://doi.org/10.56645/jmde.v7i15.297 (Trabajo original publicado en 1976)'),
     'Cortés García, 2026': dict(file='/home/claude/libro/fuentes/doctrina/cortes_garcia_2026.txt',
         ref='Cortés García, E. (2026). *Derecho municipal: Impugnación, veto y revisión de actos administrativos*. Tirant lo Blanch.'),
     'Medina León et al., 2009': dict(file='/home/claude/libro/fuentes/doctrina/medina_leon_2009_pag.txt',
@@ -279,6 +287,9 @@ cgr_extra = """    'REDCUDI': dict(cita='informe N.° DFOE-BIS-IAD-00010-2023, 2
     'IGSMD': dict(cita='tabla de datos del Índice de Gestión de Servicios Municipales 2025, 2025', file='/home/claude/repo/360/Seguridad Municipal 360°/Criterios CGR/IGSM 2025 - tabla de datos (sitio web) - texto extraído.txt',
                   ref='Contraloría General de la República. (2025). *Tabla de datos del Índice de Gestión de Servicios Municipales 2025* [Hoja de cálculo publicada en el sitio del IGSM 2025]. https://sites.google.com/cgr.go.cr/igsm/panorama-general',
                   key=(2025, 8, 7)),
+    'IGSMG': dict(cita='guía para el enlace municipal del IGSM, s. f.', file='/home/claude/libro/fuentes/igsm_guia_ocr.txt',
+                  ref='Contraloría General de la República. (s. f.-e). *Instructivo para llenar el Índice de Gestión de Servicios Municipales: guía para el enlace municipal* [Versión web]. División de Fiscalización Operativa y Evaluativa, Área de Fiscalización para el Desarrollo Local.',
+                  key=(1900, 1, 6)),
     'IGSMF': dict(cita='fichas de indicadores del IGSM 2025, 2025', file='/home/claude/repo/360/Seguridad Municipal 360°/Criterios CGR/IGSM 2025 - fichas de indicadores - texto extraído.txt',
                   ref='Contraloría General de la República. (2025). [Fichas de indicadores del Índice de Gestión de Servicios Municipales 2025].',
                   key=(2025, 8, 6)),
@@ -318,6 +329,8 @@ src = src.replace(e2, "Asamblea Legislativa de la República de Costa Rica. {FUE
 RMBASE = '/home/claude/repo/main/Reglamentos municipales/'
 rm_code = """
 RM = {
+    'alajuelita-participacion': 'San José/Alajuelita/Reglamento de participación ciudadana y presupuestos participativos de la Municipalidad de Alajuelita (2018).md',
+    'puriscal-controlinterno': 'San José/Puriscal/Reglamento de control interno de la Municipalidad de Puriscal (2019).md',
     'talamanca-animales': 'Limón/Talamanca/Reglamento de servicio municipal de atención de animales de compañía (2022).md',
     'paraiso-construcciones': 'Cartago/Paraíso/Reglamento de Construcciones del Cantón de Paraíso (2012).md',
     'oreamuno-construccion': 'Cartago/Oreamuno/Reglamento de Construcción e infraestructura (2025).md',

@@ -8,7 +8,8 @@ Proyecto: incorporar a los dos tomos el fundamento epistemológico de la medici�
 - Fase 1: aprobada en lo esencial (decisiones 7 a 10). Preguntas 5 y 6 (Leiva 2018 en el cap. 2; cap. 12 del ABC como fundamento de la omisión) sin respuesta.
 - Fase 2: aprobada (decisiones 11 a 15).
 - Fase 3: aprobada (decisiones 16 a 18).
-- Fase 4: el autor pidió combinar las cuatro formulaciones «conducente y lógicamente», con «hay que determinar». Texto combinado y mapa de la fase 5 presentados juntos el 29-11-2026. En espera de respuesta.
+- Fases 4 y 5: aprobadas (decisiones 21 a 23).
+- Fase 6 (redacción del Tomo I): textos presentados el 29-11-2026 en «Fase 6 - textos propuestos del Tomo I.md». Aún no insertados en las fuentes del libro (borrador en el espacio de trabajo; scripts aplica_fase6.py, seccion_cap03.md, parrafo_cap04.md). En espera de respuesta.
 - Fase 2: limitada a los instrumentos vigentes, sin reconstrucción histórica (decisión 3).
 - Fases 3 a 10: no iniciadas.
 - Ningún tomo modificado en este proyecto.
@@ -44,6 +45,9 @@ Proyecto: incorporar a los dos tomos el fundamento epistemológico de la medici�
 | 18 | 3 | Profundizar (ICM, seguridad ciudadana) | «Solo si te parece necesario» | No necesario: el ICM no se refiere a los temas; la seguridad ciudadana va como contraste breve | — | Aprobada |
 | 19 | 4 | Formulación de la séptima tesis | «Combinar conducente y lógicamente» | Orden: norte, base epistemológica, contraste jurídico, consecuencia metodológica, remisión a temas y anexo A | Intro | Propuesta presentada |
 | 20 | 4 | Persona gramatical | «Hay que determinar» | Impersonal | Intro, cap. 3, conclusión | Aprobada |
+| 21 | 4 | Séptima tesis combinada | «Da» (sí) | Aprobada tal como se presentó | Intro | Redactada |
+| 22 | 5 | Mapa de intervenciones | «Yes» | Aprobado | Ambos tomos | Aprobada |
+| 23 | 5 | Título del apartado del cap. 3 | «Tú propuesta» | «Lo que se mide y lo que corresponde» | Cap. 3 | Aprobada |
 | 6 | 0 | Norte del proyecto (formulado por el autor) | «No basta con medir qué tan bien hacen las municipalidades lo que hacen. También debemos determinar si están haciendo todo aquello que jurídicamente les corresponde hacer» | Criterio rector de todas las fases | Todo | Aprobada |
 
 ## Hallazgos de la fase 1
@@ -88,6 +92,11 @@ Literatura metodológica (texto completo, copia local en fuentes/metodologia, fu
 ## Hallazgos de la fase 3
 
 Matriz de contrastación (Consolidación científica, 20 columnas, 36 filas; generador en Taller del libro/scripts/matriz_contraste.py). Cobertura frente al IGSM 2025: parcial 15, indirecta 17, sin cobertura identificada 4 (temas 3, 9, 12 y 31); ninguna suficiente. Sin puntaje global.
+
+## Notas de la fase 6
+
+- Fuentes nuevas registradas en el verificador (hacer_build_libro.py): AERA et al. (2014), Bonnefoy y Armijo (2005), Campbell (1976/2011), guía del IGSM (CGR, s. f.-e, texto con OCR), reglamentos de Alajuelita (2018) y Puriscal (2019). Páginas de las tres obras en fuentes/doctrina/*_pag.txt (locales).
+- El índice cantonal de seguridad ciudadana 2025 no se usó: no se pudo confirmar la institución que lo publica.
 
 ## Fuentes
 
