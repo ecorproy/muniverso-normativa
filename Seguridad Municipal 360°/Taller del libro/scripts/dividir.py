@@ -6,7 +6,7 @@ from docx.shared import Cm
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml.ns import qn
 from indices import lee
-ORIG='/home/claude/Seguridad Municipal 360 (final94).docx'
+ORIG='/home/claude/Seguridad Municipal 360 (final100).docx'
 QR='/home/claude/division/qr_leoncortescr.png'
 OUTS={'I':'/home/claude/division/Seguridad Municipal 360° — Tomo I — Fundamentos, vida y dignidad.docx',
       'II':'/home/claude/division/Seguridad Municipal 360° — Tomo II — Protección especial, bienestar y entorno.docx'}
@@ -103,7 +103,7 @@ def construir(t):
     # ---------- notas de continuidad
     if t=='I':
         nota=[par('Nota de continuidad','TOCHeading',salto=True),
-              par('Este tomo termina con el tema 18. La obra sigue en el Tomo II, que contiene el Cuadrante III, Protección especial (temas 19 a 27), el Cuadrante IV, Bienestar y entorno (temas 28 a 36), la conclusión, Volver al núcleo, y los anexos A y B. La numeración de los temas y de las figuras continúa de un tomo a otro, de modo que las remisiones a los temas 19 a 36, a la conclusión, a los anexos y a la figura 16 se encuentran en el Tomo II.','BodyText')]
+              par('Este tomo termina con el tema 18. La obra sigue en el Tomo II, que contiene el Cuadrante III, Protección especial (temas 19 a 27), el Cuadrante IV, Bienestar y entorno (temas 28 a 36), la conclusión, Volver al núcleo, y los anexos A y B. La numeración de los temas y de las figuras continúa de un tomo a otro, de modo que las remisiones a los temas 19 a 36, a la conclusión, a los anexos y a las figuras 16 a 19 se encuentran en el Tomo II.','BodyText')]
     else:
         nota=[par('Nota de continuidad','TOCHeading',salto=True),
               par('Este tomo continúa el Tomo I, que contiene la introducción, los capítulos 1 a 4, el Cuadrante I, Vida (temas 1 a 9), y el Cuadrante II, Dignidad (temas 10 a 18). Los capítulos 1 a 4 exponen los fundamentos que los temas de este tomo aplican. La numeración de los temas y de las figuras continúa de un tomo a otro, de modo que las remisiones a la introducción, a los capítulos 1 a 4, a los temas 1 a 18 y a las figuras 1 a 15 se encuentran en el Tomo I.','BodyText')]
@@ -125,7 +125,7 @@ def construir(t):
             e.find(qn('w:r')).find(qn('w:t')).text=intro_ind[actual]; conserva.append(e); continue
         if st=='Heading3': pend_cat=e; continue
         if actual=='Índice de figuras':
-            n=int(re.match(r'Figura (\d+)',tx).group(1)); tf='II' if n==16 else 'I'
+            n=int(re.match(r'Figura (\d+)',tx).group(1)); tf='II' if n>=16 else 'I'
             if tf==t: conserva.append(e)
             continue
         if i in ent:
@@ -147,7 +147,7 @@ def construir(t):
             conserva.append(e); continue
         conserva.append(e)
     if t=='I':
-        conserva.append(par('Véase también Tomo II: figura 16.','Normal'))
+        conserva.append(par('Véase también Tomo II: figuras 16 a 19.','Normal'))
     else:
         conserva.append(par('Véase también Tomo I: figuras 1 a 15.','Normal'))
     # ---------- arma el cuerpo

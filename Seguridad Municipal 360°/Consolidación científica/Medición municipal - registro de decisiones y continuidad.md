@@ -11,7 +11,9 @@ Proyecto: incorporar a los dos tomos el fundamento epistemológico de la medici�
 - Fases 4 y 5: aprobadas (decisiones 21 a 23).
 - Fase 6: aprobada (decisión 24). Textos insertados en las fuentes de intro, cap. 3 y cap. 4 (verificador 0 errores nuevos); el Word se integra en la fase 8.
 - Fase 7: aprobada (decisión 25). La frase del «mapa abierto» sobre la Contraloría se conserva (decisión 26, pendiente de la fase 9).
-- Fase 8 (integración): Word final98, tomos divididos e índices actualizados el 29-11-2026. Comparación en «Matriz de trazabilidad de modificaciones y decisiones del autor.xlsx». En espera de autorización.
+- Fase 8: integrada (final98).
+- Fase 9: auditoría de incongruencias (final99, correcciones mecánicas) y precisiones aprobadas con figuras para personas adultas (final100, decisiones 27 a 29).
+- Fase 10 (cierre): pendiente de autorización expresa del autor.
 - Fase 2: limitada a los instrumentos vigentes, sin reconstrucción histórica (decisión 3).
 - Fases 3 a 10: no iniciadas.
 - Ningún tomo modificado en este proyecto.
@@ -53,6 +55,9 @@ Proyecto: incorporar a los dos tomos el fundamento epistemológico de la medici�
 | 24 | 6 | Textos del Tomo I | «Aprobación» | Insertados en las fuentes | Intro, cap. 3, cap. 4 | Ejecutada en la fuente |
 | 25 | 7 | Ajustes del Tomo II | «Aprobado» | Insertados | Conclusión, anexos | Ejecutada en la fuente |
 | 26 | 7 | Frase del «mapa abierto» sobre la Contraloría | Sin respuesta expresa | Se conserva | Conclusión | Pendiente (fase 9) |
+| 27 | 9 | Precisión de la séptima tesis (A) | «Apruebo todo» | «el principal de ellos»; «el índice de gestión de servicios» | Intro, conclusión | Ejecutada |
+| 28 | 9 | Dos «séptimas» (B) | «Apruebo todo» | La pregunta de la regeneración pasa a «una más» | Intro, conclusión, figura 17, mapa del viaje | Ejecutada |
+| 29 | 9 | Contraloría en «El mapa abierto» (C) e imágenes 1 a 4 | «Apruebo todo» | Matizada; figuras 16, 18, 19 y síntesis de los cuadrantes III y IV | Conclusión, anexos, cuadrantes III y IV | Ejecutada |
 | 6 | 0 | Norte del proyecto (formulado por el autor) | «No basta con medir qué tan bien hacen las municipalidades lo que hacen. También debemos determinar si están haciendo todo aquello que jurídicamente les corresponde hacer» | Criterio rector de todas las fases | Todo | Aprobada |
 
 ## Hallazgos de la fase 1

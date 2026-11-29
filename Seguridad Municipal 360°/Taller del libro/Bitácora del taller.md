@@ -2458,3 +2458,12 @@ Responde a tres observaciones de la evaluación.
 - Cap. 4: «el índice de gestión de servicios» en lugar de «los instrumentos vigentes».
 - Introducción, tercera estación: anuncia la comparación entre lo medido y lo que corresponde.
 - Mapa del cap. 3: listaba 10 de los 14 apartados desde versiones anteriores; regenerado con los 15 actuales y filas sin solapes.
+
+## final100 — Precisiones de la fase 9 y figuras para personas adultas
+
+- Séptima tesis: «no aparece en el principal de ellos» (intro) y «en la nota del índice de gestión de servicios» (conclusión).
+- La pregunta de la regeneración ya no se llama «séptima»: «y una más» (intro, conclusión, figura 17 y mapa del viaje).
+- «El mapa abierto»: la Contraloría, «si lo estima pertinente para su objeto», considera la pregunta de qué recibió la persona.
+- Figuras nuevas: 16 (lo que se mide y lo que corresponde, en la conclusión), 18 (cómo leer una fila del anexo A), 19 (ruta del anexo B). Las seis preguntas pasan a ser la figura 17. Síntesis visuales («Lo esencial del cuadrante») de los cuadrantes III y IV después de su portada. El mapa del viaje anuncia la comparación entre lo medido y lo que corresponde.
+- División: el Tomo II tiene las figuras 16 a 19; el campo de la figura 16 reinicia en 16 (antes, al actualizar los campos, el Tomo II numeraba desde 1).
+- Tomo I: 626 páginas en LibreOffice; Tomo II: 516. 150 imágenes.

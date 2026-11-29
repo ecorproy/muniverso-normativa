@@ -184,6 +184,6 @@ for i,(t,b) in enumerate(q):
     x=cx+R*math.cos(a); y=cy+R*math.sin(a)
     box(s,x-170,y-80,340,160,t,b,tfs=24,bfs=21,fill=ROt,stroke=RO,tcol=RO)
 s.add(f'<circle cx="{cx}" cy="{cy}" r="150" fill="{VEt}" stroke="{VE}" stroke-width="5"/>')
-text(s,cx,cy-30,'La séptima',24,bold=True,fill=VE)
+text(s,cx,cy-30,'Y una más',24,bold=True,fill=VE)
 text(s,cx,cy+8,'¿Qué fragmento sigue vivo?',24,width=230,italic=True)
 s.save(D+'preguntas.svg')
