@@ -9,7 +9,8 @@ Proyecto: incorporar a los dos tomos el fundamento epistemológico de la medici�
 - Fase 2: aprobada (decisiones 11 a 15).
 - Fase 3: aprobada (decisiones 16 a 18).
 - Fases 4 y 5: aprobadas (decisiones 21 a 23).
-- Fase 6 (redacción del Tomo I): textos presentados el 29-11-2026 en «Fase 6 - textos propuestos del Tomo I.md». Aún no insertados en las fuentes del libro (borrador en el espacio de trabajo; scripts aplica_fase6.py, seccion_cap03.md, parrafo_cap04.md). En espera de respuesta.
+- Fase 6: aprobada (decisión 24). Textos insertados en las fuentes de intro, cap. 3 y cap. 4 (verificador 0 errores nuevos); el Word se integra en la fase 8.
+- Fase 7 (Tomo II): ajustes de la conclusión y de los anexos presentados el 29-11-2026 (aplica_fase7.py). En espera de respuesta.
 - Fase 2: limitada a los instrumentos vigentes, sin reconstrucción histórica (decisión 3).
 - Fases 3 a 10: no iniciadas.
 - Ningún tomo modificado en este proyecto.
@@ -48,6 +49,7 @@ Proyecto: incorporar a los dos tomos el fundamento epistemológico de la medici�
 | 21 | 4 | Séptima tesis combinada | «Da» (sí) | Aprobada tal como se presentó | Intro | Redactada |
 | 22 | 5 | Mapa de intervenciones | «Yes» | Aprobado | Ambos tomos | Aprobada |
 | 23 | 5 | Título del apartado del cap. 3 | «Tú propuesta» | «Lo que se mide y lo que corresponde» | Cap. 3 | Aprobada |
+| 24 | 6 | Textos del Tomo I | «Aprobación» | Insertados en las fuentes | Intro, cap. 3, cap. 4 | Ejecutada en la fuente |
 | 6 | 0 | Norte del proyecto (formulado por el autor) | «No basta con medir qué tan bien hacen las municipalidades lo que hacen. También debemos determinar si están haciendo todo aquello que jurídicamente les corresponde hacer» | Criterio rector de todas las fases | Todo | Aprobada |
 
 ## Hallazgos de la fase 1
