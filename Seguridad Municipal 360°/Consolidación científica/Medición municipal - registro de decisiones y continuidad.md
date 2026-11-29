@@ -13,7 +13,7 @@ Proyecto: incorporar a los dos tomos el fundamento epistemológico de la medici�
 - Fase 7: aprobada (decisión 25). La frase del «mapa abierto» sobre la Contraloría se conserva (decisión 26, pendiente de la fase 9).
 - Fase 8: integrada (final98).
 - Fase 9: auditoría de incongruencias (final99, correcciones mecánicas) y precisiones aprobadas con figuras para personas adultas (final100, decisiones 27 a 29).
-- Fase 10 (cierre): pendiente de autorización expresa del autor.
+- Fase 10: autorizada y cerrada el 29-11-2026 (decisión 31). Entregados: Tomo I y Tomo II (final101), informe de investigación, matriz de contrastación, matriz de trazabilidad y decisiones, informe de auditoría adversarial.
 - Fase 2: limitada a los instrumentos vigentes, sin reconstrucción histórica (decisión 3).
 - Fases 3 a 10: no iniciadas.
 - Ningún tomo modificado en este proyecto.
@@ -59,6 +59,7 @@ Proyecto: incorporar a los dos tomos el fundamento epistemológico de la medici�
 | 28 | 9 | Dos «séptimas» (B) | «Apruebo todo» | La pregunta de la regeneración pasa a «una más» | Intro, conclusión, figura 17, mapa del viaje | Ejecutada |
 | 29 | 9 | Contraloría en «El mapa abierto» (C) e imágenes 1 a 4 | «Apruebo todo» | Matizada; figuras 16, 18, 19 y síntesis de los cuadrantes III y IV | Conclusión, anexos, cuadrantes III y IV | Ejecutada |
 | 30 | 9 | Síntesis de los cuadrantes I y II | «Aprobaba la sugerencia» | Agregadas (final101) | Tomo I | Ejecutada |
+| 31 | 10 | Cierre | «Autorizado» | Entrega de los seis documentos | Todo | Ejecutada |
 | 6 | 0 | Norte del proyecto (formulado por el autor) | «No basta con medir qué tan bien hacen las municipalidades lo que hacen. También debemos determinar si están haciendo todo aquello que jurídicamente les corresponde hacer» | Criterio rector de todas las fases | Todo | Aprobada |
 
 ## Hallazgos de la fase 1
