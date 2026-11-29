@@ -1,171 +1,163 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1288" viewBox="0 0 1200 1288" font-family="DejaVu Serif, serif"><defs><marker id="ar" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L14,7 L0,14 Z" fill="#1E2A38"/></marker></defs><rect width="100%" height="100%" fill="white"/><text x="600.0" y="36.0" font-size="25" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">De la actividad municipal a los productos, servicios y resultados</text>
-<rect x="20" y="60" width="230" height="214" rx="12" fill="#EEF0F3" stroke="#6B7480" stroke-width="2"/>
-<text x="135.0" y="117.5" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">Actividades y tareas</text>
-<text x="135.0" y="149.2" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">lo que hacen las personas;</text>
-<text x="135.0" y="165.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">la actividad no tiene</text>
-<text x="135.0" y="181.7" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">objetivo por sí misma, pero</text>
-<text x="135.0" y="198.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">puede producir una salida</text>
-<text x="135.0" y="214.2" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">intermedia (Bravo Carrasco,</text>
-<text x="135.0" y="230.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">2009, pp. 28-29)</text>
-<rect x="290" y="60" width="330" height="96" rx="12" fill="#DCE8F4" stroke="#1F4E79" stroke-width="3"/>
-<text x="455.0" y="91.2" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Proceso</text>
-<text x="455.0" y="124.1" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">actividades interrelacionadas y</text>
-<text x="455.0" y="140.4" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">repetitivas que generan salidas previstas</text>
-<rect x="290" y="178" width="330" height="96" rx="12" fill="#DCE8F4" stroke="#1F4E79" stroke-width="3"/>
-<text x="455.0" y="201.1" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Proyecto</text>
-<text x="455.0" y="234.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">esfuerzo temporal organizado para</text>
-<text x="455.0" y="250.3" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">alcanzar objetivos y resultados</text>
-<text x="455.0" y="266.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">específicos, con plazo</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1468" viewBox="0 0 1200 1468" font-family="DejaVu Serif, serif"><defs><marker id="ar" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L14,7 L0,14 Z" fill="#1E2A38"/></marker></defs><rect width="100%" height="100%" fill="white"/><text x="600.0" y="32.0" font-size="22" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">B. Las obligaciones de la ley: quién hace qué, cuándo y con qué consecuencia</text>
+<text x="600.0" y="56.0" font-size="15" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Ley 2166, arts. 47 y 48 (L2166) · Ley 10159, arts. 27, 28 y 29 (L10159)</text>
+<rect x="200" y="72" width="318" height="34" rx="6" fill="#1E2A38" stroke="#1E2A38" stroke-width="1"/>
+<text x="359.0" y="95.0" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Al inicio del año</text>
+<rect x="532" y="72" width="318" height="34" rx="6" fill="#1E2A38" stroke="#1E2A38" stroke-width="1"/>
+<text x="691.0" y="95.0" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Durante el año, cada día</text>
+<rect x="864" y="72" width="318" height="34" rx="6" fill="#1E2A38" stroke="#1E2A38" stroke-width="1"/>
+<text x="1023.0" y="95.0" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Durante el año y al cierre</text>
+<rect x="20" y="116" width="1160" height="172" fill="#EEF0F3" fill-opacity="0.35" stroke="#6B7480" stroke-width="1.5"/>
+<rect x="26" y="122" width="164" height="160" rx="8" fill="#EEF0F3" stroke="#6B7480" stroke-width="2"/>
+<text x="108.0" y="196.8" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#6B7480">Superior de la</text>
+<text x="108.0" y="214.8" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#6B7480">dependencia</text>
+<rect x="20" y="296" width="1160" height="460" fill="#DCE8F4" fill-opacity="0.35" stroke="#1F4E79" stroke-width="1.5"/>
+<rect x="26" y="302" width="164" height="448" rx="8" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
+<text x="108.0" y="502.8" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Jefatura y</text>
+<text x="108.0" y="520.8" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">superior</text>
+<text x="108.0" y="538.8" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">jerárquico de</text>
+<text x="108.0" y="556.8" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">cada persona</text>
+<rect x="20" y="764" width="1160" height="470" fill="#F8E2D8" fill-opacity="0.35" stroke="#B5543A" stroke-width="1.5"/>
+<rect x="26" y="770" width="164" height="458" rx="8" fill="#F8E2D8" stroke="#B5543A" stroke-width="2"/>
+<text x="108.0" y="975.8" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">Cada persona</text>
+<text x="108.0" y="993.8" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">servidora,</text>
+<text x="108.0" y="1011.8" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">incluido el</text>
+<text x="108.0" y="1029.8" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">nivel directivo</text>
+<rect x="20" y="1242" width="1160" height="112" fill="#E2EEDC" fill-opacity="0.35" stroke="#4F7942" stroke-width="1.5"/>
+<rect x="26" y="1248" width="164" height="100" rx="8" fill="#E2EEDC" stroke="#4F7942" stroke-width="2"/>
+<text x="108.0" y="1292.8" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">Administración</text>
+<text x="108.0" y="1310.8" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">municipal</text>
+<rect x="200" y="126" width="318" height="152" rx="10" fill="white" stroke="#1E2A38" stroke-width="2.5"/>
+<circle cx="222" cy="148" r="15" fill="#1E2A38"/>
+<text x="222.0" y="154.0" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">1</text>
+<text x="244.0" y="154.0" font-size="15" font-weight="bold" font-style="normal" text-anchor="start" fill="#1E2A38">Definir procesos, proyectos,</text>
+<text x="244.0" y="171.2" font-size="15" font-weight="bold" font-style="normal" text-anchor="start" fill="#1E2A38">productos y servicios</text>
+<text x="214.0" y="202.5" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">de la dependencia, conforme a la</text>
+<text x="214.0" y="217.8" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">normativa vigente y a los planes</text>
+<text x="214.0" y="233.0" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">estratégicos institucionales</text>
+<text x="214.0" y="266.0" font-size="12" font-weight="normal" font-style="italic" text-anchor="start" fill="#1E2A38">L2166, art. 47 · L10159, art. 28</text>
+<rect x="864" y="126" width="318" height="152" rx="10" fill="white" stroke="#6B7480" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="1023.0" y="163.0" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">Lineamientos de Mideplán</text>
+<text x="1023.0" y="191.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">para homogeneizar métodos de evaluación y</text>
+<text x="1023.0" y="206.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">sistemas de información, «con las</text>
+<text x="1023.0" y="221.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">salvedades respectivas» (L2166, art. 47;</text>
+<text x="1023.0" y="236.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">L10159, art. 28). En la municipalidad rige</text>
+<text x="1023.0" y="251.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">su autonomía.</text>
+<rect x="200" y="306" width="318" height="138" rx="10" fill="white" stroke="#1F4E79" stroke-width="2.5"/>
+<circle cx="222" cy="328" r="15" fill="#1F4E79"/>
+<text x="222.0" y="334.0" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">2</text>
+<text x="244.0" y="334.0" font-size="15" font-weight="bold" font-style="normal" text-anchor="start" fill="#1F4E79">Distribuir a todo el personal</text>
+<text x="214.0" y="365.2" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">asignar y distribuir a todas las personas</text>
+<text x="214.0" y="380.5" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">servidoras entre los procesos, proyectos,</text>
+<text x="214.0" y="395.8" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">productos y servicios de la dependencia</text>
+<text x="214.0" y="432.0" font-size="12" font-weight="normal" font-style="italic" text-anchor="start" fill="#1E2A38">L2166, art. 48 · L10159, art. 29</text>
+<rect x="200" y="456" width="318" height="138" rx="10" fill="white" stroke="#1F4E79" stroke-width="2.5"/>
+<circle cx="222" cy="478" r="15" fill="#1F4E79"/>
+<text x="222.0" y="484.0" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">3</text>
+<text x="244.0" y="484.0" font-size="15" font-weight="bold" font-style="normal" text-anchor="start" fill="#1F4E79">Fijar metas individuales</text>
+<text x="214.0" y="515.2" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">de productos y servicios prestados,</text>
+<text x="214.0" y="530.5" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">vinculadas a los procesos y proyectos de</text>
+<text x="214.0" y="545.8" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">la dependencia</text>
+<text x="214.0" y="582.0" font-size="12" font-weight="normal" font-style="italic" text-anchor="start" fill="#1E2A38">L2166, art. 47 · L10159, art. 28</text>
+<rect x="532" y="456" width="318" height="138" rx="10" fill="white" stroke="#1F4E79" stroke-width="2.5"/>
+<circle cx="554" cy="478" r="15" fill="#1F4E79"/>
+<text x="554.0" y="484.0" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">4</text>
+<text x="576.0" y="484.0" font-size="15" font-weight="bold" font-style="normal" text-anchor="start" fill="#1F4E79">Indicadores, plazos y tiempos</text>
+<text x="546.0" y="515.2" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">indicadores cuantitativos de cumplimiento</text>
+<text x="546.0" y="530.5" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">de metas; plazos de entrega y tiempo</text>
+<text x="546.0" y="545.8" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">estimado de elaboración</text>
+<text x="546.0" y="582.0" font-size="12" font-weight="normal" font-style="italic" text-anchor="start" fill="#1E2A38">L2166, arts. 47-48 · L10159, arts. 28-29</text>
+<rect x="864" y="306" width="318" height="170" rx="10" fill="white" stroke="#1F4E79" stroke-width="2.5"/>
+<circle cx="886" cy="328" r="15" fill="#1F4E79"/>
+<text x="886.0" y="334.0" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">9</text>
+<text x="908.0" y="334.0" font-size="15" font-weight="bold" font-style="normal" text-anchor="start" fill="#1F4E79">Dar seguimiento al plan anual</text>
+<text x="878.0" y="365.2" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">cada superior jerárquico sigue el plan de</text>
+<text x="878.0" y="380.5" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">trabajo anual con la información del</text>
+<text x="878.0" y="395.8" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">sistema</text>
+<text x="878.0" y="446.0" font-size="12" font-weight="normal" font-style="italic" text-anchor="start" fill="#1E2A38">L2166, art. 48 · L10159, art. 29</text>
+<rect x="878" y="450" width="290" height="20" rx="5" fill="#F5DCDC" stroke="#9E2A2B" stroke-width="1.2"/>
+<text x="1023.0" y="465.0" font-size="11.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#9E2A2B">falta grave (L10159: previo procedimiento)</text>
+<rect x="864" y="488" width="318" height="258" rx="10" fill="white" stroke="#1F4E79" stroke-width="2.5"/>
+<circle cx="886" cy="510" r="15" fill="#1F4E79"/>
+<text x="886.0" y="516.0" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">10</text>
+<text x="908.0" y="516.0" font-size="15" font-weight="bold" font-style="normal" text-anchor="start" fill="#1F4E79">Evaluar objetivamente</text>
+<text x="878.0" y="547.2" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">individual: metas de productos y</text>
+<text x="878.0" y="562.5" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">servicios asignados. Niveles directivos:</text>
+<text x="878.0" y="577.8" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">cumplimiento de metas y objetivos</text>
+<text x="878.0" y="593.0" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">institucionales. Instrumento objetivo,</text>
+<text x="878.0" y="608.2" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">sin injerencia política ni persecución;</text>
+<text x="878.0" y="623.5" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">sirve a la mejora continua. Para la</text>
+<text x="878.0" y="638.8" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">anualidad: 80 % metas y 20 % competencias</text>
+<text x="878.0" y="654.0" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">(L2166, art. 48).</text>
+<text x="878.0" y="734.0" font-size="12" font-weight="normal" font-style="italic" text-anchor="start" fill="#1E2A38">L10159, arts. 27-28 · L2166, art. 47</text>
+<rect x="200" y="814" width="318" height="150" rx="10" fill="white" stroke="#B5543A" stroke-width="2.5"/>
+<circle cx="222" cy="836" r="15" fill="#B5543A"/>
+<text x="222.0" y="842.0" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">5</text>
+<text x="244.0" y="842.0" font-size="15" font-weight="bold" font-style="normal" text-anchor="start" fill="#B5543A">Ejecutar el trabajo asignado</text>
+<text x="214.0" y="873.2" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">los procesos, proyectos, productos y</text>
+<text x="214.0" y="888.5" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">servicios asignados particularmente, en</text>
+<text x="214.0" y="903.8" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">sus plazos y tiempos, con dedicación,</text>
+<text x="214.0" y="919.0" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">intensidad y calidad</text>
+<text x="214.0" y="952.0" font-size="12" font-weight="normal" font-style="italic" text-anchor="start" fill="#1E2A38">L10159, art. 29 · CM, art. 156, inciso b</text>
+<rect x="532" y="774" width="318" height="140" rx="10" fill="white" stroke="#B5543A" stroke-width="2.5"/>
+<circle cx="554" cy="796" r="15" fill="#B5543A"/>
+<text x="554.0" y="802.0" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">6</text>
+<text x="576.0" y="802.0" font-size="15" font-weight="bold" font-style="normal" text-anchor="start" fill="#B5543A">Registrar a diario</text>
+<text x="546.0" y="833.2" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">las actividades vinculadas a los</text>
+<text x="546.0" y="848.5" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">procesos, proyectos y productos, y el</text>
+<text x="546.0" y="863.8" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">cumplimiento de plazos y tiempos</text>
+<text x="546.0" y="902.0" font-size="12" font-weight="normal" font-style="italic" text-anchor="start" fill="#1E2A38">L2166, art. 48 · L10159, art. 29</text>
+<rect x="532" y="926" width="318" height="150" rx="10" fill="white" stroke="#B5543A" stroke-width="2.5"/>
+<circle cx="554" cy="948" r="15" fill="#B5543A"/>
+<text x="554.0" y="954.0" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">7</text>
+<text x="576.0" y="954.0" font-size="15" font-weight="bold" font-style="normal" text-anchor="start" fill="#B5543A">Mantener al día la información</text>
+<text x="546.0" y="985.2" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">necesaria para evaluar su desempeño,</text>
+<text x="546.0" y="1000.5" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">según lo asignado, sus plazos y tiempos;</text>
+<text x="546.0" y="1015.8" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">incluido todo el nivel directivo</text>
+<text x="546.0" y="1046.0" font-size="12" font-weight="normal" font-style="italic" text-anchor="start" fill="#1E2A38">L2166, art. 48 · L10159, art. 29</text>
+<rect x="546" y="1050" width="290" height="20" rx="5" fill="#F5DCDC" stroke="#9E2A2B" stroke-width="1.2"/>
+<text x="691.0" y="1065.0" font-size="11.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#9E2A2B">falta grave si se incumple</text>
+<rect x="532" y="1088" width="318" height="138" rx="10" fill="#FBEDCF" stroke="#B5543A" stroke-width="2.5"/>
+<circle cx="554" cy="1110" r="15" fill="#B5543A"/>
+<text x="554.0" y="1116.0" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">8</text>
+<text x="576.0" y="1116.0" font-size="15" font-weight="bold" font-style="normal" text-anchor="start" fill="#B5543A">Solo durante la jornada laboral</text>
+<text x="546.0" y="1147.2" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">el sistema se alimenta exclusivamente</text>
+<text x="546.0" y="1162.5" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">durante la jornada de trabajo</text>
+<text x="546.0" y="1214.0" font-size="12" font-weight="normal" font-style="italic" text-anchor="start" fill="#1E2A38">L10159, art. 29 (no figura en L2166)</text>
+<rect x="200" y="1252" width="650" height="92" rx="10" fill="white" stroke="#4F7942" stroke-width="2.5"/>
+<text x="525.0" y="1281.1" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">Establecer y poner a disposición el sistema informático</text>
+<text x="525.0" y="1310.4" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">para el seguimiento regular y frecuente del plan de trabajo (L2166, art. 48; L10159,</text>
+<text x="525.0" y="1326.0" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">art. 29)</text>
 <defs><marker id="m0" markerWidth="13" markerHeight="13" refX="10" refY="6.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L13,6.5 L0,13 Z" fill="#1E2A38"/></marker></defs>
-<path d="M 251 108 L 286 108" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
-<path d="M 251 226 L 286 226" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
-<defs><marker id="m1" markerWidth="13" markerHeight="13" refX="10" refY="6.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L13,6.5 L0,13 Z" fill="#4F7942"/></marker></defs>
-<path d="M 380 158 L 380 175" fill="none" stroke="#4F7942" stroke-width="2" marker-end="url(#m1)"/>
-<path d="M 530 176 L 530 159" fill="none" stroke="#4F7942" stroke-width="2" marker-end="url(#m1)"/>
-<text x="455.0" y="172.0" font-size="12" font-weight="normal" font-style="italic" text-anchor="middle" fill="#4F7942">no se excluyen</text>
-<rect x="640" y="60" width="540" height="214" rx="12" fill="#9DBAD8" stroke="#1F4E79" stroke-width="3"/>
-<text x="910.0" y="90.0" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Salidas verificables</text>
-<text x="910.0" y="114.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">intermedias (van a otro proceso u oficina) o finales (salen de la</text>
-<text x="910.0" y="130.2" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">institución)</text>
-<rect x="652" y="160" width="124" height="100" rx="8" fill="white" stroke="#1F4E79" stroke-width="1.5"/>
-<text x="714.0" y="193.2" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Bienes</text>
-<text x="714.0" y="220.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">la acera</text>
-<text x="714.0" y="235.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">construida</text>
-<rect x="784" y="160" width="124" height="100" rx="8" fill="white" stroke="#1F4E79" stroke-width="1.5"/>
-<text x="846.0" y="185.8" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Servicios</text>
-<text x="846.0" y="212.5" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">la</text>
-<text x="846.0" y="227.5" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">recolección</text>
-<text x="846.0" y="242.5" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">de residuos</text>
-<rect x="916" y="160" width="124" height="100" rx="8" fill="white" stroke="#1F4E79" stroke-width="1.5"/>
-<text x="978.0" y="185.5" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Información</text>
-<text x="978.0" y="201.1" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">y documentos</text>
-<text x="978.0" y="227.9" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">un informe</text>
-<text x="978.0" y="242.9" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">técnico</text>
-<rect x="1048" y="160" width="124" height="100" rx="8" fill="white" stroke="#1F4E79" stroke-width="1.5"/>
-<text x="1110.0" y="178.0" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Decisiones</text>
-<text x="1110.0" y="193.6" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">administrativas</text>
-<text x="1110.0" y="220.4" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">una licencia</text>
-<text x="1110.0" y="235.4" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">otorgada o</text>
-<text x="1110.0" y="250.4" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">denegada</text>
-<path d="M 621 108 L 637 108" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
-<path d="M 621 226 L 637 226" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
-<text x="600.0" y="304.0" font-size="14" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Un proyecto puede servirse de los procesos de la institución y crear, modificar o mejorar procesos. Ambos generan salidas.</text>
-<text x="600.0" y="324.0" font-size="14" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">El servicio no es una etapa previa al producto: bienes y servicios son clases de salida (Mallar, 2010, sección Elementos del proceso).</text>
-<text x="600.0" y="356.0" font-size="19" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">Los momentos de una salida</text>
-<rect x="20" y="372" width="212" height="70" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
-<text x="126.0" y="411.0" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Se genera</text>
-<path d="M 233 407 L 249 407" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
-<rect x="252" y="372" width="212" height="70" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
-<text x="358.0" y="389.8" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Es conforme</text>
-<text x="358.0" y="420.2" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">cumple requisitos</text>
-<text x="358.0" y="436.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">legales y técnicos</text>
-<path d="M 465 407 L 481 407" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
-<rect x="484" y="372" width="212" height="70" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
-<text x="590.0" y="389.8" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Se entrega o presta</text>
-<text x="590.0" y="420.2" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">al destinatario</text>
-<text x="590.0" y="436.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">inmediato</text>
-<path d="M 697 407 L 713 407" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
-<rect x="716" y="372" width="212" height="70" rx="10" fill="#F8E2D8" stroke="#B5543A" stroke-width="2"/>
-<text x="822.0" y="411.0" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">Se usa</text>
-<path d="M 929 407 L 945 407" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
-<rect x="948" y="372" width="212" height="70" rx="10" fill="#F8E2D8" stroke="#B5543A" stroke-width="2"/>
-<text x="1054.0" y="411.0" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">Produce efectos</text>
-<rect x="20" y="468" width="540" height="92" rx="12" fill="#F8E2D8" stroke="#B5543A" stroke-width="2"/>
-<text x="290.0" y="495.8" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">Destinatario inmediato</text>
-<text x="290.0" y="527.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">quien recibe la salida: otro proceso, otra oficina o la persona</text>
-<text x="290.0" y="545.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">solicitante. Puede ser interno o externo.</text>
-<rect x="640" y="468" width="540" height="92" rx="12" fill="#F8E2D8" stroke="#B5543A" stroke-width="3"/>
-<text x="910.0" y="495.8" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">Beneficiario final</text>
-<text x="910.0" y="527.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">la persona y la colectividad del cantón: la razón última de la</text>
-<text x="910.0" y="545.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">gestión municipal, aunque no reciba cada salida intermedia</text>
-<defs><marker id="m2" markerWidth="13" markerHeight="13" refX="10" refY="6.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L13,6.5 L0,13 Z" fill="#B5543A"/></marker></defs>
-<path d="M 562 514 L 636 514" fill="none" stroke="#B5543A" stroke-width="3" marker-end="url(#m2)"/>
-<text x="600.0" y="506.0" font-size="12" font-weight="normal" font-style="italic" text-anchor="middle" fill="#B5543A">al final</text>
-<text x="600.0" y="590.0" font-size="19" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">De lo entregado al valor público</text>
-<rect x="20" y="606" width="240" height="118" rx="12" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
-<text x="140.0" y="646.3" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Productos y servicios</text>
-<text x="140.0" y="665.5" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">entregados</text>
-<text x="140.0" y="696.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">cobertura y cantidad</text>
-<path d="M 261 665 L 279 665" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
-<rect x="280" y="606" width="240" height="118" rx="12" fill="#F8E2D8" stroke="#B5543A" stroke-width="2"/>
-<text x="400.0" y="647.8" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">Resultados</text>
-<text x="400.0" y="678.2" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">cambios en la situación de</text>
-<text x="400.0" y="694.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">las personas</text>
-<path d="M 521 665 L 539 665" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
-<rect x="540" y="606" width="240" height="118" rx="12" fill="#F8E2D8" stroke="#B5543A" stroke-width="2"/>
-<text x="660.0" y="647.8" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">Impactos</text>
-<text x="660.0" y="678.2" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">efectos más amplios y</text>
-<text x="660.0" y="694.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">duraderos en el cantón</text>
-<path d="M 781 665 L 799 665" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
-<rect x="800" y="606" width="380" height="118" rx="12" fill="#E2EEDC" stroke="#4F7942" stroke-width="2"/>
-<text x="990.0" y="639.6" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">Contribución al valor público</text>
-<text x="990.0" y="670.1" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">&quot;capacidad de la Administración Pública para dar</text>
-<text x="990.0" y="686.4" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">respuesta a problemas relevantes de la</text>
-<text x="990.0" y="702.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">población&quot; (Ley 10159, art. 5, inciso w)</text>
-<rect x="270" y="750" width="860" height="56" rx="10" fill="white" stroke="#B07A12" stroke-width="2" stroke-dasharray="5,4"/>
-<text x="700.0" y="792.8" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Factores externos y otros actores: otras instituciones, la economía, el clima, la conducta de la propia población</text>
+<path d="M 359.0 280 L 359.0 303" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
+<path d="M 359.0 446 L 359.0 453" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
+<path d="M 520 525.0 L 529 525.0" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
+<path d="M 359.0 596 L 359.0 811" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
+<text x="369.0" y="624.0" font-size="12" font-weight="normal" font-style="italic" text-anchor="start" fill="#44505F">cada persona recibe su asignación,</text>
+<text x="369.0" y="640.0" font-size="12" font-weight="normal" font-style="italic" text-anchor="start" fill="#44505F">con metas, plazos y tiempos (2, 3 y 4)</text>
+<path d="M 520 844 L 529 844" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
+<path d="M 691.0 916 L 691.0 923" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
+<defs><marker id="m1" markerWidth="13" markerHeight="13" refX="10" refY="6.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L13,6.5 L0,13 Z" fill="#1F4E79"/></marker></defs>
+<path d="M 552 1086 L 552 1079" fill="none" stroke="#1F4E79" stroke-width="2" marker-end="url(#m1)"/>
+<defs><marker id="m2" markerWidth="13" markerHeight="13" refX="10" refY="6.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L13,6.5 L0,13 Z" fill="#4F7942"/></marker></defs>
+<path d="M 810 1250 L 810 1229" fill="none" stroke="#4F7942" stroke-width="3" marker-end="url(#m2)"/>
+<text x="876.0" y="1292.0" font-size="12.5" font-weight="normal" font-style="italic" text-anchor="start" fill="#4F7942">el sistema recibe el registro</text>
+<text x="876.0" y="1310.0" font-size="12.5" font-weight="normal" font-style="italic" text-anchor="start" fill="#4F7942">diario de cada persona (6 a 8)</text>
 <defs><marker id="m3" markerWidth="13" markerHeight="13" refX="10" refY="6.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L13,6.5 L0,13 Z" fill="#B07A12"/></marker></defs>
-<path d="M 405 748 L 405 728" fill="none" stroke="#B07A12" stroke-width="2" marker-end="url(#m3)" stroke-dasharray="5,4"/>
-<path d="M 665 748 L 665 728" fill="none" stroke="#B07A12" stroke-width="2" marker-end="url(#m3)" stroke-dasharray="5,4"/>
-<path d="M 920 748 L 920 728" fill="none" stroke="#B07A12" stroke-width="2" marker-end="url(#m3)" stroke-dasharray="5,4"/>
-<text x="600.0" y="828.0" font-size="14" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">En esta fila, cada flecha significa «contribuye a», no «causa». Ninguna salida genera por sí sola valor público; más productos no son más resultados, ni la cobertura es impacto.</text>
-<text x="600.0" y="858.0" font-size="19" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">Tres niveles de medición: se relacionan, no se confunden</text>
-<rect x="20" y="874" width="374" height="126" rx="12" fill="#EEF0F3" stroke="#6B7480" stroke-width="2"/>
-<text x="207.0" y="903.5" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">Desempeño individual</text>
-<text x="207.0" y="934.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">metas cuantitativas de productos y servicios</text>
-<text x="207.0" y="950.2" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">asignados a la persona servidora, con plazos de</text>
-<text x="207.0" y="966.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">entrega y tiempos estimados (Ley 2166, arts.</text>
-<text x="207.0" y="982.8" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">47-48; Ley 10159, arts. 28-29)</text>
-<rect x="413" y="874" width="374" height="126" rx="12" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
-<text x="600.0" y="911.6" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Desempeño del proceso</text>
-<text x="600.0" y="942.1" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">calidad, tiempos, cumplimiento, capacidad,</text>
-<text x="600.0" y="958.4" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">eficacia y eficiencia del proceso; lo comparten</text>
-<text x="600.0" y="974.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">varias personas y oficinas</text>
-<rect x="806" y="874" width="374" height="126" rx="12" fill="#E2EEDC" stroke="#4F7942" stroke-width="2"/>
-<text x="993.0" y="911.6" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">Desempeño institucional</text>
-<text x="993.0" y="942.1" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">objetivos, planes y políticas cumplidos,</text>
-<text x="993.0" y="958.4" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">resultados y contribución al valor público;</text>
-<text x="993.0" y="974.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">influyen factores externos</text>
-<text x="600.0" y="1030.0" font-size="19" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">El ciclo que fija la ley para el trabajo individual</text>
-<rect x="20" y="1046" width="178" height="112" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
-<text x="109.0" y="1069.2" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Definir el</text>
-<text x="109.0" y="1087.2" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">trabajo</text>
-<text x="109.0" y="1116.5" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">el superior define</text>
-<text x="109.0" y="1131.5" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">procesos, proyectos,</text>
-<text x="109.0" y="1146.5" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">productos y servicios</text>
-<path d="M 199 1102 L 215 1102" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
-<rect x="216" y="1046" width="178" height="112" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
-<text x="305.0" y="1070.8" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Asignar</text>
-<text x="305.0" y="1100.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">la jefatura, al inicio</text>
-<text x="305.0" y="1115.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">del año: metas, plazos</text>
-<text x="305.0" y="1130.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">de entrega y tiempo</text>
-<text x="305.0" y="1145.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">estimado</text>
-<path d="M 395 1102 L 411 1102" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
-<rect x="412" y="1046" width="178" height="112" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
-<text x="501.0" y="1070.8" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Registrar</text>
-<text x="501.0" y="1100.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">cada persona</text>
-<text x="501.0" y="1115.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">servidora, a diario,</text>
-<text x="501.0" y="1130.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">en el sistema</text>
-<text x="501.0" y="1145.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">informático</text>
-<path d="M 591 1102 L 607 1102" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
-<rect x="608" y="1046" width="178" height="112" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
-<text x="697.0" y="1085.8" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Dar seguimiento</text>
-<text x="697.0" y="1115.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">la jefatura, al plan</text>
-<text x="697.0" y="1130.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">de trabajo anual</text>
-<path d="M 787 1102 L 803 1102" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
-<rect x="804" y="1046" width="178" height="112" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
-<text x="893.0" y="1078.2" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Evaluar</text>
-<text x="893.0" y="1107.5" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">con indicadores y</text>
-<text x="893.0" y="1122.5" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">evidencias de las</text>
-<text x="893.0" y="1137.5" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">salidas asignadas</text>
-<path d="M 983 1102 L 999 1102" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
-<rect x="1000" y="1046" width="178" height="112" rx="10" fill="white" stroke="#B07A12" stroke-width="2" stroke-dasharray="7,5"/>
-<text x="1089.0" y="1078.2" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B07A12">Mejorar</text>
-<text x="1089.0" y="1107.5" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">la evaluación es un</text>
-<text x="1089.0" y="1122.5" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">mecanismo de mejora</text>
-<text x="1089.0" y="1137.5" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">continua</text>
-<path d="M 1089.0 1160 L 1089.0 1180 L 109.0 1180 L 109.0 1162" fill="none" stroke="#B07A12" stroke-width="2.5" marker-end="url(#m3)" stroke-dasharray="8,6"/>
-<text x="600.0" y="1200.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Ley 2166, arts. 47-48; Ley 10159, arts. 27-29. El registro diario se vincula a procesos, proyectos y productos; registrar una actividad no acredita una meta.</text>
-<text x="600.0" y="1220.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Un incumplimiento por falta de recursos, actos de terceros o fallas del proceso no se imputa sin más a la persona, y una evaluación</text>
-<text x="600.0" y="1238.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">desfavorable no es por sí misma responsabilidad disciplinaria (Ley 10159, art. 21; LGAP, art. 211).</text>
-<text x="600.0" y="1266.0" font-size="12.5" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Fuentes: Bravo Carrasco (2009, pp. 27-30); Beltrán Sanz et al. (2002, pp. 30-31, 34, 38); Mallar (2010); Ley 2166, arts. 47-48; Ley 10159, arts. 5, inciso w, 21 y 27-29; LGAP, art. 211.</text></svg>
+<path d="M 852 966 L 858 966 L 858 391.0 L 861 391.0" fill="none" stroke="#B07A12" stroke-width="3" marker-end="url(#m3)" stroke-dasharray="8,6"/>
+<text x="862.0" y="956.0" font-size="12" font-weight="normal" font-style="italic" text-anchor="start" fill="#B07A12">información</text>
+<path d="M 1023.0 478 L 1023.0 485" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
+<path d="M 1184 716 L 1196 716 L 1196 111 L 359.0 111 L 359.0 123" fill="none" stroke="#B07A12" stroke-width="2.5" marker-end="url(#m3)" stroke-dasharray="8,6"/>
+<text x="1186" y="413.5" font-size="12" font-style="italic" fill="#B07A12" text-anchor="middle" transform="rotate(-90 1189 413.5)">mejora continua (L10159, art. 27): vuelve a definir</text>
+<text x="600.0" y="1378.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Registrar una actividad no acredita una meta: la meta se acredita con la salida asignada y su evidencia. La ley vincula el registro a procesos, proyectos y</text>
+<text x="600.0" y="1397.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">productos; la asignación, las metas y la evaluación incluyen además los servicios. Una evaluación desfavorable no es por sí misma responsabilidad disciplinaria</text>
+<text x="600.0" y="1416.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">(L10159, art. 21; LGAP, art. 211). Cada obligación lleva su base en las dos leyes; donde solo una la contiene, se indica.</text>
+<rect x="20" y="1434" width="40" height="20" rx="4" fill="#F5DCDC" stroke="#9E2A2B" stroke-width="1.2"/>
+<text x="68.0" y="1449.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">consecuencia legal</text>
+<rect x="230" y="1434" width="40" height="20" rx="4" fill="#FBEDCF" stroke="#B07A12" stroke-width="1.2"/>
+<text x="278.0" y="1449.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">condición propia de la Ley 10159</text>
+<path d="M 520 1444 L 566 1444" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m0)"/>
+<text x="574.0" y="1449.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">secuencia</text>
+<path d="M 670 1444 L 716 1444" fill="none" stroke="#4F7942" stroke-width="3" marker-end="url(#m2)"/>
+<text x="724.0" y="1449.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">soporte</text>
+<path d="M 800 1444 L 846 1444" fill="none" stroke="#B07A12" stroke-width="3" marker-end="url(#m3)" stroke-dasharray="8,6"/>
+<text x="854.0" y="1449.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">información y mejora</text></svg>

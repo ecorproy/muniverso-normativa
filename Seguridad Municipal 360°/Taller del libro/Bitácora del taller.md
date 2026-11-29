@@ -2393,3 +2393,9 @@ Responde a tres observaciones de la evaluación.
 ## final89 — Ciclo de gestión rotulado como síntesis
 
 - Panel A de la figura 9: el ciclo de gestión indica que es una síntesis del libro a partir de Beltrán Sanz et al. (2002), Bravo Carrasco (2009) y Medina León et al. (2009), y que cada paso cita su fuente.
+
+## final90 — Figura 13 en dos paneles: obligaciones operativas de la ley
+
+- Panel A: de la actividad a los productos, servicios y resultados (sin el ciclo resumido, que pasa al panel B).
+- Panel B: las diez obligaciones de la Ley 2166 (arts. 47 y 48) y la Ley 10159 (arts. 27, 28 y 29) en carriles por sujeto (superior de la dependencia, jefatura y superior jerárquico, cada persona servidora incluido el nivel directivo, administración municipal) y por momento del año, con su base en cada ley y la falta grave donde la ley la prevé; el registro solo en jornada laboral marcado como condición propia de la Ley 10159; lineamientos de Mideplán «con las salvedades respectivas».
+- El panel A se adelanta tres párrafos para reducir huecos. Auditoría sin diferencias; Tomo I 620 páginas en LibreOffice.

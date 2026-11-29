@@ -43,7 +43,7 @@ const par = JSON.parse(fs.readFileSync('/tmp/parrafos.json', 'utf8'));
 const c = [];
 c.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 120, line: LINE }, children: [new TextRun({ text: 'Seguridad Municipal 360°', font: FONT, size: 28, bold: true })] }));
 c.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 120, line: LINE }, children: [new TextRun({ text: 'Revisión jurídica, técnica, metodológica y gráfica de la gestión por procesos (figuras 9 y 13 del capítulo 4)', font: FONT, size: 32, bold: true })] }));
-c.push(P('Edward Cortés García · versión del libro: final88 · 29 de noviembre de 2026', { center: true }));
+c.push(P('Edward Cortés García · versión del libro: final90 · 29 de noviembre de 2026', { center: true }));
 
 c.push(H1('Alcance y método'));
 c.push(P('La revisión se limita al régimen municipal costarricense y a tres piezas del capítulo 4: la figura 9, la figura 13 y los párrafos que las introducen o explican. No toca familias de puestos, declaratorias de funciones exclusivas y excluyentes, escalas salariales ni metodologías de remuneración. Los artículos 31 y 33 de la Ley 10159 se leyeron solo por lo que dicen del trabajo real.'));
@@ -159,7 +159,22 @@ c.push(img('/tmp/inf/c4_proceso_a.png', 16));
 c.push(img('/tmp/inf/c4_proceso_b.png', 16));
 c.push(PIE('Figura 9. Anatomía de un proceso y mapa de procesos de una municipalidad costarricense.'));
 c.push(H1('6. Figura 13 corregida'));
+c.push(P('La figura ocupa dos páginas. El panel A va de la actividad a los productos, servicios y resultados. El panel B dibuja una por una las obligaciones operativas de la Ley 2166 (arts. 47 y 48) y de la Ley 10159 (arts. 27, 28 y 29): quién las cumple (superior de la dependencia, jefatura y superior jerárquico, cada persona servidora incluido el nivel directivo, administración municipal), en qué momento del año, con qué base en cada ley y con qué consecuencia.'));
+c.push(img('/tmp/inf/c4_contraste_a.png', 16));
 c.push(img('/tmp/inf/c4_contraste.png', 16));
+c.push(tabla([['N.°', 0.4], ['Obligación', 2.6], ['Sujeto', 1.6], ['Momento', 1.1], ['Base', 1.9], ['Consecuencia', 1.2]], [
+ ['1', 'Definir procesos, proyectos, productos y servicios, conforme a la normativa y a los planes', 'Superior de la dependencia', 'Inicio del año', 'L2166, art. 47; L10159, art. 28', '—'],
+ ['2', 'Distribuir a todo el personal entre procesos, proyectos, productos y servicios', 'Jefatura', 'Inicio del año', 'L2166, art. 48; L10159, art. 29', '—'],
+ ['3', 'Fijar metas individuales de productos y servicios vinculadas a procesos y proyectos', 'Jefatura', 'Inicio del año', 'L2166, art. 47; L10159, art. 28', '—'],
+ ['4', 'Indicadores cuantitativos, plazos de entrega y tiempo estimado', 'Jefatura', 'Inicio del año', 'L2166, arts. 47-48; L10159, arts. 28-29', '—'],
+ ['5', 'Ejecutar el trabajo asignado', 'Persona servidora', 'Durante el año', 'L10159, art. 29; CM, art. 156, inciso b', '—'],
+ ['6', 'Registrar a diario las actividades vinculadas a procesos, proyectos y productos', 'Persona servidora', 'Cada día', 'L2166, art. 48; L10159, art. 29', '—'],
+ ['7', 'Mantener al día la información para la evaluación', 'Persona servidora, incluido el nivel directivo', 'Cada día', 'L2166, art. 48; L10159, art. 29', 'Falta grave'],
+ ['8', 'Registrar solo durante la jornada laboral', 'Persona servidora', 'Cada día', 'L10159, art. 29 (no figura en L2166)', '—'],
+ ['—', 'Establecer y poner a disposición el sistema informático', 'Administración', 'Inicio y durante el año', 'L2166, art. 48; L10159, art. 29', '—'],
+ ['9', 'Dar seguimiento al plan de trabajo anual', 'Superior jerárquico', 'Durante el año', 'L2166, art. 48; L10159, art. 29', 'Falta grave (L10159: previo procedimiento)'],
+ ['10', 'Evaluar objetivamente: metas individuales y, en los niveles directivos, metas y objetivos institucionales', 'Jefatura y superior jerárquico', 'Durante el año y al cierre', 'L10159, arts. 27-28; L2166, arts. 47-48', '—'],
+]));
 c.push(PIE('Figura 13. De la actividad municipal a los productos, servicios y resultados.'));
 
 c.push(H1('7. Pies de figura definitivos'));
@@ -199,7 +214,7 @@ c.push(H2('Desde la ingeniería industrial'));
 c.push(B('El panel A recoge la definición de proceso de las fuentes (actividades ordenadas y repetitivas que transforman entradas en salidas que agregan valor, realizadas por personas con tecnología e información), sus rasgos (responsable, ciclo de Deming, cruza dependencias, responde al qué, tiempo como variable crítica), los niveles de macroproceso a tarea y el ciclo de gestión: identificar, describir, ejecutar y controlar, seguir y medir, mejorar o rediseñar.'));
 c.push(B('El proceso se dibuja atravesando dependencias, con decisión y retorno, y la leyenda advierte que es de alto nivel.'));
 c.push(B('Las flechas tienen cuatro significados distintos y una leyenda. El PHVA tiene entrada (lo que se mide) y salida (al proceso).'));
-c.push(B('La figura 13 separa salida, conformidad, entrega, uso y efectos, y declara que las flechas de resultados significan «contribuye a».'));
+c.push(B('La figura 13 separa salida, conformidad, entrega, uso y efectos, y declara que las flechas de resultados significan «contribuye a». Su panel B atribuye cada obligación de la ley a un sujeto y a un momento; «ejecutar el trabajo» no está expresado como deber en esos artículos y se funda en el art. 29 de la Ley 10159 (lo asignado particularmente) y en el art. 156, inciso b, del Código Municipal.'));
 c.push(H2('Desde el derecho municipal'));
 c.push(B('Ningún órgano ni oficina aparece como proceso; la leyenda lo dice. El responsable del proceso no recibe potestades: coordina con las atribuciones que se le confieran, y la jerarquía queda en la alcaldía (CM, art. 17, inciso a).'));
 c.push(B('La auditoría interna está fuera del ciclo de gestión y con su independencia expresa (Ley 8292, art. 25).'));
@@ -247,7 +262,7 @@ c.push(B('**Normas ISO.** Las definiciones de ISO 9000 vienen de la edición 200
 c.push(B('**Definiciones operativas.** Función, operación, proyecto, producto, resultado, impacto, calidad, economía y productividad quedaron como definiciones del libro. La de proyecto es la que más gana con una fuente técnica verificada.'));
 c.push(B('**Derecho municipal.** Que el caso de la licencia refleje la práctica del reglamento de licencias de cada municipalidad, y que la clasificación del presupuesto en dos niveles no contradiga la normativa presupuestaria de la Contraloría.'));
 c.push(B('**Fuentes sin cotejo automático.** Vílchez Ordoñez y Sánchez Davila (2021) no está en el proyecto; sus dos citas textuales del capítulo 4 no se pudieron cotejar.'));
-c.push(B('**Paginación.** El Tomo I queda en 618 páginas en LibreOffice (unas 570 en Word). Conviene confirmar en Word que no hay huecos alrededor de las figuras 9 y 13.'));
+c.push(B('**Paginación.** El Tomo I queda en 620 páginas en LibreOffice (unas 572 en Word). Conviene confirmar en Word que no hay huecos alrededor de las figuras 9 y 13.'));
 
 const doc = new Document({
   styles: { default: { document: { run: { font: FONT, size: 24 } } },
