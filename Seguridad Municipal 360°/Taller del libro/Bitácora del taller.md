@@ -2467,3 +2467,8 @@ Responde a tres observaciones de la evaluación.
 - Figuras nuevas: 16 (lo que se mide y lo que corresponde, en la conclusión), 18 (cómo leer una fila del anexo A), 19 (ruta del anexo B). Las seis preguntas pasan a ser la figura 17. Síntesis visuales («Lo esencial del cuadrante») de los cuadrantes III y IV después de su portada. El mapa del viaje anuncia la comparación entre lo medido y lo que corresponde.
 - División: el Tomo II tiene las figuras 16 a 19; el campo de la figura 16 reinicia en 16 (antes, al actualizar los campos, el Tomo II numeraba desde 1).
 - Tomo I: 626 páginas en LibreOffice; Tomo II: 516. 150 imágenes.
+
+## final101 — Síntesis de los cuadrantes I y II
+
+- «Lo esencial del cuadrante» para Vida (temas 1 a 9) y Dignidad (temas 10 a 18), después de su portada, con la misma forma que las de los cuadrantes III y IV. Los cuatro cuadrantes quedan iguales.
+- Tomo I: 628 páginas en LibreOffice (unas 580 en Word). 152 imágenes en la obra.

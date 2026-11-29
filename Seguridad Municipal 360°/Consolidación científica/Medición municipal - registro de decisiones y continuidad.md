@@ -58,6 +58,7 @@ Proyecto: incorporar a los dos tomos el fundamento epistemológico de la medici�
 | 27 | 9 | Precisión de la séptima tesis (A) | «Apruebo todo» | «el principal de ellos»; «el índice de gestión de servicios» | Intro, conclusión | Ejecutada |
 | 28 | 9 | Dos «séptimas» (B) | «Apruebo todo» | La pregunta de la regeneración pasa a «una más» | Intro, conclusión, figura 17, mapa del viaje | Ejecutada |
 | 29 | 9 | Contraloría en «El mapa abierto» (C) e imágenes 1 a 4 | «Apruebo todo» | Matizada; figuras 16, 18, 19 y síntesis de los cuadrantes III y IV | Conclusión, anexos, cuadrantes III y IV | Ejecutada |
+| 30 | 9 | Síntesis de los cuadrantes I y II | «Aprobaba la sugerencia» | Agregadas (final101) | Tomo I | Ejecutada |
 | 6 | 0 | Norte del proyecto (formulado por el autor) | «No basta con medir qué tan bien hacen las municipalidades lo que hacen. También debemos determinar si están haciendo todo aquello que jurídicamente les corresponde hacer» | Criterio rector de todas las fases | Todo | Aprobada |
 
 ## Hallazgos de la fase 1

@@ -137,3 +137,18 @@ sintesis('sint_cuadrante4', 'Bienestar y entorno: el cantón donde se vive', ('B
     ('Cultura y deporte', 'Pide el estudio antes de demoler lo que tiene indicios de valor; responde por sus canchas.'),
     ('Economía local', 'Hace que la riqueza se produzca con los instrumentos que ya tiene, sin rebajar tributos.')], c4, c4t)
 print('listo')
+c1, c1t, _ = Q[1]; c2, c2t, _ = Q[2]
+sintesis('sint_cuadrante1', 'Vida: las condiciones para vivir en el cantón', ('Vida', 'temas 1 a 9'), [
+    ('Salud física y mental', 'Presta los servicios de salud ambiental, gasta lo que la ley manda y coordina con la autoridad sanitaria sin esconderse detrás de ella.'),
+    ('Alimentación', 'Abre el lugar donde el productor encuentra al consumidor y gobierna su propio mercado con reglas claras.'),
+    ('Integridad y seguridad vial', 'Una policía que actúa dentro de los límites que protegen a las personas; calles propias señaladas conforme a la técnica.'),
+    ('Emergencias', 'Trata el riesgo como asunto de todos los días: no deja construir donde el río vuelve y presupuesta con anticipación.'),
+    ('Adicciones', 'No cura, pero decide cuántos lugares de venta hay y dónde, y vigila lo que ocurre alrededor del mostrador.'),
+    ('Calle y final de la vida', 'La persona en la calle es sujeto de un servicio; el cementerio debe alcanzar a todos los habitantes.')], c1, c1t)
+sintesis('sint_cuadrante2', 'Dignidad: el trato que merece cada persona', ('Dignidad', 'temas 10 a 18'), [
+    ('Igualdad y género', 'Reparte sus servicios sin excluir a nadie y cumple el ciclo de la política de igualdad.'),
+    ('Personas migrantes', 'La nacionalidad no decide a quién servir, salvo que lo disponga la Constitución o la ley.'),
+    ('Trato y trámites', 'El reglamento organiza la recepción, pero no convierte una regla de oficina en la pérdida de un derecho.'),
+    ('Información, participación y datos', 'La información pertenece a los vecinos, la participación tiene efectos y negar a alguien sus propios datos debe justificarse.'),
+    ('Acceso digital', 'Abre canales propios con plazos, sin cerrar la vía presencial a quien no tiene conexión.'),
+    ('Trabajo y sustento', 'Resuelve la licencia en plazo y solo la niega por las causas que fija el Código.')], c2, c2t)
