@@ -2434,3 +2434,10 @@ Responde a tres observaciones de la evaluación.
 ## final96 — Sin la regla 80/20 de la anualidad
 
 - La regla 80 % metas y 20 % competencias de la Ley 2166, art. 48, rige para el incentivo por anualidad, materia salarial fuera del objeto del libro. Se retira del capítulo 4 (una oración neutra la reemplaza), de la figura 8 (filas «Escala» y «Efectos favorables»), de la figura 10 (paso «Calificar», ahora con la Ley 10159, art. 27, y el CM, art. 146) y de la figura 11, que pasa a llamarse «Qué produce la calificación».
+
+## final97 — Tomo II, etapa 3 y entrega definitiva
+
+- Temas 28 a 36: absolutos de medición precisados (28, 36), recomendaciones que se leían como deberes (33, 36), CP art. 27 en el tema 31, citas del tema 34 incorporadas al sistema de macros (Ley 7555 arts. 2, 7, 9 inciso f y 15; Ley 5176 art. 1; C-089-2024; C-286-2021). Dos frases pendientes de los temas 23 y 24.
+- Anexo A: el indicador 18.2 pasa a ser de contexto, y la regla segunda lo explica.
+- Matriz de operacionalización: fichas 28.1 a 36.2, 9.2 y 18.2; tipo «Contexto»; hoja «Cómo leer» actualizada.
+- Auditoría adversarial desde trece perspectivas en el informe final. Entregables: Tomo II, versión científicamente consolidada definitiva; informe final; matriz de trazabilidad (78 filas).
