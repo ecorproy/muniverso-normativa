@@ -43,7 +43,7 @@ const par = JSON.parse(fs.readFileSync('/tmp/parrafos.json', 'utf8'));
 const c = [];
 c.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 120, line: LINE }, children: [new TextRun({ text: 'Seguridad Municipal 360°', font: FONT, size: 28, bold: true })] }));
 c.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 120, line: LINE }, children: [new TextRun({ text: 'Revisión jurídica, técnica, metodológica y gráfica de la gestión por procesos (figuras 9 y 13 del capítulo 4)', font: FONT, size: 32, bold: true })] }));
-c.push(P('Edward Cortés García · versión del libro: final90 · 29 de noviembre de 2026', { center: true }));
+c.push(P('Edward Cortés García · versión del libro: final91 · 29 de noviembre de 2026', { center: true }));
 
 c.push(H1('Alcance y método'));
 c.push(P('La revisión se limita al régimen municipal costarricense y a tres piezas del capítulo 4: la figura 9, la figura 13 y los párrafos que las introducen o explican. No toca familias de puestos, declaratorias de funciones exclusivas y excluyentes, escalas salariales ni metodologías de remuneración. Los artículos 31 y 33 de la Ley 10159 se leyeron solo por lo que dicen del trabajo real.'));
@@ -78,7 +78,7 @@ c.push(tabla([['N.°', 0.5], ['Corrección', 2.6], ['Fundamento jurídico', 2.3]
   ['7', 'Indicadores de entrada, proceso y salida, con retroalimentación al PHVA.', 'Ley 10159, art. 28.', 'Beltrán Sanz et al. (2002, pp. 34-35, 38, 46).', 'Definición técnica'],
   ['8', 'Cadena productos → resultados → impactos → contribución al valor público, con factores externos y la definición legal del art. 5, inciso w.', 'Ley 10159, art. 5, inciso w.', 'Beltrán Sanz et al. (2002, p. 38).', 'Mandato e ilustración'],
   ['9', 'Tres niveles de medición: individual, del proceso e institucional.', 'Ley 2166, arts. 47-48; Ley 10159, arts. 28-29.', 'Beltrán Sanz et al. (2002, pp. 34-35).', 'Interpretación'],
-  ['10', 'Registrar una actividad no acredita una meta; una evaluación desfavorable no es responsabilidad disciplinaria automática.', 'Ley 10159, arts. 21 y 29; LGAP, art. 211.', '—', 'Mandato e interpretación'],
+  ['10', 'Registrar una actividad no acredita, por sí solo, el cumplimiento de una meta; una evaluación desfavorable no es responsabilidad disciplinaria automática.', 'Ley 10159, arts. 21 y 29; LGAP, art. 211.', '—', 'Mandato e interpretación'],
   ['11', 'Caso de validación: licencia municipal otorgada o denegada y contratación interna.', 'CM, arts. 88, 89 y 90.', 'Función Pública (2020, p. 56).', 'Propuesta'],
   ['12', 'Orden de citas en el texto: LGAP 113, 114 y 10, y luego Ley 10159, arts. 1 y 5, inciso w.', 'Orden argumentativo de la obra.', '—', 'Propuesta'],
 ]));
@@ -169,11 +169,11 @@ c.push(tabla([['N.°', 0.4], ['Obligación', 2.6], ['Sujeto', 1.6], ['Momento', 
  ['4', 'Indicadores cuantitativos, plazos de entrega y tiempo estimado', 'Jefatura', 'Inicio del año', 'L2166, arts. 47-48; L10159, arts. 28-29', '—'],
  ['5', 'Ejecutar el trabajo asignado', 'Persona servidora', 'Durante el año', 'L10159, art. 29; CM, art. 156, inciso b', '—'],
  ['6', 'Registrar a diario las actividades vinculadas a procesos, proyectos y productos', 'Persona servidora', 'Cada día', 'L2166, art. 48; L10159, art. 29', '—'],
- ['7', 'Mantener al día la información para la evaluación', 'Persona servidora, incluido el nivel directivo', 'Cada día', 'L2166, art. 48; L10159, art. 29', 'Falta grave'],
- ['8', 'Registrar solo durante la jornada laboral', 'Persona servidora', 'Cada día', 'L10159, art. 29 (no figura en L2166)', '—'],
+ ['7', 'Mantener al día la información para la evaluación', 'Persona servidora, incluido el nivel directivo', 'Cada día', 'L2166, art. 48; L10159, art. 29', 'Posible falta grave, previo procedimiento y con responsabilidad acreditada'],
+ ['Condición de 6 y 7', 'El registro se hace exclusivamente durante la jornada laboral', 'Persona servidora', 'Cada día', 'L10159, art. 29 (no figura en L2166)', '—'],
  ['—', 'Establecer y poner a disposición el sistema informático', 'Administración', 'Inicio y durante el año', 'L2166, art. 48; L10159, art. 29', '—'],
- ['9', 'Dar seguimiento al plan de trabajo anual', 'Superior jerárquico', 'Durante el año', 'L2166, art. 48; L10159, art. 29', 'Falta grave (L10159: previo procedimiento)'],
- ['10', 'Evaluar objetivamente: metas individuales y, en los niveles directivos, metas y objetivos institucionales', 'Jefatura y superior jerárquico', 'Durante el año y al cierre', 'L10159, arts. 27-28; L2166, arts. 47-48', '—'],
+ ['8', 'Dar seguimiento al plan de trabajo anual', 'Superior jerárquico', 'Durante el año', 'L2166, art. 48; L10159, art. 29', 'Posible falta grave, previo procedimiento y con responsabilidad acreditada'],
+ ['9', 'Evaluar objetivamente: metas individuales y, en los niveles directivos, metas y objetivos institucionales. Para la anualidad en el régimen de salario compuesto, 80 % metas anuales y 20 % competencias (L2166, art. 48)', 'Jefatura y superior jerárquico', 'Durante el año y al cierre', 'L10159, arts. 27-28; L2166, arts. 47-48', '—'],
 ]));
 c.push(PIE('Figura 13. De la actividad municipal a los productos, servicios y resultados.'));
 
@@ -262,7 +262,7 @@ c.push(B('**Normas ISO.** Las definiciones de ISO 9000 vienen de la edición 200
 c.push(B('**Definiciones operativas.** Función, operación, proyecto, producto, resultado, impacto, calidad, economía y productividad quedaron como definiciones del libro. La de proyecto es la que más gana con una fuente técnica verificada.'));
 c.push(B('**Derecho municipal.** Que el caso de la licencia refleje la práctica del reglamento de licencias de cada municipalidad, y que la clasificación del presupuesto en dos niveles no contradiga la normativa presupuestaria de la Contraloría.'));
 c.push(B('**Fuentes sin cotejo automático.** Vílchez Ordoñez y Sánchez Davila (2021) no está en el proyecto; sus dos citas textuales del capítulo 4 no se pudieron cotejar.'));
-c.push(B('**Paginación.** El Tomo I queda en 620 páginas en LibreOffice (unas 572 en Word). Conviene confirmar en Word que no hay huecos alrededor de las figuras 9 y 13.'));
+c.push(B('**Paginación.** El Tomo I queda en 619 páginas en LibreOffice (unas 571 en Word). Conviene confirmar en Word que no hay huecos alrededor de las figuras 9 y 13.'));
 
 const doc = new Document({
   styles: { default: { document: { run: { font: FONT, size: 24 } } },

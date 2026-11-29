@@ -2399,3 +2399,9 @@ Responde a tres observaciones de la evaluación.
 - Panel A: de la actividad a los productos, servicios y resultados (sin el ciclo resumido, que pasa al panel B).
 - Panel B: las diez obligaciones de la Ley 2166 (arts. 47 y 48) y la Ley 10159 (arts. 27, 28 y 29) en carriles por sujeto (superior de la dependencia, jefatura y superior jerárquico, cada persona servidora incluido el nivel directivo, administración municipal) y por momento del año, con su base en cada ley y la falta grave donde la ley la prevé; el registro solo en jornada laboral marcado como condición propia de la Ley 10159; lineamientos de Mideplán «con las salvedades respectivas».
 - El panel A se adelanta tres párrafos para reducir huecos. Auditoría sin diferencias; Tomo I 620 páginas en LibreOffice.
+
+## final91 — Correcciones a la figura 13
+
+- Panel A: la conformidad se verifica (no conforme: se corrige o se rechaza); uso y efectos posibles, no automáticos; salidas intermedias (las usa una actividad posterior) y finales (destinatario interno o externo); definición completa de valor público (Ley 10159, art. 5, inciso w); nota partida en dos líneas. Se conserva la definición de actividad de Bravo (p. 28) y el carácter repetitivo del proceso de Medina (p. 69).
+- Panel B: indicadores, plazos y tiempos al inicio del año; la jornada laboral pasa a condición transversal de 6 y 7; seguimiento (8) y evaluación (9) renumerados; anualidad en salario compuesto (Ley 2166, art. 48); falta grave como posible, con procedimiento y responsabilidad acreditada (LGAP, art. 211); nota «no acredita, por sí solo».
+- Capítulo 4: «registrar una actividad no acredita, por sí solo, el cumplimiento de una meta».
