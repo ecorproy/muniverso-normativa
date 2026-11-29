@@ -169,7 +169,12 @@ def actualizar(pg, numero):
 
 def main():
     cola = json.load(open(COLA, encoding="utf-8")) if os.path.exists(COLA) else {}
-    fecha, piezas = edicion()
+    try:
+        fecha, piezas = edicion()
+    except Exception as ex:
+        # Imprenta Nacional caída (p. ej. Cloudflare 521): no se lee la edición, pero la cola de SINALEVI sigue.
+        print(f"::warning::No se pudo leer La Gaceta ({str(ex)[:120]}); se procesa solo la cola pendiente.")
+        fecha, piezas = date.today().strftime("%d/%m/%Y"), []
     nuevas, reformadas = leyes(piezas)
     print(f"La Gaceta del {fecha}: {len(piezas)} textos legislativos · leyes nuevas {sorted(nuevas)} · reformadas {sorted(reformadas)}")
     for n, f in nuevas.items(): cola.setdefault(n, {"motivo": f"Publicada en {f} ({fecha})", "desde": fecha, "intentos": 0})
