@@ -2479,3 +2479,9 @@ Responde a tres observaciones de la evaluación.
 - Matriz de operacionalización: columnas nuevas de titular de la obligación, condiciones de exigibilidad y criterio de interpretación (brecha de medición, ausencia de evidencia e incumplimiento jurídico). Las 38 fichas de los temas 1 a 18 con fundamento genérico citan ahora su fuente legal y constitucional. No se agregaron indicadores.
 - Cierre editorial: índices generales de ambos tomos cotejados con las páginas (89 y 37 entradas, sin desajustes); figuras 1 a 19 en orden y todas citadas en el texto; referencias a temas, capítulos y anexos coherentes; verificador de citas sin errores nuevos; auditoría de referencias igual a la línea base (2 y 3 por los enlaces de NexusPJ del TCA). Tomo I 628 páginas (LibreOffice) y Tomo II 516.
 - Pendiente del autor: texto del prólogo (página en blanco desde final59) y legibilidad impresa de las figuras 6, 9 y 13.
+
+## 29 de noviembre de 2026: legibilidad impresa de las figuras (Word final103)
+- Figura 6 (la célula): se recortó el margen de las hifas y se subió la letra; va a 16 cm y la letra más pequeña imprime a 6,7 pt (antes 3,2 pt).
+- Figuras 9 y 13: rediseño con el mismo contenido, cada panel en dos páginas («1 de 2» y «2 de 2»), letra mínima de 18 px (6,8 pt; antes 4,2 a 4,5 pt). Generadores fig9_v6.py y fig13_v5.py sobre fig_legibles_base.py. En la figura 13 B, el paso de una página a otra se marca con recuadros de enlace («viene de 4», «va a 8»).
+- Figuras de caso de los temas 8 y 31 a 16 cm (antes 12,8 y 14,8 cm).
+- Tomo I 632 páginas en LibreOffice (≈584 en Word); Tomo II 517. Auditoría de la división sin diferencias: 4873 textos y 156 imágenes.
