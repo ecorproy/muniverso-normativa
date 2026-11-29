@@ -3,7 +3,7 @@ dos entradas con unidades omitidas y catorce fuentes citadas sin entrada."""
 import re,copy,unicodedata
 from docx.oxml.ns import qn
 from indices import lee,T,S
-UNIDADES_FALTANTES={'Decreto Ejecutivo N.° 43952':'capítulo 4','Voto N.° 2003-011382':'capítulo 3','Ley N.° 9329,':'capítulo 3','Voto N.° 2024-032380':'capítulo 3','Voto N.° 2025-012894':'capítulo 3','Voto N.° 2026-000643':'capítulo 3','Voto N.° 2026-009053':'capítulo 3'}
+UNIDADES_FALTANTES={'Decreto Ejecutivo N.° 43952':'capítulo 4','Voto N.° 2003-011382':'capítulo 3','Ley N.° 9329,':'capítulo 3','Voto N.° 2024-032380':'capítulo 3','Voto N.° 2025-012894':'capítulo 3','Voto N.° 2026-000643':'capítulo 3','Voto N.° 2026-009053':'capítulo 3','Ley N.° 2166,':'anexos'}
 NUEVAS=[ # (índice, categoría, nombre, unidades)
  ('Índice de obras y documentos citados',None,'Alarcón Díaz, N., Alarcón Díaz, O., Alarcón Díaz, J. D., & Alarcón Díaz, D. S. (2023). Gestión por procesos en las entidades públicas, una revisión literaria. Podium, (44), 103-118. https://doi.org/10.31095/podium.2023.44.7',['capítulo 4']),
  ('Índice de obras y documentos citados',None,'Mallar, M. Á. (2010). La gestión por procesos: Un enfoque de gestión eficiente. Visión de Futuro, 13(1). https://www.redalyc.org/articulo.oa?id=357935475004',['capítulo 4']),

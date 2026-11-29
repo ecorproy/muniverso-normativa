@@ -2416,3 +2416,10 @@ Responde a tres observaciones de la evaluación.
 - Capítulo 3, definición: la competencia se cumple «cuando la persona recibe la prestación o la decisión que el ordenamiento le reconoce, que puede ser también una denegatoria debidamente fundamentada». Se añade que recibir no es obtener siempre lo pedido (LGAP, arts. 11 y 136).
 - Introducción: la quinta idea se entiende dentro de la legalidad.
 - Capítulo 1: el micelio es instrumento para explicar, no prueba; no demuestra que las instituciones municipales se comporten conforme a las reglas de una red biológica. «Lo local se le parece en esto» en lugar de «se comporta igual». Capítulo 3: «En la imagen, cada cantón es una célula». Conclusión: misma advertencia.
+
+## final94 — Tomo II, etapa 1: anexos y conclusión
+
+- Anexo A: instrumentos examinados con su edición (IGSM 2025); encabezados de columnas precisos; «Nada» reemplazado; cada indicador con código y clase; reglas metodológicas corregidas; remisión a la matriz de operacionalización (80 indicadores, seis añadidos que faltaban).
+- Anexo B: planificación y presupuesto (CM 13 l, 17 i), ciclo legal del trabajo (Ley 2166, art. 47; Ley 10159, arts. 27-29), señales de alerta frente a incumplimientos, adaptabilidad y validación en siete elementos.
+- Conclusión: relación entre los tomos, producto coherente con la figura 13, seis preguntas sin falsos positivos, denegatoria fundada, preguntas abiertas.
+- Informe de auditoría del Tomo II y matriz de trazabilidad de modificaciones (etapa 1) en Consolidación científica.
