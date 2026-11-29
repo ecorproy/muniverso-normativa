@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1342" viewBox="0 0 1200 1342" font-family="DejaVu Serif, serif"><defs><marker id="ar" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L14,7 L0,14 Z" fill="#1E2A38"/></marker></defs><rect width="100%" height="100%" fill="white"/><text x="600.0" y="34.0" font-size="24" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">A. Qué es un proceso, cómo funciona y cómo se gestiona</text>
+<rect x="20" y="50" width="1160" height="128" rx="12" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
+<text x="600.0" y="69.8" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Proceso</text>
+<text x="600.0" y="102.8" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Conjunto de actividades e interacciones, ordenadas y repetitivas, que transforma entradas en salidas que agregan valor a sus destinatarios. Lo</text>
+<text x="600.0" y="120.2" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">realizan personas organizadas, con tecnología de apoyo e información (Bravo Carrasco, 2009, p. 27; Zaratiegui, 1999, p. 82; Medina León et al.,</text>
+<text x="600.0" y="137.8" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">2009, p. 69). Tiene un responsable y se administra con el ciclo de Deming; cruza los límites entre dependencias; responde al qué y no al cómo;</text>
+<text x="600.0" y="155.2" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">es dinámico y depende de los recursos, la habilidad y la motivación del personal (Medina León et al., 2009, pp. 68-69). Cada vez que se activa</text>
+<text x="600.0" y="172.8" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">atiende una solicitud o transacción, y el tiempo es su variable crítica (Bravo Carrasco, 2009, p. 27).</text>
+<rect x="330" y="196" width="177" height="112" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
+<text x="418.5" y="218.7" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Objetivo (misión)</text>
+<text x="418.5" y="235.5" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">y alcance</text>
+<text x="418.5" y="263.5" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">para qué existe;</text>
+<text x="418.5" y="279.1" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">primera y última</text>
+<text x="418.5" y="294.8" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">actividad; límites</text>
+<defs><marker id="m0" markerWidth="13" markerHeight="13" refX="10" refY="6.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L13,6.5 L0,13 Z" fill="#1F4E79"/></marker></defs>
+<path d="M 418 310 L 418 334" fill="none" stroke="#1F4E79" stroke-width="2.5" marker-end="url(#m0)"/>
+<rect x="513" y="196" width="177" height="112" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
+<text x="601.5" y="210.8" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Requisitos legales</text>
+<text x="601.5" y="227.7" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">y técnicos</text>
+<text x="601.5" y="255.7" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Constitución, leyes,</text>
+<text x="601.5" y="271.3" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">reglamentos,</text>
+<text x="601.5" y="286.9" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">acuerdos y normas</text>
+<text x="601.5" y="302.6" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">técnicas adoptadas</text>
+<path d="M 601 310 L 601 334" fill="none" stroke="#1F4E79" stroke-width="2.5" marker-end="url(#m0)"/>
+<rect x="696" y="196" width="177" height="112" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
+<text x="784.5" y="210.8" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Riesgos y</text>
+<text x="784.5" y="227.7" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">controles</text>
+<text x="784.5" y="255.7" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">valoración del</text>
+<text x="784.5" y="271.3" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">riesgo y actividades</text>
+<text x="784.5" y="286.9" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">de control (Ley</text>
+<text x="784.5" y="302.6" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">8292, arts. 14 y 18)</text>
+<path d="M 784 310 L 784 334" fill="none" stroke="#1F4E79" stroke-width="2.5" marker-end="url(#m0)"/>
+<rect x="20" y="338" width="140" height="262" rx="12" fill="#EEF0F3" stroke="#6B7480" stroke-width="3"/>
+<text x="90.0" y="392.3" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#6B7480">Proveedores</text>
+<text x="90.0" y="424.1" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">internos:</text>
+<text x="90.0" y="440.9" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">otros procesos</text>
+<text x="90.0" y="457.8" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">y</text>
+<text x="90.0" y="474.7" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">dependencias.</text>
+<text x="90.0" y="491.6" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Externos:</text>
+<text x="90.0" y="508.4" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">personas</text>
+<text x="90.0" y="525.3" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">solicitantes,</text>
+<text x="90.0" y="542.2" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">instituciones,</text>
+<text x="90.0" y="559.1" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">contratistas</text>
+<rect x="180" y="338" width="135" height="262" rx="12" fill="#EEF0F3" stroke="#6B7480" stroke-width="3"/>
+<text x="247.5" y="400.8" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#6B7480">Entradas</text>
+<text x="247.5" y="432.5" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">lo que se</text>
+<text x="247.5" y="449.4" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">trata o</text>
+<text x="247.5" y="466.2" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">transforma:</text>
+<text x="247.5" y="483.1" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">solicitudes,</text>
+<text x="247.5" y="500.0" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">documentos,</text>
+<text x="247.5" y="516.9" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">información</text>
+<text x="247.5" y="533.8" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">del caso,</text>
+<text x="247.5" y="550.6" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">materiales</text>
+<rect x="888" y="338" width="140" height="262" rx="12" fill="#9DBAD8" stroke="#1F4E79" stroke-width="3"/>
+<text x="958.0" y="383.9" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Salidas</text>
+<text x="958.0" y="415.6" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">intermedias o</text>
+<text x="958.0" y="432.5" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">finales:</text>
+<text x="958.0" y="449.4" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">bienes,</text>
+<text x="958.0" y="466.2" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">servicios,</text>
+<text x="958.0" y="483.1" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">información,</text>
+<text x="958.0" y="500.0" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">documentos,</text>
+<text x="958.0" y="516.9" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">decisiones.</text>
+<text x="958.0" y="533.8" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Agregan valor</text>
+<text x="958.0" y="550.6" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">a quien las</text>
+<text x="958.0" y="567.5" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">recibe</text>
+<rect x="1046" y="338" width="134" height="262" rx="12" fill="#F8E2D8" stroke="#B5543A" stroke-width="3"/>
+<text x="1113.0" y="417.6" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">Destinatarios</text>
+<text x="1113.0" y="449.4" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">internos:</text>
+<text x="1113.0" y="466.2" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">otro proceso</text>
+<text x="1113.0" y="483.1" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">u oficina.</text>
+<text x="1113.0" y="500.0" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Externos: la</text>
+<text x="1113.0" y="516.9" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">persona y la</text>
+<text x="1113.0" y="533.8" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">colectividad</text>
+<rect x="330" y="338" width="540" height="262" rx="14" fill="#DCE8F4" stroke="#1F4E79" stroke-width="3"/>
+<text x="600.0" y="364.0" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Actividades del proceso</text>
+<rect x="342" y="380" width="516" height="52" fill="white" stroke="#9DBAD8" stroke-width="1"/>
+<text x="350.0" y="395.0" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#44505F">Dependencia A</text>
+<rect x="342" y="432" width="516" height="52" fill="#EEF4FA" stroke="#9DBAD8" stroke-width="1"/>
+<text x="350.0" y="447.0" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#44505F">Dependencia B</text>
+<rect x="342" y="484" width="516" height="52" fill="white" stroke="#9DBAD8" stroke-width="1"/>
+<text x="350.0" y="499.0" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#44505F">Dependencia C</text>
+<rect x="430" y="392" width="104" height="34" rx="7" fill="white" stroke="#1F4E79" stroke-width="2"/>
+<text x="482.0" y="414.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Actividad</text>
+<rect x="530" y="444" width="104" height="34" rx="7" fill="white" stroke="#1F4E79" stroke-width="2"/>
+<text x="582.0" y="466.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Actividad</text>
+<rect x="745" y="496" width="104" height="34" rx="7" fill="white" stroke="#1F4E79" stroke-width="2"/>
+<text x="797.0" y="518.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Actividad</text>
+<polygon points="700,435.0 743.0,458 700,481.0 657.0,458" fill="#FBEDCF" stroke="#B07A12" stroke-width="3"/>
+<text x="700.0" y="462.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">Decide</text>
+<defs><marker id="m1" markerWidth="13" markerHeight="13" refX="10" refY="6.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L13,6.5 L0,13 Z" fill="#1E2A38"/></marker></defs>
+<path d="M 482 428 L 482 461 L 526 461" fill="none" stroke="#1E2A38" stroke-width="2" marker-end="url(#m1)"/>
+<path d="M 636 461 L 654 458" fill="none" stroke="#1E2A38" stroke-width="2" marker-end="url(#m1)"/>
+<path d="M 700 482 L 700 513 L 741 513" fill="none" stroke="#1E2A38" stroke-width="2" marker-end="url(#m1)"/>
+<path d="M 700 434 L 700 436 L 590 436 L 590 442" fill="none" stroke="#1E2A38" stroke-width="1.8" marker-end="url(#m1)" stroke-dasharray="5,4"/>
+<text x="708.0" y="504.0" font-size="12" font-weight="normal" font-style="italic" text-anchor="start" fill="#44505F">sí</text>
+<text x="730.0" y="446.0" font-size="11.5" font-weight="normal" font-style="italic" text-anchor="start" fill="#44505F">no: corregir</text>
+<text x="600.0" y="564.0" font-size="12.5" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Cruza dependencias: la jerarquía no cambia, el flujo es horizontal.</text>
+<text x="600.0" y="582.0" font-size="12.5" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Alto nivel: no describe un procedimiento.</text>
+<path d="M 161 469.0 L 177 469.0" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m1)"/>
+<path d="M 316 469.0 L 327 469.0" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m1)"/>
+<path d="M 871 469.0 L 885 469.0" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m1)"/>
+<path d="M 1029 469.0 L 1043 469.0" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m1)"/>
+<path d="M 851 513 L 868 513" fill="none" stroke="#1E2A38" stroke-width="2" marker-end="url(#m1)"/>
+<rect x="330" y="626" width="540" height="100" rx="10" fill="#E2EEDC" stroke="#4F7942" stroke-width="2"/>
+<text x="600.0" y="658.1" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">Recursos que ejecutan el proceso</text>
+<text x="600.0" y="688.7" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">personas · materiales e infraestructura · tecnologías y sistemas ·</text>
+<text x="600.0" y="705.6" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">información de apoyo. No son lo que se transforma (Mallar, 2010).</text>
+<defs><marker id="m2" markerWidth="13" markerHeight="13" refX="10" refY="6.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L13,6.5 L0,13 Z" fill="#4F7942"/></marker></defs>
+<path d="M 420 624 L 420 604" fill="none" stroke="#4F7942" stroke-width="2.5" marker-end="url(#m2)"/>
+<path d="M 600 624 L 600 604" fill="none" stroke="#4F7942" stroke-width="2.5" marker-end="url(#m2)"/>
+<path d="M 780 624 L 780 604" fill="none" stroke="#4F7942" stroke-width="2.5" marker-end="url(#m2)"/>
+<rect x="888" y="626" width="292" height="100" rx="10" fill="white" stroke="#4F7942" stroke-width="2" stroke-dasharray="7,5"/>
+<text x="1034.0" y="643.4" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">Indicadores</text>
+<text x="1034.0" y="672.0" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">de entrada, de proceso y de salida, y</text>
+<text x="1034.0" y="687.6" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">variables de control que el</text>
+<text x="1034.0" y="703.3" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">responsable puede ajustar (Beltrán</text>
+<text x="1034.0" y="718.9" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Sanz et al., 2002, pp. 30, 35)</text>
+<rect x="20" y="626" width="290" height="100" rx="10" fill="white" stroke="#B07A12" stroke-width="2" stroke-dasharray="7,5"/>
+<text x="165.0" y="651.6" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B07A12">Mejora continua (PHVA)</text>
+<text x="165.0" y="682.0" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">planificar, hacer, verificar, actuar:</text>
+<text x="165.0" y="697.6" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">corregir, prevenir, ajustar y mejorar</text>
+<text x="165.0" y="713.3" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">(Beltrán Sanz et al., 2002, p. 46)</text>
+<defs><marker id="m3" markerWidth="13" markerHeight="13" refX="10" refY="6.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L13,6.5 L0,13 Z" fill="#B07A12"/></marker></defs>
+<path d="M 1115 602 L 1115 622" fill="none" stroke="#B07A12" stroke-width="2.5" marker-end="url(#m3)" stroke-dasharray="8,6"/>
+<path d="M 1034 730 L 1034 746 L 165 746 L 165 730" fill="none" stroke="#B07A12" stroke-width="2.5" marker-end="url(#m3)" stroke-dasharray="8,6"/>
+<text x="600.0" y="764.0" font-size="14" font-weight="normal" font-style="italic" text-anchor="middle" fill="#B07A12">retroalimentación: lo que se mide vuelve a la gestión del proceso</text>
+<path d="M 290 624 L 290 614 L 350 614 L 350 604" fill="none" stroke="#B07A12" stroke-width="2.5" marker-end="url(#m3)" stroke-dasharray="8,6"/>
+<rect x="20" y="782" width="400" height="124" rx="10" fill="#EEF0F3" stroke="#6B7480" stroke-width="2"/>
+<text x="220.0" y="808.2" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">Superior jerárquico</text>
+<text x="220.0" y="840.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">atribución jurídica: define los procesos,</text>
+<text x="220.0" y="857.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">proyectos, productos y servicios de su</text>
+<text x="220.0" y="875.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">dependencia (Ley 2166, art. 47; Ley 10159, art.</text>
+<text x="220.0" y="892.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">28)</text>
+<rect x="780" y="782" width="400" height="124" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
+<text x="980.0" y="802.6" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Responsable o dueño del proceso</text>
+<text x="980.0" y="834.3" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">figura de gestión: vela por el resultado de</text>
+<text x="980.0" y="850.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">principio a fin y promueve la mejora, con las</text>
+<text x="980.0" y="866.8" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">atribuciones que la institución le confiera (Bravo</text>
+<text x="980.0" y="883.1" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Carrasco, 2009, p. 30; Beltrán Sanz et al., 2002,</text>
+<text x="980.0" y="899.3" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">p. 30)</text>
+<rect x="432" y="782" width="336" height="124" rx="10" fill="white" stroke="#6B7480" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="600.0" y="818.2" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Pueden coincidir o no: depende de la</text>
+<text x="600.0" y="834.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">estructura, las competencias, el alcance</text>
+<text x="600.0" y="850.7" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">del proceso y la designación. Si el</text>
+<text x="600.0" y="867.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">proceso cruza varias dependencias, se</text>
+<text x="600.0" y="883.2" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">coordina sin cambiar la jerarquía (CM,</text>
+<text x="600.0" y="899.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">art. 17, inciso a).</text>
+<rect x="20" y="926" width="1160" height="56" rx="10" fill="#EEF0F3" stroke="#6B7480" stroke-width="1.5"/>
+<text x="40.0" y="960.0" font-size="15" font-weight="bold" font-style="normal" text-anchor="start" fill="#1E2A38">Niveles:</text>
+<rect x="130" y="938" width="150" height="32" rx="6" fill="white" stroke="#6B7480" stroke-width="1.5"/>
+<text x="205.0" y="959.0" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">Macroproceso</text>
+<path d="M 282 954 L 300 954" fill="none" stroke="#1E2A38" stroke-width="2" marker-end="url(#m1)"/>
+<rect x="305" y="938" width="150" height="32" rx="6" fill="white" stroke="#6B7480" stroke-width="1.5"/>
+<text x="380.0" y="959.0" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">Proceso operativo</text>
+<path d="M 457 954 L 475 954" fill="none" stroke="#1E2A38" stroke-width="2" marker-end="url(#m1)"/>
+<rect x="480" y="938" width="150" height="32" rx="6" fill="white" stroke="#6B7480" stroke-width="1.5"/>
+<text x="555.0" y="959.0" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">Actividad</text>
+<path d="M 632 954 L 650 954" fill="none" stroke="#1E2A38" stroke-width="2" marker-end="url(#m1)"/>
+<rect x="655" y="938" width="150" height="32" rx="6" fill="white" stroke="#6B7480" stroke-width="1.5"/>
+<text x="730.0" y="959.0" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">Tarea</text>
+<text x="1170.0" y="951.0" font-size="12.5" font-weight="normal" font-style="italic" text-anchor="end" fill="#44505F">el procedimiento describe cualquiera de ellos</text>
+<text x="1170.0" y="969.0" font-size="12.5" font-weight="normal" font-style="italic" text-anchor="end" fill="#44505F">en detalle (Bravo Carrasco, 2009, pp. 27-29)</text>
+<text x="600.0" y="1018.0" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">Ciclo de gestión del proceso</text>
+<rect x="20" y="1034" width="212" height="150" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
+<text x="126.0" y="1053.9" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">1. Identificar y</text>
+<text x="126.0" y="1071.3" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">ordenar</text>
+<text x="126.0" y="1099.9" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">inventario de procesos,</text>
+<text x="126.0" y="1114.9" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">secuencia e interacciones;</text>
+<text x="126.0" y="1129.9" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">mapa junto con el plan</text>
+<text x="126.0" y="1144.9" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">(Beltrán Sanz et al., 2002,</text>
+<text x="126.0" y="1159.9" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">p. 20; Medina León et al.,</text>
+<text x="126.0" y="1174.9" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">2009, p. 70)</text>
+<path d="M 233 1109 L 249 1109" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m1)"/>
+<rect x="252" y="1034" width="212" height="150" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
+<text x="358.0" y="1055.1" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">2. Describir</text>
+<text x="358.0" y="1083.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">diagrama y ficha: misión,</text>
+<text x="358.0" y="1098.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">responsable, límites,</text>
+<text x="358.0" y="1113.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">alcance, indicadores,</text>
+<text x="358.0" y="1128.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">variables de control</text>
+<text x="358.0" y="1143.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">(Beltrán Sanz et al., 2002,</text>
+<text x="358.0" y="1158.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">pp. 25-30; Zaratiegui,</text>
+<text x="358.0" y="1173.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">1999, p. 85)</text>
+<path d="M 465 1109 L 481 1109" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m1)"/>
+<rect x="484" y="1034" width="212" height="150" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
+<text x="590.0" y="1061.4" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">3. Ejecutar y</text>
+<text x="590.0" y="1078.8" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">controlar</text>
+<text x="590.0" y="1107.4" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">operar según lo descrito;</text>
+<text x="590.0" y="1122.4" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">verificar requisitos en</text>
+<text x="590.0" y="1137.4" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">entradas, fases intermedias</text>
+<text x="590.0" y="1152.4" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">y salidas (Beltrán Sanz et</text>
+<text x="590.0" y="1167.4" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">al., 2002, p. 31)</text>
+<path d="M 697 1109 L 713 1109" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m1)"/>
+<rect x="716" y="1034" width="212" height="150" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
+<text x="822.0" y="1070.1" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">4. Seguir y medir</text>
+<text x="822.0" y="1098.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">indicadores comparables en</text>
+<text x="822.0" y="1113.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">el tiempo: capacidad,</text>
+<text x="822.0" y="1128.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">eficacia y eficiencia</text>
+<text x="822.0" y="1143.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">(Beltrán Sanz et al., 2002,</text>
+<text x="822.0" y="1158.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">pp. 33-38)</text>
+<path d="M 929 1109 L 945 1109" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m1)"/>
+<rect x="948" y="1034" width="212" height="150" rx="10" fill="white" stroke="#B07A12" stroke-width="2" stroke-dasharray="7,5"/>
+<text x="1054.0" y="1062.6" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B07A12">5. Mejorar o rediseñar</text>
+<text x="1054.0" y="1091.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">PHVA para cambios</text>
+<text x="1054.0" y="1106.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">graduales; rediseño para</text>
+<text x="1054.0" y="1121.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">cambios mayores (Beltrán</text>
+<text x="1054.0" y="1136.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Sanz et al., 2002, p. 45;</text>
+<text x="1054.0" y="1151.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Bravo Carrasco, 2009, p.</text>
+<text x="1054.0" y="1166.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">45)</text>
+<path d="M 1054.0 1186 L 1054.0 1206 L 126.0 1206 L 126.0 1188" fill="none" stroke="#B07A12" stroke-width="2.5" marker-end="url(#m3)" stroke-dasharray="8,6"/>
+<text x="600.0" y="1226.0" font-size="13.5" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">La gestión de procesos es un proceso continuo (Bravo Carrasco, 2009, p. 55). Toda mejora actúa sobre dos dimensiones: la duración del proceso</text>
+<text x="600.0" y="1244.0" font-size="13.5" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">y la relación entre salidas y entradas (Bravo Carrasco, 2009, p. 49).</text>
+<path d="M 20 1274 L 66 1274" fill="none" stroke="#1E2A38" stroke-width="2.5" marker-end="url(#m1)"/>
+<text x="74.0" y="1279.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">flujo de trabajo</text>
+<path d="M 220 1274 L 266 1274" fill="none" stroke="#1F4E79" stroke-width="2.5" marker-end="url(#m0)"/>
+<text x="274.0" y="1279.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">dirección, requisitos y control</text>
+<path d="M 530 1274 L 576 1274" fill="none" stroke="#4F7942" stroke-width="2.5" marker-end="url(#m2)"/>
+<text x="584.0" y="1279.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">recursos y apoyo</text>
+<path d="M 770 1274 L 816 1274" fill="none" stroke="#B07A12" stroke-width="2.5" marker-end="url(#m3)" stroke-dasharray="8,6"/>
+<text x="824.0" y="1279.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">retroalimentación y mejora</text>
+<text x="600.0" y="1308.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Fuentes: Bravo Carrasco (2009, pp. 27-30, 45, 49, 55); Beltrán Sanz et al. (2002, pp. 20, 25-35, 45-46); Medina León et al. (2009, pp. 68-70); Zaratiegui (1999, pp. 82, 85);</text>
+<text x="600.0" y="1327.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Mallar (2010, sección Elementos del proceso); Función Pública (2020, p. 56); Ley 2166, art. 47; Ley 10159, art. 28; Ley 8292, arts. 14 y 18; CM, art. 17, inciso a.</text></svg>

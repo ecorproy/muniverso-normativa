@@ -43,7 +43,7 @@ const par = JSON.parse(fs.readFileSync('/tmp/parrafos.json', 'utf8'));
 const c = [];
 c.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 120, line: LINE }, children: [new TextRun({ text: 'Seguridad Municipal 360°', font: FONT, size: 28, bold: true })] }));
 c.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 120, line: LINE }, children: [new TextRun({ text: 'Revisión jurídica, técnica, metodológica y gráfica de la gestión por procesos (figuras 9 y 13 del capítulo 4)', font: FONT, size: 32, bold: true })] }));
-c.push(P('Edward Cortés García · versión del libro: final87 · 29 de noviembre de 2026', { center: true }));
+c.push(P('Edward Cortés García · versión del libro: final88 · 29 de noviembre de 2026', { center: true }));
 
 c.push(H1('Alcance y método'));
 c.push(P('La revisión se limita al régimen municipal costarricense y a tres piezas del capítulo 4: la figura 9, la figura 13 y los párrafos que las introducen o explican. No toca familias de puestos, declaratorias de funciones exclusivas y excluyentes, escalas salariales ni metodologías de remuneración. Los artículos 31 y 33 de la Ley 10159 se leyeron solo por lo que dicen del trabajo real.'));
@@ -154,7 +154,9 @@ c.push(tabla([['Concepto', 1.2], ['Definición', 3.6], ['Fuente', 2], ['Tipo', 1
 c.push(P('Ninguna de estas definiciones establece una jerarquía universal. Una actividad puede producir una salida intermedia, un proceso puede tener varias salidas, y una salida intermedia bien definida y asignada puede ser la meta evaluable de una persona.'));
 
 c.push(H1('5. Figura 9 corregida'));
-c.push(img('/tmp/inf/c4_proceso.png', 15.5));
+c.push(P('La figura ocupa dos páginas. El panel A reúne lo que las fuentes dicen que es un proceso, cómo funciona y su ciclo de gestión; el panel B, el fundamento jurídico en el orden de la obra, el sistema de procesos y los criterios de evaluación con su base legal.'));
+c.push(img('/tmp/inf/c4_proceso_a.png', 16));
+c.push(img('/tmp/inf/c4_proceso_b.png', 16));
 c.push(PIE('Figura 9. Anatomía de un proceso y mapa de procesos de una municipalidad costarricense.'));
 c.push(H1('6. Figura 13 corregida'));
 c.push(img('/tmp/inf/c4_contraste.png', 16));
@@ -194,7 +196,8 @@ c.push(P('Se verificó en la obra (Bravo Carrasco, 2009, pp. 182-183). El autor 
 
 c.push(H1('10. Auditoría adversarial'));
 c.push(H2('Desde la ingeniería industrial'));
-c.push(B('La figura 9 muestra el esquema completo de proveedores a destinatarios, con dirección y control arriba, recursos abajo y retroalimentación separada; dentro del proceso hay decisión e iteración. Queda como límite que no distingue procesos y subprocesos (macroprocesos y procesos operativos en Bravo Carrasco, 2009, pp. 27-28); se dejó fuera para no saturar la figura.'));
+c.push(B('El panel A recoge la definición de proceso de las fuentes (actividades ordenadas y repetitivas que transforman entradas en salidas que agregan valor, realizadas por personas con tecnología e información), sus rasgos (responsable, ciclo de Deming, cruza dependencias, responde al qué, tiempo como variable crítica), los niveles de macroproceso a tarea y el ciclo de gestión: identificar, describir, ejecutar y controlar, seguir y medir, mejorar o rediseñar.'));
+c.push(B('El proceso se dibuja atravesando dependencias, con decisión y retorno, y la leyenda advierte que es de alto nivel.'));
 c.push(B('Las flechas tienen cuatro significados distintos y una leyenda. El PHVA tiene entrada (lo que se mide) y salida (al proceso).'));
 c.push(B('La figura 13 separa salida, conformidad, entrega, uso y efectos, y declara que las flechas de resultados significan «contribuye a».'));
 c.push(H2('Desde el derecho municipal'));
@@ -239,12 +242,12 @@ const R = [
 for (const r of R) c.push(new Paragraph({ spacing: { after: 100, line: LINE }, indent: { left: 720, hanging: 720 }, children: runs(r) }));
 
 c.push(H1('12. Cuestiones pendientes de validación profesional'));
-c.push(B('**Ingeniería industrial.** Revisión de las dos figuras por una persona profesional en la materia, en particular la notación de flechas (dirección y control arriba, recursos abajo) y la decisión de no representar subprocesos.'));
+c.push(B('**Ingeniería industrial.** Revisión de las dos figuras por una persona profesional en la materia, en particular la notación de flechas (dirección y control arriba, recursos abajo). Bravo Carrasco (2009, p. 32) recomienda mapas sin flechas salvo lo excepcional; el panel B sigue a Beltrán Sanz et al. y a Función Pública, que muestran interacciones.'));
 c.push(B('**Normas ISO.** Las definiciones de ISO 9000 vienen de la edición 2000, citada por Beltrán Sanz et al. (2002). Conviene cotejarlas con la edición vigente, y verificar contra el texto oficial cualquier uso de ISO 9001, ISO 18091, ISO 21502 o BPM CBOK, que no se consultaron.'));
 c.push(B('**Definiciones operativas.** Función, operación, proyecto, producto, resultado, impacto, calidad, economía y productividad quedaron como definiciones del libro. La de proyecto es la que más gana con una fuente técnica verificada.'));
 c.push(B('**Derecho municipal.** Que el caso de la licencia refleje la práctica del reglamento de licencias de cada municipalidad, y que la clasificación del presupuesto en dos niveles no contradiga la normativa presupuestaria de la Contraloría.'));
 c.push(B('**Fuentes sin cotejo automático.** Vílchez Ordoñez y Sánchez Davila (2021) no está en el proyecto; sus dos citas textuales del capítulo 4 no se pudieron cotejar.'));
-c.push(B('**Paginación.** El Tomo I queda en 617 páginas en LibreOffice (unas 569 en Word). Conviene confirmar en Word que no hay huecos alrededor de las figuras 9 y 13.'));
+c.push(B('**Paginación.** El Tomo I queda en 618 páginas en LibreOffice (unas 570 en Word). Conviene confirmar en Word que no hay huecos alrededor de las figuras 9 y 13.'));
 
 const doc = new Document({
   styles: { default: { document: { run: { font: FONT, size: 24 } } },

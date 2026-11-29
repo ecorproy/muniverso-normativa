@@ -2383,3 +2383,9 @@ Responde a tres observaciones de la evaluación.
 - Verificador de citas: acepta el cambio de mayúscula inicial (APA 7). Zaratiegui (1999) y Medina León et al. (2009) cotejados con su texto completo, que queda fuera del repositorio.
 - Informe «Revisión de la gestión por procesos (figuras 9 y 13)» en Consolidación científica.
 - Auditoría: texto, XML e imágenes idénticos; 1547 relaciones; 0 errores. Tomo I: 617 páginas en LibreOffice.
+
+## final88 — Figura 9 en dos páginas (v5)
+
+- Panel A: definición de proceso de las fuentes (Bravo, Zaratiegui, Medina) con valor agregado, repetición y tiempo; proceso que cruza dependencias; dirección y control, recursos, indicadores y variables de control, PHVA; superior y responsable; niveles de macroproceso a tarea; ciclo de gestión (identificar, describir, ejecutar y controlar, seguir y medir, mejorar o rediseñar) según Beltrán, Bravo y Medina.
+- Panel B: fundamento jurídico en el orden de la obra (seis bloques), finalidad, sistema de procesos, auditoría interna y criterios de evaluación con base legal (CP 11; LGAP 4, 11 y 16; Ley 7600, art. 4; Ley 10159, art. 29; Ley 8422, art. 3).
+- El panel A va como párrafo con imagen antes de la tabla de la figura 9, como la figura 8. Auditoría sin diferencias; 1547 relaciones; Tomo I 618 páginas en LibreOffice.
