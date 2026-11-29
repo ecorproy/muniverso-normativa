@@ -1,19 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1166" viewBox="0 0 1200 1166" font-family="DejaVu Serif, serif"><defs><marker id="ar" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L14,7 L0,14 Z" fill="#1E2A38"/></marker></defs><rect width="100%" height="100%" fill="white"/><text x="600.0" y="36.0" font-size="24" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">A. De la actividad municipal a los productos, servicios y resultados</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1184" viewBox="0 0 1200 1184" font-family="DejaVu Serif, serif"><defs><marker id="ar" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L14,7 L0,14 Z" fill="#1E2A38"/></marker></defs><rect width="100%" height="100%" fill="white"/><text x="600.0" y="36.0" font-size="24" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">A. De la actividad municipal a los productos, servicios y resultados</text>
 <rect x="20" y="60" width="230" height="214" rx="12" fill="#EEF0F3" stroke="#6B7480" stroke-width="2"/>
-<text x="135.0" y="101.2" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">Actividades y tareas</text>
-<text x="135.0" y="133.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">lo que hacen las personas.</text>
-<text x="135.0" y="149.2" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">La actividad tiene sentido</text>
-<text x="135.0" y="165.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">dentro del proceso y no</text>
-<text x="135.0" y="181.7" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">tiene un objetivo por sí</text>
-<text x="135.0" y="198.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">misma; puede producir una</text>
-<text x="135.0" y="214.2" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">salida intermedia</text>
-<text x="135.0" y="230.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">verificable (Bravo</text>
-<text x="135.0" y="246.7" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Carrasco, 2009, pp. 28-29)</text>
+<text x="135.0" y="117.5" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">Actividades y tareas</text>
+<text x="135.0" y="149.2" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">lo que hacen las personas.</text>
+<text x="135.0" y="165.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">La actividad contribuye al</text>
+<text x="135.0" y="181.7" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">objetivo del proceso y</text>
+<text x="135.0" y="198.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">puede generar una salida</text>
+<text x="135.0" y="214.2" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">verificable (Bravo</text>
+<text x="135.0" y="230.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Carrasco, 2009, pp. 28-29)</text>
 <rect x="290" y="60" width="330" height="96" rx="12" fill="#DCE8F4" stroke="#1F4E79" stroke-width="3"/>
 <text x="455.0" y="83.1" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Proceso</text>
-<text x="455.0" y="116.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">actividades interrelacionadas que se</text>
-<text x="455.0" y="132.3" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">repiten con cada solicitud o caso y</text>
-<text x="455.0" y="148.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">generan salidas previstas</text>
+<text x="455.0" y="116.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">actividades interrelacionadas que</text>
+<text x="455.0" y="132.3" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">utilizan o transforman entradas para</text>
+<text x="455.0" y="148.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">generar salidas previstas</text>
 <rect x="290" y="178" width="330" height="96" rx="12" fill="#DCE8F4" stroke="#1F4E79" stroke-width="3"/>
 <text x="455.0" y="201.1" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Proyecto</text>
 <text x="455.0" y="234.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">esfuerzo temporal organizado para</text>
@@ -122,7 +120,7 @@
 <path d="M 665 834 L 665 814" fill="none" stroke="#B07A12" stroke-width="2" marker-end="url(#m3)" stroke-dasharray="5,4"/>
 <path d="M 920 834 L 920 814" fill="none" stroke="#B07A12" stroke-width="2" marker-end="url(#m3)" stroke-dasharray="5,4"/>
 <text x="600.0" y="908.0" font-size="14" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">En esta fila, cada flecha significa «contribuye a», no «causa». Ninguna salida genera por sí sola valor público;</text>
-<text x="600.0" y="928.0" font-size="14" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">más productos no son más resultados, ni la cobertura es impacto.</text>
+<text x="600.0" y="928.0" font-size="14" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">una mayor cantidad de productos no implica necesariamente mejores resultados, ni la cobertura equivale al impacto.</text>
 <text x="600.0" y="958.0" font-size="19" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">Tres niveles de medición: se relacionan, no se confunden</text>
 <rect x="20" y="974" width="374" height="126" rx="12" fill="#EEF0F3" stroke="#6B7480" stroke-width="2"/>
 <text x="207.0" y="1003.5" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">Desempeño individual</text>
@@ -131,14 +129,16 @@
 <text x="207.0" y="1066.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">entrega y tiempos estimados (Ley 2166, arts.</text>
 <text x="207.0" y="1082.8" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">47-48; Ley 10159, arts. 28-29)</text>
 <rect x="413" y="974" width="374" height="126" rx="12" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
-<text x="600.0" y="1011.6" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Desempeño del proceso</text>
-<text x="600.0" y="1042.1" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">calidad, tiempos, cumplimiento, capacidad,</text>
-<text x="600.0" y="1058.4" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">eficacia y eficiencia del proceso; lo comparten</text>
-<text x="600.0" y="1074.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">varias personas y oficinas</text>
+<text x="600.0" y="1003.5" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Desempeño del proceso</text>
+<text x="600.0" y="1034.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">calidad, tiempos, cumplimiento, capacidad,</text>
+<text x="600.0" y="1050.2" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">eficacia y eficiencia del proceso; puede</text>
+<text x="600.0" y="1066.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">involucrar a una o varias personas y</text>
+<text x="600.0" y="1082.8" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">dependencias</text>
 <rect x="806" y="974" width="374" height="126" rx="12" fill="#E2EEDC" stroke="#4F7942" stroke-width="2"/>
 <text x="993.0" y="1011.6" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">Desempeño institucional</text>
 <text x="993.0" y="1042.1" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">objetivos, planes y políticas cumplidos,</text>
 <text x="993.0" y="1058.4" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">resultados y contribución al valor público;</text>
 <text x="993.0" y="1074.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">influyen factores externos</text>
 <text x="600.0" y="1122.0" font-size="14" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Las obligaciones de la ley para el trabajo individual se muestran en el panel B.</text>
-<text x="600.0" y="1146.0" font-size="12.5" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Fuentes: Bravo Carrasco (2009, pp. 27-30); Medina León et al. (2009, p. 69); Beltrán Sanz et al. (2002, pp. 30-31, 34, 38); Mallar (2010); Ley 2166, arts. 47-48; Ley 10159, arts. 5, inciso w, y 28-29.</text></svg>
+<text x="600.0" y="1146.0" font-size="12.5" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Fuentes: Bravo Carrasco (2009, pp. 27-30); Beltrán Sanz et al. (2002, pp. 14, 30-31, 34, 38); Mallar (2010, sección Elementos del proceso);</text>
+<text x="600.0" y="1165.0" font-size="12.5" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Ley 2166, arts. 47-48; Ley 10159, arts. 5, inciso w, y 28-29.</text></svg>

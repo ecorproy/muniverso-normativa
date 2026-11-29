@@ -11,8 +11,8 @@ s=SVG(W,1800)
 text(s,W/2,36,'A. De la actividad municipal a los productos, servicios y resultados',24,bold=True)
 # 1. organización del trabajo
 y1=60
-box(s,20,y1,230,214,'Actividades y tareas','lo que hacen las personas. La actividad tiene sentido dentro del proceso y no tiene un objetivo por sí misma; puede producir una salida intermedia verificable (Bravo Carrasco, 2009, pp. 28-29)',fill=GRt,stroke=GR,tcol=INK,tfs=17,bfs=13,r=12,sw=2)
-box(s,290,y1,330,96,'Proceso','actividades interrelacionadas que se repiten con cada solicitud o caso y generan salidas previstas',fill=AZt,stroke=AZ,tcol=AZ,tfs=18,bfs=13,r=12,sw=3)
+box(s,20,y1,230,214,'Actividades y tareas','lo que hacen las personas. La actividad contribuye al objetivo del proceso y puede generar una salida verificable (Bravo Carrasco, 2009, pp. 28-29)',fill=GRt,stroke=GR,tcol=INK,tfs=17,bfs=13,r=12,sw=2)
+box(s,290,y1,330,96,'Proceso','actividades interrelacionadas que utilizan o transforman entradas para generar salidas previstas',fill=AZt,stroke=AZ,tcol=AZ,tfs=18,bfs=13,r=12,sw=3)
 box(s,290,y1+118,330,96,'Proyecto','esfuerzo temporal organizado para alcanzar objetivos y resultados específicos, con plazo',fill=AZt,stroke=AZ,tcol=AZ,tfs=18,bfs=13,r=12,sw=3)
 flecha(s,f'M 251 {y1+48} L 286 {y1+48}'); flecha(s,f'M 251 {y1+166} L 286 {y1+166}')
 # relación proceso-proyecto
@@ -63,17 +63,18 @@ box(s,270,y4+218,860,52,None,'Factores externos y otros actores: otras instituci
 for xx in (xs[1]+125,xs[2]+125,xs[3]+120):
     flecha(s,f'M {xx} {y4+216} L {xx} {y4+196}',col=AM,sw=2,dash='5,4')
 text(s,W/2,y4+290,'En esta fila, cada flecha significa «contribuye a», no «causa». Ninguna salida genera por sí sola valor público;',14,italic=True,fill=INK2)
-text(s,W/2,y4+310,'más productos no son más resultados, ni la cobertura es impacto.',14,italic=True,fill=INK2)
+text(s,W/2,y4+310,'una mayor cantidad de productos no implica necesariamente mejores resultados, ni la cobertura equivale al impacto.',14,italic=True,fill=INK2)
 # 5. niveles de medición
 y5=y4+340
 text(s,W/2,y5,'Tres niveles de medición: se relacionan, no se confunden',19,bold=True)
 nv=[('Desempeño individual','metas cuantitativas de productos y servicios asignados a la persona servidora, con plazos de entrega y tiempos estimados (Ley 2166, arts. 47-48; Ley 10159, arts. 28-29)',GRt,GR),
-    ('Desempeño del proceso','calidad, tiempos, cumplimiento, capacidad, eficacia y eficiencia del proceso; lo comparten varias personas y oficinas',AZt,AZ),
+    ('Desempeño del proceso','calidad, tiempos, cumplimiento, capacidad, eficacia y eficiencia del proceso; puede involucrar a una o varias personas y dependencias',AZt,AZ),
     ('Desempeño institucional','objetivos, planes y políticas cumplidos, resultados y contribución al valor público; influyen factores externos',VEt,VE)]
 for k,(a,b,f,c) in enumerate(nv):
     box(s,20+k*393,y5+16,374,126,a,b,fill=f,stroke=c,tcol=c if c!=GR else INK,tfs=16,bfs=13,r=12,sw=2)
 yf=y5+164
 text(s,W/2,yf,'Las obligaciones de la ley para el trabajo individual se muestran en el panel B.',14,italic=True,fill=INK2)
-text(s,W/2,yf+24,'Fuentes: Bravo Carrasco (2009, pp. 27-30); Medina León et al. (2009, p. 69); Beltrán Sanz et al. (2002, pp. 30-31, 34, 38); Mallar (2010); Ley 2166, arts. 47-48; Ley 10159, arts. 5, inciso w, y 28-29.',12.5,italic=True,fill=INK2)
-s.h=int(yf+44)
+text(s,W/2,yf+24,'Fuentes: Bravo Carrasco (2009, pp. 27-30); Beltrán Sanz et al. (2002, pp. 14, 30-31, 34, 38); Mallar (2010, sección Elementos del proceso);',12.5,italic=True,fill=INK2)
+text(s,W/2,yf+43,'Ley 2166, arts. 47-48; Ley 10159, arts. 5, inciso w, y 28-29.',12.5,italic=True,fill=INK2)
+s.h=int(yf+62)
 s.save(D+'c4_contraste_a.svg'); print('svg',s.h)

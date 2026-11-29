@@ -2405,3 +2405,8 @@ Responde a tres observaciones de la evaluación.
 - Panel A: la conformidad se verifica (no conforme: se corrige o se rechaza); uso y efectos posibles, no automáticos; salidas intermedias (las usa una actividad posterior) y finales (destinatario interno o externo); definición completa de valor público (Ley 10159, art. 5, inciso w); nota partida en dos líneas. Se conserva la definición de actividad de Bravo (p. 28) y el carácter repetitivo del proceso de Medina (p. 69).
 - Panel B: indicadores, plazos y tiempos al inicio del año; la jornada laboral pasa a condición transversal de 6 y 7; seguimiento (8) y evaluación (9) renumerados; anualidad en salario compuesto (Ley 2166, art. 48); falta grave como posible, con procedimiento y responsabilidad acreditada (LGAP, art. 211); nota «no acredita, por sí solo».
 - Capítulo 4: «registrar una actividad no acredita, por sí solo, el cumplimiento de una meta».
+
+## final92 — Correcciones definitivas del autor a la figura 13
+
+- Panel A: la actividad contribuye al objetivo del proceso y puede generar una salida verificable; proceso: actividades interrelacionadas que utilizan o transforman entradas para generar salidas previstas; desempeño del proceso: puede involucrar a una o varias personas y dependencias; «una mayor cantidad de productos no implica necesariamente mejores resultados»; fuentes en dos líneas.
+- Panel B: sin la ponderación de la anualidad (materia salarial fuera del objeto); evaluación al servicio del desarrollo integral de las personas servidoras (Ley 10159, art. 27); «incumplimiento tipificado legalmente como falta grave; su determinación requiere procedimiento y responsabilidad acreditada»; notas al pie sin recortes.
