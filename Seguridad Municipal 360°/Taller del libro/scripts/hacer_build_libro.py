@@ -901,6 +901,17 @@ src = src.replace(_e, "secs = {k: f'Sección {k}' for k in ('I', 'II', 'III', 'I
 _w = "            want = str(ROM[g]) if g in ROM else g\n"
 assert src.count(_w) == 1
 src = src.replace(_w, _w + "            if macro and macro.startswith('O:IGSMF') and want.isdigit():\n                want = str(int(want) + 1)\n")
+_old_lit = """    tipo, units, full = su
+    if not find_segments(full, segs):"""
+_new_lit = """    tipo, units, full = su
+    if segs and not find_segments(full, segs):
+        # APA 7 (8.26) permite cambiar la mayúscula inicial de una cita
+        _alt = [segs[0][:1].swapcase() + segs[0][1:]] + segs[1:]
+        if find_segments(full, _alt):
+            segs = _alt
+    if not find_segments(full, segs):"""
+if _old_lit in src:
+    src = src.replace(_old_lit, _new_lit, 1)
 open('/home/claude/mis_scripts/build_libro.py', 'w', encoding='utf-8').write(src)
 c = open('/home/claude/scripts/cite.py', encoding='utf-8').read().replace('/home/claude/scripts/build.py', '/home/claude/mis_scripts/build_libro.py')
 open('/home/claude/mis_scripts/cite_libro.py', 'w', encoding='utf-8').write(c)

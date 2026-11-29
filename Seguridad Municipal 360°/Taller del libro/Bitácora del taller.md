@@ -2375,3 +2375,11 @@ Responde a tres observaciones de la evaluación.
 - Reubicación de las figuras 8, 9 y 10 para no dejar huecos de página (medido en LibreOffice).
 - Auditoría: texto, XML e imágenes idénticos entre libro y tomos; 1547 relaciones del índice; 0 errores. Tomo I: 616 páginas en LibreOffice (≈568 en Word); Tomo II: 506.
 - Fuentes de doctrina nuevas citadas pero no subidas al repositorio (derechos de autor).
+
+## final87 — Protocolo de revisión jurídica, técnica y gráfica de la gestión por procesos
+
+- Capítulo 4: producto definido como salida conforme entregada a su destinatario, interno o externo; la persona es el beneficiario final. Salidas intermedias como metas legítimas; registrar una actividad no acredita una meta. Superior y responsable del proceso pueden coincidir o no; coordinación transversal sin alterar la jerarquía (CM, art. 17, inciso a). Presupuesto en dos niveles. Tres niveles de medición. Caso de validación con la licencia municipal (CM, arts. 88-90) y la contratación vial. LGAP citada en el orden 113, 114, 10.
+- Figura 9 (v4): panel A, anatomía técnica del proceso; panel B, sistema de procesos con cuatro grupos, auditoría interna independiente y flechas con significado. Figura 13 (v3): salidas, momentos de una salida, destinatarios, cadena hacia el valor público, tres niveles de medición y ciclo legal.
+- Verificador de citas: acepta el cambio de mayúscula inicial (APA 7). Zaratiegui (1999) y Medina León et al. (2009) cotejados con su texto completo, que queda fuera del repositorio.
+- Informe «Revisión de la gestión por procesos (figuras 9 y 13)» en Consolidación científica.
+- Auditoría: texto, XML e imágenes idénticos; 1547 relaciones; 0 errores. Tomo I: 617 páginas en LibreOffice.

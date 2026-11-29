@@ -1270,6 +1270,11 @@ def check_quote(fname, quote, macro=None, manual=None, loc=''):
         quotes_report.append((fname, words, label, 'SIN FUENTE LOCAL', quote[:60]))
         return words
     tipo, units, full = su
+    if segs and not find_segments(full, segs):
+        # APA 7 (8.26) permite cambiar la mayúscula inicial de una cita
+        _alt = [segs[0][:1].swapcase() + segs[0][1:]] + segs[1:]
+        if find_segments(full, _alt):
+            segs = _alt
     if not find_segments(full, segs):
         quotes_report.append((fname, words, label, 'NO LITERAL', quote[:90]))
         errors.append(f'[{fname}] NO LITERAL: "{quote[:80]}" → {label}')

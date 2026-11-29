@@ -1,117 +1,211 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1476" viewBox="0 0 1200 1476" font-family="DejaVu Serif, serif"><defs><marker id="ar" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L14,7 L0,14 Z" fill="#1E2A38"/></marker></defs><rect width="100%" height="100%" fill="white"/><text x="600.0" y="40.0" font-size="28" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">Un proceso</text>
-<rect x="40" y="62" width="520" height="112" rx="14" fill="#EEF0F3" stroke="#6B7480" stroke-width="3"/>
-<text x="300.0" y="97.2" font-size="22" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">Superior de cada dependencia</text>
-<text x="300.0" y="135.3" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">define los procesos de su dependencia (Ley 10159,</text>
-<text x="300.0" y="156.6" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">art. 28): es una atribución jurídica</text>
-<rect x="640" y="62" width="520" height="112" rx="14" fill="#DCE8F4" stroke="#1F4E79" stroke-width="3"/>
-<text x="900.0" y="86.6" font-size="22" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Dueño del proceso</text>
-<text x="900.0" y="124.7" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">vela por el resultado de principio a fin, con</text>
-<text x="900.0" y="146.0" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">autoridad y capacidad de actuación (Bravo Carrasco,</text>
-<text x="900.0" y="167.2" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">2009, p. 30; Beltrán Sanz et al., 2002, p. 30)</text>
-<text x="600.0" y="124.0" font-size="15" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">pueden</text>
-<text x="600.0" y="142.0" font-size="15" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">coincidir</text>
-<line x1="300" y1="176" x2="300" y2="203" stroke="#1E2A38" stroke-width="3" marker-end="url(#ar)"/>
-<line x1="900" y1="176" x2="900" y2="203" stroke="#1E2A38" stroke-width="3" marker-end="url(#ar)"/>
-<rect x="222" y="207" width="736" height="250" rx="18" fill="none" stroke="#4F7942" stroke-width="3" stroke-dasharray="10,7"/>
-<rect x="40" y="222" width="175" height="178" rx="14" fill="#F8E2D8" stroke="#B5543A" stroke-width="4"/>
-<text x="127.5" y="271.8" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">Persona</text>
-<text x="127.5" y="311.0" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">necesidades y</text>
-<text x="127.5" y="331.0" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">derechos; la</text>
-<text x="127.5" y="351.0" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">norma que obliga</text>
-<text x="127.5" y="371.0" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">a actuar</text>
-<line x1="217" y1="311" x2="236" y2="311" stroke="#1E2A38" stroke-width="3" marker-end="url(#ar)"/>
-<rect x="240" y="222" width="175" height="178" rx="14" fill="#EEF0F3" stroke="#6B7480" stroke-width="3"/>
-<text x="327.5" y="271.8" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#6B7480">Entradas</text>
-<text x="327.5" y="311.0" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">solicitudes,</text>
-<text x="327.5" y="331.0" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">información y</text>
-<text x="327.5" y="351.0" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">recursos de</text>
-<text x="327.5" y="371.0" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">proveedores</text>
-<line x1="417" y1="311" x2="436" y2="311" stroke="#1E2A38" stroke-width="3" marker-end="url(#ar)"/>
-<rect x="440" y="222" width="280" height="178" rx="14" fill="#DCE8F4" stroke="#1F4E79" stroke-width="3"/>
-<text x="580.0" y="271.8" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Proceso</text>
-<text x="580.0" y="311.0" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">actividades</text>
-<text x="580.0" y="331.0" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">interrelacionadas, con</text>
-<text x="580.0" y="351.0" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">decisiones, controles y</text>
-<text x="580.0" y="371.0" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">rutas alternativas</text>
-<line x1="722" y1="311" x2="741" y2="311" stroke="#1E2A38" stroke-width="3" marker-end="url(#ar)"/>
-<rect x="745" y="222" width="195" height="178" rx="14" fill="#9DBAD8" stroke="#1F4E79" stroke-width="3"/>
-<text x="842.5" y="271.8" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Salidas</text>
-<text x="842.5" y="311.0" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">bienes (la acera</text>
-<text x="842.5" y="331.0" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">construida) o</text>
-<text x="842.5" y="351.0" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">servicios (la</text>
-<text x="842.5" y="371.0" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">basura recogida)</text>
-<line x1="942" y1="311" x2="961" y2="311" stroke="#1E2A38" stroke-width="3" marker-end="url(#ar)"/>
-<rect x="965" y="222" width="195" height="178" rx="14" fill="#F8E2D8" stroke="#B5543A" stroke-width="4"/>
-<text x="1062.5" y="281.8" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">Persona</text>
-<text x="1062.5" y="321.0" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">recibe la salida:</text>
-<text x="1062.5" y="341.0" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">lo que este libro</text>
-<text x="1062.5" y="361.0" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">llama producto</text>
-<text x="590.0" y="433.0" font-size="17" font-weight="normal" font-style="italic" text-anchor="middle" fill="#4F7942">Ciclo de Deming sobre todo el proceso: planear, hacer, verificar, actuar</text>
-<rect x="40" y="478" width="350" height="92" rx="14" fill="white" stroke="#B5543A" stroke-width="3"/>
-<text x="215.0" y="513.6" font-size="21" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">Producto</text>
-<text x="215.0" y="550.5" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">lo que la persona recibe</text>
-<line x1="392" y1="524" x2="421" y2="524" stroke="#1E2A38" stroke-width="3" marker-end="url(#ar)"/>
-<rect x="425" y="478" width="350" height="92" rx="14" fill="white" stroke="#B5543A" stroke-width="3"/>
-<text x="600.0" y="503.0" font-size="21" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">Resultado</text>
-<text x="600.0" y="539.9" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">que el servicio llegue completo a</text>
-<text x="600.0" y="561.2" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">quienes lo necesitan</text>
-<line x1="777" y1="524" x2="806" y2="524" stroke="#1E2A38" stroke-width="3" marker-end="url(#ar)"/>
-<rect x="810" y="478" width="350" height="92" rx="14" fill="white" stroke="#B5543A" stroke-width="3"/>
-<text x="985.0" y="513.6" font-size="21" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">Impacto</text>
-<text x="985.0" y="550.5" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">que el cantón esté mejor</text>
-<rect x="40" y="592" width="545" height="150" rx="14" fill="#E2EEDC" stroke="#4F7942" stroke-width="3" stroke-dasharray="9,6"/>
-<text x="312.5" y="635.4" font-size="21" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">Se evalúa por</text>
-<text x="312.5" y="672.3" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">legalidad (LGAP, art. 11), eficacia y eficiencia (Ley</text>
-<text x="312.5" y="693.5" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">10159, art. 1), oportunidad y satisfacción de quien lo</text>
-<text x="312.5" y="714.8" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">recibe</text>
-<rect x="615" y="592" width="545" height="150" rx="14" fill="#E2EEDC" stroke="#4F7942" stroke-width="3" stroke-dasharray="9,6"/>
-<text x="887.5" y="627.2" font-size="21" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">Ficha e indicadores</text>
-<text x="887.5" y="664.1" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">objetivo, entradas, salidas, responsable e indicadores</text>
-<text x="887.5" y="684.1" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">(Zaratiegui, 1999, p. 85); indicadores con forma de</text>
-<text x="887.5" y="704.1" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">cálculo, periodicidad y resultado esperado, comparables</text>
-<text x="887.5" y="724.1" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">en el tiempo (Beltrán Sanz et al., 2002, pp. 35, 38)</text>
-<line x1="40" y1="768" x2="1160" y2="768" stroke="#1E2A38" stroke-width="2"/>
-<text x="600.0" y="810.0" font-size="28" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">Un mapa de procesos municipal (ejemplo)</text>
-<rect x="40" y="836" width="130" height="520" rx="14" fill="#F8E2D8" stroke="#B5543A" stroke-width="4"/>
-<text x="105.0" y="1056.0" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">Personas</text>
-<text x="105.0" y="1091.6" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">necesidades</text>
-<text x="105.0" y="1111.6" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">y derechos;</text>
-<text x="105.0" y="1131.6" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">la ley y el</text>
-<text x="105.0" y="1151.6" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">plan</text>
-<rect x="1030" y="836" width="130" height="520" rx="14" fill="#F8E2D8" stroke="#B5543A" stroke-width="4"/>
-<text x="1095.0" y="1066.0" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">Personas</text>
-<text x="1095.0" y="1101.6" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">reciben</text>
-<text x="1095.0" y="1121.6" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">bienes y</text>
-<text x="1095.0" y="1141.6" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">servicios</text>
-<rect x="190" y="836" width="190" height="120" rx="14" fill="#9DBAD8" stroke="#1F4E79" stroke-width="3"/>
-<text x="285.0" y="900.8" font-size="19" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Estratégicos</text>
-<rect x="390" y="836" width="600" height="120" rx="14" fill="#9DBAD8" stroke="#1F4E79" stroke-width="3"/>
-<text x="690.0" y="887.1" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Planificar el desarrollo del cantón (CM, art. 13) · Dirigir</text>
-<text x="690.0" y="908.3" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">y controlar la gestión · Gestionar el riesgo · Rendir</text>
-<text x="690.0" y="929.6" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">cuentas (CM, art. 17)</text>
-<rect x="190" y="972" width="190" height="130" rx="14" fill="#DCE8F4" stroke="#1F4E79" stroke-width="3"/>
-<text x="285.0" y="1041.8" font-size="19" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Operativos</text>
-<rect x="390" y="972" width="600" height="130" rx="14" fill="#DCE8F4" stroke="#1F4E79" stroke-width="3"/>
-<text x="690.0" y="1028.1" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Gestionar la red vial cantonal · Recolectar los residuos ·</text>
-<text x="690.0" y="1049.3" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Otorgar permisos de construcción · Atender consultas y</text>
-<text x="690.0" y="1070.6" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">trámites · Mantener parques y espacios públicos</text>
-<rect x="190" y="1118" width="190" height="120" rx="14" fill="#EEF0F3" stroke="#6B7480" stroke-width="3"/>
-<text x="285.0" y="1182.8" font-size="19" font-weight="bold" font-style="normal" text-anchor="middle" fill="#6B7480">De apoyo</text>
-<rect x="390" y="1118" width="600" height="120" rx="14" fill="#EEF0F3" stroke="#6B7480" stroke-width="3"/>
-<text x="690.0" y="1169.1" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Contratar bienes y servicios · Gestionar el presupuesto ·</text>
-<text x="690.0" y="1190.3" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Gestionar el talento humano · Gestionar las tecnologías de</text>
-<text x="690.0" y="1211.6" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">información · Gestionar los documentos</text>
-<rect x="190" y="1254" width="190" height="110" rx="14" fill="#E2EEDC" stroke="#4F7942" stroke-width="3"/>
-<text x="285.0" y="1302.4" font-size="19" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">Evaluación y</text>
-<text x="285.0" y="1325.2" font-size="19" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">mejora</text>
-<rect x="390" y="1254" width="600" height="110" rx="14" fill="#E2EEDC" stroke="#4F7942" stroke-width="3"/>
-<text x="690.0" y="1300.1" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Medir y dar seguimiento · Controlar internamente · Auditar</text>
-<text x="690.0" y="1321.3" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">· Atender quejas y sugerencias · Realimentar la</text>
-<text x="690.0" y="1342.6" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">planificación</text>
-<line x1="172" y1="1031" x2="186" y2="1031" stroke="#1E2A38" stroke-width="3" marker-end="url(#ar)"/>
-<line x1="992" y1="1031" x2="1026" y2="1031" stroke="#1E2A38" stroke-width="3" marker-end="url(#ar)"/>
-<path d="M 1010 1326 L 1010 896 L 996 896" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#ar)" stroke-dasharray="8,6"/>
-<text x="600.0" y="1388.0" font-size="16" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">El Concejo y la Alcaldía no son procesos: deciden en ellos según sus competencias. Las oficinas tampoco: una misma oficina</text>
-<text x="600.0" y="1410.0" font-size="16" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">participa en varios procesos. Los procesos concretos varían en cada municipalidad.</text>
-<text x="600.0" y="1440.0" font-size="15" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Fuentes: Zaratiegui (1999, p. 85); Medina León et al. (2009, pp. 68-70); Beltrán Sanz et al. (2002, pp. 30, 35, 38); Bravo Carrasco (2009,</text>
-<text x="600.0" y="1460.0" font-size="15" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">pp. 27-32); Mallar (2010); Función Pública (2020, pp. 46-47, 59); CM, arts. 13 y 17; LGAP, art. 11; Ley 10159, arts. 1 y 28.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1582" viewBox="0 0 1200 1582" font-family="DejaVu Serif, serif"><defs><marker id="ar" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L14,7 L0,14 Z" fill="#1E2A38"/></marker></defs><rect width="100%" height="100%" fill="white"/><text x="600.0" y="36.0" font-size="26" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">A. Anatomía técnica de un proceso</text>
+<rect x="330" y="52" width="177" height="118" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
+<text x="418.5" y="86.1" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Objetivo y alcance</text>
+<text x="418.5" y="114.1" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">para qué existe;</text>
+<text x="418.5" y="129.7" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">primera y última</text>
+<text x="418.5" y="145.4" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">actividad</text>
+<defs><marker id="m0" markerWidth="13" markerHeight="13" refX="10" refY="6.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L13,6.5 L0,13 Z" fill="#1F4E79"/></marker></defs>
+<path d="M 418 172 L 418 196" fill="none" stroke="#1F4E79" stroke-width="2.5" marker-end="url(#m0)"/>
+<rect x="513" y="52" width="177" height="118" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
+<text x="601.5" y="69.9" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Requisitos legales</text>
+<text x="601.5" y="86.7" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">y técnicos</text>
+<text x="601.5" y="114.7" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Constitución, leyes,</text>
+<text x="601.5" y="130.3" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">reglamentos,</text>
+<text x="601.5" y="146.0" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">acuerdos y normas</text>
+<text x="601.5" y="161.6" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">técnicas adoptadas</text>
+<path d="M 601 172 L 601 196" fill="none" stroke="#1F4E79" stroke-width="2.5" marker-end="url(#m0)"/>
+<rect x="696" y="52" width="177" height="118" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
+<text x="784.5" y="69.9" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Riesgos y</text>
+<text x="784.5" y="86.7" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">controles</text>
+<text x="784.5" y="114.7" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">valoración del</text>
+<text x="784.5" y="130.3" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">riesgo y actividades</text>
+<text x="784.5" y="146.0" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">de control (Ley</text>
+<text x="784.5" y="161.6" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">8292, arts. 14 y 18)</text>
+<path d="M 784 172 L 784 196" fill="none" stroke="#1F4E79" stroke-width="2.5" marker-end="url(#m0)"/>
+<rect x="20" y="200" width="140" height="216" rx="12" fill="#EEF0F3" stroke="#6B7480" stroke-width="3"/>
+<text x="90.0" y="228.5" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#6B7480">Proveedores</text>
+<text x="90.0" y="260.3" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">internos:</text>
+<text x="90.0" y="277.8" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">otros procesos</text>
+<text x="90.0" y="295.3" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">y</text>
+<text x="90.0" y="312.8" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">dependencias.</text>
+<text x="90.0" y="330.3" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Externos:</text>
+<text x="90.0" y="347.8" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">personas</text>
+<text x="90.0" y="365.3" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">solicitantes,</text>
+<text x="90.0" y="382.8" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">instituciones,</text>
+<text x="90.0" y="400.3" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">contratistas</text>
+<rect x="180" y="200" width="135" height="216" rx="12" fill="#EEF0F3" stroke="#6B7480" stroke-width="3"/>
+<text x="247.5" y="237.2" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#6B7480">Entradas</text>
+<text x="247.5" y="269.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">lo que se</text>
+<text x="247.5" y="286.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">trata o</text>
+<text x="247.5" y="304.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">transforma:</text>
+<text x="247.5" y="321.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">solicitudes,</text>
+<text x="247.5" y="339.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">documentos,</text>
+<text x="247.5" y="356.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">información</text>
+<text x="247.5" y="374.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">del caso,</text>
+<text x="247.5" y="391.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">materiales</text>
+<rect x="888" y="200" width="140" height="216" rx="12" fill="#9DBAD8" stroke="#1F4E79" stroke-width="3"/>
+<text x="958.0" y="237.2" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Salidas</text>
+<text x="958.0" y="269.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">previstas,</text>
+<text x="958.0" y="286.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">intermedias o</text>
+<text x="958.0" y="304.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">finales:</text>
+<text x="958.0" y="321.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">bienes,</text>
+<text x="958.0" y="339.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">servicios,</text>
+<text x="958.0" y="356.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">información,</text>
+<text x="958.0" y="374.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">documentos,</text>
+<text x="958.0" y="391.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">decisiones</text>
+<rect x="1046" y="200" width="134" height="216" rx="12" fill="#F8E2D8" stroke="#B5543A" stroke-width="3"/>
+<text x="1113.0" y="254.8" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">Destinatarios</text>
+<text x="1113.0" y="286.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">internos:</text>
+<text x="1113.0" y="304.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">otro proceso</text>
+<text x="1113.0" y="321.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">u oficina.</text>
+<text x="1113.0" y="339.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Externos: la</text>
+<text x="1113.0" y="356.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">persona y la</text>
+<text x="1113.0" y="374.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">colectividad</text>
+<rect x="330" y="200" width="540" height="216" rx="14" fill="#DCE8F4" stroke="#1F4E79" stroke-width="3"/>
+<text x="600.0" y="230.0" font-size="22" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Proceso</text>
+<text x="600.0" y="254.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">actividades interrelacionadas que usan o transforman las</text>
+<text x="600.0" y="271.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">entradas para generar salidas previstas</text>
+<rect x="350" y="292" width="110" height="48" rx="8" fill="white" stroke="#1F4E79" stroke-width="2"/>
+<text x="405.0" y="321.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Actividad</text>
+<rect x="478" y="292" width="110" height="48" rx="8" fill="white" stroke="#1F4E79" stroke-width="2"/>
+<text x="533.0" y="321.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Actividad</text>
+<polygon points="668,279.0 728.0,316 668,353.0 608.0,316" fill="#FBEDCF" stroke="#B07A12" stroke-width="3"/>
+<text x="668.0" y="320.9" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">¿Cumple?</text>
+<rect x="752" y="292" width="104" height="48" rx="8" fill="white" stroke="#1F4E79" stroke-width="2"/>
+<text x="804.0" y="321.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Actividad</text>
+<defs><marker id="m1" markerWidth="13" markerHeight="13" refX="10" refY="6.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L13,6.5 L0,13 Z" fill="#1E2A38"/></marker></defs>
+<path d="M 461 316 L 474 316" fill="none" stroke="#1E2A38" stroke-width="2" marker-end="url(#m1)"/>
+<path d="M 589 316 L 606 316" fill="none" stroke="#1E2A38" stroke-width="2" marker-end="url(#m1)"/>
+<path d="M 729 316 L 748 316" fill="none" stroke="#1E2A38" stroke-width="2" marker-end="url(#m1)"/>
+<text x="738.0" y="308.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">sí</text>
+<path d="M 668 354 L 668 378 L 533 378 L 533 344" fill="none" stroke="#1E2A38" stroke-width="2" marker-end="url(#m1)" stroke-dasharray="5,4"/>
+<text x="600.0" y="396.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">no: corregir o pedir más información (iteración)</text>
+<path d="M 161 308.0 L 177 308.0" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m1)"/>
+<path d="M 316 308.0 L 327 308.0" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m1)"/>
+<path d="M 871 308.0 L 885 308.0" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m1)"/>
+<path d="M 1029 308.0 L 1043 308.0" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m1)"/>
+<path d="M 856 316 L 868 316" fill="none" stroke="#1E2A38" stroke-width="2" marker-end="url(#m1)"/>
+<rect x="330" y="444" width="540" height="90" rx="10" fill="#E2EEDC" stroke="#4F7942" stroke-width="2"/>
+<text x="600.0" y="470.5" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">Recursos que ejecutan el proceso</text>
+<text x="600.0" y="501.1" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">personas · materiales e infraestructura · tecnologías y sistemas</text>
+<text x="600.0" y="518.6" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">· información de apoyo. No son lo que se transforma.</text>
+<defs><marker id="m2" markerWidth="13" markerHeight="13" refX="10" refY="6.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L13,6.5 L0,13 Z" fill="#4F7942"/></marker></defs>
+<path d="M 420 442 L 420 420" fill="none" stroke="#4F7942" stroke-width="2.5" marker-end="url(#m2)"/>
+<path d="M 600 442 L 600 420" fill="none" stroke="#4F7942" stroke-width="2.5" marker-end="url(#m2)"/>
+<path d="M 780 442 L 780 420" fill="none" stroke="#4F7942" stroke-width="2.5" marker-end="url(#m2)"/>
+<rect x="888" y="444" width="292" height="90" rx="10" fill="white" stroke="#4F7942" stroke-width="2" stroke-dasharray="7,5"/>
+<text x="1034.0" y="463.6" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">Indicadores</text>
+<text x="1034.0" y="494.1" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">de entrada, de proceso y de salida:</text>
+<text x="1034.0" y="510.4" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">tiempo, cumplimiento, capacidad,</text>
+<text x="1034.0" y="526.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">conformidad</text>
+<rect x="20" y="444" width="290" height="90" rx="10" fill="white" stroke="#B07A12" stroke-width="2" stroke-dasharray="7,5"/>
+<text x="165.0" y="463.6" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B07A12">Mejora continua (PHVA)</text>
+<text x="165.0" y="494.1" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">planificar, hacer, verificar,</text>
+<text x="165.0" y="510.4" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">actuar: corregir, prevenir, ajustar</text>
+<text x="165.0" y="526.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">y mejorar</text>
+<defs><marker id="m3" markerWidth="13" markerHeight="13" refX="10" refY="6.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L13,6.5 L0,13 Z" fill="#B07A12"/></marker></defs>
+<path d="M 1115 418 L 1115 440" fill="none" stroke="#B07A12" stroke-width="2.5" marker-end="url(#m3)" stroke-dasharray="8,6"/>
+<path d="M 1034 538 L 1034 554 L 165 554 L 165 538" fill="none" stroke="#B07A12" stroke-width="2.5" marker-end="url(#m3)" stroke-dasharray="8,6"/>
+<text x="600.0" y="572.0" font-size="14" font-weight="normal" font-style="italic" text-anchor="middle" fill="#B07A12">retroalimentación: lo que se mide vuelve a la gestión del proceso</text>
+<path d="M 290 442 L 290 432 L 350 432 L 350 420" fill="none" stroke="#B07A12" stroke-width="2.5" marker-end="url(#m3)" stroke-dasharray="8,6"/>
+<rect x="20" y="590" width="400" height="124" rx="10" fill="#EEF0F3" stroke="#6B7480" stroke-width="2"/>
+<text x="220.0" y="616.2" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">Superior jerárquico</text>
+<text x="220.0" y="648.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">atribución jurídica: define los procesos,</text>
+<text x="220.0" y="665.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">proyectos, productos y servicios de su</text>
+<text x="220.0" y="683.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">dependencia (Ley 2166, art. 47; Ley 10159, art.</text>
+<text x="220.0" y="700.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">28)</text>
+<rect x="780" y="590" width="400" height="124" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
+<text x="980.0" y="616.2" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Responsable o dueño del proceso</text>
+<text x="980.0" y="648.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">figura de gestión: coordina, da seguimiento y</text>
+<text x="980.0" y="665.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">promueve la mejora, con las atribuciones que la</text>
+<text x="980.0" y="683.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">institución le confiera (Bravo Carrasco, 2009,</text>
+<text x="980.0" y="700.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">p. 30; Beltrán Sanz et al., 2002, p. 30)</text>
+<rect x="432" y="590" width="336" height="124" rx="10" fill="white" stroke="#6B7480" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="600.0" y="626.2" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Pueden coincidir o no: depende de la</text>
+<text x="600.0" y="642.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">estructura, las competencias, el alcance</text>
+<text x="600.0" y="658.7" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">del proceso y la designación. Si el</text>
+<text x="600.0" y="675.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">proceso cruza varias dependencias, se</text>
+<text x="600.0" y="691.2" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">coordina sin cambiar la jerarquía (CM,</text>
+<text x="600.0" y="707.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">art. 17, inciso a).</text>
+<path d="M 20 740 L 66 740" fill="none" stroke="#1E2A38" stroke-width="2.5" marker-end="url(#m1)"/>
+<text x="74.0" y="745.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">flujo de trabajo</text>
+<path d="M 220 740 L 266 740" fill="none" stroke="#1F4E79" stroke-width="2.5" marker-end="url(#m0)"/>
+<text x="274.0" y="745.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">dirección, requisitos y control</text>
+<path d="M 530 740 L 576 740" fill="none" stroke="#4F7942" stroke-width="2.5" marker-end="url(#m2)"/>
+<text x="584.0" y="745.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">recursos y apoyo</text>
+<path d="M 770 740 L 816 740" fill="none" stroke="#B07A12" stroke-width="2.5" marker-end="url(#m3)" stroke-dasharray="8,6"/>
+<text x="824.0" y="745.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">retroalimentación y mejora</text>
+<text x="600.0" y="770.0" font-size="14" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Representación conceptual de alto nivel: no describe un procedimiento operativo.</text>
+<line x1="20" y1="792" x2="1180" y2="792" stroke="#1E2A38" stroke-width="2"/>
+<text x="600.0" y="828.0" font-size="26" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">B. Sistema de procesos de una municipalidad (ejemplo ilustrativo)</text>
+<rect x="205" y="872" width="170" height="86" rx="10" fill="#9DBAD8" stroke="#1F4E79" stroke-width="3"/>
+<text x="290.0" y="919.2" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Estratégicos</text>
+<rect x="385" y="872" width="610" height="86" rx="10" fill="#9DBAD8" stroke="#1F4E79" stroke-width="2"/>
+<text x="690.0" y="911.7" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Fijar políticas y prioridades del cantón · Planificar el desarrollo (plan</text>
+<text x="690.0" y="929.2" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">de desarrollo, plan anual operativo) · Formular y aprobar el presupuesto</text>
+<text x="690.0" y="946.7" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">con el plan · Dirigir y coordinar · Rendir cuentas</text>
+<rect x="205" y="998" width="170" height="86" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="3"/>
+<text x="290.0" y="1035.0" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Sustantivos u</text>
+<text x="290.0" y="1055.5" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">operativos</text>
+<rect x="385" y="998" width="610" height="86" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
+<text x="690.0" y="1037.7" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Prestar servicios (residuos, aseo de vías, parques) · Resolver</text>
+<text x="690.0" y="1055.2" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">solicitudes (licencias, permisos) · Mantener la red vial cantonal ·</text>
+<text x="690.0" y="1072.7" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Proteger el ambiente · Atender otras necesidades según las competencias</text>
+<rect x="205" y="1124" width="170" height="86" rx="10" fill="#EEF0F3" stroke="#6B7480" stroke-width="3"/>
+<text x="290.0" y="1171.2" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#6B7480">De apoyo</text>
+<rect x="385" y="1124" width="610" height="86" rx="10" fill="#EEF0F3" stroke="#6B7480" stroke-width="2"/>
+<text x="690.0" y="1163.7" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Gestionar el talento humano · Contratar bienes, obras y servicios ·</text>
+<text x="690.0" y="1181.2" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Ejecutar y controlar el presupuesto · Gestionar tecnologías de</text>
+<text x="690.0" y="1198.7" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">información · Gestionar documentos · Administrar bienes municipales</text>
+<rect x="205" y="1250" width="170" height="86" rx="10" fill="#E2EEDC" stroke="#4F7942" stroke-width="3"/>
+<text x="290.0" y="1287.0" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">Evaluación y</text>
+<text x="290.0" y="1307.5" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">mejora</text>
+<rect x="385" y="1250" width="610" height="86" rx="10" fill="#E2EEDC" stroke="#4F7942" stroke-width="2"/>
+<text x="690.0" y="1298.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Medir resultados y desempeño · Valorar riesgos y verificar controles ·</text>
+<text x="690.0" y="1316.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Atender quejas y sugerencias · Proponer mejoras y darles seguimiento</text>
+<rect x="20" y="872" width="165" height="464" rx="12" fill="#F8E2D8" stroke="#B5543A" stroke-width="3"/>
+<text x="102.5" y="1031.8" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">Personas y</text>
+<text x="102.5" y="1052.2" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">colectividad</text>
+<text x="102.5" y="1084.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">al inicio:</text>
+<text x="102.5" y="1101.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">necesidades,</text>
+<text x="102.5" y="1119.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">derechos,</text>
+<text x="102.5" y="1136.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">intereses,</text>
+<text x="102.5" y="1154.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">solicitudes,</text>
+<text x="102.5" y="1171.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">expectativas y</text>
+<text x="102.5" y="1189.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">problemas</text>
+<rect x="1015" y="872" width="165" height="464" rx="12" fill="#F8E2D8" stroke="#B5543A" stroke-width="3"/>
+<text x="1097.5" y="996.8" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">Personas y</text>
+<text x="1097.5" y="1017.2" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">colectividad</text>
+<text x="1097.5" y="1049.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">en la finalidad:</text>
+<text x="1097.5" y="1066.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">servicios</text>
+<text x="1097.5" y="1084.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">recibidos,</text>
+<text x="1097.5" y="1101.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">derechos</text>
+<text x="1097.5" y="1119.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">protegidos,</text>
+<text x="1097.5" y="1136.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">bienestar,</text>
+<text x="1097.5" y="1154.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">interés público y</text>
+<text x="1097.5" y="1171.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">contribución al</text>
+<text x="1097.5" y="1189.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">valor público</text>
+<text x="1097.5" y="1206.5" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">(Ley 10159, art.</text>
+<text x="1097.5" y="1224.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">5, inciso w)</text>
+<path d="M 186 915.0 L 202 915.0" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m1)"/>
+<path d="M 186 1041.0 L 202 1041.0" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m1)"/>
+<path d="M 996 1041.0 L 1012 1041.0" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m1)"/>
+<path d="M 420 960 L 420 994" fill="none" stroke="#1F4E79" stroke-width="3" marker-end="url(#m0)"/>
+<text x="432.0" y="987.0" font-size="14" font-weight="normal" font-style="italic" text-anchor="start" fill="#1F4E79">orientan: planes, prioridades y presupuesto</text>
+<path d="M 860 1122 L 860 1088" fill="none" stroke="#4F7942" stroke-width="3" marker-end="url(#m2)"/>
+<text x="848.0" y="1113.0" font-size="14" font-weight="normal" font-style="italic" text-anchor="end" fill="#4F7942">proveen recursos</text>
+<path d="M 940 1122 L 940 1114 L 1006 1114 L 1006 944 L 998 944" fill="none" stroke="#4F7942" stroke-width="2" marker-end="url(#m2)"/>
+<path d="M 420 1212 L 420 1246" fill="none" stroke="#B07A12" stroke-width="3" marker-end="url(#m3)" stroke-dasharray="8,6"/>
+<text x="432.0" y="1239.0" font-size="14" font-weight="normal" font-style="italic" text-anchor="start" fill="#B07A12">datos de desempeño de todos los procesos</text>
+<path d="M 205 1293.0 L 196 1293.0 L 196 862 L 300 862 L 300 870" fill="none" stroke="#B07A12" stroke-width="2.5" marker-end="url(#m3)" stroke-dasharray="8,6"/>
+<text x="312.0" y="858.0" font-size="14" font-weight="normal" font-style="italic" text-anchor="start" fill="#B07A12">información para decidir, corregir y mejorar</text>
+<path d="M 1097 1338 L 1097 1358 L 900 1358 L 900 1338" fill="none" stroke="#B07A12" stroke-width="2" marker-end="url(#m3)" stroke-dasharray="8,6"/>
+<text x="1000.0" y="1380.0" font-size="14" font-weight="normal" font-style="italic" text-anchor="middle" fill="#B07A12">quejas y opinión de las personas usuarias</text>
+<rect x="205" y="1392" width="790" height="76" rx="10" fill="#E7E2F3" stroke="#5B4B8A" stroke-width="2" stroke-dasharray="3,4"/>
+<text x="600.0" y="1411.5" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="#5B4B8A">Auditoría interna</text>
+<text x="600.0" y="1442.1" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">fiscaliza con independencia funcional y de criterio (Ley 8292, art. 25); no forma parte de los</text>
+<text x="600.0" y="1459.6" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">procesos que audita</text>
+<text x="600.0" y="1490.0" font-size="14" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Clasificación ilustrativa: cada municipalidad la adapta a sus competencias, servicios y estructura. Los procesos se nombran con verbos en infinitivo.</text>
+<text x="600.0" y="1510.0" font-size="14" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">El Concejo Municipal, la Alcaldía y las oficinas intervienen en los procesos según sus competencias (CM, arts. 13 y 17); no son procesos.</text>
+<text x="600.0" y="1542.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Fuentes: Bravo Carrasco (2009, pp. 27-32); Beltrán Sanz et al. (2002, pp. 14, 22, 30-31, 34-35, 46); Función Pública (2020, pp. 56, 59); Mallar (2010, sección Elementos</text>
+<text x="600.0" y="1561.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">del proceso); Zaratiegui (1999, p. 85); CP, arts. 169 y 175; CM, arts. 13 y 17; Ley 8292, arts. 14, 18 y 25; Ley 2166, art. 47; Ley 10159, arts. 5, inciso w, y 28.</text></svg>
