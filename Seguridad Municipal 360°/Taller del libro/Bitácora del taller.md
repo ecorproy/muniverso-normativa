@@ -2410,3 +2410,9 @@ Responde a tres observaciones de la evaluación.
 
 - Panel A: la actividad contribuye al objetivo del proceso y puede generar una salida verificable; proceso: actividades interrelacionadas que utilizan o transforman entradas para generar salidas previstas; desempeño del proceso: puede involucrar a una o varias personas y dependencias; «una mayor cantidad de productos no implica necesariamente mejores resultados»; fuentes en dos líneas.
 - Panel B: sin la ponderación de la anualidad (materia salarial fuera del objeto); evaluación al servicio del desarrollo integral de las personas servidoras (Ley 10159, art. 27); «incumplimiento tipificado legalmente como falta grave; su determinación requiere procedimiento y responsabilidad acreditada»; notas al pie sin recortes.
+
+## final93 — Cumplimiento dentro de la legalidad y alcance de la metáfora del micelio
+
+- Capítulo 3, definición: la competencia se cumple «cuando la persona recibe la prestación o la decisión que el ordenamiento le reconoce, que puede ser también una denegatoria debidamente fundamentada». Se añade que recibir no es obtener siempre lo pedido (LGAP, arts. 11 y 136).
+- Introducción: la quinta idea se entiende dentro de la legalidad.
+- Capítulo 1: el micelio es instrumento para explicar, no prueba; no demuestra que las instituciones municipales se comporten conforme a las reglas de una red biológica. «Lo local se le parece en esto» en lugar de «se comporta igual». Capítulo 3: «En la imagen, cada cantón es una célula». Conclusión: misma advertencia.

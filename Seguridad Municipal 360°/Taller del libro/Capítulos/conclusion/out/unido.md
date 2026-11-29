@@ -34,7 +34,7 @@ Tampoco convierte el deber de servicio en una obligación de resultado ni en una
 
 No afirma que su modelo de gestión haya probado su eficacia. El anexo B describe cómo aplicarlo, pero el protocolo no se ha aplicado todavía en una municipalidad. Lo que el libro sostiene como doctrina descansa en normas, sentencias y dictámenes; lo que propone como herramienta de gestión queda por validar con una aplicación real, en los términos que el propio anexo fija.
 
-Y no convierte sus imágenes en fundamento. El micelio, la célula y el método de Holmes sirvieron para explicar. Cada deber que el libro afirma está en una norma, en una sentencia o en un dictamen, y está citado donde se afirma.
+Y no convierte sus imágenes en fundamento. El micelio, la célula y el método de Holmes sirvieron para explicar; no demuestran que las instituciones municipales se comporten conforme a las reglas de una red biológica. Cada deber que el libro afirma está en una norma, en una sentencia o en un dictamen, y está citado donde se afirma.
 
 Tampoco promete la felicidad de las personas del cantón. Kant separaba la salvación pública del bienestar que un gobierno pudiera definir por los ciudadanos, y la hacía consistir "en la mayor conveniencia de la constitucion con los principios del derecho" (Kant, 1797/1873, p. 174). El libro pide lo mismo a escala local: que lo que el ordenamiento manda prestar llegue a la persona, que es libre de decidir qué hace con ello.
 

@@ -34,7 +34,7 @@ La tercera es que la competencia ajena no libera de lo propio. Cuando la titular
 
 La cuarta es que la escasez no excusa. La falta de recursos no justifica dejar de prestar un servicio que la municipalidad debe; lo exigible es prever (capítulo 4 y conclusión).
 
-La quinta es que el servicio se cumple cuando llega. La evaluación por productos y servicios que exige la ley de empleo público se lee desde lo que recibe la persona, no desde la actividad de la oficina (capítulo 4).
+La quinta es que el servicio se cumple cuando llega, entendido dentro de la legalidad: la persona recibe la prestación o la decisión que el ordenamiento le reconoce, y una denegatoria debidamente fundamentada también es cumplimiento. La evaluación por productos y servicios que exige la ley de empleo público se lee desde lo que recibe la persona, no desde la actividad de la oficina (capítulo 4).
 
 La sexta es que las fallas de la acción municipal tienen formas reconocibles. Las seis formas en que muere una red, captura, corte, desgaste, envenenamiento, sustitución y acaparamiento, sirven para diagnosticar cualquier servicio (capítulo 1 y conclusión).
 
