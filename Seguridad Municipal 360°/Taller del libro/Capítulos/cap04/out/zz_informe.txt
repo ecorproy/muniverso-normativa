@@ -1,4 +1,4 @@
-CITAS TEXTUALES: 170 | OK: 140
+CITAS TEXTUALES: 176 | OK: 145
   [cap04.md] 16p | D:C-131-2026:estudio general | LITERAL (sin localización que cotejar) | "se complementa con lo regulado en el propio Código Municipal"
   [cap04.md] 18p | D:C-131-2026:estudio general | LITERAL (sin localización que cotejar) | "criterios objetivos sobre la base de indicadores cuantitativ"
   [cap04.md] 12p | Zaratiegui, 1999 | , p. 82 | SIN FUENTE LOCAL | "se pueden definir como secuencias ordenadas y lógicas de act"
@@ -16,6 +16,7 @@ CITAS TEXTUALES: 170 | OK: 140
   [cap04.md] 12p | Mallar, 2010 | , sección Arquitectura de Procesos | LITERAL (sin localización que cotejar) | "pero resultan necesarios para que los procesos operativos ll"
   [cap04.md] 27p | Vílchez Ordoñez y Sánchez Davila, 2021 | , p. 6465 | SIN FUENTE LOCAL | "brindando un trato adecuado a los clientes sean intrínsecos "
   [cap04.md] 21p | Cortés García, 2026 | , capítulo 25 | SIN FUENTE LOCAL | "no solo constituye un vicio formal grave, sino que represent"
+  [cap04.md] 7p | Mallar, 2010 | , sección Elementos del proceso | LITERAL (sin localización que cotejar) | "La producción y el consumo son simultáneos"
   [cap04.md] 26p | Cortés García, 2026 | , capítulo 27 | SIN FUENTE LOCAL | "trasciende la corrección jurídica formal para constituirse c"
   [cap04.md] 22p | Cortés García, 2026 | , capítulo 26 | SIN FUENTE LOCAL | "el cumplimiento formal de rituales procedimentales puede coe"
   [cap04.md] 11p | Cortés García, 2026 | , capítulo 26 | SIN FUENTE LOCAL | "constituye la manifestación más intensa del poder estatal so"

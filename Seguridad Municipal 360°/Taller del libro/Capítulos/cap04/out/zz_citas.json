@@ -456,6 +456,20 @@
  },
  {
   "archivo": "cap04.md",
+  "palabras": 17,
+  "fuente": "Bravo Carrasco, 2009 | , p. 27",
+  "estado": "OK",
+  "cita": "un conjunto de actividades e interacciones que transforma en"
+ },
+ {
+  "archivo": "cap04.md",
+  "palabras": 7,
+  "fuente": "Bravo Carrasco, 2009 | , p. 27",
+  "estado": "OK",
+  "cita": "los flujos físicos de productos y servicios"
+ },
+ {
+  "archivo": "cap04.md",
   "palabras": 12,
   "fuente": "Medina León et al., 2009 | , p. 68",
   "estado": "SIN FUENTE LOCAL",
@@ -474,6 +488,13 @@
   "fuente": "Medina León et al., 2009 | , p. 68",
   "estado": "SIN FUENTE LOCAL",
   "cita": "Los destinatarios del proceso, internos o externos, son los "
+ },
+ {
+  "archivo": "cap04.md",
+  "palabras": 28,
+  "fuente": "Bravo Carrasco, 2009 | , p. 30",
+  "estado": "OK",
+  "cita": "vela por el resultado del proceso de principio a fin, con la"
  },
  {
   "archivo": "cap04.md",
@@ -799,6 +820,13 @@
  },
  {
   "archivo": "cap04.md",
+  "palabras": 7,
+  "fuente": "Mallar, 2010 | , sección Elementos del proceso",
+  "estado": "LITERAL (sin localización que cotejar)",
+  "cita": "La producción y el consumo son simultáneos"
+ },
+ {
+  "archivo": "cap04.md",
   "palabras": 5,
   "fuente": "L:2166:art. 48",
   "estado": "OK",
@@ -817,6 +845,13 @@
   "fuente": "L:10159:art. 28",
   "estado": "OK",
   "cita": "indicadores cuantitativos de cumplimiento de metas individua"
+ },
+ {
+  "archivo": "cap04.md",
+  "palabras": 8,
+  "fuente": "Bravo Carrasco, 2009 | , p. 28",
+  "estado": "OK",
+  "cita": "Individualmente es irrelevante para el cliente del proceso"
  },
  {
   "archivo": "cap04.md",
@@ -1160,6 +1195,13 @@
   "fuente": "Mallar, 2010 | , sección Mapa de Procesos",
   "estado": "LITERAL (sin localización que cotejar)",
   "cita": "la variación y la improvisación"
+ },
+ {
+  "archivo": "cap04.md",
+  "palabras": 33,
+  "fuente": "Hammer, 2006, como se citó en Bravo Carrasco, 2009 | , p. 27",
+  "estado": "OK",
+  "cita": "son como viajeros que van pasando a través de una serie de r"
  },
  {
   "archivo": "cap04.md",

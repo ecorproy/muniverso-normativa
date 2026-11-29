@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" font-family="DejaVu Serif, serif"><defs><marker id="ar" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L14,7 L0,14 Z" fill="#1E2A38"/></marker></defs><rect width="100%" height="100%" fill="white"/><text x="600.0" y="44.0" font-size="28" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">El orden del trabajo</text>
+<rect x="40" y="70" width="330" height="84" rx="14" fill="#EEF0F3" stroke="#6B7480" stroke-width="3"/>
+<text x="205.0" y="101.9" font-size="22" font-weight="bold" font-style="normal" text-anchor="middle" fill="#6B7480">Proceso</text>
+<text x="205.0" y="140.0" font-size="17" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">ordena la labor</text>
+<rect x="40" y="166" width="330" height="84" rx="14" fill="#DCE8F4" stroke="#1F4E79" stroke-width="3"/>
+<text x="205.0" y="198.5" font-size="22" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Proyecto</text>
+<text x="205.0" y="236.5" font-size="16" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">una meta con plazo</text>
+<rect x="430" y="70" width="340" height="180" rx="14" fill="#9DBAD8" stroke="#1F4E79" stroke-width="3"/>
+<text x="600.0" y="127.5" font-size="25" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Salida</text>
+<text x="600.0" y="169.3" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">un bien (la acera construida)</text>
+<text x="600.0" y="191.8" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">o un servicio (la basura</text>
+<text x="600.0" y="214.3" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">recogida)</text>
+<rect x="830" y="70" width="330" height="180" rx="14" fill="#F8E2D8" stroke="#B5543A" stroke-width="4"/>
+<text x="995.0" y="138.5" font-size="24" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">La persona la recibe</text>
+<text x="995.0" y="179.1" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">eso es lo que este libro</text>
+<text x="995.0" y="201.6" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">llama producto</text>
+<line x1="372" y1="112" x2="426" y2="150" stroke="#1E2A38" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="372" y1="208" x2="426" y2="170" stroke="#1E2A38" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="772" y1="160" x2="826" y2="160" stroke="#1E2A38" stroke-width="3" marker-end="url(#ar)"/>
+<text x="600.0" y="272.0" font-size="17" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">En el servicio, producción y consumo son simultáneos (Mallar, 2010).</text>
+<text x="600.0" y="294.0" font-size="17" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">La ley los enumera como procesos, proyectos, productos y servicios, pero vincula el registro diario</text>
+<text x="600.0" y="316.0" font-size="17" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">a &quot;dichos procesos, proyectos y productos&quot; (Ley 2166, art. 48; Ley 10159, art. 29).</text>
+<line x1="40" y1="334" x2="1160" y2="334" stroke="#1E2A38" stroke-width="2"/>
+<rect x="40" y="350" width="420" height="300" rx="14" fill="#EEF0F3" stroke="#6B7480" stroke-width="3" stroke-dasharray="10,7"/>
+<text x="250.0" y="460.5" font-size="27" font-weight="bold" font-style="normal" text-anchor="middle" fill="#6B7480">Actividad interna</text>
+<text x="250.0" y="505.1" font-size="22" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Un oficio archivado. Un informe</text>
+<text x="250.0" y="532.6" font-size="22" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">que nadie usa. Un trámite que</text>
+<text x="250.0" y="560.1" font-size="22" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">pasó de una oficina a otra.</text>
+<rect x="740" y="350" width="420" height="300" rx="14" fill="#F8E2D8" stroke="#B5543A" stroke-width="4"/>
+<text x="950.0" y="460.5" font-size="27" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">Producto recibido</text>
+<text x="950.0" y="505.1" font-size="22" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">La basura recogida. La acera</text>
+<text x="950.0" y="532.6" font-size="22" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">construida. La solicitud</text>
+<text x="950.0" y="560.1" font-size="22" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">resuelta en plazo.</text>
+<line x1="465" y1="500" x2="734" y2="500" stroke="#1E2A38" stroke-width="4" marker-end="url(#ar)"/>
+<text x="600.0" y="460.0" font-size="20" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">solo cuenta</text>
+<text x="600.0" y="546.0" font-size="18" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">si el expediente</text>
+<text x="600.0" y="568.0" font-size="18" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">termina en algo que</text>
+<text x="600.0" y="590.0" font-size="18" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">una persona recibió</text>
+<ellipse cx="600" cy="755" rx="430" ry="70" fill="#F8E2D8" stroke="#B5543A" stroke-width="4"/>
+<text x="600.0" y="766.0" font-size="29" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">¿Qué recibió la persona y quién se lo prestó?</text>
+<text x="600.0" y="880.0" font-size="20" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Servir a cada administrado (LGAP, art. 114) y leer las normas por su fin (LGAP, art. 10).</text>
+<text x="600.0" y="914.0" font-size="20" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Ninguna evaluación contra reglas unívocas de la ciencia o de la técnica (LGAP, art. 16).</text>
+<text x="600.0" y="948.0" font-size="20" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Premiar el desempeño deficiente viola la idoneidad comprobada (voto 2025-008201).</text></svg>

@@ -4,6 +4,8 @@ Alarcón Díaz, N., Alarcón Díaz, O., Alarcón Díaz, J. D., & Alarcón Díaz,
 
 Beltrán Sanz, J., Carmona Calvo, M. A., Carrasco Pérez, R., Rivas Zapata, M. A., & Tejedor Panchon, F. (2002). *Guía para una gestión basada en procesos*. Instituto Andaluz de Tecnología.
 
+Bravo Carrasco, J. (2009). *Gestión de procesos* (Ed. rev. y act.). Editorial Evolución.
+
 Constitución Política de la República de Costa Rica. (1949). Asamblea Nacional Constituyente. Sistema Costarricense de Información Jurídica.
 
 Contraloría General de la República. (s. f.-a). *Ficha técnica: indicador de eficacia* [Índice de Cumplimiento para la Mejora Pública]. https://sites.google.com/cgr.go.cr/icm/icm2026/metodología-icm-2026

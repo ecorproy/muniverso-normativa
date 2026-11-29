@@ -110,6 +110,8 @@ MANUAL.update({
         ref='Departamento Administrativo de la Función Pública. (2020). *Guía para la gestión por procesos en el marco del modelo integrado de planeación y gestión (MIPG)* (Versión 1).'),
     'Beltrán Sanz et al., 2002': dict(file='/home/claude/libro/fuentes/doctrina/beltran_2002_pag.txt',
         ref='Beltrán Sanz, J., Carmona Calvo, M. A., Carrasco Pérez, R., Rivas Zapata, M. A., & Tejedor Panchon, F. (2002). *Guía para una gestión basada en procesos*. Instituto Andaluz de Tecnología.'),
+    'Bravo Carrasco, 2009': dict(file='/home/claude/libro/fuentes/doctrina/bravo_2009_pag.txt', ref='Bravo Carrasco, J. (2009). *Gestión de procesos* (Ed. rev. y act.). Editorial Evolución.'),
+    'Hammer, 2006, como se citó en Bravo Carrasco, 2009': dict(file='/home/claude/libro/fuentes/doctrina/bravo_2009_pag.txt', alias='Bravo Carrasco, 2009', ref='Bravo Carrasco, J. (2009). *Gestión de procesos* (Ed. rev. y act.). Editorial Evolución.'),
     'Organización Panamericana de la Salud, s. f.': dict(file='/home/claude/libro/fuentes/doctrina/ops_seguridad_humana.txt',
         ref='Organización Panamericana de la Salud. (s. f.). [Resumen del documento de referencia técnico sobre salud y seguridad humana]. https://www.paho.org/sites/default/files/D37404-PAHO-ExecutiveSummary-Spn-WEB.pdf'),
     'Conan Doyle, s. f.': dict(file='/home/claude/libro/fuentes/doctrina/conan_doyle_valle.txt',

@@ -2366,3 +2366,12 @@ Responde a tres observaciones de la evaluación.
   La línea de fuentes se actualizó. La altura impresa es la misma que en la versión 1.
 - **Huecos.** El texto agregado en el capítulo 4 había dejado media página en blanco antes de la figura 9 y dos tercios antes de la 10. La figura 9 pasa ahora después de «De ese mismo deber…» y la 10 tres párrafos más abajo, después de «En uno y otro caso…». Las dos siguen antes del texto que las comenta. En LibreOffice queda un tercio de página libre antes de la figura 10, que ocupa una página entera; en Word la paginación será otra.
 - **Integridad.** Texto, XML e imágenes idénticos en los tomos; 1546 relaciones de índice. Tomo I: 615 páginas en LibreOffice.
+
+## final86 — Gestión por procesos revisada con Bravo Carrasco (2009) y crítica de ingeniería industrial
+
+- Capítulo 4: once ajustes de texto. El usuario como árbitro tiene límite (la satisfacción mide calidad; la ley mide validez, LGAP art. 11). El mapa nombra procesos en infinitivo, no órganos ni oficinas. Entradas y salidas como flujos de bienes y servicios. El dueño del proceso es figura de gestión, distinta del superior jerárquico; coinciden solo si el proceso no sale de una dependencia. Procesos estratégicos como gobierno del cantón. «Producto» se define como la salida que la persona recibe. Caso de la licencia municipal de Bravo Carrasco (pp. 182-183).
+- Figura 9 rehecha (v3): superior y dueño del proceso, cadena persona–entradas–proceso–salidas–persona dentro del ciclo de Deming, producto–resultado–impacto, criterios de evaluación, ficha e indicadores y mapa municipal de ejemplo con cuatro grupos.
+- Figura 13 (v2): proceso y proyecto terminan en una salida que la persona recibe. Leyenda nueva: «De la actividad a lo que recibe la persona».
+- Reubicación de las figuras 8, 9 y 10 para no dejar huecos de página (medido en LibreOffice).
+- Auditoría: texto, XML e imágenes idénticos entre libro y tomos; 1547 relaciones del índice; 0 errores. Tomo I: 616 páginas en LibreOffice (≈568 en Word); Tomo II: 506.
+- Fuentes de doctrina nuevas citadas pero no subidas al repositorio (derechos de autor).
