@@ -2441,3 +2441,12 @@ Responde a tres observaciones de la evaluación.
 - Anexo A: el indicador 18.2 pasa a ser de contexto, y la regla segunda lo explica.
 - Matriz de operacionalización: fichas 28.1 a 36.2, 9.2 y 18.2; tipo «Contexto»; hoja «Cómo leer» actualizada.
 - Auditoría adversarial desde trece perspectivas en el informe final. Entregables: Tomo II, versión científicamente consolidada definitiva; informe final; matriz de trazabilidad (78 filas).
+
+## final98 — Fundamento de la medición municipal (fase 8 del proyecto de medición)
+
+- Introducción: séptima tesis combinada («no basta con medir qué tan bien hacen las municipalidades lo que hacen; también hay que determinar si hacen todo lo que jurídicamente les corresponde»).
+- Capítulo 2: lista de controles no jerárquicos de Leiva (2018), como se citó en Cortés García (2026, cap. 32).
+- Capítulo 3: apartado nuevo «Lo que se mide y lo que corresponde» (IGSM y regla de la guía, validez de la interpretación, Bonnefoy y Armijo, prueba del cien por ciento, silencio frente a conducta omisiva, parámetro de la omisión, efectos de la medición, contraste, alcance del aporte).
+- Capítulo 4: tercer riesgo de medir por productos (medir solo lo que existe).
+- Conclusión y anexos A y B: coherencia con la séptima tesis, pregunta abierta sobre la circularidad, remisión a la matriz de contrastación, omisiones en el paso 2.
+- Índices: siete entradas nuevas y siete unidades agregadas (1563 relaciones). Tomo I 626 páginas en LibreOffice; Tomo II 512.

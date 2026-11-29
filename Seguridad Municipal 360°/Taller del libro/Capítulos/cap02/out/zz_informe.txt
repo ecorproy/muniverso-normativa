@@ -1,10 +1,11 @@
-CITAS TEXTUALES: 132 | OK: 115
+CITAS TEXTUALES: 133 | OK: 115
   [all.md] 11p | Procuraduría General de la República, s. f. | , sección *La problemática de las personificaciones públicas* | LITERAL (sin localización que cotejar) | "sin que el texto constitucional refiera cómo y cuándo debe h"
-  [all.md] 19p | Cortés García, 2026 | , capítulo 33 | SIN FUENTE LOCAL | "una fuente confiable de criterios jurídicos uniformes que no"
-  [all.md] 14p | Cortés García, 2026 | , capítulo 33 | SIN FUENTE LOCAL | "marcó el fin de una era de estabilidad jurídica para el régi"
-  [all.md] 15p | Cortés García, 2026 | , capítulo 4 | SIN FUENTE LOCAL | "una doble cabeza: un órgano deliberante, el Concejo Municipa"
-  [all.md] 5p | Cortés García, 2026 | , capítulo 4 | SIN FUENTE LOCAL | "sin subordinación jerárquica entre ellos"
-  [all.md] 14p | Cortés García, 2026 | , Introducción | SIN FUENTE LOCAL | "saber qué puede hacer el ciudadano cuando la Municipalidad a"
+  [all.md] 13p | Leiva Poveda, 2018, como se citó en Cortés García, 2026 | , capítulo 32 | LITERAL (sin localización que cotejar) | "con competencias revisoras en casi el cien por ciento de la "
+  [all.md] 19p | Cortés García, 2026 | , capítulo 33 | LITERAL (sin localización que cotejar) | "una fuente confiable de criterios jurídicos uniformes que no"
+  [all.md] 14p | Cortés García, 2026 | , capítulo 33 | LITERAL (sin localización que cotejar) | "marcó el fin de una era de estabilidad jurídica para el régi"
+  [all.md] 15p | Cortés García, 2026 | , capítulo 4 | LITERAL (sin localización que cotejar) | "una doble cabeza: un órgano deliberante, el Concejo Municipa"
+  [all.md] 5p | Cortés García, 2026 | , capítulo 4 | LITERAL (sin localización que cotejar) | "sin subordinación jerárquica entre ellos"
+  [all.md] 14p | Cortés García, 2026 | , Introducción | LITERAL (sin localización que cotejar) | "saber qué puede hacer el ciudadano cuando la Municipalidad a"
   [all.md] 6p | Pérez Hernández et al., 2019 | , p. 139 | SIN FUENTE LOCAL | "se trata de un concepto relativo"
   [all.md] 10p | Pérez Hernández et al., 2019 | , p. 142 | SIN FUENTE LOCAL | "se defiende una equivalencia entre lo local y el municipio"
   [all.md] 13p | Pérez Hernández et al., 2019 | , p. 142 | SIN FUENTE LOCAL | "las necesidades básicas de una persona se manifiestan, funda"

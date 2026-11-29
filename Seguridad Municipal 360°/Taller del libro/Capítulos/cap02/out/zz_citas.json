@@ -729,16 +729,23 @@
  },
  {
   "archivo": "all.md",
+  "palabras": 13,
+  "fuente": "Leiva Poveda, 2018, como se citó en Cortés García, 2026 | , capítulo 32",
+  "estado": "LITERAL (sin localización que cotejar)",
+  "cita": "con competencias revisoras en casi el cien por ciento de la "
+ },
+ {
+  "archivo": "all.md",
   "palabras": 19,
   "fuente": "Cortés García, 2026 | , capítulo 33",
-  "estado": "SIN FUENTE LOCAL",
+  "estado": "LITERAL (sin localización que cotejar)",
   "cita": "una fuente confiable de criterios jurídicos uniformes que no"
  },
  {
   "archivo": "all.md",
   "palabras": 14,
   "fuente": "Cortés García, 2026 | , capítulo 33",
-  "estado": "SIN FUENTE LOCAL",
+  "estado": "LITERAL (sin localización que cotejar)",
   "cita": "marcó el fin de una era de estabilidad jurídica para el régi"
  },
  {
@@ -815,14 +822,14 @@
   "archivo": "all.md",
   "palabras": 15,
   "fuente": "Cortés García, 2026 | , capítulo 4",
-  "estado": "SIN FUENTE LOCAL",
+  "estado": "LITERAL (sin localización que cotejar)",
   "cita": "una doble cabeza: un órgano deliberante, el Concejo Municipa"
  },
  {
   "archivo": "all.md",
   "palabras": 5,
   "fuente": "Cortés García, 2026 | , capítulo 4",
-  "estado": "SIN FUENTE LOCAL",
+  "estado": "LITERAL (sin localización que cotejar)",
   "cita": "sin subordinación jerárquica entre ellos"
  },
  {
@@ -836,7 +843,7 @@
   "archivo": "all.md",
   "palabras": 14,
   "fuente": "Cortés García, 2026 | , Introducción",
-  "estado": "SIN FUENTE LOCAL",
+  "estado": "LITERAL (sin localización que cotejar)",
   "cita": "saber qué puede hacer el ciudadano cuando la Municipalidad a"
  },
  {

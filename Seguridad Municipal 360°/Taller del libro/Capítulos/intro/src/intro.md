@@ -38,7 +38,7 @@ La quinta es que el servicio se cumple cuando llega, entendido dentro de la lega
 
 La sexta es que las fallas de la acción municipal tienen formas reconocibles. Las seis formas en que muere una red, captura, corte, desgaste, envenenamiento, sustitución y acaparamiento, sirven para diagnosticar cualquier servicio (capítulo 1 y conclusión).
 
-La séptima es que lo que hoy se mide no coincide con lo que es exigible. Cada tema compara el deber jurídico con los instrumentos que evalúan a las municipalidades, y el anexo A reúne esas treinta y seis brechas en una sola matriz.
+La séptima es que no basta con medir qué tan bien hacen las municipalidades lo que hacen; también hay que determinar si hacen todo lo que jurídicamente les corresponde. Lo local es indeterminado, pero determinable, y por eso puede medirse: cada instrumento lo mide dentro del objeto que eligió, y sus resultados valen para ese objeto, no para lo que quedó fuera. Los instrumentos vigentes evalúan con validez la gestión de los servicios que cada municipalidad presta; el artículo 169 le encarga también los que le corresponde prestar, y lo que nunca se empezó no aparece en ellos. Por eso la medición del mandato municipal empieza por el deber, su titular y su exigibilidad, y solo después elige el indicador. Cada tema compara ese deber con lo que hoy se mide, y el anexo A reúne las treinta y seis brechas (capítulo 3, temas y anexos A y B).
 
 Ninguna de esas tesis parte de cero. El capítulo 3 dice qué estaba ya dicho por la Sala Constitucional, la Procuraduría, la ley y la doctrina, y qué agrega este libro.
 

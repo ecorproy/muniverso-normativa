@@ -815,7 +815,7 @@
   "archivo": "cap04.md",
   "palabras": 21,
   "fuente": "Cortés García, 2026 | , capítulo 25",
-  "estado": "SIN FUENTE LOCAL",
+  "estado": "LITERAL (sin localización que cotejar)",
   "cita": "no solo constituye un vicio formal grave, sino que represent"
  },
  {
@@ -883,6 +883,13 @@
  },
  {
   "archivo": "cap04.md",
+  "palabras": 6,
+  "fuente": "L:10159:art. 28",
+  "estado": "OK",
+  "cita": "de conformidad con la normativa vigente"
+ },
+ {
+  "archivo": "cap04.md",
   "palabras": 24,
   "fuente": "Moyado, 2011, como se citó en Ortíz-Fernandez et al., 2024 | , p. 18",
   "estado": "OK",
@@ -913,7 +920,7 @@
   "archivo": "cap04.md",
   "palabras": 26,
   "fuente": "Cortés García, 2026 | , capítulo 27",
-  "estado": "SIN FUENTE LOCAL",
+  "estado": "LITERAL (sin localización que cotejar)",
   "cita": "trasciende la corrección jurídica formal para constituirse c"
  },
  {
@@ -990,21 +997,21 @@
   "archivo": "cap04.md",
   "palabras": 22,
   "fuente": "Cortés García, 2026 | , capítulo 26",
-  "estado": "SIN FUENTE LOCAL",
+  "estado": "LITERAL (sin localización que cotejar)",
   "cita": "el cumplimiento formal de rituales procedimentales puede coe"
  },
  {
   "archivo": "cap04.md",
   "palabras": 11,
   "fuente": "Cortés García, 2026 | , capítulo 26",
-  "estado": "SIN FUENTE LOCAL",
+  "estado": "LITERAL (sin localización que cotejar)",
   "cita": "constituye la manifestación más intensa del poder estatal so"
  },
  {
   "archivo": "cap04.md",
   "palabras": 16,
   "fuente": "Cortés García, 2026 | , capítulo 14",
-  "estado": "SIN FUENTE LOCAL",
+  "estado": "LITERAL (sin localización que cotejar)",
   "cita": "implicaría sostener que el derecho de defensa es inversament"
  },
  {
@@ -1221,7 +1228,7 @@
   "archivo": "cap04.md",
   "palabras": 23,
   "fuente": "Cortés García, 2026 | , Introducción",
-  "estado": "SIN FUENTE LOCAL",
+  "estado": "LITERAL (sin localización que cotejar)",
   "cita": "su deber de velar porque, todos los órganos a su cargo conoz"
  },
  {
@@ -1235,7 +1242,7 @@
   "archivo": "cap04.md",
   "palabras": 30,
   "fuente": "Cortés García, 2026 | , capítulo 12",
-  "estado": "SIN FUENTE LOCAL",
+  "estado": "LITERAL (sin localización que cotejar)",
   "cita": "La omisión ilegítima de la administración no puede convertir"
  }
 ]

@@ -3,7 +3,7 @@ dos entradas con unidades omitidas y catorce fuentes citadas sin entrada."""
 import re,copy,unicodedata
 from docx.oxml.ns import qn
 from indices import lee,T,S
-UNIDADES_FALTANTES={'Decreto Ejecutivo N.° 43952':'capítulo 4','Voto N.° 2003-011382':'capítulo 3','Ley N.° 9329,':'capítulo 3','Voto N.° 2024-032380':'capítulo 3','Voto N.° 2025-012894':'capítulo 3','Voto N.° 2026-000643':'capítulo 3','Voto N.° 2026-009053':'capítulo 3','Ley N.° 2166,':'anexos'}
+UNIDADES_FALTANTES={'Decreto Ejecutivo N.° 43952':'capítulo 4','Voto N.° 2003-011382':'capítulo 3','Ley N.° 9329,':'capítulo 3','Voto N.° 2024-032380':'capítulo 3','Voto N.° 2025-012894':'capítulo 3','Voto N.° 2026-000643':'capítulo 3','Voto N.° 2026-009053':'capítulo 3','Ley N.° 2166,':'anexos','Cortés García, E. (2026)':'capítulo 3','Programa Estado de la Nación. (2026). Armonía':'capítulo 3','Instituto de Fomento y Asesoría Municipal. (2025)':'capítulo 3','Ministerio de Planificación Nacional y Política Económica. (2025)':'capítulo 3','Consejo para la Promoción de la Competitividad. (2026)':'capítulo 3','Ley N.° 9848,':'capítulo 3','Índice de Gestión de Servicios Municipales 2025 (informe':'capítulo 3'}
 NUEVAS=[ # (índice, categoría, nombre, unidades)
  ('Índice de obras y documentos citados',None,'Alarcón Díaz, N., Alarcón Díaz, O., Alarcón Díaz, J. D., & Alarcón Díaz, D. S. (2023). Gestión por procesos en las entidades públicas, una revisión literaria. Podium, (44), 103-118. https://doi.org/10.31095/podium.2023.44.7',['capítulo 4']),
  ('Índice de obras y documentos citados',None,'Mallar, M. Á. (2010). La gestión por procesos: Un enfoque de gestión eficiente. Visión de Futuro, 13(1). https://www.redalyc.org/articulo.oa?id=357935475004',['capítulo 4']),
@@ -28,6 +28,13 @@ NUEVAS=[ # (índice, categoría, nombre, unidades)
  ('Índice de jurisprudencia y criterios administrativos','Contraloría General de la República','Tabla de datos del Índice de Gestión de Servicios Municipales 2025',['tema 4','tema 10','tema 29','conclusión']),
  ('Índice de jurisprudencia y criterios administrativos','Contraloría General de la República','Fichas de indicadores del Índice de Gestión de Servicios Municipales 2025',['tema '+str(n) for n in (1,2,3,4,5,6,7,8,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,29,32,33,34,35,36)]),
  ('Índice de obras y documentos citados',None,'Ortíz-Fernandez, J., Baldeón-Tovar, M., Medina-Pelaiza, L., Ortíz-Huamán, C., & Godiño-Poma, M. (2024). Gestión por procesos en las empresas. Una revisión sistémica. Gestionar: Revista de Empresa y Gobierno, 4(1), 7-22. https://doi.org/10.35622/j.rg.2024.01.001',['capítulo 4']),
+ ('Índice de obras y documentos citados',None,'American Educational Research Association, American Psychological Association, & National Council on Measurement in Education. (2014). Standards for educational and psychological testing. American Educational Research Association',['capítulo 3']),
+ ('Índice de obras y documentos citados',None,'Bonnefoy, J. C., & Armijo, M. (2005). Indicadores de desempeño en el sector público (Serie Manuales N.° 45). Comisión Económica para América Latina y el Caribe, Instituto Latinoamericano y del Caribe de Planificación Económica y Social',['capítulo 3']),
+ ('Índice de obras y documentos citados',None,'Campbell, D. T. (2011). Assessing the impact of planned social change. Journal of MultiDisciplinary Evaluation, 7(15), 3-43. https://doi.org/10.56645/jmde.v7i15.297 (Trabajo original publicado en 1976)',['capítulo 3']),
+ ('Índice de legislación','Leyes','Ley N.° 7428, Ley Orgánica de la Contraloría General de la República (1994)',['capítulo 3']),
+ ('Índice de legislación','Reglamentos y políticas municipales','Reglamento de participación ciudadana y presupuestos participativos de la Municipalidad de Alajuelita, Municipalidad de Alajuelita (2018)',['capítulo 3']),
+ ('Índice de legislación','Reglamentos y políticas municipales','Reglamento de control interno de la Municipalidad de Puriscal, Municipalidad de Puriscal (2019)',['capítulo 3']),
+ ('Índice de jurisprudencia y criterios administrativos','Contraloría General de la República','Instructivo para llenar el Índice de Gestión de Servicios Municipales: guía para el enlace municipal [Versión web]',['capítulo 3','conclusión']),
 ]
 def nz(s): return re.sub(r'[^a-z0-9 ]+','',unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower())
 def clave(cat,nombre):
