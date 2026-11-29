@@ -6,7 +6,8 @@ Proyecto: incorporar a los dos tomos el fundamento epistemológico de la medici�
 
 - Fase 0: aprobada por el autor (29-11-2026).
 - Fase 1: aprobada en lo esencial (decisiones 7 a 10). Preguntas 5 y 6 (Leiva 2018 en el cap. 2; cap. 12 del ABC como fundamento de la omisión) sin respuesta.
-- Fase 2 (instrumentos vigentes y método): hallazgos presentados el 29-11-2026. En espera de respuesta del autor.
+- Fase 2: aprobada (decisiones 11 a 15).
+- Fase 3 (contrastación): matriz de los 36 temas presentada el 29-11-2026. En espera de respuesta del autor.
 - Fase 2: limitada a los instrumentos vigentes, sin reconstrucción histórica (decisión 3).
 - Fases 3 a 10: no iniciadas.
 - Ningún tomo modificado en este proyecto.
@@ -32,6 +33,11 @@ Proyecto: incorporar a los dos tomos el fundamento epistemológico de la medici�
 | 8 | 1 | Naturaleza de la identificación de omisiones | «Herramienta propia de la municipalidad y no un control externo» | Aprobado | Cap. 3, anexo B | Aprobada |
 | 9 | 1 | Ley 9848 y reglamentos de Alajuelita y Puriscal | «Usar oraciones» | En pocas oraciones, como evidencia de efectos, sin historia | Cap. 3 o conclusión | Aprobada |
 | 10 | 1 | Literatura metodológica | «AUTORIZADA» | Buscar y citar solo lo leído en texto completo | Fases 2 a 6 | Aprobada |
+| 11 | 2 | Universo de instrumentos | IGSM e ICM principales; los demás solo como contraste en pocas líneas | Aprobado | Cap. 3, conclusión | Aprobada |
+| 12 | 2 | Ancla metodológica | Bonnefoy y Armijo (2005) principal; Standards solo para la validez como propiedad de la interpretación, con cautela | Aprobado | Cap. 3 | Aprobada |
+| 13 | 2 | Fecha de la guía del IGSM | «Sf.» | Citar como s. f. | Referencias | Aprobada |
+| 14 | 1 | Leiva 2018 en el cap. 2 | «Actualiza» | Insertada una oración (Leiva, 2018, como se citó en Cortés García, 2026, cap. 32); verificador 0 errores; pendiente de integrar al Word | Cap. 2 | Ejecutada en la fuente |
+| 15 | 1 | Cap. 12 del ABC (silencio frente a conducta omisiva) como fundamento de la omisión | «Silencio también» | Usarlo en el apartado nuevo del cap. 3 | Cap. 3 | Aprobada, sin redactar |
 | 6 | 0 | Norte del proyecto (formulado por el autor) | «No basta con medir qué tan bien hacen las municipalidades lo que hacen. También debemos determinar si están haciendo todo aquello que jurídicamente les corresponde hacer» | Criterio rector de todas las fases | Todo | Aprobada |
 
 ## Hallazgos de la fase 1
@@ -72,6 +78,10 @@ Literatura metodológica (texto completo, copia local en fuentes/metodologia, fu
 - Campbell (1976/2011), Journal of MultiDisciplinary Evaluation, 7(15), 3-43: cuanto más se usa un indicador cuantitativo para decidir, más sujeto queda a presiones de corrupción y más distorsiona el proceso que vigila (p. 34); las tasas de delito reflejan en parte la actividad policial (p. 35).
 - Bonnefoy y Armijo (2005), CEPAL/ILPES, Serie Manuales 45: predominio de indicadores de insumo y producto por ser más fáciles de construir (p. 28); listas de indicadores intermedios que no informan sobre lo relevante (p. 74); incentivos perversos (p. 76).
 - Pertinencia: los Standards son para pruebas; se usa solo la lógica de la validez como propiedad de la interpretación, no su estadística. No se consiguió texto completo de Bevan y Hood (2006).
+
+## Hallazgos de la fase 3
+
+Matriz de contrastación (Consolidación científica, 20 columnas, 36 filas; generador en Taller del libro/scripts/matriz_contraste.py). Cobertura frente al IGSM 2025: parcial 15, indirecta 17, sin cobertura identificada 4 (temas 3, 9, 12 y 31); ninguna suficiente. Sin puntaje global.
 
 ## Fuentes
 
