@@ -128,7 +128,7 @@ La policía municipal se paga desde el subprograma de seguridad y vigilancia can
 
 La protección frente a la violencia doméstica la dicta un juez (Ley 7586, art. 3), la ejecuta la policía (Ley 7586, art. 20) y la coordina un sistema nacional cuya secretaría técnica es el Instituto Nacional de las Mujeres (Ley 7586, art. 22). El gobierno local no es parte formal de ese sistema (Ley 8688, art. 4). Pero la violencia ocurre en una casa del cantón, y la ley obliga a toda institución que pueda colaborar a orientar sus labores hacia la detección, la atención y la prevención (Ley 7586, art. 23). Para eso cuenta con seis instrumentos.
 
-El primero es la red. La municipalidad debe integrar la red local de atención y prevención de su cantón, como institución gubernamental con presencia local (Ley 8688, art. 13), y llevar a ella lo que solo ella conoce: el territorio, los servicios municipales que tocan a las familias y las oficinas que reciben a las víctimas.
+El primero es la red. La ley obliga a integrar la red local de atención y prevención a las instituciones gubernamentales con presencia local (Ley 8688, art. 13). La municipalidad, gobierno del cantón, cabe en esa expresión aunque la ley no la incluya en el sistema nacional, y así la lee este libro. En la red lleva lo que solo ella conoce: el territorio, los servicios municipales que tocan a las familias y las oficinas que reciben a las víctimas.
 
 El segundo es la oficina. La oficina de la mujer atiende en crisis, valora el riesgo, refiere el albergue y denuncia los delitos de acción pública (Concejo Municipal de Distrito de Cóbano, 2023, art. 13). Debe hacerlo con confidencialidad (Concejo Municipal de Distrito de Cóbano, 2023, art. 12), y su reglamento debe admitir la legitimación que la ley reconoce a terceros cuando hay riesgo grave o la víctima no puede pedir ayuda por sí misma (Ley 7586, art. 7).
 
@@ -142,7 +142,7 @@ El sexto es la familia entera. La oficina que atiende a la mujer atiende tambié
 
 ## Lo que hoy se mide
 
-El índice de gestión de la Contraloría no mide la violencia doméstica. Su ficha sobre la reglamentación de los programas sociales menciona la oficina de la mujer como ejemplo de programa social municipal, y pregunta si la municipalidad tiene reglamentos que regulen los beneficios de esos programas, con disposiciones sobre las unidades encargadas, los derechos de las personas usuarias, las sanciones y los medios de impugnación (CGR, fichas de indicadores del Índice de Gestión de Servicios Municipales 2025 [IGSM, fichas], 2025, p. 95). Es una medición de forma: pregunta si el reglamento existe, no si la mujer que llamó fue atendida.
+El índice de gestión de la Contraloría no tiene un indicador específico sobre la violencia doméstica. Su ficha sobre la reglamentación de los programas sociales menciona la oficina de la mujer como ejemplo de programa social municipal, y pregunta si la municipalidad tiene reglamentos que regulen los beneficios de esos programas, con disposiciones sobre las unidades encargadas, los derechos de las personas usuarias, las sanciones y los medios de impugnación (CGR, fichas de indicadores del Índice de Gestión de Servicios Municipales 2025 [IGSM, fichas], 2025, p. 95). Es una medición de forma: pregunta si el reglamento existe, no si la mujer que llamó fue atendida.
 
 El dato existe en otra medición. El Índice Cantonal de Seguridad Ciudadana, descrito en el tema 4, incluye las infracciones a la Ley contra la Violencia Doméstica y a la Ley de Penalización de la Violencia contra las Mujeres en el subíndice de seguridad en la edificación o vivienda, junto con el robo a edificación y el robo a vivienda (Observatorio de la Violencia, 2026, pp. 4-6). Esa agrupación resulta de un análisis estadístico de factores (Observatorio de la Violencia, 2026, p. 4). La consecuencia para la municipalidad es práctica: la tasa cantonal de esas infracciones ya se calcula, aunque el índice la publique mezclada con los robos.
 
@@ -150,7 +150,7 @@ Los casos de este tema sugieren qué debería medirse. Primero, si la municipali
 
 ## Conclusión
 
-La violencia doméstica es un asunto de jueces, de policías y de un sistema nacional. La ley no pone a la municipalidad en la lista de ese sistema (Ley 8688, art. 4), y casi ningún reglamento municipal dice qué hacer cuando una mujer llega herida a la plataforma de servicios o cuando la policía municipal escucha gritos en una casa.
+La violencia doméstica es un asunto de jueces, de policías y de un sistema nacional. La ley no pone a la municipalidad en la lista de ese sistema (Ley 8688, art. 4), y casi ninguno de los reglamentos municipales examinados dice qué hacer cuando una mujer llega herida a la plataforma de servicios o cuando la policía municipal escucha gritos en una casa.
 
 Pero la ley no necesita nombrar a la municipalidad para obligarla. Toda institución pública que pueda colaborar en la detección, atención y prevención debe orientar sus labores hacia ese fin (Ley 7586, art. 23); toda institución gubernamental con presencia local debe integrar la red local (Ley 8688, art. 13); toda autoridad de policía debe socorrer a la persona agredida aun dentro de su domicilio (Ley 7586, art. 20); y todo servicio de atención de la violencia es esencial (Ley 10158, art. 1).
 

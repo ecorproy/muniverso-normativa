@@ -2423,3 +2423,10 @@ Responde a tres observaciones de la evaluación.
 - Anexo B: planificación y presupuesto (CM 13 l, 17 i), ciclo legal del trabajo (Ley 2166, art. 47; Ley 10159, arts. 27-29), señales de alerta frente a incumplimientos, adaptabilidad y validación en siete elementos.
 - Conclusión: relación entre los tomos, producto coherente con la figura 13, seis preguntas sin falsos positivos, denegatoria fundada, preguntas abiertas.
 - Informe de auditoría del Tomo II y matriz de trazabilidad de modificaciones (etapa 1) en Consolidación científica.
+
+## final95 — Tomo II, etapa 2: temas 19 a 27
+
+- «Lo que hoy se mide» (temas 19, 20, 21, 22, 25, 26 y 27): las afirmaciones se refieren a las mediciones examinadas; sin «no se mide» absolutos; en el tema 27 las sanciones son contexto, no meta.
+- Categorías de competencia: recomendaciones que se leían como deberes (temas 19 y 21) pasan a «conviene»; la Ley 7935, art. 3, como derecho de la persona mayor (tema 23); la oficina del cuido «donde existe» (tema 25); la Ley 10561, art. 8, para el informe trimestral facultativo (tema 22); la integración municipal a la red local de la Ley 8688, art. 13, presentada como interpretación (tema 26).
+- Matriz de operacionalización: fichas completas de los indicadores 19.1 a 27.2.
+- Informe de auditoría y matriz de trazabilidad actualizados con la etapa 2.
