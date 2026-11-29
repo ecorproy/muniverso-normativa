@@ -2389,3 +2389,7 @@ Responde a tres observaciones de la evaluación.
 - Panel A: definición de proceso de las fuentes (Bravo, Zaratiegui, Medina) con valor agregado, repetición y tiempo; proceso que cruza dependencias; dirección y control, recursos, indicadores y variables de control, PHVA; superior y responsable; niveles de macroproceso a tarea; ciclo de gestión (identificar, describir, ejecutar y controlar, seguir y medir, mejorar o rediseñar) según Beltrán, Bravo y Medina.
 - Panel B: fundamento jurídico en el orden de la obra (seis bloques), finalidad, sistema de procesos, auditoría interna y criterios de evaluación con base legal (CP 11; LGAP 4, 11 y 16; Ley 7600, art. 4; Ley 10159, art. 29; Ley 8422, art. 3).
 - El panel A va como párrafo con imagen antes de la tabla de la figura 9, como la figura 8. Auditoría sin diferencias; 1547 relaciones; Tomo I 618 páginas en LibreOffice.
+
+## final89 — Ciclo de gestión rotulado como síntesis
+
+- Panel A de la figura 9: el ciclo de gestión indica que es una síntesis del libro a partir de Beltrán Sanz et al. (2002), Bravo Carrasco (2009) y Medina León et al. (2009), y que cada paso cita su fuente.

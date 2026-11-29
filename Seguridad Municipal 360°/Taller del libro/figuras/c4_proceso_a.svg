@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1342" viewBox="0 0 1200 1342" font-family="DejaVu Serif, serif"><defs><marker id="ar" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L14,7 L0,14 Z" fill="#1E2A38"/></marker></defs><rect width="100%" height="100%" fill="white"/><text x="600.0" y="34.0" font-size="24" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">A. Qué es un proceso, cómo funciona y cómo se gestiona</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1352" viewBox="0 0 1200 1352" font-family="DejaVu Serif, serif"><defs><marker id="ar" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L14,7 L0,14 Z" fill="#1E2A38"/></marker></defs><rect width="100%" height="100%" fill="white"/><text x="600.0" y="34.0" font-size="24" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">A. Qué es un proceso, cómo funciona y cómo se gestiona</text>
 <rect x="20" y="50" width="1160" height="128" rx="12" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
 <text x="600.0" y="69.8" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Proceso</text>
 <text x="600.0" y="102.8" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Conjunto de actividades e interacciones, ordenadas y repetitivas, que transforma entradas en salidas que agregan valor a sus destinatarios. Lo</text>
@@ -160,62 +160,63 @@
 <text x="730.0" y="959.0" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">Tarea</text>
 <text x="1170.0" y="951.0" font-size="12.5" font-weight="normal" font-style="italic" text-anchor="end" fill="#44505F">el procedimiento describe cualquiera de ellos</text>
 <text x="1170.0" y="969.0" font-size="12.5" font-weight="normal" font-style="italic" text-anchor="end" fill="#44505F">en detalle (Bravo Carrasco, 2009, pp. 27-29)</text>
-<text x="600.0" y="1018.0" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">Ciclo de gestión del proceso</text>
-<rect x="20" y="1034" width="212" height="150" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
-<text x="126.0" y="1053.9" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">1. Identificar y</text>
-<text x="126.0" y="1071.3" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">ordenar</text>
-<text x="126.0" y="1099.9" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">inventario de procesos,</text>
-<text x="126.0" y="1114.9" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">secuencia e interacciones;</text>
-<text x="126.0" y="1129.9" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">mapa junto con el plan</text>
-<text x="126.0" y="1144.9" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">(Beltrán Sanz et al., 2002,</text>
-<text x="126.0" y="1159.9" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">p. 20; Medina León et al.,</text>
-<text x="126.0" y="1174.9" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">2009, p. 70)</text>
-<path d="M 233 1109 L 249 1109" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m1)"/>
-<rect x="252" y="1034" width="212" height="150" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
-<text x="358.0" y="1055.1" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">2. Describir</text>
-<text x="358.0" y="1083.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">diagrama y ficha: misión,</text>
-<text x="358.0" y="1098.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">responsable, límites,</text>
-<text x="358.0" y="1113.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">alcance, indicadores,</text>
-<text x="358.0" y="1128.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">variables de control</text>
-<text x="358.0" y="1143.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">(Beltrán Sanz et al., 2002,</text>
-<text x="358.0" y="1158.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">pp. 25-30; Zaratiegui,</text>
-<text x="358.0" y="1173.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">1999, p. 85)</text>
-<path d="M 465 1109 L 481 1109" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m1)"/>
-<rect x="484" y="1034" width="212" height="150" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
-<text x="590.0" y="1061.4" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">3. Ejecutar y</text>
-<text x="590.0" y="1078.8" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">controlar</text>
-<text x="590.0" y="1107.4" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">operar según lo descrito;</text>
-<text x="590.0" y="1122.4" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">verificar requisitos en</text>
-<text x="590.0" y="1137.4" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">entradas, fases intermedias</text>
-<text x="590.0" y="1152.4" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">y salidas (Beltrán Sanz et</text>
-<text x="590.0" y="1167.4" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">al., 2002, p. 31)</text>
-<path d="M 697 1109 L 713 1109" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m1)"/>
-<rect x="716" y="1034" width="212" height="150" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
-<text x="822.0" y="1070.1" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">4. Seguir y medir</text>
-<text x="822.0" y="1098.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">indicadores comparables en</text>
-<text x="822.0" y="1113.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">el tiempo: capacidad,</text>
-<text x="822.0" y="1128.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">eficacia y eficiencia</text>
-<text x="822.0" y="1143.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">(Beltrán Sanz et al., 2002,</text>
-<text x="822.0" y="1158.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">pp. 33-38)</text>
-<path d="M 929 1109 L 945 1109" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m1)"/>
-<rect x="948" y="1034" width="212" height="150" rx="10" fill="white" stroke="#B07A12" stroke-width="2" stroke-dasharray="7,5"/>
-<text x="1054.0" y="1062.6" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B07A12">5. Mejorar o rediseñar</text>
-<text x="1054.0" y="1091.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">PHVA para cambios</text>
-<text x="1054.0" y="1106.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">graduales; rediseño para</text>
-<text x="1054.0" y="1121.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">cambios mayores (Beltrán</text>
-<text x="1054.0" y="1136.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Sanz et al., 2002, p. 45;</text>
-<text x="1054.0" y="1151.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Bravo Carrasco, 2009, p.</text>
-<text x="1054.0" y="1166.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">45)</text>
-<path d="M 1054.0 1186 L 1054.0 1206 L 126.0 1206 L 126.0 1188" fill="none" stroke="#B07A12" stroke-width="2.5" marker-end="url(#m3)" stroke-dasharray="8,6"/>
-<text x="600.0" y="1226.0" font-size="13.5" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">La gestión de procesos es un proceso continuo (Bravo Carrasco, 2009, p. 55). Toda mejora actúa sobre dos dimensiones: la duración del proceso</text>
-<text x="600.0" y="1244.0" font-size="13.5" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">y la relación entre salidas y entradas (Bravo Carrasco, 2009, p. 49).</text>
-<path d="M 20 1274 L 66 1274" fill="none" stroke="#1E2A38" stroke-width="2.5" marker-end="url(#m1)"/>
-<text x="74.0" y="1279.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">flujo de trabajo</text>
-<path d="M 220 1274 L 266 1274" fill="none" stroke="#1F4E79" stroke-width="2.5" marker-end="url(#m0)"/>
-<text x="274.0" y="1279.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">dirección, requisitos y control</text>
-<path d="M 530 1274 L 576 1274" fill="none" stroke="#4F7942" stroke-width="2.5" marker-end="url(#m2)"/>
-<text x="584.0" y="1279.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">recursos y apoyo</text>
-<path d="M 770 1274 L 816 1274" fill="none" stroke="#B07A12" stroke-width="2.5" marker-end="url(#m3)" stroke-dasharray="8,6"/>
-<text x="824.0" y="1279.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">retroalimentación y mejora</text>
-<text x="600.0" y="1308.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Fuentes: Bravo Carrasco (2009, pp. 27-30, 45, 49, 55); Beltrán Sanz et al. (2002, pp. 20, 25-35, 45-46); Medina León et al. (2009, pp. 68-70); Zaratiegui (1999, pp. 82, 85);</text>
-<text x="600.0" y="1327.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Mallar (2010, sección Elementos del proceso); Función Pública (2020, p. 56); Ley 2166, art. 47; Ley 10159, art. 28; Ley 8292, arts. 14 y 18; CM, art. 17, inciso a.</text></svg>
+<text x="600.0" y="1012.0" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">Ciclo de gestión del proceso</text>
+<text x="600.0" y="1030.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">síntesis del libro a partir de Beltrán Sanz et al. (2002), Bravo Carrasco (2009) y Medina León et al. (2009); cada paso cita su fuente</text>
+<rect x="20" y="1044" width="212" height="150" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
+<text x="126.0" y="1063.9" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">1. Identificar y</text>
+<text x="126.0" y="1081.3" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">ordenar</text>
+<text x="126.0" y="1109.9" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">inventario de procesos,</text>
+<text x="126.0" y="1124.9" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">secuencia e interacciones;</text>
+<text x="126.0" y="1139.9" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">mapa junto con el plan</text>
+<text x="126.0" y="1154.9" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">(Beltrán Sanz et al., 2002,</text>
+<text x="126.0" y="1169.9" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">p. 20; Medina León et al.,</text>
+<text x="126.0" y="1184.9" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">2009, p. 70)</text>
+<path d="M 233 1119 L 249 1119" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m1)"/>
+<rect x="252" y="1044" width="212" height="150" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
+<text x="358.0" y="1065.1" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">2. Describir</text>
+<text x="358.0" y="1093.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">diagrama y ficha: misión,</text>
+<text x="358.0" y="1108.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">responsable, límites,</text>
+<text x="358.0" y="1123.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">alcance, indicadores,</text>
+<text x="358.0" y="1138.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">variables de control</text>
+<text x="358.0" y="1153.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">(Beltrán Sanz et al., 2002,</text>
+<text x="358.0" y="1168.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">pp. 25-30; Zaratiegui,</text>
+<text x="358.0" y="1183.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">1999, p. 85)</text>
+<path d="M 465 1119 L 481 1119" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m1)"/>
+<rect x="484" y="1044" width="212" height="150" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
+<text x="590.0" y="1071.4" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">3. Ejecutar y</text>
+<text x="590.0" y="1088.8" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">controlar</text>
+<text x="590.0" y="1117.4" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">operar según lo descrito;</text>
+<text x="590.0" y="1132.4" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">verificar requisitos en</text>
+<text x="590.0" y="1147.4" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">entradas, fases intermedias</text>
+<text x="590.0" y="1162.4" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">y salidas (Beltrán Sanz et</text>
+<text x="590.0" y="1177.4" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">al., 2002, p. 31)</text>
+<path d="M 697 1119 L 713 1119" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m1)"/>
+<rect x="716" y="1044" width="212" height="150" rx="10" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2"/>
+<text x="822.0" y="1080.1" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">4. Seguir y medir</text>
+<text x="822.0" y="1108.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">indicadores comparables en</text>
+<text x="822.0" y="1123.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">el tiempo: capacidad,</text>
+<text x="822.0" y="1138.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">eficacia y eficiencia</text>
+<text x="822.0" y="1153.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">(Beltrán Sanz et al., 2002,</text>
+<text x="822.0" y="1168.7" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">pp. 33-38)</text>
+<path d="M 929 1119 L 945 1119" fill="none" stroke="#1E2A38" stroke-width="3" marker-end="url(#m1)"/>
+<rect x="948" y="1044" width="212" height="150" rx="10" fill="white" stroke="#B07A12" stroke-width="2" stroke-dasharray="7,5"/>
+<text x="1054.0" y="1072.6" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B07A12">5. Mejorar o rediseñar</text>
+<text x="1054.0" y="1101.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">PHVA para cambios</text>
+<text x="1054.0" y="1116.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">graduales; rediseño para</text>
+<text x="1054.0" y="1131.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">cambios mayores (Beltrán</text>
+<text x="1054.0" y="1146.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Sanz et al., 2002, p. 45;</text>
+<text x="1054.0" y="1161.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Bravo Carrasco, 2009, p.</text>
+<text x="1054.0" y="1176.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">45)</text>
+<path d="M 1054.0 1196 L 1054.0 1216 L 126.0 1216 L 126.0 1198" fill="none" stroke="#B07A12" stroke-width="2.5" marker-end="url(#m3)" stroke-dasharray="8,6"/>
+<text x="600.0" y="1236.0" font-size="13.5" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">La gestión de procesos es un proceso continuo (Bravo Carrasco, 2009, p. 55). Toda mejora actúa sobre dos dimensiones: la duración del proceso</text>
+<text x="600.0" y="1254.0" font-size="13.5" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">y la relación entre salidas y entradas (Bravo Carrasco, 2009, p. 49).</text>
+<path d="M 20 1284 L 66 1284" fill="none" stroke="#1E2A38" stroke-width="2.5" marker-end="url(#m1)"/>
+<text x="74.0" y="1289.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">flujo de trabajo</text>
+<path d="M 220 1284 L 266 1284" fill="none" stroke="#1F4E79" stroke-width="2.5" marker-end="url(#m0)"/>
+<text x="274.0" y="1289.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">dirección, requisitos y control</text>
+<path d="M 530 1284 L 576 1284" fill="none" stroke="#4F7942" stroke-width="2.5" marker-end="url(#m2)"/>
+<text x="584.0" y="1289.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">recursos y apoyo</text>
+<path d="M 770 1284 L 816 1284" fill="none" stroke="#B07A12" stroke-width="2.5" marker-end="url(#m3)" stroke-dasharray="8,6"/>
+<text x="824.0" y="1289.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">retroalimentación y mejora</text>
+<text x="600.0" y="1318.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Fuentes: Bravo Carrasco (2009, pp. 27-30, 45, 49, 55); Beltrán Sanz et al. (2002, pp. 20, 25-35, 45-46); Medina León et al. (2009, pp. 68-70); Zaratiegui (1999, pp. 82, 85);</text>
+<text x="600.0" y="1337.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Mallar (2010, sección Elementos del proceso); Función Pública (2020, p. 56); Ley 2166, art. 47; Ley 10159, art. 28; Ley 8292, arts. 14 y 18; CM, art. 17, inciso a.</text></svg>

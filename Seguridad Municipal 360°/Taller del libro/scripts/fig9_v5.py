@@ -103,13 +103,14 @@ tag(s,1170,yn+25,'el procedimiento describe cualquiera de ellos',12.5,anchor='en
 tag(s,1170,yn+43,'en detalle (Bravo Carrasco, 2009, pp. 27-29)',12.5,anchor='end')
 # ciclo de gestión
 yc=yn+92
-text(s,W/2,yc,'Ciclo de gestión del proceso',20,bold=True)
+text(s,W/2,yc-6,'Ciclo de gestión del proceso',20,bold=True)
+text(s,W/2,yc+12,'síntesis del libro a partir de Beltrán Sanz et al. (2002), Bravo Carrasco (2009) y Medina León et al. (2009); cada paso cita su fuente',13,italic=True,fill=INK2)
 cy=[('1. Identificar y ordenar','inventario de procesos, secuencia e interacciones; mapa junto con el plan (Beltrán Sanz et al., 2002, p. 20; Medina León et al., 2009, p. 70)'),
     ('2. Describir','diagrama y ficha: misión, responsable, límites, alcance, indicadores, variables de control (Beltrán Sanz et al., 2002, pp. 25-30; Zaratiegui, 1999, p. 85)'),
     ('3. Ejecutar y controlar','operar según lo descrito; verificar requisitos en entradas, fases intermedias y salidas (Beltrán Sanz et al., 2002, p. 31)'),
     ('4. Seguir y medir','indicadores comparables en el tiempo: capacidad, eficacia y eficiencia (Beltrán Sanz et al., 2002, pp. 33-38)'),
     ('5. Mejorar o rediseñar','PHVA para cambios graduales; rediseño para cambios mayores (Beltrán Sanz et al., 2002, p. 45; Bravo Carrasco, 2009, p. 45)')]
-cw=212; x=20; ycb=yc+16
+cw=212; x=20; ycb=yc+26
 for k,(a,b) in enumerate(cy):
     box(s,x,ycb,cw,150,a,b,fill=AZt if k<4 else 'white',stroke=AZ if k<4 else OR,tcol=AZ if k<4 else OR,tfs=14.5,bfs=12,r=10,sw=2,dash=None if k<4 else '7,5')
     if k<4: flecha(s,f'M {x+cw+1} {ycb+75} L {x+cw+17} {ycb+75}')
