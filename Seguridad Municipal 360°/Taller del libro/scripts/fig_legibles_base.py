@@ -23,9 +23,9 @@ def flecha(s, d, col=INK, sw=3, dash=None):
     m = _mk(s, col); da = f' stroke-dasharray="{dash}"' if dash else ''
     s.add(f'<path d="{d}" fill="none" stroke="{col}" stroke-width="{sw}" marker-end="url(#{m})"{da}/>')
 
-def nota(s, y, t, fs=FB, col=INK2, width=W - 60, italic=True, bold=False, anchor='middle', x=None):
+def nota(s, y, t, fs=None, col=INK2, width=W - 60, italic=True, bold=False, anchor='middle', x=None):
     """Texto centrado con ajuste de línea; devuelve la y siguiente."""
-    x = W / 2 if x is None else x
+    x = W / 2 if x is None else x; fs = fs or FB
     return y + text(s, x, y, t, fs, anchor=anchor, width=width, italic=italic, bold=bold, fill=col)
 
 def titulo(s, y, t, sub=None):
@@ -34,13 +34,13 @@ def titulo(s, y, t, sub=None):
     return y + 6
 
 def seccion(s, y, t, sub=None):
-    y = nota(s, y + 26, t, 23, INK, italic=False, bold=True)
+    y = nota(s, y + 26, t, max(23, FT), INK, italic=False, bold=True)
     if sub: y = nota(s, y, sub, FB, INK2)
     return y
 
-def fila(s, y, items, x0=20, total=W - 40, gap=24, widths=None, tfs=FT, bfs=FB, flechas=False, hmin=0, col_flecha=INK, pad=34):
+def fila(s, y, items, x0=20, total=W - 40, gap=24, widths=None, tfs=None, bfs=None, flechas=False, hmin=0, col_flecha=INK, pad=34):
     """items: (titulo, cuerpo, relleno, trazo[, discontinuo[, color_título]]). Devuelve (y_final, cajas)."""
-    n = len(items)
+    n = len(items); tfs = tfs or FT; bfs = bfs or FB
     if widths is None:
         w = (total - gap * (n - 1)) / n; widths = [w] * n
     h = max([hmin] + [need_h(it[0], it[1], widths[k], tfs, bfs, pad=pad) for k, it in enumerate(items)])
@@ -58,6 +58,7 @@ def leyenda(s, y, items=None):
     items = items or [(INK, None, 'flujo de trabajo'), (AZ, None, 'dirección y control'), (VE, None, 'recursos y apoyo'), (OR, '8,6', 'retroalimentación y mejora')]
     x = 24
     for col, dash, t in items:
+        if x + 54 + len(t) * FB * 0.56 > W - 10: x = 24; y += FB * 1.6
         flecha(s, f'M {x} {y} L {x + 46} {y}', col=col, sw=2.5, dash=dash)
         text(s, x + 54, y + 6, t, FB, anchor='start', fill=INK2)
         x += 54 + len(t) * FB * 0.56 + 34

@@ -10,7 +10,7 @@ defi = ('Conjunto de actividades e interacciones, ordenadas y repetitivas, que t
         'p. 82; Medina León et al., 2009, p. 69). Tiene un responsable y se administra con el ciclo de Deming; cruza los límites entre '
         'dependencias; responde al qué y no al cómo; es dinámico y depende de los recursos, la habilidad y la motivación del personal '
         '(Medina León et al., 2009, pp. 68-69). Cada vez que se activa atiende una solicitud o transacción, y el tiempo es su variable crítica (Bravo Carrasco, 2009, p. 27).')
-y, _ = fila(s, y + 10, [('Proceso', defi, AZt, AZ)], tfs=22)
+y, _ = fila(s, y + 10, [('Proceso', defi, AZt, AZ)], tfs=FT + 2)
 y = seccion(s, y + 8, 'Dirección y control del proceso')
 y, ctl = fila(s, y + 12, [('Objetivo (misión) y alcance', 'para qué existe; primera y última actividad; límites', AZt, AZ),
                           ('Requisitos legales y técnicos', 'Constitución, leyes, reglamentos, acuerdos y normas técnicas adoptadas', AZt, AZ),
@@ -22,7 +22,7 @@ y, anat = fila(s, y, [('Proveedores', 'internos: otros procesos y dependencias. 
                       ('Actividades del proceso', 'cruzan dependencias: la jerarquía no cambia, el flujo es horizontal. Alto nivel: no describe un procedimiento.', AZt, AZ),
                       ('Salidas', 'intermedias o finales: bienes, servicios, información, documentos, decisiones. Agregan valor a quien las recibe', AZm, AZ),
                       ('Destinatarios', 'internos: otro proceso u oficina. Externos: la persona y la colectividad', TEt, TE)],
-               gap=22, flechas=True, tfs=19)
+               gap=22, flechas=True, tfs=FT - 1)
 # carriles de dependencias
 xa, ya, wa, ha = anat[2]
 for k, (x, yy, w, h) in enumerate(ctl):
@@ -63,6 +63,7 @@ y = nota(s, y + 10, 'Continúa en la página siguiente: responsabilidades, nivel
 cierra(s, y, 'c4_proceso_a1.svg')
 
 # ============================================================ A2
+FB, FT = 20.5, 23
 s = nuevo(); y = titulo(s, 0, 'A. Qué es un proceso, cómo funciona y cómo se gestiona (2 de 2)')
 y = seccion(s, y + 4, 'Quién responde por el proceso')
 y, _ = fila(s, y + 12, [('Superior jerárquico', 'atribución jurídica: define los procesos, proyectos, productos y servicios de su dependencia (Ley 2166, art. 47; Ley 10159, art. 28)', GRt, GR, None, INK),
@@ -90,6 +91,7 @@ y = fuentes(s, y + 6, 'Fuentes: Bravo Carrasco (2009, pp. 27-30, 45, 49, 55); Be
 cierra(s, y, 'c4_proceso_a2.svg')
 
 # ============================================================ B1
+FB, FT = 25.5, 27
 s = nuevo(); y = titulo(s, 0, 'B. Fundamento jurídico y sistema de procesos de una municipalidad (1 de 2)', 'El fundamento, en el orden de la obra')
 LJ = [('1. Constitución Política', 'arts. 9, 191, 192, 11, 51, 50 y 56: gobierno responsable, eficiencia, idoneidad, evaluación de resultados y rendición de cuentas, protección especial, bienestar, trabajo digno'),
       ('2. Ley General de la Administración Pública (Ley 6227)', 'arts. 113, 114, 10 y 9: interés público, servicio a cada persona sin trabas injustificadas, interpretación según el fin público, integración del ordenamiento'),
@@ -104,7 +106,7 @@ for k in range(0, 6, 2):
         x, yy, w, h = cj[1]; x0_, _, w0, _ = cj[0]
         flecha(s, f'M {x + w / 2} {y + 2} L {x + w / 2} {y + 18} L {x0_ + w0 / 2} {y + 18} L {x0_ + w0 / 2} {y + 34}', col=AZ, sw=2.5)
         y += 38
-y, _ = fila(s, y + 24, [(None, 'Finalidad: satisfacer el interés público y administrar los intereses y servicios locales, con autonomía, legalidad, eficiencia, eficacia, excelencia, dignidad humana, rendición de cuentas y generación de valor público.', TEt, TE)], bfs=19)
+y, _ = fila(s, y + 24, [(None, 'Finalidad: satisfacer el interés público y administrar los intereses y servicios locales, con autonomía, legalidad, eficiencia, eficacia, excelencia, dignidad humana, rendición de cuentas y generación de valor público.', TEt, TE)], bfs=FB + 1)
 crit = ('Legalidad (CP, art. 11; LGAP, art. 11) · Calidad técnica (LGAP, art. 16) · Continuidad, eficiencia, adaptación e igualdad (LGAP, art. 4) · '
         'Accesibilidad (Ley 7600, art. 4) · Oportunidad: plazos legales y de entrega (Ley 10159, art. 29) · Eficacia y economía (Ley 8422, art. 3) · '
         'Satisfacción de las personas usuarias, cuando corresponda. La satisfacción mide la calidad del servicio y no sustituye la legalidad: una denegatoria motivada puede ser una salida conforme.')
@@ -114,6 +116,7 @@ y = nota(s, y + 10, 'Continúa en la página siguiente: el sistema de procesos.'
 cierra(s, y, 'c4_proceso_b1.svg')
 
 # ============================================================ B2
+FB, FT = 20.5, 22.5
 s = nuevo(); y = titulo(s, 0, 'B. Fundamento jurídico y sistema de procesos de una municipalidad (2 de 2)', 'Sistema de procesos (ejemplo ilustrativo)')
 G = [('Estratégicos', 'Fijar políticas y prioridades del cantón · Planificar el desarrollo (plan de desarrollo, plan anual operativo) · Formular y aprobar el presupuesto con el plan · Dirigir y coordinar · Rendir cuentas', (AZm, AZ)),
      ('Sustantivos u operativos', 'Prestar servicios (residuos, aseo de vías, parques) · Resolver solicitudes (licencias, permisos) · Mantener la red vial cantonal · Proteger el ambiente · Atender otras necesidades según las competencias', (AZt, AZ)),

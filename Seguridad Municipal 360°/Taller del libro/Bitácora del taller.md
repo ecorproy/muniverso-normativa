@@ -2485,3 +2485,9 @@ Responde a tres observaciones de la evaluación.
 - Figuras 9 y 13: rediseño con el mismo contenido, cada panel en dos páginas («1 de 2» y «2 de 2»), letra mínima de 18 px (6,8 pt; antes 4,2 a 4,5 pt). Generadores fig9_v6.py y fig13_v5.py sobre fig_legibles_base.py. En la figura 13 B, el paso de una página a otra se marca con recuadros de enlace («viene de 4», «va a 8»).
 - Figuras de caso de los temas 8 y 31 a 16 cm (antes 12,8 y 14,8 cm).
 - Tomo I 632 páginas en LibreOffice (≈584 en Word); Tomo II 517. Auditoría de la división sin diferencias: 4873 textos y 156 imágenes.
+
+## 29 de noviembre de 2026: espacios en blanco (Word final104)
+- Páginas de las figuras 9 y 13 que quedaban cortas: letra mayor en esas páginas (hasta 27,5 px) para que cada una llene la página; mismo contenido.
+- `huecos_v2.py`: detecta en los PDF de los tomos las páginas con más del 18 % en blanco antes de una figura y aplica, en este orden, adelantar texto, adelantar la figura (hasta tres párrafos, o hasta siete si no hay otra salida) o reducirla (no menos del 88 %; nunca las figuras ajustadas a letra mínima). Dos pasadas: 18 figuras reubicadas en ambos tomos.
+- `optimiza_huecos.py`: en el capítulo 4 prueba cada posición posible de cada figura con LibreOffice y conserva la que deja menos blanco. La figura 13 B vuelve a quedar con sus dos páginas juntas.
+- Resultado medido en LibreOffice: de unos 24 huecos causados por figuras quedan 4 en el Tomo I (págs. 21, 111, 121 y 128, entre 4,4 y 7,6 cm), que ninguna reubicación mejora; los demás blancos son finales de tema o capítulo y portadillas de cuadrante. Tomo I 627 páginas; Tomo II 513. Índices sin desajustes; auditoría de la división sin diferencias.

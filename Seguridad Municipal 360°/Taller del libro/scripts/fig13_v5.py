@@ -4,6 +4,7 @@ B1: obligaciones del superior y de la jefatura. B2: obligaciones de cada persona
 exec(open('/home/claude/adenda_scripts/fig_legibles_base.py').read())
 
 # ============================================================ A1
+FB, FT = 21, 23
 s = nuevo(); y = titulo(s, 0, 'A. De la actividad municipal a los productos, servicios y resultados (1 de 2)')
 TPRO = 'actividades interrelacionadas que utilizan o transforman entradas para generar salidas previstas'
 TPRY = 'esfuerzo temporal organizado para alcanzar objetivos y resultados específicos, con plazo'
@@ -16,7 +17,7 @@ box(s, 420, ya + hp + 56, 330, hp, 'Proyecto', TPRY, fill=AZt, stroke=AZ, tcol=A
 for yy in (ya + hp / 2, ya + hp + 56 + hp / 2): flecha(s, f'M {xa + wa + 2} {yy} L 417 {yy}')
 flecha(s, f'M 450 {ya + hp + 2} L 450 {ya + hp + 53}', col=VE, sw=2.5); flecha(s, f'M 720 {ya + hp + 54} L 720 {ya + hp + 3}', col=VE, sw=2.5)
 text(s, 585, ya + hp + 34, 'no se excluyen', FB, italic=True, fill=VE)
-box(s, 790, ya, 390, ha, 'Salidas verificables', 'intermedias (las usa una actividad posterior del proceso) o finales (cierran el proceso; su destinatario puede ser interno o externo)', fill=AZm, stroke=AZ, tcol=AZ, tfs=21, bfs=FB, r=12, sw=3)
+box(s, 790, ya, 390, ha, 'Salidas verificables', 'intermedias (las usa una actividad posterior del proceso) o finales (cierran el proceso; su destinatario puede ser interno o externo)', fill=AZm, stroke=AZ, tcol=AZ, tfs=FT + 1, bfs=FB, r=12, sw=3)
 for yy in (ya + hp / 2, ya + hp + 56 + hp / 2): flecha(s, f'M 752 {yy} L 787 {yy}')
 y = ya + ha
 y, _ = fila(s, y + 22, [('Bienes', 'la acera construida', 'white', AZ), ('Servicios', 'la recolección de residuos', 'white', AZ),
@@ -27,7 +28,7 @@ y = seccion(s, y + 4, 'Los momentos de una salida')
 mom = [('Se genera', None, AZt, AZ), ('Se verifica', '¿cumple los requisitos legales y técnicos?', AMt, AM),
        ('Se entrega o presta', 'al destinatario inmediato', AZt, AZ), ('Puede usarse', 'no toda salida requiere uso posterior', TEt, TE, '6,5'),
        ('Puede producir efectos', 'no siempre los previstos', TEt, TE, '6,5')]
-y, cm = fila(s, y + 16, mom, flechas=True, gap=26, tfs=19)
+y, cm = fila(s, y + 16, mom, flechas=True, gap=26, tfs=FT - 1)
 x0_, _, w0, _ = cm[0]; x1_, _, w1, _ = cm[1]
 text(s, x1_ + w1 + 4, cm[1][1] + cm[1][3] / 2 - 10, 'sí', FB, anchor='start', italic=True, fill=INK2)
 flecha(s, f'M {x1_ + w1 / 2} {y + 2} L {x1_ + w1 / 2} {y + 22} L {x0_ + w0 / 2} {y + 22} L {x0_ + w0 / 2} {y + 4}', dash='6,5', sw=2.5)
@@ -41,6 +42,7 @@ y = nota(s, y + 10, 'Continúa en la página siguiente: de lo entregado al valor
 cierra(s, y, 'c4_contraste_a1.svg')
 
 # ============================================================ A2
+FB, FT = 27.5, 29
 s = nuevo(); y = titulo(s, 0, 'A. De la actividad municipal a los productos, servicios y resultados (2 de 2)')
 y = seccion(s, y + 4, 'De lo entregado al valor público')
 y, cr = fila(s, y + 16, [('Productos y servicios entregados', 'cobertura y cantidad', AZt, AZ), ('Resultados', 'cambios en la situación de las personas', TEt, TE),
@@ -51,7 +53,7 @@ vp = ('Valor público: "capacidad de la Administración Pública para dar respue
       'ofreciendo bienes y servicios eficientes, de calidad e inclusivos, promoviendo oportunidades, dentro de un contexto democrático" (Ley 10159, art. 5, inciso w)')
 ych = y
 y, cv = fila(s, y + 46, [(None, 'Factores externos y otros actores: otras instituciones, la economía, el clima, la conducta de la propia población', 'white', AM, '5,4'),
-                         ('Contribución al valor público', vp, VEt, VE)], widths=[250, 886], gap=24)
+                         ('Contribución al valor público', vp, VEt, VE)], widths=[340, 796], gap=24)
 xf, yf_, wf, hf = cv[0]; xv, yv, wv, hv = cv[1]
 ym = ych + 20
 flecha(s, f'M {xf + wf / 2} {yf_ - 2} L {xf + wf / 2} {ym} L {cr[2][0] + cr[2][2] * 0.25} {ym} L {cr[2][0] + cr[2][2] * 0.25} {ych + 3}', col=AM, sw=2.5, dash='5,4')
@@ -70,6 +72,7 @@ y = fuentes(s, y, 'Fuentes: Bravo Carrasco (2009, pp. 27-30); Beltrán Sanz et a
 cierra(s, y, 'c4_contraste_a2.svg')
 
 # ============================================================ B: obligaciones
+FB, FT = 18, 20
 CW = 372; GX = 22; CX = [20, 20 + CW + GX, 20 + 2 * (CW + GX)]
 GRAVE = 'incumplimiento tipificado legalmente como falta grave; su determinación requiere procedimiento y responsabilidad acreditada'
 
@@ -116,7 +119,7 @@ mid_t = 'para homogeneizar métodos de evaluación y sistemas de información, �
 h1 = max(ob_h(*d1), need_h('Lineamientos de Mideplán', mid_t, CW, 19, FB, pad=30))
 yc = y; ysup = y; carril(s, yc, h1 + 62, 'Superior de la dependencia', GRt, GR)
 b1 = ob(s, 1, CX[0], yc + 46, *d1, stroke=INK, h=h1)
-box(s, CX[2], yc + 46, CW, h1, 'Lineamientos de Mideplán', mid_t, fill='white', stroke=GR, tcol=INK, tfs=19, bfs=FB, r=10, sw=2, dash='5,4')
+box(s, CX[2], yc + 46, CW, h1, 'Lineamientos de Mideplán', mid_t, fill='white', stroke=GR, tcol=INK, tfs=FT - 1, bfs=FB, r=10, sw=2, dash='5,4')
 y = yc + h1 + 62 + 12
 # carril jefatura
 d2 = ('Distribuir a todo el personal', 'asignar y distribuir a todas las personas servidoras entre los procesos, proyectos, productos y servicios de la dependencia', 'L2166, art. 48 · L10159, art. 29')
@@ -174,7 +177,7 @@ b6 = ob(s, 6, CX[1], yc + 58, *d6, stroke=TE)
 b7 = ob(s, 7, CX[1], b6[1] + b6[3] + G, *d7, grave=True, stroke=TE)
 hc = need_h('Condición de 6 y 7', cond, CW, 19, FB, pad=34)
 bc = (CX[2], b6[1] + 40, CW, hc)
-box(s, *bc, 'Condición de 6 y 7', cond, fill=AMt, stroke=AM, tcol=AM, tfs=19, bfs=FB, r=10, sw=2.5, dash='7,5')
+box(s, *bc, 'Condición de 6 y 7', cond, fill=AMt, stroke=AM, tcol=AM, tfs=FT - 1, bfs=FB, r=10, sw=2.5, dash='7,5')
 flecha(s, f'M {CX[2] - 3} {bc[1] + hc / 2} L {CX[1] + CW + 13} {bc[1] + hc / 2}', col=AM, sw=2.5)
 flecha(s, f'M {b5[0] + b5[2] + 2} {b6[1] + 50} L {CX[1] - 13} {b6[1] + 50}')
 flecha(s, f'M {b6[0] + b6[2] / 2} {b6[1] + b6[3] + 2} L {b7[0] + b7[2] / 2} {b7[1] - 3}')
