@@ -2472,3 +2472,10 @@ Responde a tres observaciones de la evaluación.
 
 - «Lo esencial del cuadrante» para Vida (temas 1 a 9) y Dignidad (temas 10 a 18), después de su portada, con la misma forma que las de los cuadrantes III y IV. Los cuatro cuadrantes quedan iguales.
 - Tomo I: 628 páginas en LibreOffice (unas 580 en Word). 152 imágenes en la obra.
+
+## 29 de noviembre de 2026: precisiones de alcance y cierre editorial (Word final102)
+- Cap. 3, «Lo que se mide y lo que corresponde»: el índice ya no «mide con validez»; ahora evalúa la gestión de los servicios dentro de su objeto y alcance metodológico, sin extender sus conclusiones a todo el mandato constitucional municipal. La nota perfecta expresa el máximo cumplimiento de los criterios del instrumento. Las cuatro situaciones llevan su calificación (cumplimiento, cumplimiento defectuoso, posible actuación contraria al ordenamiento, posible omisión antijurídica) y la advertencia de que la calificación definitiva depende de las circunstancias, las competencias y la exigibilidad del deber. «Válido para su objeto» y «miden con rigor» se alinearon; también la séptima tesis de la introducción.
+- Figura 16: leyenda con las cuatro calificaciones, cuadro de la nota perfecta reformulado y letra mínima de 19 px (7,2 pt impresa).
+- Matriz de operacionalización: columnas nuevas de titular de la obligación, condiciones de exigibilidad y criterio de interpretación (brecha de medición, ausencia de evidencia e incumplimiento jurídico). Las 38 fichas de los temas 1 a 18 con fundamento genérico citan ahora su fuente legal y constitucional. No se agregaron indicadores.
+- Cierre editorial: índices generales de ambos tomos cotejados con las páginas (89 y 37 entradas, sin desajustes); figuras 1 a 19 en orden y todas citadas en el texto; referencias a temas, capítulos y anexos coherentes; verificador de citas sin errores nuevos; auditoría de referencias igual a la línea base (2 y 3 por los enlaces de NexusPJ del TCA). Tomo I 628 páginas (LibreOffice) y Tomo II 516.
+- Pendiente del autor: texto del prólogo (página en blanco desde final59) y legibilidad impresa de las figuras 6, 9 y 13.

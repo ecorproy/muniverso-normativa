@@ -22,7 +22,7 @@ text(s, 60, 62, 'Lo que jurídicamente corresponde', 26, anchor='start', bold=Tr
 text(s, 60, 92, 'los deberes determinables de cada municipalidad', 20, anchor='start', italic=True, fill=INK2)
 s.add(f'<ellipse cx="330" cy="350" rx="230" ry="170" fill="{VEt}" stroke="{VE}" stroke-width="4"/>')
 text(s, 330, 250, 'Lo que hoy se mide', 25, bold=True, fill=VE)
-text(s, 330, 280, 'los servicios que la municipalidad presta, dentro del objeto del índice', 18, italic=True, fill=INK2, width=330)
+text(s, 330, 280, 'los servicios que la municipalidad presta, dentro del objeto del índice', 19, italic=True, fill=INK2, width=330)
 def marca(x, y, n, col):
     s.add(f'<circle cx="{x}" cy="{y}" r="26" fill="{col}"/>'); text(s, x, y + 9, str(n), 26, bold=True, fill='white')
 marca(250, 380, 1, VE); marca(410, 380, 2, AM)
@@ -32,18 +32,18 @@ s.add(f'<rect x="870" y="160" width="300" height="230" rx="22" fill="{GRt}" stro
 text(s, 1020, 200, 'Lo que no corresponde', 22, bold=True, fill=GR, width=270)
 marca(1020, 290, 3, GR)
 y = 620
-filas = [(1, VE, 'Hacer bien lo que corresponde', 'El índice lo capta en los servicios que evalúa.'),
-         (2, AM, 'Hacerlo mal', 'El índice lo capta en parte: ejecución y evaluación.'),
-         (3, GR, 'Hacer lo que no corresponde', 'El índice no lo mide, ni pretende medirlo.'),
-         (4, RO, 'Dejar de hacer lo que corresponde', 'El índice no puede verlo: el servicio que no se presta no entra en la nota.')]
+filas = [(1, VE, 'Hacer correctamente lo que corresponde: cumplimiento', 'El índice lo capta en los servicios que evalúa.'),
+         (2, AM, 'Hacer incorrectamente lo que corresponde: cumplimiento defectuoso', 'El índice lo capta en parte: ejecución y evaluación.'),
+         (3, GR, 'Hacer lo que jurídicamente no corresponde: posible actuación contraria al ordenamiento', 'No es objeto del índice.'),
+         (4, RO, 'No hacer lo que jurídicamente corresponde: posible omisión antijurídica', 'El índice no puede verlo: el servicio que no se presta no entra en la nota.')]
 for n, col, t, b in filas:
     marca(60, y + 26, n, col)
-    text(s, 105, y + 22, t, 22, anchor='start', bold=True, fill=col if col != GR else INK)
-    text(s, 105, y + 50, b, 20, anchor='start', fill=INK2, width=1050)
-    y += 74
+    ht = text(s, 105, y + 22, t, 22, anchor='start', bold=True, fill=col if col != GR else INK, width=1050)
+    text(s, 105, y + 22 + ht + 2, b, 20, anchor='start', fill=INK2, width=1050)
+    y += 52 + ht
 y += 16
-hb = need_h('La prueba del cien por ciento', 'Una nota perfecta prueba lo que está dentro del óvalo. No dice nada de lo que queda fuera de él: para verlo hay que partir del deber, su titular y su exigibilidad.', 1140, 23, 20, pad=28)
-box(s, 30, y, 1140, hb, 'La prueba del cien por ciento', 'Una nota perfecta prueba lo que está dentro del óvalo. No dice nada de lo que queda fuera de él: para verlo hay que partir del deber, su titular y su exigibilidad.', fill=AMt, stroke=AM, tcol=AM, tfs=23, bfs=20, dash='10,7')
+hb = need_h('La prueba del cien por ciento', 'Una nota perfecta expresa el máximo cumplimiento de los criterios del instrumento, dentro del óvalo. No dice nada de lo que queda fuera de él. La calificación jurídica definitiva depende de las circunstancias, las competencias y la exigibilidad del deber.', 1140, 23, 20, pad=28)
+box(s, 30, y, 1140, hb, 'La prueba del cien por ciento', 'Una nota perfecta expresa el máximo cumplimiento de los criterios del instrumento, dentro del óvalo. No dice nada de lo que queda fuera de él. La calificación jurídica definitiva depende de las circunstancias, las competencias y la exigibilidad del deber.', fill=AMt, stroke=AM, tcol=AM, tfs=23, bfs=20, dash='10,7')
 s.h = y + hb + 20; png(s, 'med_universo')
 
 # ---------- Figura 18. Cómo leer una fila de la matriz del anexo A ----------
@@ -97,8 +97,8 @@ val = [('Línea de base', 'antes de aplicar'), ('Indicadores', 'seleccionados co
 vy = 30
 text(s, vx + vw / 2, vy + 24, 'Validación', 24, bold=True, fill=AM); vy += 44
 for t, b in val:
-    h = need_h(t, b, vw - 20, 19, 17, pad=18)
-    box(s, vx, vy, vw, h, t, b, fill=AMt, stroke=AM, tcol=AM, tfs=19, bfs=17, sw=2)
+    h = need_h(t, b, vw - 20, 20, 19, pad=18)
+    box(s, vx, vy, vw, h, t, b, fill=AMt, stroke=AM, tcol=AM, tfs=20, bfs=19, sw=2)
     vy += h + 8
 y = max(y, vy) + 26
 box(s, 30, y, 40, 26, None, None, fill=AZt, stroke=AZ, r=4, sw=2); text(s, 80, y + 20, 'obligación jurídica', 19, anchor='start', fill=INK2)
@@ -118,8 +118,8 @@ def sintesis(n, titulo, centro, items, col, colt):
     for i, (t, b) in enumerate(items):
         a = math.radians(-90 + i * 360 / k); x = cx + Rx * math.cos(a); y = cy + Ry * math.sin(a)
         s.add(f'<line x1="{cx+118*math.cos(a):.0f}" y1="{cy+118*math.sin(a):.0f}" x2="{x:.0f}" y2="{y:.0f}" stroke="{col}" stroke-width="3"/>')
-        w = 310; h = need_h(t, b, w, 21, 18, pad=24)
-        box(s, x - w / 2, y - h / 2, w, h, t, b, fill='white', stroke=col, tcol=col, tfs=21, bfs=18)
+        w = 320; h = need_h(t, b, w, 22, 19, pad=24)
+        box(s, x - w / 2, y - h / 2, w, h, t, b, fill='white', stroke=col, tcol=col, tfs=22, bfs=19)
     s.h = cy + Ry + 110; png(s, n)
 c3, c3t, _ = Q[3]; c4, c4t, _ = Q[4]
 sintesis('sint_cuadrante3', 'Protección especial: quien más necesita', ('Protección especial', 'temas 19 a 27'), [

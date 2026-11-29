@@ -114,3 +114,6 @@ Matriz de contrastación (Consolidación científica, 20 columnas, 36 filas; gen
 
 Verificadas: IGSM 2025, informe y fichas (texto local); intro, cap. 2, cap. 3, cap. 4, conclusión y anexo A (final97).
 Pendientes: metodología completa del IGSM; instrumentos anteriores (índice financiero-presupuestario de 2006 en fuente primaria; Índice de Gestión Municipal y sus ediciones); otros instrumentos (IFAM, MIDEPLAN, Defensoría); literatura metodológica sobre validez de contenido e incentivos de la medición.
+
+## Decisión 32 (29-11-2026): precisiones de alcance, cuatro situaciones, fichas y cierre editorial
+Instrucción escrita del autor, puntos 1 a 5. No corresponde certificar la validez científica de un instrumento sin validación independiente: el libro dice que el índice evalúa dentro de su objeto y alcance. Las cuatro situaciones se califican sin crear apartado nuevo. Las fichas completan sus ocho elementos con las columnas existentes y tres nuevas. Ejecutada en Word final102.
