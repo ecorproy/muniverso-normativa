@@ -4,8 +4,10 @@ Proyecto: incorporar a los dos tomos el fundamento epistemológico de la medici�
 
 ## Estado
 
-- Fase 0 (lectura y reconocimiento): diagnóstico presentado el 29-11-2026. En espera de respuesta del autor.
-- Fases 1 a 10: no iniciadas.
+- Fase 0: aprobada por el autor (29-11-2026).
+- Fase 1 (investigación jurídica y doctrinal): hallazgos presentados el 29-11-2026. En espera de respuesta del autor.
+- Fase 2: limitada a los instrumentos vigentes, sin reconstrucción histórica (decisión 3).
+- Fases 3 a 10: no iniciadas.
 - Ningún tomo modificado en este proyecto.
 
 ## Hallazgos de la fase 0 (evidencia documental)
@@ -20,7 +22,20 @@ Proyecto: incorporar a los dos tomos el fundamento epistemológico de la medici�
 
 | N.° | Fase | Pregunta | Respuesta | Decisión | Afecta | Estado |
 |---|---|---|---|---|---|---|
-| — | 0 | (preguntas 1 a 5 del diagnóstico) | pendiente | — | — | — |
+| 1 | 0 | ¿Comparte el diagnóstico? | Compartido | La séptima tesis existe; lo nuevo es el fundamento epistemológico, la prueba del cien por ciento y la omisión no captada | Cap. 3, intro, conclusión, anexos | Aprobada |
+| 2 | 0 | Formulación base de la séptima tesis | Compartido | Síntesis: «lo que hoy se mide no abarca todo lo que es exigible» | Intro, conclusión | Aprobada, sin redactar |
+| 3 | 0 | Universo y profundidad histórica | «Sin la historia» | Solo instrumentos vigentes; sin reconstrucción histórica | Fase 2, conclusión | Aprobada |
+| 4 | 0 | Techo de extensión | «Compartido pero se puede llegar a 600» | Tomo I puede llegar a 600 páginas (Word); propuesta de 3-4 páginas en cap. 3 aceptada como orientación | Tomo I | Aprobada |
+| 5 | 0 | Fuentes metodológicas | Sin respuesta expresa | Se pregunta de nuevo en la fase 1 | — | Pendiente |
+| 6 | 0 | Norte del proyecto (formulado por el autor) | «No basta con medir qué tan bien hacen las municipalidades lo que hacen. También debemos determinar si están haciendo todo aquello que jurídicamente les corresponde hacer» | Criterio rector de todas las fases | Todo | Aprobada |
+
+## Hallazgos de la fase 1
+
+1. Leiva Poveda (2016), conclusiones: su segunda trampa es la del parámetro rico. Tomar como medida a las municipalidades con grandes recursos haría que las demás «sean cuestionadas por su incapacidad … por incurrir en conductas omisivas». El norte del proyecto choca con esa advertencia si el parámetro de la omisión es un modelo uniforme. No choca si el parámetro es el deber jurídicamente determinable de cada municipalidad. El cap. 3 ya da esa respuesta («La segunda advertencia merece una respuesta aparte»).
+2. Leiva (2016), apartado III: describe cinco controles no jerárquicos y un «desproporcionado control en vía administrativa». Riesgo: un sistema de medición de omisiones podría leerse como otro control sobre la autonomía. Debe presentarse como herramienta de la propia municipalidad (anexo B), no como control externo.
+3. Sala Constitucional: lo local se determina por ley o caso por caso (voto 1997-006469, cons. IV); reserva genérica de competencia (voto 1999-005445). En los votos de servicios (temas 28 a 30), la Sala mide el cumplimiento por el resultado material en la persona, no por la diligencia de la oficina.
+4. Evidencia documental de efectos de la medición (no causal): la Ley 9848, art. 10, usó la clasificación en los grupos C y D del Índice de Gestión Municipal 2018 de la Contraloría como criterio legal de exención. Los reglamentos de Alajuelita (2018) y Puriscal (2019) declaran que se dictan o se organizan para cumplir requisitos de ese índice.
+5. No se halló en la colección ninguna sentencia ni dictamen que se pronuncie sobre el alcance de los índices de la Contraloría frente al art. 169.
 
 ## Fuentes
 
