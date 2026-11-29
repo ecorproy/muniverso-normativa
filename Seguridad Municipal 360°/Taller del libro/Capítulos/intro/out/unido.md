@@ -54,7 +54,7 @@ La primera estación está bajo tierra. El capítulo 1, La red, muestra lo que n
 
 La segunda estación es el texto. El capítulo 2 lee el artículo 169 de la Constitución con quienes lo han aplicado desde 1949: el legislador, la Sala Constitucional, la Procuraduría General de la República, la Sala Primera y la doctrina. De esa lectura sale una regla: lo local es una reserva constitucional a favor del Gobierno Municipal, sin lista, que se precisa caso por caso.
 
-La tercera estación es el concepto. El capítulo 3 propone una definición de lo local y la dibuja como una célula. En su núcleo pone a dos personas, la que necesita el servicio y la que lo presta, y alrededor de ellas ordena los treinta y seis temas en cuatro cuadrantes. Ahí recibe su nombre la Seguridad Municipal 360°.
+La tercera estación es el concepto. El capítulo 3 propone una definición de lo local y la dibuja como una célula. En su núcleo pone a dos personas, la que necesita el servicio y la que lo presta, y alrededor de ellas ordena los treinta y seis temas en cuatro cuadrantes. Ahí recibe su nombre la Seguridad Municipal 360°, y ahí se explica qué puede concluirse cuando lo que se mide se compara con lo que corresponde.
 
 La cuarta estación es la persona. El capítulo 4 explica qué se deben esas dos personas: el derecho de quien recibe el servicio a que funcione bien, el deber de quien lo presta, la manera de medir su desempeño y la cadena de obligaciones que va de la Constitución a cada persona servidora.
 

@@ -2450,3 +2450,11 @@ Responde a tres observaciones de la evaluación.
 - Capítulo 4: tercer riesgo de medir por productos (medir solo lo que existe).
 - Conclusión y anexos A y B: coherencia con la séptima tesis, pregunta abierta sobre la circularidad, remisión a la matriz de contrastación, omisiones en el paso 2.
 - Índices: siete entradas nuevas y siete unidades agregadas (1563 relaciones). Tomo I 626 páginas en LibreOffice; Tomo II 512.
+
+## final99 — Auditoría de incongruencias (fase 9, parte mecánica)
+
+- «Termina con una sección *Lo que hoy se mide*» era inexacto (la sección va antes de la conclusión): corregido en el anexo A y en el cap. 3.
+- Cap. 3: la Sala mide por la solución material «en los votos sobre servicios que recorre este libro»; el índice del Estado de la Nación sí parte de la ley de residuos (excepción explícita); «Lo que este capítulo reúne» anuncia el apartado nuevo.
+- Cap. 4: «el índice de gestión de servicios» en lugar de «los instrumentos vigentes».
+- Introducción, tercera estación: anuncia la comparación entre lo medido y lo que corresponde.
+- Mapa del cap. 3: listaba 10 de los 14 apartados desde versiones anteriores; regenerado con los 15 actuales y filas sin solapes.
