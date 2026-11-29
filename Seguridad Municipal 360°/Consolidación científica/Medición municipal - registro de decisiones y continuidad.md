@@ -5,7 +5,8 @@ Proyecto: incorporar a los dos tomos el fundamento epistemológico de la medici�
 ## Estado
 
 - Fase 0: aprobada por el autor (29-11-2026).
-- Fase 1 (investigación jurídica y doctrinal): hallazgos presentados el 29-11-2026. En espera de respuesta del autor.
+- Fase 1: aprobada en lo esencial (decisiones 7 a 10). Preguntas 5 y 6 (Leiva 2018 en el cap. 2; cap. 12 del ABC como fundamento de la omisión) sin respuesta.
+- Fase 2 (instrumentos vigentes y método): hallazgos presentados el 29-11-2026. En espera de respuesta del autor.
 - Fase 2: limitada a los instrumentos vigentes, sin reconstrucción histórica (decisión 3).
 - Fases 3 a 10: no iniciadas.
 - Ningún tomo modificado en este proyecto.
@@ -27,6 +28,10 @@ Proyecto: incorporar a los dos tomos el fundamento epistemológico de la medici�
 | 3 | 0 | Universo y profundidad histórica | «Sin la historia» | Solo instrumentos vigentes; sin reconstrucción histórica | Fase 2, conclusión | Aprobada |
 | 4 | 0 | Techo de extensión | «Compartido pero se puede llegar a 600» | Tomo I puede llegar a 600 páginas (Word); propuesta de 3-4 páginas en cap. 3 aceptada como orientación | Tomo I | Aprobada |
 | 5 | 0 | Fuentes metodológicas | Sin respuesta expresa | Se pregunta de nuevo en la fase 1 | — | Pendiente |
+| 7 | 1 | Parámetro de la omisión | «El deber determinable de cada municipalidad, nunca la comparación con otra» | Aprobado | Cap. 3, anexo B, conclusión | Aprobada |
+| 8 | 1 | Naturaleza de la identificación de omisiones | «Herramienta propia de la municipalidad y no un control externo» | Aprobado | Cap. 3, anexo B | Aprobada |
+| 9 | 1 | Ley 9848 y reglamentos de Alajuelita y Puriscal | «Usar oraciones» | En pocas oraciones, como evidencia de efectos, sin historia | Cap. 3 o conclusión | Aprobada |
+| 10 | 1 | Literatura metodológica | «AUTORIZADA» | Buscar y citar solo lo leído en texto completo | Fases 2 a 6 | Aprobada |
 | 6 | 0 | Norte del proyecto (formulado por el autor) | «No basta con medir qué tan bien hacen las municipalidades lo que hacen. También debemos determinar si están haciendo todo aquello que jurídicamente les corresponde hacer» | Criterio rector de todas las fases | Todo | Aprobada |
 
 ## Hallazgos de la fase 1
@@ -45,6 +50,28 @@ Archivo «Libro_ABC_Estructurado.docx» (163.000 palabras, 40 capítulos). Copia
 - Capítulo 33: extinción de la Sección Tercera (julio de 2023), ya citada en el cap. 2 del Tomo I.
 - Capítulo 12 (A, «Diferenciación conceptual entre silencio negativo y conducta omisiva»): TCA III 365-2019; la conducta omisiva es incumplimiento del deber legal de resolver y se rige por las reglas de inactividad, no por las del acto presunto.
 - Discrepancia: el cap. 2 del Tomo I enumera los cinco controles de 2016 y no menciona la lista de 2018.
+
+## Hallazgos de la fase 2
+
+IGSM 2025 (CGR, DFOE, Área de Fiscalización para el Desarrollo Local; informe DFOE-LOC-SGP-00002-2025; guía para el enlace municipal, versión web sin fecha):
+- Objetivo: «determinar el estado de la gestión de los principales servicios municipales», según el marco normativo, técnico y de buenas prácticas; propósito principal del modelo: el nivel de madurez de cada gobierno local.
+- 159 indicadores y prácticas; 10 servicios; ejes de salubridad pública, desarrollo urbano y servicios sociales; servicios básicos (84 municipalidades) y diversificados (agua potable, ZMT, seguridad y vigilancia, con subíndices).
+- Etapas: planificación 50 %, ejecución 30 %, evaluación 20 %; cada ítem pesa igual dentro de su etapa.
+- Regla clave (guía, p. 6): «En caso de que la Municipalidad no brinde algún servicio, ya sea de los incluidos como básicos o de diversificados, esto no afectará la evaluación para el Índice, ya que solo se evaluarán los servicios que son ofrecidos por la institución.»
+- Fuente: respuestas del enlace municipal con expediente digital; la CGR puede pedir respaldo y, si no se aporta, el ítem cuenta como negativa.
+- Fundamento legal no declarado en el informe ni en la guía revisados. Probable: Ley 7428, art. 17 (control de eficiencia, «de acuerdo con la disponibilidad de sus recursos»). Pendiente de confirmar.
+- El informe declara también que el índice «permite conocer si están respondiendo bien a las necesidades de la población», dentro de los servicios que evalúa.
+
+ICM 2026 (CGR): cumplimiento de las disposiciones y órdenes de la CGR de los dos años anteriores; eficacia, eficiencia, estrategia y gestión de datos, cultura y liderazgo.
+
+Otros ya usados en el libro: PEN 2026 (residuos, encuesta telefónica de percepción, 73 de 91 gobiernos locales), IFAM (fichas cantonales), MIDEPLAN (índice cantonal de desarrollo sostenible 2022, advierte contra comparaciones simplistas), Consejo para la Promoción de la Competitividad 2026. Nuevo, aportado por el autor: Índice Cantonal de Seguridad Ciudadana 2025 (Observatorio de la Violencia, junio de 2026), tasas de delitos por 100.000 habitantes.
+
+Literatura metodológica (texto completo, copia local en fuentes/metodologia, fuera del repositorio):
+- AERA, APA y NCME (2014), Standards for Educational and Psychological Testing: validez = grado en que la evidencia y la teoría sostienen las interpretaciones de los puntajes para los usos propuestos (p. 11); subrepresentación del constructo (p. 12); casi todas las pruebas omiten elementos que algunos usuarios creen que deberían medirse, y quien propone una interpretación distinta de la del desarrollador carga con la evidencia (p. 13); evidencia de contenido: representación y relevancia del dominio (p. 14).
+- Sireci y Faulkner-Bond (2014), Psicothema, 26(1), 100-107: cuatro elementos de la evidencia de contenido: definición, representación y relevancia del dominio, y proceso de construcción (p. 101).
+- Campbell (1976/2011), Journal of MultiDisciplinary Evaluation, 7(15), 3-43: cuanto más se usa un indicador cuantitativo para decidir, más sujeto queda a presiones de corrupción y más distorsiona el proceso que vigila (p. 34); las tasas de delito reflejan en parte la actividad policial (p. 35).
+- Bonnefoy y Armijo (2005), CEPAL/ILPES, Serie Manuales 45: predominio de indicadores de insumo y producto por ser más fáciles de construir (p. 28); listas de indicadores intermedios que no informan sobre lo relevante (p. 74); incentivos perversos (p. 76).
+- Pertinencia: los Standards son para pruebas; se usa solo la lógica de la validez como propiedad de la interpretación, no su estadística. No se consiguió texto completo de Bevan y Hood (2006).
 
 ## Fuentes
 
