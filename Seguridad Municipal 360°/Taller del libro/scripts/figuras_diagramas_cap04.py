@@ -34,7 +34,7 @@ P=[('Identificar los procesos de cada tema','Responsable: cada superior (Ley 101
    ('Escribir la ficha de cada proceso','Objetivo, entradas, salidas, responsable e indicadores (Zaratiegui, 1999, p. 85).','met'),
    ('Asignar personas y plazos','Al inicio del año, con plazos de entrega y tiempo estimado (Ley 10159, art. 29).','ley'),
    ('Medir y registrar','Indicadores cuantitativos de metas individuales de servicios prestados y productos (Ley 10159, art. 28); sistema informático al día (art. 29).','ley'),
-   ('Calificar','80 % metas y 20 % competencias (Ley 2166, art. 48), con la escala municipal (CM, art. 146).','ley'),
+   ('Calificar','Con un instrumento objetivo (Ley 10159, art. 27) y la escala municipal (CM, art. 146).','ley'),
    ('Rendir cuentas y mejorar','Informe de labores ante el Concejo y los vecinos (CM, art. 17); ciclo de Deming (Medina León et al., 2009, p. 68).','ley')]
 x0=110; pw=W-x0-20; ys=[]
 for n,(t,b,tipo) in enumerate(P):
@@ -79,7 +79,7 @@ rows=[('Finalidad y alcance',
   'Primera quincena de junio; Recursos Humanos vela por que cada jefatura evalúe (art. 146). Personal en propiedad con un año continuo (art. 147) y reglas para quien no lo completó (art. 148).',
   SR),
  ('Escala',
-  '80 % metas anuales y 20 % competencias valoradas por la jefatura (art. 48).',
+  'Su regla de calificación rige solo para el incentivo por anualidad (art. 48), materia salarial ajena a este libro.',
   'Da al artículo 48 de la Ley 2166 su redacción vigente (art. 49).',
   'Regular, Bueno, Muy bueno y Excelente (art. 146).',
   SR),
@@ -89,7 +89,7 @@ rows=[('Finalidad y alcance',
   'Lo resuelve la alcaldía, previa audiencia a todas las partes (art. 149).',
   SR),
  ('Efectos favorables',
-  'Anualidad solo con Muy bueno o su equivalente, en salario compuesto (art. 48); ascensos, promociones, reconocimientos y capacitaciones (art. 49).',
+  'Se considera para ascensos, promociones, reconocimientos, capacitaciones y adiestramientos (art. 49).',
   SR,
   'Reconocimiento y estímulo; cuenta para selección, capacitación, ascensos, aumento de sueldo, permisos y reducciones forzosas (art. 145); derecho al reconocimiento del buen desempeño (art. 155, inc. c).',
   SR),
@@ -203,26 +203,18 @@ s.save(D+'c4_autonomia.svg')
 
 # ===== F. La nota
 s=SVG(W,800)
-text(s,40,50,'Cómo se compone la calificación',26,anchor='start',bold=True)
-x0,x1=40,1160; L=x1-x0; y=80
-s.add(f'<rect x="{x0}" y="{y}" width="{L*0.8}" height="90" fill="{TE}" stroke="{TE}" stroke-width="3"/>')
-s.add(f'<rect x="{x0+L*0.8}" y="{y}" width="{L*0.2}" height="90" fill="{AZt}" stroke="{AZ}" stroke-width="3"/>')
-text(s,x0+L*0.4,y+40,'80 %',30,bold=True,fill='white'); text(s,x0+L*0.4,y+72,'cumplimiento de las metas anuales de servicios y productos',19,fill='white')
-text(s,x0+L*0.9,y+40,'20 %',30,bold=True); text(s,x0+L*0.9,y+72,'competencias del puesto',17)
-text(s,W/2,y+125,'Ley 2166, art. 48, en la redacción que le dio la Ley 10159',19,italic=True,fill=INK2)
-y=290
-text(s,40,y,'Qué produce la calificación',26,anchor='start',bold=True)
-y+=30
-bx=[('«Muy bueno» o su equivalente','Incentivo por anualidad, para quien labora con salario compuesto (Ley 2166, art. 48).',VEt),
-    ('Toda calificación','Se considera para ascensos, promociones, reconocimientos, capacitaciones y adiestramientos (Ley 2166, art. 49).',AZt),
+y=20
+text(s,40,y+30,'Qué produce la calificación',26,anchor='start',bold=True)
+y+=60
+bx=[('Toda calificación','Se considera para ascensos, promociones, reconocimientos, capacitaciones y adiestramientos (Ley 2166, art. 49).',AZt),
     ('Inferior al 70 % dos veces seguidas','Causal de despido, con las condiciones que fija la norma (Ley 10159, art. 21).',RO)]
-w=360
+w=550
 for k,(t,b,f) in enumerate(bx):
     xx=40+k*(w+20)
-    box(s,xx,y,w,300,None,None,fill=f,stroke={VEt:VE,AZt:AZ,RO:RO}[f])
+    box(s,xx,y,w,210,None,None,fill=f,stroke={VEt:VE,AZt:AZ,RO:RO}[f])
     col='white' if f==RO else {VEt:VE,AZt:AZ}[f]
     text(s,xx+w/2,y+50,t,23,bold=True,width=w-30,fill=col)
-    text(s,xx+w/2,y+140,b,21,width=w-30,fill=col if f==RO else INK2)
-y+=340
+    text(s,xx+w/2,y+125,b,21,width=w-30,fill=col if f==RO else INK2)
+y+=240
 box(s,40,y,1120,150,'Cada puntaje es un acto administrativo','Debe estar motivado y admite los recursos ordinarios; la aplicación individual se discute en la vía de legalidad (voto 2025-008201, cons. XXVIII). Sin motivación se lesionan el debido proceso y el derecho de defensa (Cortés García, 2026, capítulo 25).',dash='10,7',tfs=24,bfs=19,fill=AMt,stroke=AM,tcol=AM)
 s.h=y+170; s.save(D+'c4_nota.svg')

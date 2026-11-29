@@ -2430,3 +2430,7 @@ Responde a tres observaciones de la evaluación.
 - Categorías de competencia: recomendaciones que se leían como deberes (temas 19 y 21) pasan a «conviene»; la Ley 7935, art. 3, como derecho de la persona mayor (tema 23); la oficina del cuido «donde existe» (tema 25); la Ley 10561, art. 8, para el informe trimestral facultativo (tema 22); la integración municipal a la red local de la Ley 8688, art. 13, presentada como interpretación (tema 26).
 - Matriz de operacionalización: fichas completas de los indicadores 19.1 a 27.2.
 - Informe de auditoría y matriz de trazabilidad actualizados con la etapa 2.
+
+## final96 — Sin la regla 80/20 de la anualidad
+
+- La regla 80 % metas y 20 % competencias de la Ley 2166, art. 48, rige para el incentivo por anualidad, materia salarial fuera del objeto del libro. Se retira del capítulo 4 (una oración neutra la reemplaza), de la figura 8 (filas «Escala» y «Efectos favorables»), de la figura 10 (paso «Calificar», ahora con la Ley 10159, art. 27, y el CM, art. 146) y de la figura 11, que pasa a llamarse «Qué produce la calificación».
