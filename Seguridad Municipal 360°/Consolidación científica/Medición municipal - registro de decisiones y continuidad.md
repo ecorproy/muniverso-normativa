@@ -38,6 +38,14 @@ Proyecto: incorporar a los dos tomos el fundamento epistemológico de la medici�
 4. Evidencia documental de efectos de la medición (no causal): la Ley 9848, art. 10, usó la clasificación en los grupos C y D del Índice de Gestión Municipal 2018 de la Contraloría como criterio legal de exención. Los reglamentos de Alajuelita (2018) y Puriscal (2019) declaran que se dictan o se organizan para cumplir requisitos de ese índice.
 5. No se halló en la colección ninguna sentencia ni dictamen que se pronuncie sobre el alcance de los índices de la Contraloría frente al art. 169.
 
+## Aporte del libro ABC (Cortés García, 2026), recibido el 29-11-2026
+
+Archivo «Libro_ABC_Estructurado.docx» (163.000 palabras, 40 capítulos). Copia de texto solo local (fuentes/doctrina/cortes_garcia_2026.txt), no en el repositorio.
+- Capítulo 32, «Los cinco controles no jerárquicos» y «La paradoja del control municipal»: usa a Leiva Poveda (2018, pp. 302-303), *Municipalidades, trámites, procedimientos y recursos*. Lista de 2018: TCA, juzgados de trabajo, CGR, Tribunal Fiscal Administrativo y MINAE (en 2016 el quinto eran los inspectores cantonales de aguas). Los controles alcanzan «casi el cien por ciento de la actividad municipal». El autor añade que los concejos de distrito son los órganos más cercanos a las personas (voto 6000-94; C-024-95).
+- Capítulo 33: extinción de la Sección Tercera (julio de 2023), ya citada en el cap. 2 del Tomo I.
+- Capítulo 12 (A, «Diferenciación conceptual entre silencio negativo y conducta omisiva»): TCA III 365-2019; la conducta omisiva es incumplimiento del deber legal de resolver y se rige por las reglas de inactividad, no por las del acto presunto.
+- Discrepancia: el cap. 2 del Tomo I enumera los cinco controles de 2016 y no menciona la lista de 2018.
+
 ## Fuentes
 
 Verificadas: IGSM 2025, informe y fichas (texto local); intro, cap. 2, cap. 3, cap. 4, conclusión y anexo A (final97).
