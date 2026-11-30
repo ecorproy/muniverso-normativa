@@ -2551,3 +2551,7 @@ Responde a tres observaciones de la evaluación.
 - Tema 30: el párrafo de historia agrega las Siete Partidas (uso común de la ribera) y el texto de la Ley 162 de 1828 («una milla de latitud sobre las costas del mar exclusive a favor de la marina, pesquería y salinas»), según C-351-2006 (Matina). El de la Real Cédula agrega OJ-006-2005 (Junquillal): el título de la Corona debió inscribirse para acreditar la propiedad privada, y la hacienda inscrita en 1871 por título posesorio no podía incluir la milla.
 - OJ-038-2015 ya estaba (llegó también por pgrweb) y OJ-006-2005 es el 8DCA1, que antes se había anotado por error como OJ-007-2005.
 - Pendientes sin texto local: voto 0433-2022 del Tribunal Registral Administrativo y oficio DFOE-AE-0270-2019 de la CGR (sus servidores rechazan la conexión desde el taller); el enlace ext-1-0034-132358 de NexusPJ responde «no encontrado».
+
+## 30 de noviembre de 2026: hipervínculos de las notas al pie (Word final123)
+- El autor vio en Word «¡Error! Referencia de hipervínculo no válida.» en las notas del capítulo 4. Causa: al portar sus notas (final110) se copiaron los vínculos sin sus relaciones en footnotes.xml.rels, y la corrección de letras de la Sala Primera dejó siete vínculos vacíos.
+- Arreglo (vinculos_notas.py): los doce vínculos con texto recuperan su destino desde el Word del autor; los siete vacíos se eliminan, porque la dirección ya figura como texto. Revisados ambos tomos: 29 y 27 vínculos, ninguno sin destino; no hay campos REF ni HYPERLINK.
