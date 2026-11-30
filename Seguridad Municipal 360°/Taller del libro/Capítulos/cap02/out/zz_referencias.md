@@ -62,6 +62,8 @@ Sala Primera de la Corte Suprema de Justicia. (2015, 4 de febrero). *Resolución
 
 Sala Primera de la Corte Suprema de Justicia. (2017, 23 de noviembre). *Resolución N.° 001461-F-S1-2017, de las 15:20 horas* (expediente 13-006199-1027-CA). NexusPJ.
 
+Solís Salazar, R. M., Salgado Guzmán, S. A. y Montiel Rodríguez, D. A. (2019). Retos de la gestión municipal: entre la autonomía y la gestión. *Horizontes de la Contaduría en las Ciencias Sociales*, (10), 1-22. https://doi.org/10.25009/hccs.v0i10.1
+
 Tocqueville, A. de. (s. f.). *La democracia en América*. https://www.suneo.mx/literatura/subidas/Alexis%20de%20Tocqueville%20La%20Democracia%20en%20America.pdf
 
 Tribunal Contencioso Administrativo y Civil de Hacienda. (2026, 20 de agosto). *Resolución N.° 5767-2026, de las 14:06 horas* (expediente 24-001979-1027-CA). NexusPJ.

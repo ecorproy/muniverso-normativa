@@ -2562,3 +2562,9 @@ Responde a tres observaciones de la evaluación.
 
 ## 30 de noviembre de 2026: voto 2008-005692 (Word final125)
 - El voto de Pococí ya estaba incorporado en los temas 2, 16 y 27 (y mencionado en el 1). En lo conducente se agregó en el tema 27 lo que faltaba: el plazo de un mes para informar y la condena al Estado, a la Municipalidad y al propietario en costas, daños y perjuicios (por tanto).
+
+## 30 de noviembre de 2026: «municipio» en sentido costarricense (Word final126)
+- Regla del autor: en Costa Rica el municipio es el conjunto de personas vecinas del cantón (CM, art. 1) y quien lo gobierna es la municipalidad (CM, art. 2); en la literatura extranjera «municipio» nombra la entidad de gobierno local.
+- Revisadas las 55 apariciones del libro. Se mantienen las citas textuales (leyes, PGR, Sala, autores) y los usos que ya tenían el sentido costarricense. Se corrigió la prosa propia que usaba «municipio» por municipalidad: tema 5 (plan vial de cada municipalidad; coordinación del Ministerio con las municipalidades; las ochenta y cuatro municipalidades), temas 15 y 22 (cada municipalidad aplica el mecanismo de consulta de la Ley 10561), tema 29 (convenios con otras municipalidades), capítulo 2 (Ortiz y Leiva) y tema 16 (el gobierno local de Long Lake, Michigan).
+- Capítulo 2: párrafo nuevo de precisión terminológica antes de la doctrina extranjera, con Solís Salazar et al. (2019), Benemérita Universidad Autónoma de Puebla (elementos del municipio: gobierno local y territorio; art. 115 de la Constitución mexicana). El texto del artículo queda solo como fuente local.
+- Compaginación: la Figura 3 sube un párrafo. Tomo I 554 páginas; Tomo II 448.

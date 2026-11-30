@@ -1,4 +1,4 @@
-CITAS TEXTUALES: 134 | OK: 116
+CITAS TEXTUALES: 135 | OK: 117
   [all.md] 11p | Procuraduría General de la República, s. f. | , sección *La problemática de las personificaciones públicas* | LITERAL (sin localización que cotejar) | "sin que el texto constitucional refiera cómo y cuándo debe h"
   [all.md] 13p | Leiva Poveda, 2018, como se citó en Cortés García, 2026 | , capítulo 32 | LITERAL (sin localización que cotejar) | "con competencias revisoras en casi el cien por ciento de la "
   [all.md] 19p | Cortés García, 2026 | , capítulo 33 | LITERAL (sin localización que cotejar) | "una fuente confiable de criterios jurídicos uniformes que no"
