@@ -159,7 +159,7 @@ def construir(t):
         conserva.append(par('Véase también Tomo I: figuras 1 a 15.','Normal'))
     # ---------- arma el cuerpo
     for e in list(body): body.remove(e)
-    orden=[logo,tomo_port,brk,titulo,autor,tomo_port2,pq,pu]+ded+gen+[toc]
+    orden=[logo,tomo_port,brk,titulo,autor,tomo_port2,pq,pu]+(ded if t=='I' else [])+gen+[toc]
     if t=='II': orden+=nota
     orden+=contenido
     if t=='I': orden+=nota

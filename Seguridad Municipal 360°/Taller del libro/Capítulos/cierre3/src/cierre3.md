@@ -18,7 +18,7 @@ Este cuadrante obligó a mirar a la persona servidora en una posición distinta.
 
 ## Lo que la medición no ve
 
-Los índices nacionales miden algunos servicios de este cuadrante por su cobertura, pero casi nunca por su calidad ni por la persona que se quedó afuera. No se mide cuántas personas esperan cupo en un centro diurno, cuántas salieron de la red de cuido por una mejora pasajera, cuántas juntas se nombraron en plazo, cuántas propuestas del comité de la persona joven conoció el Concejo ni cuántos edificios municipales cumplen la accesibilidad que la ley exige desde hace décadas. Los temas propusieron esos datos porque son los que dicen si la protección especial existe para alguien con nombre.
+Los índices nacionales miden algunos servicios de este cuadrante por su cobertura, pero casi nunca por su calidad ni por la persona que se quedó afuera. En los instrumentos examinados no aparece cuántas personas esperan cupo en un centro diurno, cuántas salieron de la red de cuido por una mejora pasajera, cuántas juntas se nombraron en plazo, cuántas propuestas del comité de la persona joven conoció el Concejo ni cuántos edificios municipales cumplen la accesibilidad que la ley exige desde hace décadas. Los temas propusieron esos datos porque son los que dicen si la protección especial existe para alguien con nombre.
 
 ## Del tercer cuadrante al cuarto
 

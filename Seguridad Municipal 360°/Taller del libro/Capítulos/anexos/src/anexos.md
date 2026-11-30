@@ -71,7 +71,7 @@ Este anexo propone un método; no informa resultados. El protocolo no se ha apli
 
 Este anexo aplica los pasos del anexo B a un cantón imaginario, al que llamaremos Chavilar. Todos sus datos son ficticios y sirven solo para mostrar cómo se encadenan las decisiones. Chavilar tiene cinco distritos, uno urbano y cuatro rurales. La Municipalidad de Chavilar tiene un presupuesto modesto y un Concejo que acaba de iniciar su periodo.
 
-El primer paso es el inventario. La alcaldía encarga a su unidad de planificación una lista de los servicios que la municipalidad presta, organizada con los treinta y seis temas del libro. La lista revela tres cosas que nadie había puesto juntas: la municipalidad presta veintiocho de los treinta y seis servicios, aunque algunos de manera mínima; en ocho temas no presta nada, y en dos de ellos, la persona en situación de calle y la persona cuidadora, hay un deber legal que no está atendiendo; y en otros seis presta el servicio sin reglamento.
+El primer paso es el inventario. La alcaldía encarga a su unidad de planificación una lista de los servicios que la municipalidad presta, organizada con los treinta y seis temas del libro. La lista revela tres cosas que nadie había puesto juntas: la municipalidad presta algún servicio en veintiocho de los treinta y seis temas, aunque en algunos de manera mínima; en ocho temas no presta nada, y en dos de ellos, la persona en situación de calle y la persona cuidadora, hay un deber legal que no está atendiendo; y en otros seis presta servicios sin reglamento.
 
 El segundo paso es fijar lo exigible. Para cada uno de los treinta y seis temas, la asesoría legal identifica la norma o el criterio que convierte la necesidad en un deber municipal, con su verbo. El resultado es una tabla de tres columnas: deberes que la ley impone, facultades que la ley permite y prohibiciones. La Municipalidad de Chavilar descubre que confundía unas con otras. Creía que debía financiar a todas las bandas del cantón, cuando la ley solo se lo permite con reglamento y a organizaciones sin fines de lucro; y creía que el albergue para personas en situación de calle era una facultad, cuando el Código ya lo cuenta entre sus atribuciones.
 
@@ -89,7 +89,7 @@ El ejemplo muestra lo que el modelo puede hacer y lo que no. Puede ordenar la in
 
 ## Anexo D. Modelos de acuerdos y reglamentos
 
-Los modelos que siguen son esqueletos para adaptar. Indican la estructura y los contenidos mínimos que la ley exige o que los temas del libro recomiendan, y dejan entre corchetes lo que cada municipalidad debe decidir. No sustituyen el análisis jurídico de cada caso ni la consulta pública que corresponda.
+Los modelos que siguen son esqueletos de trabajo, no instrumentos listos para aprobar. Indican la estructura y los contenidos mínimos que la ley exige o que los temas del libro recomiendan, y dejan entre corchetes lo que cada municipalidad debe decidir. Antes de usarlos, la asesoría legal de cada municipalidad debe revisarlos contra las normas vigentes en ese momento y ajustarlos a su organización. Ningún modelo puede crear por reglamento tributos, sanciones ni restricciones que la ley no prevea; entre otras razones, el régimen jurídico de los derechos constitucionales "estará reservado a la ley, sin perjuicio de los reglamentos ejecutivos correspondientes" [[L:6227:art. 19]]. Salvo los reglamentos internos, el proyecto debe publicarse en La Gaceta y someterse a consulta pública no vinculante por un plazo mínimo de diez días hábiles, y el reglamento rige desde su publicación [[L:7794:art. 43]].
 
 Modelo 1. Reglamento de becas de estudio. Fundamento: el Código Municipal permite otorgar becas de estudio a los munícipes de escasos recursos y con capacidad probada para estudiar, y ordena a cada municipalidad emitir el reglamento correspondiente [[L:7794:art. 71]].
 
@@ -101,7 +101,7 @@ Artículo 3. Criterios de necesidad. La necesidad se acreditará con [estudio so
 
 Artículo 4. Capacidad para estudiar. Se acreditará con [promedio mínimo, constancia de matrícula y asistencia], y se ajustará para personas con discapacidad o con necesidades educativas especiales.
 
-Artículo 5. Monto y destino. La beca será de [monto o fórmula] mensuales y se destinará a [transporte, alimentación, materiales], sin que se exija rendir cuentas de gastos menores.
+Artículo 5. Monto y destino. La beca será de [monto o fórmula] mensuales y se destinará a [transporte, alimentación, materiales], con una rendición de cuentas proporcional a su monto y a su destino.
 
 Artículo 6. Procedimiento. La solicitud se presentará en [plazo y lugar]; la unidad de [nombre] resolverá en un plazo de [días] hábiles, con resolución motivada y recurso ante [órgano].
 
@@ -109,9 +109,9 @@ Artículo 7. Permanencia, suspensión y revocación. La beca se mantendrá mient
 
 Artículo 8. Información y evaluación. La unidad publicará cada año el número de becas, su distribución por distrito y el resultado académico de las personas becadas.
 
-Modelo 2. Reglamento del centro diurno municipal para personas adultas mayores. Fundamento: los establecimientos que atienden personas adultas mayores deben habilitarse ante el Ministerio de Salud y estar en proceso de acreditación para recibir financiamiento estatal [[L:7935:art. 54]]. Los recursos que distribuye el Consejo Nacional de la Persona Adulta Mayor pueden aplicarse a la operación de los centros, incluido el pago de su personal [[D:OJ-157-2001:conclusión]].
+Modelo 2. Reglamento del centro diurno municipal para personas adultas mayores. Fundamento: los establecimientos que atienden personas adultas mayores deben habilitarse ante el Ministerio de Salud y estar en proceso de acreditación para recibir financiamiento estatal [[L:7935:art. 54]]. En una opinión jurídica no vinculante de 2001, la Procuraduría entendió que los recursos que gira el Consejo Nacional de la Persona Adulta Mayor pueden aplicarse a la operación de los centros, incluido el pago de su personal [[D:OJ-157-2001:conclusión]].
 
-Artículo 1. Objeto y naturaleza. El centro diurno de [nombre] es un servicio municipal de atención diurna a personas adultas mayores del cantón, prestado [directamente o mediante convenio con la organización (nombre)].
+Artículo 1. Objeto y naturaleza. El centro diurno de [nombre] es un servicio municipal de atención diurna a personas adultas mayores del cantón, prestado [directamente o mediante convenio con la organización (nombre)]. El centro operará con la habilitación del Ministerio de Salud.
 
 Artículo 2. Población usuaria y prioridad. Tendrán prioridad las personas en pobreza, solas o con dependencia leve o moderada. Toda solicitud de ingreso se registrará con su fecha, aunque no haya cupo, en una lista de espera pública en su número y su orden.
 
@@ -123,19 +123,19 @@ Artículo 5. Derechos y deberes. Se reconocen a las personas usuarias los derech
 
 Artículo 6. Egreso. El egreso por pérdida de funcionalidad se coordinará con la familia y con las instituciones competentes, para que la persona no quede sin atención mientras se resuelve su traslado.
 
-Artículo 7. Personal y financiamiento. El centro contará con [puestos] incluidos en el manual de puestos municipal. Los recursos de los programas nacionales podrán aplicarse al pago del personal que atiende a las personas usuarias.
+Artículo 7. Personal y financiamiento. El centro contará con [puestos] incluidos en el manual de puestos municipal. Los recursos de los programas nacionales podrán aplicarse al pago del personal que atiende a las personas usuarias en la medida en que lo permitan las normas vigentes del programa que los otorga.
 
 Artículo 8. Evaluación. Cada año se informará al Concejo la ocupación, la lista de espera, el tiempo de espera y la satisfacción de las personas usuarias.
 
 Modelo 3. Reglamento del comité cantonal de deportes y recreación. Fundamento: el comité funciona con el reglamento que dicte la municipalidad, que debe regular los comités distritales o comunales, la rendición de cuentas y la administración de las instalaciones deportivas municipales [[L:7794:art. 178]], y debe coordinar con la municipalidad un plan estratégico [[L:7794:art. 179]]. Quienes trabajan para el comité son funcionarios públicos municipales [[D:C-066-2024:conclusiones]].
 
-Artículo 1. Naturaleza. El comité es un órgano de la Municipalidad de [nombre], con la personalidad jurídica instrumental que la ley le reconoce.
+Artículo 1. Naturaleza. El comité es un órgano técnico desconcentrado, adscrito a la Municipalidad de [nombre], con la personería jurídica instrumental que la ley le reconoce [[L:7794:art. 173]].
 
 Artículo 2. Integración y nombramiento. [Desarrollar conforme al Código, con el procedimiento de las asambleas y los plazos de juramentación.]
 
 Artículo 3. Sesiones y actas. El comité sesionará [periodicidad], llevará un libro de actas legalizado por la auditoría interna y publicará sus acuerdos en [medio].
 
-Artículo 4. Personal. Las personas que trabajan para el comité son funcionarias municipales. Su reclutamiento se hará con la participación de la unidad de recursos humanos de la municipalidad, con el manual de puestos [municipal o especial aprobado por el Concejo] y por concurso.
+Artículo 4. Personal. Las personas que trabajan para el comité son funcionarias municipales. A falta de una oficina especializada del comité, su reclutamiento se hará con la participación de la unidad de recursos humanos de la municipalidad, con el manual de puestos [municipal o especial aprobado por el Concejo] y por concurso.
 
 Artículo 5. Instalaciones. La administración de las instalaciones cedidas se formalizará por convenio, con un inventario, un plan de mantenimiento y la regla de que los ingresos se destinan a las propias instalaciones o a los programas del comité.
 
@@ -145,7 +145,7 @@ Artículo 7. Rendición de cuentas. El comité informará [trimestral o semestra
 
 Modelo 4. Procedimiento para declarar el bien único en el impuesto sobre bienes inmuebles. Fundamento: no está afecto al impuesto el inmueble que constituya bien único de una persona física hasta un valor equivalente a cuarenta y cinco salarios base, y el impuesto se paga sobre el exceso [[L:7509:art. 4, inciso e]]. La municipalidad no puede exigir certificaciones de leyes ni de datos que constan en otras instituciones, y puede usar la declaración jurada [[D:C-079-2022:conclusiones 1 y 4|D:C-079-2022:conclusiones 5 y 6]].
 
-Artículo 1. Objeto. Este procedimiento regula la solicitud y el reconocimiento de la no afectación del bien único.
+Artículo 1. Objeto. Este procedimiento regula la solicitud y el reconocimiento de la no afectación del inmueble que constituya el bien único de una persona física, hasta el límite de valor que fija la ley.
 
 Artículo 2. Requisitos. La persona solicitante presentará una declaración jurada de que el inmueble es su bien único. La municipalidad verificará por sí misma, con las fuentes registrales a su alcance, los datos que consten en otras instituciones, y no exigirá certificaciones de esos datos ni de leyes.
 
@@ -165,7 +165,7 @@ Artículo 4. Exclusiones. No podrán autorizarse por este régimen las actividad
 
 Artículo 5. Plazo. La licencia se resolverá en el plazo que fija el Código, y solo podrá negarse por las causas que este establece.
 
-Artículo 6. Fiscalización. La municipalidad verificará que la actividad se mantenga dentro de las condiciones de la licencia y, antes de sancionar, prevendrá a la persona titular para que corrija.
+Artículo 6. Fiscalización. La municipalidad verificará que la actividad se mantenga dentro de las condiciones de la licencia. Ante un incumplimiento, solo aplicará las medidas que la ley prevé, como la suspensión de la licencia o la multa [[L:7794:art. 90 bis]], con el debido proceso y, cuando la naturaleza de la falta lo permita, con una prevención previa para que la persona titular corrija. Este reglamento no crea sanciones.
 
 Modelo 6. Política de gestión de cobro. Fundamento: las municipalidades son administraciones tributarias, con las facultades del Código de Normas y Procedimientos Tributarios para fiscalizar y controlar la recaudación [[D:C-162-2025:conclusión 2]]; deben asegurar el cobro de los tributos "tanto en la vía administrativa como en la vía judicial" [[D:C-037-2024:conclusión 1]], y deben ejercer a tiempo las acciones que suspenden la prescripción y declarar por resolución la incobrabilidad cuando proceda [[D:C-105-2019:conclusión]]. El capítulo 5 desarrolla el tema.
 
@@ -203,17 +203,17 @@ Artículo 5. Funcionamiento ante la falta de integración. Si la junta no puede 
 
 Artículo 6. Información a los vecinos. La junta publicará cada año las obras propuestas y ejecutadas por distrito, su costo y el estado de las denuncias de los vecinos sobre la red vial.
 
-Modelo 8. Procedimiento para inscribir los bienes municipales de uso público. Fundamento: en las plazas, parques y demás espacios abiertos al uso público rige el principio de inmatriculación, y el dominio municipal se constituye por el uso [[D:C-468-2014]]; para inscribir un terreno sin inscribir poseído por la municipalidad se acredita la posesión decenal y se gestiona la inscripción por medio de la Notaría del Estado [[D:C-468-2014:parte final]]. El tema 35 desarrolla el tema.
+Modelo 8. Procedimiento para inscribir los bienes municipales de uso público. Fundamento: en las plazas, parques y demás espacios abiertos al uso público rige el principio de inmatriculación, y el dominio municipal se constituye por el uso [[D:C-468-2014]]; para inscribir un terreno sin inscribir poseído por la municipalidad, además de la vía de la Ley de Informaciones Posesorias, puede seguirse el procedimiento administrativo del artículo 27 de la Ley General de Caminos Públicos ante la Notaría del Estado, con acreditación de la posesión decenal [[D:C-468-2014:parte final]]. El tema 35 desarrolla el tema.
 
 Artículo 1. Inventario. La unidad de [catastro o patrimonio] llevará un inventario de los bienes municipales de uso público, con su plano, su destino, su estado registral y la dependencia que los administra.
 
 Artículo 2. Priorización. Cada año se escogerán para inscribir los bienes que [sostienen inversión pública, enfrentan reclamos de terceros o están cedidos en administración], con un plazo para cada uno.
 
-Artículo 3. Expediente. Para cada bien se integrará un expediente con el plano, la prueba de la posesión pública, pacífica, continua y a título de dueño por diez años o más, y, si el bien se recibió por donación o compraventa, el testimonio de la escritura del traspaso.
+Artículo 3. Expediente. Para cada bien se integrará un expediente con el acuerdo del Concejo que identifica el inmueble por inscribir, el plano catastrado y su copia certificada, la declaración jurada de los colindantes cuando existan, la declaración de tres testigos vecinos del cantón sobre la posesión municipal pública, pacífica, continua y a título de dueño por diez años o más, y, si el bien se recibió por donación o compraventa, el testimonio de la escritura del traspaso.
 
-Artículo 4. Publicidad. Se publicará un edicto en La Gaceta para que cualquier persona interesada haga valer sus derechos en el plazo de un mes.
+Artículo 4. Publicidad. Se publicará por una vez un edicto en La Gaceta, con la descripción del inmueble según su plano, para que cualquier persona interesada haga valer sus derechos en el plazo de un mes desde la publicación.
 
-Artículo 5. Inscripción. Concluido el procedimiento, el expediente se remitirá a la Procuraduría General de la República para que gestione la inscripción por medio de la Notaría del Estado.
+Artículo 5. Inscripción. Concluido el procedimiento, el expediente se presentará ante la Notaría del Estado de la Procuraduría General de la República para que gestione la inscripción a nombre de la municipalidad.
 
 Artículo 6. Protección mientras tanto. La falta de inscripción no impedirá a la municipalidad defender el bien ni invertir en él, y ninguna cesión en administración autorizará cambiar su destino público.
 

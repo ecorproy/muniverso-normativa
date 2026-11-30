@@ -14,7 +14,7 @@ El primero es fijar lo exigible. Cada tema identificó la norma, el dictamen o e
 
 El segundo es fijar lo que hoy se mide. Para eso se leyeron las fichas de indicadores del índice de gestión, su tabla de datos y los demás instrumentos que cita cada tema. La pregunta en este paso es literal: qué pregunta el instrumento, a quién, con qué opciones de respuesta y con qué fuente de verificación.
 
-El tercero es nombrar la brecha: lo que el deber exige y el instrumento no registra. De esa brecha salen los indicadores que el anexo A propone para cada tema, identificados con un código y una clase.
+El tercero es nombrar la brecha: lo que el deber exige y el instrumento no registra. La brecha se refiere a los instrumentos examinados, que son los índices nacionales y los demás que cita cada tema. Que algo no aparezca en ellos no prueba que nadie lo mida: una municipalidad puede llevarlo en su plan operativo, en su informe de labores o en un registro interno, y otra institución puede medirlo para sus propios fines. De esa brecha salen los indicadores que el anexo A propone para cada tema, identificados con un código y una clase.
 
 El método tiene un fundamento en la teoría de la medición que el capítulo 3 expuso. La validez se predica de la interpretación que se hace de los resultados de un instrumento para un uso determinado, y no del instrumento mismo (AERA et al., 2014, p. 11). Un índice construido para comparar la gestión de servicios entre municipalidades puede ser válido para ese uso y no serlo para afirmar que una municipalidad cumple sus deberes con las personas. Casi todo instrumento deja fuera elementos que alguien considera importantes, y quien propone una interpretación distinta de la prevista debe aportar la prueba de que se sostiene (AERA et al., 2014, p. 13). Este capítulo no critica el índice por lo que no se propuso medir; examina qué pasaría si alguien lo usara para concluir algo que no mide.
 
@@ -24,7 +24,7 @@ Leída tema por tema, la matriz muestra cinco tipos de distancia entre lo exigib
 
 ## Primera brecha: el deber sin medida
 
-La primera brecha es la más simple: hay deberes que ningún instrumento examina. En el tema de los animales, los instrumentos no incluyen un servicio dedicado a ellos, aunque la ley de 2022 lo define y otras leyes ponen a cargo de la municipalidad el animal muerto en la vía pública. En el de violencia doméstica, se pregunta si los programas sociales están reglamentados, pero no si la mujer que pidió ayuda llegó a la medida de protección o al albergue. En el de cultura, el patrimonio cultural del cantón no tiene ficha propia. Cuando el deber no se mide, el cumplimiento depende por completo de la voluntad de cada administración, y el incumplimiento solo se conoce cuando alguien acude a un tribunal.
+La primera brecha es la más simple: hay deberes que ninguno de los instrumentos examinados registra. En el tema de los animales, los instrumentos no incluyen un servicio dedicado a ellos, aunque la ley de 2022 lo define y otras leyes ponen a cargo de la municipalidad el animal muerto en la vía pública. En el de violencia doméstica, se pregunta si los programas sociales están reglamentados, pero no si la mujer que pidió ayuda llegó a la medida de protección o al albergue. En el de cultura, el patrimonio cultural del cantón no tiene ficha propia. Cuando el deber no se mide, el cumplimiento queda en buena medida librado a la voluntad de cada administración, y el incumplimiento suele conocerse cuando alguien acude a un tribunal o a otra instancia de control.
 
 ## Segunda brecha: la existencia en lugar del funcionamiento
 
@@ -106,7 +106,7 @@ Los autores registran también una idea incómoda. Siete de las municipalidades 
 
 Desde 2011, la Contraloría usa el Índice de Gestión Municipal, construido con sesenta y un indicadores en cinco ejes (Aguilar y Pallavicini, 2019, p. 316). Su promedio subió de 47,2 en 2010 a 59,0 en 2014, con una dispersión grande: el grupo de municipalidades de mayor desarrollo obtuvo 71 y el de las más pequeñas, 49 (Aguilar y Pallavicini, 2019, p. 318). En los resultados de 2012, los ejes más débiles fueron el ambiental, con 40 puntos, por las deficiencias en aseo de vías y en recolección y disposición de residuos, y el social, con 50 (Aguilar y Pallavicini, 2019, p. 317). Los autores concluyen que el régimen tiene problemas de capacidad institucional y de recursos humanos en áreas estratégicas, entre ellas la vinculación de metas físicas y presupuestarias y la estadística para ver los problemas (Aguilar y Pallavicini, 2019, p. 318).
 
-Ese índice dio paso al de gestión de servicios que este libro contrasta tema por tema. La continuidad importa: las mediciones se han refinado y han registrado avances, pero han medido sobre todo a la institución. La pregunta que este capítulo añade, qué recibió la persona, fue planteada en 2001 y sigue sin indicador propio.
+Ese índice dio paso al de gestión de servicios que este libro contrasta tema por tema. La continuidad importa: las mediciones se han refinado y han registrado avances, pero han medido sobre todo a la institución. La pregunta que este capítulo añade, qué recibió la persona, fue planteada en 2001 y sigue sin indicador propio en los índices nacionales examinados.
 
 ## Lo que otros estudios ya midieron
 

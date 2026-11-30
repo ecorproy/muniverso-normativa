@@ -30,7 +30,7 @@ La primera es que lo local se define por la persona y no por el territorio ni po
 
 La segunda es que las personas del cantón no son solo las vecinas residentes. El municipio lo forman los vecinos, pero los servicios locales tienen como destinatarias potenciales a todas las personas que están en el cantón, incluidas las que viven en sus calles (capítulo 3 y tema 8).
 
-La tercera es que la competencia ajena no libera de lo propio. Cuando la titularidad corresponde a otra institución, la municipalidad no ejerce esa competencia, pero conserva sus obligaciones: coordinar, instar y llevar a la persona hasta quien debe atenderla (capítulos 2 y 3, y tema 30).
+La tercera es que la competencia ajena no libera de lo propio. Cuando la titularidad corresponde a otra institución, la municipalidad no ejerce esa competencia, pero, cuando conoce un riesgo concreto para personas del cantón, conserva deberes de medios: coordinar, instar y llevar a la persona hasta quien debe atenderla. No toda necesidad conocida se convierte en obligación; el capítulo 3 fija las condiciones (capítulos 2 y 3, y tema 30).
 
 La cuarta es que la escasez no excusa. La falta de recursos no justifica dejar de prestar un servicio que la municipalidad debe; lo exigible es prever (capítulos 4 y 5, y conclusión).
 
@@ -72,7 +72,7 @@ Un viaje largo no obliga a hacerlo de una sola vez. Las personas adultas leemos 
 
 [[RECURSO:intro_rutas]]
 
-Quien integra el Concejo Municipal o la Alcaldía puede empezar por la conclusión y sus preguntas de diagnóstico, y después ir a los temas donde su cantón tiene cuentas pendientes. El capítulo 4 le muestra cómo se exige y se mide el servicio; el capítulo 5, con qué medios puede cumplir, y el anexo D le ofrece modelos de acuerdos y reglamentos.
+Quien integra el Concejo Municipal o la Alcaldía puede empezar por la conclusión y sus preguntas de diagnóstico, y después ir a los temas donde su cantón tiene cuentas pendientes. El capítulo 4 le muestra cómo se exige y se mide el servicio; el capítulo 5, con qué medios puede cumplir, y el anexo D le ofrece modelos de acuerdos y reglamentos que su asesoría legal debe revisar y adaptar antes de usarlos.
 
 La persona servidora municipal puede entrar por el tema de su área. El mapa del tema le muestra la ruta, el caso le enseña cómo se discutió un problema real y la lista *Revise en su municipalidad* le sirve como guía de trabajo. Si planifica o mide, encontrará el método en el capítulo 6 y en los anexos A a C.
 

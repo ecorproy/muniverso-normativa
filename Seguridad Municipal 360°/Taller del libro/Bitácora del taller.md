@@ -2716,3 +2716,10 @@ Hecho en esta tanda:
   - conclusión: la comparación entre pares (capítulo 6), el cobro como carencia de la administración tributaria (Torrealba Navas, 2011, p. 65), la encuesta de 1979 antes del índice de 2006, el límite del índice de transparencia y la ley general de tributación municipal como tarea del legislador;
   - capítulo 5: voto 1991-001631 de la Sala Constitucional (texto de NexusPJ aportado por el autor), considerandos V y VI, sobre la autorización legislativa de los impuestos municipales como acto tutelar.
   - Verificación: auditoría en la línea base; división idéntica, n_mal 0. Páginas en LibreOffice: Tomo I, 587; Tomo II, 605.
+- Tercera pasada de final140 (correcciones concretas del autor):
+  - dedicatoria y agradecimientos solo en el Tomo I (dividir.py); el cierre de la dedicatoria, desde «Y, como siempre», queda unido para que la fecha no pase sola a la página siguiente;
+  - los treinta y seis temas como ámbitos de actuación y no como servicios determinados (capítulo 4 y anexo C);
+  - capítulo 3: cuatro condiciones para que el conocimiento de un riesgo active el deber de coordinar (riesgo local, concreto y actual, conocimiento con fuente identificable, titular o medida posible) y su naturaleza de deber de medios graduado; introducción y conclusión ajustadas;
+  - anexo D revisado: advertencia de revisión legal previa, reserva de ley (LGAP, art. 19) y consulta pública (CM, art. 43); becas con rendición proporcional; centro diurno con habilitación sanitaria y OJ-157-2001 presentada como opinión no vinculante; comité de deportes como órgano técnico desconcentrado (CM, art. 173); bien único solo para personas físicas; licencias en la residencia sin sanciones reglamentarias (CM, art. 90 bis); inscripción de bienes con los requisitos completos de C-468-2014;
+  - afirmaciones sobre ausencia de medición acotadas a los instrumentos examinados (capítulo 6, tema 3, tema 10, cierre del Cuadrante III).
+  - Verificación: auditoría en la línea base; división idéntica, n_mal 0; números de página del índice de cada tomo cotejados contra el PDF (sin discrepancias). Páginas en LibreOffice: Tomo I, 588; Tomo II, 606.
