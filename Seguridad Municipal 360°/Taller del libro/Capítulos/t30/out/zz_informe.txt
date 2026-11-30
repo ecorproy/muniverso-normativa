@@ -1,6 +1,8 @@
-CITAS TEXTUALES: 120 | OK: 115
+CITAS TEXTUALES: 123 | OK: 116
   [t30.md] 34p | L:10939:transitorio I | LITERAL (sin localización que cotejar) | "Las municipalidades tendrán un plazo de doce meses, a partir"
   [t30.md] 7p | D:C-097-1997 | LITERAL (sin localización que cotejar) | "vistos los graves abusos que se dieron"
+  [t30.md] 11p | D:OJ-120-2005 | LITERAL (sin localización que cotejar) | "no constituyen en realidad una desafectación hecha por la no"
+  [t30.md] 10p | D:OJ-038-2015:respuesta 4 | LITERAL (sin localización que cotejar) | "el inmueble se reputará de naturaleza pública por imperativo"
   [t30.md] 17p | D:C-097-1997:parte final | LITERAL (sin localización que cotejar) | "razonable y pertinente exigir la presentación de planes regu"
   [t30.md] 9p | D:C-097-1997:parte final | LITERAL (sin localización que cotejar) | "deben ser consecuentes con la declaratoria del respectivo se"
   [t30.md] 12p | D:C-263-2020:parte final | LITERAL (sin localización que cotejar) | "ejecutar las medidas de desalojo y demolición dispuestas en "

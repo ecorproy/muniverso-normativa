@@ -50,11 +50,15 @@ Procuraduría General de la República. (1999, 24 de junio). *Dictamen C-128-199
 
 Procuraduría General de la República. (2005, 26 de enero). *Dictamen C-033-2005*.
 
+Procuraduría General de la República. (2005, 9 de agosto). *Opinión jurídica OJ-120-2005*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13324&param2=0
+
 Procuraduría General de la República. (2009, 21 de julio). *Dictamen C-200-2009*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15954&param2=0
 
 Procuraduría General de la República. (2013, 26 de agosto). *Dictamen C-170-2013*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17704&param2=0
 
 Procuraduría General de la República. (2014, 27 de junio). *Dictamen C-209-2014*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18210&param2=0
+
+Procuraduría General de la República. (2015, 23 de abril). *Opinión jurídica OJ-038-2015*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18854&param2=0
 
 Procuraduría General de la República. (2015, 18 de noviembre). *Dictamen C-308-2015*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19185&param2=0
 
@@ -110,8 +114,14 @@ Sala Constitucional de la Corte Suprema de Justicia. (2026, 10 de julio). *Voto 
 
 Sala Constitucional de la Corte Suprema de Justicia. (2026, 27 de agosto). *Voto N.° 2026-032956, de las 9:40 horas* (expediente 26-019995-0007-CO). NexusPJ. https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1422735
 
+Tribunal Contencioso Administrativo, Sección II. (2008, 28 de agosto). *Resolución N.° 277-2008, de las 15:10 horas* (expediente 02-100332-0388-CI). NexusPJ.
+
 Tribunal Contencioso Administrativo, Sección VI. (2009, 19 de enero). *Resolución N.° 63-2009, de las 16:00 horas* (expediente 08-000904-1027-CA). NexusPJ.
+
+Tribunal Contencioso Administrativo, Sección III. (2010, 5 de noviembre). *Resolución N.° 4163-2010, de las 15:15 horas* (expediente 09-003159-1027-CA). NexusPJ.
 
 Tribunal Contencioso Administrativo, Sección VI. (2018, 15 de marzo). *Resolución N.° 32-2018, de las 14:00 horas* (expediente 10-003009-1027-CA). NexusPJ.
 
 Tribunal Contencioso Administrativo, Sección III. (2023, 22 de marzo). *Resolución N.° 111-2023, de las 8:30 horas* (expediente 21-003363-1027-CA). NexusPJ.
+
+Tribunal Contencioso Administrativo, Sección V. (2024, 20 de diciembre). *Resolución N.° 9705-2024, de las 13:23 horas* (expediente 15-009228-1027-CA). NexusPJ.
