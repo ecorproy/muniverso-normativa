@@ -118,6 +118,8 @@ Sala Constitucional de la Corte Suprema de Justicia. (2026, 10 de julio). *Voto 
 
 Sala Constitucional de la Corte Suprema de Justicia. (2026, 27 de agosto). *Voto N.° 2026-032956, de las 9:40 horas* (expediente 26-019995-0007-CO). NexusPJ. https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1422735
 
+Tribunal Contencioso Administrativo, Sección I. (2006, 22 de febrero). *Resolución N.° 81-2006, de las 10:45 horas* (expediente 05-000297-0161-CA). NexusPJ.
+
 Tribunal Contencioso Administrativo, Sección II. (2008, 28 de agosto). *Resolución N.° 277-2008, de las 15:10 horas* (expediente 02-100332-0388-CI). NexusPJ.
 
 Tribunal Contencioso Administrativo, Sección VI. (2009, 19 de enero). *Resolución N.° 63-2009, de las 16:00 horas* (expediente 08-000904-1027-CA). NexusPJ.

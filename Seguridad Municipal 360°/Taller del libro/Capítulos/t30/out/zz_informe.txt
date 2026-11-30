@@ -1,4 +1,4 @@
-CITAS TEXTUALES: 125 | OK: 117
+CITAS TEXTUALES: 126 | OK: 118
   [t30.md] 34p | L:10939:transitorio I | LITERAL (sin localización que cotejar) | "Las municipalidades tendrán un plazo de doce meses, a partir"
   [t30.md] 18p | D:C-351-2006 | LITERAL (sin localización que cotejar) | "una milla de latitud sobre las costas del mar exclusive a fa"
   [t30.md] 7p | D:C-097-1997 | LITERAL (sin localización que cotejar) | "vistos los graves abusos que se dieron"
