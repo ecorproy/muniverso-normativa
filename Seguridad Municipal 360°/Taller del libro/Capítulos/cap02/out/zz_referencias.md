@@ -62,4 +62,6 @@ Sala Primera de la Corte Suprema de Justicia. (2017, 23 de noviembre). *Resoluci
 
 Tocqueville, A. de. (s. f.). *La democracia en América*. https://www.suneo.mx/literatura/subidas/Alexis%20de%20Tocqueville%20La%20Democracia%20en%20America.pdf
 
+Tribunal Contencioso Administrativo y Civil de Hacienda. (2026, 20 de agosto). *Resolución N.° 5767-2026, de las 14:06 horas* (expediente 24-001979-1027-CA). NexusPJ.
+
 Wilches-Chaux, G. (2007). Lo local-municipal como unidad de gestión. *Medio Ambiente y Urbanización*, (67), 113-126.

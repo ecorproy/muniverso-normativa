@@ -2516,3 +2516,11 @@ Responde a tres observaciones de la evaluación.
 - Tema 33, «Lo que hoy se mide»: Recio (2026, La Nación): diez municipalidades recibieron ₡31.000 millones de ₡115.000 millones girados en 2025; el porcentaje de red en buen estado entre ellas iba del 70 % (San Carlos) al 7 % (Upala). La Ley 8114, art. 5, reparte por extensión, desarrollo social y plan quinquenal: ningún parámetro mira el estado del camino.
 - Fuente local del voto transcrita por OCR de la copia del autor (no se sube). Índices: voto en jurisprudencia (temas 14 y 16) y Recio en obras (tema 33).
 - Tomo I 545 páginas; Tomo II 442. Índices generales sin desajustes; auditoría de la división sin diferencias.
+
+## 30 de noviembre de 2026: notas al pie del autor y tres fuentes nuevas (Word final113)
+- Las diez notas al pie que el autor redactó en su Word del Tomo I (capítulo 4) no habían pasado a final107-109: se llevaron al Word completo en el mismo punto del texto, con el estilo de nota del libro. Copia de lectura en «Notas al pie del capítulo 4.md».
+- Referencias del capítulo 4: 16 nuevas (Tello Condor et al., 2023; Gonzalez Jardon, 2025 y 2026; Morales Caballero, 2025; PGR C-070-1998, C-002-2002, OJ-093-2020 y OJ-094-2020; Sala Constitucional 1992-001739; Sala Primera 2025a-b y 2026a-e) y Arias Coello con la URL de la Universidad Complutense. Lista reordenada (APA). Las letras de Sala Primera 2026 se unificaron (a: 1668; b: 1732; c: 1803; d: 1805; e: 1807) en las notas 6, 7 y 10. Índices actualizados.
+- Tema 30: C-199-2026 en lo conducente (suspender y no archivar cuando el impedimento registral no es imputable al solicitante; el plan antiguo sigue vigente; reparto alcaldía/Concejo).
+- Tema 33: C-184-2026 reordenado (calles locales y no clasificados; excepción de la Ley 10343 al 12 de abril de 2023; ampliar el derecho de vía; vías nuevas con ancho legal).
+- Capítulo 2: TCA 5767-2026 (Alajuela): el acta de obra concluida sin licencia es acto de trámite, inapelable ante el jerarca impropio, que revisa solo legalidad.
+- Huecos rellenados en los capítulos 2 y 4. Tomo I 554 páginas; Tomo II 442. Índices generales sin desajustes.
