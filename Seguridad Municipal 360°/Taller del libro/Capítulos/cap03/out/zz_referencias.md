@@ -92,6 +92,8 @@ Sala Constitucional de la Corte Suprema de Justicia. (2006, 12 de diciembre). *V
 
 Sala Constitucional de la Corte Suprema de Justicia. (2011, 16 de noviembre). *Voto N.° 2011-015763, de las 9:46 horas* (expediente 11-006691-0007-CO). NexusPJ. https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-530701
 
+Sala Constitucional de la Corte Suprema de Justicia. (2021, 29 de octubre). *Voto N.° 2021-024259, de las 9:20 horas* (expediente 21-019572-0007-CO). NexusPJ. https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1058826
+
 Sala Constitucional de la Corte Suprema de Justicia. (2024, 9 de octubre). *Voto N.° 2024-029734, de las 12:30 horas* (expediente 23-011056-0007-CO). NexusPJ.
 
 Sala Constitucional de la Corte Suprema de Justicia. (2024, 1 de noviembre). *Voto N.° 2024-032380, de las 9:20 horas* (expediente 24-025245-0007-CO). NexusPJ. https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1260706

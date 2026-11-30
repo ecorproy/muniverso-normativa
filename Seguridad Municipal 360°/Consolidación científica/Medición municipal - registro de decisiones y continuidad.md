@@ -117,3 +117,6 @@ Pendientes: metodología completa del IGSM; instrumentos anteriores (índice fin
 
 ## Decisión 32 (29-11-2026): precisiones de alcance, cuatro situaciones, fichas y cierre editorial
 Instrucción escrita del autor, puntos 1 a 5. No corresponde certificar la validez científica de un instrumento sin validación independiente: el libro dice que el índice evalúa dentro de su objeto y alcance. Las cuatro situaciones se califican sin crear apartado nuevo. Las fichas completan sus ocho elementos con las columnas existentes y tres nuevas. Ejecutada en Word final102.
+
+## Decisión 33 (30-11-2026): lecturas que desvían la tesis
+Autorización del autor: «Autorizo expande y mejora en lo conducente». El libro responde, sin nombres ni referencia a la red social, a dos lecturas: «ir más allá del cumplimiento legal» e «índice comparativo nuevo». Las demás objeciones se remiten a lo ya escrito. Ejecutada en Word final105.
