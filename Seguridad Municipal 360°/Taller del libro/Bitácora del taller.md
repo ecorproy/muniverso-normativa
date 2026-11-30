@@ -2535,3 +2535,7 @@ Responde a tres observaciones de la evaluación.
 - Fuentes nuevas descargadas de pgrweb.go.cr: C-097-1997, C-100-1995, C-240-2023 y OJ-165-2022.
 - Corrección mecánica: se quitaron 13 entradas duplicadas de las fichas del IGSM 2025 (una con corchetes y otra sin ellos en la misma lista).
 - Compaginación: Figura 3 adelantada dos párrafos (capítulo 2), párrafo del tema 1 antes de su figura y Figura 14 adelantada un párrafo (capítulo 4). Tomo I 554 páginas; Tomo II 445. Huecos mayores de 6 cm solo al final de unidades o en la nota de continuidad.
+
+## 30 de noviembre de 2026: historia de la zona marítimo terrestre (Word final120)
+- A pedido del autor, los dictámenes antiguos se usan para la historia de la costa: párrafo nuevo al inicio de «La costa» (tema 30) con la milla marítima desde 1828, la Ley sobre Terrenos Baldíos de 1939 (franja de 1672 metros), la reducción a doscientos metros en 1942 y 1943, la Ley de Tierras y Colonización de 1961, la Ley 4558 de 1970 y su transitorio III derogado en 1971, la suspensión de 1974 y la ley de 1977 (C-097-1997 y C-240-2023).
+- No se fijó el día de la ley de 1943: C-100-1995 la fecha el 26 de enero y C-097-1997 y C-240-2023 el 26 de agosto.
