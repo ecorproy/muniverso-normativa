@@ -129,3 +129,6 @@ El autor decide no incluir el dibujo: «pierde seriedad». El mito queda solo en
 
 ## Decisión 36 (30-11-2026): temas en página nueva; coma restituida
 El autor decide que cada tema empiece en página nueva y que vuelva la coma tras «Bienestar y entorno».
+
+## Decisión 37 (30-11-2026): incorporar en lo conducente el voto 2026-040747 y la nota de La Nación
+Por instrucción del autor («En lo conducente»). El regidor recurrente no se nombra.

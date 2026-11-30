@@ -442,6 +442,34 @@
  },
  {
   "archivo": "t14.md",
+  "palabras": 10,
+  "fuente": "V:2026-040747:considerando IV",
+  "estado": "OK",
+  "cita": "por el acceso y uso de información privilegiada y confidenci"
+ },
+ {
+  "archivo": "t14.md",
+  "palabras": 7,
+  "fuente": "V:2026-040747:considerando IV",
+  "estado": "OK",
+  "cita": "no solo rige dentro de un proceso"
+ },
+ {
+  "archivo": "t14.md",
+  "palabras": 3,
+  "fuente": "VT:2026-020317:2026-040747:considerando IV",
+  "estado": "OK",
+  "cita": "no es absoluta"
+ },
+ {
+  "archivo": "t14.md",
+  "palabras": 19,
+  "fuente": "VT:2026-020317:2026-040747:considerando IV",
+  "estado": "OK",
+  "cita": "el carácter público de las sesiones no transforma en informa"
+ },
+ {
+  "archivo": "t14.md",
   "palabras": 14,
   "fuente": "V:2023-001782:considerando VIII",
   "estado": "OK",

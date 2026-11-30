@@ -85,3 +85,5 @@ Sala Constitucional de la Corte Suprema de Justicia. (2024, 19 de enero). *Voto 
 Sala Constitucional de la Corte Suprema de Justicia. (2025, 16 de mayo). *Voto N.° 2025-014445, de las 9:35 horas* (expediente 25-008508-0007-CO). NexusPJ. https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1291271
 
 Sala Constitucional de la Corte Suprema de Justicia. (2025, 31 de octubre). *Voto N.° 2025-035627, de las 9:30 horas* (expediente 25-022663-0007-CO). NexusPJ.
+
+Sala Constitucional de la Corte Suprema de Justicia. (2026, 22 de octubre). *Voto N.° 2026-040747, de las 9:30 horas* (expediente 26-031461-0007-CO). NexusPJ. https://nexuspj.poder-judicial.go.cr/

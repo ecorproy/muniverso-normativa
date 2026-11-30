@@ -2509,3 +2509,10 @@ Responde a tres observaciones de la evaluación.
 
 ## 30 de noviembre de 2026: Word final108
 - Vuelve la coma que cierra el inciso «Vida, Dignidad, Protección especial y Bienestar y entorno» (introducción). Decisión del autor: los temas siguen empezando en página nueva.
+
+## 30 de noviembre de 2026: Puntarenas y el dinero vial (Word final109)
+- Tema 14, «Las sesiones a la vista»: voto 2026-040747 de la Sala Constitucional (Puntarenas, 22 de octubre de 2026). La publicidad de las sesiones no es absoluta; el Concejo puede llevar los hechos a los órganos de control, pero no nombrar como responsable, en un acuerdo transmitido, a quien todavía no ha sido investigado; la Sala ordenó retirar o anonimizar acta y grabación. El regidor no se nombra en el libro. Se transcribe la línea del voto 2026-020317 (VT).
+- Tema 16, «La imagen y su difusión»: remisión breve al mismo voto.
+- Tema 33, «Lo que hoy se mide»: Recio (2026, La Nación): diez municipalidades recibieron ₡31.000 millones de ₡115.000 millones girados en 2025; el porcentaje de red en buen estado entre ellas iba del 70 % (San Carlos) al 7 % (Upala). La Ley 8114, art. 5, reparte por extensión, desarrollo social y plan quinquenal: ningún parámetro mira el estado del camino.
+- Fuente local del voto transcrita por OCR de la copia del autor (no se sube). Índices: voto en jurisprudencia (temas 14 y 16) y Recio en obras (tema 33).
+- Tomo I 545 páginas; Tomo II 442. Índices generales sin desajustes; auditoría de la división sin diferencias.

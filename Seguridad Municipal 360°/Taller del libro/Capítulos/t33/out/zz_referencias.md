@@ -88,6 +88,8 @@ Procuraduría General de la República. (2026, 24 de junio). *Dictamen C-101-202
 
 Procuraduría General de la República. (2026, 19 de octubre). *Dictamen C-184-2026*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25599&param2=0
 
+Recio, P. (2026, 12 de agosto). 10 municipalidades se reparten 27% de fondos para vías cantonales. *La Nación*, 4.
+
 Sala Constitucional de la Corte Suprema de Justicia. (2026, 9 de enero). *Voto N.° 2026-000643, de las 9:20 horas* (expediente 25-029929-0007-CO). NexusPJ.
 
 Sala Constitucional de la Corte Suprema de Justicia. (2026, 13 de febrero). *Voto N.° 2026-005482, de las 9:34 horas* (expediente 26-002173-0007-CO). NexusPJ. https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1366995

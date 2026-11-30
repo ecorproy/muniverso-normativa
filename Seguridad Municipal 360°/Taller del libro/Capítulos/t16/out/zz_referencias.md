@@ -92,4 +92,6 @@ Sala Constitucional de la Corte Suprema de Justicia. (2020, 20 de mayo). *Voto N
 
 Sala Constitucional de la Corte Suprema de Justicia. (2023, 27 de enero). *Voto N.° 2023-001782, de las 9:15 horas* (expediente 22-025962-0007-CO). NexusPJ.
 
+Sala Constitucional de la Corte Suprema de Justicia. (2026, 22 de octubre). *Voto N.° 2026-040747, de las 9:30 horas* (expediente 26-031461-0007-CO). NexusPJ. https://nexuspj.poder-judicial.go.cr/
+
 Tribunal de Justicia de la Unión Europea, Sala Cuarta. Sentencia de 11 de diciembre de 2014, *František Ryneš c. Úřad pro ochranu osobních údajů*, asunto C-212/13.
