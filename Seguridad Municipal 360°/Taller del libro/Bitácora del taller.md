@@ -2587,3 +2587,12 @@ Responde a tres observaciones de la evaluación.
 - Tema 34, «Cómo hace el gobierno local que la cultura exista»: párrafo nuevo con la guía *Cultura y desarrollo local: maximizar el impacto* (OCDE e ICOM, 2019, pp. 11, 65, 66 y 70): relación de largo plazo pese al presupuesto anual, supervisión sin absorber la gestión, inventario con auditoría externa (enlazado con el art. 11 del reglamento de obras de arte de Escazú).
 - Tema 34, «Lo que hoy se mide»: párrafo nuevo (pp. 4, 65 y 67): medir efectos sociales además de ingresos y asistencia; evaluaciones periódicas con objetivos acordados.
 - Texto de la guía guardado solo en local (derechos de OCDE/ICOM). Entrada nueva en el índice de obras. Tomo II: 450 páginas.
+
+## 30-11-2026 — final130: Procuraduría sobre cultura y personas mayores (temas 34 y 23)
+
+- Tema 34, «El arte en la colección pública»: C-011-2024 (supervisión del Museo de Arte Costarricense también sobre obras donadas, concl. 6) y C-118-2021 (la obligación de la Ley 6750 alcanza a las municipalidades por ser interés nacional; el control técnico no quita la decisión presupuestaria, concl. f).
+- Tema 34, bibliotecas: C-271-2010 (las bibliotecas municipales con convenio integran el Sistema Nacional de Bibliotecas).
+- Tema 34, «Las casas de la cultura y la fiesta»: párrafo nuevo con OJ-069-2002 (casa monumento con destino legal no puede ser casa de la cultura) y C-262-2016 (Casa de la Cultura de Puntarenas, órgano del Ministerio; 2 % del gravamen portuario por medio de la Municipalidad).
+- Tema 23, «Con qué se paga»: C-042-2016 (cambio de uso de suelo para un centro diurno exige el art. 17 LPU) y OJ-157-2001 (los centros diurnos pueden pagar personal con fondos de la Ley 7972).
+- C-089-2024, C-237-2010 y C-246-2023 ya estaban incorporados. Enlaces de C-042-2016, OJ-069-2002 y C-237-2010 verificados contra SINALEVI; OJ-157-2001 contra pgrweb.
+- Figura de cierre del tema 23 subida un párrafo. Tomo II: 452 páginas.
