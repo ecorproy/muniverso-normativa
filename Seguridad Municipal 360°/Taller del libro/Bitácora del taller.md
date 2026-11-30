@@ -2596,3 +2596,9 @@ Responde a tres observaciones de la evaluación.
 - Tema 23, «Con qué se paga»: C-042-2016 (cambio de uso de suelo para un centro diurno exige el art. 17 LPU) y OJ-157-2001 (los centros diurnos pueden pagar personal con fondos de la Ley 7972).
 - C-089-2024, C-237-2010 y C-246-2023 ya estaban incorporados. Enlaces de C-042-2016, OJ-069-2002 y C-237-2010 verificados contra SINALEVI; OJ-157-2001 contra pgrweb.
 - Figura de cierre del tema 23 subida un párrafo. Tomo II: 452 páginas.
+
+## 30-11-2026 — final131: impuesto a moteles y licencia municipal (tema 36)
+
+- Tema 36, «La licencia, entre el control y el sustento»: párrafo nuevo con la Ley N.° 9326 (arts. 1, 5 y 7: controles cruzados con las municipalidades), el Decreto Ejecutivo N.° 42940-H-MDHIS (art. 43: copia de la licencia municipal para inscribirse) y TCA I 192-2024 (el Tribunal resolvió con el registro de licencias de Pococí; basta la titularidad de la explotación para ser sujeto pasivo).
+- No se usó nada de lo alegado por las partes ni la causa penal mencionada en los hechos.
+- Decreto 42940 registrado en DEC_ESPECIALES (fuente local) con su publicación: La Gaceta N.° 209, Alcance N.° 220, 29-10-2021. Tomo II: 453 páginas.
