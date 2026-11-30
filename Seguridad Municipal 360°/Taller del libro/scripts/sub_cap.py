@@ -8,8 +8,8 @@ def sty(e):
     s = e.find(qn('w:pPr') + '/' + qn('w:pStyle')); return s.get(qn('w:val')) if s is not None else ''
 def rango(d, titulo):
     L = list(d.element.body)
-    a = [k for k, e in enumerate(L) if sty(e) == 'Heading1' and T(e).strip() == titulo][0]
-    b = next(k for k in range(a + 1, len(L)) if sty(L[k]) == 'Heading1' or L[k].tag == qn('w:sectPr'))
+    a = [k for k, e in enumerate(L) if sty(e) in ('Heading1', 'Ttulo1') and T(e).strip() == titulo][0]
+    b = next(k for k in range(a + 1, len(L)) if sty(L[k]) in ('Heading1', 'Ttulo1') or L[k].tag == qn('w:sectPr'))
     return a, b
 def subdoc(src, titulo, out, orden=None):
     d = Document(src); L = list(d.element.body); a, b = rango(d, titulo)

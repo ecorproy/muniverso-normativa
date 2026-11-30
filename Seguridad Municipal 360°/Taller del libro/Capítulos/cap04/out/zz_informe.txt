@@ -1,4 +1,4 @@
-CITAS TEXTUALES: 178 | OK: 162
+CITAS TEXTUALES: 185 | OK: 169
   [cap04.md] 16p | D:C-131-2026:estudio general | LITERAL (sin localización que cotejar) | "se complementa con lo regulado en el propio Código Municipal"
   [cap04.md] 18p | D:C-131-2026:estudio general | LITERAL (sin localización que cotejar) | "criterios objetivos sobre la base de indicadores cuantitativ"
   [cap04.md] 12p | DE:43952:considerando IX | LITERAL (sin localización que cotejar) | "por violación a la autonomía de gobierno de las municipalida"

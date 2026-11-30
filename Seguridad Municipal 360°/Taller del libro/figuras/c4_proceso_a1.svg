@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1552" viewBox="0 0 1200 1552" font-family="DejaVu Serif, serif"><defs><marker id="ar" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L14,7 L0,14 Z" fill="#1E2A38"/></marker></defs><rect width="100%" height="100%" fill="white"/><text x="600.0" y="30.0" font-size="26" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">A. Qué es un proceso, cómo funciona y cómo se gestiona (1 de 2)</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1596" viewBox="0 0 1200 1596" font-family="DejaVu Serif, serif"><defs><marker id="ar" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L14,7 L0,14 Z" fill="#1E2A38"/></marker></defs><rect width="100%" height="100%" fill="white"/><text x="600.0" y="30.0" font-size="26" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1E2A38">A. Qué es un proceso, cómo funciona y cómo se gestiona (1 de 2)</text>
 <rect x="20" y="78.5" width="1160.0" height="227.9" rx="12" fill="#DCE8F4" stroke="#1F4E79" stroke-width="2.5"/>
 <text x="600.0" y="114.2" font-size="22" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Proceso</text>
 <text x="600.0" y="152.4" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Conjunto de actividades e interacciones, ordenadas y repetitivas, que transforma entradas en salidas que agregan</text>
@@ -99,40 +99,43 @@
 <path d="M 760 1002.0 L 760 1004.0 L 580 1004.0 L 580 1009.0" fill="none" stroke="#1E2A38" stroke-width="2" marker-end="url(#m0)" stroke-dasharray="6,5"/>
 <text x="770.0" y="1099.0" font-size="18" font-weight="normal" font-style="italic" text-anchor="start" fill="#44505F">sí</text>
 <text x="840.0" y="1025.0" font-size="18" font-weight="normal" font-style="italic" text-anchor="start" fill="#44505F">no: corregir</text>
-<rect x="20" y="1169.0" width="370.6666666666667" height="204.5" rx="12" fill="white" stroke="#B07A12" stroke-width="2.5" stroke-dasharray="7,5"/>
-<text x="205.3" y="1226.2" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B07A12">Mejora continua (PHVA)</text>
-<text x="205.3" y="1262.0" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">planificar, hacer, verificar,</text>
-<text x="205.3" y="1284.5" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">actuar: corregir, prevenir,</text>
-<text x="205.3" y="1307.0" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">ajustar y mejorar (Beltrán Sanz</text>
-<text x="205.3" y="1329.5" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">et al., 2002, p. 46)</text>
-<rect x="414.6666666666667" y="1169.0" width="370.6666666666667" height="204.5" rx="12" fill="#E2EEDC" stroke="#4F7942" stroke-width="2.5"/>
-<text x="600.0" y="1203.0" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">Recursos que ejecutan el</text>
-<text x="600.0" y="1227.0" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">proceso</text>
-<text x="600.0" y="1262.8" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">personas · materiales e</text>
-<text x="600.0" y="1285.3" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">infraestructura · tecnologías y</text>
-<text x="600.0" y="1307.8" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">sistemas · información de apoyo.</text>
-<text x="600.0" y="1330.3" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">No son lo que se transforma</text>
-<text x="600.0" y="1352.8" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">(Mallar, 2010).</text>
-<rect x="809.3333333333334" y="1169.0" width="370.6666666666667" height="204.5" rx="12" fill="white" stroke="#4F7942" stroke-width="2.5" stroke-dasharray="7,5"/>
-<text x="994.7" y="1215.0" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">Indicadores</text>
-<text x="994.7" y="1250.8" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">de entrada, de proceso y de</text>
-<text x="994.7" y="1273.3" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">salida, y variables de control</text>
-<text x="994.7" y="1295.8" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">que el responsable puede ajustar</text>
-<text x="994.7" y="1318.3" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">(Beltrán Sanz et al., 2002, pp.</text>
-<text x="994.7" y="1340.8" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">30, 35)</text>
+<rect x="20" y="1169.0" width="370.6666666666667" height="248.0" rx="12" fill="white" stroke="#B07A12" stroke-width="2.5" stroke-dasharray="7,5"/>
+<text x="205.3" y="1248.0" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B07A12">Mejora continua (PHVA)</text>
+<text x="205.3" y="1283.8" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">planificar, hacer, verificar,</text>
+<text x="205.3" y="1306.3" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">actuar: corregir, prevenir,</text>
+<text x="205.3" y="1328.8" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">ajustar y mejorar (Beltrán Sanz</text>
+<text x="205.3" y="1351.3" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">et al., 2002, p. 46)</text>
+<rect x="414.6666666666667" y="1169.0" width="370.6666666666667" height="248.0" rx="12" fill="#E2EEDC" stroke="#4F7942" stroke-width="2.5"/>
+<text x="600.0" y="1224.8" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">Recursos que ejecutan el</text>
+<text x="600.0" y="1248.8" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">proceso</text>
+<text x="600.0" y="1284.5" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">personas · materiales e</text>
+<text x="600.0" y="1307.0" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">infraestructura · tecnologías y</text>
+<text x="600.0" y="1329.5" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">sistemas · información de apoyo.</text>
+<text x="600.0" y="1352.0" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">No son lo que se transforma</text>
+<text x="600.0" y="1374.5" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">(Mallar, 2010).</text>
+<rect x="809.3333333333334" y="1169.0" width="370.6666666666667" height="248.0" rx="12" fill="white" stroke="#4F7942" stroke-width="2.5" stroke-dasharray="7,5"/>
+<text x="994.7" y="1203.0" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">Indicadores</text>
+<text x="994.7" y="1238.8" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">de entrada, de proceso y de</text>
+<text x="994.7" y="1261.3" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">salida, y variables de control</text>
+<text x="994.7" y="1283.8" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">que el responsable puede ajustar</text>
+<text x="994.7" y="1306.3" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">(Beltrán Sanz et al., 2002, pp.</text>
+<text x="994.7" y="1328.8" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">30, 35). Miran el rendimiento del</text>
+<text x="994.7" y="1351.3" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">proceso o la percepción de quien</text>
+<text x="994.7" y="1373.8" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">lo recibe (Arias Coello, s. f.,</text>
+<text x="994.7" y="1396.3" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">p. 6)</text>
 <defs><marker id="m2" markerWidth="15" markerHeight="15" refX="12" refY="7.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L15,7.5 L0,15 Z" fill="#4F7942"/></marker></defs>
 <path d="M 525.8666666666667 1167.0 L 525.8666666666667 1142.0" fill="none" stroke="#4F7942" stroke-width="2.5" marker-end="url(#m2)"/>
 <path d="M 674.1333333333333 1167.0 L 674.1333333333333 1142.0" fill="none" stroke="#4F7942" stroke-width="2.5" marker-end="url(#m2)"/>
 <defs><marker id="m3" markerWidth="15" markerHeight="15" refX="12" refY="7.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L15,7.5 L0,15 Z" fill="#B07A12"/></marker></defs>
 <path d="M 205.33333333333334 1167.0 L 205.33333333333334 1142.0" fill="none" stroke="#B07A12" stroke-width="2.5" marker-end="url(#m3)" stroke-dasharray="8,6"/>
-<path d="M 994.6666666666667 1375.5 L 994.6666666666667 1399.5 L 205.33333333333334 1399.5 L 205.33333333333334 1377.5" fill="none" stroke="#B07A12" stroke-width="2.5" marker-end="url(#m3)" stroke-dasharray="8,6"/>
-<text x="600.0" y="1431.5" font-size="18" font-weight="normal" font-style="italic" text-anchor="middle" fill="#B07A12">retroalimentación: lo que se mide vuelve a la gestión del proceso</text>
-<path d="M 24 1472.0 L 70 1472.0" fill="none" stroke="#1E2A38" stroke-width="2.5" marker-end="url(#m0)"/>
-<text x="78.0" y="1478.0" font-size="18" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">flujo de trabajo</text>
-<path d="M 273.28000000000003 1472.0 L 319.28000000000003 1472.0" fill="none" stroke="#1F4E79" stroke-width="2.5" marker-end="url(#m1)"/>
-<text x="327.3" y="1478.0" font-size="18" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">dirección y control</text>
-<path d="M 552.8 1472.0 L 598.8 1472.0" fill="none" stroke="#4F7942" stroke-width="2.5" marker-end="url(#m2)"/>
-<text x="606.8" y="1478.0" font-size="18" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">recursos y apoyo</text>
-<path d="M 802.0799999999999 1472.0 L 848.0799999999999 1472.0" fill="none" stroke="#B07A12" stroke-width="2.5" marker-end="url(#m3)" stroke-dasharray="8,6"/>
-<text x="856.1" y="1478.0" font-size="18" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">retroalimentación y mejora</text>
-<text x="600.0" y="1508.0" font-size="18" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Continúa en la página siguiente: responsabilidades, niveles y ciclo de gestión.</text></svg>
+<path d="M 994.6666666666667 1419.0 L 994.6666666666667 1443.0 L 205.33333333333334 1443.0 L 205.33333333333334 1421.0" fill="none" stroke="#B07A12" stroke-width="2.5" marker-end="url(#m3)" stroke-dasharray="8,6"/>
+<text x="600.0" y="1475.0" font-size="18" font-weight="normal" font-style="italic" text-anchor="middle" fill="#B07A12">retroalimentación: lo que se mide vuelve a la gestión del proceso</text>
+<path d="M 24 1515.5 L 70 1515.5" fill="none" stroke="#1E2A38" stroke-width="2.5" marker-end="url(#m0)"/>
+<text x="78.0" y="1521.5" font-size="18" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">flujo de trabajo</text>
+<path d="M 273.28000000000003 1515.5 L 319.28000000000003 1515.5" fill="none" stroke="#1F4E79" stroke-width="2.5" marker-end="url(#m1)"/>
+<text x="327.3" y="1521.5" font-size="18" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">dirección y control</text>
+<path d="M 552.8 1515.5 L 598.8 1515.5" fill="none" stroke="#4F7942" stroke-width="2.5" marker-end="url(#m2)"/>
+<text x="606.8" y="1521.5" font-size="18" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">recursos y apoyo</text>
+<path d="M 802.0799999999999 1515.5 L 848.0799999999999 1515.5" fill="none" stroke="#B07A12" stroke-width="2.5" marker-end="url(#m3)" stroke-dasharray="8,6"/>
+<text x="856.1" y="1521.5" font-size="18" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">retroalimentación y mejora</text>
+<text x="600.0" y="1551.5" font-size="18" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Continúa en la página siguiente: responsabilidades, niveles y ciclo de gestión.</text></svg>

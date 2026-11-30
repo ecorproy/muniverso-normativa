@@ -51,7 +51,7 @@ text(s, dcx + 80, y0 + lh + 26, 'no: corregir', FB, anchor='start', italic=True,
 y = y0 + 3 * lh + 30
 y, rec = fila(s, y, [('Mejora continua (PHVA)', 'planificar, hacer, verificar, actuar: corregir, prevenir, ajustar y mejorar (Beltrán Sanz et al., 2002, p. 46)', 'white', OR, '7,5'),
                      ('Recursos que ejecutan el proceso', 'personas · materiales e infraestructura · tecnologías y sistemas · información de apoyo. No son lo que se transforma (Mallar, 2010).', VEt, VE),
-                     ('Indicadores', 'de entrada, de proceso y de salida, y variables de control que el responsable puede ajustar (Beltrán Sanz et al., 2002, pp. 30, 35)', 'white', VE, '7,5')])
+                     ('Indicadores', 'de entrada, de proceso y de salida, y variables de control que el responsable puede ajustar (Beltrán Sanz et al., 2002, pp. 30, 35). Miran el rendimiento del proceso o la percepción de quien lo recibe (Arias Coello, s. f., p. 6)', 'white', VE, '7,5')])
 x3, y3, w3, h3 = rec[2]; x1, y1, w1, h1 = rec[0]
 x2_, y2_, w2_, h2_ = rec[1]
 for xx in (x2_ + w2_ * 0.3, x2_ + w2_ * 0.7): flecha(s, f'M {xx} {y2_ - 2} L {xx} {y0 + 3 * lh + 3}', col=VE, sw=2.5)
@@ -63,17 +63,17 @@ y = nota(s, y + 10, 'Continúa en la página siguiente: responsabilidades, nivel
 cierra(s, y, 'c4_proceso_a1.svg')
 
 # ============================================================ A2
-FB, FT = 20.5, 23
+FB, FT = 19.5, 22
 s = nuevo(); y = titulo(s, 0, 'A. Qué es un proceso, cómo funciona y cómo se gestiona (2 de 2)')
 y = seccion(s, y + 4, 'Quién responde por el proceso')
 y, _ = fila(s, y + 12, [('Superior jerárquico', 'atribución jurídica: define los procesos, proyectos, productos y servicios de su dependencia (Ley 2166, art. 47; Ley 10159, art. 28)', GRt, GR, None, INK),
                         (None, 'Pueden coincidir o no: depende de la estructura, las competencias, el alcance del proceso y la designación. Si el proceso cruza varias dependencias, se coordina sin cambiar la jerarquía (CM, art. 17, inciso a).', 'white', GR, '5,4'),
                         ('Responsable o dueño del proceso', 'figura de gestión: vela por el resultado de principio a fin y promueve la mejora, con las atribuciones que la institución le confiera (Bravo Carrasco, 2009, p. 30; Beltrán Sanz et al., 2002, p. 30)', AZt, AZ)])
-y = seccion(s, y + 14, 'Niveles', 'el procedimiento describe cualquiera de ellos en detalle (Bravo Carrasco, 2009, pp. 27-29)')
-y, _ = fila(s, y + 10, [(n, None, 'white', GR, None, INK) for n in ['Macroproceso', 'Proceso operativo', 'Actividad', 'Tarea']], flechas=True, gap=40, tfs=FT, hmin=64)
+y = seccion(s, y + 14, 'Niveles', 'el procedimiento de trabajo describe cualquiera de ellos en detalle (Bravo Carrasco, 2009, pp. 27-29; Arias Coello, s. f., pp. 3-4)')
+y, _ = fila(s, y + 10, [(n, None, 'white', GR, None, INK) for n in ['Macroproceso', 'Proceso', 'Subproceso', 'Actividad', 'Tarea']], flechas=True, gap=34, tfs=FT, hmin=64)
 y = seccion(s, y + 14, 'Ciclo de gestión del proceso', 'síntesis del libro a partir de Beltrán Sanz et al. (2002), Bravo Carrasco (2009) y Medina León et al. (2009); cada paso cita su fuente')
 cy = [('1. Identificar y ordenar', 'inventario de procesos, secuencia e interacciones; mapa junto con el plan (Beltrán Sanz et al., 2002, p. 20; Medina León et al., 2009, p. 70)'),
-      ('2. Describir', 'diagrama y ficha: misión, responsable, límites, alcance, indicadores, variables de control (Beltrán Sanz et al., 2002, pp. 25-30; Zaratiegui, 1999, p. 85)'),
+      ('2. Describir', 'diagrama y ficha: propietario, misión, alcance (dónde empieza, qué incluye, dónde termina), entradas y proveedores, salidas y destinatarios, inspecciones, variables de control, indicadores y registros (Beltrán Sanz et al., 2002, pp. 25-30; Zaratiegui, 1999, p. 85; Arias Coello, s. f., p. 22)'),
       ('3. Ejecutar y controlar', 'operar según lo descrito; verificar requisitos en entradas, fases intermedias y salidas (Beltrán Sanz et al., 2002, p. 31)'),
       ('4. Seguir y medir', 'indicadores comparables en el tiempo: capacidad, eficacia y eficiencia (Beltrán Sanz et al., 2002, pp. 33-38)'),
       ('5. Mejorar o rediseñar', 'PHVA para cambios graduales; rediseño para cambios mayores (Beltrán Sanz et al., 2002, p. 45; Bravo Carrasco, 2009, p. 45)')]
@@ -86,7 +86,7 @@ x5, y5, w5, h5 = c2[1]; xa, ya_, wa, ha = c1[0]
 flecha(s, f'M {x5 + w5 + 2} {y5 + h5 / 2} L {W - 24} {y5 + h5 / 2} L {W - 24} {c1[0][1] - 22} L {xa + wa / 2} {c1[0][1] - 22} L {xa + wa / 2} {c1[0][1] - 3}', col=OR, dash='8,6', sw=2.5)
 y = nota(s, yB + 40, 'La gestión de procesos es un proceso continuo (Bravo Carrasco, 2009, p. 55). Toda mejora actúa sobre dos dimensiones: la duración del proceso y la relación entre salidas y entradas (Bravo Carrasco, 2009, p. 49).')
 y = leyenda(s, y + 22, [(INK, None, 'flujo de trabajo'), (OR, '8,6', 'retroalimentación y mejora')])
-y = fuentes(s, y + 6, 'Fuentes: Bravo Carrasco (2009, pp. 27-30, 45, 49, 55); Beltrán Sanz et al. (2002, pp. 20, 25-35, 45-46); Medina León et al. (2009, pp. 68-70); Zaratiegui (1999, pp. 82, 85); '
+y = fuentes(s, y + 6, 'Fuentes: Bravo Carrasco (2009, pp. 27-30, 45, 49, 55); Beltrán Sanz et al. (2002, pp. 20, 25-35, 45-46); Medina León et al. (2009, pp. 68-70); Zaratiegui (1999, pp. 82, 85); Arias Coello (s. f., pp. 3-4, 6, 22); '
             'Mallar (2010, sección Elementos del proceso); Función Pública (2020, p. 56); Ley 2166, art. 47; Ley 10159, art. 28; Ley 8292, arts. 14 y 18; CM, art. 17, inciso a.')
 cierra(s, y, 'c4_proceso_a2.svg')
 

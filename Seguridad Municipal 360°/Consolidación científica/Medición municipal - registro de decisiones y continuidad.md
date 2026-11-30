@@ -120,3 +120,6 @@ Instrucción escrita del autor, puntos 1 a 5. No corresponde certificar la valid
 
 ## Decisión 33 (30-11-2026): lecturas que desvían la tesis
 Autorización del autor: «Autorizo expande y mejora en lo conducente». El libro responde, sin nombres ni referencia a la red social, a dos lecturas: «ir más allá del cumplimiento legal» e «índice comparativo nuevo». Las demás objeciones se remiten a lo ya escrito. Ejecutada en Word final105.
+
+## Decisión 34 (30-11-2026): procesos con Arias Coello y compaginación sin blancos
+El autor pidió revisar si la unidad didáctica de Arias Coello sirve para ajustar lo de procesos y las imágenes, y eliminar el espacio en blanco («no es admisible»), con el límite de 600 páginas. Se incorporó el vocabulario y la ficha de proceso; se rehízo la compaginación con métricas de Georgia. Los temas siguen empezando en página nueva: queda a decisión del autor si corren seguidos.

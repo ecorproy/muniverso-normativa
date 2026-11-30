@@ -2,6 +2,8 @@
 
 Alarcón Díaz, N., Alarcón Díaz, O., Alarcón Díaz, J. D., & Alarcón Díaz, D. S. (2023). Gestión por procesos en las entidades públicas, una revisión literaria. *Podium*, (44), 103-118. https://doi.org/10.31095/podium.2023.44.7
 
+Arias Coello, A. (s. f.). *Unidad didáctica 3: La gestión de los procesos* [Material didáctico]. Facultad de Ciencias de la Documentación.
+
 Beltrán Sanz, J., Carmona Calvo, M. A., Carrasco Pérez, R., Rivas Zapata, M. A., & Tejedor Panchon, F. (2002). *Guía para una gestión basada en procesos*. Instituto Andaluz de Tecnología.
 
 Bravo Carrasco, J. (2009). *Gestión de procesos* (Ed. rev. y act.). Editorial Evolución.
