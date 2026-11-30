@@ -123,3 +123,6 @@ Autorización del autor: «Autorizo expande y mejora en lo conducente». El libr
 
 ## Decisión 34 (30-11-2026): procesos con Arias Coello y compaginación sin blancos
 El autor pidió revisar si la unidad didáctica de Arias Coello sirve para ajustar lo de procesos y las imágenes, y eliminar el espacio en blanco («no es admisible»), con el límite de 600 páginas. Se incorporó el vocabulario y la ficha de proceso; se rehízo la compaginación con métricas de Georgia. Los temas siguen empezando en página nueva: queda a decisión del autor si corren seguidos.
+
+## Decisión 35 (30-11-2026): sin la ilustración de Eos y Titono
+El autor decide no incluir el dibujo: «pierde seriedad». El mito queda solo en el texto del capítulo 3.
