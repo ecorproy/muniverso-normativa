@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1294.0" viewBox="0 0 1200 1294.0" font-family="DejaVu Serif, serif"><defs><marker id="ar" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L14,7 L0,14 Z" fill="#1E2A38"/></marker></defs><rect width="100%" height="100%" fill="white"/><text x="40.0" y="52.0" font-size="22" font-weight="normal" font-style="italic" text-anchor="start" fill="#1F4E79">Ejercicio</text>
+<text x="40.0" y="100.0" font-size="40" font-weight="bold" font-style="normal" text-anchor="start" fill="#1E2A38">¿Falla de gestión o captura?</text>
+<text x="40.0" y="140.0" font-size="21" font-weight="normal" font-style="italic" text-anchor="start" fill="#44505F">Cuatro casos para practicar sin llegar a conclusiones antes de tiempo</text>
+<rect x="30" y="180" width="1140" height="244.0" rx="12" fill="white" stroke="#C9CED6" stroke-width="2"/>
+<text x="60.0" y="218.0" font-size="23" font-weight="bold" font-style="normal" text-anchor="start" fill="#1F4E79">Caso 1. El camino que no se termina</text>
+<text x="60.0" y="256.0" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">La municipalidad repara cada año el mismo camino y los daños vuelven. Hay informes técnicos</text>
+<text x="60.0" y="281.0" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">sobre un drenaje deficiente.</text>
+<rect x="64" y="310.0" width="20" height="20" rx="4" fill="white" stroke="#4F7942" stroke-width="3"/>
+<text x="100.0" y="328.0" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">a) La corrupción está demostrada.</text>
+<rect x="64" y="344.0" width="20" height="20" rx="4" fill="white" stroke="#4F7942" stroke-width="3"/>
+<text x="100.0" y="362.0" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">b) Hay un problema de gestión que debe investigarse.</text>
+<rect x="64" y="378.0" width="20" height="20" rx="4" fill="white" stroke="#4F7942" stroke-width="3"/>
+<text x="100.0" y="396.0" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">c) La comunidad debe conformarse con las reparaciones.</text>
+<rect x="30" y="436.0" width="1140" height="244.0" rx="12" fill="#EEF0F3" stroke="#C9CED6" stroke-width="2"/>
+<text x="60.0" y="474.0" font-size="23" font-weight="bold" font-style="normal" text-anchor="start" fill="#1F4E79">Caso 2. El favor político</text>
+<text x="60.0" y="512.0" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">Una autoridad condiciona de forma expresa la atención de una necesidad comunal al apoyo</text>
+<text x="60.0" y="537.0" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">electoral de los vecinos.</text>
+<rect x="64" y="566.0" width="20" height="20" rx="4" fill="white" stroke="#4F7942" stroke-width="3"/>
+<text x="100.0" y="584.0" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">a) Es un ejercicio legítimo de la autonomía.</text>
+<rect x="64" y="600.0" width="20" height="20" rx="4" fill="white" stroke="#4F7942" stroke-width="3"/>
+<text x="100.0" y="618.0" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">b) Es un posible mecanismo de clientelismo y de desviación de poder.</text>
+<rect x="64" y="634.0" width="20" height="20" rx="4" fill="white" stroke="#4F7942" stroke-width="3"/>
+<text x="100.0" y="652.0" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">c) Es una forma ordinaria de participación.</text>
+<rect x="30" y="692.0" width="1140" height="244.0" rx="12" fill="white" stroke="#C9CED6" stroke-width="2"/>
+<text x="60.0" y="730.0" font-size="23" font-weight="bold" font-style="normal" text-anchor="start" fill="#1F4E79">Caso 3. La persona servidora incómoda</text>
+<text x="60.0" y="768.0" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">Un funcionario presenta informes técnicos que contradicen a su jefatura y después recibe</text>
+<text x="60.0" y="793.0" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">amenazas para que deje de informar.</text>
+<rect x="64" y="822.0" width="20" height="20" rx="4" fill="white" stroke="#4F7942" stroke-width="3"/>
+<text x="100.0" y="840.0" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">a) La lealtad exige que guarde silencio.</text>
+<rect x="64" y="856.0" width="20" height="20" rx="4" fill="white" stroke="#4F7942" stroke-width="3"/>
+<text x="100.0" y="874.0" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">b) Toda discrepancia técnica es insubordinación.</text>
+<rect x="64" y="890.0" width="20" height="20" rx="4" fill="white" stroke="#4F7942" stroke-width="3"/>
+<text x="100.0" y="908.0" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">c) Hay señales de intimidación que piden protección e investigación.</text>
+<rect x="30" y="948.0" width="1140" height="244.0" rx="12" fill="#EEF0F3" stroke="#C9CED6" stroke-width="2"/>
+<text x="60.0" y="986.0" font-size="23" font-weight="bold" font-style="normal" text-anchor="start" fill="#1F4E79">Caso 4. La nueva administración</text>
+<text x="60.0" y="1024.0" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">Cambian las autoridades electas, pero siguen las prácticas irregulares acreditadas, la</text>
+<text x="60.0" y="1049.0" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">dependencia y los obstáculos a la fiscalización.</text>
+<rect x="64" y="1078.0" width="20" height="20" rx="4" fill="white" stroke="#4F7942" stroke-width="3"/>
+<text x="100.0" y="1096.0" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">a) La captura terminó con las elecciones.</text>
+<rect x="64" y="1112.0" width="20" height="20" rx="4" fill="white" stroke="#4F7942" stroke-width="3"/>
+<text x="100.0" y="1130.0" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">b) La red pudo sobrevivir al cambio de autoridades.</text>
+<rect x="64" y="1146.0" width="20" height="20" rx="4" fill="white" stroke="#4F7942" stroke-width="3"/>
+<text x="100.0" y="1164.0" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" fill="#44505F">c) La nueva administración es culpable de forma automática.</text>
+<text x="40.0" y="1234.0" font-size="19" font-weight="normal" font-style="italic" text-anchor="start" fill="#44505F">Respuestas: 1 b, 2 b, 3 c, 4 b. Ninguna basta para declarar responsabilidades: cada señal se confirma o</text>
+<text x="40.0" y="1257.8" font-size="19" font-weight="normal" font-style="italic" text-anchor="start" fill="#44505F">se descarta con evidencia.</text></svg>

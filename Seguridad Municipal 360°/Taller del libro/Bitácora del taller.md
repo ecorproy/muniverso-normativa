@@ -2663,3 +2663,19 @@ Hecho en esta tanda:
 - Dedicatoria y agradecimientos del autor (texto íntegro, fechado en Poás el 30 de noviembre de 2026) tras la portada del maestro y tras la portadilla de cada tomo. dividir.py y auditar.py la reconocen (el índice se ubica por su elemento, no por posición fija).
 - Pendiente: el Prólogo sigue como encabezado sin texto.
 - Verificación: constructor sin errores nuevos; auditoría del Word en la línea base (faltan 12, sobran 35); división idéntica (texto, XML e imágenes), n_mal 0. Páginas en LibreOffice: Tomo I, 573; Tomo II, 542.
+
+## final138 — la telaraña de Vermissa como modelo de análisis (30 de noviembre de 2026)
+
+- Se valoró la propuesta del autor («La telaraña de Vermissa: de la captura del gobierno local a la subordinación de sus habitantes») y sus diez figuras. Se incorporó en el capítulo 1, en nueve secciones nuevas entre «La telaraña de Vermissa» y «Cómo muere la red»: «Dos telarañas», «La misma orden con otro fin», «Los doce hilos», «Hacia dentro y hacia fuera», «Libres en un país libre», «Lo que todos saben y nadie prueba», «La municipalidad del mínimo suficiente», «La telaraña sobrevive a la araña» y «Lo contrario de Vermissa».
+- Citas comprobadas en la edición de la Fundación Carlos Slim: pp. 5, 72, 80, 81, 82, 84, 98, 99, 100, 101, 107, 113, 123, 137, 139 y 141. La frase de la p. 101 («Los hombres son conocidos...») se atribuye al artículo del periódico que se lee en la logia, no al narrador.
+- Normas, solo las que el libro ya cita: CP art. 169; Ley N.° 7794, art. 1; Ley N.° 6227, art. 114; Ley N.° 8422, art. 3; voto 2003-011382.
+- No se incorporaron:
+  - las referencias de pedagogía (Knowles, Dewey, Freire, Vygotsky, Montessori y Mezirow), por no tener ejemplares para verificar páginas; Montessori, además, es pedagogía infantil;
+  - el informe de la OCDE sobre captura de políticas, por la misma razón;
+  - las Leyes N.° 8292 y 2166 y la Ley General de Contratación Pública en la tabla de fundamentos, porque no se verificaron sus artículos;
+  - la matriz de doce dimensiones, porque repite las seis preguntas de la conclusión y el anexo A; tres de sus preguntas pasaron a la lista «Revise en su municipalidad».
+- Recursos didácticos, rehechos con la paleta del libro a partir de las figuras del autor:
+  - la telaraña pasa de ocho a doce hilos y la lista «Revise» de seis a nueve preguntas;
+  - nuevos: «Dos telarañas», «Del rumor a la responsabilidad», «La municipalidad del mínimo suficiente» (hipótesis), «¿Falla de gestión o captura?» (ejercicio con cuatro casos) y «Vermissa y la célula».
+- Regla del autor: «municipio» solo para la gente del cantón o en citas extranjeras. Corregido en la introducción («un gobierno local cuyas instituciones siguen en pie»).
+- Verificación: constructor sin errores; auditoría del Word en la línea base (faltan 12, sobran 35); división idéntica, n_mal 0. Páginas en LibreOffice: Tomo I, 581; Tomo II, 542.

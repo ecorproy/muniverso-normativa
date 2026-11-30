@@ -1,77 +1,106 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1240" viewBox="0 0 1200 1240" font-family="DejaVu Serif, serif"><defs><marker id="ar" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L14,7 L0,14 Z" fill="#1E2A38"/></marker></defs><rect width="100%" height="100%" fill="white"/><text x="40.0" y="52.0" font-size="22" font-weight="normal" font-style="italic" text-anchor="start" fill="#1F4E79">Para entender la captura</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1246.6000000000001" viewBox="0 0 1200 1246.6000000000001" font-family="DejaVu Serif, serif"><defs><marker id="ar" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L14,7 L0,14 Z" fill="#1E2A38"/></marker></defs><rect width="100%" height="100%" fill="white"/><text x="40.0" y="52.0" font-size="22" font-weight="normal" font-style="italic" text-anchor="start" fill="#1F4E79">Para entender la captura</text>
 <text x="40.0" y="100.0" font-size="40" font-weight="bold" font-style="normal" text-anchor="start" fill="#1E2A38">La telaraña de Vermissa</text>
-<text x="40.0" y="140.0" font-size="21" font-weight="normal" font-style="italic" text-anchor="start" fill="#44505F">Ocho hilos del gobierno local que la novela muestra en manos de una sola persona</text>
-<polygon points="600,531 706,569 750,660 706,751 600,789 494,751 450,660 494,569" fill="none" stroke="#C9CED6" stroke-width="2"/>
-<polygon points="600,445 777,508 850,660 777,812 600,875 423,812 350,660 423,508" fill="none" stroke="#C9CED6" stroke-width="2"/>
-<polygon points="600,359 847,447 950,660 847,873 600,961 353,873 250,660 353,447" fill="none" stroke="#C9CED6" stroke-width="2"/>
-<polygon points="600,273 918,386 1050,660 918,934 600,1047 282,934 150,660 282,386" fill="none" stroke="#C9CED6" stroke-width="2"/>
-<line x1="600" y1="660" x2="600" y2="260" stroke="#1F4E79" stroke-width="4"/>
-<line x1="600" y1="660" x2="922" y2="377" stroke="#B07A12" stroke-width="4"/>
-<line x1="600" y1="660" x2="1055" y2="660" stroke="#4F7942" stroke-width="4"/>
-<line x1="600" y1="660" x2="922" y2="943" stroke="#1F7A7A" stroke-width="4"/>
-<line x1="600" y1="660" x2="600" y2="1060" stroke="#9E2A2B" stroke-width="4"/>
-<line x1="600" y1="660" x2="278" y2="943" stroke="#5B4B8A" stroke-width="4"/>
-<line x1="600" y1="660" x2="145" y2="660" stroke="#B5543A" stroke-width="4"/>
-<line x1="600" y1="660" x2="278" y2="377" stroke="#6B7480" stroke-width="4"/>
-<rect x="450.0" y="185.0" width="300" height="150" rx="14" fill="#DCE8F4" stroke="#1F4E79" stroke-width="3"/>
-<text x="600.0" y="225.6" font-size="25" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">El voto</text>
-<text x="600.0" y="267.5" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">elegido con los votos de</text>
-<text x="600.0" y="291.3" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">los rufianes, a cambio de</text>
-<text x="600.0" y="315.0" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">favores (p. 84)</text>
-<rect x="642.0" y="321.0" width="100" height="30" rx="15" fill="#1F4E79"/>
-<text x="692.0" y="342.0" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 15</text>
-<rect x="771.7335854398791" y="302.15728752538104" width="300" height="150" rx="14" fill="#FBEDCF" stroke="#B07A12" stroke-width="3"/>
-<text x="921.7" y="342.8" font-size="25" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B07A12">Los tributos</text>
-<text x="921.7" y="384.7" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">contribuciones y tasas</text>
-<text x="921.7" y="408.4" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">enormes; chantaje público</text>
-<text x="921.7" y="432.2" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">(p. 84)</text>
-<rect x="963.7335854398791" y="438.15728752538104" width="100" height="30" rx="15" fill="#B07A12"/>
-<text x="1013.7" y="459.2" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 36</text>
-<rect x="880" y="585.0" width="300" height="150" rx="14" fill="#E2EEDC" stroke="#4F7942" stroke-width="3"/>
-<text x="1030.0" y="625.6" font-size="25" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">La obra pública</text>
-<text x="1030.0" y="667.5" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">trabajos públicos</text>
-<text x="1030.0" y="691.3" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">notoriamente descuidados</text>
-<text x="1030.0" y="715.0" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">(p. 84)</text>
-<rect x="1072" y="721.0" width="100" height="30" rx="15" fill="#4F7942"/>
-<text x="1122.0" y="742.0" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 33</text>
-<rect x="771.7335854398791" y="867.842712474619" width="300" height="150" rx="14" fill="#D7EEEE" stroke="#1F7A7A" stroke-width="3"/>
-<text x="921.7" y="908.5" font-size="25" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F7A7A">Las cuentas</text>
-<text x="921.7" y="950.4" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">ignoradas a favor de</text>
-<text x="921.7" y="974.1" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">contadores sobornados (p.</text>
-<text x="921.7" y="997.9" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">84)</text>
-<rect x="963.7335854398791" y="1003.842712474619" width="100" height="30" rx="15" fill="#1F7A7A"/>
-<text x="1013.7" y="1024.8" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 14</text>
-<rect x="450.0" y="985.0" width="300" height="150" rx="14" fill="#F5DCDC" stroke="#9E2A2B" stroke-width="3"/>
-<text x="600.0" y="1037.5" font-size="25" font-weight="bold" font-style="normal" text-anchor="middle" fill="#9E2A2B">La policía</text>
-<text x="600.0" y="1079.4" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">la mitad pagada y la otra</text>
-<text x="600.0" y="1103.2" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">mitad con miedo (p. 101)</text>
-<rect x="652.0" y="1121.0" width="90" height="30" rx="15" fill="#9E2A2B"/>
-<text x="697.0" y="1142.0" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 4</text>
-<rect x="128.2664145601209" y="867.842712474619" width="300" height="150" rx="14" fill="#E7E2F3" stroke="#5B4B8A" stroke-width="3"/>
-<text x="278.3" y="908.5" font-size="25" font-weight="bold" font-style="normal" text-anchor="middle" fill="#5B4B8A">Los tribunales</text>
-<text x="278.3" y="950.4" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">la coartada la dan seis</text>
-<text x="278.3" y="974.1" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">ciudadanos y el concejal</text>
-<text x="278.3" y="997.9" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">(p. 113)</text>
-<rect x="330.2664145601209" y="1003.842712474619" width="90" height="30" rx="15" fill="#5B4B8A"/>
-<text x="375.3" y="1024.8" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 4</text>
-<rect x="20" y="585.0" width="300" height="150" rx="14" fill="#F8E2D8" stroke="#B5543A" stroke-width="3"/>
-<text x="170.0" y="625.6" font-size="25" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">La prensa</text>
-<text x="170.0" y="667.5" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">al editor del Herald lo</text>
-<text x="170.0" y="691.3" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">señalan y lo golpean (pp.</text>
-<text x="170.0" y="715.0" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">100 y 105)</text>
-<rect x="212" y="721.0" width="100" height="30" rx="15" fill="#B5543A"/>
-<text x="262.0" y="742.0" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 14</text>
-<rect x="128.26641456012078" y="302.15728752538104" width="300" height="150" rx="14" fill="#EEF0F3" stroke="#6B7480" stroke-width="3"/>
-<text x="278.3" y="342.8" font-size="25" font-weight="bold" font-style="normal" text-anchor="middle" fill="#6B7480">Los vecinos</text>
-<text x="278.3" y="384.7" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">miedo y silencio: «oigo</text>
-<text x="278.3" y="408.4" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">todo lo que pasa» (pp. 84</text>
-<text x="278.3" y="432.2" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">y 111)</text>
-<rect x="260.2664145601208" y="438.15728752538104" width="160" height="30" rx="15" fill="#6B7480"/>
-<text x="340.3" y="459.2" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Temas 15 y 16</text>
-<circle cx="600" cy="660" r="125" fill="#F5DCDC" stroke="#9E2A2B" stroke-width="6"/>
-<text x="600.0" y="630.0" font-size="38" font-weight="bold" font-style="normal" text-anchor="middle" fill="#9E2A2B">McGinty</text>
-<text x="600.0" y="668.0" font-size="19" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">concejal, comisario</text>
-<text x="600.0" y="691.8" font-size="19" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">de carreteras y</text>
-<text x="600.0" y="715.5" font-size="19" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">jefe de la logia</text>
-<text x="600.0" y="1185.0" font-size="19" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Holmes: «docenas de pequeños hilos que nos llevan vagamente hacia el centro de la telaraña» (Conan</text>
-<text x="600.0" y="1208.8" font-size="19" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Doyle, s. f., p. 15)</text></svg>
+<text x="40.0" y="140.0" font-size="21" font-weight="normal" font-style="italic" text-anchor="start" fill="#44505F">Doce hilos del gobierno local que la novela muestra en manos de una sola persona</text>
+<polygon points="600,532 645,551 678,604 690,676 678,748 645,801 600,820 555,801 522,748 510,676 522,604 555,551" fill="none" stroke="#C9CED6" stroke-width="2"/>
+<polygon points="600,436 675,468 730,556 750,676 730,796 675,884 600,916 525,884 470,796 450,676 470,556 525,468" fill="none" stroke="#C9CED6" stroke-width="2"/>
+<polygon points="600,340 705,385 782,508 810,676 782,844 705,967 600,1012 495,967 418,844 390,676 418,508 495,385" fill="none" stroke="#C9CED6" stroke-width="2"/>
+<line x1="360" y1="263.55" x2="600" y2="675.8000000000001" stroke="#1F4E79" stroke-width="3"/>
+<line x1="360" y1="434.65000000000003" x2="600" y2="675.8000000000001" stroke="#B07A12" stroke-width="3"/>
+<line x1="360" y1="605.75" x2="600" y2="675.8000000000001" stroke="#4F7942" stroke-width="3"/>
+<line x1="360" y1="765.6" x2="600" y2="675.8000000000001" stroke="#1F7A7A" stroke-width="3"/>
+<line x1="360" y1="914.2" x2="600" y2="675.8000000000001" stroke="#9E2A2B" stroke-width="3"/>
+<line x1="360" y1="1074.0500000000002" x2="600" y2="675.8000000000001" stroke="#5B4B8A" stroke-width="3"/>
+<line x1="840" y1="263.55" x2="600" y2="675.8000000000001" stroke="#B5543A" stroke-width="3"/>
+<line x1="840" y1="434.65000000000003" x2="600" y2="675.8000000000001" stroke="#6B7480" stroke-width="3"/>
+<line x1="840" y1="594.5" x2="600" y2="675.8000000000001" stroke="#B07A12" stroke-width="3"/>
+<line x1="840" y1="754.35" x2="600" y2="675.8000000000001" stroke="#4F7942" stroke-width="3"/>
+<line x1="840" y1="925.45" x2="600" y2="675.8000000000001" stroke="#B5543A" stroke-width="3"/>
+<line x1="840" y1="1085.3000000000002" x2="600" y2="675.8000000000001" stroke="#9E2A2B" stroke-width="3"/>
+<rect x="30" y="185" width="330" height="157.1" rx="14" fill="#DCE8F4" stroke="#1F4E79" stroke-width="3"/>
+<text x="195.0" y="230.6" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">El voto</text>
+<text x="195.0" y="269.9" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">elegido con los votos de los</text>
+<text x="195.0" y="292.4" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">rufianes, a cambio de favores</text>
+<text x="195.0" y="314.9" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">(p. 84)</text>
+<rect x="252" y="328.1" width="100" height="30" rx="15" fill="#1F4E79"/>
+<text x="302.0" y="349.1" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 15</text>
+<rect x="30" y="356.1" width="330" height="157.1" rx="14" fill="#FBEDCF" stroke="#B07A12" stroke-width="3"/>
+<text x="195.0" y="401.7" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B07A12">Los tributos</text>
+<text x="195.0" y="441.1" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">contribuciones y tasas</text>
+<text x="195.0" y="463.6" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">enormes; chantaje público (p.</text>
+<text x="195.0" y="486.1" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">84)</text>
+<rect x="252" y="499.20000000000005" width="100" height="30" rx="15" fill="#B07A12"/>
+<text x="302.0" y="520.2" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 36</text>
+<rect x="30" y="527.2" width="330" height="157.1" rx="14" fill="#E2EEDC" stroke="#4F7942" stroke-width="3"/>
+<text x="195.0" y="572.8" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">La obra pública</text>
+<text x="195.0" y="612.1" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">trabajos públicos</text>
+<text x="195.0" y="634.6" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">notoriamente descuidados (p.</text>
+<text x="195.0" y="657.1" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">84)</text>
+<rect x="252" y="670.3000000000001" width="100" height="30" rx="15" fill="#4F7942"/>
+<text x="302.0" y="691.3" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 33</text>
+<rect x="30" y="698.3000000000001" width="330" height="134.6" rx="14" fill="#D7EEEE" stroke="#1F7A7A" stroke-width="3"/>
+<text x="195.0" y="743.9" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F7A7A">Las cuentas</text>
+<text x="195.0" y="783.2" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">ignoradas a favor de</text>
+<text x="195.0" y="805.8" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">contadores sobornados (p. 84)</text>
+<rect x="252" y="818.9000000000001" width="100" height="30" rx="15" fill="#1F7A7A"/>
+<text x="302.0" y="839.9" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 14</text>
+<rect x="30" y="846.9000000000001" width="330" height="134.6" rx="14" fill="#F5DCDC" stroke="#9E2A2B" stroke-width="3"/>
+<text x="195.0" y="892.5" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#9E2A2B">La policía</text>
+<text x="195.0" y="931.9" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">la mitad pagada y la otra</text>
+<text x="195.0" y="954.4" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">mitad con miedo (p. 101)</text>
+<rect x="262" y="967.5000000000001" width="90" height="30" rx="15" fill="#9E2A2B"/>
+<text x="307.0" y="988.5" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 4</text>
+<rect x="30" y="995.5000000000001" width="330" height="157.1" rx="14" fill="#E7E2F3" stroke="#5B4B8A" stroke-width="3"/>
+<text x="195.0" y="1041.1" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#5B4B8A">Los tribunales</text>
+<text x="195.0" y="1080.5" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">testigos con miedo; coartada</text>
+<text x="195.0" y="1103.0" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">de seis ciudadanos y el</text>
+<text x="195.0" y="1125.5" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">concejal (pp. 81 y 113)</text>
+<rect x="262" y="1138.6000000000001" width="90" height="30" rx="15" fill="#5B4B8A"/>
+<text x="307.0" y="1159.6" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 4</text>
+<rect x="840" y="185" width="330" height="157.1" rx="14" fill="#F8E2D8" stroke="#B5543A" stroke-width="3"/>
+<text x="1005.0" y="230.6" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">La prensa</text>
+<text x="1005.0" y="269.9" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">al editor del periódico lo</text>
+<text x="1005.0" y="292.4" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">señalan y lo golpean (pp. 100</text>
+<text x="1005.0" y="314.9" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">y 105)</text>
+<rect x="1062" y="328.1" width="100" height="30" rx="15" fill="#B5543A"/>
+<text x="1112.0" y="349.1" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 14</text>
+<rect x="840" y="356.1" width="330" height="157.1" rx="14" fill="#EEF0F3" stroke="#6B7480" stroke-width="3"/>
+<text x="1005.0" y="401.7" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#6B7480">Los vecinos</text>
+<text x="1005.0" y="441.1" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">miedo y silencio entre dos</text>
+<text x="1005.0" y="463.6" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">ciudadanos libres (pp. 107 y</text>
+<text x="1005.0" y="486.1" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">111)</text>
+<rect x="1002" y="499.20000000000005" width="160" height="30" rx="15" fill="#6B7480"/>
+<text x="1082.0" y="520.2" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Temas 15 y 16</text>
+<rect x="840" y="527.2" width="330" height="134.6" rx="14" fill="#FBEDCF" stroke="#B07A12" stroke-width="3"/>
+<text x="1005.0" y="572.8" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B07A12">La economía</text>
+<text x="1005.0" y="612.1" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">los pequeños propietarios</text>
+<text x="1005.0" y="634.6" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">salen del comercio (p. 99)</text>
+<rect x="1062" y="647.8000000000001" width="100" height="30" rx="15" fill="#B07A12"/>
+<text x="1112.0" y="668.8" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 36</text>
+<rect x="840" y="675.8000000000001" width="330" height="157.1" rx="14" fill="#E2EEDC" stroke="#4F7942" stroke-width="3"/>
+<text x="1005.0" y="721.4" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#4F7942">La asociación</text>
+<text x="1005.0" y="760.8" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">la orden caritativa en</text>
+<text x="1005.0" y="783.2" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Chicago es la banda en</text>
+<text x="1005.0" y="805.8" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">Vermissa (pp. 72 y 137)</text>
+<rect x="1062" y="818.9000000000001" width="100" height="30" rx="15" fill="#4F7942"/>
+<text x="1112.0" y="839.9" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 15</text>
+<rect x="840" y="846.9000000000001" width="330" height="157.1" rx="14" fill="#F8E2D8" stroke="#B5543A" stroke-width="3"/>
+<text x="1005.0" y="892.5" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B5543A">La familia</text>
+<text x="1005.0" y="931.9" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">el padre no se atreve a</text>
+<text x="1005.0" y="954.4" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">despedir al pretendiente de</text>
+<text x="1005.0" y="976.9" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">la logia (p. 80)</text>
+<rect x="1062" y="990.0000000000001" width="100" height="30" rx="15" fill="#B5543A"/>
+<text x="1112.0" y="1011.0" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 19</text>
+<rect x="840" y="1018.0000000000001" width="330" height="134.6" rx="14" fill="#F5DCDC" stroke="#9E2A2B" stroke-width="3"/>
+<text x="1005.0" y="1063.5" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#9E2A2B">El territorio</text>
+<text x="1005.0" y="1102.9" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">«su mandato del miedo» sobre</text>
+<text x="1005.0" y="1125.4" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">todo el distrito (p. 123)</text>
+<rect x="1062" y="1138.6000000000001" width="100" height="30" rx="15" fill="#9E2A2B"/>
+<text x="1112.0" y="1159.6" font-size="16" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 27</text>
+<circle cx="600" cy="675.8000000000001" r="112" fill="#F5DCDC" stroke="#9E2A2B" stroke-width="6"/>
+<text x="600.0" y="651.8" font-size="34" font-weight="bold" font-style="normal" text-anchor="middle" fill="#9E2A2B">McGinty</text>
+<text x="600.0" y="685.8" font-size="18" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">concejal,</text>
+<text x="600.0" y="708.3" font-size="18" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">comisario de</text>
+<text x="600.0" y="730.8" font-size="18" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">carreteras y jefe</text>
+<text x="600.0" y="753.3" font-size="18" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">de la logia</text>
+<text x="600.0" y="1196.6" font-size="19" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Holmes: «docenas de pequeños hilos que nos llevan vagamente hacia el centro de la telaraña» (Conan</text>
+<text x="600.0" y="1220.4" font-size="19" font-weight="normal" font-style="italic" text-anchor="middle" fill="#44505F">Doyle, s. f., p. 15)</text></svg>

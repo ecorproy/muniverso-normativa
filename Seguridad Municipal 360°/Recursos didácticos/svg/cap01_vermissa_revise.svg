@@ -1,39 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="855.0" viewBox="0 0 1200 855.0" font-family="DejaVu Serif, serif"><defs><marker id="ar" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L14,7 L0,14 Z" fill="#1E2A38"/></marker></defs><rect width="100%" height="100%" fill="white"/><text x="40.0" y="52.0" font-size="22" font-weight="normal" font-style="italic" text-anchor="start" fill="#1F4E79">Revise en su municipalidad</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1144.0" viewBox="0 0 1200 1144.0" font-family="DejaVu Serif, serif"><defs><marker id="ar" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L14,7 L0,14 Z" fill="#1E2A38"/></marker></defs><rect width="100%" height="100%" fill="white"/><text x="40.0" y="52.0" font-size="22" font-weight="normal" font-style="italic" text-anchor="start" fill="#1F4E79">Revise en su municipalidad</text>
 <text x="40.0" y="100.0" font-size="40" font-weight="bold" font-style="normal" text-anchor="start" fill="#1E2A38">Los hilos que no deben tener dueño</text>
-<text x="40.0" y="140.0" font-size="21" font-weight="normal" font-style="italic" text-anchor="start" fill="#44505F">Seis preguntas: cada «no» señala un hilo que podría empezar a capturarse</text>
-<rect x="30" y="180" width="1140" height="97.5" rx="12" fill="white" stroke="#C9CED6" stroke-width="2"/>
-<rect x="54" y="210.75" width="36" height="36" rx="6" fill="white" stroke="#4F7942" stroke-width="4"/>
-<rect x="108" y="211.75" width="108" height="34" rx="17" fill="#1F4E79"/>
-<text x="162.0" y="235.8" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 14</text>
-<text x="240.0" y="222.4" font-size="23" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">¿Se publican el presupuesto, las cuentas y los informes de auditoría,</text>
-<text x="240.0" y="251.1" font-size="23" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">y se entregan cuando alguien los pide?</text>
-<rect x="30" y="287.5" width="1140" height="97.5" rx="12" fill="#EEF0F3" stroke="#C9CED6" stroke-width="2"/>
-<rect x="54" y="318.25" width="36" height="36" rx="6" fill="white" stroke="#4F7942" stroke-width="4"/>
-<rect x="108" y="319.25" width="108" height="34" rx="17" fill="#1F4E79"/>
-<text x="162.0" y="343.2" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 36</text>
-<text x="240.0" y="329.9" font-size="23" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">¿Las tasas, las patentes y las licencias siguen reglas escritas,</text>
-<text x="240.0" y="358.6" font-size="23" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">iguales para quien está en la misma situación?</text>
-<rect x="30" y="395.0" width="1140" height="97.5" rx="12" fill="white" stroke="#C9CED6" stroke-width="2"/>
-<rect x="54" y="425.75" width="36" height="36" rx="6" fill="white" stroke="#4F7942" stroke-width="4"/>
-<rect x="108" y="426.75" width="108" height="34" rx="17" fill="#1F4E79"/>
-<text x="162.0" y="450.8" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 33</text>
-<text x="240.0" y="437.4" font-size="23" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">¿La obra pública tiene un cronograma conocido y la denuncia del</text>
-<text x="240.0" y="466.1" font-size="23" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">vecino recibe respuesta con plazo?</text>
-<rect x="30" y="502.5" width="1140" height="97.5" rx="12" fill="#EEF0F3" stroke="#C9CED6" stroke-width="2"/>
-<rect x="54" y="533.25" width="36" height="36" rx="6" fill="white" stroke="#4F7942" stroke-width="4"/>
-<rect x="108" y="534.25" width="108" height="34" rx="17" fill="#1F4E79"/>
-<text x="162.0" y="558.2" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 4</text>
-<text x="240.0" y="544.9" font-size="23" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">¿La policía municipal tiene reglamento, selección por requisitos,</text>
-<text x="240.0" y="573.6" font-size="23" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">control de la fuerza y coordinación con la Fuerza Pública?</text>
-<rect x="30" y="610.0" width="1140" height="97.5" rx="12" fill="white" stroke="#C9CED6" stroke-width="2"/>
-<rect x="54" y="640.75" width="36" height="36" rx="6" fill="white" stroke="#4F7942" stroke-width="4"/>
-<rect x="108" y="641.75" width="108" height="34" rx="17" fill="#1F4E79"/>
-<text x="162.0" y="665.8" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 15</text>
-<text x="240.0" y="652.4" font-size="23" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">¿Las sesiones son abiertas y el vecino puede opinar o reclamar sin</text>
-<text x="240.0" y="681.1" font-size="23" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">temor a represalias?</text>
-<rect x="30" y="717.5" width="1140" height="97.5" rx="12" fill="#EEF0F3" stroke="#C9CED6" stroke-width="2"/>
-<rect x="54" y="748.25" width="36" height="36" rx="6" fill="white" stroke="#4F7942" stroke-width="4"/>
-<rect x="108" y="749.25" width="108" height="34" rx="17" fill="#1F4E79"/>
-<text x="162.0" y="773.2" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 16</text>
-<text x="240.0" y="759.9" font-size="23" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">¿Los datos que la municipalidad recoge tienen un fin, un límite y un</text>
-<text x="240.0" y="788.6" font-size="23" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">responsable?</text></svg>
+<text x="40.0" y="140.0" font-size="21" font-weight="normal" font-style="italic" text-anchor="start" fill="#44505F">Nueve preguntas: cada «no» señala un hilo que podría empezar a capturarse</text>
+<rect x="30" y="180" width="1140" height="91.0" rx="12" fill="white" stroke="#C9CED6" stroke-width="2"/>
+<rect x="54" y="207.5" width="36" height="36" rx="6" fill="white" stroke="#4F7942" stroke-width="4"/>
+<rect x="106" y="208.5" width="140" height="34" rx="17" fill="#1F4E79"/>
+<text x="176.0" y="232.5" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 14</text>
+<text x="270.0" y="219.8" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">¿Se publican el presupuesto, las cuentas y los informes de auditoría,</text>
+<text x="270.0" y="247.2" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">y se entregan cuando alguien los pide?</text>
+<rect x="30" y="281.0" width="1140" height="91.0" rx="12" fill="#EEF0F3" stroke="#C9CED6" stroke-width="2"/>
+<rect x="54" y="308.5" width="36" height="36" rx="6" fill="white" stroke="#4F7942" stroke-width="4"/>
+<rect x="106" y="309.5" width="140" height="34" rx="17" fill="#1F4E79"/>
+<text x="176.0" y="333.5" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 14</text>
+<text x="270.0" y="320.8" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">¿Se atienden y se siguen las advertencias de la auditoría interna y</text>
+<text x="270.0" y="348.2" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">de la Contraloría?</text>
+<rect x="30" y="382.0" width="1140" height="91.0" rx="12" fill="white" stroke="#C9CED6" stroke-width="2"/>
+<rect x="54" y="409.5" width="36" height="36" rx="6" fill="white" stroke="#4F7942" stroke-width="4"/>
+<rect x="106" y="410.5" width="140" height="34" rx="17" fill="#1F4E79"/>
+<text x="176.0" y="434.5" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 36</text>
+<text x="270.0" y="421.8" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">¿Las tasas, las patentes y las licencias siguen reglas escritas,</text>
+<text x="270.0" y="449.2" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">iguales para quien está en la misma situación?</text>
+<rect x="30" y="483.0" width="1140" height="91.0" rx="12" fill="#EEF0F3" stroke="#C9CED6" stroke-width="2"/>
+<rect x="54" y="510.5" width="36" height="36" rx="6" fill="white" stroke="#4F7942" stroke-width="4"/>
+<rect x="106" y="511.5" width="140" height="34" rx="17" fill="#1F4E79"/>
+<text x="176.0" y="535.5" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Capítulo 5</text>
+<text x="270.0" y="522.8" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">¿Las contrataciones muestran competencia real, o se adjudican una y</text>
+<text x="270.0" y="550.2" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">otra vez a los mismos oferentes sin explicación?</text>
+<rect x="30" y="584.0" width="1140" height="76" rx="12" fill="white" stroke="#C9CED6" stroke-width="2"/>
+<rect x="54" y="604.0" width="36" height="36" rx="6" fill="white" stroke="#4F7942" stroke-width="4"/>
+<rect x="106" y="605.0" width="140" height="34" rx="17" fill="#1F4E79"/>
+<text x="176.0" y="629.0" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Capítulo 4</text>
+<text x="270.0" y="630.0" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">¿Los nombramientos responden a requisitos e idoneidad comprobados?</text>
+<rect x="30" y="670.0" width="1140" height="91.0" rx="12" fill="#EEF0F3" stroke="#C9CED6" stroke-width="2"/>
+<rect x="54" y="697.5" width="36" height="36" rx="6" fill="white" stroke="#4F7942" stroke-width="4"/>
+<rect x="106" y="698.5" width="140" height="34" rx="17" fill="#1F4E79"/>
+<text x="176.0" y="722.5" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 33</text>
+<text x="270.0" y="709.8" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">¿La obra pública tiene un cronograma conocido y la denuncia del</text>
+<text x="270.0" y="737.2" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">vecino recibe respuesta con plazo?</text>
+<rect x="30" y="771.0" width="1140" height="91.0" rx="12" fill="white" stroke="#C9CED6" stroke-width="2"/>
+<rect x="54" y="798.5" width="36" height="36" rx="6" fill="white" stroke="#4F7942" stroke-width="4"/>
+<rect x="106" y="799.5" width="140" height="34" rx="17" fill="#1F4E79"/>
+<text x="176.0" y="823.5" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 4</text>
+<text x="270.0" y="810.8" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">¿La policía municipal tiene reglamento, selección por requisitos,</text>
+<text x="270.0" y="838.2" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">control de la fuerza y coordinación con la Fuerza Pública?</text>
+<rect x="30" y="872.0" width="1140" height="91.0" rx="12" fill="#EEF0F3" stroke="#C9CED6" stroke-width="2"/>
+<rect x="54" y="899.5" width="36" height="36" rx="6" fill="white" stroke="#4F7942" stroke-width="4"/>
+<rect x="106" y="900.5" width="140" height="34" rx="17" fill="#1F4E79"/>
+<text x="176.0" y="924.5" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 15</text>
+<text x="270.0" y="911.8" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">¿Las sesiones son abiertas y el vecino puede opinar o reclamar sin</text>
+<text x="270.0" y="939.2" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">temor a represalias?</text>
+<rect x="30" y="973.0" width="1140" height="91.0" rx="12" fill="white" stroke="#C9CED6" stroke-width="2"/>
+<rect x="54" y="1000.5" width="36" height="36" rx="6" fill="white" stroke="#4F7942" stroke-width="4"/>
+<rect x="106" y="1001.5" width="140" height="34" rx="17" fill="#1F4E79"/>
+<text x="176.0" y="1025.5" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">Tema 16</text>
+<text x="270.0" y="1012.8" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">¿Los datos que la municipalidad recoge tienen un fin, un límite y un</text>
+<text x="270.0" y="1040.2" font-size="22" font-weight="normal" font-style="normal" text-anchor="start" fill="#1E2A38">responsable?</text>
+<text x="40.0" y="1104.0" font-size="19" font-weight="normal" font-style="italic" text-anchor="start" fill="#44505F">Una señal de alerta no es una deficiencia demostrada, y una deficiencia no es todavía un incumplimiento</text>
+<text x="40.0" y="1127.8" font-size="19" font-weight="normal" font-style="italic" text-anchor="start" fill="#44505F">acreditado.</text></svg>

@@ -96,6 +96,76 @@ En ese párrafo de novela están, invertidos, varios temas de este libro. Los tr
 
 Holmes conoce otra red parecida, la de Moriarty en Londres. Para explicarla al inspector habla de "docenas de pequeños hilos que nos llevan vagamente hacia el centro de la telaraña" (Conan Doyle, s. f., p. 15). La diferencia con el micelio está en esa palabra: la telaraña tiene centro, y en el centro hay una araña. El poder local capturado se organiza alrededor de un punto que recibe sin dar; el poder local que protege reparte la coordinación por toda la red, como el hongo.
 
+## Dos telarañas
+
+Conan Doyle puso dos telarañas en la misma novela. La de Moriarty está en Londres y no se ve. Holmes le advierte a un inspector que hasta nombrarla es arriesgado: "al llamar criminal a Moriarty está expresando una difamación ante los ojos de la ley" (Conan Doyle, s. f., p. 5). Lo protege su reputación de profesor, autor de un libro de matemática pura que, según Holmes, nadie en la prensa científica es capaz de criticar (Conan Doyle, s. f., p. 5).
+
+La de McGinty está en Vermissa y la ve todo el valle. Su jefe es concejal y comisario de carreteras (Conan Doyle, s. f., p. 84), y su poder es público. Cuando McMurdo pregunta por qué nadie ha sido llevado a la justicia si todos conocen los nombres de los culpables, Ettie le responde: "Porque ningún testigo se atreve a comparecer en su contra" (Conan Doyle, s. f., p. 81). Un artículo del periódico local, que McGinty hace leer en voz alta en la logia, lo resume así: "Los hombres son conocidos. La organización es patente y pública" (Conan Doyle, s. f., p. 101).
+
+Son dos problemas distintos. Frente a Moriarty, la dificultad es probar quién está detrás. Frente a McGinty, todos saben quién manda, y la dificultad es que las instituciones logren actuar. Este libro se ocupa de la segunda telaraña, porque es la que usa los cargos y las competencias del gobierno local.
+
+## La misma orden con otro fin
+
+McMurdo llega a Vermissa como miembro de una orden fraternal con logias en todo el país: "No hay pueblo sin una logia" (Conan Doyle, s. f., p. 72). En Vermissa, la logia es la banda de McGinty. Al final de la novela, el agente que se infiltró en ella cuenta que antes había entrado a la orden en Chicago para comprobar los rumores, y que allí "no hallé daño alguno en la sociedad, sino una comunidad caritativa" (Conan Doyle, s. f., p. 137). Era la misma orden, con el mismo nombre y los mismos ritos. En Chicago ayudaba a sus miembros. En Vermissa servía para extorsionar al valle.
+
+Ese cambio puede llamarse transmutación de la finalidad: la organización conserva su nombre, su estructura y sus procedimientos, y cambia el fin al que sirve. Una municipalidad puede pasar por lo mismo. Puede tener su Concejo, su Alcaldía, su presupuesto, sus reglamentos y sus procedimientos al día, y aun así dejar de servir a lo que la Constitución le encarga, la administración de los intereses y servicios locales [[CP:art. 169]]. La forma no prueba el fin, y por eso este libro pregunta qué recibe la persona además de preguntar si la institución existe.
+
+Las distinciones del glosario sirven para no perder el fin de vista. El municipio es la gente del cantón [[L:7794:art. 1]]. La municipalidad es la institución que administra sus intereses y servicios. El gobierno municipal es el Concejo y la Alcaldía. Y quienes ocupan esos cargos los ejercen por un tiempo. Quien gobierna no es el municipio, y la municipalidad no le pertenece. La telaraña empieza cuando esas cuatro cosas se confunden y quien manda habla como si fuera el cantón.
+
+## Los doce hilos
+
+Leída completa, la novela muestra que la telaraña de McGinty tiene más hilos que los del párrafo citado. Además del voto, los tributos, la obra pública, las cuentas, la policía, los tribunales, la prensa y el silencio de los vecinos, hay cuatro más.
+
+El primero es la economía del valle. En una sesión de la logia, un miembro advierte que las extorsiones están sacando del comercio a los pequeños propietarios: "Estamos gradualmente retirando a los pequeños hombres fuera del comercio" (Conan Doyle, s. f., p. 99). En su lugar llegan grandes compañías con directores en otras ciudades (Conan Doyle, s. f., p. 99). La captura cambia quién puede ganarse la vida en el cantón, que es la pregunta del tema 36.
+
+El segundo es la asociación. La misma orden que en Chicago era caritativa en Vermissa era la banda (Conan Doyle, s. f., pp. 72 y 137). Las organizaciones de la comunidad, de las que vive la participación del tema 15, también pueden capturarse.
+
+El tercero es la familia. El padre de Ettie no se atreve a despedir al hombre de la logia que la corteja (Conan Doyle, s. f., p. 80), y ella sueña con irse con su padre "lejos del poder de estos malvados tipos" (Conan Doyle, s. f., p. 82). La captura llega hasta las decisiones de una casa, que el tema 19 pone bajo la protección del cantón.
+
+El cuarto es el territorio. El narrador describe cómo la logia extendió "su mandato del miedo sobre el grande y rico distrito" (Conan Doyle, s. f., p. 123). El miedo deja de estar en una persona y pasa a estar en el lugar, que es donde el tema 27 busca la convivencia.
+
+No hace falta que estén los doce hilos para hablar de captura. Lo que la define es que los hilos se sostienen entre sí, duran en el tiempo y llevan al mismo centro.
+
+## Hacia dentro y hacia fuera
+
+La logia de Vermissa tiene tesorero, balance bancario y fondos. En la sesión a la que asiste McMurdo, el presidente pide atender la pensión de la viuda de un miembro que "Fue muerto haciendo la misión de la logia" (Conan Doyle, s. f., p. 98); la misión era un intento de asesinato (Conan Doyle, s. f., p. 98). Terminada la sesión, los mismos hombres cantan, y la música los lleva a las lágrimas. El narrador no oculta su extrañeza: "Extraña verdaderamente es la naturaleza humana" (Conan Doyle, s. f., p. 100).
+
+Puede llamarse doble contabilidad moral a esa forma de llevar las cuentas: solidaridad hacia dentro del grupo y perjuicio hacia fuera. En una municipalidad obliga a distinguir el compañerismo de la complicidad, la lealtad institucional de la lealtad personal y la solidaridad laboral del encubrimiento. La persona servidora es "un servidor de los administrados" [[L:6227:art. 114]], y su deber de probidad la orienta a atender las necesidades colectivas prioritarias [[L:8422:art. 3]]. Su lealtad se debe al ordenamiento y al fin público de la institución, no a quien ocupa por un tiempo un cargo de autoridad. El capítulo 4 desarrolla esa relación.
+
+## Libres en un país libre
+
+Vermissa no tiene muros. Cuando Ettie le pide huir, McMurdo pregunta: "¿No somos personas libres en un país libre?" (Conan Doyle, s. f., p. 81). Ella le contesta que él lleva muy poco tiempo en el valle (Conan Doyle, s. f., p. 81). La libertad está escrita, pero no se puede ejercer. Más adelante, un miembro de la propia logia se lamenta de que "dos ciudadanos libres no pueden expresar sus pensamientos el uno al otro" (Conan Doyle, s. f., p. 107), como recuerda el tema 15. La telaraña atrapa también a quienes forman parte de ella.
+
+El silencio que produce tiene varias causas, y conviene distinguirlas porque ninguna equivale a consentir. Se calla por miedo a la represalia, por conveniencia, por depender del trabajo o del ingreso, por lealtad al grupo, por creer inútil la denuncia o por creer que nadie más va a actuar. La clasificación es propia y sale de los personajes de la novela. Una pregunta sirve para examinar cualquier oficina pública: ¿qué pasa cuando quien advierte una irregularidad empieza a ser visto como problemático, y quien calla, como leal? La respuesta dice mucho de la cultura ética de una institución, aunque no basta para establecer responsabilidades personales.
+
+El efecto más hondo de la telaraña es un cambio en la persona. Quien vive dentro de ella deja de verse como titular de derechos frente a la administración y empieza a verse como beneficiario de lo que decide quien manda. El servicio deja de ser una obligación cumplida y pasa a parecer un favor. Este libro sostiene lo contrario: la persona tiene un derecho fundamental al buen funcionamiento de los servicios [[V:2003-011382:considerando IV]], y por eso la Seguridad Municipal 360° es la certeza de que el gobierno local responde por ella. Esa seguridad abarca la ausencia de delitos y también las condiciones para que cada persona ejerza sus derechos en el cantón, dentro de las competencias municipales y en coordinación con las demás instituciones.
+
+## Lo que todos saben y nadie prueba
+
+Ettie da dos razones para que nadie sea condenado en Vermissa. La primera es el miedo de los testigos. La segunda es que la logia tiene "sus propios hombres para jurar que el acusador estaba lejos de la escena del crimen" (Conan Doyle, s. f., p. 81). El tema 4 cuenta cómo funciona: seis ciudadanos y el propio concejal McGinty juran la coartada, y el tribunal absuelve (Conan Doyle, s. f., p. 113). El delito lo conoce todo el valle y no llega a probarse.
+
+Esa distancia tiene cuatro escalones, que conviene no confundir. Lo que la gente sabe o comenta. Los indicios que pueden investigarse. La prueba válida que puede acreditarse. Y la responsabilidad que declara la autoridad competente, con debido proceso. Que un hecho sea notorio no reemplaza la prueba, y que falte la prueba no autoriza a declarar culpable a nadie. La presunción de inocencia protege a la persona; la impunidad es el fracaso de los mecanismos de responsabilidad. Son cosas distintas, y lo que las acerca es investigar bien, proteger a quien denuncia, conservar la prueba y dejar rastro de cada actuación. En la novela, el caso solo prospera cuando se investiga desde dentro y el juicio se lleva lejos del alcance de la logia (Conan Doyle, s. f., p. 139).
+
+## La municipalidad del mínimo suficiente
+
+En la página 84 de la novela coinciden tres cosas: un comisario de carreteras con mucho poder, contribuciones y tasas enormes y obras públicas descuidadas (Conan Doyle, s. f., p. 84). La combinación sugiere una categoría que este libro propone como hipótesis, la municipalidad del mínimo suficiente. Es la que concentra su gestión, de modo persistente, en prestaciones mínimas, inmediatas o visibles, sin atender el conjunto de las necesidades del cantón. Cuando esa limitación se aprovecha a propósito para producir dependencia política, se vuelve un hilo más de la telaraña: el camino que se repara a medias vuelve a dañarse, la comunidad vuelve a pedir, y quien atiende la petición cobra la gratitud.
+
+La hipótesis tiene bordes. Una reparación temporal puede estar justificada técnica y jurídicamente, y la falta de presupuesto no es por sí misma señal de corrupción. Lo que interesa es otra cosa: que un problema colectivo persista mientras la solución se reparte de forma discrecional y personal. Por eso la pregunta de este libro cambia de objeto. No basta con saber cuánto hizo el gobierno local; hay que saber si lo que hizo cambió las condiciones de vida de la gente, que es lo que el servicio debe lograr cuando llega.
+
+## La telaraña sobrevive a la araña
+
+La novela no termina con la caída de McGinty. McGinty muere en el cadalso y la logia queda deshecha, pero "el asunto no había terminado todavía" (Conan Doyle, s. f., p. 139): varios de sus hombres escapan y persiguen durante años al agente que la desarticuló (Conan Doyle, s. f., p. 139). En el epílogo, Holmes reconoce detrás de su muerte otra mano: "Puedo nombrar un crimen de Moriarty cuando veo uno" (Conan Doyle, s. f., p. 141). La red local perdió, y algunas de sus relaciones sobrevivieron apoyadas en otra.
+
+Una estructura informal de poder puede sobrevivir al cambio de autoridades, a las elecciones, a la salida de funcionarios y a algunas sanciones. Por eso recuperar una institución exige cambiar las condiciones que permitieron capturarla, además de remover a quienes la dirigían.
+
+## Lo contrario de Vermissa
+
+En este libro, la telaraña de Vermissa nombra la captura del gobierno local. Es una red de relaciones políticas, administrativas, económicas, asociativas y sociales que usa las competencias, los recursos, los procedimientos y los controles de la municipalidad para fines particulares, mientras la institución conserva su forma jurídica y sus mecanismos democráticos. Es una herramienta para mirar y no una acusación. Sirve para identificar y documentar condiciones que comprometen el interés público local, sin presumir que alguien cometió un ilícito.
+
+Su contrario es la célula del capítulo 3. En Vermissa el centro lo ocupa el poder; en la célula lo ocupan dos personas, la que necesita el servicio y la que lo presta. En Vermissa los recursos sostienen al grupo, los servicios crean dependencia, la información protege al que manda y la participación legitima lo ya decidido. En la célula los recursos atienden necesidades colectivas, los servicios dan autonomía, la información permite fiscalizar y la participación ayuda a decidir.
+
+Capturar una municipalidad no es la mayor victoria de la telaraña de Vermissa. La mayor es conseguir que sus habitantes olviden todo aquello que una municipalidad está llamada a hacer por ellos.
+
 ## Cómo muere la red
 
 Un buscador de trufas del Piamonte le describió a Sheldrake el vínculo entre la trufa y su árbol con una frase de amante: "Si los hilos se rompen, no hay vuelta atrás. El vínculo desaparece para siempre" (Sheldrake, 2020, capítulo 1). La biología es menos fatalista, porque "Un fragmento de micelio puede regenerar una red entera" (Sheldrake, 2020, capítulo 2). Pero el fragmento tiene que seguir vivo, y Sheldrake cuenta también las maneras en que una red se pierde. Cada una tiene su equivalente en los casos de este libro. La captura de Vermissa es una de ellas, y hay cinco más.

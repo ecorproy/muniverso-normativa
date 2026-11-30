@@ -88,7 +88,7 @@ El libro se imprime a color, y el color tiene un código. El azul marca los debe
 
 Hay dos clases de imágenes. Las figuras numeradas explican una idea del texto y llevan leyenda. Los recursos de estudio no llevan número: son los mapas de cada capítulo y de cada tema, la portada de cada cuadrante, las síntesis, los esquemas para entender una idea, el caso contado paso a paso, la lista *Revise en su municipalidad* y los gráficos de datos. Cuando el caso de un tema tiene una fuente pública verificada, su mapa trae un código QR que lleva a ella.
 
-Tres imágenes acompañan el viaje: el micelio, que muestra la red; la célula, que pone a dos personas en el centro, y la Vermissa de *El valle del terror* (Conan Doyle, s. f.), que muestra lo contrario, un municipio cuyas instituciones siguen en pie y sirven a uno solo.
+Tres imágenes acompañan el viaje: el micelio, que muestra la red; la célula, que pone a dos personas en el centro, y la Vermissa de *El valle del terror* (Conan Doyle, s. f.), que muestra lo contrario, un gobierno local cuyas instituciones siguen en pie y sirven a uno solo.
 
 ## Desde acá sigue usted
 

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="915.0" viewBox="0 0 1200 915.0" font-family="DejaVu Serif, serif"><defs><marker id="ar" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L14,7 L0,14 Z" fill="#1E2A38"/></marker></defs><rect width="100%" height="100%" fill="white"/><text x="40.0" y="52.0" font-size="22" font-weight="normal" font-style="italic" text-anchor="start" fill="#1F4E79">Para entender la captura</text>
+<text x="40.0" y="100.0" font-size="40" font-weight="bold" font-style="normal" text-anchor="start" fill="#1E2A38">Del rumor a la responsabilidad</text>
+<text x="40.0" y="140.0" font-size="21" font-weight="normal" font-style="italic" text-anchor="start" fill="#44505F">Cuatro escalones que no deben confundirse</text>
+<rect x="40" y="180" width="820" height="96" rx="14" fill="#EEF0F3" stroke="#6B7480" stroke-width="3"/>
+<text x="450.0" y="216.5" font-size="24" font-weight="bold" font-style="normal" text-anchor="middle" fill="#6B7480">1. Lo que la gente sabe</text>
+<text x="450.0" y="257.3" font-size="20" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">lo que se comenta en el valle: «Los hombres son conocidos» (p. 101)</text>
+<line x1="100" y1="276" x2="200" y2="306" stroke="#1E2A38" stroke-width="4" marker-end="url(#ar)"/>
+<rect x="140" y="306" width="820" height="96" rx="14" fill="#FBEDCF" stroke="#B07A12" stroke-width="3"/>
+<text x="550.0" y="342.5" font-size="24" font-weight="bold" font-style="normal" text-anchor="middle" fill="#B07A12">2. Los indicios</text>
+<text x="550.0" y="383.3" font-size="20" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">lo que puede investigarse de forma objetiva</text>
+<line x1="200" y1="402" x2="300" y2="432" stroke="#1E2A38" stroke-width="4" marker-end="url(#ar)"/>
+<rect x="240" y="432" width="820" height="96" rx="14" fill="#DCE8F4" stroke="#1F4E79" stroke-width="3"/>
+<text x="650.0" y="468.5" font-size="24" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">3. La prueba</text>
+<text x="650.0" y="509.3" font-size="20" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">lo que puede acreditarse válidamente</text>
+<line x1="300" y1="528" x2="400" y2="558" stroke="#1E2A38" stroke-width="4" marker-end="url(#ar)"/>
+<rect x="340" y="558" width="820" height="96" rx="14" fill="#E7E2F3" stroke="#5B4B8A" stroke-width="3"/>
+<text x="750.0" y="594.5" font-size="24" font-weight="bold" font-style="normal" text-anchor="middle" fill="#5B4B8A">4. La responsabilidad</text>
+<text x="750.0" y="635.3" font-size="20" font-weight="normal" font-style="normal" text-anchor="middle" fill="#44505F">lo que declara la autoridad competente, con debido proceso</text>
+<rect x="40" y="688" width="1120" height="86.5" rx="14" fill="#F5DCDC" stroke="#9E2A2B" stroke-width="3"/>
+<text x="600.0" y="728.0" font-size="21" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">Que un hecho sea notorio no reemplaza la prueba, y que falte la prueba no autoriza a</text>
+<text x="600.0" y="754.2" font-size="21" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">declarar culpable a nadie.</text>
+<rect x="40" y="786.5" width="1120" height="86.5" rx="14" fill="#F8E2D8" stroke="#B5543A" stroke-width="3"/>
+<text x="600.0" y="826.5" font-size="21" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">En Vermissa todos sabían, y aun así seis ciudadanos y el concejal juraron la coartada (p.</text>
+<text x="600.0" y="852.7" font-size="21" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">113).</text></svg>
