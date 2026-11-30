@@ -2635,3 +2635,9 @@ Hecho en esta tanda:
 - Índices: 83 entradas nuevas (NUEVAS) y las demás como unidades agregadas (EXTRA) en corrige_indices.py.
 - Verificación: constructor sin errores en las 17 unidades; auditoría del Word en la línea base (faltan 12, sobran 35); división idéntica (texto, XML e imágenes), n_mal 0.
 - Corrección: C-058-2021 ya se citaba en el tema 34 dentro de una cita múltiple; la sección nueva sobre los impuestos al espectáculo se movió después de «Con qué se paga» y remite a ella.
+
+## final135 — notariado y discapacidad (30 de noviembre de 2026)
+
+- Tema 24: la sección «El notario municipal que no ve» pasa a «El notario que no ve». El C-286-2022 queda como criterio anterior a la Ley N.° 10754 (2025), que reformó los artículos 3, 4, 36 y 40 y adicionó el 4 bis del Código Notarial (apoyos y medios tecnológicos, certificación reglamentaria en lugar de la prueba forense).
+- Se agrega la OJ-071-2024 (fe pública notarial), aportada por el autor y descargada del SCIJ; archivo local libro/fuentes/dictamenes/Dictamen OJ-071-2024.md.
+- Verificación: constructor sin errores, auditoría en la línea base, división idéntica.
