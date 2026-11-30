@@ -48,9 +48,13 @@ Procuraduría General de la República. (1997, 13 de junio). *Dictamen C-097-199
 
 Procuraduría General de la República. (1999, 24 de junio). *Dictamen C-128-1999*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=7135&param2=0
 
+Procuraduría General de la República. (2005, 14 de enero). *Opinión jurídica OJ-006-2005*. Sistema Costarricense de Información Jurídica. https://www.pgrweb.go.cr/DOCS/Dictamenes/1/P/J/2000-2009/2005-2009/2005/8DCA1.html
+
 Procuraduría General de la República. (2005, 26 de enero). *Dictamen C-033-2005*.
 
 Procuraduría General de la República. (2005, 9 de agosto). *Opinión jurídica OJ-120-2005*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13324&param2=0
+
+Procuraduría General de la República. (2006, 31 de agosto). *Dictamen C-351-2006*. Sistema Costarricense de Información Jurídica. https://www.pgrweb.go.cr/DOCS/DICTAMENES/1/P/D/2000-2009/2005-2009/2006/9F461.HTML
 
 Procuraduría General de la República. (2009, 21 de julio). *Dictamen C-200-2009*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15954&param2=0
 

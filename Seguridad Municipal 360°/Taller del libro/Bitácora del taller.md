@@ -2546,3 +2546,8 @@ Responde a tres observaciones de la evaluación.
 - Regla del autor: solo lo que desarrollan la Procuraduría y los jueces; nada de los alegatos de las partes. Por eso no se usan la Sala Primera 657-2013 (admisibilidad del recurso; lo de los títulos de la Corona es alegato), la nota de magistrados en la Sala Constitucional 2006-12178 ni el informe del Catastro allí transcrito.
 - No se usa TCA V 30-2018: la Sala Primera la casó por motivos procesales (voto 1546-F-2022) y el proceso siguió (recusación resuelta en TCA 11465-2025).
 - Sin texto local: el oficio DFOE-AE-0270-2019 de la CGR (islas del golfo) y el capítulo de Castro Lizano en la revista de la Escuela Judicial (doctrina, no se sube).
+
+## 30 de noviembre de 2026: Siete Partidas, Ley 162 y título de la Corona inscrito (Word final122)
+- Tema 30: el párrafo de historia agrega las Siete Partidas (uso común de la ribera) y el texto de la Ley 162 de 1828 («una milla de latitud sobre las costas del mar exclusive a favor de la marina, pesquería y salinas»), según C-351-2006 (Matina). El de la Real Cédula agrega OJ-006-2005 (Junquillal): el título de la Corona debió inscribirse para acreditar la propiedad privada, y la hacienda inscrita en 1871 por título posesorio no podía incluir la milla.
+- OJ-038-2015 ya estaba (llegó también por pgrweb) y OJ-006-2005 es el 8DCA1, que antes se había anotado por error como OJ-007-2005.
+- Pendientes sin texto local: voto 0433-2022 del Tribunal Registral Administrativo y oficio DFOE-AE-0270-2019 de la CGR (sus servidores rechazan la conexión desde el taller); el enlace ext-1-0034-132358 de NexusPJ responde «no encontrado».

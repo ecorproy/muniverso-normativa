@@ -526,6 +526,13 @@
  },
  {
   "archivo": "t30.md",
+  "palabras": 18,
+  "fuente": "D:C-351-2006",
+  "estado": "LITERAL (sin localización que cotejar)",
+  "cita": "una milla de latitud sobre las costas del mar exclusive a fa"
+ },
+ {
+  "archivo": "t30.md",
   "palabras": 7,
   "fuente": "D:C-097-1997",
   "estado": "LITERAL (sin localización que cotejar)",
@@ -537,6 +544,13 @@
   "fuente": "D:OJ-120-2005",
   "estado": "LITERAL (sin localización que cotejar)",
   "cita": "no constituyen en realidad una desafectación hecha por la no"
+ },
+ {
+  "archivo": "t30.md",
+  "palabras": 10,
+  "fuente": "D:OJ-006-2005:apartado III",
+  "estado": "OK",
+  "cita": "no podía incluir válidamente terrenos de la denominada milla"
  },
  {
   "archivo": "t30.md",
