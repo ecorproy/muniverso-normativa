@@ -167,6 +167,56 @@ Artículo 5. Plazo. La licencia se resolverá en el plazo que fija el Código, y
 
 Artículo 6. Fiscalización. La municipalidad verificará que la actividad se mantenga dentro de las condiciones de la licencia y, antes de sancionar, prevendrá a la persona titular para que corrija.
 
+Modelo 6. Política de gestión de cobro. Fundamento: las municipalidades son administraciones tributarias, con las facultades del Código de Normas y Procedimientos Tributarios para fiscalizar y controlar la recaudación [[D:C-162-2025:conclusión 2]]; deben asegurar el cobro de los tributos "tanto en la vía administrativa como en la vía judicial" [[D:C-037-2024:conclusión 1]], y deben ejercer a tiempo las acciones que suspenden la prescripción y declarar por resolución la incobrabilidad cuando proceda [[D:C-105-2019:conclusión]]. El capítulo 5 desarrolla el tema.
+
+Artículo 1. Objeto. Esta política ordena la gestión del cobro de los tributos, tasas y precios municipales, desde la facturación hasta el cobro judicial o la declaratoria de incobrabilidad.
+
+Artículo 2. Calendario. La unidad tributaria emitirá cada [trimestre o semestre] el aviso de cobro, con un plazo de [días] para el pago voluntario, e informará a la persona contribuyente las vías de pago y los arreglos posibles.
+
+Artículo 3. Cobro administrativo. Vencido el plazo, se notificará el requerimiento de pago con el detalle de la deuda, los intereses que la ley autorice y el plazo para pagar o formalizar un arreglo, que no podrá exceder de [plazo].
+
+Artículo 4. Arreglos de pago. Se podrán otorgar arreglos de pago en [número] cuotas con [garantía o sin ella], con prioridad para las personas que acrediten situación de vulnerabilidad, sin condonar lo que la ley no permite condonar.
+
+Artículo 5. Cobro judicial. Las deudas que superen [monto] y no se paguen ni se arreglen en [plazo] se trasladarán al cobro judicial. Cuando corresponda, se hará valer la hipoteca legal preferente que la ley reconoce sobre el inmueble por el impuesto sobre bienes inmuebles [[D:C-037-2024:conclusión 1]].
+
+Artículo 6. Prescripción. La unidad tributaria llevará un registro de las deudas próximas a prescribir y ejercerá con antelación de [meses] las acciones que interrumpen o suspenden la prescripción.
+
+Artículo 7. Sucesiones y liquidaciones. Cuando el deudor haya fallecido, la deuda se reclamará en el proceso sucesorio, y si este no se ha abierto, la municipalidad podrá pedir su apertura con el certificado de la deuda [[D:C-037-2024:conclusión 3]]. Cuando la deudora sea una sociedad en liquidación, la municipalidad se presentará como acreedora en ese proceso [[D:C-105-2019:conclusión]].
+
+Artículo 8. Incobrabilidad. Solo se declarará incobrable una deuda por resolución motivada, cuando conste que no hay bienes en la sucesión, que el sujeto pasivo no es localizable o no tiene bienes, o que la deuda prescribió; la resolución indicará las gestiones realizadas.
+
+Artículo 9. Exenciones. Las exenciones y no sujeciones solo se reconocerán cuando las establezca la ley y se tramitarán conforme al reglamento del tributo; la resolución quedará en el expediente de la persona contribuyente.
+
+Artículo 10. Informe. La unidad tributaria informará al Concejo cada [semestre] la morosidad por tributo y por distrito, los montos en cobro judicial, las deudas prescritas y las declaradas incobrables, con sus razones.
+
+Modelo 7. Reglamento de funcionamiento de la junta vial cantonal. Fundamento: las juntas viales cantonales son órganos permanentes y necesarios de la municipalidad [[D:C-011-2019:conclusión]], se rigen por las reglas de los órganos colegiados [[D:C-155-2019:conclusión 1]] y proponen al Concejo el destino de los recursos, sin que su criterio sea vinculante [[D:C-449-2007:conclusión 2]]. El tema 33 desarrolla el tema.
+
+Artículo 1. Naturaleza. La junta vial cantonal es un órgano permanente de consulta de la Municipalidad de [nombre] en materia de red vial cantonal.
+
+Artículo 2. Integración. La junta se integrará conforme a la norma reglamentaria vigente. El Concejo estará representado por una sola persona regidora, y ninguna otra persona que integre el Concejo podrá participar en representación de otro sector [[D:C-263-2013:conclusión]].
+
+Artículo 3. Sesiones. La junta sesionará ordinariamente [periodicidad], con convocatoria, orden del día, quórum y acta. Las actas se asentarán en un libro legalizado por la auditoría interna y se aprobarán en la sesión siguiente.
+
+Artículo 4. Funciones. La junta propondrá al Concejo el plan vial quinquenal y el destino anual de los recursos, conocerá los informes de la unidad técnica de gestión vial y dará seguimiento a la ejecución de las obras.
+
+Artículo 5. Funcionamiento ante la falta de integración. Si la junta no puede sesionar por falta de integración, el Concejo y la Alcaldía adoptarán las medidas para integrarla en [plazo] y, mientras tanto, la actuación municipal se ajustará al plan vial quinquenal vigente [[D:C-011-2019:conclusión]].
+
+Artículo 6. Información a los vecinos. La junta publicará cada año las obras propuestas y ejecutadas por distrito, su costo y el estado de las denuncias de los vecinos sobre la red vial.
+
+Modelo 8. Procedimiento para inscribir los bienes municipales de uso público. Fundamento: en las plazas, parques y demás espacios abiertos al uso público rige el principio de inmatriculación, y el dominio municipal se constituye por el uso [[D:C-468-2014]]; para inscribir un terreno sin inscribir poseído por la municipalidad se acredita la posesión decenal y se gestiona la inscripción por medio de la Notaría del Estado [[D:C-468-2014:parte final]]. El tema 35 desarrolla el tema.
+
+Artículo 1. Inventario. La unidad de [catastro o patrimonio] llevará un inventario de los bienes municipales de uso público, con su plano, su destino, su estado registral y la dependencia que los administra.
+
+Artículo 2. Priorización. Cada año se escogerán para inscribir los bienes que [sostienen inversión pública, enfrentan reclamos de terceros o están cedidos en administración], con un plazo para cada uno.
+
+Artículo 3. Expediente. Para cada bien se integrará un expediente con el plano, la prueba de la posesión pública, pacífica, continua y a título de dueño por diez años o más, y, si el bien se recibió por donación o compraventa, el testimonio de la escritura del traspaso.
+
+Artículo 4. Publicidad. Se publicará un edicto en La Gaceta para que cualquier persona interesada haga valer sus derechos en el plazo de un mes.
+
+Artículo 5. Inscripción. Concluido el procedimiento, el expediente se remitirá a la Procuraduría General de la República para que gestione la inscripción por medio de la Notaría del Estado.
+
+Artículo 6. Protección mientras tanto. La falta de inscripción no impedirá a la municipalidad defender el bien ni invertir en él, y ninguna cesión en administración autorizará cambiar su destino público.
+
 ## Anexo E. Cronología normativa
 
 La cronología ordena por año de emisión las normas que el libro cita con más frecuencia y que forman el marco de los servicios locales. Sirve para ver cómo se fue acumulando la legislación que hoy pesa sobre una municipalidad. Cada norma se cita con su nombre en el Índice de legislación, que indica además los capítulos y temas en que aparece.

@@ -2679,3 +2679,25 @@ Hecho en esta tanda:
   - nuevos: «Dos telarañas», «Del rumor a la responsabilidad», «La municipalidad del mínimo suficiente» (hipótesis), «¿Falla de gestión o captura?» (ejercicio con cuatro casos) y «Vermissa y la célula».
 - Regla del autor: «municipio» solo para la gente del cantón o en citas extranjeras. Corregido en la introducción («un gobierno local cuyas instituciones siguen en pie»).
 - Verificación: constructor sin errores; auditoría del Word en la línea base (faltan 12, sobran 35); división idéntica, n_mal 0. Páginas en LibreOffice: Tomo I, 581; Tomo II, 542.
+
+## final139 — ampliación de los dos tomos con fuentes nuevas (30 de noviembre de 2026)
+
+- Objetivo del autor: llevar el Tomo I de 584 a unas 590 páginas en Word y el Tomo II de 545 a 600, con margen hasta 610.
+- Doctrina nueva, descargada de la lista del autor y guardada solo en local (libro/fuentes/doctrina/regimen19): Jinesta Lobo (2014), Araya Pochet (2000), Dávila Arias y Durán Segura (2023), Pallavicini Campos (2024), Aguilar y Pallavicini (2019), Mejías Rodríguez (2018), Armas Vallejos (2021), Guillén-Montero et al. (2021), Araya Leandro et al. (2019), Monge Sánchez y Moreno Buján (2014), Morales (2010, BID) y la agenda de la Unión Nacional de Gobiernos Locales (2021). Cada cita se verificó contra el texto y la página impresa.
+- Tomo I:
+  - capítulo 2, «Dos lecturas sobre la distancia entre el texto y la práctica» (Araya Pochet y Jinesta Lobo);
+  - tema 4, «La policía que hace ciudad» (Dávila Arias y Durán Segura);
+  - tema 6, «El río que no espera la orden» (votos 2009-002247 y 2020-010630).
+- Tomo II, secciones nuevas:
+  - capítulo 5: «La transferencia que tardó», «Una costumbre antigua: trabajar juntas», «La agenda del propio sector», «De dónde sale el dinero», «Cobrar lo que se debe», «La patente y la tasa», «Valorar con reglas ajenas», «El diagnóstico de 2010» y un párrafo sobre la naturaleza de las federaciones (C-195-2013, C-376-2019, C-243-2002);
+  - capítulo 6: «Veinte años de medición», «Lo que otros estudios ya midieron», «Medir a desiguales con la misma regla»;
+  - temas 19 (Upala), 21 («La beca municipal»), 23 («Cuando el maltrato ocurre en el centro municipal»), 24 («El sello en la puerta del comercio», «Cuando una ley sí lo permite»), 25 («Pagar según se pueda»), 27 («La lata en la acera»), 28 («El recibo del agua», «La licencia junto a la naciente» y el segundo voto de El Cocal, 2019-022487), 29 («Lo orgánico se queda y lo valorizable se vende», «La tasa también la paga el Estado»), 30 («El cantón que se declara», «La ciudad que no cabe en la playa», «Un reglamento para el árbol de la ciudad»), 31 («El parque de los perros y la política del cantón»), 32 («El certificado de uso de suelo», «El lugar y el edificio», «La obra del Estado en el cantón», «La casa que dañó el terremoto»), 33 («La junta vial y la unidad técnica», «El puente que no llega», «El parque que ya es de todos», «El parquímetro y la audiencia»), 34 («Lo que necesita una declaratoria»), 35 («La plaza sin inscribir», «Lo que no se vende en el estadio», «Quién juega y a qué hora», «El hostigamiento en la cancha») y 36 («La licencia que solo se niega por ley», «La patente en territorio indígena», «La máquina decomisada»);
+  - anexo D, modelos 6 (política de cobro), 7 (junta vial cantonal) y 8 (inscripción de bienes de uso público).
+- Solo se usaron los razonamientos de la Procuraduría y de los tribunales, nunca lo alegado por las partes. Donde el voto transcribe un precedente, se dice.
+- Índices:
+  - se agregaron las entradas nuevas y las unidades nuevas de entradas existentes;
+  - dividir.py: los capítulos 5 y 6 se ubicaban en el índice del Tomo I aunque están en el Tomo II; corregido;
+  - corrige_indices.py aplica de nuevo las unidades extra después de crear las entradas nuevas (antes se perdían, como en OJ-157-2001 y C-066-2024);
+  - se eliminó la entrada duplicada de C-193-2016 (temas 29 y 31 en una sola).
+- Verificación: constructor sin errores en todas las unidades; auditoría del Word en la línea base (faltan 11, sobran 35); división idéntica (texto, XML e imágenes), n_mal 0. Páginas en LibreOffice: Tomo I, 587 (antes 581); Tomo II, 598 (antes 542). Con la diferencia habitual de unas tres páginas, en Word: Tomo I cerca de 590 y Tomo II cerca de 601.
+- Pendiente del autor: el Prólogo sigue como encabezado sin texto.
