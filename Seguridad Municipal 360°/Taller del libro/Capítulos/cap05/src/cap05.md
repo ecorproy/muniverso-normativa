@@ -122,6 +122,22 @@ El presupuesto tiene su propia disciplina. A consulta del auditor de Garabito, e
 
 Las dos reglas cierran el círculo de este capítulo. Lo que entra se calcula con criterios técnicos uniformes, y lo que sale se gasta según un presupuesto aprobado. Entre una cosa y la otra cabe la autonomía, pero no la improvisación.
 
+## La teoría que no se usó
+
+Los dictámenes de este capítulo resuelven casos. Adrián Torrealba Navas, en un ensayo de 2011 para el ideario sobre la descentralización del Instituto de Fomento y Asesoría Municipal, se preguntó por qué, después de tantos casos, el financiamiento municipal seguía sin resolverse. Su respuesta es metodológica: los esfuerzos por resolver la insatisfacción con la descentralización fiscal "se han caracterizado por un empirismo casi total" (Torrealba Navas, 2011, p. 45), porque en las leyes y en los pronunciamientos ha estado ausente la teoría del federalismo fiscal (Torrealba Navas, 2011, p. 46).
+
+Esa teoría ordena el problema con cinco principios: "la autonomía financiera, la corresponsabilidad fiscal, la coordinación financiera, la suficiencia y la solidaridad financiera" (Torrealba Navas, 2011, p. 46). Leídos con ellos, varios rasgos del sistema costarricense que este capítulo ha descrito dejan de parecer accidentes.
+
+El primero es la forma de crear tributos. La municipalidad propone y la Asamblea Legislativa solo puede aprobar o improbar el proyecto, sin modificarlo, de modo que los impuestos municipales se crean por una ley "puramente formal, no material" (Torrealba Navas, 2011, p. 50). Las tasas y las contribuciones especiales siguen otro camino: la ley general fija sus reglas básicas y el desarrollo queda a la normativa municipal (Torrealba Navas, 2011, p. 50). Es el reparto que explica por qué la Procuraduría, en las secciones anteriores, exige ley para la base y la tarifa de la patente y admite, en cambio, que la tasa se cobre al costo del servicio.
+
+El segundo es la suficiencia. Torrealba observa que la reforma de 2001 condicionó las transferencias al traslado de nuevas competencias, y que eso parte de la premisa de que las municipalidades ya cubrían bien las que tenían, lo cual califica de "harto discutible" (Torrealba Navas, 2011, p. 60). Propone, además, que el porcentaje de participación se fije de forma periódica, por negociación, en lugar de quedar rígido en la Constitución (Torrealba Navas, 2011, p. 60).
+
+El tercero es la administración tributaria. Advierte que casi todos los estudios sobre la gestión tributaria municipal "se limitan al aspecto de la morosidad" (Torrealba Navas, 2011, p. 65) y dejan de lado el servicio al contribuyente y el control de quienes no se inscriben, no declaran o declaran mal. Y señala la falta de un régimen general de sanciones para los tributos de administración municipal, que propone resolver reproduciendo el estatal (Torrealba Navas, 2011, p. 70). Ocho años después, la ley reconoció a las municipalidades como administraciones tributarias con las facultades del Código de Normas y Procedimientos Tributarios, pero la sección sobre el cobro de lo que se debe mostró que la Procuraduría no extiende de forma automática esas sanciones a los tributos de leyes especiales. El vacío que Torrealba describió no ha desaparecido del todo.
+
+Su conclusión no pide copiar el código nacional. Propone una ley general de tributación municipal que regule mejor las tasas y las contribuciones especiales, prevea impuestos propios con coordinación nacional y resuelva los problemas de las actividades que se ejercen en varios cantones (Torrealba Navas, 2011, p. 76), con remisión a las normas estatales en lo procedimental, porque "No hace falta, por tanto, repetir el Código Tributario nacional para conseguir un Código Tributario municipal" (Torrealba Navas, 2011, p. 77).
+
+Para este capítulo, el aporte es un criterio de lectura. Cada medio que la municipalidad usa responde a uno de los cinco principios, y la pregunta útil frente a una reforma no es solo si da más dinero, sino si mejora la autonomía, la responsabilidad del gobierno local ante sus contribuyentes, la coordinación con el Estado, la suficiencia y la solidaridad entre cantones ricos y pobres.
+
 ## El diagnóstico de 2010
 
 Lo que este capítulo dice sobre el cobro no es nuevo. En 2010, un documento de debate del Banco Interamericano de Desarrollo evaluó el sistema tributario y la administración financiera de los gobiernos locales costarricenses y llegó a conclusiones que siguen vigentes.

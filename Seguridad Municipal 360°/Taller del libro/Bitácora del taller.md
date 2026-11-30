@@ -2701,3 +2701,13 @@ Hecho en esta tanda:
   - se eliminó la entrada duplicada de C-193-2016 (temas 29 y 31 en una sola).
 - Verificación: constructor sin errores en todas las unidades; auditoría del Word en la línea base (faltan 11, sobran 35); división idéntica (texto, XML e imágenes), n_mal 0. Páginas en LibreOffice: Tomo I, 587 (antes 581); Tomo II, 598 (antes 542). Con la diferencia habitual de unas tres páginas, en Word: Tomo I cerca de 590 y Tomo II cerca de 601.
 - Pendiente del autor: el Prólogo sigue como encabezado sin texto.
+
+## final140 — cuatro fuentes del Instituto de Formación y del CICAP (30 de noviembre de 2026)
+
+- Material aportado por el autor, guardado solo en local (libro/fuentes/doctrina/lote20): *Ideario sobre la descentralización en Costa Rica* (IFAM y UNED, 2011), Rojas Rodríguez y Lizano Araya (2021), Cartín Videche (2021) y Aguilar Fong et al. (1980). En el *Ideario*, la página impresa es la del PDF menos 16; se citan los capítulos por su autor.
+- Capítulo 5, «La teoría que no se usó»: los cinco principios del federalismo fiscal según Torrealba Navas (2011), la creación de impuestos municipales por ley formal, la suficiencia, la administración tributaria y su propuesta de una ley general de tributación municipal, enlazados con lo que el capítulo ya decía de la patente, la tasa y el cobro.
+- Capítulo 6:
+  - «La primera encuesta»: el estudio de opinión de 1979-1980 (Aguilar Fong et al., 1980) y la lectura de Aguilar Fong (2011) sobre la gestión como condición de la descentralización;
+  - «Medir la página web»: el Índice de Transparencia del Sector Público y la evaluación participativa (Rojas Rodríguez y Lizano Araya, 2021) y el presupuesto participativo (Cartín Videche, 2021).
+- Índice de obras: cinco entradas nuevas.
+- Verificación: constructor sin errores; auditoría del Word en la línea base (faltan 11, sobran 35); división idéntica (texto, XML e imágenes), n_mal 0. Páginas en LibreOffice: Tomo I sin cambios (587); Tomo II, 604 (antes 598), cerca de 607 en Word.
