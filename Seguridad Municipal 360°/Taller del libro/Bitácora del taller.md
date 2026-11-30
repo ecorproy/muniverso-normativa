@@ -2524,3 +2524,14 @@ Responde a tres observaciones de la evaluación.
 - Tema 33: C-184-2026 reordenado (calles locales y no clasificados; excepción de la Ley 10343 al 12 de abril de 2023; ampliar el derecho de vía; vías nuevas con ancho legal).
 - Capítulo 2: TCA 5767-2026 (Alajuela): el acta de obra concluida sin licencia es acto de trámite, inapelable ante el jerarca impropio, que revisa solo legalidad.
 - Huecos rellenados en los capítulos 2 y 4. Tomo I 554 páginas; Tomo II 442. Índices generales sin desajustes.
+
+## 30 de noviembre de 2026: diez pronunciamientos de la PGR en lo conducente (Word final114 a final119)
+- Tema 33: C-248-2025 (la donación de una franja no obliga a abrir la calle; el Concejo valora el interés público; el acuerdo exige criterio técnico conforme al protocolo nacional; la cesión urbanística supone proyecto visado). C-220-2025 ampliado: principio de responsabilidad administrativa (CP, arts. 9, 11, 34, 41 y 45), nulidad del visado irregular por lesividad o art. 173 LGAP, y declaratoria por el Concejo. Ajustada la primera mención de la Constitución en el tema.
+- Tema 1: C-222-2025 (tabaco sin advertencias sanitarias: infracción con multa, decomiso y clausura, con debido proceso; la posesión en bodega integra el comercio ilícito).
+- Capítulo 2: C-204-2025 (contralor no jerárquico: puede ordenar en el caso concreto, sus resoluciones obligan, la discrepancia va por lesividad; aviso de que se refiere al Tribunal Administrativo Migratorio).
+- Tema 25: C-201-2025 ampliado (parentesco con criterio extensivo, enfermedad terminal según la Ley 7756, dependencia funcional, gravedad del accidente).
+- Tema 30: C-156-2025 (marinas: plan regulador costero vigente; el anteproyecto de la CIMAT no lo sustituye; jerarquía normativa), C-097-1997 (plan regulador también en zonas sin aptitud turística) y C-240-2023 (150 m del manglar como zona restringida; inscripciones previas a 1977, caso por caso).
+- Tema 32: OJ-165-2022 (los pobladores no son propietarios; titulación general inconstitucional) y C-100-1995 (permiso de uso precario, sin edificaciones permanentes, nunca sustituto de la concesión).
+- Fuentes nuevas descargadas de pgrweb.go.cr: C-097-1997, C-100-1995, C-240-2023 y OJ-165-2022.
+- Corrección mecánica: se quitaron 13 entradas duplicadas de las fichas del IGSM 2025 (una con corchetes y otra sin ellos en la misma lista).
+- Compaginación: Figura 3 adelantada dos párrafos (capítulo 2), párrafo del tema 1 antes de su figura y Figura 14 adelantada un párrafo (capítulo 4). Tomo I 554 páginas; Tomo II 445. Huecos mayores de 6 cm solo al final de unidades o en la nota de continuidad.

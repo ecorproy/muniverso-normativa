@@ -48,6 +48,8 @@ Procuraduría General de la República. (2013, 10 de abril). *Dictamen C-058-201
 
 Procuraduría General de la República. (2020, 15 de abril). *Dictamen C-136-2020*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21928&param2=0
 
+Procuraduría General de la República. (2025, 17 de noviembre). *Dictamen C-222-2025*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25202&param2=0
+
 Sala Constitucional de la Corte Suprema de Justicia. (2007, 10 de agosto). *Voto N.° 2007-011500, de las 12:13 horas* (expediente 07-006996-0007-CO). NexusPJ.
 
 Sala Constitucional de la Corte Suprema de Justicia. (2008, 11 de abril). *Voto N.° 2008-005692, de las 13:08 horas* (expediente 08-002621-0007-CO). NexusPJ.

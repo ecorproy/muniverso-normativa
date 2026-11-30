@@ -40,6 +40,8 @@ Municipalidad de Montes de Oro. (2006, 21 de agosto). *Reglamento para el Progra
 
 Municipalidad de San Rafael de Heredia. (2016, 14 de octubre). *Reglamento de Autorizaciones de Permiso de Uso en Precario de Viviendas en la Municipalidad de San Rafael de Heredia*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=82783&param2=106024&param3=1
 
+Procuraduría General de la República. (1995, 10 de mayo). *Dictamen C-100-1995*. Sistema Costarricense de Información Jurídica. https://www.pgrweb.go.cr/DOCS/DICTAMENES/1/P/D/1990-1999/1990-1995/1995/39D8C.HTML
+
 Procuraduría General de la República. (2000, 29 de setiembre). *Dictamen C-240-2000*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=8465&param2=0
 
 Procuraduría General de la República. (2010, 22 de noviembre). *Dictamen C-237-2010*.
@@ -53,6 +55,8 @@ Procuraduría General de la República. (2021, 21 de setiembre). *Dictamen C-271
 Procuraduría General de la República. (2022, 28 de abril). *Dictamen C-089-2022*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23322&param2=0
 
 Procuraduría General de la República. (2022, 16 de junio). *Dictamen C-130-2022*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23524&param2=0
+
+Procuraduría General de la República. (2022, 11 de noviembre). *Opinión jurídica OJ-165-2022*. Sistema Costarricense de Información Jurídica. https://www.pgrweb.go.cr/DOCS/DICTAMENES/1/P/J/2020-2029/2020-2024/2022/15523C.HTML
 
 Procuraduría General de la República. (2023, 29 de marzo). *Dictamen C-059-2023*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23853&param2=0
 

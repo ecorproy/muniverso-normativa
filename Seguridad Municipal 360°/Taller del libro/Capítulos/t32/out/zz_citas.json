@@ -232,6 +232,20 @@
  },
  {
   "archivo": "t32.md",
+  "palabras": 5,
+  "fuente": "D:OJ-165-2022:apartado II",
+  "estado": "OK",
+  "cita": "los pobladores no son propietarios"
+ },
+ {
+  "archivo": "t32.md",
+  "palabras": 10,
+  "fuente": "D:C-100-1995:conclusiones",
+  "estado": "OK",
+  "cita": "para legitimar la indebida ocupación de la zona marítimo ter"
+ },
+ {
+  "archivo": "t32.md",
   "palabras": 7,
   "fuente": "V:2000-009839:considerando, sobre el fondo",
   "estado": "LITERAL (sin localización que cotejar)",

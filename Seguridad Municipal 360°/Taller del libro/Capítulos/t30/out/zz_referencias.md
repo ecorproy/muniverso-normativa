@@ -44,6 +44,8 @@ Ley N.° 10124, *Ley para la conservación y desarrollo sostenible de los ecosis
 
 Ley N.° 10939, *Ley de arbolado urbano*. (2026). Asamblea Legislativa de la República de Costa Rica. La Gaceta N.° 91, Alcance N.° 59, 20 de mayo de 2026. https://www.imprentanacional.go.cr/pub/2026/05/20/ALCA59_20_05_2026.pdf
 
+Procuraduría General de la República. (1997, 13 de junio). *Dictamen C-097-1997*. Sistema Costarricense de Información Jurídica. https://www.pgrweb.go.cr/DOCS/DICTAMENES/1/P/D/1990-1999/1995-1999/1997/3AA88.HTML
+
 Procuraduría General de la República. (1999, 24 de junio). *Dictamen C-128-1999*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=7135&param2=0
 
 Procuraduría General de la República. (2005, 26 de enero). *Dictamen C-033-2005*.
@@ -60,9 +62,13 @@ Procuraduría General de la República. (2016, 3 de febrero). *Dictamen C-024-20
 
 Procuraduría General de la República. (2020, 8 de julio). *Dictamen C-263-2020*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22117&param2=0
 
+Procuraduría General de la República. (2023, 24 de noviembre). *Dictamen C-240-2023*. Sistema Costarricense de Información Jurídica. https://www.pgrweb.go.cr/DOCS/DICTAMENES/1/P/D/2020-2029/2020-2024/2023/1630CF.HTML
+
 Procuraduría General de la República. (2023, 4 de diciembre). *Dictamen C-255-2023*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24185&param2=0
 
 Procuraduría General de la República. (2024, 7 de octubre). *Dictamen C-227-2024*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24630&param2=0
+
+Procuraduría General de la República. (2025, 16 de julio). *Dictamen C-156-2025*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25041&param2=0
 
 Procuraduría General de la República. (2026, 28 de mayo). *Dictamen C-080-2026*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25414&param2=0
 

@@ -44,6 +44,8 @@ Procuraduría General de la República. (2024, 5 de setiembre). *Dictamen C-195-
 
 Procuraduría General de la República. (2024, 9 de diciembre). *Dictamen C-287-2024*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24758&param2=0
 
+Procuraduría General de la República. (2025, 2 de octubre). *Dictamen C-204-2025*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25156&param2=0
+
 Procuraduría General de la República. (2026, 8 de julio). *Dictamen C-107-2026*. Sistema Costarricense de Información Jurídica. https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25496&param2=0
 
 Procuraduría General de la República. (s. f.). *La Administración y su transformación*. https://www.pgr.go.cr/la-administracion-y-su-transformacion/

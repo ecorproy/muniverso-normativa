@@ -141,6 +141,13 @@
  },
  {
   "archivo": "t01.md",
+  "palabras": 4,
+  "fuente": "D:C-222-2025:conclusión d",
+  "estado": "OK",
+  "cita": "constituye una infracción administrativa"
+ },
+ {
+  "archivo": "t01.md",
   "palabras": 7,
   "fuente": "L:10141:art. 2",
   "estado": "OK",
