@@ -2559,3 +2559,6 @@ Responde a tres observaciones de la evaluación.
 ## 30 de noviembre de 2026: voto 2005-003442 (Word final124)
 - Tema 28, «Cuando el problema es de varios»: párrafo nuevo con el voto 2005-003442 (barrio josefino sin alcantarillado sanitario). La red sanitaria corresponde a la municipalidad en coordinación con el Instituto; es inconcebible que se trasladen la competencia; la Municipalidad debe actuar como actora y no como mediadora; planta de tratamiento en un año, sin excusas presupuestarias, y condena en daños y perjuicios.
 - La frase del voto 2002-08696 transcrita en el considerando IV se parafraseó: el verificador confunde con un encabezado el «V.-» de otro voto citado dentro de ese considerando.
+
+## 30 de noviembre de 2026: voto 2008-005692 (Word final125)
+- El voto de Pococí ya estaba incorporado en los temas 2, 16 y 27 (y mencionado en el 1). En lo conducente se agregó en el tema 27 lo que faltaba: el plazo de un mes para informar y la condena al Estado, a la Municipalidad y al propietario en costas, daños y perjuicios (por tanto).
