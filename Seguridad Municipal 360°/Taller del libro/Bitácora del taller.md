@@ -2711,3 +2711,8 @@ Hecho en esta tanda:
   - «Medir la página web»: el Índice de Transparencia del Sector Público y la evaluación participativa (Rojas Rodríguez y Lizano Araya, 2021) y el presupuesto participativo (Cartín Videche, 2021).
 - Índice de obras: cinco entradas nuevas.
 - Verificación: constructor sin errores; auditoría del Word en la línea base (faltan 11, sobran 35); división idéntica (texto, XML e imágenes), n_mal 0. Páginas en LibreOffice: Tomo I sin cambios (587); Tomo II, 604 (antes 598), cerca de 607 en Word.
+- Segunda pasada de final140 (pedido del autor: introducción y conclusión congruentes con final139 y final140):
+  - introducción: la sexta estación nombra los medios que el capítulo 5 reúne ahora (cobro de tributos y tasas, transferencia constitucional y con destino, cooperación, préstamos, bonos, partidas específicas, contribuciones especiales, empresas y sociedad mixta) y la regla de cobrar primero lo que se debe; la séptima añade el repaso de mediciones desde 1980 y la advertencia sobre medir a desiguales;
+  - conclusión: la comparación entre pares (capítulo 6), el cobro como carencia de la administración tributaria (Torrealba Navas, 2011, p. 65), la encuesta de 1979 antes del índice de 2006, el límite del índice de transparencia y la ley general de tributación municipal como tarea del legislador;
+  - capítulo 5: voto 1991-001631 de la Sala Constitucional (texto de NexusPJ aportado por el autor), considerandos V y VI, sobre la autorización legislativa de los impuestos municipales como acto tutelar.
+  - Verificación: auditoría en la línea base; división idéntica, n_mal 0. Páginas en LibreOffice: Tomo I, 587; Tomo II, 605.
