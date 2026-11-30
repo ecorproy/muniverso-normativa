@@ -2581,3 +2581,9 @@ Responde a tres observaciones de la evaluación.
 - Tema 36, «La licencia»: TCA VII 128-2016 (clausura en el mercado de Alajuela; ejecutoriedad del acto pese a la resolución tardía de los recursos).
 - TCA I 81-2006 ya estaba incorporada en el tema 30 (final127).
 - Solo se usó el razonamiento de los tribunales; nada de las partes. Seis entradas nuevas en el índice de jurisprudencia. Tomo II: 449 páginas.
+
+## 30-11-2026 — final129: guía OCDE-ICOM en el tema 34
+
+- Tema 34, «Cómo hace el gobierno local que la cultura exista»: párrafo nuevo con la guía *Cultura y desarrollo local: maximizar el impacto* (OCDE e ICOM, 2019, pp. 11, 65, 66 y 70): relación de largo plazo pese al presupuesto anual, supervisión sin absorber la gestión, inventario con auditoría externa (enlazado con el art. 11 del reglamento de obras de arte de Escazú).
+- Tema 34, «Lo que hoy se mide»: párrafo nuevo (pp. 4, 65 y 67): medir efectos sociales además de ingresos y asistencia; evaluaciones periódicas con objetivos acordados.
+- Texto de la guía guardado solo en local (derechos de OCDE/ICOM). Entrada nueva en el índice de obras. Tomo II: 450 páginas.
