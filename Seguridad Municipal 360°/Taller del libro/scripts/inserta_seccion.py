@@ -17,6 +17,8 @@ for k in range(u + 1, fin):
     if s == 'First Paragraph' and 'fp' not in tpl: tpl['fp'] = P[k]
     if s == 'Body Text' and 'bt' not in tpl and P[k].runs: tpl['bt'] = P[k]
 tpl.setdefault('fp', tpl.get('bt')); assert len(tpl) == 3 and tpl['fp'] is not None, tpl.keys()
+bq = next((q for q in P if q.style.name == 'Block Text' and q.runs), None)
+if bq is not None: tpl['bq'] = bq
 ia = [k for k in range(u + 1, fin) if P[k].text.strip() == ancla and P[k].style.name == tpl['h'].style.name]; assert len(ia) == 1, (ancla, len(ia))
 destino = P[ia[0]]._p
 
@@ -47,6 +49,6 @@ bloque = []
 for l in lineas[i0 + 1:]:
     if l.startswith('## '): break
     if l.strip(): bloque.append(l.rstrip())
-salida = [nuevo('h', seccion)] + [nuevo('fp' if k == 0 else 'bt', l) for k, l in enumerate(bloque)]
+salida = [nuevo('h', seccion)] + [nuevo('bq', l[2:]) if l.startswith('> ') else nuevo('fp' if k == 0 else 'bt', l) for k, l in enumerate(bloque)]
 for el in salida: destino.addprevious(el)
 d.save(fo); print('sección insertada:', seccion, len(bloque), 'párrafos')

@@ -2641,3 +2641,12 @@ Hecho en esta tanda:
 - Tema 24: la sección «El notario municipal que no ve» pasa a «El notario que no ve». El C-286-2022 queda como criterio anterior a la Ley N.° 10754 (2025), que reformó los artículos 3, 4, 36 y 40 y adicionó el 4 bis del Código Notarial (apoyos y medios tecnológicos, certificación reglamentaria en lugar de la prueba forense).
 - Se agrega la OJ-071-2024 (fe pública notarial), aportada por el autor y descargada del SCIJ; archivo local libro/fuentes/dictamenes/Dictamen OJ-071-2024.md.
 - Verificación: constructor sin errores, auditoría en la línea base, división idéntica.
+
+## final136 — El valle del terror en seis temas (30 de noviembre de 2026)
+
+- Se comprobaron contra la edición de la Fundación Carlos Slim (s. f., dominio público), aportada por el autor, las 13 citas propuestas; todas coinciden en texto y página. El original inglés de 1915 se consultó en Standard Ebooks.
+- Secciones nuevas: tema 4 «La policía de Vermissa» (pp. 92, 101, 113, 139); tema 14 «El periódico de Vermissa» (pp. 84, 100, 101); tema 15 «Dos ciudadanos libres» (pp. 84, 107, 124); tema 16 «El que oye todo» (p. 111); tema 34 «El tenor de Birlstone» (p. 20); tema 36 «La villa que crece» (p. 19).
+- No se repitieron las citas 1 y 4, que ya estaban en el capítulo 1. De la cita 8 solo se usa «James Stanger es un anciano. Es respetado en el municipio y el distrito», porque la frase siguiente de la traducción («Los periódicos...») se aparta del original («His paper...»).
+- La edición queda en libro/fuentes/doctrina/conan_doyle_valle.txt (local), con verificación de páginas activa.
+- inserta_seccion.py ahora inserta citas en bloque (líneas «> ») con el estilo Block Text.
+- Tomo I: 564 a 567 páginas en LibreOffice. Verificación: constructor sin errores, auditoría en la línea base, división idéntica.
