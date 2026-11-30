@@ -2571,3 +2571,13 @@ Responde a tres observaciones de la evaluación.
 
 ## 30 de noviembre de 2026: TCA I 81-2006 (Word final127)
 - Tema 30, «La costa»: tras la regla de que sin plan regulador no hay concesión (C-199-2026), se agrega que el plan debe estar vigente. TCA I 81-2006 anuló el archivo de una solicitud en Playa Esterillos (Parrita) porque no se demostró la adopción del plan: la publicación del INVU era un proyecto y «la adopción no es una actuación de publicar, sino un acuerdo formal...»; la Ley 6043 y la Ley de Planificación Urbana se aplican en conjunto; sin plan vigente el motivo no se constata y el acto es nulo.
+
+## 30-11-2026 — final128: potestad tributaria y patente (tema 36)
+
+- Tema 36, «Cobrar menos»: Sala Constitucional 1999-005277 (autonomía tributaria entre las cuatro dimensiones; la Asamblea no varía el proyecto municipal; no hay deber de consulta vecinal previa).
+- Tema 36, impuesto sobre bienes inmuebles: TCA V 53-2015 (impuesto nacional; la municipalidad tiene competencias de valoración, determinación y recaudación, no potestad tributaria; la alcaldía puede ordenar la publicación de la plataforma de valores).
+- Tema 36, «Qué riqueza grava la patente»: Sala Constitucional 2007-002411 (potestad circunscrita al cantón; doble imposición sin rango constitucional salvo confiscatoriedad) y TCA VI 79-2014 (riqueza generada en el cantón).
+- Tema 36, cooperativas: TCA III 213-2012 (soda de cooperativa en Orotina paga patente).
+- Tema 36, «La licencia»: TCA VII 128-2016 (clausura en el mercado de Alajuela; ejecutoriedad del acto pese a la resolución tardía de los recursos).
+- TCA I 81-2006 ya estaba incorporada en el tema 30 (final127).
+- Solo se usó el razonamiento de los tribunales; nada de las partes. Seis entradas nuevas en el índice de jurisprudencia. Tomo II: 449 páginas.
