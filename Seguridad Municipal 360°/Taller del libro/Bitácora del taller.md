@@ -2625,3 +2625,13 @@ Hecho en esta tanda:
 - Tomo I: «Siglas y glosario» antes de la Introducción.
 - agrega_parrafo.py admite cursivas; inserta_capitulo.py admite nivel 2 (cierres); inserta_seccion.py usa Body Text si la unidad no tiene First Paragraph.
 - Páginas en LibreOffice: Tomo I 564, Tomo II 493.
+
+## final134 — profundización de los temas del Tomo II (30 de noviembre de 2026)
+
+- 31 secciones nuevas en los temas 19 a 25 y 27 a 36, con 22 dictámenes de la Procuraduría y 40 votos de la Sala Constitucional del repositorio que no se habían usado. Unas 16 700 palabras de texto nuevo.
+- Tema 26 sin cambios: el repositorio no tiene fuentes sin usar sobre violencia doméstica.
+- Páginas en LibreOffice: Tomo II, 493 a 535; Tomo I sin cambios, 564.
+- Inserción en el Word: scripts corre_ins.py (plan en plan_ins.py) y corre_refs.py. Las referencias sin URL de TCA 3331-2026 y 1754-2026 que agrega_refs duplica se quitaron a mano.
+- Índices: 83 entradas nuevas (NUEVAS) y las demás como unidades agregadas (EXTRA) en corrige_indices.py.
+- Verificación: constructor sin errores en las 17 unidades; auditoría del Word en la línea base (faltan 12, sobran 35); división idéntica (texto, XML e imágenes), n_mal 0.
+- Corrección: C-058-2021 ya se citaba en el tema 34 dentro de una cita múltiple; la sección nueva sobre los impuestos al espectáculo se movió después de «Con qué se paga» y remite a ella.
