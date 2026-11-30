@@ -78,6 +78,8 @@ Sala Constitucional de la Corte Suprema de Justicia. (2002, 14 de noviembre). *V
 
 Sala Constitucional de la Corte Suprema de Justicia. (2005, 8 de febrero). *Voto N.° 2005-001178, de las 15:16 horas* (expediente 02-009220-0007-CO). NexusPJ.
 
+Sala Constitucional de la Corte Suprema de Justicia. (2005, 29 de marzo). *Voto N.° 2005-003442, de las 19:07 horas* (expediente 04-007571-0007-CO). NexusPJ. https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-305823
+
 Sala Constitucional de la Corte Suprema de Justicia. (2006, 12 de diciembre). *Voto N.° 2006-017907, de las 17:09 horas* (expediente 06-013514-0007-CO). NexusPJ.
 
 Sala Constitucional de la Corte Suprema de Justicia. (2007, 27 de abril). *Voto N.° 2007-005894, de las 11:58 horas* (expediente 04-008123-0007-CO). NexusPJ.

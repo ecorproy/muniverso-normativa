@@ -2555,3 +2555,7 @@ Responde a tres observaciones de la evaluación.
 ## 30 de noviembre de 2026: hipervínculos de las notas al pie (Word final123)
 - El autor vio en Word «¡Error! Referencia de hipervínculo no válida.» en las notas del capítulo 4. Causa: al portar sus notas (final110) se copiaron los vínculos sin sus relaciones en footnotes.xml.rels, y la corrección de letras de la Sala Primera dejó siete vínculos vacíos.
 - Arreglo (vinculos_notas.py): los doce vínculos con texto recuperan su destino desde el Word del autor; los siete vacíos se eliminan, porque la dirección ya figura como texto. Revisados ambos tomos: 29 y 27 vínculos, ninguno sin destino; no hay campos REF ni HYPERLINK.
+
+## 30 de noviembre de 2026: voto 2005-003442 (Word final124)
+- Tema 28, «Cuando el problema es de varios»: párrafo nuevo con el voto 2005-003442 (barrio josefino sin alcantarillado sanitario). La red sanitaria corresponde a la municipalidad en coordinación con el Instituto; es inconcebible que se trasladen la competencia; la Municipalidad debe actuar como actora y no como mediadora; planta de tratamiento en un año, sin excusas presupuestarias, y condena en daños y perjuicios.
+- La frase del voto 2002-08696 transcrita en el considerando IV se parafraseó: el verificador confunde con un encabezado el «V.-» de otro voto citado dentro de ese considerando.
