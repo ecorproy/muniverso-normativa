@@ -56,7 +56,7 @@ La tercera estación es el concepto. El capítulo 3 propone una definición de l
 
 La cuarta estación es la persona. El capítulo 4 explica qué se deben esas dos personas: el derecho de quien recibe el servicio a que funcione bien, el deber de quien lo presta, la manera de medir su desempeño y la cadena de obligaciones que va de la Constitución a cada persona servidora.
 
-La quinta estación es el territorio, y es la más larga. Los cuatro cuadrantes, Vida, Dignidad, Protección especial y Bienestar y entorno reúnen treinta y seis temas. Cada tema empieza con un caso real y avanza siempre en el mismo orden: quién manda, qué dicen las normas y los jueces, con qué se paga, cómo hace el gobierno local que el derecho exista y qué se mide hoy. Quien aprende el recorrido de un tema ya sabe recorrer los otros treinta y cinco.
+La quinta estación es el territorio, y es la más larga. Los cuatro cuadrantes, Vida, Dignidad, Protección especial y Bienestar y entorno, reúnen treinta y seis temas. Cada tema empieza con un caso real y avanza siempre en el mismo orden: quién manda, qué dicen las normas y los jueces, con qué se paga, cómo hace el gobierno local que el derecho exista y qué se mide hoy. Quien aprende el recorrido de un tema ya sabe recorrer los otros treinta y cinco.
 
 La sexta estación es el regreso. La conclusión vuelve al núcleo, responde qué es lo local, para qué existe y cómo se hace efectivo, y deja seis preguntas para diagnosticar cualquier municipalidad y una más sobre lo que sigue vivo.
 

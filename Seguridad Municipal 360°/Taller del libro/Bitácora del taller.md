@@ -2506,3 +2506,6 @@ Responde a tres observaciones de la evaluación.
 - Huecos antes de figuras: `optimiza_huecos.py` (posición por render) y `llenar_huecos.py` (adelanta párrafos o la primera parte de un párrafo cortado en final de oración, o adelanta la figura). Las palabras del libro son las mismas (412 626, verificado). Quedan blancos de 5,5 cm o menos junto a figuras; el resto del blanco es fin de tema.
 - Índice de figuras como texto fijo, sin el campo que Word reconstruía mal.
 - Tomo I: 545 páginas; Tomo II: 441 (métricas de Georgia). Índices generales sin desajustes; auditoría de la división sin diferencias.
+
+## 30 de noviembre de 2026: Word final108
+- Vuelve la coma que cierra el inciso «Vida, Dignidad, Protección especial y Bienestar y entorno» (introducción). Decisión del autor: los temas siguen empezando en página nueva.

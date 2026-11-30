@@ -126,3 +126,6 @@ El autor pidió revisar si la unidad didáctica de Arias Coello sirve para ajust
 
 ## Decisión 35 (30-11-2026): sin la ilustración de Eos y Titono
 El autor decide no incluir el dibujo: «pierde seriedad». El mito queda solo en el texto del capítulo 3.
+
+## Decisión 36 (30-11-2026): temas en página nueva; coma restituida
+El autor decide que cada tema empiece en página nueva y que vuelva la coma tras «Bienestar y entorno».
