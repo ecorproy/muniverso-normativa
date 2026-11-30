@@ -2615,3 +2615,13 @@ Hecho en esta tanda:
 - Scripts nuevos: inserta_capitulo.py y inserta_seccion.py. Índices: lista EXTRA en corrige_indices.py para agregar unidades a entradas existentes.
 - Tomo II: 472 páginas en LibreOffice.
 - Pendiente: Ley 10631 (Juntas de Educación) no está en el repositorio.
+
+## 30-11-2026 — final133: ampliación (segunda tanda)
+
+- Refuerzos: tema 20 (C-226-2023; C-062-2020), tema 25 (OJ-157-2001; C-358-2020), tema 31 (sección «El animal muerto en la vía pública»: Ley 8839 art. 8 e y h; C-193-2016), tema 8 (C-307-2018), tema 11 (C-086-2020).
+- Cierres de los cuatro cuadrantes (Heading 2, después del último tema de cada cuadrante).
+- Capítulo 6 nuevo, «Contrastar la medición» (método de tres columnas, cinco brechas, clases de indicadores, ficha de indicador con el 33.1 como ejemplo, riesgos de medir, fuentes de datos).
+- Anexos nuevos: C (cantón de ejemplo, ficticio), D (cinco modelos de reglamento o procedimiento) y E (cronología normativa de las 45 leyes citadas en tres o más unidades).
+- Tomo I: «Siglas y glosario» antes de la Introducción.
+- agrega_parrafo.py admite cursivas; inserta_capitulo.py admite nivel 2 (cierres); inserta_seccion.py usa Body Text si la unidad no tiene First Paragraph.
+- Páginas en LibreOffice: Tomo I 564, Tomo II 493.

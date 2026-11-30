@@ -16,7 +16,7 @@ for k in range(u + 1, fin):
     if s.startswith('Heading') and s > nivel_u and 'h' not in tpl: tpl['h'] = P[k]
     if s == 'First Paragraph' and 'fp' not in tpl: tpl['fp'] = P[k]
     if s == 'Body Text' and 'bt' not in tpl and P[k].runs: tpl['bt'] = P[k]
-assert len(tpl) == 3, tpl.keys()
+tpl.setdefault('fp', tpl.get('bt')); assert len(tpl) == 3 and tpl['fp'] is not None, tpl.keys()
 ia = [k for k in range(u + 1, fin) if P[k].text.strip() == ancla and P[k].style.name == tpl['h'].style.name]; assert len(ia) == 1, (ancla, len(ia))
 destino = P[ia[0]]._p
 

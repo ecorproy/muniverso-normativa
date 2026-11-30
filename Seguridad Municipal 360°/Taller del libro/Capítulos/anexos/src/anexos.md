@@ -66,3 +66,201 @@ El cuarto paso es la decisión y el seguimiento. Al Concejo le corresponde "Fija
 El modelo se adapta a municipalidades urbanas y rurales, grandes y pequeñas, con presupuestos, estructuras y medios tecnológicos distintos. La primera aplicación puede ser parcial: un cuadrante, o incluso un solo tema, basta para comprobar si el modelo detecta en ese cantón lo que el libro dice que detecta, y para corregirlo si no lo hace. Lo gradual es la herramienta; las obligaciones legales vigentes no se posponen por aplicarla por partes.
 
 Este anexo propone un método; no informa resultados. El protocolo no se ha aplicado todavía en una municipalidad, de modo que el libro no puede afirmar que mejore el servicio ni en qué medida. Su coherencia teórica y su validez jurídica pueden examinarse desde ya; su factibilidad operativa y su efectividad empírica solo pueden probarse aplicándolo. Esa validación exige siete elementos. El primero es una línea de base, levantada con los mismos indicadores antes de aplicar el protocolo. El segundo es una selección justificada de los indicadores que se van a seguir. El tercero es un periodo de aplicación de al menos un ciclo presupuestario, con registro de los cambios organizacionales y de los factores externos que ocurran en él, como una emergencia, un cambio de autoridades o una reforma legal. El cuarto es una segunda medición, hecha por alguien distinto de quien aplicó el protocolo. El quinto es el registro de lo que el protocolo no detectó y apareció por otra vía, como un recurso de amparo, una queja o una orden de la Contraloría. El sexto son criterios fijados de antemano: el modelo se confirma si detecta los incumplimientos que después se verifican, se revisa si los detecta en parte y se refuta si no los detecta o si sus indicadores mejoran mientras el servicio empeora. El séptimo es documentar la experiencia de modo que otra municipalidad pueda repetirla. Un caso ilustrativo o una simulación no sustituye esa validación. Esa validación no condiciona lo que el libro sostiene como obra doctrinal, que se apoya en la Constitución, la ley y la jurisprudencia; sí condiciona cualquier afirmación sobre su eficacia como herramienta de gestión.
+
+## Anexo C. Un cantón de ejemplo
+
+Este anexo aplica los pasos del Anexo B a un cantón imaginario, al que llamaremos Valle Alto. Todos sus datos son ficticios y sirven solo para mostrar cómo se encadenan las decisiones. Valle Alto tiene cinco distritos, uno urbano y cuatro rurales, una municipalidad con un presupuesto modesto y un Concejo que acaba de iniciar su periodo.
+
+El primer paso es el inventario. La alcaldía encarga a su unidad de planificación una lista de los servicios que la municipalidad presta, organizada con los treinta y seis temas del libro. La lista revela tres cosas que nadie había puesto juntas: la municipalidad presta veintiocho de los treinta y seis servicios, aunque algunos de manera mínima; en ocho temas no presta nada, y en dos de ellos, la persona en situación de calle y la persona cuidadora, hay un deber legal que no está atendiendo; y en otros seis presta el servicio sin reglamento.
+
+El segundo paso es fijar lo exigible. Para cada uno de los treinta y seis temas, la asesoría legal identifica la norma o el criterio que convierte la necesidad en un deber municipal, con su verbo. El resultado es una tabla de tres columnas: deberes que la ley impone, facultades que la ley permite y prohibiciones. Valle Alto descubre que confundía unas con otras. Creía que debía financiar a todas las bandas del cantón, cuando la ley solo se lo permite con reglamento y a organizaciones sin fines de lucro; y creía que el albergue para personas en situación de calle era una facultad, cuando el Código ya lo cuenta entre sus atribuciones.
+
+El tercer paso es el mapa de procesos. La unidad de recursos humanos, con la de planificación, agrupa los servicios en procesos estratégicos, operativos y de apoyo, y asigna a cada persona servidora la parte de los procesos en que trabaja. El mapa muestra que la oficina de la persona adulta mayor y la de la mujer comparten una sola funcionaria, que la recolección depende de un contrato sin indicadores y que nadie tiene a cargo el seguimiento de las órdenes de la Sala Constitucional.
+
+El cuarto paso es escoger los indicadores. Valle Alto no intenta medir los treinta y seis temas a la vez. Escoge, para el primer año, diez indicadores tomados del Anexo A: los días entre la denuncia y la corrección de la acera, los días sin recolección por sector, la lista de espera del centro diurno, las licencias resueltas en plazo por tipo de solicitante, las solicitudes de información respondidas en plazo, las propuestas del comité de la persona joven que conoció el Concejo, los árboles en riesgo atendidos, las denuncias de ruido en que el ruido cesó, las órdenes de la Sala cumplidas en plazo y los años de espacio que le quedan al cementerio. Para cada uno llena la ficha que propone el capítulo 6.
+
+El quinto paso es la línea de base. Durante el primer trimestre, cada unidad reúne los datos de los últimos doce meses con la definición de su ficha. Los primeros resultados son incómodos: la mediana de días para corregir una acera denunciada es de cuatro meses; dos sectores del distrito más alejado pasan más de dos semanas sin recolección cada vez que se daña el camión; y la lista de espera del centro diurno no existía, porque a quien pedía cupo se le decía que no había y no se le registraba.
+
+El sexto paso es la decisión. El Concejo conoce el informe y adopta tres acuerdos: incluir los diez indicadores, con sus metas, en el plan anual operativo; modificar el contrato de recolección para incorporar la continuidad por sector y una sanción por los días sin servicio; y ordenar que toda solicitud de cupo en el centro diurno se registre con su fecha. La alcaldía, por su parte, asigna a una persona servidora el seguimiento de las órdenes de la Sala y vincula la evaluación del desempeño de las jefaturas con los indicadores de sus procesos.
+
+El séptimo paso es el seguimiento. Al cabo de un año, la mediana de la acera bajó, la lista de espera del centro diurno tiene cuarenta personas registradas y por primera vez sirve para pedir más cupos al Consejo de la Persona Adulta Mayor, y el informe de labores de la alcaldía incluye una tabla con los diez indicadores, su meta y su resultado. Valle Alto no cumple todavía con todo lo que la ley le exige, pero sabe dónde está, y la persona del cantón también puede saberlo.
+
+El ejemplo muestra lo que el modelo puede hacer y lo que no. Puede ordenar la información, hacer visibles las brechas y vincular la evaluación del personal con el servicio. No sustituye el presupuesto ni la voluntad de decidir. Y como advierte el Anexo B, su efecto real solo podrá conocerse cuando una municipalidad lo aplique.
+
+## Anexo D. Modelos de acuerdos y reglamentos
+
+Los modelos que siguen son esqueletos para adaptar. Indican la estructura y los contenidos mínimos que la ley exige o que los temas del libro recomiendan, y dejan entre corchetes lo que cada municipalidad debe decidir. No sustituyen el análisis jurídico de cada caso ni la consulta pública que corresponda.
+
+Modelo 1. Reglamento de becas de estudio. Fundamento: el Código Municipal permite otorgar becas de estudio a los munícipes de escasos recursos y con capacidad probada para estudiar, y ordena a cada municipalidad emitir el reglamento correspondiente [[L:7794:art. 71]].
+
+Artículo 1. Objeto. Este reglamento regula el otorgamiento de becas de estudio a personas de escasos recursos y con capacidad probada para estudiar, residentes en el cantón de [nombre].
+
+Artículo 2. Personas beneficiarias. Podrán solicitar la beca las personas que cursen [niveles] en centros educativos [públicos o públicos y privados] y que cumplan los requisitos de necesidad y de rendimiento de este reglamento.
+
+Artículo 3. Criterios de necesidad. La necesidad se acreditará con [estudio socioeconómico de la persona trabajadora social municipal, ficha del sistema nacional de beneficiarios u otro medio], con criterios públicos y verificables.
+
+Artículo 4. Capacidad para estudiar. Se acreditará con [promedio mínimo, constancia de matrícula y asistencia], y se ajustará para personas con discapacidad o con necesidades educativas especiales.
+
+Artículo 5. Monto y destino. La beca será de [monto o fórmula] mensuales y se destinará a [transporte, alimentación, materiales], sin que se exija rendir cuentas de gastos menores.
+
+Artículo 6. Procedimiento. La solicitud se presentará en [plazo y lugar]; la unidad de [nombre] resolverá en un plazo de [días] hábiles, con resolución motivada y recurso ante [órgano].
+
+Artículo 7. Permanencia, suspensión y revocación. La beca se mantendrá mientras subsistan la necesidad y el rendimiento; su retiro exigirá resolución motivada y audiencia previa.
+
+Artículo 8. Información y evaluación. La unidad publicará cada año el número de becas, su distribución por distrito y el resultado académico de las personas becadas.
+
+Modelo 2. Reglamento del centro diurno municipal para personas adultas mayores. Fundamento: los establecimientos que atienden personas adultas mayores deben habilitarse ante el Ministerio de Salud y estar en proceso de acreditación para recibir financiamiento estatal [[L:7935:art. 54]]. Los recursos que distribuye el Consejo Nacional de la Persona Adulta Mayor pueden aplicarse a la operación de los centros, incluido el pago de su personal [[D:OJ-157-2001:conclusión]].
+
+Artículo 1. Objeto y naturaleza. El centro diurno de [nombre] es un servicio municipal de atención diurna a personas adultas mayores del cantón, prestado [directamente o mediante convenio con la organización (nombre)].
+
+Artículo 2. Población usuaria y prioridad. Tendrán prioridad las personas en pobreza, solas o con dependencia leve o moderada. Toda solicitud de ingreso se registrará con su fecha, aunque no haya cupo, en una lista de espera pública en su número y su orden.
+
+Artículo 3. Ingreso. El ingreso se resolverá en [días] hábiles, con valoración [social y de salud] y resolución motivada.
+
+Artículo 4. Servicios. El centro brindará [alimentación, actividades, transporte, atención en salud coordinada con la Caja], en el horario de [horas].
+
+Artículo 5. Derechos y deberes. Se reconocen a las personas usuarias los derechos de la ley de la persona adulta mayor; sus deberes se limitarán a los necesarios para la convivencia en el centro.
+
+Artículo 6. Egreso. El egreso por pérdida de funcionalidad se coordinará con la familia y con las instituciones competentes, para que la persona no quede sin atención mientras se resuelve su traslado.
+
+Artículo 7. Personal y financiamiento. El centro contará con [puestos] incluidos en el manual de puestos municipal. Los recursos de los programas nacionales podrán aplicarse al pago del personal que atiende a las personas usuarias.
+
+Artículo 8. Evaluación. Cada año se informará al Concejo la ocupación, la lista de espera, el tiempo de espera y la satisfacción de las personas usuarias.
+
+Modelo 3. Reglamento del comité cantonal de deportes y recreación. Fundamento: el comité funciona con el reglamento que dicte la municipalidad, que debe regular los comités distritales o comunales, la rendición de cuentas y la administración de las instalaciones deportivas municipales [[L:7794:art. 178]], y debe coordinar con la municipalidad un plan estratégico [[L:7794:art. 179]]. Quienes trabajan para el comité son funcionarios públicos municipales [[D:C-066-2024:conclusiones]].
+
+Artículo 1. Naturaleza. El comité es un órgano de la Municipalidad de [nombre], con la personalidad jurídica instrumental que la ley le reconoce.
+
+Artículo 2. Integración y nombramiento. [Desarrollar conforme al Código, con el procedimiento de las asambleas y los plazos de juramentación.]
+
+Artículo 3. Sesiones y actas. El comité sesionará [periodicidad], llevará un libro de actas legalizado por la auditoría interna y publicará sus acuerdos en [medio].
+
+Artículo 4. Personal. Las personas que trabajan para el comité son funcionarias municipales. Su reclutamiento se hará con la participación de la unidad de recursos humanos de la municipalidad, con el manual de puestos [municipal o especial aprobado por el Concejo] y por concurso.
+
+Artículo 5. Instalaciones. La administración de las instalaciones cedidas se formalizará por convenio, con un inventario, un plan de mantenimiento y la regla de que los ingresos se destinan a las propias instalaciones o a los programas del comité.
+
+Artículo 6. Plan estratégico y presupuesto. El comité presentará al Concejo su plan estratégico y su presupuesto anual, coordinados con el plan cantonal.
+
+Artículo 7. Rendición de cuentas. El comité informará [trimestral o semestralmente] la ejecución, las personas atendidas por distrito y el estado de las instalaciones.
+
+Modelo 4. Procedimiento para declarar el bien único en el impuesto sobre bienes inmuebles. Fundamento: no está afecto al impuesto el inmueble que constituya bien único de una persona física hasta un valor equivalente a cuarenta y cinco salarios base, y el impuesto se paga sobre el exceso [[L:7509:art. 4, inciso e]]. La municipalidad no puede exigir certificaciones de leyes ni de datos que constan en otras instituciones, y puede usar la declaración jurada [[D:C-079-2022:conclusiones 1 y 4|D:C-079-2022:conclusiones 5 y 6]].
+
+Artículo 1. Objeto. Este procedimiento regula la solicitud y el reconocimiento de la no afectación del bien único.
+
+Artículo 2. Requisitos. La persona solicitante presentará una declaración jurada de que el inmueble es su bien único. La municipalidad verificará por sí misma, con las fuentes registrales a su alcance, los datos que consten en otras instituciones, y no exigirá certificaciones de esos datos ni de leyes.
+
+Artículo 3. Plazo y resolución. La solicitud se resolverá en [días] hábiles, con resolución motivada.
+
+Artículo 4. Divulgación. La municipalidad informará del beneficio a las personas propietarias de un solo inmueble de bajo valor, en especial a las personas adultas mayores, y registrará cuántas solicitudes recibió y en cuánto tiempo las resolvió.
+
+Modelo 5. Reglamento de licencias para actividades lucrativas en la residencia. Fundamento: las actividades lucrativas que no afectan su entorno pueden realizarse en la residencia, en un espacio de hasta treinta metros cuadrados, y requieren licencia municipal pero no uso de suelo; cada gobierno local puede fijar por reglamento la lista taxativa de esas actividades [[L:7794:art. 88]]. La excepción no alcanza la venta de bebidas con contenido alcohólico [[L:4240:art. 29]].
+
+Artículo 1. Objeto. Este reglamento desarrolla la licencia de las actividades lucrativas que se realizan en la residencia de la persona titular.
+
+Artículo 2. Actividades. Se consideran actividades que no afectan su entorno las siguientes: [lista]. La lista se interpretará de modo que cumpla la finalidad de la ley de incorporar a la legalidad la economía que se hace en la casa, y se revisará cada [periodo].
+
+Artículo 3. Requisitos. La solicitud se acompañará de [requisitos mínimos]. No se exigirá uso de suelo.
+
+Artículo 4. Exclusiones. No podrán autorizarse por este régimen las actividades excluidas por la ley, entre ellas la venta de bebidas con contenido alcohólico.
+
+Artículo 5. Plazo. La licencia se resolverá en el plazo que fija el Código, y solo podrá negarse por las causas que este establece.
+
+Artículo 6. Fiscalización. La municipalidad verificará que la actividad se mantenga dentro de las condiciones de la licencia y, antes de sancionar, prevendrá a la persona titular para que corrija.
+
+## Anexo E. Cronología normativa
+
+La cronología ordena por año de emisión las normas que el libro cita con más frecuencia y que forman el marco de los servicios locales. Sirve para ver cómo se fue acumulando la legislación que hoy pesa sobre una municipalidad. Cada norma se cita con su nombre en el Índice de legislación, que indica además los capítulos y temas en que aparece.
+
+1885: Ley N.° 30, Código Civil.
+
+1943: Ley N.° 2, Código de Trabajo.
+
+1949: Constitución Política de la República de Costa Rica.
+
+1949: Ley N.° 833, Ley de Construcciones.
+
+1957: Ley N.° 2166, Ley de Salarios de la Administración Pública.
+
+1967: Ley N.° 3859, Ley sobre el Desarrollo de la Comunidad (DINADECO).
+
+1968: Ley N.° 4240, Ley de Planificación Urbana.
+
+1970: Ley N.° 4573, Código Penal.
+
+1971: Ley N.° 4755, Código de Normas y Procedimientos Tributarios.
+
+1972: Ley N.° 5060, Ley General de Caminos Públicos.
+
+1973: Ley N.° 5395, Ley General de Salud.
+
+1977: Ley N.° 6043, Ley sobre la Zona Marítimo Terrestre.
+
+1978: Ley N.° 6227, Ley General de la Administración Pública.
+
+1981: Ley N.° 6587, Patentes para ventas ambulantes y estacionarias en las vías públicas.
+
+1982: Ley N.° 6815, Ley Orgánica de la Procuraduría General de la República.
+
+1995: Ley N.° 7509, Ley de Impuesto sobre Bienes Inmuebles.
+
+1995: Ley N.° 7530, Ley de Armas y Explosivos.
+
+1995: Ley N.° 7554, Ley Orgánica del Ambiente.
+
+1996: Ley N.° 7593, Ley de la Autoridad Reguladora de los Servicios Públicos (ARESEP).
+
+1996: Ley N.° 7600, Ley de Igualdad de Oportunidades para las Personas con Discapacidad.
+
+1998: Ley N.° 7739, Código de la Niñez y la Adolescencia.
+
+1998: Ley N.° 7755, Control de las Partidas Específicas con Cargo al Presupuesto Nacional.
+
+1998: Ley N.° 7794, Código Municipal.
+
+1999: Ley N.° 7935, Ley Integral para la Persona Adulta Mayor.
+
+2001: Ley N.° 8114, Ley de Simplificación y Eficiencia Tributarias.
+
+2004: Ley N.° 8422, Ley contra la Corrupción y el Enriquecimiento Ilícito en la Función Pública.
+
+2005: Ley N.° 8488, Ley Nacional de Emergencias y Prevención del Riesgo.
+
+2010: Ley N.° 8801, Ley General de transferencia de competencias del Poder Ejecutivo a las Municipalidades.
+
+2010: Ley N.° 8828, Ley Reguladora de la Actividad de las Sociedades Públicas de Economía Mixta.
+
+2010: Ley N.° 8839, Ley para la Gestión Integral de Residuos.
+
+2012: Ley N.° 9047, Ley de Regulación y Comercialización de bebidas con contenido alcohólico.
+
+2012: Ley N.° 9097, Ley de Regulación del Derecho de Petición.
+
+2014: Ley N.° 9220, Crea la Red Nacional de Cuido y Desarrollo Infantil.
+
+2015: Ley N.° 9329, Ley Especial para la Transferencia de Competencias: Atención Plena y Exclusiva de la Red Vial Cantonal.
+
+2019: Ley N.° 9660, Ley de Movilidad y Seguridad Ciclística.
+
+2020: Ley N.° 9822, Reconocimiento y promoción de la Lenguaje de Señas Costarricense (LESCO), declara el 19 de julio Día de la Lengua de Señas Costarricense (lesco), declara el 21 de setiembre Día de la Comunidad de Personas Sordas de Costa Rica.
+
+2020: Ley N.° 9848, Ley para apoyar al contribuyente local, y reforzar la gestión financiera de las municipalidades, ante la emergencia nacional por la pandemia del covid-19.
+
+2021: Ley N.° 9976, Movilidad peatonal.
+
+2021: Ley N.° 9986, Ley General de Contratación Pública.
+
+2022: Ley N.° 10126, Ley de comercio al aire libre.
+
+2022: Ley N.° 10141, Servicio municipal de atención de animales de compañía.
+
+2022: Ley N.° 10159, Ley Marco de Empleo Público.
+
+2022: Ley N.° 10254, Ley especial para el comercio sobre ruedas.
+
+2023: Ley N.° 10359, Apoyo municipal para adultos mayores en pobreza.
+
+2024: Ley N.° 10554, Ley Marco de Acceso a la Información Pública.
+
+2024: Ley N.° 10561, Ley para promover la participación, la prevención de la violencia y el cumplimiento de derechos de las personas jóvenes en los espacios públicos.
+
+La cronología muestra dos momentos de concentración. El primero, entre 1968 y 1978, dio al país la planificación urbana, el código tributario, la ley de salud, la de caminos y la ley general de la administración pública, que siguen siendo la base de casi todos los temas. El segundo empezó con el Código Municipal de 1998 y se aceleró desde 2020: en pocos años llegaron la ley marco de empleo público, la de contratación pública, la de acceso a la información y una serie de leyes que asignan servicios concretos a las municipalidades, desde la atención de animales de compañía hasta el comercio al aire libre. Una municipalidad que aplica hoy la ley tiene que leer juntas normas de siete décadas distintas.

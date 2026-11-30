@@ -6,13 +6,14 @@ import sys, copy, re
 from docx import Document
 from docx.oxml.ns import qn
 XS = '{http://www.w3.org/XML/1998/namespace}space'
-fi, fo, mdp, refp, ancla = sys.argv[1:6]
+fi, fo, mdp, refp, ancla = sys.argv[1:6]; nivel = int(sys.argv[6]) if len(sys.argv) > 6 else 1
 d = Document(fi); P = d.paragraphs
-ic = next(i for i, p in enumerate(P) if p.text == 'Conclusión. Volver al núcleo')
+ic = next(i for i, p in enumerate(P) if p.text == ('Conclusión. Volver al núcleo' if nivel == 1 else '36. Economía local y reparto de la riqueza'))
 tpl = {'h1': P[ic]}
+H2 = 'Heading 2' if nivel == 1 else 'Heading 3'
 for k in range(ic + 1, ic + 400):
     s = P[k].style.name
-    if s == 'Heading 2' and 'h2' not in tpl: tpl['h2'] = P[k]
+    if s == H2 and 'h2' not in tpl: tpl['h2'] = P[k]
     if s == 'First Paragraph' and 'fp' not in tpl: tpl['fp'] = P[k]
     if s == 'Body Text' and 'bt' not in tpl: tpl['bt'] = P[k]
     if s == 'Referencia' and 'rf' not in tpl: tpl['rf'] = P[k]
@@ -51,7 +52,8 @@ for linea in open(mdp, encoding='utf-8').read().split('\n'):
     else: salida.append(nuevo('fp' if prev_h else 'bt', linea)); prev_h = False
 refs = [l.rstrip() for l in open(refp, encoding='utf-8').read().split('\n') if l.strip()]
 assert refs[0] == '## Referencias'
-salida.append(nuevo('h2', 'Referencias'))
-for l in refs[1:]: salida.append(nuevo('rf', l))
+if len(refs) > 1:
+    salida.append(nuevo('h2', 'Referencias'))
+    for l in refs[1:]: salida.append(nuevo('rf', l))
 for el in salida: destino.addprevious(el)
 d.save(fo); print('insertados', len(salida), 'párrafos antes de', ancla)
