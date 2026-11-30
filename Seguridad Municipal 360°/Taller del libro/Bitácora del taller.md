@@ -2650,3 +2650,16 @@ Hecho en esta tanda:
 - La edición queda en libro/fuentes/doctrina/conan_doyle_valle.txt (local), con verificación de páginas activa.
 - inserta_seccion.py ahora inserta citas en bloque (líneas «> ») con el estilo Block Text.
 - Tomo I: 564 a 567 páginas en LibreOffice. Verificación: constructor sin errores, auditoría en la línea base, división idéntica.
+
+## final137 — coherencia de la obra, telaraña de Vermissa y dedicatoria (30 de noviembre de 2026)
+
+- Capítulo 1, «La telaraña de Vermissa»: tres recursos didácticos sin número. «La telaraña de Vermissa» muestra a McGinty en el centro de ocho hilos (voto, tributos, obra pública, cuentas, policía, tribunales, prensa y vecinos), cada uno con su página de la novela y su tema. «Lo que se ve y lo que ocurre» contrasta la forma intacta con el fondo capturado. «Los hilos que no deben tener dueño» es una lista para revisar en la propia municipalidad.
+- Anotado y pendiente de decisión del autor: apartado doctrinal «La telaraña de Vermissa: anatomía de la captura criminal del gobierno local» (captura institucional, cooptación del gobierno local, gobernanza criminal, pérdida de legitimidad). La idea: el municipio conserva su estructura formal democrática y administrativa mientras sirve a intereses criminales. No se ha escrito.
+- Introducción: el mapa del viaje pasa de seis a ocho estaciones (capítulos 5 y 6). Se agregaron el párrafo de cierres, anexos y tomos, la descripción completa de cada tema, las remisiones de las tesis cuarta y séptima, rutas con el capítulo 5, el capítulo 6 y los anexos A a D, y las tres imágenes del viaje (micelio, célula y Vermissa, con cita de Conan Doyle, s. f.).
+- Conclusión: «El recorrido» incluye los capítulos 5 y 6 y los cinco anexos. Se agregaron la regla del capítulo 5 en la cuarta regularidad y las cinco brechas del capítulo 6 en la sexta. La captura se describe como forma intacta y fondo capturado. El anexo C se aclara como ejemplo, no como prueba de eficacia; la Vermissa de Conan Doyle entra en las imágenes explicativas, y el anexo B, el capítulo 6 y el anexo D, en «El mapa abierto».
+- Anexo C: el cantón ficticio se llama Chavilar, y cuando actúa como institución, Municipalidad de Chavilar (antes, Valle Alto).
+- «Anexo X» pasa a minúscula en el texto corrido de toda la obra (9 casos).
+- Imágenes: mapa del viaje con ocho estaciones, rutas de lectura actualizadas, mapas de capítulo regenerados desde los encabezados del Word (nuevos los de los capítulos 5 y 6) y 21 mapas de tema regenerados con las secciones agregadas en final134 a final136 (temas_heads.json actualizado).
+- Dedicatoria y agradecimientos del autor (texto íntegro, fechado en Poás el 30 de noviembre de 2026) tras la portada del maestro y tras la portadilla de cada tomo. dividir.py y auditar.py la reconocen (el índice se ubica por su elemento, no por posición fija).
+- Pendiente: el Prólogo sigue como encabezado sin texto.
+- Verificación: constructor sin errores nuevos; auditoría del Word en la línea base (faltan 12, sobran 35); división idéntica (texto, XML e imágenes), n_mal 0. Páginas en LibreOffice: Tomo I, 573; Tomo II, 542.

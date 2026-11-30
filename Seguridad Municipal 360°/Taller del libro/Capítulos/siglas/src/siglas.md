@@ -96,7 +96,7 @@ Persona servida y persona servidora. Las dos personas del núcleo del libro: la 
 
 Lo exigible. Lo que una norma, un dictamen vinculante o una sentencia convierten en deber del gobierno local, con el verbo con que lo hacen. Se distingue de lo deseable, que ninguna norma exige.
 
-Brecha. La diferencia entre lo exigible y lo que hoy registran los instrumentos públicos que evalúan a las municipalidades. El capítulo 6 clasifica las brechas y el Anexo A las reúne tema por tema.
+Brecha. La diferencia entre lo exigible y lo que hoy registran los instrumentos públicos que evalúan a las municipalidades. El capítulo 6 clasifica las brechas y el anexo A las reúne tema por tema.
 
 Indicador y clase de indicador. Un dato que permite saber si se cumple un deber. Su clase dice qué afirma: resultado, cumplimiento jurídico, oportunidad, cobertura, equidad, calidad, continuidad, riesgo, producto o contexto. El capítulo 6 define cada una.
 

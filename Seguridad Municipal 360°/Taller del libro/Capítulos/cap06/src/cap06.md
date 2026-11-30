@@ -2,19 +2,19 @@
 
 ## Medir no es cumplir
 
-Cada tema del libro termina con una sección llamada *Lo que hoy se mide*. En ella se puso, al lado del deber jurídico del tema, lo que examinan los instrumentos públicos que evalúan a las municipalidades, sobre todo el Índice de Gestión de Servicios Municipales de la Contraloría General de la República. El Anexo A reúne esas treinta y seis comparaciones en una matriz. Este capítulo hace algo distinto con ella: la lee. Busca qué tipo de distancias aparecen entre lo que la ley exige y lo que hoy se mide, por qué aparecen y qué tendría que hacer una municipalidad que quiera saber, con sus propios datos, si cumple.
+Cada tema del libro termina con una sección llamada *Lo que hoy se mide*. En ella se puso, al lado del deber jurídico del tema, lo que examinan los instrumentos públicos que evalúan a las municipalidades, sobre todo el Índice de Gestión de Servicios Municipales de la Contraloría General de la República. El anexo A reúne esas treinta y seis comparaciones en una matriz. Este capítulo hace algo distinto con ella: la lee. Busca qué tipo de distancias aparecen entre lo que la ley exige y lo que hoy se mide, por qué aparecen y qué tendría que hacer una municipalidad que quiera saber, con sus propios datos, si cumple.
 
 La tesis del capítulo es sencilla. Un indicador no dice si el gobierno local cumple; dice si cumple aquello que el indicador mira. Cuando lo que mira coincide con lo que la ley exige, la medición sirve para rendir cuentas. Cuando no coincide, la medición puede dar una buena nota a una municipalidad que deja a una persona sin el servicio que la ley le reconoce. Contrastar la medición es poner las dos cosas, el deber y el indicador, una junto a la otra, y nombrar la diferencia.
 
 ## El método de las tres columnas
 
-El contraste se hace en tres pasos, que son las tres columnas de la matriz del Anexo A.
+El contraste se hace en tres pasos, que son las tres columnas de la matriz del anexo A.
 
 El primero es fijar lo exigible. Cada tema identificó la norma, el dictamen o el voto que convierte una necesidad de la persona en un deber del gobierno local, y el verbo con que lo hace: debe, puede, tiene prohibido. Lo exigible no es lo deseable. Una municipalidad no incumple por no tener un programa que ninguna norma le pide, pero sí cuando omite lo que la ley le manda o lo que la Sala Constitucional le ordenó.
 
 El segundo es fijar lo que hoy se mide. Para eso se leyeron las fichas de indicadores del índice de gestión, su tabla de datos y los demás instrumentos que cita cada tema. La pregunta en este paso es literal: qué pregunta el instrumento, a quién, con qué opciones de respuesta y con qué fuente de verificación.
 
-El tercero es nombrar la brecha: lo que el deber exige y el instrumento no registra. De esa brecha salen los indicadores que el Anexo A propone para cada tema, identificados con un código y una clase.
+El tercero es nombrar la brecha: lo que el deber exige y el instrumento no registra. De esa brecha salen los indicadores que el anexo A propone para cada tema, identificados con un código y una clase.
 
 El método tiene un fundamento en la teoría de la medición que el capítulo 3 expuso. La validez se predica de la interpretación que se hace de los resultados de un instrumento para un uso determinado, y no del instrumento mismo (AERA et al., 2014, p. 11). Un índice construido para comparar la gestión de servicios entre municipalidades puede ser válido para ese uso y no serlo para afirmar que una municipalidad cumple sus deberes con las personas. Casi todo instrumento deja fuera elementos que alguien considera importantes, y quien propone una interpretación distinta de la prevista debe aportar la prueba de que se sostiene (AERA et al., 2014, p. 13). Este capítulo no critica el índice por lo que no se propuso medir; examina qué pasaría si alguien lo usara para concluir algo que no mide.
 
@@ -44,7 +44,7 @@ La quinta brecha es la más sutil. Los instrumentos miden con interés los trám
 
 ## Las clases de indicadores
 
-Los indicadores propuestos en el Anexo A llevan una clase entre paréntesis. La clase no es un adorno: dice qué afirma el indicador y, por lo tanto, cómo debe leerse.
+Los indicadores propuestos en el anexo A llevan una clase entre paréntesis. La clase no es un adorno: dice qué afirma el indicador y, por lo tanto, cómo debe leerse.
 
 Los indicadores de *resultado* dicen si la persona recibió lo que la ley le reconoce: la inundación que no ocurrió, la mujer que llegó al albergue, la causa de la denuncia que cesó. Son los más difíciles de construir y los más cercanos al deber.
 
@@ -60,7 +60,7 @@ Leer un indicador con su clase evita dos errores frecuentes. El primero es prese
 
 Un indicador útil se puede describir en una ficha breve, y la ficha obliga a tomar las decisiones que suelen quedar implícitas. Tiene, al menos, diez elementos: el nombre; el deber que mide, con la norma, el dictamen o el voto de donde sale; la clase; la fórmula, es decir, qué se cuenta en el numerador y qué en el denominador; la fuente de los datos; la periodicidad; la desagregación por distrito, por tipo de persona o por tipo de solicitud; la unidad responsable de producirlo; la meta; y el riesgo de distorsión que el indicador puede provocar.
 
-El indicador 33.1 del Anexo A sirve de ejemplo. Su nombre es los días entre la denuncia y la corrección de la acera. El deber que mide es el de mantener las aceras en condiciones que permitan el tránsito seguro, que el tema 33 desarrolló con la ley y con los votos de la Sala. Su clase es la oportunidad. Su fórmula es la mediana de los días transcurridos entre la fecha de ingreso de cada denuncia y la fecha en que la corrección se verificó en el sitio, para las denuncias cerradas en el periodo. Su fuente es el registro de denuncias y el informe de la cuadrilla o del contratista, con fotografía de antes y después. Se calcula cada trimestre, se desagrega por distrito y se publica. La responsable es la unidad técnica de gestión vial o la que tenga a cargo las aceras. La meta la fija el propio gobierno local, y conviene que la fije en su plan anual para que la evaluación de la persona servidora pueda vincularse con ella. El riesgo de distorsión es claro: cerrar la denuncia sin corregir la acera, o no registrar las denuncias difíciles. La defensa es exigir la fotografía de la corrección y comparar cada trimestre el número de denuncias que entran con las que se cierran.
+El indicador 33.1 del anexo A sirve de ejemplo. Su nombre es los días entre la denuncia y la corrección de la acera. El deber que mide es el de mantener las aceras en condiciones que permitan el tránsito seguro, que el tema 33 desarrolló con la ley y con los votos de la Sala. Su clase es la oportunidad. Su fórmula es la mediana de los días transcurridos entre la fecha de ingreso de cada denuncia y la fecha en que la corrección se verificó en el sitio, para las denuncias cerradas en el periodo. Su fuente es el registro de denuncias y el informe de la cuadrilla o del contratista, con fotografía de antes y después. Se calcula cada trimestre, se desagrega por distrito y se publica. La responsable es la unidad técnica de gestión vial o la que tenga a cargo las aceras. La meta la fija el propio gobierno local, y conviene que la fije en su plan anual para que la evaluación de la persona servidora pueda vincularse con ella. El riesgo de distorsión es claro: cerrar la denuncia sin corregir la acera, o no registrar las denuncias difíciles. La defensa es exigir la fotografía de la corrección y comparar cada trimestre el número de denuncias que entran con las que se cierran.
 
 La mediana se prefiere al promedio porque unas pocas denuncias que tardan años pueden hacer subir el promedio y ocultar que la mayoría se resuelve pronto, o al revés. Pero los casos extremos importan por sí mismos, porque suelen ser los que terminan en un recurso de amparo. Por eso la ficha puede agregar un segundo dato: cuántas denuncias siguen abiertas después de cierto plazo. Así el indicador cuenta tanto lo que funciona como lo que se quedó atrás.
 

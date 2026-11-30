@@ -32,19 +32,19 @@ La segunda es que las personas del cantón no son solo las vecinas residentes. E
 
 La tercera es que la competencia ajena no libera de lo propio. Cuando la titularidad corresponde a otra institución, la municipalidad no ejerce esa competencia, pero conserva sus obligaciones: coordinar, instar y llevar a la persona hasta quien debe atenderla (capítulos 2 y 3, y tema 30).
 
-La cuarta es que la escasez no excusa. La falta de recursos no justifica dejar de prestar un servicio que la municipalidad debe; lo exigible es prever (capítulo 4 y conclusión).
+La cuarta es que la escasez no excusa. La falta de recursos no justifica dejar de prestar un servicio que la municipalidad debe; lo exigible es prever (capítulos 4 y 5, y conclusión).
 
 La quinta es que el servicio se cumple cuando llega, entendido dentro de la legalidad: la persona recibe la prestación o la decisión que el ordenamiento le reconoce, y una denegatoria debidamente fundamentada también es cumplimiento. La evaluación por productos y servicios que exige la ley de empleo público se lee desde lo que recibe la persona, no desde la actividad de la oficina (capítulo 4).
 
 La sexta es que las fallas de la acción municipal tienen formas reconocibles. Las seis formas en que muere una red, captura, corte, desgaste, envenenamiento, sustitución y acaparamiento, sirven para diagnosticar cualquier servicio (capítulo 1 y conclusión).
 
-La séptima es que no basta con medir qué tan bien hacen las municipalidades lo que hacen; también hay que determinar si hacen todo lo que jurídicamente les corresponde. Lo local es indeterminado, pero determinable, y por eso puede medirse: cada instrumento lo mide dentro del objeto que eligió, y sus resultados valen para ese objeto, no para lo que quedó fuera. Los instrumentos vigentes evalúan la gestión de los servicios que cada municipalidad presta, dentro de su objeto y su alcance; el artículo 169 constitucional le encarga también los que le corresponde prestar, y lo que nunca se empezó no aparece en el principal de ellos. Por eso la medición del mandato municipal empieza por el deber, su titular y su exigibilidad, y solo después elige el indicador. Cada tema compara ese deber con lo que hoy se mide, y el anexo A reúne las treinta y seis brechas (capítulo 3, temas y anexos A y B).
+La séptima es que no basta con medir qué tan bien hacen las municipalidades lo que hacen; también hay que determinar si hacen todo lo que jurídicamente les corresponde. Lo local es indeterminado, pero determinable, y por eso puede medirse: cada instrumento lo mide dentro del objeto que eligió, y sus resultados valen para ese objeto, no para lo que quedó fuera. Los instrumentos vigentes evalúan la gestión de los servicios que cada municipalidad presta, dentro de su objeto y su alcance; el artículo 169 constitucional le encarga también los que le corresponde prestar, y lo que nunca se empezó no aparece en el principal de ellos. Por eso la medición del mandato municipal empieza por el deber, su titular y su exigibilidad, y solo después elige el indicador. Cada tema compara ese deber con lo que hoy se mide, y el anexo A reúne las treinta y seis brechas (capítulos 3 y 6, temas y anexos A y B).
 
 Ninguna de esas tesis parte de cero. El capítulo 3 dice qué estaba ya dicho por la Sala Constitucional, la Procuraduría, la ley y la doctrina, y qué agrega este libro.
 
 ## El mapa del viaje
 
-Este libro se lee como un viaje. Empieza bajo el suelo del cantón y termina frente a una persona, en la puerta de su casa. Tiene seis estaciones, y en cada una el lector recoge algo que va a necesitar en la siguiente.
+Este libro se lee como un viaje. Empieza bajo el suelo del cantón y termina frente a una persona, en la puerta de su casa. Tiene ocho estaciones, y en cada una el lector recoge algo que va a necesitar en la siguiente.
 
 [[RECURSO:intro_mapa]]
 
@@ -56,9 +56,15 @@ La tercera estación es el concepto. El capítulo 3 propone una definición de l
 
 La cuarta estación es la persona. El capítulo 4 explica qué se deben esas dos personas: el derecho de quien recibe el servicio a que funcione bien, el deber de quien lo presta, la manera de medir su desempeño y la cadena de obligaciones que va de la Constitución a cada persona servidora.
 
-La quinta estación es el territorio, y es la más larga. Los cuatro cuadrantes, Vida, Dignidad, Protección especial y Bienestar y entorno, reúnen treinta y seis temas. Cada tema empieza con un caso real y avanza siempre en el mismo orden: quién manda, qué dicen las normas y los jueces, con qué se paga, cómo hace el gobierno local que el derecho exista y qué se mide hoy. Quien aprende el recorrido de un tema ya sabe recorrer los otros treinta y cinco.
+La quinta estación es el territorio, y es la más larga. Los cuatro cuadrantes, Vida, Dignidad, Protección especial y Bienestar y entorno, reúnen treinta y seis temas. Cada tema empieza con un caso real y avanza siempre en el mismo orden: quién manda, qué dicen las normas y los jueces, con qué se paga, cómo hace el gobierno local que el derecho exista, qué se mide hoy y, al final, cuáles son sus deberes en ese ámbito. Quien aprende el recorrido de un tema ya sabe recorrer los otros treinta y cinco.
 
-La sexta estación es el regreso. La conclusión vuelve al núcleo, responde qué es lo local, para qué existe y cómo se hace efectivo, y deja seis preguntas para diagnosticar cualquier municipalidad y una más sobre lo que sigue vivo.
+La sexta estación son los medios. El capítulo 5 reúne lo que los temas responden cuando preguntan con qué se paga y cómo se hace existir el servicio: el presupuesto, las tasas, las transferencias con destino, los convenios, los préstamos, las empresas municipales y la sociedad pública de economía mixta. Su regla es que los medios cambian la forma de cumplir y dejan intacta la titularidad de la obligación.
+
+La séptima estación es la medición. El capítulo 6 pone el deber al lado del indicador, lee la matriz del anexo A y nombra cinco brechas entre lo que la ley exige y lo que hoy se mide.
+
+La octava estación es el regreso. La conclusión vuelve al núcleo, responde qué es lo local, para qué existe y cómo se hace efectivo, y deja seis preguntas para diagnosticar cualquier municipalidad y una más sobre lo que sigue vivo.
+
+Cada cuadrante termina con un cierre que reúne lo que comparten sus nueve temas. Los anexos son la caja de herramientas: la matriz de lo exigible, el método para aplicarla, un cantón imaginario donde se aplica, modelos de acuerdos y reglamentos y la cronología normativa. La obra se publica en dos tomos: el primero llega hasta el tema 18; el segundo empieza en el Cuadrante III y contiene los capítulos 5 y 6, la conclusión y los anexos.
 
 ## Por dónde entrar
 
@@ -66,9 +72,9 @@ Un viaje largo no obliga a hacerlo de una sola vez. Las personas adultas leemos 
 
 [[RECURSO:intro_rutas]]
 
-Quien integra el Concejo Municipal o la Alcaldía puede empezar por la conclusión y sus preguntas de diagnóstico, y después ir a los temas donde su cantón tiene cuentas pendientes. El capítulo 4 le muestra cómo se exige y se mide el servicio.
+Quien integra el Concejo Municipal o la Alcaldía puede empezar por la conclusión y sus preguntas de diagnóstico, y después ir a los temas donde su cantón tiene cuentas pendientes. El capítulo 4 le muestra cómo se exige y se mide el servicio; el capítulo 5, con qué medios puede cumplir, y el anexo D le ofrece modelos de acuerdos y reglamentos.
 
-La persona servidora municipal puede entrar por el tema de su área. El mapa del tema le muestra la ruta, el caso le enseña cómo se discutió un problema real y la lista *Revise en su municipalidad* le sirve como guía de trabajo.
+La persona servidora municipal puede entrar por el tema de su área. El mapa del tema le muestra la ruta, el caso le enseña cómo se discutió un problema real y la lista *Revise en su municipalidad* le sirve como guía de trabajo. Si planifica o mide, encontrará el método en el capítulo 6 y en los anexos A a C.
 
 Quien asesora, litiga o resuelve, en la Procuraduría, en un tribunal o en la propia municipalidad, encuentra el fundamento en los capítulos 2 y 3 y, en cada tema, las normas, los votos y los dictámenes ordenados por necesidad.
 
@@ -80,7 +86,9 @@ Quien estudia o enseña puede seguir el orden del libro, que va del concepto a l
 
 El libro se imprime a color, y el color tiene un código. El azul marca los deberes; el terracota, a la persona; el verde, la red y la coordinación entre instituciones; el ámbar, la zona de duda o halo de un concepto; el rojo, la omisión; el violeta, la jurisprudencia, y el petróleo, la Procuraduría. Cada cuadrante tiene además su color: esmeralda para Vida, púrpura para Dignidad, frambuesa para Protección especial y cerúleo para Bienestar y entorno. Ningún color va solo. Siempre lo acompaña un rótulo, una forma o un número, para que la imagen se entienda también en blanco y negro.
 
-Hay dos clases de imágenes. Las figuras numeradas explican una idea del texto y llevan leyenda. Los recursos de estudio no llevan número: son los mapas de cada capítulo y de cada tema, la portada de cada cuadrante, las síntesis, el caso contado paso a paso, la lista *Revise en su municipalidad* y los gráficos de datos. Cuando el caso de un tema tiene una fuente pública verificada, su mapa trae un código QR que lleva a ella.
+Hay dos clases de imágenes. Las figuras numeradas explican una idea del texto y llevan leyenda. Los recursos de estudio no llevan número: son los mapas de cada capítulo y de cada tema, la portada de cada cuadrante, las síntesis, los esquemas para entender una idea, el caso contado paso a paso, la lista *Revise en su municipalidad* y los gráficos de datos. Cuando el caso de un tema tiene una fuente pública verificada, su mapa trae un código QR que lleva a ella.
+
+Tres imágenes acompañan el viaje: el micelio, que muestra la red; la célula, que pone a dos personas en el centro, y la Vermissa de *El valle del terror* (Conan Doyle, s. f.), que muestra lo contrario, un municipio cuyas instituciones siguen en pie y sirven a uno solo.
 
 ## Desde acá sigue usted
 

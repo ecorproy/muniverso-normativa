@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1117.5" viewBox="0 0 1200 1117.5" font-family="DejaVu Serif, serif"><defs><marker id="ar" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L14,7 L0,14 Z" fill="#1E2A38"/></marker></defs><rect width="100%" height="100%" fill="white"/><text x="40.0" y="52.0" font-size="22" font-weight="normal" font-style="italic" text-anchor="start" fill="#1F4E79">Para entender la captura</text>
+<text x="40.0" y="100.0" font-size="40" font-weight="bold" font-style="normal" text-anchor="start" fill="#1E2A38">Lo que se ve y lo que ocurre</text>
+<text x="40.0" y="140.0" font-size="21" font-weight="normal" font-style="italic" text-anchor="start" fill="#44505F">En Vermissa ninguna institución desaparece: todas siguen en pie y sirven a otro</text>
+<rect x="40" y="185" width="520" height="64" rx="14" fill="#1F4E79" stroke="#1F4E79" stroke-width="3"/>
+<text x="300.0" y="223.2" font-size="25" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">La forma: lo que se ve</text>
+<rect x="640" y="185" width="520" height="64" rx="14" fill="#9E2A2B" stroke="#9E2A2B" stroke-width="3"/>
+<text x="900.0" y="223.2" font-size="25" font-weight="bold" font-style="normal" text-anchor="middle" fill="white">El fondo: lo que ocurre</text>
+<rect x="40" y="269" width="520" height="89.0" rx="14" fill="#DCE8F4" stroke="#1F4E79" stroke-width="3"/>
+<text x="300.0" y="319.2" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Hay concejales electos</text>
+<line x1="566" y1="313.5" x2="632" y2="313.5" stroke="#1E2A38" stroke-width="4" marker-end="url(#ar)"/>
+<rect x="640" y="269" width="520" height="89.0" rx="14" fill="#F5DCDC" stroke="#9E2A2B" stroke-width="3"/>
+<text x="900.0" y="308.9" font-size="22" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">uno fue elegido con los votos de los</text>
+<text x="900.0" y="336.4" font-size="22" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">rufianes, a cambio de favores (p. 84)</text>
+<rect x="40" y="372.0" width="520" height="76" rx="14" fill="#DCE8F4" stroke="#1F4E79" stroke-width="3"/>
+<text x="300.0" y="415.8" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Se cobran contribuciones y tasas</text>
+<line x1="566" y1="410.0" x2="632" y2="410.0" stroke="#1E2A38" stroke-width="4" marker-end="url(#ar)"/>
+<rect x="640" y="372.0" width="520" height="76" rx="14" fill="#F5DCDC" stroke="#9E2A2B" stroke-width="3"/>
+<text x="900.0" y="419.2" font-size="22" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">el cobro funciona como chantaje (p. 84)</text>
+<rect x="40" y="462.0" width="520" height="76" rx="14" fill="#DCE8F4" stroke="#1F4E79" stroke-width="3"/>
+<text x="300.0" y="505.8" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Hay cuentas y contadores</text>
+<line x1="566" y1="500.0" x2="632" y2="500.0" stroke="#1E2A38" stroke-width="4" marker-end="url(#ar)"/>
+<rect x="640" y="462.0" width="520" height="76" rx="14" fill="#F5DCDC" stroke="#9E2A2B" stroke-width="3"/>
+<text x="900.0" y="509.2" font-size="22" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">los contadores están sobornados (p. 84)</text>
+<rect x="40" y="552.0" width="520" height="89.0" rx="14" fill="#DCE8F4" stroke="#1F4E79" stroke-width="3"/>
+<text x="300.0" y="602.2" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Hay policía</text>
+<line x1="566" y1="596.5" x2="632" y2="596.5" stroke="#1E2A38" stroke-width="4" marker-end="url(#ar)"/>
+<rect x="640" y="552.0" width="520" height="89.0" rx="14" fill="#F5DCDC" stroke="#9E2A2B" stroke-width="3"/>
+<text x="900.0" y="592.0" font-size="22" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">la mitad está pagada y la otra teme (p.</text>
+<text x="900.0" y="619.5" font-size="22" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">101)</text>
+<rect x="40" y="655.0" width="520" height="89.0" rx="14" fill="#DCE8F4" stroke="#1F4E79" stroke-width="3"/>
+<text x="300.0" y="705.2" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Hay juicio y sentencia</text>
+<line x1="566" y1="699.5" x2="632" y2="699.5" stroke="#1E2A38" stroke-width="4" marker-end="url(#ar)"/>
+<rect x="640" y="655.0" width="520" height="89.0" rx="14" fill="#F5DCDC" stroke="#9E2A2B" stroke-width="3"/>
+<text x="900.0" y="695.0" font-size="22" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">el concejal da la coartada y el</text>
+<text x="900.0" y="722.5" font-size="22" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">tribunal absuelve (p. 113)</text>
+<rect x="40" y="758.0" width="520" height="89.0" rx="14" fill="#DCE8F4" stroke="#1F4E79" stroke-width="3"/>
+<text x="300.0" y="808.2" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Hay un periódico</text>
+<line x1="566" y1="802.5" x2="632" y2="802.5" stroke="#1E2A38" stroke-width="4" marker-end="url(#ar)"/>
+<rect x="640" y="758.0" width="520" height="89.0" rx="14" fill="#F5DCDC" stroke="#9E2A2B" stroke-width="3"/>
+<text x="900.0" y="798.0" font-size="22" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">al editor lo apalean por escribir (pp.</text>
+<text x="900.0" y="825.5" font-size="22" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">100 y 105)</text>
+<rect x="40" y="861.0" width="520" height="89.0" rx="14" fill="#DCE8F4" stroke="#1F4E79" stroke-width="3"/>
+<text x="300.0" y="911.2" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#1F4E79">Hay vecinos libres</text>
+<line x1="566" y1="905.5" x2="632" y2="905.5" stroke="#1E2A38" stroke-width="4" marker-end="url(#ar)"/>
+<rect x="640" y="861.0" width="520" height="89.0" rx="14" fill="#F5DCDC" stroke="#9E2A2B" stroke-width="3"/>
+<text x="900.0" y="901.0" font-size="22" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">dos de ellos no se atreven a hablar</text>
+<text x="900.0" y="928.5" font-size="22" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">entre sí (p. 107)</text>
+<rect x="40" y="980.0" width="1120" height="97.5" rx="14" fill="#E2EEDC" stroke="#4F7942" stroke-width="3"/>
+<text x="600.0" y="1023.0" font-size="23" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">La captura conserva la forma y cambia el destinatario. Por eso este libro pregunta</text>
+<text x="600.0" y="1051.7" font-size="23" font-weight="normal" font-style="normal" text-anchor="middle" fill="#1E2A38">qué recibe la persona, y no solo si la institución existe.</text></svg>
