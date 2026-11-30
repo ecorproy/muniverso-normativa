@@ -2602,3 +2602,16 @@ Responde a tres observaciones de la evaluación.
 - Tema 36, «La licencia, entre el control y el sustento»: párrafo nuevo con la Ley N.° 9326 (arts. 1, 5 y 7: controles cruzados con las municipalidades), el Decreto Ejecutivo N.° 42940-H-MDHIS (art. 43: copia de la licencia municipal para inscribirse) y TCA I 192-2024 (el Tribunal resolvió con el registro de licencias de Pococí; basta la titularidad de la explotación para ser sujeto pasivo).
 - No se usó nada de lo alegado por las partes ni la causa penal mencionada en los hechos.
 - Decreto 42940 registrado en DEC_ESPECIALES (fuente local) con su publicación: La Gaceta N.° 209, Alcance N.° 220, 29-10-2021. Tomo II: 453 páginas.
+
+## 30-11-2026 — final132: ampliación aprobada por el autor (primera tanda)
+
+Plan aprobado: Tomo II +120 págs (capítulo de medios, capítulo de medición, refuerzo de temas cortos, cierres de cuadrante, Anexo B ampliado, Anexo C de modelos, cronología normativa) y Tomo I +30 (cierres de cuadrante I y II, refuerzo de temas 8 y 11, siglas y glosario; sin derecho comparado). Educación dentro del tema 21.
+
+Hecho en esta tanda:
+- Capítulo 5 nuevo, «Con qué se cumple: los medios» (Heading 1, antes de la Conclusión): tasas al costo (CM 83), transferencias con destino (Ley 9329), bonos (CM 96-97), activos ociosos (C-172-2023), préstamos (CM 95; OJ-017-2010), partidas específicas (Ley 7755), contribuciones especiales (CM 86-87), empresas municipales (CM 13 q; C-032-2004), sociedades públicas de economía mixta (Ley 8828; CGR 10500 y 11530; C-082-2015, C-045-2012, OJ-103-1999, C-218-2020, C-197-2012), criterios para escoger (LGAP 4, 16 y 136) y voto 2025-041927 como regla de partida.
+- Tema 21: sección «La educación que el cantón sostiene» (CP 77, 78 y 82; CM 13 g reformado por Ley 10806; C-182-2021, C-126-2023, C-169-2023 como antecedente; CM 71 y 180; C-007-2017).
+- Tema 35: sección «Las personas que trabajan para el comité» (C-066-2024; C-059-2025, C-035-2026, C-023-2026).
+- Tema 22: sección «El comité por dentro» (C-237-2019, C-116-2025, C-226-2019).
+- Scripts nuevos: inserta_capitulo.py y inserta_seccion.py. Índices: lista EXTRA en corrige_indices.py para agregar unidades a entradas existentes.
+- Tomo II: 472 páginas en LibreOffice.
+- Pendiente: Ley 10631 (Juntas de Educación) no está en el repositorio.
