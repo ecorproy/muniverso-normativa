@@ -1,6 +1,6 @@
 ---
 numero: "Reglamento municipal 19 (29/07/2024)"
-nombre: "Reglamento para el uso de la cancha de fútbol del polideportivo de San Ramón ' Edwin López González'"
+nombre: "Reglamento para el uso de la cancha de fútbol del polideportivo de San Ramón «Edwin López González»"
 materia: "municipal"
 canton: "San Ramón"
 estado: "vigente"
