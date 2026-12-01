@@ -2731,3 +2731,4 @@ Hecho en esta tanda:
 - Quinta pasada de final140 (observaciones del autor):
   - indicador 33.1: el número de denuncias abiertas al cierre del periodo, y de las que superan el plazo, pasa a ser parte obligatoria del indicador, junto con la mediana de las cerradas (capítulo 6, anexo A y paso de seguimiento del anexo C);
   - regla del capítulo 5: se acota a los límites del ordenamiento; la ley que traslada una competencia sí cambia la titularidad, y la delegación, la desconcentración, el convenio y la concesión tienen reglas propias (LGAP, art. 91); ajustes paralelos en la introducción y la conclusión.
+- Sexta pasada de final140: epígrafe de Conan Doyle bajo el título de la introducción («Lo andábamos buscando, Concejal…», *El valle del terror*, p. 92), como en la copia de trabajo del autor. Va solo en el Word (no está en intro/src).
