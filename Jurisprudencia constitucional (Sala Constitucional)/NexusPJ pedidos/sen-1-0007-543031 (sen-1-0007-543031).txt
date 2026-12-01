@@ -1,0 +1,18 @@
+Fuente: https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-543031
+Descargado: 2026-12-01
+
+Se requiere validación de Captcha.
+
+Por favor digitar el texto que ve en la imagen dentro de la caja de texto para continuar:
+
+ 
+
+[ Refrescar la página para generar una nueva imagen. ]
+
+Note:
+
+Si llega aquí mientras intenta enviar un formulario, es posible que deba volver a enviarlo.
+El acceso a este dominio puede necesitar que el navegador tenga habilitado JavaScript y soporte para cookies.
+
+Validation needed due to the detection of invalid input from this client IP address, error code : 426
+Number of attempts left : 5
