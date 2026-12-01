@@ -110,4 +110,4 @@ Licencia y patente. La licencia es la autorización municipal para ejercer una a
 
 Destino específico. La regla legal que obliga a usar ciertos recursos para un fin determinado, como los de la red vial cantonal o los de las bibliotecas municipales. Solo la ley puede cambiarlo.
 
-Medio. La forma en que el gobierno local cumple un deber: con su presupuesto, con una tasa, con un convenio, con un préstamo, con una sociedad de economía mixta u otra. El capítulo 5 sostiene que los medios cambian la forma de cumplir y dejan intacta la titularidad del deber.
+Medio. La forma en que el gobierno local cumple un deber: con su presupuesto, con una tasa, con un convenio, con un préstamo, con una sociedad de economía mixta u otra. El capítulo 5 sostiene que los medios cambian la forma de cumplir y dejan intacta la titularidad del deber, salvo que una norma habilitante traslade la competencia, y con el alcance que ella fije.
