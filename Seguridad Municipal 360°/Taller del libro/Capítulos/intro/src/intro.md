@@ -32,7 +32,7 @@ La segunda es que las personas del cantón no son solo las vecinas residentes. E
 
 La tercera es que la competencia ajena no libera de lo propio. Cuando la titularidad corresponde a otra institución, la municipalidad no ejerce esa competencia, pero, cuando conoce un riesgo concreto para personas del cantón, conserva deberes de medios: coordinar, instar y llevar a la persona hasta quien debe atenderla. No toda necesidad conocida se convierte en obligación; el capítulo 3 fija las condiciones (capítulos 2 y 3, y tema 30).
 
-La cuarta es que la escasez no excusa. La falta de recursos no justifica dejar de prestar un servicio que la municipalidad debe; condiciona la forma y el ritmo del cumplimiento, no la existencia del deber, y lo exigible es prever (capítulos 4 y 5, y conclusión).
+La cuarta es que la escasez no excusa. La falta de recursos no justifica dejar de prestar un servicio que la municipalidad debe; condiciona la forma y el ritmo del cumplimiento, no la existencia del deber, y lo exigible es prever. Cuando aun así no alcanza para todo, el orden no es libre: lo da el piso de dignidad local, según el cual lo que mantiene a una persona sobre lo elemental va antes que lo que mejora la vida de quien ya está encima (capítulos 3, 4 y 5, y conclusión).
 
 La quinta es que el servicio se cumple cuando llega, entendido dentro de la legalidad: la persona recibe la prestación o la decisión que el ordenamiento le reconoce, y una denegatoria debidamente fundamentada también es cumplimiento. La evaluación por productos y servicios que exige la ley de empleo público se lee desde lo que recibe la persona, no desde la actividad de la oficina (capítulo 4).
 
@@ -52,7 +52,7 @@ La primera estación está bajo tierra. El capítulo 1, La red, muestra lo que n
 
 La segunda estación es el texto. El capítulo 2 lee el artículo 169 de la Constitución con quienes lo han aplicado desde 1949: el legislador, la Sala Constitucional, la Procuraduría General de la República, la Sala Primera y la doctrina. De esa lectura sale una regla: lo local es una reserva constitucional a favor del Gobierno Municipal, sin lista, que se precisa caso por caso.
 
-La tercera estación es el concepto. El capítulo 3 propone una definición de lo local y la dibuja como una célula. En su núcleo pone a dos personas, la que necesita el servicio y la que lo presta, y alrededor de ellas ordena los treinta y seis temas en cuatro cuadrantes. Ahí recibe su nombre la Seguridad Municipal 360°, y ahí se explica qué puede concluirse cuando lo que se mide se compara con lo que corresponde.
+La tercera estación es el concepto. El capítulo 3 propone una definición de lo local y la dibuja como una célula. En su núcleo pone a dos personas, la que necesita el servicio y la que lo presta, y alrededor de ellas ordena los treinta y seis temas en cuatro cuadrantes. Ahí recibe su nombre la Seguridad Municipal 360°, ahí se fija el piso de dignidad local, que ordena el gasto cuando no alcanza para todo, y ahí se explica qué puede concluirse cuando lo que se mide se compara con lo que corresponde.
 
 La cuarta estación es la persona. El capítulo 4 explica qué se deben esas dos personas: el derecho de quien recibe el servicio a que funcione bien, el deber de quien lo presta, la manera de medir su desempeño y la cadena de obligaciones que va de la Constitución a cada persona servidora.
 
