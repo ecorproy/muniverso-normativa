@@ -32,7 +32,7 @@ La segunda es que las personas del cantón no son solo las vecinas residentes. E
 
 La tercera es que la competencia ajena no libera de lo propio. Cuando la titularidad corresponde a otra institución, la municipalidad no ejerce esa competencia, pero, cuando conoce un riesgo concreto para personas del cantón, conserva deberes de medios: coordinar, instar y llevar a la persona hasta quien debe atenderla. No toda necesidad conocida se convierte en obligación; el capítulo 3 fija las condiciones (capítulos 2 y 3, y tema 30).
 
-La cuarta es que la escasez no excusa. La falta de recursos no justifica dejar de prestar un servicio que la municipalidad debe; lo exigible es prever (capítulos 4 y 5, y conclusión).
+La cuarta es que la escasez no excusa. La falta de recursos no justifica dejar de prestar un servicio que la municipalidad debe; condiciona la forma y el ritmo del cumplimiento, no la existencia del deber, y lo exigible es prever (capítulos 4 y 5, y conclusión).
 
 La quinta es que el servicio se cumple cuando llega, entendido dentro de la legalidad: la persona recibe la prestación o la decisión que el ordenamiento le reconoce, y una denegatoria debidamente fundamentada también es cumplimiento. La evaluación por productos y servicios que exige la ley de empleo público se lee desde lo que recibe la persona, no desde la actividad de la oficina (capítulo 4).
 
