@@ -11,13 +11,16 @@ async def una(page, url):
     did = url.rstrip('/').split('/')[-1]
     for intento in range(3):
         try:
-            await page.goto(url, wait_until='networkidle', timeout=90000)
-            for _ in range(60):
+            await page.goto(url, wait_until='domcontentloaded', timeout=60000)
+            for _ in range(40):
                 txt = await page.evaluate('document.body.innerText')
                 if 'Texto de la resolución' in txt or 'POR TANTO' in txt.upper() and len(txt) > 3000:
                     break
                 await page.wait_for_timeout(1000)
             txt = await page.evaluate('document.body.innerText')
+            print(did, 'intento', intento, len(txt), repr(txt[:200]), flush=True)
+            if len(txt) < 1500:
+                raise Exception('texto corto: ' + txt[:300].replace(chr(10), ' '))
             m = re.search(r'Resolución N[º°o]\s*(\d+)\s*-\s*(\d{4})', txt)
             num = f'{m.group(2)}-{int(m.group(1)):06d}' if m else did
             name = f'{OUT}/{num} ({did}).txt'
