@@ -2728,3 +2728,6 @@ Hecho en esta tanda:
   - tema 29: se eliminó la referencia duplicada de la resolución TCA 3331-2026 (queda la versión con enlace);
   - título del reglamento de San Ramón normalizado con comillas latinas («Edwin López González») en la ficha de la colección, la referencia y el índice.
   - Auditoría: faltan 12, sobran 19 (las diferencias restantes son párrafos partidos en el Word, encabezados de referencias de los cierres y enlaces que el Word tiene y la fuente no). División idéntica, n_mal 0. Páginas en LibreOffice: Tomo I, 587; Tomo II, 606.
+- Quinta pasada de final140 (observaciones del autor):
+  - indicador 33.1: el número de denuncias abiertas al cierre del periodo, y de las que superan el plazo, pasa a ser parte obligatoria del indicador, junto con la mediana de las cerradas (capítulo 6, anexo A y paso de seguimiento del anexo C);
+  - regla del capítulo 5: se acota a los límites del ordenamiento; la ley que traslada una competencia sí cambia la titularidad, y la delegación, la desconcentración, el convenio y la concesión tienen reglas propias (LGAP, art. 91); ajustes paralelos en la introducción y la conclusión.
