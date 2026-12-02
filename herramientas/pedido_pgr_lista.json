@@ -1,0 +1,425 @@
+{
+ "origen": "Lista anual de dictámenes 2019 de la PGR (https://www.pgr.go.cr/servicios/pronunciamientos/pronunciamientos-2019/dictamenes-2019/), filtrada por relación con el régimen municipal, el empleo público y el Código de Trabajo",
+ "dictamenes": [
+  {
+   "id": "20979",
+   "numero": "C-014-2019",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Admisibilidad; legitimación del concejo municipal para consultar"
+  },
+  {
+   "id": "21042",
+   "numero": "C-017-2019",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Estado patrono único; reconocimiento de tiempo servido; cesantía (Municipalidad de Escazú)"
+  },
+  {
+   "id": "21040",
+   "numero": "C-018-2019",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Salario escolar; retenciones salariales; autonomía municipal (Municipalidad de San Ramón)"
+  },
+  {
+   "id": "20981",
+   "numero": "C-020-2019",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Vinculancia de dictámenes; límite de pago de dietas a regidores"
+  },
+  {
+   "id": "21173",
+   "numero": "C-022-2019",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Certificado de uso de suelo; naturaleza jurídica; anulación (Municipalidad de Tibás)"
+  },
+  {
+   "id": "20969",
+   "numero": "C-025-2019",
+   "carpeta": "23 Código de Trabajo (fuentes, contrato, disciplina y procesos)",
+   "materia": "Código de Trabajo",
+   "temas": "Jornada ordinaria y extraordinaria; cuerpos policiales; Código de Trabajo 143"
+  },
+  {
+   "id": "21033",
+   "numero": "C-040-2019",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Sobresueldo de riesgo; recolección de basura; jornada extraordinaria permanente"
+  },
+  {
+   "id": "21017",
+   "numero": "C-043-2019",
+   "carpeta": "23 Código de Trabajo (fuentes, contrato, disciplina y procesos)",
+   "materia": "Código de Trabajo",
+   "temas": "Vacaciones anuales remuneradas; disfrute"
+  },
+  {
+   "id": "21029",
+   "numero": "C-045-2019",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Cesión de concesión en zona marítimo terrestre; Concejo Municipal de Distrito de Cóbano"
+  },
+  {
+   "id": "21015",
+   "numero": "C-050-2019",
+   "carpeta": "23 Código de Trabajo (fuentes, contrato, disciplina y procesos)",
+   "materia": "Código de Trabajo",
+   "temas": "Pago de cesantía; impedimento relativo; reintegro por reingreso"
+  },
+  {
+   "id": "21168",
+   "numero": "C-061-2019",
+   "carpeta": "20 Control interno, probidad y transparencia",
+   "materia": "Control interno, probidad y transparencia",
+   "temas": "Auditoría interna; recursos humanos; concejo municipal (Municipalidad de Aserrí)"
+  },
+  {
+   "id": "21181",
+   "numero": "C-070-2019",
+   "carpeta": "08 Tributación municipal",
+   "materia": "Tributación municipal",
+   "temas": "Impuesto sobre la renta y actividad lucrativa en el cantón (Municipalidad de Mora)"
+  },
+  {
+   "id": "21176",
+   "numero": "C-083-2019",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Ley General de Concejos Municipales de Distrito, artículo 9"
+  },
+  {
+   "id": "21124",
+   "numero": "C-085-2019",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Nulidad absoluta, evidente y manifiesta; bienes demaniales; caducidad"
+  },
+  {
+   "id": "21514",
+   "numero": "C-088-2019",
+   "carpeta": "15 Infraestructura vial y obra pública",
+   "materia": "Infraestructura vial y obra pública",
+   "temas": "Construcción y mantenimiento de aceras; accesibilidad; Ley 7600"
+  },
+  {
+   "id": "21134",
+   "numero": "C-089-2019",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Nombramientos interinos; artículo 139 del Código Municipal; servicios especiales; salario del alcalde"
+  },
+  {
+   "id": "21178",
+   "numero": "C-093-2019",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Tarifa por la certificación de uso de suelo"
+  },
+  {
+   "id": "21154",
+   "numero": "C-104-2019",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Deducciones salariales; salario inembargable (Municipalidad de San José)"
+  },
+  {
+   "id": "21190",
+   "numero": "C-106-2019",
+   "carpeta": "09 Contabilidad, tesorería y patrimonio",
+   "materia": "Contabilidad, tesorería y patrimonio",
+   "temas": "Disposición de inmuebles municipales; autorización legal; donación; traspaso"
+  },
+  {
+   "id": "21184",
+   "numero": "C-108-2019",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Publicidad del acto de alcance general; ineficacia de la norma no publicada"
+  },
+  {
+   "id": "21185",
+   "numero": "C-112-2019",
+   "carpeta": "18 Seguridad y gestión del riesgo",
+   "materia": "Seguridad y gestión del riesgo",
+   "temas": "Transitorio I de la Ley 8488; Fondo Nacional de Emergencias"
+  },
+  {
+   "id": "21188",
+   "numero": "C-113-2019",
+   "carpeta": "23 Código de Trabajo (fuentes, contrato, disciplina y procesos)",
+   "materia": "Código de Trabajo",
+   "temas": "Deducciones salariales; salario mínimo; reserva de ley"
+  },
+  {
+   "id": "21257",
+   "numero": "C-115-2019",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Convención colectiva (Municipalidad de Heredia)"
+  },
+  {
+   "id": "21192",
+   "numero": "C-123-2019",
+   "carpeta": "20 Control interno, probidad y transparencia",
+   "materia": "Control interno, probidad y transparencia",
+   "temas": "Auditoría interna; libre acceso a la información; expedientes personales"
+  },
+  {
+   "id": "21194",
+   "numero": "C-132-2019",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Zona marítimo terrestre; inscripciones; Transitorio III de la Ley 4558"
+  },
+  {
+   "id": "21203",
+   "numero": "C-134-2019",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Fiscalización de montas de toros; funcionarios municipales"
+  },
+  {
+   "id": "21204",
+   "numero": "C-135-2019",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Potestades del concejo y del alcalde; vacaciones, permisos e incapacidades"
+  },
+  {
+   "id": "21264",
+   "numero": "C-136-2019",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Nulidad absoluta; compensación por prohibición (Municipalidad de Parrita)"
+  },
+  {
+   "id": "21215",
+   "numero": "C-137-2019",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Comisiones permanentes; regidores suplentes"
+  },
+  {
+   "id": "21219",
+   "numero": "C-142-2019",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Zona marítimo terrestre; construcciones ilegales; cancelación de la concesión"
+  },
+  {
+   "id": "21228",
+   "numero": "C-145-2019",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Contador municipal; nombramiento y destitución; potestad disciplinaria del concejo"
+  },
+  {
+   "id": "21497",
+   "numero": "C-152-2019",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Dictamen preceptivo; control previo de legalidad; nulidad absoluta"
+  },
+  {
+   "id": "21248",
+   "numero": "C-158-2019",
+   "carpeta": "23 Código de Trabajo (fuentes, contrato, disciplina y procesos)",
+   "materia": "Código de Trabajo",
+   "temas": "Pago de cesantía; impedimento relativo; reintegro por reingreso"
+  },
+  {
+   "id": "21308",
+   "numero": "C-167-2019",
+   "carpeta": "18 Seguridad y gestión del riesgo",
+   "materia": "Seguridad y gestión del riesgo",
+   "temas": "Tributo sobre ganancias a favor del Fondo Nacional de Emergencias; municipalidades"
+  },
+  {
+   "id": "21357",
+   "numero": "C-178-2019",
+   "carpeta": "12 Servicios municipales",
+   "materia": "Servicios municipales",
+   "temas": "Impuesto al valor agregado y servicio de agua potable (Municipalidad de Cartago)"
+  },
+  {
+   "id": "21336",
+   "numero": "C-179-2019",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Planes reguladores costeros; Leyes 9242 y 9408; patente en viviendas de uso temporal"
+  },
+  {
+   "id": "21352",
+   "numero": "C-191-2019",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Suspensión de licencia municipal; cierre de local comercial (Municipalidad de Tibás)"
+  },
+  {
+   "id": "21424",
+   "numero": "C-193-2019",
+   "carpeta": "23 Código de Trabajo (fuentes, contrato, disciplina y procesos)",
+   "materia": "Código de Trabajo",
+   "temas": "Asociaciones solidaristas; cesantía; nombramientos a plazo fijo"
+  },
+  {
+   "id": "21427",
+   "numero": "C-202-2019",
+   "carpeta": "23 Código de Trabajo (fuentes, contrato, disciplina y procesos)",
+   "materia": "Código de Trabajo",
+   "temas": "Asuetos por emergencias nacionales; remuneración de quienes deben laborar"
+  },
+  {
+   "id": "21467",
+   "numero": "C-215-2019",
+   "carpeta": "07 Presupuesto municipal",
+   "materia": "Presupuesto municipal",
+   "temas": "Presupuesto; fase de control; evaluación presupuestaria de entes descentralizados"
+  },
+  {
+   "id": "22115",
+   "numero": "C-216-2019",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Anulación en vía administrativa; artículo 173 de la LGAP"
+  },
+  {
+   "id": "21561",
+   "numero": "C-251-2019",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Vinculatoriedad de los dictámenes de la PGR y de la CGR"
+  },
+  {
+   "id": "21591",
+   "numero": "C-262-2019",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Renuncia de regidores y síndicos; incorporación a la carrera municipal; idoneidad"
+  },
+  {
+   "id": "21619",
+   "numero": "C-263-2019",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Personal de confianza en concursos de plazas vacantes municipales"
+  },
+  {
+   "id": "21592",
+   "numero": "C-269-2019",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Concejos de distrito y concejos municipales de distrito; impedimentos"
+  },
+  {
+   "id": "21549",
+   "numero": "C-274-2019",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Admisibilidad; el concejo municipal no puede delegar la facultad de consultar"
+  },
+  {
+   "id": "21551",
+   "numero": "C-275-2019",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Admisibilidad; el concejo municipal no puede delegar la facultad de consultar"
+  },
+  {
+   "id": "22220",
+   "numero": "C-285-2019",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Prohibición de ejercer profesiones liberales; compensación; aplicación a puestos municipales"
+  },
+  {
+   "id": "21595",
+   "numero": "C-290-2019",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Licencias de actividades comerciales; improcedencia de patentes provisionales"
+  },
+  {
+   "id": "21623",
+   "numero": "C-300-2019",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Vacaciones de los alcaldes; compensación improcedente (Municipalidad de Goicoechea)"
+  },
+  {
+   "id": "21785",
+   "numero": "C-301-2019",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Transcripción de actas del concejo municipal"
+  },
+  {
+   "id": "21637",
+   "numero": "C-311-2019",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Artículo 83 bis de la Ley de Construcciones; obras menores; plan regulador"
+  },
+  {
+   "id": "21638",
+   "numero": "C-323-2019",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Salario escolar en las municipalidades; componente salarial"
+  },
+  {
+   "id": "21648",
+   "numero": "C-325-2019",
+   "carpeta": "23 Código de Trabajo (fuentes, contrato, disciplina y procesos)",
+   "materia": "Código de Trabajo",
+   "temas": "Código de Trabajo 143; jornada ordinaria; exclusiones"
+  },
+  {
+   "id": "21657",
+   "numero": "C-328-2019",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Salario escolar en las municipalidades; componente salarial"
+  },
+  {
+   "id": "21658",
+   "numero": "C-340-2019",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Procedimiento administrativo; gobierno municipal; órganos colegiados; nulidad absoluta"
+  },
+  {
+   "id": "21700",
+   "numero": "C-359-2019",
+   "carpeta": "16 Catastro, valoración y bienes inmuebles",
+   "materia": "Catastro, valoración y bienes inmuebles",
+   "temas": "Impuesto sobre bienes inmuebles (Municipalidad de Santo Domingo de Heredia)"
+  },
+  {
+   "id": "21687",
+   "numero": "C-360-2019",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Plan regulador; multas de la Ley de Construcciones; impuesto; jerarquía normativa"
+  },
+  {
+   "id": "21705",
+   "numero": "C-368-2019",
+   "carpeta": "15 Infraestructura vial y obra pública",
+   "materia": "Infraestructura vial y obra pública",
+   "temas": "Alineamiento vial en la red vial cantonal; criterio técnico"
+  },
+  {
+   "id": "21707",
+   "numero": "C-371-2019",
+   "carpeta": "08 Tributación municipal",
+   "materia": "Tributación municipal",
+   "temas": "Impuesto al valor agregado (Municipalidad de Alvarado)"
+  }
+ ]
+}
