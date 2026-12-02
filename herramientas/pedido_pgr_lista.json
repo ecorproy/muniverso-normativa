@@ -1,5 +1,5 @@
 {
- "origen": "Lista anual de dictámenes 2019 de la PGR (https://www.pgr.go.cr/servicios/pronunciamientos/pronunciamientos-2019/dictamenes-2019/), filtrada por relación con el régimen municipal, el empleo público y el Código de Trabajo",
+ "origen": "Listas anuales de dictámenes de la PGR 2014-2026 (https://www.pgr.go.cr/servicios/pronunciamientos/), filtradas por relación con el régimen municipal; 2019 revisada a mano, los demás años clasificados por descriptores",
  "dictamenes": [
   {
    "id": "20979",
@@ -420,6 +420,2771 @@
    "carpeta": "08 Tributación municipal",
    "materia": "Tributación municipal",
    "temas": "Impuesto al valor agregado (Municipalidad de Alvarado)"
+  },
+  {
+   "id": "18010",
+   "numero": "C-004-2014",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Licencias municipales. Impuesto de patente. Licencia inactive"
+  },
+  {
+   "id": "17943",
+   "numero": "C-010-2014",
+   "carpeta": "19 Desarrollo social, cultura y deporte",
+   "materia": "Desarrollo social, cultura y deporte",
+   "temas": "Sobre la posibilidad de los comités cantonales"
+  },
+  {
+   "id": "17921",
+   "numero": "C-019-2014",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Visado municipal de planos. Zona marítimo terrestre"
+  },
+  {
+   "id": "18209",
+   "numero": "C-020-2014",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de Zarcero. Reclutamiento y selección de personal. Idoneidad del personal"
+  },
+  {
+   "id": "17965",
+   "numero": "C-026-2014",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Concejo Municipal, integración del órgano, sesiones extraordinarias, convocatoria"
+  },
+  {
+   "id": "17923",
+   "numero": "C-028-2014",
+   "carpeta": "09 Contabilidad, tesorería y patrimonio",
+   "materia": "Contabilidad, tesorería y patrimonio",
+   "temas": "Consulta sobre donación de un bien inmueble municipal"
+  },
+  {
+   "id": "18035",
+   "numero": "C-038-2014",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Concejos Municipales de distrito. Competencia"
+  },
+  {
+   "id": "18020",
+   "numero": "C-040-2014",
+   "carpeta": "18 Seguridad y gestión del riesgo",
+   "materia": "Seguridad y gestión del riesgo",
+   "temas": "Traslado de montos por multas de tránsito a municipalidades"
+  },
+  {
+   "id": "18892",
+   "numero": "C-041-2014",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Municipalidad de Belen.reglamento municipal.articulo 43 código municipal"
+  },
+  {
+   "id": "17971",
+   "numero": "C-046-2014",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Visado municipal de fraccionamiento o segregación. Planos de agrimensura y topografía"
+  },
+  {
+   "id": "17970",
+   "numero": "C-047-2014",
+   "carpeta": "15 Infraestructura vial y obra pública",
+   "materia": "Infraestructura vial y obra pública",
+   "temas": "Dominio público.- Caminos Públicos.- Desafectación Legal"
+  },
+  {
+   "id": "18012",
+   "numero": "C-056-2014",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Municipalidad de Poás . Publicación de Reglamentos Municipales"
+  },
+  {
+   "id": "18167",
+   "numero": "C-057-2014",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de san mateo .manual de puestos.pago del prohibición.puesto de contador"
+  },
+  {
+   "id": "18036",
+   "numero": "C-060-2014",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Municipalidad de Poás. Publicación de reglamentos municipales"
+  },
+  {
+   "id": "18038",
+   "numero": "C-062-2014",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Sobre la potestad certificadora de la Secretaria del Concejo Municipal"
+  },
+  {
+   "id": "18004",
+   "numero": "C-067-2014",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Planes reguladores. Autorización municipal. Aguas subterráneas"
+  },
+  {
+   "id": "18039",
+   "numero": "C-077-2014",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Sobre el lapso temporal para formular mociones en el Concejo Municipal"
+  },
+  {
+   "id": "18040",
+   "numero": "C-078-2014",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Sobre el cambio de sesiones del Concejo Municipal"
+  },
+  {
+   "id": "18047",
+   "numero": "C-081-2014",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Municipalidad de Carrillo .terreno municipal .construcción cajero automático"
+  },
+  {
+   "id": "18065",
+   "numero": "C-087-2014",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Municipalidad de Atenas. Proceso de lesividad. Conducta administrativa"
+  },
+  {
+   "id": "18067",
+   "numero": "C-089-2014",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de Orotina. Estudios Técnicos. Plazas. Competencias Profesionales de las Ciencias Económicas"
+  },
+  {
+   "id": "18052",
+   "numero": "C-092-2014",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Consulta sobre la aplicación del término Municipalidad"
+  },
+  {
+   "id": "18070",
+   "numero": "C-097-2014",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de Santa Cruz. Jerarquía Normativa. Convención colectiva"
+  },
+  {
+   "id": "18071",
+   "numero": "C-098-2014",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de Perez Zeledón. Prohibición. Dedicación exclusiva"
+  },
+  {
+   "id": "18073",
+   "numero": "C-101-2014",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad San Mateo. Pago prohibición. Contadores Municipales"
+  },
+  {
+   "id": "18074",
+   "numero": "C-108-2014",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de Garabito. Nominas elegibles. Concurso interno"
+  },
+  {
+   "id": "18076",
+   "numero": "C-110-2014",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Consulta sobre construcciones en zona marítimo terrestre"
+  },
+  {
+   "id": "18142",
+   "numero": "C-116-2014",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Nulidad absoluta, evidente y manifiesta. Contrato de dedicación exclusiva. Profesiones liberales. Reglamento de dedicación exclusiva de la municipalidad de Santa Bárbara"
+  },
+  {
+   "id": "18184",
+   "numero": "C-130-2014",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Sobre el pago de prohibición a los abogados municipales"
+  },
+  {
+   "id": "18101",
+   "numero": "C-132-2014",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Federación Occidental de municipalidades de Alajuela (fedoma)"
+  },
+  {
+   "id": "18124",
+   "numero": "C-139-2014",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Sobre el salario del alcalde municipal"
+  },
+  {
+   "id": "18116",
+   "numero": "C-144-2014",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de Valverde Vega. Funcionarios del municipio. Ejercicio liberal de la profesión"
+  },
+  {
+   "id": "18139",
+   "numero": "C-145-2014",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Momento procedimental oportuno para solicitar dictamen preceptivo y favorable. Subsanación del procedimiento. Obligación de aportar copia del acuerdo del concejo municipal"
+  },
+  {
+   "id": "18207",
+   "numero": "C-152-2014",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Sobre las vacaciones del alcalde municipal"
+  },
+  {
+   "id": "18311",
+   "numero": "C-153-2014",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Acceso de los regidores a la correspondencia dirigida a la municipalidad. Actas. Modificaciones. Nombramiento. Personal de confianza del Concejo"
+  },
+  {
+   "id": "18118",
+   "numero": "C-154-2014",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Municipalidad de San Carlos. Visado municipal de fraccionamiento o segregación"
+  },
+  {
+   "id": "18127",
+   "numero": "C-156-2014",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de Acosta, “ius variandi abusivo"
+  },
+  {
+   "id": "18188",
+   "numero": "C-163-2014",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Sobre el salario del alcalde"
+  },
+  {
+   "id": "18120",
+   "numero": "C-167-2014",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de Tibás, funcionario interino, cesantía, convención colectiva, carrea administrativa municipal, permiso sin goce de salario"
+  },
+  {
+   "id": "18216",
+   "numero": "C-168-2014",
+   "carpeta": "07 Presupuesto municipal",
+   "materia": "Presupuesto municipal",
+   "temas": "Transferencia de recursos a las municipalidades provenientes de multas de tránsito"
+  },
+  {
+   "id": "18292",
+   "numero": "C-172-2014",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Consulta sobre aplicación del transitorio III del plan regulador de la Municipalidad de Vázquez de Coronado"
+  },
+  {
+   "id": "18323",
+   "numero": "C-174-2014",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Acceso de la correspondencia del concejo municipal. Acceso de los alcaldes y sindicos a la correspondencia del concejo"
+  },
+  {
+   "id": "18186",
+   "numero": "C-175-2014",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Asesores de las comisiones municipales. Obligación de asistencia. No procede pago alguno por ello"
+  },
+  {
+   "id": "18161",
+   "numero": "C-181-2014",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de san mateo. Contador municipal. Prohibición para el ejercicio de profesiones liberales. Compensación económica"
+  },
+  {
+   "id": "18442",
+   "numero": "C-184-2014",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Regulación de telecomunicaciones. Instalación de antenas celulares. Competencia nacional. Autonomía municipal. Reglamentaciones. No se pueden obstaculizar políticas nacionales ni el acceso a los servicios de telecomunicaciones. Dictámenes de la PGR. Alcance general por constituirse en jurisprudencia"
+  },
+  {
+   "id": "18325",
+   "numero": "C-196-2014",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Recusación. Alcalde. Competencia del Concejo Municipal. Suplencia. Vice alcalde primero"
+  },
+  {
+   "id": "18326",
+   "numero": "C-198-2014",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Inhibición. Regidores. Alcance. Interés directo y personal. Obligación del concejo de resolver"
+  },
+  {
+   "id": "18237",
+   "numero": "C-218-2014",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Sobre las vacaciones del alcalde"
+  },
+  {
+   "id": "18229",
+   "numero": "C-220-2014",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Zona marítimo terrestre.- Dominio público.- Inalienabilidad.- Traspaso de inmueble.- Nulidad absoluta"
+  },
+  {
+   "id": "18533",
+   "numero": "C-232-2014",
+   "carpeta": "12 Servicios municipales",
+   "materia": "Servicios municipales",
+   "temas": "Mercados municipales. Bienes de dominio público. Concesiones. Cesión de concesiones. Principios del servicio publico. Reglamento del mercado municipal. Organo competente"
+  },
+  {
+   "id": "18277",
+   "numero": "C-234-2014",
+   "carpeta": "07 Presupuesto municipal",
+   "materia": "Presupuesto municipal",
+   "temas": "Junta administradora del cementerio general y las Rosas de Alajuela. Órgano Municipal. Personalidad jurídica instrumental. Cementerios. Superavit"
+  },
+  {
+   "id": "18270",
+   "numero": "C-235-2014",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Consulta. Admisibilidad. Sindicato. Naturaleza privada"
+  },
+  {
+   "id": "18534",
+   "numero": "C-238-2014",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "JUDESUR. Junta directiva. Nombramiento de representante de municipalidad. Vínculo entre el representante y la municipalidad. Alcalde. Incompatibilidad. Ley contra la corrupción y el enriquecimiento ilícito en la función publica"
+  },
+  {
+   "id": "18284",
+   "numero": "C-242-2014",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Municipalidad de Osa. Visado municipal de fraccionamiento o segregación. Planos de agrimensura y topografía. Profesional competente para dar el visado. Artículos 33 y 34 de la Ley de Planificación Urbana. Artículos 9, 11 y 12 de la ley orgánica Colegio Federado de Ingenieros y Arquitectos de Costa R"
+  },
+  {
+   "id": "18282",
+   "numero": "C-246-2014",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Nombramiento asesor legal del Consejo Municipal"
+  },
+  {
+   "id": "18300",
+   "numero": "C-254-2014",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Municipalidad de Montes de Oca. Puesto de regidor . Renuncia de credencial y participación en puestos administrativos"
+  },
+  {
+   "id": "18343",
+   "numero": "C-263-2014",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Sobre las funciones de los vice-alcaldes"
+  },
+  {
+   "id": "18421",
+   "numero": "C-267-2014",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Federación occidental de municipalidades de Alajuela. Utilización de los recursos de la ley 8114. Destino específico. Conservación y mantenimiento de red vial. Utilización para obra nueva por parte de CONAVI"
+  },
+  {
+   "id": "18340",
+   "numero": "C-268-2014",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Secretaría técnica nacional ambiental. Evaluación ambiental estratégica. Planes reguladores"
+  },
+  {
+   "id": "18344",
+   "numero": "C-269-2014",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Régimen de prohibición a abogados municipales. Requisitos para que proceda el pago"
+  },
+  {
+   "id": "18408",
+   "numero": "C-271-2014",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Sobre el pago de dedicación exclusiva a los funcionarios de la Municipalidad de Paraíso"
+  },
+  {
+   "id": "18355",
+   "numero": "C-287-2014",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Licencia municipal. Impuesto de patente"
+  },
+  {
+   "id": "18412",
+   "numero": "C-304-2014",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Ley sobre la zona marítimo terrestre. Actividades deportivas o culturales de carácter temporal. Cumplimiento de la afectación al uso común de la zona pública"
+  },
+  {
+   "id": "18414",
+   "numero": "C-311-2014",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Municipalidad de Montes de Oro. Deber de probidad. Sustitución alcalde municipal"
+  },
+  {
+   "id": "18419",
+   "numero": "C-321-2014",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Municipalidad de Corredores.legalidad y la posibilidad de revocar el acuerdo municipal n 0 1 de la sección ordinaria n 0 12 del 22 de marzo de 2010, tomado por el consejo municipal de la municipalidad de Corredores"
+  },
+  {
+   "id": "18417",
+   "numero": "C-322-2014",
+   "carpeta": "16 Catastro, valoración y bienes inmuebles",
+   "materia": "Catastro, valoración y bienes inmuebles",
+   "temas": "Ley de regulaciones especiales sobre la aplicación de la ley n° 7509, “ley de impuesto sobre bienes inmuebles”, del 09 de mayo de 1995, para terrenos de uso agropecuario"
+  },
+  {
+   "id": "18431",
+   "numero": "C-333-2014",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Fraccionamientos. Visado municipal. Planos catastrados"
+  },
+  {
+   "id": "18430",
+   "numero": "C-340-2014",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Municipalidad de Montes de Oro. Beligerancia. Reelección del alcalde municipal. Uso de vehículos discrecionales"
+  },
+  {
+   "id": "18580",
+   "numero": "C-346-2014",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de Santa Cruz. Prohibicion. Dedicación exclusiva. Profesiones liberales"
+  },
+  {
+   "id": "18451",
+   "numero": "C-352-2014",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Concejo municipal. Regidores. Artículo 31 inciso a) del código municipal. Causal de inhibición. Interés directo"
+  },
+  {
+   "id": "18453",
+   "numero": "C-358-2014",
+   "carpeta": "19 Desarrollo social, cultura y deporte",
+   "materia": "Desarrollo social, cultura y deporte",
+   "temas": "Requisitos de admisibilidad. Caso concreto. Comités cantonales de deportes. Personalidad instrumental"
+  },
+  {
+   "id": "18565",
+   "numero": "C-372-2014",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "La consulta presente problemas de admisibilidad. La naturaleza jurídica de las federaciones municipales y la relación laboral con sus empleados. Entidad de carácter público y municipal, regida por el código municipal, la ley general de la administración pública y sus propios estatutos. Los funcionar"
+  },
+  {
+   "id": "18551",
+   "numero": "C-373-2014",
+   "carpeta": "16 Catastro, valoración y bienes inmuebles",
+   "materia": "Catastro, valoración y bienes inmuebles",
+   "temas": "Exención sobre bienes inmuebles otorgada entre otros, a las asociaciones mutualistas"
+  },
+  {
+   "id": "18547",
+   "numero": "C-382-2014",
+   "carpeta": "08 Tributación municipal",
+   "materia": "Tributación municipal",
+   "temas": "La exoneración de impuestos municipales a empresas que vengan al distrito a dar fuentes de empleo"
+  },
+  {
+   "id": "18588",
+   "numero": "C-389-2014",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Concejo municipal de distrito de Paquera. Dedicación exclusiva. Nulidad absoluta evidente y manifiesta. Lesividad. Resolución contractual. Contratación administrativa"
+  },
+  {
+   "id": "18589",
+   "numero": "C-390-2014",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de San Mateo. Dedicación exclusiva. Sumas pagadas de más. Prescripción. Manejo de fondos públicos"
+  },
+  {
+   "id": "18612",
+   "numero": "C-412-2014",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Aplicación al pago del impuesto de patente municipal a las actividades concesionadas por el estado a la empresa privada, nacionales o extranjeras"
+  },
+  {
+   "id": "18631",
+   "numero": "C-438-2014",
+   "carpeta": "08 Tributación municipal",
+   "materia": "Tributación municipal",
+   "temas": "Prohibición para el ejercicio liberal de la profesión. Naturaleza. Requisitos. Pago. Municipalidades. Funciones de administración tributaria. Aplicación del art. 118 del código de normas y procedimientos tributarios. En via consultiva no juzgamos legalidad de actos ya realizados ni casos concretos"
+  },
+  {
+   "id": "18636",
+   "numero": "C-456-2014",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Desaplicación de la ley de patentes de la Municipalidad de Flores, ley n° 7702"
+  },
+  {
+   "id": "18648",
+   "numero": "C-461-2014",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Municipalidad de Belén. Régimen de zonas francas. Incentivos. Exenciones. Artículos 20 incisos d), h), de la ley de zonas francas. Artículos 121 inciso 13), 169 y 170 constitución política, artículo 79 código municipal, ley 9102 ley de patentes de la municipalidad de Belén. Artículos 5 y 14 del códi"
+  },
+  {
+   "id": "18849",
+   "numero": "C-465-2014",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Funciones de ingeniero municipal. Visado de planos. Ejercicio liberal de la profesión dentro del mismo cantón. Conflicto de intereses. Distribución de funciones. No pueden invadirse competencias que corresponden a otras plazas"
+  },
+  {
+   "id": "18642",
+   "numero": "C-470-2014",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Servidumbre. Retiros. Retiro frontal. Retiro lateral. Retiro posterior. Antejardín. Alineamiento. Fraccionamiento. Reglamento de construcciones. Urbanización. Vías públicas. Tapias. Vallas. Verjas. Línea de propiedad. Acera. Finca. Predio. Inseparabilidad. Limitaciones a la propiedad"
+  },
+  {
+   "id": "18844",
+   "numero": "C-474-2014",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Alcaldes municipales. Pago de anualidades. Improcedencia. Criterio de la sala segunda sobre tal improcedencia. Admisibilidad. No deben consultarse casos concretos. No pueden trasladarse decisiones de administración activa. Debe aportarse el criterio legal"
+  },
+  {
+   "id": "18749",
+   "numero": "C-002-2015",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Publicación de reglamentos municipales. Sanción y promulgación. Aprobación. Concejo municipal. Alcalde"
+  },
+  {
+   "id": "18668",
+   "numero": "C-003-2015",
+   "carpeta": "16 Catastro, valoración y bienes inmuebles",
+   "materia": "Catastro, valoración y bienes inmuebles",
+   "temas": "Municipalidad de Goicoechea. Instituto mixto de ayuda social. Incentivos. Exenciones. Principio de legalidad tributaria impuesto sobre bienes inmuebles. Artículo 74 código municipal artículo 31 ley 4760"
+  },
+  {
+   "id": "18674",
+   "numero": "C-004-2015",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Consulta sobre la comparecencia y firma del alcalde las escrituras de traspaso que se establece la ley 4919"
+  },
+  {
+   "id": "18888",
+   "numero": "C-017-2015",
+   "carpeta": "16 Catastro, valoración y bienes inmuebles",
+   "materia": "Catastro, valoración y bienes inmuebles",
+   "temas": "Municipalidad de Turrialba.servicios municipales .distinción entre impuesto sobre los bienes inmuebles y tasas"
+  },
+  {
+   "id": "18755",
+   "numero": "C-022-2015",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Licencia municipal. Actividad lucrativa. Banco popular y de desarrollo comunal. Intereses y servicios locales. Contraposición con intereses nacionales"
+  },
+  {
+   "id": "18695",
+   "numero": "C-026-2015",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Requisitos de admisibilidad.- caso concreto.- dominio público.- zona marítimo terrestre.- islas marítimas.- concesiones.- construcciones.- permisos de uso"
+  },
+  {
+   "id": "18699",
+   "numero": "C-029-2015",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Planificación urbana. Plan regulador. Mapa oficial. Dominio público municipal. Fraccionamientos. Visado de planos"
+  },
+  {
+   "id": "18721",
+   "numero": "C-033-2015",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Acueducto. Pozo. Perforación. Permiso de uso. Donación. Bienes públicos. Contraloría General de la República. Instituto nacional de aprendizaje. Instituto de fomento y asesoría municipal. Préstamo. Criterio legal. Caso concreto"
+  },
+  {
+   "id": "18761",
+   "numero": "C-036-2015",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Autorización para venta de bebidas alcohólcas. Impuesto de patente. Plazo para cobro de nuevas tarifas. Plazo para traspaso de licencia"
+  },
+  {
+   "id": "18713",
+   "numero": "C-037-2015",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Sobre el plan regulador"
+  },
+  {
+   "id": "18718",
+   "numero": "C-038-2015",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de San José. Jornada laboral"
+  },
+  {
+   "id": "18777",
+   "numero": "C-040-2014",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Municipalidad de Tarrazú. Nulidad absoluta evidente y manifiesta"
+  },
+  {
+   "id": "18800",
+   "numero": "C-065-2015",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Municipalidad de San Carlos. Admisibilidad consulta. Caso concreto"
+  },
+  {
+   "id": "18795",
+   "numero": "C-076-2015",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Sobre el pago de incapacidad al alcalde"
+  },
+  {
+   "id": "18801",
+   "numero": "C-083-2015",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Criterios de admisibilidad de las consultas, publicación de sesiones municipales, potestad normativa municipal"
+  },
+  {
+   "id": "19041",
+   "numero": "C-085-2015",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Ámbito territorial. Control municipal de las edificaciones. Obligación de cercar terrenos aledaños a la vía pública"
+  },
+  {
+   "id": "18917",
+   "numero": "C-189-2015",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Sobre el salario del alcalde"
+  },
+  {
+   "id": "18821",
+   "numero": "C-109-2015",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Ley n° 4919 del 9 de diciembre de 1971. Competencia del concejo municipal para autorizar al alcalde a firmar escrituras públicas de traspaso"
+  },
+  {
+   "id": "18872",
+   "numero": "C-116-2015",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Planificación urbana. Plan regulador. Uso de suelo"
+  },
+  {
+   "id": "19518",
+   "numero": "C-120-2016",
+   "carpeta": "19 Desarrollo social, cultura y deporte",
+   "materia": "Desarrollo social, cultura y deporte",
+   "temas": "Comités cantonales de deportes. ICODER. Transferencia de fondos. Régimen y controles sobre fondos transferidos entre instituciones públicas. Competencia de la Contraloría"
+  },
+  {
+   "id": "18922",
+   "numero": "C-126-2015",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Fraccionamientos. Derechos indivisos. Ventas de derechos. Urbanismo. Segregaciones de hecho. Limitaciones a la propiedad urbanística"
+  },
+  {
+   "id": "18856",
+   "numero": "C-127-2015",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Fraccionamientos. Urbanismo. Limitaciones a la propiedad urbanística. Plan regional de desarrollo urbano de la gran area metropolitana. Visado"
+  },
+  {
+   "id": "18874",
+   "numero": "C-139-2015",
+   "carpeta": "20 Control interno, probidad y transparencia",
+   "materia": "Control interno, probidad y transparencia",
+   "temas": "Municipalidad de Tarrazú. Nulidad absoluta evidente y manifiesta. Prohibición. Compensación económica. Ley contra la corrupción y el enriquecimiento ilícito en la función pública. Inexistencia de nulidad absoluta, evidente y manifiesta"
+  },
+  {
+   "id": "18875",
+   "numero": "C-143-2015",
+   "carpeta": "08 Tributación municipal",
+   "materia": "Tributación municipal",
+   "temas": "Municipalidad de Abangares.tributos municipales"
+  },
+  {
+   "id": "18868",
+   "numero": "C-154-2015",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Sistema tarifario de las pólizas del ins con respecto a primas retrospectivas anuales que se aplican al estado, instituciones públicas y municipalidades (art.331 del código de trabajo); salarios reportados en planilla por el patrono (art. 214 inciso c) del código de trabajo); art. 42 de la ley orgán"
+  },
+  {
+   "id": "18870",
+   "numero": "C-157-2015",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Régimen de empleo aplicable a los servidores de una federación de municipalidades, como FEDOMA. Reconocimiento del sobresueldo por anualidad a funcionarios de una federación de municipalidades. Régimen salarial aplicable a los funcionarios que laboran en una federación de municipalidades"
+  },
+  {
+   "id": "18876",
+   "numero": "C-162-2015",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Ciudad de Puntarenas. Zona urbana. Plan regulador. Otorgamiento de concesiones. Prohibiciones. Estero de Puntarenas. Autoridad portuaria. Muelles"
+  },
+  {
+   "id": "19065",
+   "numero": "C-171-2015",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Municipalidad de Abangares"
+  },
+  {
+   "id": "18959",
+   "numero": "C-177-2014",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Sobre la adquisición de bienes por parte de la unidad técnica de gestion vial municipal"
+  },
+  {
+   "id": "18946",
+   "numero": "C-184-2015",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Publicación de iniciativas reglamentarias municipales"
+  },
+  {
+   "id": "18951",
+   "numero": "C-188-2015",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Municipalidad de Sarapiquí. “ley de regulación y comercialización de bebidas con contenido alcohólico”"
+  },
+  {
+   "id": "18974",
+   "numero": "C-192-2015",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Prohibición. Contraloría de servicios municipal"
+  },
+  {
+   "id": "18947",
+   "numero": "C-194-2015",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Potestad para confeccionar el orden del día en materia municipal"
+  },
+  {
+   "id": "19096",
+   "numero": "C-208-2015",
+   "carpeta": "15 Infraestructura vial y obra pública",
+   "materia": "Infraestructura vial y obra pública",
+   "temas": "Artículo 30 de la ley general de caminos públicos. Efectos del depósito del artículo 30 de la ley general de caminos públicos. Extinción el depósito"
+  },
+  {
+   "id": "19023",
+   "numero": "C-209-2015",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Municipalidad de Zarcero. Vacaciones. Fraccionamiento de su disfrute"
+  },
+  {
+   "id": "18976",
+   "numero": "C-210-2015",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Vigencia de los nombramientos del concejo nacional de rehabilitación y educación especial"
+  },
+  {
+   "id": "19002",
+   "numero": "C-221-2015",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de Puriscal. Régimen de prohibición"
+  },
+  {
+   "id": "19005",
+   "numero": "C-232-2015",
+   "carpeta": "12 Servicios municipales",
+   "materia": "Servicios municipales",
+   "temas": "Parques públicos. Parque Central de San José. Servicios públicos municipales. Intereses locales. Coordinación"
+  },
+  {
+   "id": "19117",
+   "numero": "C-248-2015",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Licencias de licores. Ley no. 10. Ley no. 9047. Artículo 9 prohibiciones. Aplicación de distancias. Principio de irretroactividad. Situación jurídica consolidada"
+  },
+  {
+   "id": "19156",
+   "numero": "C-249-2015",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Sobre la potestad certificadora del secretario del Concejo Municipal"
+  },
+  {
+   "id": "19108",
+   "numero": "C-253-2015",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Municipalidad de Zarcero. Sesiones del concejo municipal. Jornada extraordinaria. Secretario del concejo municipal"
+  },
+  {
+   "id": "19125",
+   "numero": "C-268-2015",
+   "carpeta": "19 Desarrollo social, cultura y deporte",
+   "materia": "Desarrollo social, cultura y deporte",
+   "temas": "Sobre la integración del comité cantonal deportes y recreación"
+  },
+  {
+   "id": "19210",
+   "numero": "C-269-2015",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Sobre el alcalde y el contador municipal"
+  },
+  {
+   "id": "19139",
+   "numero": "C-274-2015",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Construcción de obras públicas. Exención de licencia municipal. Planes reguladores municipales. Prevalencia de interés nacional"
+  },
+  {
+   "id": "19147",
+   "numero": "C-289-2015",
+   "carpeta": "19 Desarrollo social, cultura y deporte",
+   "materia": "Desarrollo social, cultura y deporte",
+   "temas": "Ministerio de trabajo y seguridad social.comités cantonales de deportes"
+  },
+  {
+   "id": "19145",
+   "numero": "C-290-2015",
+   "carpeta": "19 Desarrollo social, cultura y deporte",
+   "materia": "Desarrollo social, cultura y deporte",
+   "temas": "Municipalidad de Moravia. “comités cantonales de deportes y recreación”"
+  },
+  {
+   "id": "19153",
+   "numero": "C-294-2015",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de Bagaces. Salario escolar. Intereses"
+  },
+  {
+   "id": "19270",
+   "numero": "C-295-2015",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Pago de prohibición, salario del alcalde, dedicación exclusiva, disponibilidad, pago de horas extras"
+  },
+  {
+   "id": "19170",
+   "numero": "C-303-2015",
+   "carpeta": "19 Desarrollo social, cultura y deporte",
+   "materia": "Desarrollo social, cultura y deporte",
+   "temas": "Sobre los comités cantonales de deportes"
+  },
+  {
+   "id": "19175",
+   "numero": "C-318-2015",
+   "carpeta": "08 Tributación municipal",
+   "materia": "Tributación municipal",
+   "temas": "Municipalidad de Tibás. Aplicación de impuestos directos en el cumplimiento de gastos operativos relacionados con los servicios comunales"
+  },
+  {
+   "id": "19174",
+   "numero": "C-321-2015",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Municipalidad San Rafael de Heredia (horas extra secretario concejo municipal)"
+  },
+  {
+   "id": "19194",
+   "numero": "C-331-2015",
+   "carpeta": "18 Seguridad y gestión del riesgo",
+   "materia": "Seguridad y gestión del riesgo",
+   "temas": "Municipalidad de Heredia.aplicación del transitorio i de la ley n° 8794 del 12 de enero de 2010"
+  },
+  {
+   "id": "19193",
+   "numero": "C-337-2015",
+   "carpeta": "16 Catastro, valoración y bienes inmuebles",
+   "materia": "Catastro, valoración y bienes inmuebles",
+   "temas": "Municipalidad de San José. impuesto de bienes inmuebles e impuesto de patente comercial"
+  },
+  {
+   "id": "19207",
+   "numero": "C-338-2015",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Urbanizaciones. Permiso para urbanizar. Permiso de construcción. Órganos municipales competentes. Cesión de áreas públicas"
+  },
+  {
+   "id": "19204",
+   "numero": "C-346-2015",
+   "carpeta": "09 Contabilidad, tesorería y patrimonio",
+   "materia": "Contabilidad, tesorería y patrimonio",
+   "temas": "Áreas silvestres protegidas. Patrimonio natural del estado. Ejercicio de competencias municipales en áreas silvestres protegidas. Potestad de planificación territorial de las áreas silvestres protegidas"
+  },
+  {
+   "id": "19245",
+   "numero": "C-350-2015",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Potestad normativa. Reglamento municipal. Reglamentos internos y externos. Consulta pública"
+  },
+  {
+   "id": "19529",
+   "numero": "C-353-2015",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Faesutp. Consejo directivo. Eleccion de miembros representantes de las municipalidades de Puntarenas. Nóminas y ternas para la elección"
+  },
+  {
+   "id": "19300",
+   "numero": "C-007-2016",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Nombramiento de personal municipal. Concursos. Manuales de puestos"
+  },
+  {
+   "id": "19260",
+   "numero": "C-018-2016",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Convenciones colectivas en las corporaciones municipales"
+  },
+  {
+   "id": "19377",
+   "numero": "C-026-2016",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Anulación del plano. Calle pública. Camino público. Declaratoria de una calle pública. Declaratoria de un camino público. Invertir recursos. Municipalidad. Obras de infraestructura. Plano catastrado. Servidumbre. Servidumbre de paso. Servidumbre de uso agrícola. Uso público. Vías públicas. Visado mu"
+  },
+  {
+   "id": "19376",
+   "numero": "C-029-2016",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Actos administrativos favorables. Actos de efectos continuados. Anulación oficiosa. Anular en sede administrativa. Artículo 173 de la ley general de la administración pública. Ausencia de nulidad absoluta. Dictámenes. Falta de convencimiento. Grado de invalidez. Municipalidad. Nulidad. Nulidad absol"
+  },
+  {
+   "id": "19281",
+   "numero": "C-033-2016",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Sobre el pago de prohibición al primer vicealcalde"
+  },
+  {
+   "id": "19272",
+   "numero": "C-036-2016",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Urbanismo. Fraccionamientos. Servidumbres. Condominios. Jerarquía normativa"
+  },
+  {
+   "id": "19291",
+   "numero": "C-037-2016",
+   "carpeta": "16 Catastro, valoración y bienes inmuebles",
+   "materia": "Catastro, valoración y bienes inmuebles",
+   "temas": "Ministerio de Comercio exterior y PROCOMER. Exoneración del impuesto sobre bienes inmuebles"
+  },
+  {
+   "id": "19273",
+   "numero": "C-046-2016",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Planificación urbana. Fraccionamientos. Fraccionamiento simple. Fraccionamiento complejo. Urbanización. Uso agrícola. Visado de planos. Jerarquía normativa"
+  },
+  {
+   "id": "19276",
+   "numero": "C-047-2016",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Municipalidad de Santa Bárbara de Heredia. Nulidad absoluta, evidente y manifiesta. Artículo 173 de la ley general de administración pública. Presupuestos de forma y de fondo. Falta de competencia del alcalde municipal para requerir nuestro dictamen. Imposibilidad para determinar el cumplimiento de "
+  },
+  {
+   "id": "19343",
+   "numero": "C-057-2016",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Municipalidad de Turrubares. Pago del sobresueldo de prohibición a los alcaldes"
+  },
+  {
+   "id": "19361",
+   "numero": "C-077-2016",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Municipalidad de Osa. Ley para la regularización y comercialización de bebidas con contenido alcohólico”, ley no 9047, en relación con el voto de la sala constitucional no. 2013-11499"
+  },
+  {
+   "id": "19380",
+   "numero": "C-080-2016",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Artículo 173 de la ley general de la administración pública; nulidad absoluta, evidente y manifiesta; indebida intimación del objeto y fines del procedimiento administrativo instaurado al efecto; incompetencia del alcalde municipal"
+  },
+  {
+   "id": "19391",
+   "numero": "C-095-2016",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Fondo de capitalización laboral. Aplicación a los alcaldes"
+  },
+  {
+   "id": "19401",
+   "numero": "C-097-2016",
+   "carpeta": "16 Catastro, valoración y bienes inmuebles",
+   "materia": "Catastro, valoración y bienes inmuebles",
+   "temas": "Municipalidad de Alajuela. exoneración del pago del impuesto sobre bienes inmuebles a las empresas adscritas al régimen de zona franca"
+  },
+  {
+   "id": "19461",
+   "numero": "C-112-2016",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Sobre aplicación del ordinal 127 del Código Municipal"
+  },
+  {
+   "id": "19559",
+   "numero": "C-120-2016",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Pago de dietas. Miembros del consejo directivo. Federación de municipalidades de Heredia. Suplentes"
+  },
+  {
+   "id": "19464",
+   "numero": "C-133-2016",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Sobre la prohibición impuesta en el ordinal 127 del Código Municipal"
+  },
+  {
+   "id": "19465",
+   "numero": "C-139-2016",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Municipalidad de Orotina. Naturaleza jurídica Banco Popular y de Desarrollo Comunal. Impuesto de patente municipal. exención de la ley n° 7246"
+  },
+  {
+   "id": "19486",
+   "numero": "C-154-2016",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Consulta. Distinciones honoríficas. Principio de legalidad. Competencia del concejo municipal"
+  },
+  {
+   "id": "19503",
+   "numero": "C-162-2016",
+   "carpeta": "20 Control interno, probidad y transparencia",
+   "materia": "Control interno, probidad y transparencia",
+   "temas": "Municipalidad de Vásquez de Coronado, auditora interna, régimen de prohibición, procedencia del pago de la prohibición establecida en la ley 5867, para la clase de puesto de “analista financiera”, a la luz de lo dispuesto en el manual descriptivo de puestos vigente para la municipalidad de Vásquez d"
+  },
+  {
+   "id": "19516",
+   "numero": "C-169-2016",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Municipalidad Zarcero. Alcance del artículo 3 de la ley constitutiva de la Caja Costarricense del Seguro Social en relación con los numerales 2, 4, 18 y 24 inciso f) del código de trabajo"
+  },
+  {
+   "id": "19613",
+   "numero": "C-171-2016",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Sobre el pago de vacaciones al alcalde"
+  },
+  {
+   "id": "19517",
+   "numero": "C-174-2016",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Zona marítima terrestre. Planes reguladores costeros. Principios de legalidad y jerarquía normativa. Modificación"
+  },
+  {
+   "id": "19544",
+   "numero": "C-176-2016",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Nulidad evidente y manifiesta. Requisitos para declararla. Procedimiento ordinario previo. Órgano municipal competente. Plazo de caducidad"
+  },
+  {
+   "id": "19572",
+   "numero": "C-181-2016",
+   "carpeta": "16 Catastro, valoración y bienes inmuebles",
+   "materia": "Catastro, valoración y bienes inmuebles",
+   "temas": "Aplicabilidad de la multa por la omisión o presentación tardía de la declaración de bienes inmuebles establecida en el artículo 17 de la ley de impuesto sobre bienes inmuebles"
+  },
+  {
+   "id": "19537",
+   "numero": "C-184-2016",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Nulidad absoluta, evidente y manifiesta. Artículos 173, 178 y 180 de la ley general de la administración pública. Actos declaratorios de derechos. Naturaleza jurídica de los planes reguladores y sus reglamentos. Acto de carácter normativo no declaratorio de derechos. Modificación y derogatoria de lo"
+  },
+  {
+   "id": "19728",
+   "numero": "C-188-2016",
+   "carpeta": "15 Infraestructura vial y obra pública",
+   "materia": "Infraestructura vial y obra pública",
+   "temas": "Ley especial. Transferencia de competencias. Atención plena y exclusiva de la red vial cantonal. Artículo 75.d del código municipal"
+  },
+  {
+   "id": "19629",
+   "numero": "C-189-2016",
+   "carpeta": "07 Presupuesto municipal",
+   "materia": "Presupuesto municipal",
+   "temas": "Consejo de la persona joven. Comités cantonales de la persona joven. Principio de legalidad. Transferencia de fondos. Aprobación de proyectos"
+  },
+  {
+   "id": "19649",
+   "numero": "C-192-2016",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Municipalidad de Flores. Asesores de las comisiones permanentes o especiales"
+  },
+  {
+   "id": "19615",
+   "numero": "C-195-2016",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Sobre las facultades del Concejo Municipal respecto del alcalde"
+  },
+  {
+   "id": "19574",
+   "numero": "C-198-2016",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Nulidad absoluta, evidente y manifiesta. Artículo 173 de la ley general de la administración pública. Permiso de construcción. Certificado de uso de suelo. Plano de urbanización como mapa oficial y zonificación preestablecida"
+  },
+  {
+   "id": "19626",
+   "numero": "C-208-2016",
+   "carpeta": "16 Catastro, valoración y bienes inmuebles",
+   "materia": "Catastro, valoración y bienes inmuebles",
+   "temas": "Municipalidad de Escazú. Actualización de valor bienes inmuebles. Artículo 16 y 17 ley del impuesto sobre bienes inmuebles"
+  },
+  {
+   "id": "19838",
+   "numero": "C-210-2016",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Concejo Municipal Municipalidad de Cóbano,:"
+  },
+  {
+   "id": "19696",
+   "numero": "C-217-2016",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Aceras. Cercas. Construcción de aceras. Terrenos agrícolas. Plan regulador. Código municipal. Ley de construcciones. Ley general de caminos públicos. Obligación de munícipes. Competencia municipal. Calle Urbanizada. Vía pública. Municipalidad. Compeler construcción"
+  },
+  {
+   "id": "19732",
+   "numero": "C-218-2016",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Junta directiva. Consejo de la persona joven. Órgano competente. Comités cantonales de la persona joven. Dirección ejecutiva. Giro de recursos"
+  },
+  {
+   "id": "19682",
+   "numero": "C-219-2016",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Ley no. 9047. Restricción para la venta y expendio de bebidas alcólicas cuando se celebren actos cívicos, desfiles u otras actividades cantonales. Competencia municipal"
+  },
+  {
+   "id": "19641",
+   "numero": "C-229-2016",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Visado municipal.- fraccionamientos.- servicios indispensables.- planos catastrados C-228-2016"
+  },
+  {
+   "id": "19704",
+   "numero": "C-237-2016",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Contraloría de servicios. Autonomía municipal. Ley n˚9158"
+  },
+  {
+   "id": "19736",
+   "numero": "C-239-2016",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Artículo 75.d del Código Municipal. Ley especial para la transferencia de competencias. Atención plena y exclusiva de la red vial cantonal. Coordinación y colaboración interinstitucional. Mantenimiento y construcción de aceras. Red vial nacional"
+  },
+  {
+   "id": "19707",
+   "numero": "C-242-2016",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Autonomía municipal. Potestad normativa. Ley del impuesto sobre bienes muebles. Oficina de valoraciones"
+  },
+  {
+   "id": "19737",
+   "numero": "C-243-2016",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Periodo constitucional del gobierno municipal. Cambio en técnica legislativa"
+  },
+  {
+   "id": "19754",
+   "numero": "C-245-2016",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Licencias de licores. Ubicación del local. Principio de irretroactividad de la ley. Pago del impuesto. Suspension de la licencia. Revocación"
+  },
+  {
+   "id": "19685",
+   "numero": "C-251-2016",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Nulidad evidente y manifiesta. Requisitos para declararla. Expediente administrativo. Órgano municipal competente. Plazo de caducidad"
+  },
+  {
+   "id": "19690",
+   "numero": "C-254-2016",
+   "carpeta": "15 Infraestructura vial y obra pública",
+   "materia": "Infraestructura vial y obra pública",
+   "temas": "Convenios de cooperación, red vial cantonal"
+  },
+  {
+   "id": "19740",
+   "numero": "C-258-2016",
+   "carpeta": "15 Infraestructura vial y obra pública",
+   "materia": "Infraestructura vial y obra pública",
+   "temas": "Artículo 75.d del código municipal. Ley especial para la transferencia de competencias. Atención plena y exclusiva. Red vial cantonal"
+  },
+  {
+   "id": "20090",
+   "numero": "C-259-2016",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Nulidad absoluta, evidente y manifiesta. Lesividad. Órgano municipal encargado de declarar la nulidad absoluta, evidente y manifiesta. Órgano municipal encargado de declarar la lesividad de un acto. Órgano municipal encargado de ejecutar lo resuelto por el concejo municipal"
+  },
+  {
+   "id": "19742",
+   "numero": "C-268-2016",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Línea de propiedad. Previsión vial. Retiro. Obligación de retiro. Derecho de vía. Exclusión de derecho de vía. Red vial nacional. Red vial cantonal. Plan regulador. Ley general de caminos públicos. Ley de informaciones posesorias. Código civil. Reservas de ley. Indemnización. Resarcimiento. Expropia"
+  },
+  {
+   "id": "19856",
+   "numero": "C-281-2016",
+   "carpeta": "20 Control interno, probidad y transparencia",
+   "materia": "Control interno, probidad y transparencia",
+   "temas": "Municipalidades. Transferencia de fondos a equipos de futbol. Materia de CGR./ deber de probidad. Ingenieros, arquitectos, topógrafos, dibujantes. No pueden ejercer su profesión en asuntos que se tramitan en la municipalidad./ funcionarios de confianza. Sí pueden suscribir contratos de dedicación ex"
+  },
+  {
+   "id": "19780",
+   "numero": "C-013-2017",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Red vial cantonal. Competencias municipales. Ley especial para la transferencia de competencias: atención plena y exclusiva de la red vial cantonal. Construcción y mantenimiento de aceras. Corta de vegetación a la orilla de la vía pública"
+  },
+  {
+   "id": "19783",
+   "numero": "C-014-2017",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Medida de los accesos a la zona pública de la zona marítimo terrestre"
+  },
+  {
+   "id": "19782",
+   "numero": "C-024-2017",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Municipalidad de Liberia. Ordinal no. 40 del código municipal. Potestad del Concejo Municipal"
+  },
+  {
+   "id": "19906",
+   "numero": "C-025-2017",
+   "carpeta": "19 Desarrollo social, cultura y deporte",
+   "materia": "Desarrollo social, cultura y deporte",
+   "temas": "Sobre la integración del Comité Cantonal de Deportes y Recreación"
+  },
+  {
+   "id": "19834",
+   "numero": "C-042-2017",
+   "carpeta": "16 Catastro, valoración y bienes inmuebles",
+   "materia": "Catastro, valoración y bienes inmuebles",
+   "temas": "Instituto Nacional de Vivienda y Urbanismo. ley Orgánica del INVU N° 1788. aplicación y alcances del artículo 38, inciso a). impuesto nacional por bienes inmuebles propiedad de la institución"
+  },
+  {
+   "id": "19844",
+   "numero": "C-046-2017",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Aclaración de dictamen; órgano superior jerárquico supremo de la jerarquía administrativa en el ámbito municipal a los efectos del ordinal 173 de la LGAP"
+  },
+  {
+   "id": "19905",
+   "numero": "C-061-2017",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Sobre la relación de parentesco entre miembros de comisiones municipales, funcionarios, regidores, síndicos, alcalde y relaciones interpersonales entre servidores"
+  },
+  {
+   "id": "19864",
+   "numero": "C-062-2017",
+   "carpeta": "16 Catastro, valoración y bienes inmuebles",
+   "materia": "Catastro, valoración y bienes inmuebles",
+   "temas": "Municipalidad de San Pablo de Heredia. “reforma del artículo 17 de la ley de impuestos sobre bienes inmuebles N° 7509”"
+  },
+  {
+   "id": "19871",
+   "numero": "C-063-2017",
+   "carpeta": "16 Catastro, valoración y bienes inmuebles",
+   "materia": "Catastro, valoración y bienes inmuebles",
+   "temas": "Áreas Silvestres Protegidas. Zonas protectoras. Zona protectora cerros de Escazú. Diferencia con las áreas de protección. Impuesto sobre bienes inmuebles"
+  },
+  {
+   "id": "19862",
+   "numero": "C-066-2017",
+   "carpeta": "15 Infraestructura vial y obra pública",
+   "materia": "Infraestructura vial y obra pública",
+   "temas": "Caminos públicos. Declaración de caminos nuevos. Red vial cantonal. Red vial nacional"
+  },
+  {
+   "id": "19886",
+   "numero": "C-084-2017",
+   "carpeta": "16 Catastro, valoración y bienes inmuebles",
+   "materia": "Catastro, valoración y bienes inmuebles",
+   "temas": "Municipalidad de Belén. Procedencia legal del cobro de las multas sobre el impuesto de bienes inmuebles"
+  },
+  {
+   "id": "19892",
+   "numero": "C-087-2017",
+   "carpeta": "20 Control interno, probidad y transparencia",
+   "materia": "Control interno, probidad y transparencia",
+   "temas": "Municipalidad de Liberia, auditor interno, reconocimiento de anualidades, artículos 4, 5 y 12 inciso d) de la ley de salarios de la administración pública n° 2166, de 9 de octubre de 1957 y sus reformas, Ley n°6835. Teoría del estado como patrono único, procedencia legal del reconocimiento de anuali"
+  },
+  {
+   "id": "19901",
+   "numero": "C-090-2017",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de Turrialba. Pluses salariales"
+  },
+  {
+   "id": "19950",
+   "numero": "C-092-2017",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Sobre los impedimentos establecidos en el artículo 167 del Código Municipal"
+  },
+  {
+   "id": "19893",
+   "numero": "C-093-2017",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Gobierno municipal como órgano bifronte (concejo y alcalde municipal) y su necesaria participación, conforme al ámbito específico de sus competencias, en la negociación, celebración y aprobación de convenciones colectivas de trabajo en el ámbito municipal; homologación por ratificación de requisitos"
+  },
+  {
+   "id": "20000",
+   "numero": "C-100-2017",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Dedicación exclusiva municipalidades, dedicación exclusiva corporación municipal, profesión liberal, sociología"
+  },
+  {
+   "id": "19930",
+   "numero": "C-106-2017",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Nulidad evidente y manifiesta. Requisitos para declararla. Procedimiento ordinario previo. Órgano municipal competente. Plazo de caducidad. Zona marítimo terrestre"
+  },
+  {
+   "id": "19938",
+   "numero": "C-117-2017",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Secretaria municipal. Pago de horas extraordinarias. Sesiones del Concejo Municipal"
+  },
+  {
+   "id": "20005",
+   "numero": "C-135-2017",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Licencias sindicales. Posibilidad de limitar su otorgamiento"
+  },
+  {
+   "id": "19959",
+   "numero": "C-138-2017",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Tipos de funcionarios; los que ocupan un puesto en propiedad, con una carrera administrativa municipal, los de confianza y los interinos. Código municipal, artículos 118,130 y 145. Reconocimiento de las vacaciones y el aguinaldo proporcionales al tiempo laborado. Derechos irrenunciables, indistintam"
+  },
+  {
+   "id": "20149",
+   "numero": "C-141-2017",
+   "carpeta": "15 Infraestructura vial y obra pública",
+   "materia": "Infraestructura vial y obra pública",
+   "temas": "Vigencia del artículo 75 d del código municipal. Aceras. Código municipal. Red vial cantonal"
+  },
+  {
+   "id": "20123",
+   "numero": "C-145-2017",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Municipalidad de Esparza. Permiso o licencia de construcción. Regularización de obras sin permisos. Instituto nacional de seguros. Seguro de riesgos del trabajo. Reglamentos municipales. Procuraduría general de la república. Reconsideración de dictámenes"
+  },
+  {
+   "id": "20031",
+   "numero": "C-156-2017",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Vinculatoriedad de normativa del INVU a las municipalidades. Planes reguladores"
+  },
+  {
+   "id": "20009",
+   "numero": "C-161-2017",
+   "carpeta": "15 Infraestructura vial y obra pública",
+   "materia": "Infraestructura vial y obra pública",
+   "temas": "Caminos públicos.- áreas de protección.- dominio público"
+  },
+  {
+   "id": "20043",
+   "numero": "C-169-2017",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "¿Para los puestos de Archivo Central, pueden las Administraciones Municipales contratar profesionales y/o técnicos en otras ramas como podría ser Bibliotecología, Historiadores y/o Administradores?"
+  },
+  {
+   "id": "20020",
+   "numero": "C-170-2017",
+   "carpeta": "16 Catastro, valoración y bienes inmuebles",
+   "materia": "Catastro, valoración y bienes inmuebles",
+   "temas": "Ley de creación de la ciudad de los niños, no. 7157. Ley de impuesto sobre bienes inmuebles. Exoneración. Artículo 63 del código tributario"
+  },
+  {
+   "id": "20154",
+   "numero": "C-181-2017",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Municipalidades. Jerarca superior supremo. Órgano jerárquico. Concejo municipal"
+  },
+  {
+   "id": "20048",
+   "numero": "C-182-2017",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Municipalidad de Coto Brus, el Concejo Municipal es el órgano competente para declarar, en vía administrativa, la nulidad absoluta, evidente y manifiesta de un acto declaratorio de derechos, y el que debe ordenar la apertura del procedimiento administrativo, artículo 173 de la ley general de la admi"
+  },
+  {
+   "id": "20198",
+   "numero": "C-186-2017",
+   "carpeta": "09 Contabilidad, tesorería y patrimonio",
+   "materia": "Contabilidad, tesorería y patrimonio",
+   "temas": "Facultad de disposición en municipalidades. Donación en municipalidades. Artículo 18 ley de fundaciones. Artículo 62 código municipal. Desafectación del uso o fin público. Autorización legislativa previa"
+  },
+  {
+   "id": "20200",
+   "numero": "C-192-2017",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Pago de dedicación exclusiva. Profesión liberal. Convenio bilateral. Artículo 147.b del código municipal. Artículo 134 del código municipal. Interés público. Conflicto de intereses. El trabajo social no es una profesión liberal"
+  },
+  {
+   "id": "20563",
+   "numero": "C-200-2017",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de Atenas. Dedicación exclusiva. Normativa aplicable. Normativa supletoria. Laguna normativa"
+  },
+  {
+   "id": "20106",
+   "numero": "C-223-2017",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Sobre el pago de colegiatura obligatoria como requisito para ser nombrado en un puesto profesional de una municipalidad y sobre el pago de dedicación exclusiva del profesional que esta suspendido por el colegio profesional al que pertenece por no pago de colegiatura"
+  },
+  {
+   "id": "20227",
+   "numero": "C-231-2017",
+   "carpeta": "15 Infraestructura vial y obra pública",
+   "materia": "Infraestructura vial y obra pública",
+   "temas": "Artículo 5 de ley n°9329. Artículo 75.d código municipal. El artículo 75.d del código municipal no fue derogado por la promulgación de la ley n°9329. Corresponde a los propietarios y poseedores por cualquier título de bienes inmuebles, construir y dar mantenimiento de las aceras ubicadas frente a su"
+  },
+  {
+   "id": "20236",
+   "numero": "C-232-2017",
+   "carpeta": "15 Infraestructura vial y obra pública",
+   "materia": "Infraestructura vial y obra pública",
+   "temas": "Vigencia de las competencias del MOPT para ejecutar las operaciones individuales de préstamo del programa de proyectos de inversión cr-x1007. La ley n.° 8845 autoriza al ministerio de obras públicas a cumplir una función complementaria en relación con las competencias de las municipalidades de admin"
+  },
+  {
+   "id": "20133",
+   "numero": "C-242-2017",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Municipalidad de Cartago. Comisiones"
+  },
+  {
+   "id": "20135",
+   "numero": "C-243-2017",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Municipalidad de Cartago. Comisiones"
+  },
+  {
+   "id": "20130",
+   "numero": "C-256-2017",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Negociación colectiva en el ámbito municipal; competencia del Concejo municipal y del alcalde municipal"
+  },
+  {
+   "id": "20288",
+   "numero": "C-275-2017",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Municipalidad de Carrillo. Control y planificación del desarrollo urbano. Zona marítimo terrestre. Permiso de construcción. Anulación de actos declaratorios de derechos en via administrativa. Nulidad absoluta, evidente y manifiesta. Supuestos en los que procede. Procedimiento"
+  },
+  {
+   "id": "20520",
+   "numero": "C-285-2017",
+   "carpeta": "16 Catastro, valoración y bienes inmuebles",
+   "materia": "Catastro, valoración y bienes inmuebles",
+   "temas": "Fideicomiso. Fideicomiso de garantía. Fideicomisos de administración. Exoneración tributaria. Prohibición de identidad fideicomitente-fideicomisario. Registro bienes inmuebles. Registro de bienes muebles"
+  },
+  {
+   "id": "20280",
+   "numero": "C-290-2017",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Prohibición para el ejercicio de la profesión. Abogados municipales. Compensación económica. Abogados de fracciones políticas. Dedicación exclusiva"
+  },
+  {
+   "id": "20195",
+   "numero": "C-291-2017",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de Tibás. Orden para el cierre de un negocio .permiso sanitario"
+  },
+  {
+   "id": "20215",
+   "numero": "C-296-2017",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Municipalidad de Moravia. Impuesto de patente comercial. Instituto Costarricense de Electricidad"
+  },
+  {
+   "id": "20256",
+   "numero": "C-300-2017",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Principio de jerarquía normativa. Visado previo del INVU en materia de urbanización y fraccionamientos con fines de urbanización"
+  },
+  {
+   "id": "20311",
+   "numero": "C-304-2017",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Órgano competente para emitir estudio técnico en restructuración manual clasificación de Municipalidad. Via vilidad de traslado de unidades con motivo de reorganización. Procedimiento a seguir en caso de nulidades absolutas evidentes y manifiestas. Alcances del término iniciativa y procedimiento ant"
+  },
+  {
+   "id": "20249",
+   "numero": "C-314-2017",
+   "carpeta": "20 Control interno, probidad y transparencia",
+   "materia": "Control interno, probidad y transparencia",
+   "temas": "Municipalidad de Parrita, auditor interno, jornada laboral ordinaria y extraordinaria, pago de horas extras, ordinales 136, 139, 140, 143 del código de trabajo, artículo 58 constitución política. Si el servidor no ha realizado un trabajo efectivo fuera de los límites fijados en el ordinal 136 del có"
+  },
+  {
+   "id": "20267",
+   "numero": "C-315-2017",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Municipalidad de San Isidro de Heredia. Reglamento de zonificación. Zona de control especial centro histórico (ZCE)"
+  },
+  {
+   "id": "20253",
+   "numero": "C-319-2017",
+   "carpeta": "07 Presupuesto municipal",
+   "materia": "Presupuesto municipal",
+   "temas": "Transferencia de presupuesto municipal. Declaratoria de utilidad pública"
+  },
+  {
+   "id": "20321",
+   "numero": "C-323-2017",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Vicealcalde. Régimen legal del puesto. Prohibición para el ejercicio de la prohibición liberal. Concepto y naturaleza de la profesión liberal. La titulación en trabajo social no es una profesión liberal"
+  },
+  {
+   "id": "20290",
+   "numero": "C-010-2018",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "La Licenciada Ivonne G. Campos Romero, Auditora Interna de la Municipalidad de Vázquez de Coronado, mediante oficio número A.U 101-238-17 fechado 25 de octubre del 2017, peticiona criterio sobre rendición de cuentas de los Alcaldes. Específicamente, solicita dilucidar lo siguiente:"
+  },
+  {
+   "id": "20601",
+   "numero": "C-011-2018",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Medición distancia. Artículo 9 ley de regulación y comercialización de bebidas con contenido alcohólico. Municipalidad de Orotina"
+  },
+  {
+   "id": "20381",
+   "numero": "C-026-2018",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Alcalde de Moravia. Solicitud de reconsideración. Improcedencia. La solicitud debe plantearla el órgano que formuló la consulta"
+  },
+  {
+   "id": "20330",
+   "numero": "C-031-2018",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Alcances de la palabra concejal. Prohibición de los sindicos de integrar comités cantonales de deportes"
+  },
+  {
+   "id": "21378",
+   "numero": "C-044-2018",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Municipalidad de Cartago. Comisiones. Ampliación de las conclusiones del dictamen c-243-2017"
+  },
+  {
+   "id": "20436",
+   "numero": "C-058-2018",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de Carrillo. Nulidad absoluta, evidente y manifiesta. Nombramiento en propiedad. Ausencia de requisitos"
+  },
+  {
+   "id": "20459",
+   "numero": "C-062-2018",
+   "carpeta": "19 Desarrollo social, cultura y deporte",
+   "materia": "Desarrollo social, cultura y deporte",
+   "temas": "Comité cantonal de deportes y recreación. Relación con la municipalidad. Competencias para desarrollar planes y proyectos"
+  },
+  {
+   "id": "20406",
+   "numero": "C-069-2018",
+   "carpeta": "19 Desarrollo social, cultura y deporte",
+   "materia": "Desarrollo social, cultura y deporte",
+   "temas": "Sobre la naturaleza jurídica del comité cantonal de deportes y recreación, sobre el nombramiento de funcionarios de confianza en la municipalidad, sobre el desempeño simultaneo de cargos públicos y sobre la restricciones impuestas en el código municipal y sus alcances"
+  },
+  {
+   "id": "20418",
+   "numero": "C-072-2018",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Municipalidad de Cartago. Procesos de evaluación y calificación de servicios. Secretario Concejo Municipal"
+  },
+  {
+   "id": "20409",
+   "numero": "C-083-2018",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Nulidad de actos administrativos. Nulidad absoluta evidente y manifiesta. Solicitud prematura de dictamen a la procuraduría. Permisos de uso. Zona marítimo terrestre. Islas"
+  },
+  {
+   "id": "20438",
+   "numero": "C-092-2018",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de San Pablo de Heredia. Prohibición. Compensación económica. Fecha a partir de la cual rige su pago"
+  },
+  {
+   "id": "20450",
+   "numero": "C-098-2018",
+   "carpeta": "19 Desarrollo social, cultura y deporte",
+   "materia": "Desarrollo social, cultura y deporte",
+   "temas": "Alcances del concepto de concejal. Integración de los comités cantonales de deportes"
+  },
+  {
+   "id": "20477",
+   "numero": "C-102-2018",
+   "carpeta": "15 Infraestructura vial y obra pública",
+   "materia": "Infraestructura vial y obra pública",
+   "temas": "Aclaración de Dictamen C-013-2017. Red vial cantonal. Mantenimiento de aceras. Corta de vegetación a la orilla de la vía pública"
+  },
+  {
+   "id": "20465",
+   "numero": "C-109-2018",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Fideicomiso de obra publica. Fiduciario. Fideicomisario. Banco. Crédito. Deber de lealtad. Imparcialidad e independencia. Conflictos de interés. Crédito sindicado"
+  },
+  {
+   "id": "20455",
+   "numero": "C-111-2018",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Vacaciones Colectivas Municipales"
+  },
+  {
+   "id": "20446",
+   "numero": "C-113-2018",
+   "carpeta": "15 Infraestructura vial y obra pública",
+   "materia": "Infraestructura vial y obra pública",
+   "temas": "Permisos a título precario sobre bienes de dominio público. Calles municipales"
+  },
+  {
+   "id": "20528",
+   "numero": "C-125-2018",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Municipalidad de Aserrí. Regidores suplentes. Comisiones especiales. Comisiones permanentes. Código Municipal"
+  },
+  {
+   "id": "20473",
+   "numero": "C-130-2018",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Telecomunicaciones.- reglamentación municipal.- planes reguladores"
+  },
+  {
+   "id": "20476",
+   "numero": "C-131-2018",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Visado municipal.- planos catastrados.- principios de interpretación normativa"
+  },
+  {
+   "id": "20529",
+   "numero": "C-141-2018",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Concejo nacional de concesiones. Desconcentración máxima. Reglamento autónomo de servicio. Disposiciones generales. Publicación"
+  },
+  {
+   "id": "20502",
+   "numero": "C-148-2018",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Municipalidad de Zarcero. Responsabilidad. Funcionarios de elección popular libros de actas/medios para convocar a sesiones"
+  },
+  {
+   "id": "20523",
+   "numero": "C-164-2018",
+   "carpeta": "08 Tributación municipal",
+   "materia": "Tributación municipal",
+   "temas": "Municipalidad de Heredia . La tasa por de mantenimiento de parques y zonas verdes. Artículo 74 del Código Municipal condominios"
+  },
+  {
+   "id": "20655",
+   "numero": "C-185-2018",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Convocatoria a sesiones extraordinarias. Regidores. Concejo municipal"
+  },
+  {
+   "id": "20646",
+   "numero": "C-186-2018",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Federación de municipalidades de Heredia. Reforma de estatuto de la federación. Órgano competente"
+  },
+  {
+   "id": "20854",
+   "numero": "C-191-2018",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "municipalidad de corredores. Nulidad absoluta, evidente y manifiesta. Oportunidad para solicitar el dictamen favorable"
+  },
+  {
+   "id": "20597",
+   "numero": "C-220-2018",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Profesión liberal definición. Artículo 157 inciso j) código municipal prevé la prohibición a los servidores municipales que ocupen puestos de abogado para el ejercicio liberal de la profesión, excepto en labores de docencia o capacitación y en la atención de asuntos propios del funcionario o de sus "
+  },
+  {
+   "id": "20628",
+   "numero": "C-225-2018",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Municipalidad de Tibás. Ley de patentes de la Municipalidad de Tibás –ley n° 8523"
+  },
+  {
+   "id": "20699",
+   "numero": "C-230-2018",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "municipalidad de Coto Brus. “obligatoriedad de los dictámenes o similares emitidos por la procuraduría general de la república; cancelación de tributos por parte de los pobladores de territorios indígenas"
+  },
+  {
+   "id": "20638",
+   "numero": "C-245-2018",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Abogados municipales. Puestos de confianza. Prohibición. Compensación económica"
+  },
+  {
+   "id": "20626",
+   "numero": "C-253-2018",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Duplicidad de cargos públicos. Regidores. Incompatibilidades. Deber de probidad. Deber de abstención"
+  },
+  {
+   "id": "20855",
+   "numero": "C-265-2018",
+   "carpeta": "08 Tributación municipal",
+   "materia": "Tributación municipal",
+   "temas": "Administrador de acueducto municipal. Prohibición. Compensación económica. Ejercicio liberal de la profesión. Administración tributaria"
+  },
+  {
+   "id": "20704",
+   "numero": "C-270-2018",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Nulidad evidente y manifiesta. Requisitos. Procedimiento. Carácter evidente y manifiesto. Artículo 176 del código municipal. Miembros del comité cantonal de deportes no pueden tener parentesco con regidores"
+  },
+  {
+   "id": "20892",
+   "numero": "C-273-2018",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Instituto de Fomento y Asesoría Municipal. Nombramiento. Acto declarativo de derechos subjetivos"
+  },
+  {
+   "id": "20893",
+   "numero": "C-275-2018",
+   "carpeta": "18 Seguridad y gestión del riesgo",
+   "materia": "Seguridad y gestión del riesgo",
+   "temas": "Policía de Transito Municipal. Ley de transito. Dirección general de transito"
+  },
+  {
+   "id": "20780",
+   "numero": "C-284-2018",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Vacaciones efectivas y compensación de las no disfrutadas al terminar período de los alcaldes e intendentes; no pueden acumularse las de períodos anteriores"
+  },
+  {
+   "id": "20774",
+   "numero": "C-285-2018",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Salario escolar en municipalidades"
+  },
+  {
+   "id": "20816",
+   "numero": "C-292-2018",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Municipalidad de Turrialba, día declarado de asueto, forma de pago. Artículos 149 y 152 del Código de Trabajo. Guarda relación con los dictámenes C-240-2004 del 19 de agosto del 2004, C-173-2000 del 04 de agosto del 2000 y el C-305-2014 24 de setiembre de 2014. Resoluciones de la sala segunda n° 201"
+  },
+  {
+   "id": "20878",
+   "numero": "C-308-2018",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "negociación colectiva en el ámbito municipal; competencia del concejo municipal y del alcalde municipal; intengibilidad e impugnación de convenios colectivos"
+  },
+  {
+   "id": "20870",
+   "numero": "C-309-2018",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Actas del concejo municipal. Funciones del secretario del concejo. El secretario puede ser asistido en sus funciones"
+  },
+  {
+   "id": "20879",
+   "numero": "C-313-2018",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de Goicoechea, permisos con goce de salario, improcedencia de otorgar este tipo de permiso a los miembros de la junta directiva de una asociación solidarista de empleados para reunirse en horas laborales, utilizando como sustento el ordinal 153 del código municipal. Se relaciona con lo"
+  },
+  {
+   "id": "20965",
+   "numero": "C-314-2018",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Anualidades en el sector público; municipalidades; reformas introducidas por la ley no. 9635"
+  },
+  {
+   "id": "21102",
+   "numero": "C-319-2018",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "corresponde alcalde autorizar las vacaciones y licencias del secretario del concejo municipal. Corresponde al concejo evaluar el desempeño de su secretario. Municipalidad de Turrialba"
+  },
+  {
+   "id": "21170",
+   "numero": "C-323-2018",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "No es procedente asignar un vehículo de uso discrecional al alcalde. Vehículo que use el alcalde municipal debe utilizar placa especial y debe estar rotulado. Automotor municipal. Municipalidad de San José"
+  },
+  {
+   "id": "20873",
+   "numero": "C-328-2018",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Pensiones del magisterio nacional. Imposibilidad de percibir simultáneamente salario y pensión. Excepciones. Banda municipal"
+  },
+  {
+   "id": "22055",
+   "numero": "C-016-2020",
+   "carpeta": "20 Control interno, probidad y transparencia",
+   "materia": "Control interno, probidad y transparencia",
+   "temas": "Generalidades sobre la admisibilidad de las consultas planteadas por el auditor interno; y sobre la donación de parcelas de la ley n° 2570: debe estar regulada por reglamento municipal"
+  },
+  {
+   "id": "21790",
+   "numero": "C-019-2020",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de Atenas. Manual de puestos. Experiencia profesional. Incorporación al colegio profesional. Experiencia requerida en puestos profesionales"
+  },
+  {
+   "id": "21830",
+   "numero": "C-021-2020",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "¿Es necesario para conciliar en proceso jurisdiccional la autorización del Concejo Municipal o puede hacerlo el Alcalde en virtud de ostentar la representación judicial y extrajudicial de la Municipalidad?"
+  },
+  {
+   "id": "21956",
+   "numero": "C-084-2020",
+   "carpeta": "10 Contratación pública",
+   "materia": "Contratación pública",
+   "temas": "Municipalidad de la Cruz. Personal de confianza. Parentesco. Contratación de familiares. Artículo 136 del código municipal"
+  },
+  {
+   "id": "22078",
+   "numero": "C-105-2020",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Recusación del alcalde municipal. Relación no jerárquica. Órgano superior supremo"
+  },
+  {
+   "id": "22223",
+   "numero": "C-133-2020",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "En general sobre la admisibilidad de las consultas de los auditores. Jurisprudencia de la Procuraduría sobre el libre acceso de la auditoria interna de las actas de los órganos colegiados. En orden a la aplicación del plazo del artículo 47 del código municipal. Función fiscalizadora y asesora de las"
+  },
+  {
+   "id": "22196",
+   "numero": "C-143-2020",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "En orden a la competencia del alcalde municipal para resolver los reclamos administrativos y la responsabilidad civil. Competencia del concejo municipal. Precedentes de la sección tercera del Tribunal Contencioso Administrativo sobre su competencia para conocer responsabilidad civil extracontractual"
+  },
+  {
+   "id": "22535",
+   "numero": "C-156-2020",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "En orden al proceso de transición para la instalación del gobierno municipal del cantón de Rio Cuarto. Coordinación del nuevo cantón con MIDEPLAN e IFAM, directorio provisional municipal, declaratoria de emergencia nacional por emergencia sanitaria decreto n° 42227 (covid-19), funcionamiento excepci"
+  },
+  {
+   "id": "21972",
+   "numero": "C-164-2020",
+   "carpeta": "08 Tributación municipal",
+   "materia": "Tributación municipal",
+   "temas": "Municipalidad de Desamparados. Régimen de zona franca, ley N° 7210"
+  },
+  {
+   "id": "22322",
+   "numero": "C-168-2020",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "En orden a la desintegración de un órgano colegiado por falta de nombramiento de uno de sus integrantes. Sobre la junta directiva de la junta administradora del servicio eléctrico municipal de Cartago. Funcionario de hecho"
+  },
+  {
+   "id": "22204",
+   "numero": "C-178-2020",
+   "carpeta": "18 Seguridad y gestión del riesgo",
+   "materia": "Seguridad y gestión del riesgo",
+   "temas": "El principio de continuidad de la actividad administrativa en un estado de emergencia sanitaria. La reglamentación de las sesiones virtuales del comité cantonal de la persona joven es competencia del respectivo consejo municipal. declaratoria de emergencia nacional por emergencia sanitaria decreto N"
+  },
+  {
+   "id": "22005",
+   "numero": "C-183-2020",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Vacaciones y cómputo del período mínimo; compensación de las vacaciones no disfrutadas; servidores públicos gobernantes –alcalde y vice-alcaldes-; jurisprudencia administrativa con eficacia general y normativa; auto-integración del ordenamiento jurídico administrativo ante la ausencia de norma escri"
+  },
+  {
+   "id": "22859",
+   "numero": "C-212-2020",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Municipalidad De Tibás. Calculo del impuesto de patente de los expendedores de combustible"
+  },
+  {
+   "id": "22860",
+   "numero": "C-217-2020",
+   "carpeta": "08 Tributación municipal",
+   "materia": "Tributación municipal",
+   "temas": "Municipalidad de Curridabat. Ley de Impuesto sobre el Valor Agregado N°6826"
+  },
+  {
+   "id": "22293",
+   "numero": "C-227-2020",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "La intervención de los regidores del concejo municipal de Goicoechea y el agotamiento de la discusión del tema esta normado por reglamento. Prerrogativas de los regidores municipales. Potestad de dirección del presidente del concejo municipal"
+  },
+  {
+   "id": "22139",
+   "numero": "C-238-2020",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Municipalidad de Desamparados. Licencia de maternidad. Sesiones del Concejo Municipal. Pago de dietas"
+  },
+  {
+   "id": "22282",
+   "numero": "C-241-2020",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Municipalidad de Siquirres. Ley de impuestos municipales del cantón de Siquirres”, establece una exoneración o exención del pago del impuesto de patente municipal al instituto nacional de seguros “INS”"
+  },
+  {
+   "id": "22298",
+   "numero": "C-246-2020",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Sobre el funcionamiento de los concejos de distrito y la participación del síndico suplente: órgano sometido a las normas generales de los órganos colegiados. Quorum estructural y funcional. Derecho de voto de los suplentes y limitación de participación"
+  },
+  {
+   "id": "22106",
+   "numero": "C-253-2020",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Ley 9329, Ley especial para la transferencia de competencias. Ley 9660, ley de movilidad y seguridad ciclística. Ley 8114 ley de simplificación y eficiencia tributarias. Artículos 84 y 85 del código municipal. Obligación de construcción y mantenimiento de aceras"
+  },
+  {
+   "id": "22174",
+   "numero": "C-259-2020",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de Flores. Prohibición para el ejercicio liberal de la profesión. Docencia. Actividades remuneradas. Fuera de jornada laboral"
+  },
+  {
+   "id": "22246",
+   "numero": "C-262-2020",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de San Carlos “Ley de fortalecimiento de las finanzas públicas N°9635”"
+  },
+  {
+   "id": "22123",
+   "numero": "C-268-2020",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Plan regulador costero. Concesión en zona pública. Zona pública. Zona marítimo terrestre"
+  },
+  {
+   "id": "22209",
+   "numero": "C-280-2020",
+   "carpeta": "20 Control interno, probidad y transparencia",
+   "materia": "Control interno, probidad y transparencia",
+   "temas": "En general sobre la admisibilidad de las consultas de los auditores. En relación con la comunicación electrónica de una convocatoria a sesión de una comisión municipal. Reglas aplicables a las comisiones municipales"
+  },
+  {
+   "id": "22180",
+   "numero": "C-307-2020",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Instrumento de Planificación. Plan maestro. Plan regulador costero. Reglamento a la ley de concesión y operación de marinas y atracaderos turísticos. Ley de zona marítimo terrestre. Propiedades privadas aledañas. Potestad expropiatoria. Ley de concesión y operación de marinas y atracaderos turístico"
+  },
+  {
+   "id": "22258",
+   "numero": "C-315-2020",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de Flores. Teoría del estado patrono único. Anualidades. Continuidad laboral. Artículo 413 del código de trabajo. Prescripción"
+  },
+  {
+   "id": "22260",
+   "numero": "C-331-2020",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de Mora. Ley de fortalecimiento de las finanzas públicas. Aumento salarial. Costo de vida. Empleados municipales"
+  },
+  {
+   "id": "22286",
+   "numero": "C-360-2020",
+   "carpeta": "12 Servicios municipales",
+   "materia": "Servicios municipales",
+   "temas": "Sobre la administración y operación del acueducto y alcantarillado municipal: traslado al AYA es un acto voluntario. Administración y operación de acueducto y alcantarillado nacional. Competencia del AYA. Traslado del sistema de saneamiento de aguas residuales. Principio de prestación conjunta"
+  },
+  {
+   "id": "22324",
+   "numero": "C-374-2020",
+   "carpeta": "18 Seguridad y gestión del riesgo",
+   "materia": "Seguridad y gestión del riesgo",
+   "temas": "La consulta no es admisible. La declaratoria de emergencia no exime a la municipalidad de cumplir los requisitos de admisibilidad cuyo cumplimiento es necesario para consultar a la Procuraduría general de la republica. Jurisprudencia de la Procuraduría General de la República sobre el funcionamiento"
+  },
+  {
+   "id": "22327",
+   "numero": "C-385-2020",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Los funcionarios municipales pueden ser asesores ocasionales de las comisiones municipales. Corresponde a la respectiva comisión municipal convocar a los funcionarios municipales que deban participar como asesores"
+  },
+  {
+   "id": "22408",
+   "numero": "C-386-2020",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Nulidad absoluta evidente y manifiesta. Municipalidad de Vázquez de Coronado. Órgano competente para la anulación de contratos administrativos originados en una relación de empleo público. Improcedencia de suscribir un contrato de prohibición"
+  },
+  {
+   "id": "22330",
+   "numero": "C-387-2020",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "En orden a la aplicación del principios de proporcionalidad representativa a la integración de las comisiones municipales"
+  },
+  {
+   "id": "22402",
+   "numero": "C-413-2020",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Existe un conflicto de intereses que impide que un regidor sea también integrante de una junta de educación o de una junta administrativa de un centro educativo. Deber de probidad"
+  },
+  {
+   "id": "22403",
+   "numero": "C-430-2020",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Funciones vicealcaldes y su retribución cuando suplen al alcalde"
+  },
+  {
+   "id": "22442",
+   "numero": "C-454-2020",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "En orden a la gestión de aclaración y adición del dictamen C-413-2020. Adición y aclaración de dictámenes, regidor y síndico como miembro de junta administrativa de centros educativos, el síndico puede participar en la deliberación de la junta administrativa de centros educativos"
+  },
+  {
+   "id": "22466",
+   "numero": "C-458-2020",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Otorgamiento licencias para la comercialización de bebidas con contenido alcohólico. Potestad reglamentaria municipal. Atribución del Concejo Municipal"
+  },
+  {
+   "id": "22476",
+   "numero": "C-475-2020",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Consulta JAPDEVA. Reorganización administrativa, financiera y operativa para asegurar su equilibrio financiero, su sostenibilidad y el cumplimiento de sus objetivos. Análisis ley 9764 “transforma la junta de administración portuaria y de desarrollo económico de la vertiente atlántica de costa rica ("
+  },
+  {
+   "id": "22515",
+   "numero": "C-007-2021",
+   "carpeta": "15 Infraestructura vial y obra pública",
+   "materia": "Infraestructura vial y obra pública",
+   "temas": "estado de emergencia habilita el uso de la maquinaria y recurso humano sufragado por la ley N° 8114. Destino específico de los recursos de la ley N° 8114. Efectos de la declaratoria de emergencia (“estado de sitio”). Principio de necesidad y urgencia. Legalidad extraordinaria (“de crisis”). Particip"
+  },
+  {
+   "id": "22551",
+   "numero": "C-017-2021",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Municipalidad de Abangares. Deducciones salariales. Artículo 44 ter de la ley contra la competencia y defensa efectiva del consumidor. Vigencia del Dictamen C-078-2020"
+  },
+  {
+   "id": "23316",
+   "numero": "C-018-2021",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Empresa de servicios públicos de Heredia. Impuesto de patente municipal"
+  },
+  {
+   "id": "22588",
+   "numero": "C-048-2021",
+   "carpeta": "19 Desarrollo social, cultura y deporte",
+   "materia": "Desarrollo social, cultura y deporte",
+   "temas": "Las personas jóvenes integrantes del comité cantonal de deportes y recreación tiene derecho a voz y a voto. Autonomía del derecho administrativo, interpretación de la norma administrativa art. 10 de la LGAP, sobre la ley n° 9633, principio de igualdad de los miembros de un órgano colegiado y sobre e"
+  },
+  {
+   "id": "22605",
+   "numero": "C-062-2021",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "El alcalde tiene la facultad de mocionar. Derecho de moción, voz y voto de los regidores municipales, potestad de iniciativa del alcalde"
+  },
+  {
+   "id": "22665",
+   "numero": "C-069-2021",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Concejo Municipal de Moravia. Órganos adscritos al Concejo Municipal. Creación de plazas"
+  },
+  {
+   "id": "22648",
+   "numero": "C-084-2021",
+   "carpeta": "19 Desarrollo social, cultura y deporte",
+   "materia": "Desarrollo social, cultura y deporte",
+   "temas": "Los representantes que integran al comité cantonal de deportes en representación de las organizaciones comunales, deben ser miembros de una de esas asociaciones. Naturaleza jurídica de los comités cantonales de deportes, pertenencia del representante al sector que integra un órgano colegiado"
+  },
+  {
+   "id": "23380",
+   "numero": "C-104-2021",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Consejo Municipal distrito de Colorado, Abangares. Impuesto de patente comercial e impuesto de patente nacional de licor"
+  },
+  {
+   "id": "22741",
+   "numero": "C-106-2021",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "IFAM. Nulidad absoluta evidente y manifiesta. Artículo 173 de la lgap. Nulidad de nombramiento"
+  },
+  {
+   "id": "22751",
+   "numero": "C-134-2021",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "En orden a la posibilidad legal de nombrar suplentes de los representantes de la asociación de concesionarios del depósito libre de Golfito, Poder Ejecutivo y de las municipalidades en la junta directiva de la JUDESUR. Instituto de la suplencia; abstención como causal de suplencia. Quorum estructura"
+  },
+  {
+   "id": "22778",
+   "numero": "C-139-2021",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Sesiones del Concejo Municipal. Comisiones municipales como órganos auxiliares. Orden del día. Dictamen previo. Deliberación. Dispensa de trámite"
+  },
+  {
+   "id": "22757",
+   "numero": "C-142-2021",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Municipalidad de Moravia, vacaciones alcalde y vicealcalde primero, compensación de vacaciones improcedencia mientras se mantenga vigente la relación de servicios con la municipalidad. Procedencia disfrute de vacaciones generadas (acumuladas) en el periodo cuatrienal anterior"
+  },
+  {
+   "id": "22753",
+   "numero": "C-148-2021",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Una comisión que se elige por mayoría absoluta y se integra por regidores propietarios. Constitución de la comisión municipal de accesibilidad; diferencia entre comisiones permanentes y comisión de accesibilidad"
+  },
+  {
+   "id": "22802",
+   "numero": "C-154-2021",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "La municipalidad no tiene competencia para restringir el horario de los establecimientos expendidores de bebidas alcohólicas. Obligación de coordinación interinstitucional en estado de emergencia nacional decretado"
+  },
+  {
+   "id": "22777",
+   "numero": "C-158-2021",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Modificaciones presupuestarias en las municipalidades. Aprobación por el alcalde. Competencia prevalente de la CRG. Normas técnicas sobre presupuesto público"
+  },
+  {
+   "id": "22769",
+   "numero": "C-163-2021",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Municipalidad de Barva. Incumplimiento de requisitos de admisibilidad para el trámite de consultas ante la Procuraduría General de la República. Caso concreto y revisión de actuaciones de la municipalidad -control de legalidad de actuaciones concretas que no resulta procedente"
+  },
+  {
+   "id": "22820",
+   "numero": "C-196-2021",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Caminos públicos. Vías para declarar caminos públicos. Red vial cantonal. Requisitos para declarar caminos públicos. Visado municipal no es vía para declarar caminos públicos"
+  },
+  {
+   "id": "23325",
+   "numero": "C-197-2021",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Municipalidad de Liberia. Se encuentran exentas las zonas francas del trámite y pago de patente municipal"
+  },
+  {
+   "id": "23326",
+   "numero": "C-202-2021",
+   "carpeta": "08 Tributación municipal",
+   "materia": "Tributación municipal",
+   "temas": "Municipalidad de Puriscal. Declaración del impuesto municipal"
+  },
+  {
+   "id": "22831",
+   "numero": "C-205-2021",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Servidores interinos y de confianza municipales, y el régimen consensual de la dedicación exclusiva"
+  },
+  {
+   "id": "22852",
+   "numero": "C-212-2021",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Urbanizaciones. Usos de suelo. Órgano municipal competente para aprobar urbanizaciones. Órgano competente para modificar zonificación de urbanizaciones. Reglamento de construcciones del INVU de aplicación supletoria"
+  },
+  {
+   "id": "22885",
+   "numero": "C-215-2021",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Requisitos de admisibilidad de las consultas. Legitimación para consultar. Regidores no pueden consultar sin acuerdo del concejo. Criterio legal. Caso concreto"
+  },
+  {
+   "id": "22921",
+   "numero": "C-230-2021",
+   "carpeta": "15 Infraestructura vial y obra pública",
+   "materia": "Infraestructura vial y obra pública",
+   "temas": "Municipalidad de Heredia. Red vial cantonal. Requisitos para la declaratoria de calle pública"
+  },
+  {
+   "id": "23358",
+   "numero": "C-235-2021",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Requisitos de admisibilidad de las consultas. Regidores no pueden consultar individualmente. Acuerdo del órgano colegiado. Claridad del cuestionamiento. Caso concreto. Competencia de otro órgano"
+  },
+  {
+   "id": "23327",
+   "numero": "C-245-2021",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Concejo municipal distrito de colorado. Aplicación de la ley n° 8173"
+  },
+  {
+   "id": "23328",
+   "numero": "C-252-2021",
+   "carpeta": "16 Catastro, valoración y bienes inmuebles",
+   "materia": "Catastro, valoración y bienes inmuebles",
+   "temas": "Municipalidad de San José. Cobro del impuesto de bienes inmuebles"
+  },
+  {
+   "id": "22948",
+   "numero": "C-264-2021",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Procedimiento para declarar la nulidad absoluta, evidente y manifiesta, artículo 173 LGAP. Potestad de la administración pública de anular un acto declarativo de derechos en vía administrativa. Imposibilidad de la Procuraduría de emitir el dictamen favorable requerido por la municipalidad de palmare"
+  },
+  {
+   "id": "22971",
+   "numero": "C-277-2021",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Nulidad absoluta, evidente y manifiesta; art. 173 de la ley general de la administración pública –LGAP-; omisión de formalidades sustanciales legalmente previstas que vician lo actuado: indeterminación del objeto y fin del procedimiento administrativo ordenado por el concejo municipal en este asunto"
+  },
+  {
+   "id": "23365",
+   "numero": "C-329-2021",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Requisitos de admisibilidad de las consultas. Alcalde que consulta en su condición personal. No atendemos consultas de particulares"
+  },
+  {
+   "id": "23148",
+   "numero": "C-005-2022",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "El quorum estructural necesario para que el Concejo municipal sesione, lo pueden conformar tanto regidores suplentes como propietarios"
+  },
+  {
+   "id": "23149",
+   "numero": "C-006-2022",
+   "carpeta": "16 Catastro, valoración y bienes inmuebles",
+   "materia": "Catastro, valoración y bienes inmuebles",
+   "temas": "Los órganos del estado no están sujetos al impuesto sobre bienes inmuebles"
+  },
+  {
+   "id": "23368",
+   "numero": "C-009-2022",
+   "carpeta": "16 Catastro, valoración y bienes inmuebles",
+   "materia": "Catastro, valoración y bienes inmuebles",
+   "temas": "Municipalidad de Alajuela. Análisis de ley de impuesto sobre bienes inmuebles, en concordancia con el artículo 4 inciso e), regulación que es previa a la ley n°8220 y sus reformas, y la ley n°8620"
+  },
+  {
+   "id": "23262",
+   "numero": "C-034-2022",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Manejo y disposición de bienes públicos. Autorización de donaciones a favor de las municipalidades. Imprenta nacional. Cobro obligatorio de tarifas por servicios"
+  },
+  {
+   "id": "23183",
+   "numero": "C-038-2022",
+   "carpeta": "19 Desarrollo social, cultura y deporte",
+   "materia": "Desarrollo social, cultura y deporte",
+   "temas": "Comité cantonal de deportes y recreación de Curridabat. Inadmisión parcial. Irretroactividad de la ley. Art. 34 constitución política. Reforma reglamentaria. Puestos administrativos eliminados. Estructura administrativa. Horario. Director deportivo"
+  },
+  {
+   "id": "23206",
+   "numero": "C-044-2022",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Municipalidad de Nicoya. Condonación de tributos por acuerdo municipal. Reserva de ley. Patentes de licores. Emergencia nacional"
+  },
+  {
+   "id": "23372",
+   "numero": "C-062-2022",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Zona marítimo terrestre. Zona pública. Permisos de uso en zona pública. Actividades temporales que no impliquen construcciones permanentes, que no impidan uso común ni afecten condiciones naturales"
+  },
+  {
+   "id": "23277",
+   "numero": "C-078-2022",
+   "carpeta": "16 Catastro, valoración y bienes inmuebles",
+   "materia": "Catastro, valoración y bienes inmuebles",
+   "temas": "Administración tributaria municipal. Tribunal fiscal administrativo. Contribuyentes. Impuestos. Declaración de bienes inmuebles. Procedimiento de cobro de multas. Recurso de apelación"
+  },
+  {
+   "id": "23458",
+   "numero": "C-083-2022",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "En general sobre la admisibilidad de las consultas planteadas por las auditorías internas. Sobre la obligación de obtener la patente municipal en el cantón de Acosta para vallas y anuncios publicitarios. Artículo 22 de ley Nº 8649"
+  },
+  {
+   "id": "23297",
+   "numero": "C-088-2022",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Nulidad absoluta, evidente y manifiesta. Artículo 173 LGAP. Licencia municipal"
+  },
+  {
+   "id": "23431",
+   "numero": "C-091-2022",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Existencia y quórum en los órganos colegiados. Participación de los regidores suplentes para asegurar la correcta integración del Órgano Colegiado. En la elección del directorio del concejo municipal únicamente pueden votar los regidores propietarios"
+  },
+  {
+   "id": "23355",
+   "numero": "C-093-2022",
+   "carpeta": "15 Infraestructura vial y obra pública",
+   "materia": "Infraestructura vial y obra pública",
+   "temas": "Artículo 2 bis ley de la ley general de caminos públicos. Derecho de vía legalmente constituido. Remoción de obstáculos y corta de árboles en derecho de vía sin autorización del SINAC"
+  },
+  {
+   "id": "23379",
+   "numero": "C-099-2022",
+   "carpeta": "16 Catastro, valoración y bienes inmuebles",
+   "materia": "Catastro, valoración y bienes inmuebles",
+   "temas": "régimen de zona franca. Exoneración de impuestos de bienes inmuebles y patentes. Pago indebido de tributos"
+  },
+  {
+   "id": "23451",
+   "numero": "C-113-2022",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Municipalidad de Vázquez de Coronado. Adición y aclaración. Dictamen c-386-2020. Nulidad absoluta evidente y manifiesta"
+  },
+  {
+   "id": "23460",
+   "numero": "C-114-2022",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Corresponde al Concejo Municipal autorizar las vacaciones y permisos del auditor interno. Asimismo, le corresponde al concejo municipal realizar la evaluación del auditor interno. Delegación del consejo municipal al alcalde sobre permisos y licencias del alcalde"
+  },
+  {
+   "id": "23415",
+   "numero": "C-117-2022",
+   "carpeta": "20 Control interno, probidad y transparencia",
+   "materia": "Control interno, probidad y transparencia",
+   "temas": "Municipalidad de Zarcero. Auditor interno. Requisitos de admisibilidad de las consultas. No se acredita relación entre lo consultado y el plan de trabajo de la auditoría. Artículo 4 de la ley orgánica de la Procuraduría General de la República (n.°6815)"
+  },
+  {
+   "id": "23979",
+   "numero": "C-148-2022",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Facultad de las municipalidades para construir aceras en sustitución de los munícipes. Cobro por construcción de aceras"
+  },
+  {
+   "id": "23526",
+   "numero": "C-164-2022",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Artículo 183 LGAP- Anulación en vía administrativa de un acto desfavorable a los intereses o derechos del administrado. Artículo 73 del reglamento para la gestión y administración del crédito de IFAM. Motivo y contenido del acto administrativo. Nulidad. Correcta redacción de acuerdos. Momento oportu"
+  },
+  {
+   "id": "23527",
+   "numero": "C-178-2022",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Reconsideración de dictámenes PGR. Requisitos. Interés público. No es una vía recursiva. Asuntos excepcionales. Instituciones autónomas. Autonomía acentuada con asiento constitucional. Universidades y municipalidades. Interpretación de las normas. Métodos"
+  },
+  {
+   "id": "23528",
+   "numero": "C-181-2022",
+   "carpeta": "14 Ordenamiento territorial y urbanismo",
+   "materia": "Ordenamiento territorial y urbanismo",
+   "temas": "Régimen jurídico de la zona marítimo terrestre: construcciones y servicios públicos. Órgano municipal competente en la demolición de construcciones en ZMT. Autorización acto previo; plan regulador costero. Distribución interna de competencias"
+  },
+  {
+   "id": "23570",
+   "numero": "C-215-2022",
+   "carpeta": "20 Control interno, probidad y transparencia",
+   "materia": "Control interno, probidad y transparencia",
+   "temas": "Municipalidad de Palmares. Auditoría interna. Generalidades sobre las consultas de los auditores. Auxilio de cesantía. Análisis de los artículos 155 inciso b) del código municipal y el 686 del código de trabajo. Funcionarios con contrato por servicios especiales"
+  },
+  {
+   "id": "23576",
+   "numero": "C-216-2022",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Concejo Municipal de Distrito de Cóbano, Zona Marítimo Terrestre. Concesión. Canon. Reembolso y pago por adelantado. Prescripción. Compensación. Enriquecimiento sin causa. Laguna normativa. Principios de autosuficiencia y auto integración del ordenamiento jurídico administrativo. Ley sobre la zona m"
+  },
+  {
+   "id": "23619",
+   "numero": "C-245-2022",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Alcaldía Municipal de Alajuela. Asociaciones cooperativas. Declaración de utilidad pública por el legislador. Impuesto sobre los bienes inmuebles. Supuesto de no sujeción. Diferencia con la exención tributaria. Ley de asociaciones cooperativas. Artículo 63 del código de normas y procedimientos tribu"
+  },
+  {
+   "id": "23924",
+   "numero": "C-251-2022",
+   "carpeta": "09 Contabilidad, tesorería y patrimonio",
+   "materia": "Contabilidad, tesorería y patrimonio",
+   "temas": "Acto traslativo de dominio gratuito. Donación. Acto complejo notarial. Escritura pública donación. Requisitos de la donación. Donación municipalidades"
+  },
+  {
+   "id": "23643",
+   "numero": "C-252-2022",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Municipalidad de Goicoechea. Consulta no cumple con los requisitos de admisibilidad. Dictamen C-017-2021 del 21 de enero del 2021, se mantiene vigente, especialmente por el aval constitucional dado recientemente a la normativa en él aludida y en los términos establecidos por la sala constitucional, "
+  },
+  {
+   "id": "23666",
+   "numero": "C-263-2022",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Solicitud de reconsideración. Concejos municipales de distrito. Potestad tributaria. Alcances y límites de la administración de tributos por parte de los concejos municipales de distrito"
+  },
+  {
+   "id": "23718",
+   "numero": "C-288-2022",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Concejo Municipal de Cartago. Nulidad absoluta, evidente y manifiesta. Artículo 173 de la ley general de administración pública. Debido proceso. Omisión de aportar el expediente administrativo"
+  },
+  {
+   "id": "23750",
+   "numero": "C-006-2023",
+   "carpeta": "20 Control interno, probidad y transparencia",
+   "materia": "Control interno, probidad y transparencia",
+   "temas": "Requisitos de admisibilidad de consultas. Plan de trabajo de la auditoría municipal"
+  },
+  {
+   "id": "23776",
+   "numero": "C-021-2023",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Requisitos de admisibilidad de consultas. Ligamen de la consulta con el plan de trabajo de la Auditoría Municipal"
+  },
+  {
+   "id": "23785",
+   "numero": "C-023-2023",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "municipalidad de buenos aires. Funcionarios interinos. Vacaciones progresivas. Artículos 155 inciso e) del código municipal. Interpretación conforme a la constitución del numeral 127 del mismo cuerpo normativo"
+  },
+  {
+   "id": "23806",
+   "numero": "C-034-2023",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Municipalidad de Siquirres. Mecanismo de reposición de expedientes, ante un suceso de fuerza mayor como inundación, incendio, extravío. Art. 25.3 CPC. Principio de derecho administrativo de preservación del acto, artículos 168 y 186 LGAP. Principio “in dubio pro administrado”"
+  },
+  {
+   "id": "23855",
+   "numero": "C-035-2023",
+   "carpeta": "20 Control interno, probidad y transparencia",
+   "materia": "Control interno, probidad y transparencia",
+   "temas": "Requisitos de admisibilidad de consultas. Plan de trabajo de la Auditoría Municipal"
+  },
+  {
+   "id": "24940",
+   "numero": "C-043-2023",
+   "carpeta": "08 Tributación municipal",
+   "materia": "Tributación municipal",
+   "temas": "Municipalidad de Acosta. Reconsideración dictamen C-083-2022 del 21 de abril del 2022.tarifa de impuestos municipales. Instalación de anuncios y rótulos"
+  },
+  {
+   "id": "23861",
+   "numero": "C-056-2023",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "IFAM. Municipalidades. Préstamos para construcción de obras y servicios municipales. Compra de deudas bancarias por parte del IFAM. Poder de reglamentación"
+  },
+  {
+   "id": "23833",
+   "numero": "C-058-2023",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Procedimiento para declarar la nulidad absoluta, evidente y manifiesta, artículo 173 LGAP. Potestad de la administración pública de anular un acto declarativo de derechos en vía administrativa. Imposibilidad de la procuraduría de emitir el dictamen favorable requerido por la Municipalidad de Cartago"
+  },
+  {
+   "id": "23849",
+   "numero": "C-067-2023",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Municipalidad de Cartago. Consultante concejo municipal. Sobre la figura del contador municipal. Artículos 13 inciso f), 52, 133 y 161 del código municipal. Se reafirma jurisprudencia administrativa, en el sentido de que el cargo de contador municipal depende del Concejo Municipal y, en esa condició"
+  },
+  {
+   "id": "23864",
+   "numero": "C-081-2023",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Concejo municipal distrito de Peñas Blancas. Tema vacaciones pendientes del intendente municipal, correspondiente a períodos anteriores. Criterios de admisibilidad de las consultas. Incumplimiento de 4 requisitos. No fue planteada por la persona competente. No se adjuntó el acuerdo del concejo ni el"
+  },
+  {
+   "id": "23946",
+   "numero": "C-101-2023",
+   "carpeta": "01 Autonomía y régimen municipal",
+   "materia": "Autonomía y régimen municipal",
+   "temas": "Acceso al agua potable como derecho fundamental. Permiso de uso. Título precario sobre zona maritimo terrestre. Instituto costarricense de acueductos y alcantarillados y sus obligaciones. Requisitos para acceso al agua potable. Potestad reglamentaria"
+  },
+  {
+   "id": "24068",
+   "numero": "C-165-2023",
+   "carpeta": "17 Licencias comerciales y desarrollo económico",
+   "materia": "Licencias comerciales y desarrollo económico",
+   "temas": "Empresa De Servicios Públicos de Heredia (ESPH). Pago patente municipal por la prestación de servicios públicos. Asunto consultado ya había sido evacuado por la procuraduría en el dictamen c-018-2021"
+  },
+  {
+   "id": "24084",
+   "numero": "C-190-2023",
+   "carpeta": "11 Empleo público municipal",
+   "materia": "Empleo público municipal",
+   "temas": "Juntas de educación. Competencia de los integrantes del consejo municipal para el nombramiento de los miembros de las juntas de educación. Integración de la terna como requisito previo. Potestad de las direcciones regionales"
+  },
+  {
+   "id": "24182",
+   "numero": "C-219-2023",
+   "carpeta": "19 Desarrollo social, cultura y deporte",
+   "materia": "Desarrollo social, cultura y deporte",
+   "temas": "Representantes juveniles ante los comités cantonales y recreación. Imposibilidad de ocupar los puestos de presidente, vicepresidente y tesorero"
+  },
+  {
+   "id": "24141",
+   "numero": "C-241-2023",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Zona marítimo terrestre. Permisos de uso en reglamentos emitidos por concejos municipales"
+  },
+  {
+   "id": "24296",
+   "numero": "C-056-2024",
+   "carpeta": "16 Catastro, valoración y bienes inmuebles",
+   "materia": "Catastro, valoración y bienes inmuebles",
+   "temas": "Declaratoria de emergencia cantonal. Valoración técnica del municipio. Declaratoria de emergencia del poder ejecutivo. Destino de recursos en caso de emergencia"
+  },
+  {
+   "id": "24320",
+   "numero": "C-060-2024",
+   "carpeta": "03 Alcaldía",
+   "materia": "Alcaldía",
+   "temas": "Requisitos de admisibilidad de la consulta. Investidura formal como alcalde para plantear consultas. Consulta formulada por un alcalde electo"
+  },
+  {
+   "id": "24372",
+   "numero": "C-077-2024",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Consulta formulada por un regidor. Requisitos de admisibilidad de la consulta. Legitimación de un órgano colegiado para plantear consultas"
+  },
+  {
+   "id": "24373",
+   "numero": "C-078-2024",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Consulta formulada por un regidor. Requisitos de admisibilidad de la consulta. Legitimación de un órgano colegiado para plantear consultas"
+  },
+  {
+   "id": "24673",
+   "numero": "C-246-2024",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Consulta formulada por un regidor. Requisitos de admisibilidad de la consulta. Legitimación de un órgano colegiado para plantear consultas. Las consultas deben plantearse en términos generales. El objeto de la consulta no debe estar relacionado con asuntos de interés particular o personal del funcio"
+  },
+  {
+   "id": "24714",
+   "numero": "C-268-2024",
+   "carpeta": "05 Legalidad, reglamentos y procedimiento",
+   "materia": "Legalidad, reglamentos y procedimiento",
+   "temas": "Confusión entre recurso extraordinario de revisión y el procedimiento del artículo 173 de la LGAP. Dictado resolución municipal debe apegarse al artículo 166 del Código Municipal"
+  },
+  {
+   "id": "24966",
+   "numero": "C-098-2025",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Nulidad absoluta, evidente y manifiesta -art. 173 de la LGAP-. Inadmisible porque no fue el concejo municipal, sino el alcalde, el que ordenó la apertura y delegó la instrucción del procedimiento ordinario"
+  },
+  {
+   "id": "24967",
+   "numero": "C-099-2025",
+   "carpeta": "02 Concejo Municipal",
+   "materia": "Concejo Municipal",
+   "temas": "Nulidad absoluta, evidente y manifiesta -art. 173 de la LGAP-. Inadmisible porque no fue el concejo municipal, sino el alcalde, el que ordenó la apertura y delegó la instrucción del procedimiento ordinario"
   }
  ]
 }
