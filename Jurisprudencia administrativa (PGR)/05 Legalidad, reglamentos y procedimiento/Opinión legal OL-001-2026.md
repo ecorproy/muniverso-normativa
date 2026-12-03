@@ -1,15 +1,11 @@
 ---
-numero: "C-017-2026"
-tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/01/2026"
-consultante: "Zúñiga Retana Carolina"
-institucion: "Municipalidad de Aserrí"
+numero: "OL-001-2026"
+tipo: "Opinión legal de la Procuraduría General de la República"
+fecha: "25/05/2026"
 materia: "Legalidad, reglamentos y procedimiento"
-temas: "convenio"
-enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25405&param2=0"
-descargado: "2026-11-17"
+nota: "Texto recuperado de un archivo con el número equivocado; sin ficha de SINALEVI."
 ---
-# Dictamen C-017-2026
+# Opinión legal OL-001-2026
 
 Opinión Legal : 001 - del 25/05/2026
 
