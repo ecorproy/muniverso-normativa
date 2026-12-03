@@ -1,0 +1,43 @@
+name: Resoluciones del TSE por tema
+
+# Baja resoluciones del Tribunal Supremo de Elecciones desde su sitio oficial, una cada 20 segundos, a partir de las
+# semillas (herramientas/tse_semillas.json) y de las resoluciones que cada una cita. Solo temas municipales: credenciales
+# de regidurías, sindicaturas, alcaldías y vicealcaldías; violencia política; paridad de género.
+# Si el sitio pide su verificación anti-robots, se detiene sin evadirla y sigue al día siguiente. Reanudable (tse_estado.json).
+on:
+  schedule:
+    - cron: "17 8 * * *"
+  push:
+    paths:
+      - herramientas/tse_semillas.json
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: normativa-tse
+  cancel-in-progress: false
+
+jobs:
+  tse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Descarga desde www.tse.go.cr/juris
+        env:
+          MINUTOS: "270"
+        run: python herramientas/tse_resoluciones.py --max 900 --pausa 20 | tee herramientas/ultimo_tse.md
+      - name: Guardar cambios
+        if: always()
+        run: |
+          git config user.name "Muniverso (resoluciones TSE)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A "Jurisprudencia electoral (TSE)" herramientas/tse_estado.json herramientas/ultimo_tse.md
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -q -m "Resoluciones del TSE por tema" -m "$(tail -n 2 herramientas/ultimo_tse.md)"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push && exit 0; echo "push falló, reintento $i"; sleep $((i * 20)); done; exit 1
