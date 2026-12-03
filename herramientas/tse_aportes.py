@@ -16,11 +16,24 @@ import tse_resoluciones as T  # noqa: E402
 
 BANDEJA = os.environ.get("APORTES_URL", "https://tuvztydhamkictiiqzkd.supabase.co/functions/v1/muniverso-aportes")
 ESTADO = os.path.join(T.RAIZ, "herramientas", "tse_aportes_estado.json")
-OTROS = "Otros temas"
+PENDIENTES = os.path.join(T.RAIZ, "herramientas", "tse_pendientes.json")
+LOTE = 300          # resoluciones que el teléfono baja por día, como máximo
+INTENTOS = 3        # publicaciones de la lista sin que llegue: se da por no hallada
 
 
 def main():
     est = T.cargar(ESTADO, {"desde": 0, "publicadas": 0, "rechazadas": 0})
+    rastreo = T.cargar(T.ESTADO, {"cola": [], "vistos": {}, "guardados": {}})
+    rastreo.setdefault("intentos", {})
+    conocidas = {}
+    for s in T.cargar(T.SEMILLAS, []):
+        m = T.CODIGO.search(s)
+        if m:
+            c = T.codigo_canonico(*m.groups())
+            if s.startswith("https://"):
+                conocidas[c] = s.split("?")[0]
+            if c not in rastreo["vistos"] and c not in rastreo["cola"]:
+                rastreo["cola"].insert(0, c)
     nuevas = rechazadas = 0
     while True:
         req = urllib.request.Request(f"{BANDEJA}?desde={est['desde']}", headers={"User-Agent": "Muniverso (aportes del TSE)"})
@@ -39,14 +52,46 @@ def main():
             codigo = T.codigo_canonico(*m.groups())
             texto = cuerpo.strip()
             asu = T.asunto(texto)
-            temas = T.clasificar(texto, asu) or [OTROS]
-            T.guardar(codigo, enlace.group(1).split("?")[0], texto, asu, temas)
+            temas = T.clasificar(texto, asu)
+            if codigo in rastreo["cola"]:
+                rastreo["cola"].remove(codigo)
+            rastreo["intentos"].pop(codigo, None)
+            if not temas:   # de otro tema: no se publica ni se siguen sus citas
+                rastreo["vistos"][codigo] = "otro tema"
+                continue
+            rastreo["guardados"][codigo] = T.guardar(codigo, enlace.group(1).split("?")[0], texto, asu, temas)
+            rastreo["vistos"][codigo] = temas[0]
             nuevas += 1
+            for c in T.CODIGO.finditer(texto):     # las resoluciones que cita pasan a la lista por bajar
+                d = T.codigo_canonico(*c.groups())
+                if d != codigo and d not in rastreo["vistos"] and d not in rastreo["cola"]:
+                    rastreo["cola"].append(d)
+    # Lista pública para los teléfonos: las primeras de la cola, con sus direcciones posibles. Las que no llegan
+    # después de varias publicaciones se dan por no halladas.
+    # Los intentos se cuentan una vez por día (el flujo corre cada hora; el teléfono baja una vez al día).
+    hoy = __import__("datetime").date.today().isoformat()
+    nuevo_dia = rastreo.get("dia_lista") != hoy
+    rastreo["dia_lista"] = hoy
+    lista = []
+    for c in list(rastreo["cola"]):
+        if len(lista) >= LOTE:
+            break
+        n = rastreo["intentos"].get(c, 0)
+        if n >= INTENTOS:
+            rastreo["cola"].remove(c); rastreo["vistos"][c] = "no hallada"; rastreo["intentos"].pop(c, None)
+            continue
+        if nuevo_dia:
+            rastreo["intentos"][c] = n + 1
+        lista.append({"codigo": c, "urls": T.urls(c, conocidas)})
+    with open(PENDIENTES, "w", encoding="utf-8") as f:
+        json.dump({"actualizado": __import__("datetime").datetime.now(__import__("datetime").timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "pendientes": lista}, f, ensure_ascii=False, indent=0)
+    with open(T.ESTADO, "w", encoding="utf-8") as f:
+        json.dump(rastreo, f, ensure_ascii=False, indent=0, sort_keys=True)
     est["publicadas"] += nuevas
     est["rechazadas"] += rechazadas
     with open(ESTADO, "w", encoding="utf-8") as f:
         json.dump(est, f, ensure_ascii=False, indent=1)
-    print(f"Aportes publicados: {nuevas} · rechazados: {rechazadas} · último id: {est['desde']}")
+    print(f"Aportes publicados: {nuevas} · rechazados: {rechazadas} · último id: {est['desde']} · por bajar: {len(rastreo['cola'])} (lista de hoy: {len(lista)})")
 
 
 if __name__ == "__main__":

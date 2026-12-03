@@ -1,7 +1,8 @@
 name: Aportes del TSE
 
 # Publica cada hora las resoluciones del TSE que la app Muniverso bajó en los teléfonos (bandeja de solo lectura del
-# servidor de Muniverso), clasificadas por tema en «Jurisprudencia electoral (TSE)/<tema>/».
+# servidor de Muniverso), clasificadas por tema en «Jurisprudencia electoral (TSE)/<tema>/», y mantiene la lista
+# herramientas/tse_pendientes.json que los teléfonos bajan solos cada día (semillas + resoluciones citadas).
 on:
   schedule:
     - cron: "41 * * * *"
@@ -29,7 +30,7 @@ jobs:
         run: |
           git config user.name "Muniverso (aportes TSE)"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A "Jurisprudencia electoral (TSE)" herramientas/tse_aportes_estado.json
+          git add -A "Jurisprudencia electoral (TSE)" herramientas/tse_aportes_estado.json herramientas/tse_estado.json herramientas/tse_pendientes.json
           if git diff --cached --quiet; then echo "Sin aportes nuevos"; exit 0; fi
           git commit -q -m "Aportes del TSE desde la app" -m "$(cat herramientas/ultimo_tse_aportes.md)"
           for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push && exit 0; echo "push falló, reintento $i"; sleep $((i * 20)); done; exit 1
