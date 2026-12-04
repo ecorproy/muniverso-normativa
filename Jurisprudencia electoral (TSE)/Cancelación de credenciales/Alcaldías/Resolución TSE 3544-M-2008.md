@@ -17,7 +17,7 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/3544-M-2008.HTM"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Credenciales y cargos de elección popular; Concejo Municipal; Control interno, probidad y transparencia; Alcaldía; Empleo público municipal"
+fondo: "Credenciales y cargos de elección popular; Control interno, probidad y transparencia; Concejo Municipal; Alcaldía; Empleo público municipal"
 
 ---
 # Resolución N.° 3544-M-2008 del Tribunal Supremo de Elecciones

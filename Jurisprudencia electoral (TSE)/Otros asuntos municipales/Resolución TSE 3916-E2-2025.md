@@ -17,7 +17,7 @@ temas: "Otros asuntos municipales"
 enlace: "https://www.tse.go.cr/juris/electorales/3916-E2-2025.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Partidos y procesos internos; Paridad y participación política"
+fondo: "Partidos y procesos internos"
 
 ---
 # Resolución N.° 3916-E2-2025 del Tribunal Supremo de Elecciones
