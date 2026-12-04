@@ -39,15 +39,20 @@ class Detener(Exception):
 
 
 def pedir(ruta, cuerpo):
-    """Una petición; si el sitio corta la conexión, espera 2 minutos y lo intenta una sola vez más antes de detenerse."""
+    """Una petición. Si el sitio corta la conexión, espera 2 minutos y reintenta una vez; en toda la tanda, a lo sumo 6 esperas."""
+    global ESPERAS
     try:
         return _pedir(ruta, cuerpo)
     except Detener as e:
-        if "sin conexión" not in str(e):
+        if "sin conexión" not in str(e) or ESPERAS >= 6:
             raise
+        ESPERAS += 1
         print(f"(pausa de 2 minutos: {e})", flush=True)
         time.sleep(120)
         return _pedir(ruta, cuerpo)
+
+
+ESPERAS = 0
 
 
 def _pedir(ruta, cuerpo):
