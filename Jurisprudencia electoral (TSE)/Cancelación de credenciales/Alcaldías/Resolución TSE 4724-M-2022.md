@@ -14,7 +14,7 @@ causal: "Condena penal o inhabilitación"
 resultado: "Se cancela la credencial"
 municipalidad: "San Carlos"
 temas: "Cancelación de credenciales"
-enlace: "https://www.tse.go.cr/juris/relevantes/4724-M-2022.html"
+enlace: "https://www.tse.go.cr/juris/municipales/4724-M-2022.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
 ---
