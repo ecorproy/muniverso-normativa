@@ -22,8 +22,8 @@ Total: 207 · actualizado 2026-12-04
 | [TCA 2187-2024](Veto%20municipal/TCA%202187-2024.md) | 2024-04-05 | Pérez Zeledón | Sin lugar (se rechaza o confirma) | 230028441027CA |
 | [TCA 861-2024](Veto%20municipal/TCA%20861-2024.md) | 2024-02-14 | Puriscal | Sin lugar (se rechaza o confirma) | 200050261027CA |
 | [TCA 293-2023](Veto%20municipal/TCA%20293-2023.md) | 2023-07-06 | Goicoechea | Inadmisible | 210077421027CA |
-| [TCA 264-2023](Veto%20municipal/TCA%20264-2023.md) | 2023-06-28 | Liberia | Inadmisible | 230035141027CA |
 | [TCA 265-2023](Veto%20municipal/TCA%20265-2023.md) | 2023-06-28 | Liberia | Inadmisible | 230035131027CA |
+| [TCA 264-2023](Veto%20municipal/TCA%20264-2023.md) | 2023-06-28 | Liberia | Inadmisible | 230035141027CA |
 | [TCA Sección III 243-2023](Veto%20municipal/TCA%20Sección%20III%20243-2023.md) | 2023-06-15 | San Rafael | Con lugar (se acoge) | 210008841027CA |
 | [TCA 145-2023](Veto%20municipal/TCA%20145-2023.md) | 2023-04-19 | Paquera | Inadmisible | 230020791027CA |
 | [TCA Sección III 380-2022](Veto%20municipal/TCA%20Sección%20III%20380-2022.md) | 2022-08-30 | La Unión | Sin lugar (se rechaza o confirma) | 220029431027CA |
@@ -51,17 +51,17 @@ Total: 207 · actualizado 2026-12-04
 | [TCA Sección III 620-2019](Veto%20municipal/TCA%20Sección%20III%20620-2019.md) | 2019-11-27 | Alajuela | Sin lugar (se rechaza o confirma) | 180064261027CA |
 | [TCA Sección III 498-2019](Veto%20municipal/TCA%20Sección%20III%20498-2019.md) | 2019-09-25 | Goicoechea | Inadmisible | 190029011027CA |
 | [TCA Sección III 473-2019](Veto%20municipal/TCA%20Sección%20III%20473-2019.md) | 2019-09-20 | La Unión | Inadmisible | 180074681027CA |
-| [TCA Sección III 426-2019](Veto%20municipal/TCA%20Sección%20III%20426-2019.md) | 2019-08-30 | Quepos | Inadmisible | 190026061027CA |
-| [TCA Sección III 455-2019](Veto%20municipal/TCA%20Sección%20III%20455-2019.md) | 2019-08-30 | Paraíso | Sin lugar (se rechaza o confirma) | 170104831027CA |
 | [TCA Sección III 447-2019](Veto%20municipal/TCA%20Sección%20III%20447-2019.md) | 2019-08-30 | Moravia | Inadmisible | 180055341027CA |
-| [TCA Sección III 401-2019](Veto%20municipal/TCA%20Sección%20III%20401-2019.md) | 2019-07-31 | Montes de Oca | Con lugar (se acoge) | 180113611027CA |
+| [TCA Sección III 455-2019](Veto%20municipal/TCA%20Sección%20III%20455-2019.md) | 2019-08-30 | Paraíso | Sin lugar (se rechaza o confirma) | 170104831027CA |
+| [TCA Sección III 426-2019](Veto%20municipal/TCA%20Sección%20III%20426-2019.md) | 2019-08-30 | Quepos | Inadmisible | 190026061027CA |
 | [TCA Sección III 402-2019](Veto%20municipal/TCA%20Sección%20III%20402-2019.md) | 2019-07-31 | Nandayure | Sin lugar (se rechaza o confirma) | 190021291027CA |
+| [TCA Sección III 401-2019](Veto%20municipal/TCA%20Sección%20III%20401-2019.md) | 2019-07-31 | Montes de Oca | Con lugar (se acoge) | 180113611027CA |
 | [TCA Sección III 395-2019](Veto%20municipal/TCA%20Sección%20III%20395-2019.md) | 2019-07-31 | Paraíso | Inadmisible | 180055241027CA |
 | [TCA Sección III 364-2019](Veto%20municipal/TCA%20Sección%20III%20364-2019.md) | 2019-07-24 | La Cruz | Mal elevado | 170114231027CA |
 | [TCA Sección III 145-2019](Veto%20municipal/TCA%20Sección%20III%20145-2019.md) | 2019-03-22 | Palmares | Inadmisible | 180097181027CA |
 | [TCA Sección III 143-2019](Veto%20municipal/TCA%20Sección%20III%20143-2019.md) | 2019-03-21 | Moravia | Inadmisible | 180080011027CA |
-| [TCA Sección III 576-2018](Veto%20municipal/TCA%20Sección%20III%20576-2018.md) | 2018-11-30 | Sarchí | Con lugar (se acoge) | 170100241027CA |
 | [TCA Sección III 574-2018](Veto%20municipal/TCA%20Sección%20III%20574-2018.md) | 2018-11-30 | La Unión | Sin lugar (se rechaza o confirma) | 180051531027CA |
+| [TCA Sección III 576-2018](Veto%20municipal/TCA%20Sección%20III%20576-2018.md) | 2018-11-30 | Sarchí | Con lugar (se acoge) | 170100241027CA |
 | [TCA 453-2018](Veto%20municipal/TCA%20453-2018.md) | 2018-09-26 | La Unión | Inadmisible | 180051551027CA |
 | [TCA Sección III 298-2018](Veto%20municipal/TCA%20Sección%20III%20298-2018.md) | 2018-07-09 | Goicoechea | Inadmisible | 170101471027CA |
 | [TCA Sección III 257-2018](Veto%20municipal/TCA%20Sección%20III%20257-2018.md) | 2018-06-27 | Belén | Inadmisible | 180029451027CA |
@@ -70,13 +70,13 @@ Total: 207 · actualizado 2026-12-04
 | [TCA Sección III 187-2018](Veto%20municipal/TCA%20Sección%20III%20187-2018.md) | 2018-04-30 | Liberia | Con lugar (se acoge) | 170119971027CA |
 | [TCA Sección III 189-2018](Veto%20municipal/TCA%20Sección%20III%20189-2018.md) | 2018-04-30 | Nicoya | Con lugar (se acoge) | 170114431027CA |
 | [TCA 160-2018](Veto%20municipal/TCA%20160-2018.md) | 2018-04-19 | Sarchí | Inadmisible | 180023691027CA |
+| [TCA Sección III 426-2017](Veto%20municipal/TCA%20Sección%20III%20426-2017.md) | 2017-10-31 | Pococí | Sin lugar (se rechaza o confirma) | 170045131027CA |
 | [TCA Sección III 430-2017](Veto%20municipal/TCA%20Sección%20III%20430-2017.md) | 2017-10-31 | La Cruz | Improcedente | 170065331027CA |
 | [TCA Sección III 437-2017](Veto%20municipal/TCA%20Sección%20III%20437-2017.md) | 2017-10-31 | Oreamuno | Con lugar (se acoge) | 170074771027CA |
-| [TCA Sección III 427-2017](Veto%20municipal/TCA%20Sección%20III%20427-2017.md) | 2017-10-31 | Sarchí | Sin lugar (se rechaza o confirma) | 170090601027CA |
-| [TCA Sección III 426-2017](Veto%20municipal/TCA%20Sección%20III%20426-2017.md) | 2017-10-31 | Pococí | Sin lugar (se rechaza o confirma) | 170045131027CA |
 | [TCA Sección III 436-2017](Veto%20municipal/TCA%20Sección%20III%20436-2017.md) | 2017-10-31 | La Cruz | Sin lugar (se rechaza o confirma) | 170051091027CA |
-| [TCA Sección III 355-2017](Veto%20municipal/TCA%20Sección%20III%20355-2017.md) | 2017-08-31 | Liberia | Sin lugar (se rechaza o confirma) | 170042431027CA |
+| [TCA Sección III 427-2017](Veto%20municipal/TCA%20Sección%20III%20427-2017.md) | 2017-10-31 | Sarchí | Sin lugar (se rechaza o confirma) | 170090601027CA |
 | [TCA Sección III 353-2017](Veto%20municipal/TCA%20Sección%20III%20353-2017.md) | 2017-08-31 | Matina | Con lugar (se acoge) | 170032881027CA |
+| [TCA Sección III 355-2017](Veto%20municipal/TCA%20Sección%20III%20355-2017.md) | 2017-08-31 | Liberia | Sin lugar (se rechaza o confirma) | 170042431027CA |
 | [TCA Sección III 514-2016](Veto%20municipal/TCA%20Sección%20III%20514-2016.md) | 2016-11-28 | Coto Brus | Inadmisible | 160079101027CA |
 | [TCA Sección III 458-2016](Veto%20municipal/TCA%20Sección%20III%20458-2016.md) | 2016-10-21 | Escazú | Inadmisible | 160043411027CA |
 | [TCA Sección III 391-2016](Veto%20municipal/TCA%20Sección%20III%20391-2016.md) | 2016-09-09 | Alvarado | Inadmisible | 160056971027CA |
@@ -90,16 +90,16 @@ Total: 207 · actualizado 2026-12-04
 | [TCA Sección III 313-2016](Veto%20municipal/TCA%20Sección%20III%20313-2016.md) | 2016-06-14 | Escazú | Otro | 160052041027CA |
 | [TCA Sección III 197-2016](Veto%20municipal/TCA%20Sección%20III%20197-2016.md) | 2016-05-25 | Nicoya | Inadmisible | 160034921027CA |
 | [TCA Sección III 168-2016](Veto%20municipal/TCA%20Sección%20III%20168-2016.md) | 2016-05-13 | Moravia | Sin lugar (se rechaza o confirma) | 150110971027CA |
-| [TCA Sección III 163-2016](Veto%20municipal/TCA%20Sección%20III%20163-2016.md) | 2016-04-29 | Escazú | Sin lugar (se rechaza o confirma) | 150058421027CA |
 | [TCA Sección III 162-2016](Veto%20municipal/TCA%20Sección%20III%20162-2016.md) | 2016-04-29 | Moravia | Sin lugar (se rechaza o confirma) | 150101751027CA |
+| [TCA Sección III 163-2016](Veto%20municipal/TCA%20Sección%20III%20163-2016.md) | 2016-04-29 | Escazú | Sin lugar (se rechaza o confirma) | 150058421027CA |
 | [TCA Sección III 150-2016](Veto%20municipal/TCA%20Sección%20III%20150-2016.md) | 2016-04-28 | Goicoechea | Inadmisible | 160016931027CA |
 | [TCA Sección III 135-2016](Veto%20municipal/TCA%20Sección%20III%20135-2016.md) | 2016-04-21 | Escazú | Inadmisible | 160025381027CA |
 | [TCA Sección III 578-2015](Veto%20municipal/TCA%20Sección%20III%20578-2015.md) | 2015-11-30 | Buenos Aires | Sin lugar (se rechaza o confirma) | 140101911027CA |
 | [TCA Sección III 577-2015](Veto%20municipal/TCA%20Sección%20III%20577-2015.md) | 2015-11-30 | Alvarado | Sin lugar (se rechaza o confirma) | 150020141027CA |
 | [TCA Sección III 561-2015](Veto%20municipal/TCA%20Sección%20III%20561-2015.md) | 2015-11-18 | Alvarado | Inadmisible | 150089861027CA |
 | [TCA Sección III 557-2015](Veto%20municipal/TCA%20Sección%20III%20557-2015.md) | 2015-11-17 | Goicoechea | Inadmisible | 150086671027CA |
-| [TCA Sección III 533-2015](Veto%20municipal/TCA%20Sección%20III%20533-2015.md) | 2015-10-30 | Garabito | Con lugar (se acoge) | 150056871027CA |
 | [TCA Sección III 535-2015](Veto%20municipal/TCA%20Sección%20III%20535-2015.md) | 2015-10-30 | Siquirres | Con lugar (se acoge) | 150054851027CA |
+| [TCA Sección III 533-2015](Veto%20municipal/TCA%20Sección%20III%20533-2015.md) | 2015-10-30 | Garabito | Con lugar (se acoge) | 150056871027CA |
 | [TCA Sección III 512-2015](Veto%20municipal/TCA%20Sección%20III%20512-2015.md) | 2015-10-22 | Nicoya | Inadmisible | 140100291027CA |
 | [TCA Sección III 500-2015](Veto%20municipal/TCA%20Sección%20III%20500-2015.md) | 2015-10-08 | Liberia | Inadmisible | 150079441027CI |
 | [TCA Sección III 481-2015](Veto%20municipal/TCA%20Sección%20III%20481-2015.md) | 2015-09-30 | Orotina | Sin lugar (se rechaza o confirma) | 150033841027CA |
@@ -116,10 +116,10 @@ Total: 207 · actualizado 2026-12-04
 | [TCA Sección III 508-2014](Veto%20municipal/TCA%20Sección%20III%20508-2014.md) | 2014-10-22 | Santa Ana | Sin lugar (se rechaza o confirma) | 140070521027CA |
 | [TCA Sección III 478-2014](Veto%20municipal/TCA%20Sección%20III%20478-2014.md) | 2014-09-30 | Dota | Con lugar (se acoge) | 130056011027CA |
 | [TCA Sección III 392-2014](Veto%20municipal/TCA%20Sección%20III%20392-2014.md) | 2014-08-21 | Zarcero | Sin lugar (se rechaza o confirma) | 130081941027CA |
-| [TCA Sección III 233-2014](Veto%20municipal/TCA%20Sección%20III%20233-2014.md) | 2014-05-21 | Escazú | Sin lugar (se rechaza o confirma) | 140000201027CA |
 | [TCA Sección III 244-2014](Veto%20municipal/TCA%20Sección%20III%20244-2014.md) | 2014-05-21 | Escazú | Con lugar (se acoge) | 140015641027CA |
-| [TCA Sección III 203-2014](Veto%20municipal/TCA%20Sección%20III%20203-2014.md) | 2014-04-30 | Palmares | Inadmisible | 140009151027CA |
+| [TCA Sección III 233-2014](Veto%20municipal/TCA%20Sección%20III%20233-2014.md) | 2014-05-21 | Escazú | Sin lugar (se rechaza o confirma) | 140000201027CA |
 | [TCA Sección III 200-2014](Veto%20municipal/TCA%20Sección%20III%20200-2014.md) | 2014-04-30 | Dota | Con lugar (se acoge) | 130056021027CA |
+| [TCA Sección III 203-2014](Veto%20municipal/TCA%20Sección%20III%20203-2014.md) | 2014-04-30 | Palmares | Inadmisible | 140009151027CA |
 | [TCA Sección III 157-2014](Veto%20municipal/TCA%20Sección%20III%20157-2014.md) | 2014-03-31 | Escazú | Inadmisible | 130087561027CA |
 | [TCA Sección III 107-2014](Veto%20municipal/TCA%20Sección%20III%20107-2014.md) | 2014-03-05 | Escazú | Improcedente | 140015641027CA |
 | [TCA Sección III 75-2014](Veto%20municipal/TCA%20Sección%20III%2075-2014.md) | 2014-02-26 | Flores | Sin lugar (se rechaza o confirma) | 130079951027CA |
@@ -131,8 +131,8 @@ Total: 207 · actualizado 2026-12-04
 | [TCA Sección III 451-2013](Veto%20municipal/TCA%20Sección%20III%20451-2013.md) | 2013-10-31 | San Mateo | Con lugar (se acoge) | 130059091027CA |
 | [TCA Sección III 304-2013](Veto%20municipal/TCA%20Sección%20III%20304-2013.md) | 2013-07-18 | Buenos Aires | Mal elevado | 130016231027CA |
 | [TCA Sección III 303-2013](Veto%20municipal/TCA%20Sección%20III%20303-2013.md) | 2013-07-15 | Matina | Sin lugar (se rechaza o confirma) | 130038531027CA |
-| [TCA Sección III 290-2013](Veto%20municipal/TCA%20Sección%20III%20290-2013.md) | 2013-07-11 | Matina | Sin lugar (se rechaza o confirma) | 130033351027CA |
 | [TCA Sección III 291-2013](Veto%20municipal/TCA%20Sección%20III%20291-2013.md) | 2013-07-11 | Puriscal | Sin lugar (se rechaza o confirma) | 130036471027CA |
+| [TCA Sección III 290-2013](Veto%20municipal/TCA%20Sección%20III%20290-2013.md) | 2013-07-11 | Matina | Sin lugar (se rechaza o confirma) | 130033351027CA |
 | [TCA Sección III 270-2013](Veto%20municipal/TCA%20Sección%20III%20270-2013.md) | 2013-07-04 | Puriscal | Sin lugar (se rechaza o confirma) | 130036481027CA |
 | [TCA Sección III 271-2013](Veto%20municipal/TCA%20Sección%20III%20271-2013.md) | 2013-07-04 | Matina | Sin lugar (se rechaza o confirma) | 130033361027CA |
 | [TCA Sección III 260-2013](Veto%20municipal/TCA%20Sección%20III%20260-2013.md) | 2013-06-27 | Montes de Oro | Con lugar (se acoge) | 130017981027CA |
@@ -152,24 +152,24 @@ Total: 207 · actualizado 2026-12-04
 | [TCA Sección III 333-2011](Veto%20municipal/TCA%20Sección%20III%20333-2011.md) | 2011-09-14 | Siquirres | Sin lugar (se rechaza o confirma) | 110001941027CA |
 | [TCA Sección III 221-2011](Veto%20municipal/TCA%20Sección%20III%20221-2011.md) | 2011-06-16 | Tarrazú | Sin lugar (se rechaza o confirma) | 090013141027CA |
 | [TCA Sección III 192-2011](Veto%20municipal/TCA%20Sección%20III%20192-2011.md) | 2011-05-31 | Quepos | Sin lugar (se rechaza o confirma) | 090017551027CA |
-| [TCA Sección III 174-2011](Veto%20municipal/TCA%20Sección%20III%20174-2011.md) | 2011-05-19 | Liberia | Sin lugar (se rechaza o confirma) | 090028391027CA |
 | [TCA Sección III 152-2011](Veto%20municipal/TCA%20Sección%20III%20152-2011.md) | 2011-05-19 | Liberia | Sin lugar (se rechaza o confirma) | 090028421027CA |
+| [TCA Sección III 174-2011](Veto%20municipal/TCA%20Sección%20III%20174-2011.md) | 2011-05-19 | Liberia | Sin lugar (se rechaza o confirma) | 090028391027CA |
 | [TCA Sección III 146-2011](Veto%20municipal/TCA%20Sección%20III%20146-2011.md) | 2011-05-12 | Curridabat | Sin lugar (se rechaza o confirma) | 090025041027CA |
-| [TCA Sección III 43-2011](Veto%20municipal/TCA%20Sección%20III%2043-2011.md) | 2011-02-11 | Corredores | Sin lugar (se rechaza o confirma) | 100027591027CA |
 | [TCA Sección III 44-2011](Veto%20municipal/TCA%20Sección%20III%2044-2011.md) | 2011-02-11 | Belén | Sin lugar (se rechaza o confirma) | 090028781027CA |
+| [TCA Sección III 43-2011](Veto%20municipal/TCA%20Sección%20III%2043-2011.md) | 2011-02-11 | Corredores | Sin lugar (se rechaza o confirma) | 100027591027CA |
 | [TCA Sección III 28-2011](Veto%20municipal/TCA%20Sección%20III%2028-2011.md) | 2011-01-31 | Montes de Oro | Sin lugar (se rechaza o confirma) | 110002201027CA |
 | [TCA Sección III 27-2011](Veto%20municipal/TCA%20Sección%20III%2027-2011.md) | 2011-01-31 | Tibás | Sin lugar (se rechaza o confirma) | 100014041027CA |
 | [TCA Sección III 13-2011](Veto%20municipal/TCA%20Sección%20III%2013-2011.md) | 2011-01-27 | Pococí | Mal elevado | 100045741027CA |
-| [TCA Sección III 4517-2010](Veto%20municipal/TCA%20Sección%20III%204517-2010.md) | 2010-11-30 | Liberia | Sin lugar (se rechaza o confirma) | 090028401027CA |
 | [TCA Sección III 4490-2010](Veto%20municipal/TCA%20Sección%20III%204490-2010.md) | 2010-11-30 | Desamparados | Con lugar (se acoge) | 090007011027CA |
+| [TCA Sección III 4517-2010](Veto%20municipal/TCA%20Sección%20III%204517-2010.md) | 2010-11-30 | Liberia | Sin lugar (se rechaza o confirma) | 090028401027CA |
 | [TCA Sección III 4343-2010](Veto%20municipal/TCA%20Sección%20III%204343-2010.md) | 2010-11-19 | Alajuela | Con lugar (se acoge) | 090013061027CA |
 | [TCA Sección III 4252-2010](Veto%20municipal/TCA%20Sección%20III%204252-2010.md) | 2010-11-11 | Escazú | Sin lugar (se rechaza o confirma) | 100033521027CA |
 | [TCA Sección III 4097-2010](Veto%20municipal/TCA%20Sección%20III%204097-2010.md) | 2010-10-29 | Matina | Con lugar (se acoge) | 100019301027CA |
 | [TCA Sección III 3206-2010](Veto%20municipal/TCA%20Sección%20III%203206-2010.md) | 2010-08-27 | Tibás | Sin lugar (se rechaza o confirma) | 100014031027CA |
 | [TCA Sección III 3007-2010](Veto%20municipal/TCA%20Sección%20III%203007-2010.md) | 2010-08-12 | Alajuela | Con lugar (se acoge) | 090009191027CA |
 | [TCA Sección III 2902-2010](Veto%20municipal/TCA%20Sección%20III%202902-2010.md) | 2010-08-05 | San Carlos | Sin lugar (se rechaza o confirma) | 100017981027CA |
-| [TCA Sección III 2015-2010](Veto%20municipal/TCA%20Sección%20III%202015-2010.md) | 2010-05-27 | Pérez Zeledón | Sin lugar (se rechaza o confirma) | 100005061027CA |
 | [TCA Sección III 2016-2010](Veto%20municipal/TCA%20Sección%20III%202016-2010.md) | 2010-05-27 | Curridabat | Sin lugar (se rechaza o confirma) | 090019481027CA |
+| [TCA Sección III 2015-2010](Veto%20municipal/TCA%20Sección%20III%202015-2010.md) | 2010-05-27 | Pérez Zeledón | Sin lugar (se rechaza o confirma) | 100005061027CA |
 | [TCA Sección III 1781-2010](Veto%20municipal/TCA%20Sección%20III%201781-2010.md) | 2010-05-13 | Montes de Oro | Sin lugar (se rechaza o confirma) | 090029231027CA |
 | [TCA Sección III 1779-2010](Veto%20municipal/TCA%20Sección%20III%201779-2010.md) | 2010-05-13 | Curridabat | Con lugar (se acoge) | 090017561027CA |
 | [TCA Sección III 1582-2010](Veto%20municipal/TCA%20Sección%20III%201582-2010.md) | 2010-04-29 | Santo Domingo | Con lugar (se acoge) | 090019931027CA |
