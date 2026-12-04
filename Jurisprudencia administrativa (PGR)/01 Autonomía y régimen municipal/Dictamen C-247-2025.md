@@ -8,7 +8,7 @@ materia: "Autonomía y régimen municipal"
 temas: "comité cantonal de deportes; Desarrollo cultural local; Financiamiento del deporte cantonal; Comités cantonales de deportes y recreación; Recreación comunitaria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25248&param2=0"
 descargado: "2026-11-17"
-fondo: "Autonomía y régimen municipal; Desarrollo social, cultura y deporte"
+fondo: "Autonomía y régimen municipal; Desarrollo social, cultura y deporte; Empleo público municipal"
 
 ---
 # Dictamen C-247-2025

@@ -5,7 +5,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 
 | Tema | Documentos |
 |---|---|
-| Empleo público municipal | 684 |
+| Empleo público municipal | 685 |
 | Legalidad, reglamentos y procedimiento | 539 |
 | Control interno, probidad y transparencia | 443 |
 | Concejo Municipal | 400 |
@@ -34,7 +34,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Partidos y procesos internos | 3 |
 | Paridad y participación política | 3 |
 
-## Empleo público municipal (684)
+## Empleo público municipal (685)
 
 - [Dictamen C-486-2006](11%20Empleo%20público%20municipal/Dictamen%20C-486-2006.md)
 - [Dictamen C-484-2006](11%20Empleo%20público%20municipal/Dictamen%20C-484-2006.md)
@@ -222,6 +222,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Dictamen C-250-2014](01%20Autonomía%20y%20régimen%20municipal/Dictamen%20C-250-2014.md)
 - [Dictamen C-250-2004](11%20Empleo%20público%20municipal/Dictamen%20C-250-2004.md)
 - [Dictamen C-249-2023](11%20Empleo%20público%20municipal/Dictamen%20C-249-2023.md)
+- [Dictamen C-247-2025](01%20Autonomía%20y%20régimen%20municipal/Dictamen%20C-247-2025.md)
 - [Dictamen C-246-2014](11%20Empleo%20público%20municipal/Dictamen%20C-246-2014.md)
 - [Dictamen C-246-2011](11%20Empleo%20público%20municipal/Dictamen%20C-246-2011.md)
 - [Dictamen C-245-2018](11%20Empleo%20público%20municipal/Dictamen%20C-245-2018.md)

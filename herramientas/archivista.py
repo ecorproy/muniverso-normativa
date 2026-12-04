@@ -22,7 +22,7 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 TSE = RAIZ / "Jurisprudencia electoral (TSE)"
 TCA = RAIZ / "Jurisprudencia contencioso administrativa (TCA)"
 
-CANTONES = """San José|Escazú|Desamparados|Puriscal|Tarrazú|Aserrí|Mora|Goicoechea|Santa Ana|Alajuelita|Vázquez de Coronado|Coronado|Acosta|Tibás|
+CANTONES = """San José|Escazú|Desamparados|Puriscal|Tarrazú|Aserrí|Mora|Goicoechea|Santa Ana|Alajuelita|Vázquez de Coronado|Vásquez de Coronado|Coronado|Acosta|Tibás|
 Moravia|Montes de Oca|Turrubares|Dota|Curridabat|Pérez Zeledón|León Cortés|Alajuela|San Ramón|Grecia|San Mateo|Atenas|Naranjo|Palmares|Poás|
 Orotina|San Carlos|Zarcero|Sarchí|Valverde Vega|Upala|Los Chiles|Guatuso|Río Cuarto|Cartago|Paraíso|La Unión|Jiménez|Turrialba|Alvarado|Oreamuno|
 El Guarco|Heredia|Barva|Santo Domingo|Santa Bárbara|San Rafael|San Isidro|Belén|Flores|San Pablo|Sarapiquí|Liberia|Nicoya|Santa Cruz|Bagaces|
@@ -30,7 +30,7 @@ Carrillo|Cañas|Abangares|Tilarán|Nandayure|La Cruz|Hojancha|Puntarenas|Esparza
 Parrita|Corredores|Garabito|Monteverde|Puerto Jiménez|Limón|Pococí|Siquirres|Talamanca|Matina|Guácimo|Cóbano|Lepanto|Paquera|Colorado|
 Tucurrique|Peñas Blancas|Cervantes""".replace("\n", "").split("|")
 CANTONES.sort(key=len, reverse=True)
-NORMAL = {"Coronado": "Vázquez de Coronado", "Valverde Vega": "Sarchí", "Aguirre": "Quepos"}
+NORMAL = {"Coronado": "Vázquez de Coronado", "Vásquez de Coronado": "Vázquez de Coronado", "Valverde Vega": "Sarchí", "Aguirre": "Quepos"}
 
 # ---------------------------------------------------------------- reparación del texto
 def reparar(t, vocab=None):
@@ -101,7 +101,9 @@ def fecha_hora(cuerpo):
         if hh is None:
             # «trece horas quince minutos»: la hora es la primera palabra y lo demás, minutos
             hh = num(hora_txt.split()[0]) if hora_txt.split() else None
-        mm_txt = re.search(r"(?:^|\s)(?:con\s+)?((?:\S+\s+y\s+)?\S+)\s+minutos?", hora_txt + " " + minutos_txt)
+        # «trece horas y treinta minutos»: si los minutos vienen después de «horas», se leen solo de ahí
+        mm_txt = (re.search(r"^\s*(?:y\s+|con\s+)?((?:\S+\s+y\s+)?\S+)\s+minutos?", minutos_txt)
+                  or re.search(r"(?:^|\s)(?:con\s+)?((?:\S+\s+y\s+)?\S+)\s+minutos?", hora_txt + " " + minutos_txt))
         mm = num(mm_txt.group(1)) if mm_txt else 0
     fecha = f"{anno:04d}-{mes_n:02d}-{dia:02d}" if (dia and anno and 1 <= dia <= 31 and 1900 < anno < 2100) else ""
     hora = f"{hh:02d}:{(mm or 0):02d}" if (hh is not None and 0 <= hh <= 23 and (mm or 0) < 60) else ""
@@ -220,10 +222,11 @@ def causal(serie, asunto, pt, cuerpo):
 
 def resultado_tse(pt):
     p = pt.lower()[:400]
-    for pat, r in [(r"^\W*se var[ií]a", "Variación de criterio"), (r"rechaz\w* de plano", "Rechazo de plano"), (r"canc[eé]l\w*|se ordena cancelar", "Se cancela la credencial"),
+    for pat, r in [(r"^\W*se var[ií]a", "Variación de criterio"), (r"rechaz\w* de plano", "Rechazo de plano"), (r"rechaz\w* por el fondo", "Rechazada"), (r"\bcanc[eé]l(?:a|an|e|ese|ense|ar|ase|aron)\b|se ordena cancelar", "Se cancela la credencial"),
                    (r"con lugar", "Con lugar"), (r"sin lugar", "Sin lugar"), (r"rechaz\w* por el fondo|se rechaza", "Rechazada"),
                    (r"evacua|se aclara la consulta|se contesta la (?:opini[oó]n )?consult", "Consulta evacuada"), (r"interpret|establece las siguientes reglas", "Interpretación"),
-                   (r"archív|archiv", "Archivo"), (r"improcedente", "Improcedente"), (r"téngase|designa", "Designación o sustitución")]:
+                   (r"archív|archiv", "Archivo"), (r"improcedente", "Improcedente"), (r"téngase|designa", "Designación o sustitución"),
+                   (r"^\W*comun[ií]quese|rem[ií]tase", "Remisión a otra autoridad")]:
         if re.search(pat, p):
             return r
     return "Otro"
