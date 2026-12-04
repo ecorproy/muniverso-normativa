@@ -7,7 +7,7 @@ tipo: "Resolución"
 fecha: "2026-07-16"
 materia: "Electoral"
 temas: "Vicealcaldías"
-enlace: "https://www.tse.go.cr/juris/municipales/6311-M-2026.html"
+enlace: "https://www.tse.go.cr/juris/relevantes/6311-M-2026.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
 ---
