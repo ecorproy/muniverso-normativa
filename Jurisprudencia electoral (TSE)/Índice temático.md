@@ -7,12 +7,12 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 |---|---|
 | Credenciales y cargos de elección popular | 329 |
 | Concejo Municipal | 229 |
-| Alcaldía | 144 |
+| Alcaldía | 145 |
 | Control interno, probidad y transparencia | 99 |
 | Paridad y participación política | 83 |
 | Partidos y procesos internos | 81 |
+| Amparo electoral y derechos políticos | 45 |
 | Empleo público municipal | 44 |
-| Amparo electoral y derechos políticos | 44 |
 | Legalidad, reglamentos y procedimiento | 33 |
 | Contratación pública | 16 |
 | Ordenamiento territorial y urbanismo | 12 |
@@ -594,7 +594,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0060-M-2007](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200060-M-2007.md)
 - [Resolución TSE 0006-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200006-M-2001.md)
 
-## Alcaldía (144)
+## Alcaldía (145)
 
 - [Resolución TSE 9746-E1-2026](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%209746-E1-2026.md)
 - [Resolución TSE 9538-E3-2023](Paridad%20de%20género/Resolución%20TSE%209538-E3-2023.md)
@@ -721,6 +721,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0551-M-SE-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200551-M-SE-2026.md)
 - [Resolución TSE 0550-M-SE-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200550-M-SE-2026.md)
 - [Resolución TSE 0546-M-SE-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200546-M-SE-2026.md)
+- [Resolución TSE 0509-E1-2025](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%200509-E1-2025.md)
 - [Resolución TSE 0467-M-2007](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200467-M-2007.md)
 - [Resolución TSE 0452-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200452-M-2005.md)
 - [Resolución TSE 0439-E8-2023](Paridad%20de%20género/Resolución%20TSE%200439-E8-2023.md)
@@ -1013,6 +1014,54 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 10011-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010011-E3-2023.md)
 - [Resolución TSE 0324-M-2010](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%200324-M-2010.md)
 
+## Amparo electoral y derechos políticos (45)
+
+- [Resolución TSE 9746-E1-2026](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%209746-E1-2026.md)
+- [Resolución TSE 9049-E1-2019](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%209049-E1-2019.md)
+- [Resolución TSE 8923-E1-2023](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%208923-E1-2023.md)
+- [Resolución TSE 8255-E1-2026](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%208255-E1-2026.md)
+- [Resolución TSE 7939-E1-2026](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%207939-E1-2026.md)
+- [Resolución TSE 790-E1-2012](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%20790-E1-2012.md)
+- [Resolución TSE 7363-E1-2026](Violencia%20política/Resolución%20TSE%207363-E1-2026.md)
+- [Resolución TSE 7302-E1-2023](Paridad%20de%20género/Resolución%20TSE%207302-E1-2023.md)
+- [Resolución TSE 5430-E1-2025](Violencia%20política/Resolución%20TSE%205430-E1-2025.md)
+- [Resolución TSE 4814-E1-2025](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%204814-E1-2025.md)
+- [Resolución TSE 4810-E1-2025](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%204810-E1-2025.md)
+- [Resolución TSE 4615-E1-2026](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%204615-E1-2026.md)
+- [Resolución TSE 4613-E1-2026](Recursos%20de%20amparo%20electoral/Regidurías/Resolución%20TSE%204613-E1-2026.md)
+- [Resolución TSE 4131-E1-2020](Paridad%20de%20género/Resolución%20TSE%204131-E1-2020.md)
+- [Resolución TSE 3896-M-2008](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%203896-M-2008.md)
+- [Resolución TSE 3835-E1-2021](Paridad%20de%20género/Resolución%20TSE%203835-E1-2021.md)
+- [Resolución TSE 3803-E1-2017](Recursos%20de%20amparo%20electoral/Intendencias/Resolución%20TSE%203803-E1-2017.md)
+- [Resolución TSE 3490-E1-2024](Recursos%20de%20amparo%20electoral/Regidurías/Resolución%20TSE%203490-E1-2024.md)
+- [Resolución TSE 3387-E1-2025](Violencia%20política/Resolución%20TSE%203387-E1-2025.md)
+- [Resolución TSE 3362-E1-2024](Recursos%20de%20amparo%20electoral/Regidurías/Resolución%20TSE%203362-E1-2024.md)
+- [Resolución TSE 2794-E-2004](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%202794-E-2004.md)
+- [Resolución TSE 2715-E1-2021](Paridad%20de%20género/Resolución%20TSE%202715-E1-2021.md)
+- [Resolución TSE 2295-E-2002](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%202295-E-2002.md)
+- [Resolución TSE 2190-E1-2019](Recursos%20de%20amparo%20electoral/Regidurías/Resolución%20TSE%202190-E1-2019.md)
+- [Resolución TSE 2178-E1-2013](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%202178-E1-2013.md)
+- [Resolución TSE 1983-E-2002](Otros%20asuntos%20municipales/Resolución%20TSE%201983-E-2002.md)
+- [Resolución TSE 1815-E-2002](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%201815-E-2002.md)
+- [Resolución TSE 1783-E-2002](Recursos%20de%20amparo%20electoral/Regidurías/Resolución%20TSE%201783-E-2002.md)
+- [Resolución TSE 1736-E-2002](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%201736-E-2002.md)
+- [Resolución TSE 1733-E-2002](Recursos%20de%20amparo%20electoral/Sindicaturas/Resolución%20TSE%201733-E-2002.md)
+- [Resolución TSE 1726-E-2002](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%201726-E-2002.md)
+- [Resolución TSE 1652-M-2011](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201652-M-2011.md)
+- [Resolución TSE 1595-M-2006](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%201595-M-2006.md)
+- [Resolución TSE 1555-E-2002](Recursos%20de%20amparo%20electoral/Regidurías/Resolución%20TSE%201555-E-2002.md)
+- [Resolución TSE 1493-M-2017](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%201493-M-2017.md)
+- [Resolución TSE 1394-E1-2008](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%201394-E1-2008.md)
+- [Resolución TSE 1330-E1-2008](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%201330-E1-2008.md)
+- [Resolución TSE 1263-E1-2009](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%201263-E1-2009.md)
+- [Resolución TSE 10468-E1-2026](Violencia%20política/Resolución%20TSE%2010468-E1-2026.md)
+- [Resolución TSE 0835-E1-2020](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%200835-E1-2020.md)
+- [Resolución TSE 0780-M-2017](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%200780-M-2017.md)
+- [Resolución TSE 0619-E1-2022](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%200619-E1-2022.md)
+- [Resolución TSE 0509-E1-2025](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%200509-E1-2025.md)
+- [Resolución TSE 0437-E1-2023](Violencia%20política/Resolución%20TSE%200437-E1-2023.md)
+- [Resolución TSE 0025-E1-2009](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%200025-E1-2009.md)
+
 ## Empleo público municipal (44)
 
 - [Resolución TSE 9629-E3-2026](Paridad%20de%20género/Resolución%20TSE%209629-E3-2026.md)
@@ -1059,53 +1108,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0395-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200395-M-2005.md)
 - [Resolución TSE 0326-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200326-M-2008.md)
 - [Resolución TSE 0289-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200289-M-2008.md)
-
-## Amparo electoral y derechos políticos (44)
-
-- [Resolución TSE 9746-E1-2026](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%209746-E1-2026.md)
-- [Resolución TSE 9049-E1-2019](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%209049-E1-2019.md)
-- [Resolución TSE 8923-E1-2023](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%208923-E1-2023.md)
-- [Resolución TSE 8255-E1-2026](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%208255-E1-2026.md)
-- [Resolución TSE 7939-E1-2026](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%207939-E1-2026.md)
-- [Resolución TSE 790-E1-2012](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%20790-E1-2012.md)
-- [Resolución TSE 7363-E1-2026](Violencia%20política/Resolución%20TSE%207363-E1-2026.md)
-- [Resolución TSE 7302-E1-2023](Paridad%20de%20género/Resolución%20TSE%207302-E1-2023.md)
-- [Resolución TSE 5430-E1-2025](Violencia%20política/Resolución%20TSE%205430-E1-2025.md)
-- [Resolución TSE 4814-E1-2025](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%204814-E1-2025.md)
-- [Resolución TSE 4810-E1-2025](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%204810-E1-2025.md)
-- [Resolución TSE 4615-E1-2026](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%204615-E1-2026.md)
-- [Resolución TSE 4613-E1-2026](Recursos%20de%20amparo%20electoral/Regidurías/Resolución%20TSE%204613-E1-2026.md)
-- [Resolución TSE 4131-E1-2020](Paridad%20de%20género/Resolución%20TSE%204131-E1-2020.md)
-- [Resolución TSE 3896-M-2008](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%203896-M-2008.md)
-- [Resolución TSE 3835-E1-2021](Paridad%20de%20género/Resolución%20TSE%203835-E1-2021.md)
-- [Resolución TSE 3803-E1-2017](Recursos%20de%20amparo%20electoral/Intendencias/Resolución%20TSE%203803-E1-2017.md)
-- [Resolución TSE 3490-E1-2024](Recursos%20de%20amparo%20electoral/Regidurías/Resolución%20TSE%203490-E1-2024.md)
-- [Resolución TSE 3387-E1-2025](Violencia%20política/Resolución%20TSE%203387-E1-2025.md)
-- [Resolución TSE 3362-E1-2024](Recursos%20de%20amparo%20electoral/Regidurías/Resolución%20TSE%203362-E1-2024.md)
-- [Resolución TSE 2794-E-2004](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%202794-E-2004.md)
-- [Resolución TSE 2715-E1-2021](Paridad%20de%20género/Resolución%20TSE%202715-E1-2021.md)
-- [Resolución TSE 2295-E-2002](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%202295-E-2002.md)
-- [Resolución TSE 2190-E1-2019](Recursos%20de%20amparo%20electoral/Regidurías/Resolución%20TSE%202190-E1-2019.md)
-- [Resolución TSE 2178-E1-2013](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%202178-E1-2013.md)
-- [Resolución TSE 1983-E-2002](Otros%20asuntos%20municipales/Resolución%20TSE%201983-E-2002.md)
-- [Resolución TSE 1815-E-2002](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%201815-E-2002.md)
-- [Resolución TSE 1783-E-2002](Recursos%20de%20amparo%20electoral/Regidurías/Resolución%20TSE%201783-E-2002.md)
-- [Resolución TSE 1736-E-2002](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%201736-E-2002.md)
-- [Resolución TSE 1733-E-2002](Recursos%20de%20amparo%20electoral/Sindicaturas/Resolución%20TSE%201733-E-2002.md)
-- [Resolución TSE 1726-E-2002](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%201726-E-2002.md)
-- [Resolución TSE 1652-M-2011](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201652-M-2011.md)
-- [Resolución TSE 1595-M-2006](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%201595-M-2006.md)
-- [Resolución TSE 1555-E-2002](Recursos%20de%20amparo%20electoral/Regidurías/Resolución%20TSE%201555-E-2002.md)
-- [Resolución TSE 1493-M-2017](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%201493-M-2017.md)
-- [Resolución TSE 1394-E1-2008](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%201394-E1-2008.md)
-- [Resolución TSE 1330-E1-2008](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%201330-E1-2008.md)
-- [Resolución TSE 1263-E1-2009](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%201263-E1-2009.md)
-- [Resolución TSE 10468-E1-2026](Violencia%20política/Resolución%20TSE%2010468-E1-2026.md)
-- [Resolución TSE 0835-E1-2020](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%200835-E1-2020.md)
-- [Resolución TSE 0780-M-2017](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%200780-M-2017.md)
-- [Resolución TSE 0619-E1-2022](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%200619-E1-2022.md)
-- [Resolución TSE 0437-E1-2023](Violencia%20política/Resolución%20TSE%200437-E1-2023.md)
-- [Resolución TSE 0025-E1-2009](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%200025-E1-2009.md)
 
 ## Legalidad, reglamentos y procedimiento (33)
 
