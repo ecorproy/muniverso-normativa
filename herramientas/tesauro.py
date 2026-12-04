@@ -11,6 +11,7 @@ materia electoral municipal.
 Uso: tesauro.py               anota el campo «fondo» en todas las colecciones y rehace los índices temáticos
                               (el primer tema es el de la carpeta o serie donde el archivista guardó el documento)
      tesauro.py --solo TCA,SC     anota solo esas colecciones (las demás se leen para medir la rareza de cada tema)
+     tesauro.py --exportar <archivo.json>  escribe el cuadro de temas para la app
      tesauro.py --muestra N   muestra N fichas al azar con sus temas, sin escribir
 """
 import collections, pathlib, random, re, sys
@@ -195,6 +196,12 @@ def indice(coleccion, carpeta, fichas):
 
 
 def main():
+    if "--exportar" in sys.argv:   # el cuadro de temas, para que la app clasifique las preguntas igual que el archivista
+        import json
+        destino = pathlib.Path(sys.argv[sys.argv.index("--exportar") + 1])
+        destino.write_text(json.dumps({"temas": CUADRO, "base": BASE}, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"{len(CUADRO)} temas → {destino}")
+        return
     datos, idf = analizar()
     if "--muestra" in sys.argv:
         k = int(sys.argv[sys.argv.index("--muestra") + 1])
