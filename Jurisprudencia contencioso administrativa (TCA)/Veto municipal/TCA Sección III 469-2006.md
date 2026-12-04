@@ -17,7 +17,6 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-361522"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Control interno, probidad y transparencia; Alcaldía"
-
 ---
 # Resolución N.° 469-2006 — Tribunal Contencioso Administrativo Sección III
 

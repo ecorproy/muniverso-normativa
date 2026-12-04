@@ -17,7 +17,6 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-618691"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento"
-
 ---
 # Resolución N.° 310-2014 — Tribunal Contencioso Administrativo Sección III
 

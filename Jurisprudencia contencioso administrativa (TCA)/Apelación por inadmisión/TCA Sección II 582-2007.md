@@ -8,8 +8,8 @@ hora: "11:00"
 expediente: "070003060161CA"
 clase: "Apelación por inadmisión"
 redactor: "Ileana Sánchez Navarro"
-materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Apelación contra acuerdos del Concejo"
+materia: "Municipal (Apelación por inadmisión)"
+serie: "Apelación por inadmisión"
 resultado: "Sin lugar (se rechaza o confirma)"
 municipalidad: "Oreamuno"
 descriptores: ""
@@ -17,7 +17,6 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-395428"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Alcaldía; Concejo Municipal"
-
 ---
 # Resolución N.° 582-2007 — Tribunal Contencioso Administrativo Sección II
 

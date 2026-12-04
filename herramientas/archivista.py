@@ -281,7 +281,8 @@ def archivar_tse(codigo, enlace, cuerpo, descargado=None):
 
 
 # ---------------------------------------------------------------- NexusPJ (TCA)
-SERIES_TCA = ["Veto municipal", "Apelación contra acuerdos del Concejo", "Apelación contra actos del alcalde", "Jerarquía impropia municipal"]
+SERIES_TCA = ["Veto municipal", "Apelación contra acuerdos del Concejo", "Apelación contra actos del alcalde",
+              "Apelación contra actos de funcionarios municipales", "Apelación por inadmisión", "Jerarquía impropia municipal"]
 
 
 def serie_tca(clase, cuerpo):
@@ -289,10 +290,14 @@ def serie_tca(clase, cuerpo):
     if "veto" in c or ("apelaci" not in c and len(re.findall(r"\bveto", t)) >= 3):
         return "Veto municipal"
     inicio = t[:5000]
+    if "inadmisi" in c or re.search(r"apelaci[oó]n\s+por\s+inadmisi[oó]n", inicio):
+        return "Apelación por inadmisión"
     if re.search(r"acto\s+(?:administrativo\s+)?(?:dictado|emitido)\s+por\s+(?:el|la)\s+alcald|resoluci[oó]n\s+(?:n[°º.]?\s*\S+\s+)?de\s+la\s+alcald|apelaci[oó]n\s+contra\s+(?:lo\s+resuelto\s+por\s+)?(?:el|la)\s+alcald", inicio):
         return "Apelación contra actos del alcalde"
     if re.search(r"acuerdo", inicio) and re.search(r"apelaci", inicio + c):
         return "Apelación contra acuerdos del Concejo"
+    if re.search(r"apelaci", inicio + c) and re.search(r"(?:funcionari[oa]|servidor[a]?|trabajador[a]?)\s+municipal|departamento\s+de\s+|jefatura\s+de\s+|direcci[oó]n\s+de\s+", inicio):
+        return "Apelación contra actos de funcionarios municipales"
     return "Jerarquía impropia municipal"
 
 

@@ -17,7 +17,6 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-580893"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Alcaldía; Concejo Municipal; Autonomía y régimen municipal"
-
 ---
 # Resolución N.° 99-2013 — Tribunal Contencioso Administrativo Sección III
 

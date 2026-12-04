@@ -17,7 +17,6 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-982235"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Alcaldía; Empleo público municipal"
-
 ---
 # Resolución N.° 392-2020 — Tribunal Contencioso Administrativo Sección III
 

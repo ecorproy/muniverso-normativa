@@ -17,7 +17,6 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1059824"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Contratación pública; Alcaldía; Concejo Municipal"
-
 ---
 # Resolución N.° 404-2021 — Tribunal Contencioso Administrativo Sección III
 

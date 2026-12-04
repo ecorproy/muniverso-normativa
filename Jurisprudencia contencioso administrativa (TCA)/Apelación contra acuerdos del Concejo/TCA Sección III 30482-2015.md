@@ -17,7 +17,6 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-682607"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Desarrollo social, cultura y deporte"
-
 ---
 # Resolución N.° 30482-2015 — Tribunal Contencioso Administrativo Sección III
 

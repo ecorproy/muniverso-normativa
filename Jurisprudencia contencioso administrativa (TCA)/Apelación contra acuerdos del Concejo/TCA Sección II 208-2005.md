@@ -17,7 +17,6 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-309506"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo; Alcaldía"
-
 ---
 # Resolución N.° 208-2005 — Tribunal Contencioso Administrativo Sección II
 
