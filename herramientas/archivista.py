@@ -159,13 +159,14 @@ def cargo(*textos):
 
 def serie_tse(asunto, pt, cuerpo):
     a = asunto.lower(); p = pt.lower()
-    if "paridad" in a or ("paridad" in p and "interpret" in p) or cuerpo.lower().count("paridad") >= 8:
+    if "paridad" in a or ("paridad" in p and "interpret" in p) or cuerpo.lower().count("paridad") >= 8 \
+            or "sexo de los encabezamientos" in a + p:
         return "Paridad de género"
     if "violencia política" in a or "violencia contra las mujeres en la política" in a or cuerpo.lower().count("violencia política") >= 3:
         return "Violencia política"
     if "amparo electoral" in a:
         return "Recursos de amparo electoral"
-    if re.search(r"^(consulta|interpretaci[oó]n|opini[oó]n consultiva)", a) or re.search(r"evacua la consulta|se aclara la consulta|se interpreta", p):
+    if re.search(r"^(solicitud de )?(consulta|interpretaci[oó]n|opini[oó]n consultiva)", a) or re.search(r"evacua la consulta|se aclara la consulta|se interpreta", p):
         return "Consultas e interpretaciones"
     if re.search(r"^(recursos?\s+de\s+(reconsideraci|revocatoria|revisi|adici|aclaraci)|incidente|gesti[oó]n\s+de\s+(adici|aclaraci)|solicitud\s+de\s+(adici|aclaraci))", a):
         return "Recursos contra resoluciones del TSE"
