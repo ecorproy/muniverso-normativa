@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-04T17:32Z",
+"actualizado": "2026-12-04T17:41Z",
 "pendientes": [
 {
 "codigo": "2203-M-2006",
@@ -1503,13 +1503,6 @@
 ]
 },
 {
-"codigo": "2382-E-2002",
-"urls": [
-"https://www.tse.go.cr/juris/electorales/2382-E-2002.HTM",
-"https://www.tse.go.cr/juris/relevantes/2382-E-2002.HTM"
-]
-},
-{
 "codigo": "2383-E-2002",
 "urls": [
 "https://www.tse.go.cr/juris/electorales/2383-E-2002.HTM",
@@ -1973,6 +1966,12 @@
 "codigo": "1969-M-2007",
 "urls": [
 "https://www.tse.go.cr/juris/municipales/1969-M-2007.HTM"
+]
+},
+{
+"codigo": "2800-M-2008",
+"urls": [
+"https://www.tse.go.cr/juris/municipales/2800-M-2008.HTM"
 ]
 }
 ]
