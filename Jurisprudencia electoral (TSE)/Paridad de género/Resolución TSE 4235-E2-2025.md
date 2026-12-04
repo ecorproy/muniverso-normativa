@@ -17,6 +17,8 @@ temas: "Paridad de género"
 enlace: "https://www.tse.go.cr/juris/electorales/4235-E2-2025.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Paridad y participación política; Contratación pública; Partidos y procesos internos"
+
 ---
 # Resolución N.° 4235-E2-2025 del Tribunal Supremo de Elecciones
 

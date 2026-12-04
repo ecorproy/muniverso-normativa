@@ -17,6 +17,8 @@ temas: "Paridad de género"
 enlace: "https://www.tse.go.cr/juris/electorales/10276-E3-2023.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Paridad y participación política; Partidos y procesos internos; Alcaldía"
+
 ---
 # Resolución N.° 10276-E3-2023 del Tribunal Supremo de Elecciones
 

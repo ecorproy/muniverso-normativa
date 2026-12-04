@@ -12,7 +12,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Contratación pública | 11 |
 | Empleo público municipal | 9 |
 | Autonomía y régimen municipal | 9 |
-| Legalidad, reglamentos y procedimiento | 5 |
+| Legalidad, reglamentos y procedimiento | 6 |
 | Ordenamiento territorial y urbanismo | 5 |
 | Desarrollo social, cultura y deporte | 5 |
 | Infraestructura vial y obra pública | 5 |
@@ -608,11 +608,12 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [TCA Sección II 117-2007](Veto%20municipal/TCA%20Sección%20II%20117-2007.md)
 - [TCA Sección I 428-2007](Veto%20municipal/TCA%20Sección%20I%20428-2007.md)
 
-## Legalidad, reglamentos y procedimiento (5)
+## Legalidad, reglamentos y procedimiento (6)
 
 - [TCA Sección III 4490-2010](Veto%20municipal/TCA%20Sección%20III%204490-2010.md)
 - [TCA Sección III 395-2011](Veto%20municipal/TCA%20Sección%20III%20395-2011.md)
 - [TCA Sección III 310-2014](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20310-2014.md)
+- [TCA Sección III 252-2013](Veto%20municipal/TCA%20Sección%20III%20252-2013.md)
 - [TCA 2809-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%202809-2023.md)
 - [TCA 1450-2026](Veto%20municipal/TCA%201450-2026.md)
 

@@ -17,6 +17,8 @@ temas: "Recursos de amparo electoral"
 enlace: "https://www.tse.go.cr/juris/electorales/3362-E1-2024.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Amparo electoral y derechos políticos; Concejo Municipal"
+
 ---
 # Resolución N.° 3362-E1-2024 del Tribunal Supremo de Elecciones
 

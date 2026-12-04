@@ -17,6 +17,8 @@ temas: "Recursos de apelación electoral"
 enlace: "https://www.tse.go.cr/juris/relevantes/8928-E3-2023.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Partidos y procesos internos; Paridad y participación política"
+
 ---
 # Resolución N.° 8928-E3-2023 del Tribunal Supremo de Elecciones
 

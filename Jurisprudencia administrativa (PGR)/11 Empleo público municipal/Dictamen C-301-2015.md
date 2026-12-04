@@ -8,7 +8,7 @@ materia: "Empleo público municipal"
 temas: "teletrabajo; Accidentes de trabajo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19244&param2=0"
 descargado: "2026-11-17"
-fondo: "Empleo público municipal; Control interno, probidad y transparencia; Organización administrativa; Credenciales y cargos de elección popular"
+fondo: "Empleo público municipal; Control interno, probidad y transparencia; Organización administrativa"
 
 ---
 # Dictamen C-301-2015

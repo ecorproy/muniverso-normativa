@@ -17,6 +17,8 @@ temas: "Recursos de amparo electoral"
 enlace: "https://www.tse.go.cr/juris/relevantes/4814-E1-2025.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Amparo electoral y derechos políticos; Planificación y participación ciudadana; Concejo Municipal; Alcaldía"
+
 ---
 # Resolución N.° 4814-E1-2025 del Tribunal Supremo de Elecciones
 

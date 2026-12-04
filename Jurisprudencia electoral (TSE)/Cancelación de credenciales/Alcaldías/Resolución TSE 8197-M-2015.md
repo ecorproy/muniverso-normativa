@@ -17,6 +17,8 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/8197-M-2015.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Credenciales y cargos de elección popular; Control interno, probidad y transparencia; Empleo público municipal; Alcaldía"
+
 ---
 # Resolución N.° 8197-M-2015 del Tribunal Supremo de Elecciones
 

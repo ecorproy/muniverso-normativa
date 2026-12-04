@@ -8,7 +8,7 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Representantes juveniles ante los comités cantonales y recreación. Imposibilidad de ocupar los puestos de presidente, vicepresidente y tesorero"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24182&param2=0"
 descargado: "2026-12-02"
-fondo: "Desarrollo social, cultura y deporte; Paridad y participación política"
+fondo: "Desarrollo social, cultura y deporte"
 
 ---
 # Dictamen C-219-2023

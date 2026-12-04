@@ -17,7 +17,7 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/3442-M-SE-2025.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Credenciales y cargos de elección popular; Alcaldía"
+fondo: "Credenciales y cargos de elección popular; Alcaldía; Empleo público municipal"
 
 ---
 # Resolución N.° 3442-M-SE-2025 del Tribunal Supremo de Elecciones

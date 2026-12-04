@@ -17,6 +17,8 @@ temas: "Paridad de género"
 enlace: "https://www.tse.go.cr/juris/electorales/5066-E3-2021.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Paridad y participación política; Empleo público municipal; Partidos y procesos internos; Contabilidad, tesorería y patrimonio; Credenciales y cargos de elección popular"
+
 ---
 # Resolución N.° 5066-E3-2021 del Tribunal Supremo de Elecciones
 

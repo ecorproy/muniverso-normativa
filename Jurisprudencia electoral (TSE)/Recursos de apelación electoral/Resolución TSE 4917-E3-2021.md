@@ -17,6 +17,8 @@ temas: "Recursos de apelación electoral"
 enlace: "https://www.tse.go.cr/juris/relevantes/4917-E3-2021.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Partidos y procesos internos; Empleo público municipal"
+
 ---
 # Resolución N.° 4917-E3-2021 del Tribunal Supremo de Elecciones
 
