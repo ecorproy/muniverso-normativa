@@ -4,12 +4,12 @@ Catálogo de las resoluciones del TSE sobre cargos municipales de elección popu
 en cancelación de credenciales y amparo electoral, por cargo. Cada ficha indica causal, resultado, municipalidad, órgano y fecha,
 tomados del encabezado, el asunto y el «Por tanto» de cada resolución.
 
-Total: 264 resoluciones · actualizado 2026-12-04
+Total: 268 resoluciones · actualizado 2026-12-04
 
 | Serie | Resoluciones |
 |---|---|
-| Cancelación de credenciales | 205 |
-| Recursos contra resoluciones del TSE | 30 |
+| Cancelación de credenciales | 208 |
+| Recursos contra resoluciones del TSE | 31 |
 | Recursos de amparo electoral | 17 |
 | Consultas e interpretaciones | 4 |
 | Violencia política | 3 |
@@ -34,7 +34,9 @@ Total: 264 resoluciones · actualizado 2026-12-04
 | [0546-M-SE-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200546-M-SE-2026.md) | 2026-01-23 | Quepos | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
 | [0550-M-SE-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200550-M-SE-2026.md) | 2026-01-23 | Garabito | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
 | [3721-M-SE-2025](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%203721-M-SE-2025.md) | 2025-05-28 |  | Denuncia de parte por faltas en el cargo | Rechazada | Sección Especializada |
+| [3442-M-SE-2025](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%203442-M-SE-2025.md) | 2025-05-23 | San Isidro | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
 | [7560-M-SE-2024](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%207560-M-SE-2024.md) | 2024-10-14 | Cañas | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
+| [7264-M-SE-2024](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%207264-M-SE-2024.md) | 2024-09-27 | Belén | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Sección Especializada |
 | [5984-M-SE-2023](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%205984-M-SE-2023.md) | 2023-07-14 | Quepos | Faltas a la probidad (gestión de la Contraloría) | Sin lugar | Sección Especializada |
 | [4724-M-2022](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%204724-M-2022.md) | 2022-07-14 | San Carlos | Condena penal o inhabilitación | Se cancela la credencial | Pleno |
 | [5596-M-2020](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%205596-M-2020.md) | 2020-10-13 | Quepos | Denuncia de parte por faltas en el cargo | Se cancela la credencial | Pleno |
@@ -61,6 +63,7 @@ Total: 264 resoluciones · actualizado 2026-12-04
 | [6673-M-2011](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%206673-M-2011.md) | 2011-11-01 | Atenas | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
 | [1652-M-2011](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201652-M-2011.md) | 2011-03-23 | Osa | Denuncia de parte por faltas en el cargo | Archivo | Pleno |
 | [6179-M-2010](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%206179-M-2010.md) | 2010-09-27 | Alajuela | Cambio de domicilio | Se cancela la credencial | Pleno |
+| [6061-M-2010](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%206061-M-2010.md) | 2010-09-13 | Alajuela | Condena penal o inhabilitación | Se cancela la credencial | Pleno |
 | [3412-M-2010](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%203412-M-2010.md) | 2010-05-07 | Curridabat | Denuncia de parte por faltas en el cargo | Rechazo de plano | Pleno |
 | [2147-M-2010](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202147-M-2010.md) | 2010-04-05 | Abangares | Otra causal | Designación o sustitución | Pleno |
 | [3907-M-2009](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%203907-M-2009.md) | 2009-08-18 | Pococí | Otra causal | Designación o sustitución | Pleno |
@@ -262,6 +265,7 @@ Total: 264 resoluciones · actualizado 2026-12-04
 | Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
 |---|---|---|---|---|---|
 | [5810-M-2017](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%205810-M-2017.md) | 2017-09-18 | Matina | — | Sin lugar | Sección Especializada |
+| [2033-M-2016](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%202033-M-2016.md) | 2016-03-17 | Abangares | — | Sin lugar | Pleno |
 | [7799-M-2012](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%207799-M-2012.md) | 2012-11-01 | Alajuela | — | Rechazo de plano | Pleno |
 | [1047-M-2012](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%201047-M-2012.md) | 2012-02-03 | Pérez Zeledón | — | Se cancela la credencial | Pleno |
 | [7105-M-2011](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%207105-M-2011.md) | 2011-11-18 | Atenas | — | Se cancela la credencial | Pleno |
