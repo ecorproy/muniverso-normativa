@@ -1,6 +1,5 @@
 {
 "cola": [
-"1034-M-2005",
 "2203-M-2006",
 "1168-E-2005",
 "1982-M-2004",
@@ -170,6 +169,7 @@
 "0950-M-2026": "Jurisprudencia electoral (TSE)/Regidurías/Resolución TSE 0950-M-2026.md",
 "0956-M-2026": "Jurisprudencia electoral (TSE)/Regidurías/Resolución TSE 0956-M-2026.md",
 "10008-M-2026": "Jurisprudencia electoral (TSE)/Regidurías/Resolución TSE 10008-M-2026.md",
+"1034-M-2005": "Jurisprudencia electoral (TSE)/Alcaldías/Resolución TSE 1034-M-2005.md",
 "1114-M-2009": "Jurisprudencia electoral (TSE)/Alcaldías/Resolución TSE 1114-M-2009.md",
 "1263-E1-2009": "Jurisprudencia electoral (TSE)/Alcaldías/Resolución TSE 1263-E1-2009.md",
 "1296-M-2011": "Jurisprudencia electoral (TSE)/Vicealcaldías/Resolución TSE 1296-M-2011.md",
@@ -332,6 +332,7 @@
 "0950-M-2026": "Regidurías",
 "0956-M-2026": "Regidurías",
 "10008-M-2026": "Regidurías",
+"1034-M-2005": "Alcaldías",
 "1114-M-2009": "Alcaldías",
 "1156-M-SE-2017": "otro tema",
 "1208-M-2026": "otro tema",
