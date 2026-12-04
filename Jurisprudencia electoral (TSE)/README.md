@@ -4,12 +4,12 @@ Catálogo de las resoluciones del TSE sobre cargos municipales de elección popu
 en cancelación de credenciales y amparo electoral, por cargo. Cada ficha indica causal, resultado, municipalidad, órgano y fecha,
 tomados del encabezado, el asunto y el «Por tanto» de cada resolución.
 
-Total: 254 resoluciones · actualizado 2026-12-04
+Total: 260 resoluciones · actualizado 2026-12-04
 
 | Serie | Resoluciones |
 |---|---|
-| Cancelación de credenciales | 196 |
-| Recursos contra resoluciones del TSE | 29 |
+| Cancelación de credenciales | 201 |
+| Recursos contra resoluciones del TSE | 30 |
 | Recursos de amparo electoral | 17 |
 | Consultas e interpretaciones | 4 |
 | Violencia política | 3 |
@@ -34,6 +34,7 @@ Total: 254 resoluciones · actualizado 2026-12-04
 | [0546-M-SE-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200546-M-SE-2026.md) | 2026-01-23 | Quepos | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
 | [0550-M-SE-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200550-M-SE-2026.md) | 2026-01-23 | Garabito | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
 | [7560-M-SE-2024](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%207560-M-SE-2024.md) | 2024-10-14 | Cañas | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
+| [5984-M-SE-2023](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%205984-M-SE-2023.md) | 2023-07-14 | Quepos | Faltas a la probidad (gestión de la Contraloría) | Sin lugar | Sección Especializada |
 | [4724-M-2022](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%204724-M-2022.md) | 2022-07-14 | San Carlos | Condena penal o inhabilitación | Se cancela la credencial | Pleno |
 | [5596-M-2020](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%205596-M-2020.md) | 2020-10-13 | Quepos | Denuncia de parte por faltas en el cargo | Se cancela la credencial | Pleno |
 | [5171-M-2020](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%205171-M-2020.md) | 2020-09-10 | Alajuela | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
@@ -81,10 +82,13 @@ Total: 254 resoluciones · actualizado 2026-12-04
 | [1754-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201754-M-2005.md) | 2005-07-27 | Carrillo | Faltas a la probidad (gestión de la Contraloría) | Otro | Pleno |
 | [1034-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201034-M-2005.md) | 2005-05-12 | La Unión | Ausencias injustificadas | Se cancela la credencial | Pleno |
 | [0734-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200734-M-2005.md) | 2005-04-13 | Santa Cruz | Otra causal | Otro | Pleno |
+| [0452-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200452-M-2005.md) | 2005-02-23 | Santa Ana | Renuncia | Rechazo de plano | Pleno |
 | [0395-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200395-M-2005.md) | 2005-02-17 | Matina | Otra causal | Se cancela la credencial | Pleno |
+| [0342-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200342-M-2005.md) | 2005-02-10 | Santa Ana | Renuncia | Se cancela la credencial | Pleno |
 | [0093-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200093-M-2005.md) | 2005-01-13 | Golfito | Otra causal | Otro | Pleno |
 | [2240-M-2004](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202240-M-2004.md) | 2004-08-26 | Santa Cruz | Otra causal | Rechazada | Pleno |
 | [1982-M-2004](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201982-M-2004.md) | 2004-08-10 | Golfito | Condena penal o inhabilitación | Se cancela la credencial | Pleno |
+| [0185-M-2007](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200185-M-2007.md) |  | Oreamuno | Otra causal | Se cancela la credencial | Pleno |
 
 ### Concejos de distrito
 
@@ -171,6 +175,7 @@ Total: 254 resoluciones · actualizado 2026-12-04
 | [3836-M-2010](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203836-M-2010.md) | 2010-05-21 | Curridabat | Cambio de domicilio | Se cancela la credencial | Pleno |
 | [3672-M-2010](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203672-M-2010.md) | 2010-05-13 | Siquirres | Otra causal | Se cancela la credencial | Pleno |
 | [2354-M-2009](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202354-M-2009.md) | 2009-05-22 | Tibás | Gestión de la Procuraduría de la Ética Pública | Archivo | Pleno |
+| [2191-M-2009](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202191-M-2009.md) | 2009-05-14 | Tilarán | Faltas a la probidad (gestión de la Contraloría) | Archivo | Pleno |
 | [3388-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203388-M-2008.md) | 2008-09-29 | Tibás | Denuncia de parte por faltas en el cargo | Rechazo de plano | Pleno |
 | [2428-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202428-M-2008.md) | 2008-07-16 | Santa Cruz | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
 | [1212-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201212-M-2008.md) | 2008-04-11 | San Carlos | Incompatibilidad o prohibición | Se cancela la credencial | Pleno |
@@ -274,6 +279,7 @@ Total: 254 resoluciones · actualizado 2026-12-04
 | Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
 |---|---|---|---|---|---|
 | [6653-M-2017](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%206653-M-2017.md) | 2017-10-27 | Santa Ana | — | Sin lugar | Sección Especializada |
+| [2696-M-2006](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%202696-M-2006.md) | 2006-09-04 | Tibás | — | Rechazo de plano | Pleno |
 | [1255-M-2001](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%201255-M-2001.md) | 2001-06-11 | Carrillo | — | Rechazada | Pleno |
 
 ### Varios cargos

@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-04T15:40Z",
+"actualizado": "2026-12-04T16:37Z",
 "pendientes": [
 {
 "codigo": "2203-M-2006",
@@ -1212,12 +1212,6 @@
 ]
 },
 {
-"codigo": "2696-M-2006",
-"urls": [
-"https://www.tse.go.cr/juris/municipales/2696-M-2006.HTM"
-]
-},
-{
 "codigo": "4583-M-2010",
 "urls": [
 "https://www.tse.go.cr/juris/municipales/4583-M-2010.htm",
@@ -1877,6 +1871,37 @@
 "https://www.tse.go.cr/juris/electorales/3281-E1-2010.HTM",
 "https://www.tse.go.cr/juris/relevantes/3281-E1-2010.htm",
 "https://www.tse.go.cr/juris/relevantes/3281-E1-2010.HTM"
+]
+},
+{
+"codigo": "2384-E-2002",
+"urls": [
+"https://www.tse.go.cr/juris/electorales/2384-E-2002.HTM",
+"https://www.tse.go.cr/juris/relevantes/2384-E-2002.HTM"
+]
+},
+{
+"codigo": "2382-M-2002",
+"urls": [
+"https://www.tse.go.cr/juris/municipales/2382-M-2002.HTM"
+]
+},
+{
+"codigo": "0006-M-2002",
+"urls": [
+"https://www.tse.go.cr/juris/municipales/0006-M-2002.HTM"
+]
+},
+{
+"codigo": "1924-M-2002",
+"urls": [
+"https://www.tse.go.cr/juris/municipales/1924-M-2002.HTM"
+]
+},
+{
+"codigo": "2819-M-2003",
+"urls": [
+"https://www.tse.go.cr/juris/municipales/2819-M-2003.HTM"
 ]
 }
 ]
