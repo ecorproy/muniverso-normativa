@@ -13,10 +13,10 @@ cargo: "Varios cargos"
 causal: ""
 resultado: "Interpretación"
 municipalidad: ""
-temas: "Veda publicitaria institucional (artículo 142 del Código Electoral): no aplica a las elecciones municipales"
+temas: "Consultas e interpretaciones"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=68423&param2=81667&param3=1&param4="
 descargado: "2026-12-04"
-fuente: "SINALEVI (Procuraduría General de la República), texto publicado en el Diario Oficial"
+fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
 ---
 # Resolución N.° 5027-E8-2010 del Tribunal Supremo de Elecciones
 

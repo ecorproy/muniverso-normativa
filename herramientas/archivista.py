@@ -159,7 +159,7 @@ def cargo(*textos):
 
 def serie_tse(asunto, pt, cuerpo):
     a = asunto.lower(); p = pt.lower()
-    if "paridad" in a or ("paridad" in p and "interpret" in p):
+    if "paridad" in a or ("paridad" in p and "interpret" in p) or cuerpo.lower().count("paridad") >= 8:
         return "Paridad de género"
     if "violencia política" in a or "violencia contra las mujeres en la política" in a or cuerpo.lower().count("violencia política") >= 3:
         return "Violencia política"

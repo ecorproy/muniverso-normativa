@@ -4,17 +4,17 @@ Catálogo de las resoluciones del TSE sobre cargos municipales de elección popu
 en cancelación de credenciales y amparo electoral, por cargo. Cada ficha indica causal, resultado, municipalidad, órgano y fecha,
 tomados del encabezado, el asunto y el «Por tanto» de cada resolución.
 
-Total: 365 resoluciones · actualizado 2026-12-04
+Total: 366 resoluciones · actualizado 2026-12-04
 
 | Serie | Resoluciones |
 |---|---|
 | Cancelación de credenciales | 285 |
 | Recursos contra resoluciones del TSE | 31 |
 | Recursos de amparo electoral | 21 |
-| Recursos de apelación electoral | 7 |
+| Paridad de género | 9 |
 | Consultas e interpretaciones | 7 |
-| Paridad de género | 5 |
 | Otros asuntos municipales | 5 |
+| Recursos de apelación electoral | 4 |
 | Violencia política | 3 |
 | Demandas de nulidad | 1 |
 
@@ -441,24 +441,26 @@ Total: 365 resoluciones · actualizado 2026-12-04
 | [0025-E1-2009](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%200025-E1-2009.md) | 2009-01-06 | Guatuso | — | Con lugar | Pleno |
 | [1394-E1-2008](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%201394-E1-2008.md) | 2008-04-23 | Barva | — | Con lugar | Pleno |
 
-## Recursos de apelación electoral
+## Paridad de género
 
-### Regidurías
+### Alcaldías
 
 | Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
 |---|---|---|---|---|---|
-| [2655-M-2009](Recursos%20de%20apelación%20electoral/Resolución%20TSE%202655-M-2009.md) | 2009-06-12 | Curridabat | — | Se cancela la credencial | Pleno |
-| [3233-M-2004](Recursos%20de%20apelación%20electoral/Resolución%20TSE%203233-M-2004.md) | 2004-12-20 | Garabito | — | Rechazada | Pleno |
+| [9202-E8-2026](Paridad%20de%20género/Resolución%20TSE%209202-E8-2026.md) | 2026-10-09 |  | — | Variación de criterio | Pleno |
+| [1330-E8-2023](Paridad%20de%20género/Resolución%20TSE%201330-E8-2023.md) | 2023-03-06 |  | — | Interpretación | Pleno |
 
 ### Varios cargos
 
 | Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
 |---|---|---|---|---|---|
-| [9629-E3-2026](Recursos%20de%20apelación%20electoral/Resolución%20TSE%209629-E3-2026.md) | 2026-10-21 | Corredores | — | Sin lugar | Pleno |
-| [9173-E3-2026](Recursos%20de%20apelación%20electoral/Resolución%20TSE%209173-E3-2026.md) | 2026-10-07 | San Carlos | — | Sin lugar | Pleno |
-| [6315-E3-2025](Recursos%20de%20apelación%20electoral/Resolución%20TSE%206315-E3-2025.md) | 2025-09-26 |  | — | Sin lugar | Pleno |
-| [5953-E3-2025](Recursos%20de%20apelación%20electoral/Resolución%20TSE%205953-E3-2025.md) | 2025-09-17 |  | — | Sin lugar | Pleno |
-| [2258-E-2002](Recursos%20de%20apelación%20electoral/Resolución%20TSE%202258-E-2002.md) | 2002-11-29 | Vázquez de Coronado | — | Sin lugar | Pleno |
+| [9629-E3-2026](Paridad%20de%20género/Resolución%20TSE%209629-E3-2026.md) | 2026-10-21 | Corredores | — | Sin lugar | Pleno |
+| [9173-E3-2026](Paridad%20de%20género/Resolución%20TSE%209173-E3-2026.md) | 2026-10-07 | San Carlos | — | Sin lugar | Pleno |
+| [6055-E8-2026](Paridad%20de%20género/Resolución%20TSE%206055-E8-2026.md) | 2026-07-14 | San José | — | Rechazo de plano | Pleno |
+| [0684-E8-2026](Paridad%20de%20género/Resolución%20TSE%200684-E8-2026.md) | 2026-01-28 |  | — | Rechazo de plano | Pleno |
+| [6315-E3-2025](Paridad%20de%20género/Resolución%20TSE%206315-E3-2025.md) | 2025-09-26 |  | — | Sin lugar | Pleno |
+| [5968-E3-2023](Paridad%20de%20género/Resolución%20TSE%205968-E3-2023.md) | 2023-07-12 | Montes de Oca | — | Con lugar | Pleno |
+| [1724-E8-2019](Paridad%20de%20género/Resolución%20TSE%201724-E8-2019.md) | 2019-02-27 |  | — | Interpretación | Pleno |
 
 ## Consultas e interpretaciones
 
@@ -484,23 +486,6 @@ Total: 365 resoluciones · actualizado 2026-12-04
 |---|---|---|---|---|---|
 | [1296-M-2011](Consultas%20e%20interpretaciones/Resolución%20TSE%201296-M-2011.md) | 2011-03-03 | Acosta | — | Se cancela la credencial | Pleno |
 
-## Paridad de género
-
-### Alcaldías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [9202-E8-2026](Paridad%20de%20género/Resolución%20TSE%209202-E8-2026.md) | 2026-10-09 |  | — | Variación de criterio | Pleno |
-| [1330-E8-2023](Paridad%20de%20género/Resolución%20TSE%201330-E8-2023.md) | 2023-03-06 |  | — | Interpretación | Pleno |
-
-### Varios cargos
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [6055-E8-2026](Paridad%20de%20género/Resolución%20TSE%206055-E8-2026.md) | 2026-07-14 | San José | — | Rechazo de plano | Pleno |
-| [0684-E8-2026](Paridad%20de%20género/Resolución%20TSE%200684-E8-2026.md) | 2026-01-28 |  | — | Rechazo de plano | Pleno |
-| [1724-E8-2019](Paridad%20de%20género/Resolución%20TSE%201724-E8-2019.md) | 2019-02-27 |  | — | Interpretación | Pleno |
-
 ## Otros asuntos municipales
 
 ### Alcaldías
@@ -517,6 +502,22 @@ Total: 365 resoluciones · actualizado 2026-12-04
 |---|---|---|---|---|---|
 | [3916-E2-2025](Otros%20asuntos%20municipales/Resolución%20TSE%203916-E2-2025.md) | 2025-06-05 | Garabito | — | Con lugar | Pleno |
 | [1983-E-2002](Otros%20asuntos%20municipales/Resolución%20TSE%201983-E-2002.md) | 2002-10-29 | Alajuelita | — | Rechazo de plano | Pleno |
+
+## Recursos de apelación electoral
+
+### Regidurías
+
+| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
+|---|---|---|---|---|---|
+| [2655-M-2009](Recursos%20de%20apelación%20electoral/Resolución%20TSE%202655-M-2009.md) | 2009-06-12 | Curridabat | — | Se cancela la credencial | Pleno |
+| [3233-M-2004](Recursos%20de%20apelación%20electoral/Resolución%20TSE%203233-M-2004.md) | 2004-12-20 | Garabito | — | Rechazada | Pleno |
+
+### Varios cargos
+
+| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
+|---|---|---|---|---|---|
+| [5953-E3-2025](Recursos%20de%20apelación%20electoral/Resolución%20TSE%205953-E3-2025.md) | 2025-09-17 |  | — | Sin lugar | Pleno |
+| [2258-E-2002](Recursos%20de%20apelación%20electoral/Resolución%20TSE%202258-E-2002.md) | 2002-11-29 | Vázquez de Coronado | — | Sin lugar | Pleno |
 
 ## Violencia política
 
