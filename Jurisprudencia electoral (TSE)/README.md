@@ -4,14 +4,14 @@ Catálogo de las resoluciones del TSE sobre cargos municipales de elección popu
 en cancelación de credenciales y amparo electoral, por cargo. Cada ficha indica causal, resultado, municipalidad, órgano y fecha,
 tomados del encabezado, el asunto y el «Por tanto» de cada resolución.
 
-Total: 304 resoluciones · actualizado 2026-12-04
+Total: 305 resoluciones · actualizado 2026-12-04
 
 | Serie | Resoluciones |
 |---|---|
 | Cancelación de credenciales | 239 |
 | Recursos contra resoluciones del TSE | 31 |
 | Recursos de amparo electoral | 18 |
-| Consultas e interpretaciones | 6 |
+| Consultas e interpretaciones | 7 |
 | Otros asuntos municipales | 3 |
 | Violencia política | 3 |
 | Recursos de apelación electoral | 2 |
@@ -398,6 +398,7 @@ Total: 304 resoluciones · actualizado 2026-12-04
 
 | Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
 |---|---|---|---|---|---|
+| [8753-E8-2025](Consultas%20e%20interpretaciones/Resolución%20TSE%208753-E8-2025.md) | 2025-12-09 | Escazú | — | Consulta evacuada | Pleno |
 | [2364-E8-2013](Consultas%20e%20interpretaciones/Resolución%20TSE%202364-E8-2013.md) | 2013-05-10 | Turrubares | — | Se cancela la credencial | Pleno |
 | [8652-E8-2012](Consultas%20e%20interpretaciones/Resolución%20TSE%208652-E8-2012.md) | 2012-12-17 | Montes de Oro | — | Consulta evacuada | Pleno |
 | [2629-E-2004](Consultas%20e%20interpretaciones/Resolución%20TSE%202629-E-2004.md) | 2004-10-08 | Barva | — | Consulta evacuada | Pleno |
