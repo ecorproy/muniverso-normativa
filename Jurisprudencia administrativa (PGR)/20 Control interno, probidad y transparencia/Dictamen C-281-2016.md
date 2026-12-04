@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Municipalidades. Transferencia de fondos a equipos de futbol. Materia de CGR./ deber de probidad. Ingenieros, arquitectos, topógrafos, dibujantes. No pueden ejercer su profesión en asuntos que se tramitan en la municipalidad./ funcionarios de confianza. Sí pueden suscribir contratos de dedicación ex"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19856&param2=0"
 descargado: "2026-12-02"
+fondo: "Control interno, probidad y transparencia; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-281-2016
 

@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Requisitos de admisibilidad de consultas. Ligamen de la consulta con el plan de trabajo de la Auditoría Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23776&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Organización administrativa; Concejo Municipal"
+
 ---
 # Dictamen C-021-2023
 

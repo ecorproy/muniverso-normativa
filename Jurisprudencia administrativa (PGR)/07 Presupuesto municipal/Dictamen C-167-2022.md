@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Formulación presupuestaria municipal; delegación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23505&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Gobierno digital y gestión documental; Desarrollo social, cultura y deporte; Empleo público municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-167-2022
 

@@ -16,6 +16,8 @@ descriptores: "Veto de acuerdo municipal, Tribunal Contencioso Administrativo, P
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-516700"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento; Alcaldía"
+
 ---
 # Resolución N.° 4490-2010 — Tribunal Contencioso Administrativo Sección III
 

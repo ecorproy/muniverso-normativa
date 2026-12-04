@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Funciones vicealcaldes y su retribución cuando suplen al alcalde"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22403&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía"
+
 ---
 # Dictamen C-430-2020
 

@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "exoneración; No sujeción tributaria; Control de bienes inmuebles municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24529&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-158-2024
 

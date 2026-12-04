@@ -8,6 +8,8 @@ materia: "Gobierno digital y gestión documental"
 temas: "Gestión documental municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17889&param2=0"
 descargado: "2026-11-17"
+fondo: "Gobierno digital y gestión documental; Desarrollo social, cultura y deporte; Contratación pública; Empleo público municipal"
+
 ---
 # Dictamen C-291-2013
 

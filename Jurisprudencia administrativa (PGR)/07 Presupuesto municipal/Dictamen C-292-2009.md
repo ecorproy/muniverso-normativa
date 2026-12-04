@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Déficit presupuestario"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16085&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal"
+
 ---
 # Dictamen C-292-2009
 

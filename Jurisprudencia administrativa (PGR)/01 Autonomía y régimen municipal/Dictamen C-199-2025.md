@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "dietas; Sesiones extraordinarias del Concejo; Regidurías suplentes; Convocatoria a sesiones municipales; Fiscalización de la Alcaldía por el Concejo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25178&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Concejo Municipal"
+
 ---
 # Dictamen C-199-2025
 

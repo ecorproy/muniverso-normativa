@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Autorización para venta de bebidas alcohólcas. Impuesto de patente. Plazo para cobro de nuevas tarifas. Plazo para traspaso de licencia"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18761&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-036-2015
 

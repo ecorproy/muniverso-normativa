@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Licencia municipal. Impuesto de patente"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18355&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico; Tributación municipal"
+
 ---
 # Dictamen C-287-2014
 

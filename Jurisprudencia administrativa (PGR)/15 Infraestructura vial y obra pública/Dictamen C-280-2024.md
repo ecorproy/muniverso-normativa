@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Financiamiento de conservación vial"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24749&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública; Legalidad, reglamentos y procedimiento; Empleo público municipal"
+
 ---
 # Dictamen C-280-2024
 

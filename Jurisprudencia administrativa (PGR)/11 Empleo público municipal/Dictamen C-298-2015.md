@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Manual de clases de puestos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19158&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Legalidad, reglamentos y procedimiento; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-298-2015
 

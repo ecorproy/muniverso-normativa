@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "vicealcalde"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23875&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Alcaldía; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-226-2022
 

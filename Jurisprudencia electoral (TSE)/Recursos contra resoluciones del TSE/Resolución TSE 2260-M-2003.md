@@ -17,6 +17,8 @@ temas: "Recursos contra resoluciones del TSE"
 enlace: "https://www.tse.go.cr/juris/municipales/2260-M-2003.HTM"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: ""
+
 ---
 # Resolución N.° 2260-M-2003 del Tribunal Supremo de Elecciones
 

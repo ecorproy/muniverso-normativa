@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "presupuesto municipal; Atribuciones del Concejo Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19487&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Control interno, probidad y transparencia; Contratación pública; Alcaldía"
+
 ---
 # Dictamen C-138-2016
 

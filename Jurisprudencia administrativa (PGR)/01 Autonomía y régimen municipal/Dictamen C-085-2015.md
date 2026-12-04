@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Ámbito territorial. Control municipal de las edificaciones. Obligación de cercar terrenos aledaños a la vía pública"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19041&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Ordenamiento territorial y urbanismo; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-085-2015
 

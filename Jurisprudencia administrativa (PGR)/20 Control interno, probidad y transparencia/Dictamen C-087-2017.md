@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Municipalidad de Liberia, auditor interno, reconocimiento de anualidades, artículos 4, 5 y 12 inciso d) de la ley de salarios de la administración pública n° 2166, de 9 de octubre de 1957 y sus reformas, Ley n°6835. Teoría del estado como patrono único, procedencia legal del reconocimiento de anuali"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19892&param2=0"
 descargado: "2026-12-02"
+fondo: "Control interno, probidad y transparencia; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-087-2017
 

@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "bienes demaniales; Catastro municipal; Procedimiento administrativo ordinario; Permisos de construcción; órgano director"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24319&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Legalidad, reglamentos y procedimiento; Gestión ambiental; Contratación pública"
+
 ---
 # Dictamen C-043-2024
 

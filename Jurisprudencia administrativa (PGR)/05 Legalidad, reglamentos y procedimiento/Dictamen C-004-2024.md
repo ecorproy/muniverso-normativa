@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "contratación pública"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24212&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Contratación pública"
+
 ---
 # Dictamen C-004-2024
 

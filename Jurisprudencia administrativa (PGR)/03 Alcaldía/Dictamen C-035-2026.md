@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Jerarquía administrativa municipal; Períodos de prueba; Comités cantonales de deportes y recreación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25311&param2=0"
 descargado: "2026-11-17"
+fondo: "Alcaldía; Legalidad, reglamentos y procedimiento; Empleo público municipal; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-035-2026
 

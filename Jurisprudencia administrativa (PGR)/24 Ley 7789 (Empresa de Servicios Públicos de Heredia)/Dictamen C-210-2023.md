@@ -9,6 +9,8 @@ nota_sinalevi: ""
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24109&param2=0"
 descargado: "2026-11-24"
 fuente: "SINALEVI, pestaña «Pronunciamientos de la PGR» de la Ley 7789, versión 4 de 4"
+fondo: "Ley 7789 (ESPH); Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-210-2023
 

@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Municipalidad de Liberia. Ordinal no. 40 del código municipal. Potestad del Concejo Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19782&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Alcaldía; Empleo público municipal"
+
 ---
 # Dictamen C-024-2017
 

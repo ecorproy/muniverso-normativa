@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Concursos externos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16217&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Credenciales y cargos de elección popular"
+
 ---
 # Dictamen C-033-2010
 

@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Fiscalización de la Alcaldía por el Concejo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24804&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Organización administrativa"
+
 ---
 # Dictamen C-018-2025
 

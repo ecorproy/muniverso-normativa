@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Operación de mataderos municipales; Declaraciones tributarias municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16672&param2=0"
 descargado: "2026-11-17"
+fondo: "Servicios municipales; Tributación municipal"
+
 ---
 # Dictamen C-087-2011
 

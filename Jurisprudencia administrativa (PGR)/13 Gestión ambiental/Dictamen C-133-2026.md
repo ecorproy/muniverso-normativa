@@ -8,6 +8,8 @@ materia: "Gestión ambiental"
 temas: "Gestión integral de residuos; Tasas por servicios municipales; Recolección de residuos ordinarios; Alcalde"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25544&param2=0"
 descargado: "2026-11-17"
+fondo: "Gestión ambiental; Servicios municipales"
+
 ---
 # Dictamen C-133-2026
 

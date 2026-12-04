@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Ejecución de acuerdos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17762&param2=0"
 descargado: "2026-11-17"
+fondo: "Alcaldía; Seguridad y gestión del riesgo; Organización administrativa"
+
 ---
 # Dictamen C-202-2013
 

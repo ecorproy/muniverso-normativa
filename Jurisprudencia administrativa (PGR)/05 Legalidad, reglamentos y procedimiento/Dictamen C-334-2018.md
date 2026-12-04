@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "debido proceso; órgano director"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21025&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Empleo público municipal; Concejo Municipal"
+
 ---
 # Dictamen C-334-2018
 

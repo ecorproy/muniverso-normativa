@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Municipalidad de Zarcero. Reclutamiento y selección de personal. Idoneidad del personal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18209&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal"
+
 ---
 # Dictamen C-020-2014
 

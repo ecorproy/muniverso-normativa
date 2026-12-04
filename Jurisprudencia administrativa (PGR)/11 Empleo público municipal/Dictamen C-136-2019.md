@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Nulidad absoluta; compensación por prohibición (Municipalidad de Parrita)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21264&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-136-2019
 

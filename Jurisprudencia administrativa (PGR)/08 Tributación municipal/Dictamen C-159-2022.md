@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "tributos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23499&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Concejo Municipal; Autonomía y régimen municipal"
+
 ---
 # Dictamen C-159-2022
 

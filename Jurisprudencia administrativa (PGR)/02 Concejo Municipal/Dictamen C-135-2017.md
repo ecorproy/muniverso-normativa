@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Licencias sindicales. Posibilidad de limitar su otorgamiento"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20005&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Código de Trabajo"
+
 ---
 # Dictamen C-135-2017
 

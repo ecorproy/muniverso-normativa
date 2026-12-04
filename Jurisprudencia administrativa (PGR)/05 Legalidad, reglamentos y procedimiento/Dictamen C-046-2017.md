@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Aclaración de dictamen; órgano superior jerárquico supremo de la jerarquía administrativa en el ámbito municipal a los efectos del ordinal 173 de la LGAP"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19844&param2=0"
 descargado: "2026-12-02"
+fondo: "Legalidad, reglamentos y procedimiento; Alcaldía; Concejo Municipal"
+
 ---
 # Dictamen C-046-2017
 

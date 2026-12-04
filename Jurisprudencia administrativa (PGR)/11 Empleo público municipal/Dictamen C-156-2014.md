@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Municipalidad de Acosta, “ius variandi abusivo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18127&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Legalidad, reglamentos y procedimiento; Alcaldía"
+
 ---
 # Dictamen C-156-2014
 

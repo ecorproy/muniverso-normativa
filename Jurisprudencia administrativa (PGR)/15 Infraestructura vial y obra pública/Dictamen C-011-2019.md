@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Junta vial cantonal; Plan vial quinquenal; Financiamiento de conservación vial"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21097&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-011-2019
 

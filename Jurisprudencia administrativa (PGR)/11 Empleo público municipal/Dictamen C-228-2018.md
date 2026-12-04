@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "suspensión"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20665&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-228-2018
 

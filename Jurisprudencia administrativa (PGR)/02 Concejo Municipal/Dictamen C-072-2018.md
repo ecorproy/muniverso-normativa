@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Municipalidad de Cartago. Procesos de evaluación y calificación de servicios. Secretario Concejo Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20418&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-072-2018
 

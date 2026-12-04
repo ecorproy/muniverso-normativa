@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Patentes de actividades lucrativas; Evaluación de riesgos laborales; Otorgamiento de patentes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20452&param2=0"
 descargado: "2026-11-17"
+fondo: "Licencias comerciales y desarrollo económico; Legalidad, reglamentos y procedimiento; Tributación municipal"
+
 ---
 # Dictamen C-078-2018
 

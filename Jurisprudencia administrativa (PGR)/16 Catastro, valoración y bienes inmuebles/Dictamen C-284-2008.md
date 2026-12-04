@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Valoración de bienes inmuebles"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15376&param2=0"
 descargado: "2026-11-17"
+fondo: "Catastro, valoración y bienes inmuebles; Tributación municipal"
+
 ---
 # Dictamen C-284-2008
 

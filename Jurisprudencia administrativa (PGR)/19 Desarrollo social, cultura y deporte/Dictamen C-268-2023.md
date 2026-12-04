@@ -9,6 +9,8 @@ temas: "Adquisición de obras de arte y monumentos"
 enlace: ""
 descargado: "2026-11-21"
 fuente: "Texto del SCIJ aportado por Edward Cortés García"
+fondo: "Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-268-2023
 

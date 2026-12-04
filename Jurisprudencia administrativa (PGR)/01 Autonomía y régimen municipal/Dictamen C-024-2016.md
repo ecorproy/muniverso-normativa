@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "regidores"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19298&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Gestión ambiental; Ordenamiento territorial y urbanismo; Contabilidad, tesorería y patrimonio"
+
 ---
 # Dictamen C-024-2016
 

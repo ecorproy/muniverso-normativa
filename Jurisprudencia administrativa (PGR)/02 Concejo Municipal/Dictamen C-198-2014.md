@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Inhibición. Regidores. Alcance. Interés directo y personal. Obligación del concejo de resolver"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18326&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-198-2014
 

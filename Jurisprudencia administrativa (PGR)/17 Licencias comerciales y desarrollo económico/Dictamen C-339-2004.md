@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Turismo local sostenible; Turismo cultural"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12953&param2=0"
 descargado: "2026-11-17"
+fondo: "Licencias comerciales y desarrollo económico; Gestión ambiental"
+
 ---
 # Dictamen C-339-2004
 

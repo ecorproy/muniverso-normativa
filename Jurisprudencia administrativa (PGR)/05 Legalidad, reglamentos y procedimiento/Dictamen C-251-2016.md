@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Nulidad evidente y manifiesta. Requisitos para declararla. Expediente administrativo. Órgano municipal competente. Plazo de caducidad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19685&param2=0"
 descargado: "2026-12-02"
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-251-2016
 

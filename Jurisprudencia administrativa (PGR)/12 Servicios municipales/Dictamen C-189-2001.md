@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Gestión de ferias del agricultor"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10576&param2=0"
 descargado: "2026-11-17"
+fondo: "Servicios municipales; Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-189-2001
 

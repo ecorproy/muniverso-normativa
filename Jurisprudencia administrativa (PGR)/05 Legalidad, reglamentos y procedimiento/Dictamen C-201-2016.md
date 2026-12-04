@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Principio de legalidad administrativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19617&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Alcaldía"
+
 ---
 # Dictamen C-201-2016
 

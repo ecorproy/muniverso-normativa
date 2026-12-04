@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Nulidad evidente y manifiesta. Requisitos. Procedimiento. Carácter evidente y manifiesto. Artículo 176 del código municipal. Miembros del comité cantonal de deportes no pueden tener parentesco con regidores"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20704&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Desarrollo social, cultura y deporte; Legalidad, reglamentos y procedimiento; Empleo público municipal"
+
 ---
 # Dictamen C-270-2018
 

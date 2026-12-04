@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Concursos externos municipales; Concursos internos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22262&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Control interno, probidad y transparencia; Organización administrativa"
+
 ---
 # Dictamen C-352-2020
 

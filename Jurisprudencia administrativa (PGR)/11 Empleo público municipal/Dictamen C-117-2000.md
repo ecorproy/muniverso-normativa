@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Gestión de expedientes de personal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=2839&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal"
+
 ---
 # Dictamen C-117-2000
 

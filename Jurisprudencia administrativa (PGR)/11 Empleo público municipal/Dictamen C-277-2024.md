@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "nombramiento; Nombramientos temporales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24737&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Seguridad y gestión del riesgo; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-277-2024
 

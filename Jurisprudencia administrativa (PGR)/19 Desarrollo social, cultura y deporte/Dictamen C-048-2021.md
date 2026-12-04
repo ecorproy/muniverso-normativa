@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Las personas jóvenes integrantes del comité cantonal de deportes y recreación tiene derecho a voz y a voto. Autonomía del derecho administrativo, interpretación de la norma administrativa art. 10 de la LGAP, sobre la ley n° 9633, principio de igualdad de los miembros de un órgano colegiado y sobre e"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22588&param2=0"
 descargado: "2026-12-02"
+fondo: "Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-048-2021
 

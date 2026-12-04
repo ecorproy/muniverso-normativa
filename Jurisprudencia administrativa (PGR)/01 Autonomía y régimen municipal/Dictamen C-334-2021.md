@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "parques; Disposición final de residuos; Recolección selectiva; Operación de centros de acopio; Prestación de servicios municipales; Mantenimiento de parques; Mantenimiento de alcantarillas; Construcción de cunetas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23196&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Tributación municipal; Servicios municipales; Gestión ambiental; Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-334-2021
 

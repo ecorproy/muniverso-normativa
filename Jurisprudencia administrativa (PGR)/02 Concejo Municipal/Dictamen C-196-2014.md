@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Recusación. Alcalde. Competencia del Concejo Municipal. Suplencia. Vice alcalde primero"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18325&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Alcaldía"
+
 ---
 # Dictamen C-196-2014
 

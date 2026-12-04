@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Desaplicación de la ley de patentes de la Municipalidad de Flores, ley n° 7702"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18636&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico; Tributación municipal; Alcaldía"
+
 ---
 # Dictamen C-456-2014
 

@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Alcaldes municipales. Pago de anualidades. Improcedencia. Criterio de la sala segunda sobre tal improcedencia. Admisibilidad. No deben consultarse casos concretos. No pueden trasladarse decisiones de administración activa. Debe aportarse el criterio legal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18844&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-474-2014
 

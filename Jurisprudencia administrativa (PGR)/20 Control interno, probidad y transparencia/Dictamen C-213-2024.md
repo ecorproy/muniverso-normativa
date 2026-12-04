@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "deber de probidad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24615&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Empleo público municipal; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-213-2024
 

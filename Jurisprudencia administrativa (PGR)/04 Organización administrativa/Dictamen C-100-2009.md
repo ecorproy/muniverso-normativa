@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Jefaturas de departamento; Capacitación policial municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15803&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa"
+
 ---
 # Dictamen C-100-2009
 

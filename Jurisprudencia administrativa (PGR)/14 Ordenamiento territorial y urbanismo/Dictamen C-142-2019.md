@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Zona marítimo terrestre; construcciones ilegales; cancelación de la concesión"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21219&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Gestión ambiental"
+
 ---
 # Dictamen C-142-2019
 

@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Operación de mataderos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12108&param2=0"
 descargado: "2026-11-17"
+fondo: "Servicios municipales; Desarrollo social, cultura y deporte; Gestión ambiental; Licencias comerciales y desarrollo económico"
+
 ---
 # Dictamen C-303-2003
 

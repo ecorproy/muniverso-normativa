@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Caminos públicos.- áreas de protección.- dominio público"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20009&param2=0"
 descargado: "2026-12-02"
+fondo: "Infraestructura vial y obra pública; Gestión ambiental"
+
 ---
 # Dictamen C-161-2017
 

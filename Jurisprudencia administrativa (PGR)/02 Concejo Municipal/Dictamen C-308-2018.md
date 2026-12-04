@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "negociación colectiva en el ámbito municipal; competencia del concejo municipal y del alcalde municipal; intengibilidad e impugnación de convenios colectivos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20878&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Código de Trabajo; Presupuesto municipal; Alcaldía"
+
 ---
 # Dictamen C-308-2018
 

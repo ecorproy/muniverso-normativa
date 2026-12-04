@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Sobre los impedimentos establecidos en el artículo 167 del Código Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19950&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Credenciales y cargos de elección popular"
+
 ---
 # Dictamen C-092-2017
 

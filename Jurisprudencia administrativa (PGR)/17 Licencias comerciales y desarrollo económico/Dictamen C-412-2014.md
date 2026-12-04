@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Aplicación al pago del impuesto de patente municipal a las actividades concesionadas por el estado a la empresa privada, nacionales o extranjeras"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18612&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico"
+
 ---
 # Dictamen C-412-2014
 

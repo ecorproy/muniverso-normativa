@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Licencias municipales. Impuesto de patente. Licencia inactive"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18010&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico; Ordenamiento territorial y urbanismo; Legalidad, reglamentos y procedimiento; Tributación municipal"
+
 ---
 # Dictamen C-004-2014
 

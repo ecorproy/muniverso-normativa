@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Expansión urbana"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10007&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-032-1998
 

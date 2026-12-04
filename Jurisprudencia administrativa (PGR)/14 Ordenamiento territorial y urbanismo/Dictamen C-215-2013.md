@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "contaminación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17798&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Gestión ambiental; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-215-2013
 

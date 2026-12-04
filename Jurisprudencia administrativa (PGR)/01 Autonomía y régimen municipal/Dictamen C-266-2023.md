@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "bienes municipales; Patrimonio municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24232&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Gestión ambiental; Desarrollo social, cultura y deporte; Contratación pública; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-266-2023
 

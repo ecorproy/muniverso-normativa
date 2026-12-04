@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Municipalidad de Tibás, funcionario interino, cesantía, convención colectiva, carrea administrativa municipal, permiso sin goce de salario"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18120&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Código de Trabajo"
+
 ---
 # Dictamen C-167-2014
 

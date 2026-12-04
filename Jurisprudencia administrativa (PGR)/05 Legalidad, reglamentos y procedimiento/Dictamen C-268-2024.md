@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Confusión entre recurso extraordinario de revisión y el procedimiento del artículo 173 de la LGAP. Dictado resolución municipal debe apegarse al artículo 166 del Código Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24714&param2=0"
 descargado: "2026-12-02"
+fondo: "Legalidad, reglamentos y procedimiento; Veto y recursos contra acuerdos"
+
 ---
 # Dictamen C-268-2024
 

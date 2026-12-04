@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Patentes de licores"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20286&param2=0"
 descargado: "2026-11-17"
+fondo: "Licencias comerciales y desarrollo económico; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-230-2017
 

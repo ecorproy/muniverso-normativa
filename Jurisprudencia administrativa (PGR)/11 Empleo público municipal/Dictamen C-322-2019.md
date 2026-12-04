@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Régimen de carrera administrativa municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21642&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-322-2019
 

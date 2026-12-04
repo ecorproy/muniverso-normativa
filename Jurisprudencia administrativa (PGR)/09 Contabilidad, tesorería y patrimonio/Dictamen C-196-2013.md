@@ -8,6 +8,8 @@ materia: "Contabilidad, tesorería y patrimonio"
 temas: "Arqueos de caja"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17765&param2=0"
 descargado: "2026-11-17"
+fondo: "Contabilidad, tesorería y patrimonio; Empleo público municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-196-2013
 

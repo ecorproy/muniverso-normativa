@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Concejo municipal distrito de colorado. Aplicación de la ley n° 8173"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23327&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal"
+
 ---
 # Dictamen C-245-2021
 

@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Municipalidad de San Pablo de Heredia. “reforma del artículo 17 de la ley de impuestos sobre bienes inmuebles N° 7509”"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19864&param2=0"
 descargado: "2026-12-02"
+fondo: "Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-062-2017
 

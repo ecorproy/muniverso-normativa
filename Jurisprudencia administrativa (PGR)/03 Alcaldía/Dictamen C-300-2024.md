@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Ejecución de acuerdos municipales; empleo público"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24792&param2=0"
 descargado: "2026-11-17"
+fondo: "Alcaldía; Desarrollo social, cultura y deporte; Empleo público municipal"
+
 ---
 # Dictamen C-300-2024
 

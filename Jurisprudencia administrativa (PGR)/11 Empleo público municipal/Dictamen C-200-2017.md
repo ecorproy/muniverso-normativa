@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Municipalidad de Atenas. Dedicación exclusiva. Normativa aplicable. Normativa supletoria. Laguna normativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20563&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-200-2017
 

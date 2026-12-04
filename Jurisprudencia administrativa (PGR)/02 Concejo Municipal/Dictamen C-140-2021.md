@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Firmeza de los acuerdos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22754&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-140-2021
 

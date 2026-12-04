@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Responsabilidad patrimonial administrativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18745&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-059-2015
 

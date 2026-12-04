@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Nulidad evidente y manifiesta. Requisitos para declararla. Procedimiento ordinario previo. Órgano municipal competente. Plazo de caducidad. Zona marítimo terrestre"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19930&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-106-2017
 

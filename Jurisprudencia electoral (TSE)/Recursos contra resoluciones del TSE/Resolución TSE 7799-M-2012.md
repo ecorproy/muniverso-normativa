@@ -17,6 +17,8 @@ temas: "Recursos contra resoluciones del TSE"
 enlace: "https://www.tse.go.cr/juris/municipales/7799-M-2012.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Credenciales y cargos de elección popular; Legalidad, reglamentos y procedimiento; Control interno, probidad y transparencia"
+
 ---
 # Resolución N.° 7799-M-2012 del Tribunal Supremo de Elecciones
 

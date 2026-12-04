@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Organigramas municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24481&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-117-2024
 

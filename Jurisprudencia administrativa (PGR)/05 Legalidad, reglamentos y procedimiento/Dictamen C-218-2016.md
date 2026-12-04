@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Junta directiva. Consejo de la persona joven. Órgano competente. Comités cantonales de la persona joven. Dirección ejecutiva. Giro de recursos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19732&param2=0"
 descargado: "2026-12-02"
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-218-2016
 

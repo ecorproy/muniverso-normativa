@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "traslado"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19410&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Alcaldía"
+
 ---
 # Dictamen C-058-2016
 

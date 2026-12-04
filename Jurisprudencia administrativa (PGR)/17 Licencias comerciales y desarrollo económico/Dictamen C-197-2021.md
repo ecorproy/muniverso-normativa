@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Municipalidad de Liberia. Se encuentran exentas las zonas francas del trámite y pago de patente municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23325&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico; Tributación municipal"
+
 ---
 # Dictamen C-197-2021
 

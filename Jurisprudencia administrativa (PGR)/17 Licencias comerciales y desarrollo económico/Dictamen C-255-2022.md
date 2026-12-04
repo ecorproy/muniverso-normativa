@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Promoción del comercio cantonal; Evaluación ambiental de proyectos; Especificaciones técnicas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23744&param2=0"
 descargado: "2026-11-17"
+fondo: "Licencias comerciales y desarrollo económico; Gestión ambiental"
+
 ---
 # Dictamen C-255-2022
 

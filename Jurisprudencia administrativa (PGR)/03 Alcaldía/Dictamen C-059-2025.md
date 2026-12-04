@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Jerarquía administrativa municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24876&param2=0"
 descargado: "2026-11-17"
+fondo: "Alcaldía; Legalidad, reglamentos y procedimiento; Empleo público municipal; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-059-2025
 

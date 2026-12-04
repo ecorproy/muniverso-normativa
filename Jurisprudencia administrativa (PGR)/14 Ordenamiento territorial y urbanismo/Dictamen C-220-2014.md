@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Zona marítimo terrestre.- Dominio público.- Inalienabilidad.- Traspaso de inmueble.- Nulidad absoluta"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18229&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-220-2014
 

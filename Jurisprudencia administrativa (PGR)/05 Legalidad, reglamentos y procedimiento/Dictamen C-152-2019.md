@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Dictamen preceptivo; control previo de legalidad; nulidad absoluta"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21497&param2=0"
 descargado: "2026-12-02"
+fondo: "Legalidad, reglamentos y procedimiento; Concejo Municipal"
+
 ---
 # Dictamen C-152-2019
 

@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Municipalidad de Zarcero. Vacaciones. Fraccionamiento de su disfrute"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19023&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Código de Trabajo"
+
 ---
 # Dictamen C-209-2015
 

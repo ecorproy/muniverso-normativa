@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "exoneración; Contribuciones especiales municipales; Prestación de servicios municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24969&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal"
+
 ---
 # Dictamen C-100-2025
 

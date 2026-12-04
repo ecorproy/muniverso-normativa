@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Periodo constitucional del gobierno municipal. Cambio en técnica legislativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19737&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Alcaldía; Concejo Municipal"
+
 ---
 # Dictamen C-243-2016
 

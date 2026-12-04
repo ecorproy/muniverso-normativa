@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Ley Marco de Empleo Público"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25597&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Legalidad, reglamentos y procedimiento; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-167-2026
 

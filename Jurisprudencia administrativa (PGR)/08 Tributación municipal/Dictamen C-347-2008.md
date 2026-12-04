@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Actualización de bases imponibles; Reunión de fincas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15486&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal"
+
 ---
 # Dictamen C-347-2008
 

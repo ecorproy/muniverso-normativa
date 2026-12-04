@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Ejecución de acuerdos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14302&param2=0"
 descargado: "2026-11-17"
+fondo: "Alcaldía; Legalidad, reglamentos y procedimiento; Tributación municipal"
+
 ---
 # Dictamen C-490-2006
 

@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Creación de distritos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=1959&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal"
+
 ---
 # Dictamen C-144-1988
 

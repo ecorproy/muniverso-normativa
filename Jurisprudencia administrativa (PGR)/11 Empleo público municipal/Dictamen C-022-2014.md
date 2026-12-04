@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "permuta"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18054&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-022-2014
 

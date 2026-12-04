@@ -8,6 +8,8 @@ materia: "Seguridad y gestión del riesgo"
 temas: "El principio de continuidad de la actividad administrativa en un estado de emergencia sanitaria. La reglamentación de las sesiones virtuales del comité cantonal de la persona joven es competencia del respectivo consejo municipal. declaratoria de emergencia nacional por emergencia sanitaria decreto N"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22204&param2=0"
 descargado: "2026-12-02"
+fondo: "Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-178-2020
 

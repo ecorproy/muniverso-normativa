@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "veto"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21500&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Veto y recursos contra acuerdos; Alcaldía; Concejo Municipal; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-188-2019
 

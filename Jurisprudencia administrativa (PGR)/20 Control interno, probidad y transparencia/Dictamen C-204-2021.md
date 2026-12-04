@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Protección de personas denunciantes; Subsidios por incapacidad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22841&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Código de Trabajo; Veto y recursos contra acuerdos; Empleo público municipal"
+
 ---
 # Dictamen C-204-2021
 

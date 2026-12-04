@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "vacaciones"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25260&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Código de Trabajo; Empleo público (Ley Marco y Ley de Salarios); Veto y recursos contra acuerdos"
+
 ---
 # Dictamen C-004-2026
 

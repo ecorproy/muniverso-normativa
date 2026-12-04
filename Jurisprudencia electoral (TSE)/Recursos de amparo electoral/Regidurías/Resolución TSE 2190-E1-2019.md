@@ -17,6 +17,8 @@ temas: "Recursos de amparo electoral"
 enlace: "https://www.tse.go.cr/juris/electorales/2190-E1-2019.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Amparo electoral y derechos políticos; Alcaldía; Concejo Municipal"
+
 ---
 # Resolución N.° 2190-E1-2019 del Tribunal Supremo de Elecciones
 

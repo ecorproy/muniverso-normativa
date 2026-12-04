@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Gestión de expedientes de personal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24205&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-010-2024
 

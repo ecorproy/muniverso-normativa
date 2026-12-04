@@ -8,6 +8,8 @@ materia: "Código de Trabajo"
 temas: "19 del Código de Trabajo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12180&param2=0"
 descargado: "2026-11-21"
+fondo: "Código de Trabajo; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-324-2003
 

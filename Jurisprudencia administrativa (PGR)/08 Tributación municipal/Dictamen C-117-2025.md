@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "exoneración; tributos municipales; Contribuciones especiales municipales; No sujeción tributaria; Autonomía política local; Intereses y servicios locales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24986&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal"
+
 ---
 # Dictamen C-117-2025
 

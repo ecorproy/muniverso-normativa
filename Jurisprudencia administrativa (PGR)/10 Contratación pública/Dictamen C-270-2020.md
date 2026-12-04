@@ -8,6 +8,8 @@ materia: "Contratación pública"
 temas: "Uso de SICOP; Contrataciones por urgencia; Programas de alfabetización digital; Firma digital certificada"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22333&param2=0"
 descargado: "2026-11-17"
+fondo: "Contratación pública; Autonomía y régimen municipal"
+
 ---
 # Dictamen C-270-2020
 

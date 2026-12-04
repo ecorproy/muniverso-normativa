@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Caminos públicos. Declaración de caminos nuevos. Red vial cantonal. Red vial nacional"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19862&param2=0"
 descargado: "2026-12-02"
+fondo: "Infraestructura vial y obra pública; Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-066-2017
 

@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Ética en la función pública"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20682&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Veto y recursos contra acuerdos"
+
 ---
 # Dictamen C-217-2018
 

@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Instituto de Fomento y Asesoría Municipal; Construcción de aceras; Movilidad peatonal; Mantenimiento de parques; Gestión de aseo de vías; Construcción de cunetas; Tasas por servicios municipales; Prestación de servicios municipales; Gestión integral de residuos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24665&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Servicios municipales; Tributación municipal; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-236-2024
 

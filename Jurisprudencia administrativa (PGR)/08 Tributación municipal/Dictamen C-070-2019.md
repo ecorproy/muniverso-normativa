@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Impuesto sobre la renta y actividad lucrativa en el cantón (Municipalidad de Mora)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21181&param2=0"
 descargado: "2026-12-02"
+fondo: "Tributación municipal"
+
 ---
 # Dictamen C-070-2019
 

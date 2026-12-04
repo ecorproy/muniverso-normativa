@@ -8,6 +8,8 @@ materia: "Gestión ambiental"
 temas: "Gestión sostenible del agua; Protección de cuencas hidrográficas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21920&param2=0"
 descargado: "2026-11-17"
+fondo: "Gestión ambiental"
+
 ---
 # Dictamen C-097-2020
 

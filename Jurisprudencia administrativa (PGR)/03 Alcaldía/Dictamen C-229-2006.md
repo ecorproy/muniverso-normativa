@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Elección de la persona alcaldesa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13942&param2=0"
 descargado: "2026-11-17"
+fondo: "Alcaldía; Código de Trabajo"
+
 ---
 # Dictamen C-229-2006
 

@@ -16,6 +16,8 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-679484"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos; Alcaldía; Catastro, valoración y bienes inmuebles"
+
 ---
 # Resolución N.° 391-2016 — Tribunal Contencioso Administrativo Sección III
 

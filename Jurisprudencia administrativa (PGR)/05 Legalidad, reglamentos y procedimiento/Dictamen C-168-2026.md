@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "acto administrativo; Anulación en sede administrativa; Inventarios institucionales; Despido con responsabilidad patronal; Recursos de apelación; Despido sin responsabilidad patronal; Ley General de Control Interno"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25589&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-168-2026
 

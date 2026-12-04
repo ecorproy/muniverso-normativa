@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "fideicomiso; arrendamiento; Registro de activos fijos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23300&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-032-2022
 

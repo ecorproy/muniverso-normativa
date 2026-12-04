@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Municipalidad de Zarcero. Auditor interno. Requisitos de admisibilidad de las consultas. No se acredita relación entre lo consultado y el plan de trabajo de la auditoría. Artículo 4 de la ley orgánica de la Procuraduría General de la República (n.°6815)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23415&param2=0"
 descargado: "2026-12-02"
+fondo: "Control interno, probidad y transparencia; Organización administrativa; Veto y recursos contra acuerdos"
+
 ---
 # Dictamen C-117-2022
 

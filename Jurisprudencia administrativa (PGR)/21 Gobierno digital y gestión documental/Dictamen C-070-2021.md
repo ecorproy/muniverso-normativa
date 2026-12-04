@@ -8,6 +8,8 @@ materia: "Gobierno digital y gestión documental"
 temas: "Sede electrónica municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22622&param2=0"
 descargado: "2026-11-17"
+fondo: "Gobierno digital y gestión documental; Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-070-2021
 

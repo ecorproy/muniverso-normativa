@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Rendición de cuentas pública; Rendición de cuentas comunitaria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21977&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Presupuesto municipal; Contabilidad, tesorería y patrimonio"
+
 ---
 # Dictamen C-135-2020
 

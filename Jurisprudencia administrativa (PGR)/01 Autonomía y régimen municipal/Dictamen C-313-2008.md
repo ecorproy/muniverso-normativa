@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Descentralización administrativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15414&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Organización administrativa; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-313-2008
 

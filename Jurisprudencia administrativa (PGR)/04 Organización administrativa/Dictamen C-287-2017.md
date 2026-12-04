@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Asesoría jurídica municipal; Construcción de cunetas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20189&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Infraestructura vial y obra pública; Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-287-2017
 

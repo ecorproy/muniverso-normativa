@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Sobre la prohibición impuesta en el ordinal 127 del Código Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19464&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Alcaldía; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-133-2016
 

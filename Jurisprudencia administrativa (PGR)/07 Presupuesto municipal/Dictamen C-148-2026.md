@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Principio de especialidad presupuestaria; Administración de terminales municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25604&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Gestión ambiental; Contratación pública"
+
 ---
 # Dictamen C-148-2026
 

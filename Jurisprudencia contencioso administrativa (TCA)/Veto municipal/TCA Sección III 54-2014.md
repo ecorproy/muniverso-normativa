@@ -16,6 +16,8 @@ descriptores: "Nulidad de acuerdo municipal, Acuerdo municipal, Auditoría munic
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-597438"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Alcaldía; Control interno, probidad y transparencia; Organización administrativa"
+
 ---
 # Resolución N.° 54-2014 — Tribunal Contencioso Administrativo Sección III
 

@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "nombramiento; Probidad administrativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23638&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Catastro, valoración y bienes inmuebles; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-239-2022
 

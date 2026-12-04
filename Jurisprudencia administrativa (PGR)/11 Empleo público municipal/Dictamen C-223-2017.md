@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Sobre el pago de colegiatura obligatoria como requisito para ser nombrado en un puesto profesional de una municipalidad y sobre el pago de dedicación exclusiva del profesional que esta suspendido por el colegio profesional al que pertenece por no pago de colegiatura"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20106&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-223-2017
 

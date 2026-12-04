@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Municipalidad de Alajuela. Análisis de ley de impuesto sobre bienes inmuebles, en concordancia con el artículo 4 inciso e), regulación que es previa a la ley n°8220 y sus reformas, y la ley n°8620"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23368&param2=0"
 descargado: "2026-12-02"
+fondo: "Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-009-2022
 

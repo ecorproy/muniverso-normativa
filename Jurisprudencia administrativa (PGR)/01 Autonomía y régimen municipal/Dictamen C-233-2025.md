@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Patrimonio municipal; Régimen constitucional municipal; Comités cantonales de deportes y recreación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25369&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Gestión ambiental; Control interno, probidad y transparencia; Desarrollo social, cultura y deporte; Contratación pública"
+
 ---
 # Dictamen C-233-2025
 

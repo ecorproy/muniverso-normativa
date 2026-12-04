@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Alcances del concepto de concejal. Integración de los comités cantonales de deportes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20450&param2=0"
 descargado: "2026-12-02"
+fondo: "Desarrollo social, cultura y deporte; Alcaldía; Concejo Municipal"
+
 ---
 # Dictamen C-098-2018
 

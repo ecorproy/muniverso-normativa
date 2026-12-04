@@ -8,6 +8,8 @@ materia: "Seguridad y gestión del riesgo"
 temas: "Recuperación de servicios tras emergencias"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15003&param2=0"
 descargado: "2026-11-17"
+fondo: "Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-010-2008
 

@@ -8,6 +8,8 @@ materia: "Contabilidad, tesorería y patrimonio"
 temas: "Gestión de tesorería municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15699&param2=0"
 descargado: "2026-11-17"
+fondo: "Contabilidad, tesorería y patrimonio"
+
 ---
 # Dictamen C-025-2009
 

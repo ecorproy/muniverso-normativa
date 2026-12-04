@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Competencias concurrentes; Reglamentos autónomos de servicio"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24040&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Legalidad, reglamentos y procedimiento; Concejo Municipal; Empleo público municipal"
+
 ---
 # Dictamen C-169-2023
 

@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Ciudad de Puntarenas. Zona urbana. Plan regulador. Otorgamiento de concesiones. Prohibiciones. Estero de Puntarenas. Autoridad portuaria. Muelles"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18876&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Catastro, valoración y bienes inmuebles; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-162-2015
 

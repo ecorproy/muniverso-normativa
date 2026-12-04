@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Evaluación de riesgos laborales; Otorgamiento de patentes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19758&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Licencias comerciales y desarrollo económico; Alcaldía"
+
 ---
 # Dictamen C-280-2016
 

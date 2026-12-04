@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "vacaciones; despido; Intereses y servicios locales; Vacaciones de funcionarios; Fiscalización de la Contraloría General; Evaluación del desempeño"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25462&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Empleo público (Ley Marco y Ley de Salarios); Código de Trabajo"
+
 ---
 # Dictamen C-084-2026
 

@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "avocación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21041&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-034-2019
 

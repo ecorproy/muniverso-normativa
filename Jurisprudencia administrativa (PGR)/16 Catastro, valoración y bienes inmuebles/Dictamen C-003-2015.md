@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Municipalidad de Goicoechea. Instituto mixto de ayuda social. Incentivos. Exenciones. Principio de legalidad tributaria impuesto sobre bienes inmuebles. Artículo 74 código municipal artículo 31 ley 4760"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18668&param2=0"
 descargado: "2026-12-02"
+fondo: "Catastro, valoración y bienes inmuebles; Tributación municipal"
+
 ---
 # Dictamen C-003-2015
 

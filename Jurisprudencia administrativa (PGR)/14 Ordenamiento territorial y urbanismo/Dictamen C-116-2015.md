@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Planificación urbana. Plan regulador. Uso de suelo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18872&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Gestión ambiental; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-116-2015
 

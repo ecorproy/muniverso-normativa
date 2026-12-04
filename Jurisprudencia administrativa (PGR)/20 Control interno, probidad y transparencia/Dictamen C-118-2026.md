@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Acceso a la información pública; Ley General de Control Interno"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25528&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Organización administrativa"
+
 ---
 # Dictamen C-118-2026
 

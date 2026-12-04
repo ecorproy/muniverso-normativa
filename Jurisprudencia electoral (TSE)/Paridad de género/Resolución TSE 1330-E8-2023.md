@@ -17,6 +17,8 @@ temas: "Paridad de género"
 enlace: "https://www.tse.go.cr/juris/electorales/1330-E8-2023.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Paridad y participación política"
+
 ---
 # Resolución N.° 1330-E8-2023 del Tribunal Supremo de Elecciones
 

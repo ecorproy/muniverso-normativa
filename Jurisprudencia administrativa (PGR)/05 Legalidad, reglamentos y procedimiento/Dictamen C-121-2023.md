@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Recursos de revocatoria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23989&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-121-2023
 

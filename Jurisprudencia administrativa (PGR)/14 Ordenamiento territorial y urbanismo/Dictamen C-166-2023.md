@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "planificación urbana; Construcción de cunetas; Construcción de aceras"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24046&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-166-2023
 

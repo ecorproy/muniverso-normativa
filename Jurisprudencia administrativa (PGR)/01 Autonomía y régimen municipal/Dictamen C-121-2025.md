@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "comité cantonal de deportes; Financiamiento del deporte cantonal; Idoneidad comprobada; Recreación comunitaria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24996&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-121-2025
 

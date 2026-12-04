@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Fiscalización de valores declarados"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=2503&param2=0"
 descargado: "2026-11-17"
+fondo: "Catastro, valoración y bienes inmuebles; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-094-1988
 

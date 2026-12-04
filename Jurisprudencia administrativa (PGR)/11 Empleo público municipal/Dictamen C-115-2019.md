@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Convención colectiva (Municipalidad de Heredia)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21257&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Código de Trabajo"
+
 ---
 # Dictamen C-115-2019
 

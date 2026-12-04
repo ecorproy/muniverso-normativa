@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Licencias de licores. Ubicación del local. Principio de irretroactividad de la ley. Pago del impuesto. Suspension de la licencia. Revocación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19754&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico; Legalidad, reglamentos y procedimiento; Tributación municipal"
+
 ---
 # Dictamen C-245-2016
 

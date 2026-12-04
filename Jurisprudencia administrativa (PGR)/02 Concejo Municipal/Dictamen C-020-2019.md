@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Vinculancia de dictámenes; límite de pago de dietas a regidores"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20981&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-020-2019
 

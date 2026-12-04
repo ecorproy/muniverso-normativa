@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Personal de confianza en concursos de plazas vacantes municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21619&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Credenciales y cargos de elección popular"
+
 ---
 # Dictamen C-263-2019
 

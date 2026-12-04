@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "declaración jurada de bienes; Declaración jurada de bienes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18730&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Catastro, valoración y bienes inmuebles; Legalidad, reglamentos y procedimiento; Tributación municipal"
+
 ---
 # Dictamen C-044-2015
 

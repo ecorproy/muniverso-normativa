@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "transferencias; partidas específicas; Fiscalización presupuestaria de la Contraloría; Control de transferencias públicas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18462&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Control interno, probidad y transparencia; Presupuesto municipal; Autonomía y régimen municipal; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-355-2014
 

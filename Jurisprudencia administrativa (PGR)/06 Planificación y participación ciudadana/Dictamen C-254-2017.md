@@ -8,6 +8,8 @@ materia: "Planificación y participación ciudadana"
 temas: "Plebiscitos municipales; Cabildos municipales; Referendos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20129&param2=0"
 descargado: "2026-11-17"
+fondo: "Planificación y participación ciudadana; Código de Trabajo; Empleo público municipal; Concejo Municipal; Alcaldía"
+
 ---
 # Dictamen C-254-2017
 

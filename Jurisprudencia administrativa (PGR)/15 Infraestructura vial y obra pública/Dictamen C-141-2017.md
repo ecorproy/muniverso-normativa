@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Vigencia del artículo 75 d del código municipal. Aceras. Código municipal. Red vial cantonal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20149&param2=0"
 descargado: "2026-12-02"
+fondo: "Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-141-2017
 

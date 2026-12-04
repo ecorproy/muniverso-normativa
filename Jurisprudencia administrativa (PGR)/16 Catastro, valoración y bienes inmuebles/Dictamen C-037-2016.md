@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Ministerio de Comercio exterior y PROCOMER. Exoneración del impuesto sobre bienes inmuebles"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19291&param2=0"
 descargado: "2026-12-02"
+fondo: "Catastro, valoración y bienes inmuebles; Tributación municipal"
+
 ---
 # Dictamen C-037-2016
 

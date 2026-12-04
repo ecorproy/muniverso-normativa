@@ -17,6 +17,8 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/0185-M-2007.HTM"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Credenciales y cargos de elección popular; Control interno, probidad y transparencia; Alcaldía; Contratación pública; Desarrollo social, cultura y deporte"
+
 ---
 # Resolución N.° 0185-M-2007 del Tribunal Supremo de Elecciones
 

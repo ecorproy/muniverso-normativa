@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Clima organizacional"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21746&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Control interno, probidad y transparencia; Organización administrativa"
+
 ---
 # Dictamen C-004-2020
 

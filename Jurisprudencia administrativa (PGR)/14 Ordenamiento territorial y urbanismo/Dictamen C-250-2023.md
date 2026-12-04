@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "planificación urbana; Comisiones especiales del Concejo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24505&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Concejo Municipal; Empleo público municipal"
+
 ---
 # Dictamen C-250-2023
 

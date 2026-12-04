@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Presupuesto ordinario municipal; Presupuestos extraordinarios municipales; Aprobación interna del presupuesto; Presupuesto inicial; Programas presupuestarios municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24566&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Control interno, probidad y transparencia; Desarrollo social, cultura y deporte; Autonomía y régimen municipal; Organización administrativa"
+
 ---
 # Dictamen C-181-2024
 

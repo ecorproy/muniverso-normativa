@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Federación occidental de municipalidades de Alajuela. Utilización de los recursos de la ley 8114. Destino específico. Conservación y mantenimiento de red vial. Utilización para obra nueva por parte de CONAVI"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18421&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Infraestructura vial y obra pública; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-267-2014
 

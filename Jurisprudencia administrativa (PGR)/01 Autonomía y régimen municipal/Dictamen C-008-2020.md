@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "secretario del concejo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21749&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Ordenamiento territorial y urbanismo; Tributación municipal; Servicios municipales"
+
 ---
 # Dictamen C-008-2020
 

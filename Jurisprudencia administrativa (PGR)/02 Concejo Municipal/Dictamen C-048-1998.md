@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Nombramiento de juntas de educación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=6931&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Empleo público (Ley Marco y Ley de Salarios); Código de Trabajo"
+
 ---
 # Dictamen C-048-1998
 

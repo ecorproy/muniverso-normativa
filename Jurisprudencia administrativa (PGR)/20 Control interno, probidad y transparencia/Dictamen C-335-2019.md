@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "responsabilidad del funcionario"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21667&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-335-2019
 

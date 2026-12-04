@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Mantenimiento de parques; Construcción de cunetas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23323&param2=0"
 descargado: "2026-11-17"
+fondo: "Servicios municipales; Seguridad y gestión del riesgo; Tributación municipal; Autonomía y régimen municipal"
+
 ---
 # Dictamen C-108-2021
 

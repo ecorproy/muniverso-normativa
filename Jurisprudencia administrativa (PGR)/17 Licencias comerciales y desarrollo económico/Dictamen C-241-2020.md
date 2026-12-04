@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Municipalidad de Siquirres. Ley de impuestos municipales del cantón de Siquirres”, establece una exoneración o exención del pago del impuesto de patente municipal al instituto nacional de seguros “INS”"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22282&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico; Tributación municipal"
+
 ---
 # Dictamen C-241-2020
 

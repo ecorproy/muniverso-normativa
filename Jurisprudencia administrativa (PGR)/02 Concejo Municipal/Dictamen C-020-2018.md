@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Secretaría del Concejo Municipal; Junta vial cantonal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20371&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Infraestructura vial y obra pública; Empleo público municipal"
+
 ---
 # Dictamen C-020-2018
 

@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "permiso de construcción"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20546&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Gestión ambiental"
+
 ---
 # Dictamen C-159-2018
 

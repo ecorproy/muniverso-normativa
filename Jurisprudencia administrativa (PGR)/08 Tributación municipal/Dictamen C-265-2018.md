@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Administrador de acueducto municipal. Prohibición. Compensación económica. Ejercicio liberal de la profesión. Administración tributaria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20855&param2=0"
 descargado: "2026-12-02"
+fondo: "Tributación municipal; Servicios municipales"
+
 ---
 # Dictamen C-265-2018
 

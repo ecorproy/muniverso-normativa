@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "espectáculos públicos; Regulación de espectáculos públicos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17443&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-304-2012
 

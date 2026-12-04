@@ -8,6 +8,8 @@ materia: "Contratación pública"
 temas: "Estudios de mercado"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14574&param2=0"
 descargado: "2026-11-17"
+fondo: "Contratación pública; Empleo público (Ley Marco y Ley de Salarios); Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-182-2007
 

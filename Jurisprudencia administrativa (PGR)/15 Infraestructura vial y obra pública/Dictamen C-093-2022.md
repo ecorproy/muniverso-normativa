@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Artículo 2 bis ley de la ley general de caminos públicos. Derecho de vía legalmente constituido. Remoción de obstáculos y corta de árboles en derecho de vía sin autorización del SINAC"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23355&param2=0"
 descargado: "2026-12-02"
+fondo: "Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-093-2022
 

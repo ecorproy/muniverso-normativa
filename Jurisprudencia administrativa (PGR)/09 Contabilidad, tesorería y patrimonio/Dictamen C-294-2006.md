@@ -8,6 +8,8 @@ materia: "Contabilidad, tesorería y patrimonio"
 temas: "Registro contable de ingresos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14013&param2=0"
 descargado: "2026-11-17"
+fondo: "Contabilidad, tesorería y patrimonio"
+
 ---
 # Dictamen C-294-2006
 

@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Cartografía catastral"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11171&param2=0"
 descargado: "2026-11-17"
+fondo: "Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-112-1985
 

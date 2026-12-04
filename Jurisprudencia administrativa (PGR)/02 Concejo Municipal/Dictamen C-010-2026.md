@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Publicidad de las sesiones; Acceso a la información pública; Informes de auditoría municipal; Justificación de la necesidad pública"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25279&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Legalidad, reglamentos y procedimiento; Control interno, probidad y transparencia; Autonomía y régimen municipal"
+
 ---
 # Dictamen C-010-2026
 

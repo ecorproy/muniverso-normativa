@@ -8,6 +8,8 @@ materia: "Contratación pública"
 temas: "Recomendación de adjudicación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13110&param2=0"
 descargado: "2026-11-17"
+fondo: "Contratación pública; Organización administrativa"
+
 ---
 # Dictamen C-141-2005
 

@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Procedimiento para declarar la nulidad absoluta, evidente y manifiesta, artículo 173 LGAP. Potestad de la administración pública de anular un acto declarativo de derechos en vía administrativa. Imposibilidad de la Procuraduría de emitir el dictamen favorable requerido por la municipalidad de palmare"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22948&param2=0"
 descargado: "2026-12-02"
+fondo: "Legalidad, reglamentos y procedimiento; Concejo Municipal"
+
 ---
 # Dictamen C-264-2021
 

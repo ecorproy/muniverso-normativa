@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Municipalidad de Palmares. Auditoría interna. Generalidades sobre las consultas de los auditores. Auxilio de cesantía. Análisis de los artículos 155 inciso b) del código municipal y el 686 del código de trabajo. Funcionarios con contrato por servicios especiales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23570&param2=0"
 descargado: "2026-12-02"
+fondo: "Control interno, probidad y transparencia; Código de Trabajo; Veto y recursos contra acuerdos"
+
 ---
 # Dictamen C-215-2022
 

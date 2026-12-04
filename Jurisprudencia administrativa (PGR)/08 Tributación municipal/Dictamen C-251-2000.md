@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Sujeto pasivo tributario municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11104&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Organización administrativa"
+
 ---
 # Dictamen C-251-2000
 

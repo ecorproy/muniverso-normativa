@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "En orden al proceso de transición para la instalación del gobierno municipal del cantón de Rio Cuarto. Coordinación del nuevo cantón con MIDEPLAN e IFAM, directorio provisional municipal, declaratoria de emergencia nacional por emergencia sanitaria decreto n° 42227 (covid-19), funcionamiento excepci"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22535&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Gestión ambiental; Concejo Municipal; Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-156-2020
 

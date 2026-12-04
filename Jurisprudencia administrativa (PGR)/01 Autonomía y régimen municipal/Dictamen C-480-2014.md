@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Límites cantonales; Archivo central municipal; Inscripción de inmuebles municipales; Gestión de arbolado urbano; Recuperación de terrenos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18660&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Gobierno digital y gestión documental; Gestión ambiental"
+
 ---
 # Dictamen C-480-2014
 

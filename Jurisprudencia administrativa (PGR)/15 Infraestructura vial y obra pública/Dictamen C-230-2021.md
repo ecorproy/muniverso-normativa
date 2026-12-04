@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Municipalidad de Heredia. Red vial cantonal. Requisitos para la declaratoria de calle pública"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22921&param2=0"
 descargado: "2026-12-02"
+fondo: "Infraestructura vial y obra pública; Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-230-2021
 

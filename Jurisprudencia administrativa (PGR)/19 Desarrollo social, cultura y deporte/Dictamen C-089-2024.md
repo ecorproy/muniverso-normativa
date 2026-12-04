@@ -9,6 +9,8 @@ temas: "Obras de arte municipales y Museo de Arte Costarricense"
 enlace: ""
 descargado: "2026-11-21"
 fuente: "Texto del SCIJ aportado por Edward Cortés García"
+fondo: "Desarrollo social, cultura y deporte; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-089-2024
 

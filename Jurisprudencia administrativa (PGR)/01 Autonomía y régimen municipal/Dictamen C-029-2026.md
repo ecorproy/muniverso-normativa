@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "concejo municipal de distrito; Concejo Municipal de Distrito"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25307&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Tributación municipal; Concejo Municipal"
+
 ---
 # Dictamen C-029-2026
 

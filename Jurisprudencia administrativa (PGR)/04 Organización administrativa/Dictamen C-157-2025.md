@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Organigramas municipales; Gerencias municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25046&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Empleo público municipal; Seguridad y gestión del riesgo; Empleo público (Ley Marco y Ley de Salarios); Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-157-2025
 

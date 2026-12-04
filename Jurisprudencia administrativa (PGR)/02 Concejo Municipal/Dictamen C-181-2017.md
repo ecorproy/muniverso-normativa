@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Municipalidades. Jerarca superior supremo. Órgano jerárquico. Concejo municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20154&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Alcaldía; Código de Trabajo; Autonomía y régimen municipal"
+
 ---
 # Dictamen C-181-2017
 

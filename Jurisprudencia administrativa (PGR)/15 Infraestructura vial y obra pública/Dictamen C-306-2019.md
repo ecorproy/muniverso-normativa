@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Plan vial quinquenal; Seguridad jurídica en la gestión local; Gestión de aseo de vías; Regulación de publicidad exterior; Financiamiento de conservación vial"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21788&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-306-2019
 

@@ -9,6 +9,8 @@ temas: "La cerveza nacional no está afecta al impuesto de los arts. 36 y 37 de 
 enlace: ""
 descargado: "2026-11-26"
 fuente: "Texto de SINALEVI aportado por Edward Cortés García el 26 de noviembre de 2026"
+fondo: "Tributación municipal; Licencias comerciales y desarrollo económico"
+
 ---
 # Dictamen C-092-92
 

@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Creación de distritos; Recuperación de riberas; Informe anual de labores"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20080&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Gestión ambiental; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-218-2017
 

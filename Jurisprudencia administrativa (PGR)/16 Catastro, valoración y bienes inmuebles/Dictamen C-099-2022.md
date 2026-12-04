@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "régimen de zona franca. Exoneración de impuestos de bienes inmuebles y patentes. Pago indebido de tributos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23379&param2=0"
 descargado: "2026-12-02"
+fondo: "Catastro, valoración y bienes inmuebles; Tributación municipal"
+
 ---
 # Dictamen C-099-2022
 

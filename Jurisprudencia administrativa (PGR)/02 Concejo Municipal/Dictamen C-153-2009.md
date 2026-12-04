@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Quórum del Concejo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15892&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Empleo público municipal"
+
 ---
 # Dictamen C-153-2009
 

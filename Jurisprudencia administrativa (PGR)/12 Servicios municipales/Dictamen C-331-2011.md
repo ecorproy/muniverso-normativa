@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Recolección de residuos ordinarios"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17001&param2=0"
 descargado: "2026-11-17"
+fondo: "Servicios municipales; Gestión ambiental; Tributación municipal"
+
 ---
 # Dictamen C-331-2011
 

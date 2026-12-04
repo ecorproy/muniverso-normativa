@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "La exoneración de impuestos municipales a empresas que vengan al distrito a dar fuentes de empleo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18547&param2=0"
 descargado: "2026-12-02"
+fondo: "Tributación municipal"
+
 ---
 # Dictamen C-382-2014
 

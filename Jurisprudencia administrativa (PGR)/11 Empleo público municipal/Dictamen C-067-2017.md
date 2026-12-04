@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "recargo de funciones"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19874&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Código de Trabajo; Concejo Municipal; Credenciales y cargos de elección popular; Alcaldía"
+
 ---
 # Dictamen C-067-2017
 

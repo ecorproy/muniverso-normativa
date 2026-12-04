@@ -8,6 +8,8 @@ materia: "Planificación y participación ciudadana"
 temas: "Síndicos municipales; Presupuesto ordinario municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23832&param2=0"
 descargado: "2026-11-17"
+fondo: "Planificación y participación ciudadana; Concejo Municipal"
+
 ---
 # Dictamen C-051-2023
 

@@ -9,6 +9,8 @@ temas: "Destino de bienes de dominio público municipales"
 enlace: ""
 descargado: "2026-11-21"
 fuente: "Texto del SCIJ aportado por Edward Cortés García"
+fondo: "Catastro, valoración y bienes inmuebles; Contabilidad, tesorería y patrimonio"
+
 ---
 # Dictamen C-206-2021
 

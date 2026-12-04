@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "agotamiento de la vía administrativa; Agotamiento de la vía administrativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16279&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Veto y recursos contra acuerdos; Autonomía y régimen municipal; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-073-2010
 

@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "servidumbre; Disposición final de residuos; Recolección selectiva; Mantenimiento de alcantarillas; Servidumbres de paso"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20316&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Servicios municipales; Licencias comerciales y desarrollo económico; Gestión ambiental"
+
 ---
 # Dictamen C-283-2017
 

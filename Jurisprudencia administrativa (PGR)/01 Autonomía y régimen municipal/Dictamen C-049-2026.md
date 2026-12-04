@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Intereses y servicios locales; Alcantarillado pluvial; Gestión por procesos; Mantenimiento de alcantarillas; Gestión de aguas pluviales; Gestión de maquinaria municipal; Identificación de propiedades municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25333&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal"
+
 ---
 # Dictamen C-049-2026
 

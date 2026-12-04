@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "El alcalde tiene la facultad de mocionar. Derecho de moción, voz y voto de los regidores municipales, potestad de iniciativa del alcalde"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22605&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Alcaldía"
+
 ---
 # Dictamen C-062-2021
 

@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Empresa de servicios públicos de Heredia. Impuesto de patente municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23316&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico; Ley 7789 (ESPH); Tributación municipal"
+
 ---
 # Dictamen C-018-2021
 

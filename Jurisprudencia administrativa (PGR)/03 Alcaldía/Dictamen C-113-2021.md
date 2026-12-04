@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Jerarquía administrativa municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22706&param2=0"
 descargado: "2026-11-17"
+fondo: "Alcaldía; Código de Trabajo; Concejo Municipal"
+
 ---
 # Dictamen C-113-2021
 

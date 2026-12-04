@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Pago de dedicación exclusiva. Profesión liberal. Convenio bilateral. Artículo 147.b del código municipal. Artículo 134 del código municipal. Interés público. Conflicto de intereses. El trabajo social no es una profesión liberal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20200&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-192-2017
 

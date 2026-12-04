@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "auditoría interna; Ley General de Control Interno; Registro de activos fijos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25606&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Catastro, valoración y bienes inmuebles; Organización administrativa"
+
 ---
 # Dictamen C-181-2026
 

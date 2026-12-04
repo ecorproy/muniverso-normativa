@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Atribuciones del Concejo Municipal; Convenios intermunicipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18610&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Tributación municipal"
+
 ---
 # Dictamen C-421-2014
 

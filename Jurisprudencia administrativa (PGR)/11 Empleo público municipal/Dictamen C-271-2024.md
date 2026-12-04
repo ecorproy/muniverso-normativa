@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "funcionario público; Quórum del Concejo; Regidurías suplentes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24732&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Concejo Municipal"
+
 ---
 # Dictamen C-271-2024
 

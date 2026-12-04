@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Evaluación de cobertura de servicios"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15018&param2=0"
 descargado: "2026-11-17"
+fondo: "Servicios municipales; Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-029-2008
 

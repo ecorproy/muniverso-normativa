@@ -9,6 +9,8 @@ temas: "Actividad ordinaria; tercerización del cuido en albergues del PANI; fun
 enlace: ""
 descargado: "2026-11-23"
 fuente: "Texto del SCIJ aportado por Edward Cortés García"
+fondo: "Desarrollo social, cultura y deporte; Contratación pública"
+
 ---
 # Dictamen C-010-2025
 

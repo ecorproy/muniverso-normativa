@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Dirección de desarrollo urbano; Procedimiento administrativo ordinario"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24597&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Legalidad, reglamentos y procedimiento; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-198-2024
 

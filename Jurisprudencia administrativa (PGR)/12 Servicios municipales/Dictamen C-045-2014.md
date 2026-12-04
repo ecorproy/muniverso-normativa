@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Mantenimiento de instalaciones públicas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17995&param2=0"
 descargado: "2026-11-17"
+fondo: "Servicios municipales; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-045-2014
 

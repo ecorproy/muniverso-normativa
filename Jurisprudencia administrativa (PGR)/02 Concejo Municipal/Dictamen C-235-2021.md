@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Requisitos de admisibilidad de las consultas. Regidores no pueden consultar individualmente. Acuerdo del órgano colegiado. Claridad del cuestionamiento. Caso concreto. Competencia de otro órgano"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23358&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-235-2021
 

@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "recurso de apelación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24500&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Veto y recursos contra acuerdos"
+
 ---
 # Dictamen C-151-2023
 

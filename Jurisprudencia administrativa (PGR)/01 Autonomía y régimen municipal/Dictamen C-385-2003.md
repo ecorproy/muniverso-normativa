@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Creación de cantones; Cuentas por pagar municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12288&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Concejo Municipal; Presupuesto municipal"
+
 ---
 # Dictamen C-385-2003
 

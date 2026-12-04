@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Nulidad absoluta, evidente y manifiesta. Artículos 173, 178 y 180 de la ley general de la administración pública. Actos declaratorios de derechos. Naturaleza jurídica de los planes reguladores y sus reglamentos. Acto de carácter normativo no declaratorio de derechos. Modificación y derogatoria de lo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19537&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Concejo Municipal"
+
 ---
 # Dictamen C-184-2016
 

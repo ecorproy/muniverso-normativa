@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Municipalidad de Cartago. Comisiones"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20135&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Veto y recursos contra acuerdos"
+
 ---
 # Dictamen C-243-2017
 

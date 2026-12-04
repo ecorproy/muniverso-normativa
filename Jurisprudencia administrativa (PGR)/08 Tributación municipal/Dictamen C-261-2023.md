@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "timbre"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24184&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal"
+
 ---
 # Dictamen C-261-2023
 

@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Ejecución de actos administrativos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14475&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Ordenamiento territorial y urbanismo; Gestión ambiental"
+
 ---
 # Dictamen C-109-2007
 

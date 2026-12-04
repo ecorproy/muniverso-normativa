@@ -8,6 +8,8 @@ materia: "Planificación y participación ciudadana"
 temas: "Plan de desarrollo cantonal; delegación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22212&param2=0"
 descargado: "2026-11-17"
+fondo: "Planificación y participación ciudadana; Alcaldía; Empleo público municipal"
+
 ---
 # Dictamen C-302-2020
 

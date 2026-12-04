@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Gestión del despacho de Alcaldía"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20042&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Alcaldía; Empleo público (Ley Marco y Ley de Salarios); Empleo público municipal"
+
 ---
 # Dictamen C-162-2017
 

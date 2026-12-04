@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Código Municipal costarricense; Ley Marco de Empleo Público; Salario global; Salario compuesto; Ley General de Control Interno; Desarrollo de competencias"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25628&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Empleo público (Ley Marco y Ley de Salarios); Organización administrativa"
+
 ---
 # Dictamen C-196-2026
 

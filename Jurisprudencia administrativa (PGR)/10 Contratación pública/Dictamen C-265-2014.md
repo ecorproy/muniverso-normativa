@@ -8,6 +8,8 @@ materia: "Contratación pública"
 temas: "Estudios de mercado"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18352&param2=0"
 descargado: "2026-11-17"
+fondo: "Contratación pública; Catastro, valoración y bienes inmuebles; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-265-2014
 

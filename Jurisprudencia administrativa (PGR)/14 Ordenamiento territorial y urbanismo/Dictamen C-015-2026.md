@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "acueducto; Artículo 169 de la Constitución Política; Alcantarillado pluvial; Intereses y servicios locales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25305&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Autonomía y régimen municipal; Servicios municipales"
+
 ---
 # Dictamen C-015-2026
 

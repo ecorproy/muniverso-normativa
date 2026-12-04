@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Servidores interinos y de confianza municipales, y el régimen consensual de la dedicación exclusiva"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22831&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-205-2021
 

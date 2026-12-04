@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "zona marítimo terrestre; Desafectación de bienes públicos; Desarrollo económico local"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24984&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-112-2025
 

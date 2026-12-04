@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Atribuciones del Concejo Municipal; Fiscalización de la Alcaldía por el Concejo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25295&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Alcaldía; Contratación pública; Contabilidad, tesorería y patrimonio"
+
 ---
 # Dictamen C-017-2026
 

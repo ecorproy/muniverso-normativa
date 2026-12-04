@@ -8,6 +8,8 @@ materia: "Código de Trabajo"
 temas: "Código de Trabajo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17222&param2=0"
 descargado: "2026-11-21"
+fondo: "Código de Trabajo; Organización administrativa; Desarrollo social, cultura y deporte; Control interno, probidad y transparencia; Empleo público municipal"
+
 ---
 # Dictamen C-150-2012
 

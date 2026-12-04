@@ -10,6 +10,8 @@ enlace: "https://scij.hacienda.go.cr/scij_mhda/docjur/mhda_docjur.aspx?nBaseDato
 fuente: "SCIJ de Hacienda, Jurisprudencia administrativa relacionada con la Ley 7789 (versión 4 de 4)"
 descargado: "2026-11-24"
 texto_disponible: "no"
+fondo: "Ley 7789 (ESPH); Tributación municipal"
+
 ---
 # Oficio 988 del 7 de setiembre de 1999 (Dirección General de Tributación)
 

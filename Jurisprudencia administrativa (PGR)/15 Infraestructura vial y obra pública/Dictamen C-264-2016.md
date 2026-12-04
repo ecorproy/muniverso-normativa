@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Mantenimiento de aceras"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19809&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-264-2016
 

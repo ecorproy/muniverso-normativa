@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Artículo 30 de la ley general de caminos públicos. Efectos del depósito del artículo 30 de la ley general de caminos públicos. Extinción el depósito"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19096&param2=0"
 descargado: "2026-12-02"
+fondo: "Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-208-2015
 

@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Asesoría técnica institucional; Evaluación del desempeño"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25315&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-036-2026
 

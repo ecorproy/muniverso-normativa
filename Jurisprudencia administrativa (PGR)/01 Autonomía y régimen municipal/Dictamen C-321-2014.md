@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Municipalidad de Corredores.legalidad y la posibilidad de revocar el acuerdo municipal n 0 1 de la sección ordinaria n 0 12 del 22 de marzo de 2010, tomado por el consejo municipal de la municipalidad de Corredores"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18419&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Tributación municipal; Legalidad, reglamentos y procedimiento; Concejo Municipal; Veto y recursos contra acuerdos"
+
 ---
 # Dictamen C-321-2014
 

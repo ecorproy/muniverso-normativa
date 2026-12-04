@@ -9,6 +9,8 @@ temas: "Sociedades públicas de economía mixta: requisitos; garantías sobre bi
 enlace: ""
 descargado: "2026-11-21"
 fuente: "Texto aportado por Edward Cortés García"
+fondo: "Autonomía y régimen municipal; Contratación pública; Catastro, valoración y bienes inmuebles; Alcaldía"
+
 ---
 # Opinión jurídica OJ-103-1999
 

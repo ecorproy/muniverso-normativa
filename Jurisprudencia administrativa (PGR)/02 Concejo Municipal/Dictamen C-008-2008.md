@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Quórum del Concejo; Probidad administrativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14983&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Control interno, probidad y transparencia; Credenciales y cargos de elección popular; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-008-2008
 

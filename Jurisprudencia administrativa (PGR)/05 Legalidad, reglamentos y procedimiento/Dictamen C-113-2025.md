@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Potestad sancionadora municipal; Atención de personas en situación de calle"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24992&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Organización administrativa"
+
 ---
 # Dictamen C-113-2025
 

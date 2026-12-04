@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Gestión de maquinaria municipal; Competencias propias municipales; competencia"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25494&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-099-2026
 

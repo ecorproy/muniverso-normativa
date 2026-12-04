@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Visado municipal.- fraccionamientos.- servicios indispensables.- planos catastrados C-228-2016"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19641&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-229-2016
 

@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "dietas; vivienda"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24907&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Credenciales y cargos de elección popular"
+
 ---
 # Dictamen C-060-2025
 

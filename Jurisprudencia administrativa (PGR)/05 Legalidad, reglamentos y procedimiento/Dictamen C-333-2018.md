@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "silencio positivo; Silencio administrativo; Licencias urbanísticas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20901&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Ordenamiento territorial y urbanismo; Gestión ambiental"
+
 ---
 # Dictamen C-333-2018
 

@@ -8,6 +8,8 @@ materia: "Contratación pública"
 temas: "Acto de adjudicación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24518&param2=0"
 descargado: "2026-11-17"
+fondo: "Contratación pública; Organización administrativa"
+
 ---
 # Dictamen C-121-2024
 

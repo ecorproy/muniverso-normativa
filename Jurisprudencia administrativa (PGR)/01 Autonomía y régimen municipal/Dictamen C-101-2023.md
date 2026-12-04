@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Acceso al agua potable como derecho fundamental. Permiso de uso. Título precario sobre zona maritimo terrestre. Instituto costarricense de acueductos y alcantarillados y sus obligaciones. Requisitos para acceso al agua potable. Potestad reglamentaria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23946&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Ordenamiento territorial y urbanismo; Gestión ambiental"
+
 ---
 # Dictamen C-101-2023
 

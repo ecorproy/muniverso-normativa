@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "deber de probidad; funcionario público"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25039&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-145-2025
 

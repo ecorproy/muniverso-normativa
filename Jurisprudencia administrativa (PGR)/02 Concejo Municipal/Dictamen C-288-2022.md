@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Concejo Municipal de Cartago. Nulidad absoluta, evidente y manifiesta. Artículo 173 de la ley general de administración pública. Debido proceso. Omisión de aportar el expediente administrativo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23718&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-288-2022
 

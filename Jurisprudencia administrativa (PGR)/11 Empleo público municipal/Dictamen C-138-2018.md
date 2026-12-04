@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "carrera administrativa; ascenso"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20497&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Credenciales y cargos de elección popular"
+
 ---
 # Dictamen C-138-2018
 

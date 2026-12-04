@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Autonomía municipal. Potestad normativa. Ley del impuesto sobre bienes muebles. Oficina de valoraciones"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19707&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Catastro, valoración y bienes inmuebles; Organización administrativa"
+
 ---
 # Dictamen C-242-2016
 

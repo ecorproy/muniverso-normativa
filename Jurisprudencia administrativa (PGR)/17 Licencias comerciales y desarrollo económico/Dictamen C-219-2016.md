@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Ley no. 9047. Restricción para la venta y expendio de bebidas alcólicas cuando se celebren actos cívicos, desfiles u otras actividades cantonales. Competencia municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19682&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico; Autonomía y régimen municipal; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-219-2016
 

@@ -16,6 +16,8 @@ descriptores: "Veto de acuerdo municipal, Régimen impugnativo en materia munici
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-930259"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos; Contratación pública; Concejo Municipal; Alcaldía; Control interno, probidad y transparencia"
+
 ---
 # Resolución N.° 401-2019 — Tribunal Contencioso Administrativo Sección III
 

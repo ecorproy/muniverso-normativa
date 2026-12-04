@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Régimen de empleo aplicable a los servidores de una federación de municipalidades, como FEDOMA. Reconocimiento del sobresueldo por anualidad a funcionarios de una federación de municipalidades. Régimen salarial aplicable a los funcionarios que laboran en una federación de municipalidades"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18870&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Empleo público (Ley Marco y Ley de Salarios); Empleo público municipal; Código de Trabajo"
+
 ---
 # Dictamen C-157-2015
 

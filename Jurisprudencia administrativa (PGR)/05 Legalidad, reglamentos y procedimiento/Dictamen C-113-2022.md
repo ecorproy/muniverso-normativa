@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Municipalidad de Vázquez de Coronado. Adición y aclaración. Dictamen c-386-2020. Nulidad absoluta evidente y manifiesta"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23451&param2=0"
 descargado: "2026-12-02"
+fondo: "Legalidad, reglamentos y procedimiento; Alcaldía"
+
 ---
 # Dictamen C-113-2022
 

@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Registro de servidumbres"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=7911&param2=0"
 descargado: "2026-11-17"
+fondo: "Catastro, valoración y bienes inmuebles; Ordenamiento territorial y urbanismo; Contabilidad, tesorería y patrimonio"
+
 ---
 # Dictamen C-228-1998
 

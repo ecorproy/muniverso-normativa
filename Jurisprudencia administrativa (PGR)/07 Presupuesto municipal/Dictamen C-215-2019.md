@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Presupuesto; fase de control; evaluación presupuestaria de entes descentralizados"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21467&param2=0"
 descargado: "2026-12-02"
+fondo: "Presupuesto municipal; Control interno, probidad y transparencia; Catastro, valoración y bienes inmuebles; Concejo Municipal"
+
 ---
 # Dictamen C-215-2019
 

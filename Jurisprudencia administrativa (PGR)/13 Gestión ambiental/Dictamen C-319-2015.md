@@ -8,6 +8,8 @@ materia: "Gestión ambiental"
 temas: "Recolección selectiva; Operación de centros de acopio; Disposición final de residuos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19176&param2=0"
 descargado: "2026-11-17"
+fondo: "Gestión ambiental; Servicios municipales"
+
 ---
 # Dictamen C-319-2015
 

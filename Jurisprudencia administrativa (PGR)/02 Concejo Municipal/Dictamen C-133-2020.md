@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "En general sobre la admisibilidad de las consultas de los auditores. Jurisprudencia de la Procuraduría sobre el libre acceso de la auditoria interna de las actas de los órganos colegiados. En orden a la aplicación del plazo del artículo 47 del código municipal. Función fiscalizadora y asesora de las"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22223&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Organización administrativa; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-133-2020
 

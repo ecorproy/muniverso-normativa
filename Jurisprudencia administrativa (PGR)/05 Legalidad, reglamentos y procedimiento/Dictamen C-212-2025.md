@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Recursos de apelación; Componentes salariales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25149&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-212-2025
 

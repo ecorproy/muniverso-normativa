@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Fiscalización presupuestaria de la Contraloría; Personalidad jurídica municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22382&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Organización administrativa; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-391-2020
 

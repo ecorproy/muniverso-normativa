@@ -8,6 +8,8 @@ materia: "Seguridad y gestión del riesgo"
 temas: "Tributo sobre ganancias a favor del Fondo Nacional de Emergencias; municipalidades"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21308&param2=0"
 descargado: "2026-12-02"
+fondo: "Seguridad y gestión del riesgo; Presupuesto municipal; Tributación municipal"
+
 ---
 # Dictamen C-167-2019
 

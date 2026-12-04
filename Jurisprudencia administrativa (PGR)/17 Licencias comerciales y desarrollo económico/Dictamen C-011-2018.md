@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Medición distancia. Artículo 9 ley de regulación y comercialización de bebidas con contenido alcohólico. Municipalidad de Orotina"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20601&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico; Gestión ambiental; Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-011-2018
 

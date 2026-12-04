@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Municipalidad de Osa. Ley para la regularización y comercialización de bebidas con contenido alcohólico”, ley no 9047, en relación con el voto de la sala constitucional no. 2013-11499"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19361&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico"
+
 ---
 # Dictamen C-077-2016
 

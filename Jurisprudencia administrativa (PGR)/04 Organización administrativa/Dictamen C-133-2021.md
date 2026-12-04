@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Organigramas municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22786&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-133-2021
 

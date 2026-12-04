@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Clasificador por objeto del gasto"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17278&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Código de Trabajo; Empleo público municipal"
+
 ---
 # Dictamen C-198-2012
 

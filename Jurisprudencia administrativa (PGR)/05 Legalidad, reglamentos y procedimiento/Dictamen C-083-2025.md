@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Reglamentos autónomos de servicio; Especificaciones técnicas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24937&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Gestión ambiental; Desarrollo social, cultura y deporte; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-083-2025
 

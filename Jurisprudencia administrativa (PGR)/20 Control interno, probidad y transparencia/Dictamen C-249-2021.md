@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "responsabilidad del funcionario"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22954&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Alcaldía; Planificación y participación ciudadana; Veto y recursos contra acuerdos; Concejo Municipal"
+
 ---
 # Dictamen C-249-2021
 

@@ -9,6 +9,8 @@ temas: "Acceso digital (tema 17)"
 enlace: ""
 descargado: "2026-11-26"
 fuente: "Texto de SINALEVI aportado por Edward Cortés García el 25 de noviembre de 2026"
+fondo: "Gobierno digital y gestión documental; Control interno, probidad y transparencia"
+
 ---
 # Opinión jurídica OJ-004-2025
 

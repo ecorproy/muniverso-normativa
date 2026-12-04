@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Municipalidad de Flores. Teoría del estado patrono único. Anualidades. Continuidad laboral. Artículo 413 del código de trabajo. Prescripción"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22258&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Empleo público (Ley Marco y Ley de Salarios); Código de Trabajo"
+
 ---
 # Dictamen C-315-2020
 

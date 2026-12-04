@@ -8,6 +8,8 @@ materia: "Planificación y participación ciudadana"
 temas: "Metas institucionales; Programación del gasto; Superávit libre; Superávit específico; Formulación presupuestaria municipal; Compromisos presupuestarios; Programas presupuestarios municipales; Presupuestos extraordinarios municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24124&param2=0"
 descargado: "2026-11-17"
+fondo: "Planificación y participación ciudadana; Presupuesto municipal; Seguridad y gestión del riesgo; Organización administrativa; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-230-2023
 

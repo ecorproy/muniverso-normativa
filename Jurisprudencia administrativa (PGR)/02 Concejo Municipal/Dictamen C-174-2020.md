@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Reglamento de sesiones del Concejo; Actas de sesiones municipales; Firmeza de los acuerdos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22111&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-174-2020
 

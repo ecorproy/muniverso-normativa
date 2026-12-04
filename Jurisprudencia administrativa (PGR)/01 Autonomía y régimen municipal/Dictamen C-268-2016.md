@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Línea de propiedad. Previsión vial. Retiro. Obligación de retiro. Derecho de vía. Exclusión de derecho de vía. Red vial nacional. Red vial cantonal. Plan regulador. Ley general de caminos públicos. Ley de informaciones posesorias. Código civil. Reservas de ley. Indemnización. Resarcimiento. Expropia"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19742&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-268-2016
 

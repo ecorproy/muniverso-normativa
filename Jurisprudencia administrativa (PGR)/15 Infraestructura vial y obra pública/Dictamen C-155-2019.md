@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Junta vial cantonal; Ejecución de acuerdos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21585&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública; Concejo Municipal; Control interno, probidad y transparencia; Organización administrativa"
+
 ---
 # Dictamen C-155-2019
 

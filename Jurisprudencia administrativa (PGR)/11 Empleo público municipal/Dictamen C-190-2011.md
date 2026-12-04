@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Licencias laborales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16803&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Concejo Municipal"
+
 ---
 # Dictamen C-190-2011
 

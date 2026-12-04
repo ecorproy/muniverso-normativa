@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Organización de direcciones municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25627&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-156-2026
 

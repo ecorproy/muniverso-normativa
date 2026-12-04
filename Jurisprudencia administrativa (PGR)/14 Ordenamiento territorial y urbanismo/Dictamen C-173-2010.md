@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Desarrollo urbano sostenible; Inscripción de inmuebles municipales; Recuperación de terrenos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16405&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Gestión ambiental; Legalidad, reglamentos y procedimiento; Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-173-2010
 

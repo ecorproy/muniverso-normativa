@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Artículo 169 de la Constitución Política; Reglamento de sesiones del Concejo; Comisiones especiales del Concejo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24989&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Empleo público municipal; Concejo Municipal; Alcaldía"
+
 ---
 # Dictamen C-116-2025
 

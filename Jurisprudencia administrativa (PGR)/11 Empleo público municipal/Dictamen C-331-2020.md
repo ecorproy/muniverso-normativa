@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Municipalidad de Mora. Ley de fortalecimiento de las finanzas públicas. Aumento salarial. Costo de vida. Empleados municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22260&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Concejo Municipal; Autonomía y régimen municipal"
+
 ---
 # Dictamen C-331-2020
 

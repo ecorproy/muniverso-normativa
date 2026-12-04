@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Dirección administrativa municipal; Cuentas por pagar municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19991&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa"
+
 ---
 # Dictamen C-076-2017
 

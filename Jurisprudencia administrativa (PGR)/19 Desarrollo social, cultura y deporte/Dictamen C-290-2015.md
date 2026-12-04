@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Municipalidad de Moravia. “comités cantonales de deportes y recreación”"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19145&param2=0"
 descargado: "2026-12-02"
+fondo: "Desarrollo social, cultura y deporte; Tributación municipal"
+
 ---
 # Dictamen C-290-2015
 

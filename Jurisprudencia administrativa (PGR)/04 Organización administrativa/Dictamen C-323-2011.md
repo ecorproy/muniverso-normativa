@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Continuidad de la administración municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16988&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Alcaldía; Seguridad y gestión del riesgo; Concejo Municipal"
+
 ---
 # Dictamen C-323-2011
 

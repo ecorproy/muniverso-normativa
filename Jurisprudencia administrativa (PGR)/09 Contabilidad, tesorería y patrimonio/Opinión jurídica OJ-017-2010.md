@@ -9,6 +9,8 @@ temas: "Endeudamiento municipal; crédito externo; recursos de la Ley 8114 no am
 enlace: ""
 descargado: "2026-11-21"
 fuente: "Texto aportado por Edward Cortés García"
+fondo: "Contabilidad, tesorería y patrimonio; Infraestructura vial y obra pública"
+
 ---
 # Opinión jurídica OJ-017-2010
 

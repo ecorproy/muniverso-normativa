@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Clasificadores presupuestarios; Transferencias de capital; Compromisos presupuestarios; Control del crecimiento urbano"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21596&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal"
+
 ---
 # Dictamen C-292-2019
 

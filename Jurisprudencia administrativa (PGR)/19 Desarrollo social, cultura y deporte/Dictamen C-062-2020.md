@@ -9,6 +9,8 @@ temas: "Red Nacional de Cuido; destino específico de los recursos del IMAS; no 
 enlace: ""
 descargado: "2026-11-23"
 fuente: "Texto del SCIJ aportado por Edward Cortés García"
+fondo: "Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-062-2020
 

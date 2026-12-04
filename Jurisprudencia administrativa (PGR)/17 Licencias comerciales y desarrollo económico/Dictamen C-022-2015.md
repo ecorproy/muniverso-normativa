@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Licencia municipal. Actividad lucrativa. Banco popular y de desarrollo comunal. Intereses y servicios locales. Contraposición con intereses nacionales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18755&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico; Autonomía y régimen municipal; Tributación municipal"
+
 ---
 # Dictamen C-022-2015
 

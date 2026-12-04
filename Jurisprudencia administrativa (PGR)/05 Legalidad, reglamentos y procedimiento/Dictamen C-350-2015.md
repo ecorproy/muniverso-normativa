@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Potestad normativa. Reglamento municipal. Reglamentos internos y externos. Consulta pública"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19245&param2=0"
 descargado: "2026-12-02"
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-350-2015
 

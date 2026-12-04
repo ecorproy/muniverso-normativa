@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Integración del Concejo Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17801&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-221-2013
 

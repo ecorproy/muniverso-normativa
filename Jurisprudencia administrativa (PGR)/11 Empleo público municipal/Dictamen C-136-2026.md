@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Nombramientos interinos; Concursos internos municipales; Organización de direcciones municipales; Salario global; Evaluación del desempeño"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25548&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Empleo público (Ley Marco y Ley de Salarios); Catastro, valoración y bienes inmuebles; Credenciales y cargos de elección popular"
+
 ---
 # Dictamen C-136-2026
 

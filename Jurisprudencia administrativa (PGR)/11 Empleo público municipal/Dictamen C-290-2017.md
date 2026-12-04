@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Prohibición para el ejercicio de la profesión. Abogados municipales. Compensación económica. Abogados de fracciones políticas. Dedicación exclusiva"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20280&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Control interno, probidad y transparencia; Empleo público (Ley Marco y Ley de Salarios); Concejo Municipal"
+
 ---
 # Dictamen C-290-2017
 

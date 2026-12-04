@@ -17,6 +17,8 @@ temas: "Recursos contra resoluciones del TSE"
 enlace: "https://www.tse.go.cr/juris/municipales/2218-M-2004.HTM"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Credenciales y cargos de elección popular; Ordenamiento territorial y urbanismo; Concejo Municipal"
+
 ---
 # Resolución N.° 2218-M-2004 del Tribunal Supremo de Elecciones
 

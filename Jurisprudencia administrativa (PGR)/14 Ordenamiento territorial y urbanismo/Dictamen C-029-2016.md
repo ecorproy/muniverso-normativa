@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Actos administrativos favorables. Actos de efectos continuados. Anulación oficiosa. Anular en sede administrativa. Artículo 173 de la ley general de la administración pública. Ausencia de nulidad absoluta. Dictámenes. Falta de convencimiento. Grado de invalidez. Municipalidad. Nulidad. Nulidad absol"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19376&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-029-2016
 

@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "secretario del concejo; Atribuciones del Concejo Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24129&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Concejo Municipal; Organización administrativa"
+
 ---
 # Dictamen C-238-2023
 

@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Municipalidad de Desamparados. Licencia de maternidad. Sesiones del Concejo Municipal. Pago de dietas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22139&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Código de Trabajo"
+
 ---
 # Dictamen C-238-2020
 

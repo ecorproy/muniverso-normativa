@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Una comisión que se elige por mayoría absoluta y se integra por regidores propietarios. Constitución de la comisión municipal de accesibilidad; diferencia entre comisiones permanentes y comisión de accesibilidad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22753&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-148-2021
 

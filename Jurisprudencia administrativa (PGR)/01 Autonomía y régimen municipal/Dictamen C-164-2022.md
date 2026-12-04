@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Artículo 183 LGAP- Anulación en vía administrativa de un acto desfavorable a los intereses o derechos del administrado. Artículo 73 del reglamento para la gestión y administración del crédito de IFAM. Motivo y contenido del acto administrativo. Nulidad. Correcta redacción de acuerdos. Momento oportu"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23526&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Legalidad, reglamentos y procedimiento; Concejo Municipal"
+
 ---
 # Dictamen C-164-2022
 

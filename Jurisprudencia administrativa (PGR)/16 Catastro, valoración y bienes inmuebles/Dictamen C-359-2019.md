@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Impuesto sobre bienes inmuebles (Municipalidad de Santo Domingo de Heredia)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21700&param2=0"
 descargado: "2026-12-02"
+fondo: "Catastro, valoración y bienes inmuebles; Tributación municipal"
+
 ---
 # Dictamen C-359-2019
 

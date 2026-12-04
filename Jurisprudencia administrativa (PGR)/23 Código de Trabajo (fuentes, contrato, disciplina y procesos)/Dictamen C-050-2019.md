@@ -8,6 +8,8 @@ materia: "Código de Trabajo"
 temas: "Pago de cesantía; impedimento relativo; reintegro por reingreso"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21015&param2=0"
 descargado: "2026-12-02"
+fondo: "Código de Trabajo"
+
 ---
 # Dictamen C-050-2019
 

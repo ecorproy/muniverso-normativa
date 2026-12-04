@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Municipalidad San Mateo. Pago prohibición. Contadores Municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18073&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Alcaldía; Tributación municipal; Empleo público (Ley Marco y Ley de Salarios); Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-101-2014
 

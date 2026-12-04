@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Requisitos académicos de puestos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14664&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Alcaldía; Organización administrativa; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-242-2007
 

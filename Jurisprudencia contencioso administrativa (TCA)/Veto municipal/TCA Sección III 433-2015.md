@@ -16,6 +16,8 @@ descriptores: "Veto de acuerdo municipal, Concejo municipal"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-647836"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Código de Trabajo; Alcaldía"
+
 ---
 # Resolución N.° 433-2015 — Tribunal Contencioso Administrativo Sección III
 

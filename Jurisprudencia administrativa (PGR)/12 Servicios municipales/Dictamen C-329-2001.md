@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Gestión de ferias del agricultor"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10927&param2=0"
 descargado: "2026-11-17"
+fondo: "Servicios municipales; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-329-2001
 

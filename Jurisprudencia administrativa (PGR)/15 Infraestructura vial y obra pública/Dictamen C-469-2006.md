@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Reductores de velocidad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14273&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública; Ordenamiento territorial y urbanismo; Concejo Municipal"
+
 ---
 # Dictamen C-469-2006
 

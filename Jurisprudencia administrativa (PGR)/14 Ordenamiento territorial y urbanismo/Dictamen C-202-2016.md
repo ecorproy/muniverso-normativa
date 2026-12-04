@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Zonificación municipal; Supervisión de obras públicas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19636&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Autonomía y régimen municipal"
+
 ---
 # Dictamen C-202-2016
 

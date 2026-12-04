@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "responsabilidad del funcionario"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21191&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Legalidad, reglamentos y procedimiento; Veto y recursos contra acuerdos"
+
 ---
 # Dictamen C-120-2019
 

@@ -8,6 +8,8 @@ materia: "Gestión ambiental"
 temas: "Protección de corredores biológicos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19508&param2=0"
 descargado: "2026-11-17"
+fondo: "Gestión ambiental; Organización administrativa; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-166-2016
 

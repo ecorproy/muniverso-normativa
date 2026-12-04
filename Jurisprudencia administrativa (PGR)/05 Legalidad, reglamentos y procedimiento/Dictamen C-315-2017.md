@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Municipalidad de San Isidro de Heredia. Reglamento de zonificación. Zona de control especial centro histórico (ZCE)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20267&param2=0"
 descargado: "2026-12-02"
+fondo: "Legalidad, reglamentos y procedimiento; Infraestructura vial y obra pública; Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-315-2017
 

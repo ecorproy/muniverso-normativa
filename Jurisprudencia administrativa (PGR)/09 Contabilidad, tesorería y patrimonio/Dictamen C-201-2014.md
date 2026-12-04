@@ -8,6 +8,8 @@ materia: "Contabilidad, tesorería y patrimonio"
 temas: "Contabilidad municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18227&param2=0"
 descargado: "2026-11-17"
+fondo: "Contabilidad, tesorería y patrimonio; Empleo público (Ley Marco y Ley de Salarios); Tributación municipal; Control interno, probidad y transparencia; Organización administrativa"
+
 ---
 # Dictamen C-201-2014
 

@@ -17,6 +17,8 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/0578-6-M-2001.HTM"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Credenciales y cargos de elección popular; Concejo Municipal; Alcaldía; Control interno, probidad y transparencia"
+
 ---
 # Resolución N.° 0006-M-2001 del Tribunal Supremo de Elecciones
 

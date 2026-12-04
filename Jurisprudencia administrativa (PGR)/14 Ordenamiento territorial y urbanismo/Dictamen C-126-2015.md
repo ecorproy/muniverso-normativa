@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Fraccionamientos. Derechos indivisos. Ventas de derechos. Urbanismo. Segregaciones de hecho. Limitaciones a la propiedad urbanística"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18922&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-126-2015
 

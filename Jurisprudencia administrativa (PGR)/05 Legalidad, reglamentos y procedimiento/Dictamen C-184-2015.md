@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Publicación de iniciativas reglamentarias municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18946&param2=0"
 descargado: "2026-12-02"
+fondo: "Legalidad, reglamentos y procedimiento; Planificación y participación ciudadana; Concejo Municipal; Alcaldía; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-184-2015
 

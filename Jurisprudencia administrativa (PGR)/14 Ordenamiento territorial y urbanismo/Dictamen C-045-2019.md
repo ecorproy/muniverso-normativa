@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Cesión de concesión en zona marítimo terrestre; Concejo Municipal de Distrito de Cóbano"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21029&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Servicios municipales; Contabilidad, tesorería y patrimonio"
+
 ---
 # Dictamen C-045-2019
 

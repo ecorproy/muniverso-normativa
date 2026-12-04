@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "fraccionamiento"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23907&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Gestión ambiental"
+
 ---
 # Dictamen C-100-2023
 

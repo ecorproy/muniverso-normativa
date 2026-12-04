@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Nulidad evidente y manifiesta. Requisitos para declararla. Procedimiento ordinario previo. Órgano municipal competente. Plazo de caducidad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19544&param2=0"
 descargado: "2026-12-02"
+fondo: "Legalidad, reglamentos y procedimiento; Ordenamiento territorial y urbanismo; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-176-2016
 

@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Asesoría jurídica municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19160&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Catastro, valoración y bienes inmuebles; Ordenamiento territorial y urbanismo; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-279-2015
 

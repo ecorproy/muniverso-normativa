@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Atención a personas adultas mayores; Atención a personas con discapacidad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22266&param2=0"
 descargado: "2026-11-17"
+fondo: "Desarrollo social, cultura y deporte; Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-358-2020
 

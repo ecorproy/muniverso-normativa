@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Deducciones salariales; salario inembargable (Municipalidad de San José)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21154&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Código de Trabajo"
+
 ---
 # Dictamen C-104-2019
 

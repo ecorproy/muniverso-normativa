@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Tarifa tributaria municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13945&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal"
+
 ---
 # Dictamen C-235-2006
 

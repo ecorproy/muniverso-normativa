@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "áreas silvestres protegidas; Educación ambiental cantonal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24919&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Desarrollo social, cultura y deporte; Gestión ambiental"
+
 ---
 # Dictamen C-073-2025
 

@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Salario escolar en las municipalidades; componente salarial"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21638&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-323-2019
 

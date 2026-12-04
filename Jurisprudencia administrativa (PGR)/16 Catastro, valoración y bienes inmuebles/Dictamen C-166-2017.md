@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Recuperación de terrenos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20041&param2=0"
 descargado: "2026-11-17"
+fondo: "Catastro, valoración y bienes inmuebles; Ordenamiento territorial y urbanismo; Gestión ambiental; Tributación municipal"
+
 ---
 # Dictamen C-166-2017
 

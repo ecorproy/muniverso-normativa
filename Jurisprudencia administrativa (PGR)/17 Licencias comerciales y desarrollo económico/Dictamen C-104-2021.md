@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Consejo Municipal distrito de Colorado, Abangares. Impuesto de patente comercial e impuesto de patente nacional de licor"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23380&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico; Tributación municipal"
+
 ---
 # Dictamen C-104-2021
 

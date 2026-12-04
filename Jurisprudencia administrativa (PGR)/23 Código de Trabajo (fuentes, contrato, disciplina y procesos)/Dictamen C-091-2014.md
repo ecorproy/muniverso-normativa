@@ -8,6 +8,8 @@ materia: "Código de Trabajo"
 temas: "Código de Trabajo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18068&param2=0"
 descargado: "2026-11-21"
+fondo: "Código de Trabajo; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-091-2014
 

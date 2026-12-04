@@ -8,6 +8,8 @@ materia: "Contratación pública"
 temas: "Licitación menor"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24709&param2=0"
 descargado: "2026-11-17"
+fondo: "Contratación pública"
+
 ---
 # Dictamen C-264-2024
 

@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "nepotismo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16677&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Empleo público municipal; Concejo Municipal"
+
 ---
 # Dictamen C-095-2011
 

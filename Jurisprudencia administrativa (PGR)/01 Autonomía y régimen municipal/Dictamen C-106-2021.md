@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "IFAM. Nulidad absoluta evidente y manifiesta. Artículo 173 de la lgap. Nulidad de nombramiento"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22741&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Legalidad, reglamentos y procedimiento; Contabilidad, tesorería y patrimonio; Empleo público municipal"
+
 ---
 # Dictamen C-106-2021
 

@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Gestión de aseo de vías"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20104&param2=0"
 descargado: "2026-11-17"
+fondo: "Servicios municipales; Tributación municipal"
+
 ---
 # Dictamen C-151-2016
 

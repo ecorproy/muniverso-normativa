@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Señalización vial local; Reductores de velocidad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10980&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-056-2002
 

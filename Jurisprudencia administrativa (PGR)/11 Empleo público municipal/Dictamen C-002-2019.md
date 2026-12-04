@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "despido"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20960&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Gestión ambiental; Credenciales y cargos de elección popular; Código de Trabajo"
+
 ---
 # Dictamen C-002-2019
 

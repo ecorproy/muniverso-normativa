@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "régimen disciplinario; Régimen disciplinario municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16859&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Alcaldía; Control interno, probidad y transparencia; Organización administrativa; Concejo Municipal"
+
 ---
 # Dictamen C-246-2011
 

@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Plataforma de valores por zonas homogéneas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23524&param2=0"
 descargado: "2026-11-17"
+fondo: "Catastro, valoración y bienes inmuebles; Tributación municipal"
+
 ---
 # Dictamen C-130-2022
 

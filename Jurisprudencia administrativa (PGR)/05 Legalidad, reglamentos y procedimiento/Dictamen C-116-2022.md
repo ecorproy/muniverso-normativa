@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Procedimiento administrativo ordinario"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23441&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-116-2022
 

@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Dirección estratégica institucional"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23838&param2=0"
 descargado: "2026-11-17"
+fondo: "Alcaldía"
+
 ---
 # Dictamen C-047-2023
 

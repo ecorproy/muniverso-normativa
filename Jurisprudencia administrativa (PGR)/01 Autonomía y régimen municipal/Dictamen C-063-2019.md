@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "secretario del concejo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21057&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal"
+
 ---
 # Dictamen C-063-2019
 

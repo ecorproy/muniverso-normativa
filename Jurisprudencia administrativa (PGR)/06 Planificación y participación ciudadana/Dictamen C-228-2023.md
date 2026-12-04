@@ -8,6 +8,8 @@ materia: "Planificación y participación ciudadana"
 temas: "Plan operativo institucional; Seguimiento del plan operativo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24123&param2=0"
 descargado: "2026-11-17"
+fondo: "Planificación y participación ciudadana; Organización administrativa; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-228-2023
 

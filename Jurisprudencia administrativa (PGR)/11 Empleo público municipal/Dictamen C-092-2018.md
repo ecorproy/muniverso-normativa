@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Municipalidad de San Pablo de Heredia. Prohibición. Compensación económica. Fecha a partir de la cual rige su pago"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20438&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal"
+
 ---
 # Dictamen C-092-2018
 

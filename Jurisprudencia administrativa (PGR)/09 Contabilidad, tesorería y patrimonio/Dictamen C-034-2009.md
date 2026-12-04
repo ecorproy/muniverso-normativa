@@ -8,6 +8,8 @@ materia: "Contabilidad, tesorería y patrimonio"
 temas: "Contabilidad municipal; Desarrollo urbano sostenible"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15721&param2=0"
 descargado: "2026-11-17"
+fondo: "Contabilidad, tesorería y patrimonio; Gestión ambiental; Ordenamiento territorial y urbanismo; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-034-2009
 

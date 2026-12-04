@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Fiscalización de negocios"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=9841&param2=0"
 descargado: "2026-11-17"
+fondo: "Licencias comerciales y desarrollo económico; Tributación municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-216-1997
 

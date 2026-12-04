@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Manual de organización institucional; Manual descriptivo de puestos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23595&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Alcaldía; Concejo Municipal"
+
 ---
 # Dictamen C-230-2022
 

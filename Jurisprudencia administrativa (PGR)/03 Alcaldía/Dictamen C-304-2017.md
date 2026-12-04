@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Órgano competente para emitir estudio técnico en restructuración manual clasificación de Municipalidad. Via vilidad de traslado de unidades con motivo de reorganización. Procedimiento a seguir en caso de nulidades absolutas evidentes y manifiestas. Alcances del término iniciativa y procedimiento ant"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20311&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía; Concejo Municipal; Catastro, valoración y bienes inmuebles; Legalidad, reglamentos y procedimiento; Organización administrativa"
+
 ---
 # Dictamen C-304-2017
 

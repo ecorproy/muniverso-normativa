@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Ética en la función pública"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19880&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Organización administrativa; Gobierno digital y gestión documental; Empleo público municipal"
+
 ---
 # Dictamen C-082-2017
 

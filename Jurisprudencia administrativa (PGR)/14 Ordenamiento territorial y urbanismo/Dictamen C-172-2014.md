@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Consulta sobre aplicación del transitorio III del plan regulador de la Municipalidad de Vázquez de Coronado"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18292&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-172-2014
 

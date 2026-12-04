@@ -8,6 +8,8 @@ materia: "Código de Trabajo"
 temas: "Vacaciones anuales remuneradas; disfrute"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21017&param2=0"
 descargado: "2026-12-02"
+fondo: "Código de Trabajo"
+
 ---
 # Dictamen C-043-2019
 

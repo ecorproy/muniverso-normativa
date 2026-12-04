@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "delegación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24797&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Concejo Municipal; Alcaldía"
+
 ---
 # Dictamen C-002-2025
 

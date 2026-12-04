@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "convenio; Auditoría interna municipal; Desarrollo económico local; Administración de terminales municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25615&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-117-2026
 

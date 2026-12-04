@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Concursos internos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22576&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Código de Trabajo; Credenciales y cargos de elección popular"
+
 ---
 # Dictamen C-037-2021
 

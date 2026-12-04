@@ -8,6 +8,8 @@ materia: "Gestión ambiental"
 temas: "Protección de nacientes; Inscripción de inmuebles municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17211&param2=0"
 descargado: "2026-11-17"
+fondo: "Gestión ambiental; Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-157-2012
 

@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "policía municipal; Policía municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21771&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Control interno, probidad y transparencia; Contratación pública"
+
 ---
 # Dictamen C-339-2019
 

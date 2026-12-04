@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Plan regulador; multas de la Ley de Construcciones; impuesto; jerarquía normativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21687&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-360-2019
 

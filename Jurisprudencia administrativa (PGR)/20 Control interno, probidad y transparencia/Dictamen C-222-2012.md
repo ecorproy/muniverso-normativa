@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "enriquecimiento ilícito; Prevención de enriquecimiento ilícito; Prevención de corrupción municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17302&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-222-2012
 

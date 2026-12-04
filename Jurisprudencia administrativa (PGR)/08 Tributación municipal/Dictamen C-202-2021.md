@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Municipalidad de Puriscal. Declaración del impuesto municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23326&param2=0"
 descargado: "2026-12-02"
+fondo: "Tributación municipal"
+
 ---
 # Dictamen C-202-2021
 

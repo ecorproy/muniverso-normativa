@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Reclasificación de puestos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12107&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Legalidad, reglamentos y procedimiento; Organización administrativa"
+
 ---
 # Dictamen C-300-2003
 

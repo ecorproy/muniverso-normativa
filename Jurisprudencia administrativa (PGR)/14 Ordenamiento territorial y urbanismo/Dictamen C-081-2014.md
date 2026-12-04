@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Municipalidad de Carrillo .terreno municipal .construcción cajero automático"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18047&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Tributación municipal; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-081-2014
 

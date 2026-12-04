@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Nombramiento asesor legal del Consejo Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18282&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Alcaldía; Concejo Municipal"
+
 ---
 # Dictamen C-246-2014
 

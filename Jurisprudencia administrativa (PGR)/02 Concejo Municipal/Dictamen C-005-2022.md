@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "El quorum estructural necesario para que el Concejo municipal sesione, lo pueden conformar tanto regidores suplentes como propietarios"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23148&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-005-2022
 

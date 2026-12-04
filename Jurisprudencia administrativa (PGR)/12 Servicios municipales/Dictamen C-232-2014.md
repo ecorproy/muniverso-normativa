@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Mercados municipales. Bienes de dominio público. Concesiones. Cesión de concesiones. Principios del servicio publico. Reglamento del mercado municipal. Organo competente"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18533&param2=0"
 descargado: "2026-12-02"
+fondo: "Servicios municipales"
+
 ---
 # Dictamen C-232-2014
 

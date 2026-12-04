@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Procedimientos disciplinarios"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24757&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Control interno, probidad y transparencia; Concejo Municipal"
+
 ---
 # Dictamen C-283-2024
 

@@ -8,6 +8,8 @@ materia: "Contabilidad, tesorería y patrimonio"
 temas: "Flujo de caja institucional"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22419&param2=0"
 descargado: "2026-11-17"
+fondo: "Contabilidad, tesorería y patrimonio"
+
 ---
 # Dictamen C-390-2020
 

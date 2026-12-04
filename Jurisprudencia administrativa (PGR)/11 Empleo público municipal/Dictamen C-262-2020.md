@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Municipalidad de San Carlos “Ley de fortalecimiento de las finanzas públicas N°9635”"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22246&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Código de Trabajo; Concejo Municipal"
+
 ---
 # Dictamen C-262-2020
 

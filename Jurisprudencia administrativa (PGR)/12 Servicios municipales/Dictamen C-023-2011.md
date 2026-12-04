@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Servicios de estacionamiento público"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16621&param2=0"
 descargado: "2026-11-17"
+fondo: "Servicios municipales; Contratación pública; Control interno, probidad y transparencia; Gestión ambiental"
+
 ---
 # Dictamen C-023-2011
 

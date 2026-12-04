@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Sobre el alcalde y el contador municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19210&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía"
+
 ---
 # Dictamen C-269-2015
 

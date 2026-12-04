@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Concejo Municipal, integración del órgano, sesiones extraordinarias, convocatoria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17965&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Alcaldía; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-026-2014
 

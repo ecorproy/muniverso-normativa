@@ -17,6 +17,8 @@ temas: "Consultas e interpretaciones"
 enlace: "https://www.tse.go.cr/juris/relevantes/7852-E8-2025.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Veda publicitaria y beligerancia"
+
 ---
 # Resolución N.° 7852-E8-2025 del Tribunal Supremo de Elecciones
 

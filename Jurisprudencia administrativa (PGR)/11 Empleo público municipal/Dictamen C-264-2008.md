@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "riesgo policial"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15313&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Código de Trabajo"
+
 ---
 # Dictamen C-264-2008
 

@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "contratación directa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=8407&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Contratación pública; Desarrollo social, cultura y deporte; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-100-2000
 

@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Unidad técnica de gestión vial"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17488&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública; Autonomía y régimen municipal; Tributación municipal"
+
 ---
 # Dictamen C-008-2013
 

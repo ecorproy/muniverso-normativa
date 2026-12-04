@@ -17,6 +17,8 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/1319-M-SE-2018.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Credenciales y cargos de elección popular; Organización administrativa; Concejo Municipal; Empleo público municipal"
+
 ---
 # Resolución N.° 1319-M-SE-2018 del Tribunal Supremo de Elecciones
 

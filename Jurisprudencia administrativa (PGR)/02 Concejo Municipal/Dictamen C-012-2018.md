@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Firmeza de los acuerdos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20368&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-012-2018
 

@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Equipamiento comunal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10681&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Servicios municipales"
+
 ---
 # Dictamen C-239-2001
 

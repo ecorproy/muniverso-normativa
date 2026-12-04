@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Prevención del consumo de drogas; Tasas por servicios municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21435&param2=0"
 descargado: "2026-11-17"
+fondo: "Desarrollo social, cultura y deporte; Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-200-2019
 

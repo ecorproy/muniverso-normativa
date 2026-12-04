@@ -16,6 +16,8 @@ descriptores: "Presupuesto municipal, Veto de acuerdo municipal"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1012747"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos; Presupuesto municipal; Concejo Municipal; Alcaldía; Control interno, probidad y transparencia"
+
 ---
 # Resolución N.° 17-2021 — Tribunal Contencioso Administrativo Sección III
 

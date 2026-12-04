@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Certificado de uso de suelo; naturaleza jurídica; anulación (Municipalidad de Tibás)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21173&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Legalidad, reglamentos y procedimiento; Gestión ambiental"
+
 ---
 # Dictamen C-022-2019
 

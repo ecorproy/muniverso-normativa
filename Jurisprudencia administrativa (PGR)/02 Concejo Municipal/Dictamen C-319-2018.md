@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "corresponde alcalde autorizar las vacaciones y licencias del secretario del concejo municipal. Corresponde al concejo evaluar el desempeño de su secretario. Municipalidad de Turrialba"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21102&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Alcaldía; Empleo público municipal; Código de Trabajo"
+
 ---
 # Dictamen C-319-2018
 

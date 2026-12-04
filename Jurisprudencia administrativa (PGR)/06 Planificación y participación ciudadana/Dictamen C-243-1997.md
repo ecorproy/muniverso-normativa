@@ -8,6 +8,8 @@ materia: "Planificación y participación ciudadana"
 temas: "Participación de organizaciones comunales; Gestión de ferias del agricultor"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=9881&param2=0"
 descargado: "2026-11-17"
+fondo: "Planificación y participación ciudadana; Contratación pública; Concejo Municipal"
+
 ---
 # Dictamen C-243-1997
 

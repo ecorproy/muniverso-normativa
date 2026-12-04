@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "La intervención de los regidores del concejo municipal de Goicoechea y el agotamiento de la discusión del tema esta normado por reglamento. Prerrogativas de los regidores municipales. Potestad de dirección del presidente del concejo municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22293&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-227-2020
 

@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Los representantes que integran al comité cantonal de deportes en representación de las organizaciones comunales, deben ser miembros de una de esas asociaciones. Naturaleza jurídica de los comités cantonales de deportes, pertenencia del representante al sector que integra un órgano colegiado"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22648&param2=0"
 descargado: "2026-12-02"
+fondo: "Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-084-2021
 

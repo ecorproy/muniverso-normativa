@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Artículo 169 de la Constitución Política"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24894&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Alcaldía; Concejo Municipal"
+
 ---
 # Dictamen C-061-2025
 

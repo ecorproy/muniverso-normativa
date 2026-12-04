@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Parques públicos. Parque Central de San José. Servicios públicos municipales. Intereses locales. Coordinación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19005&param2=0"
 descargado: "2026-12-02"
+fondo: "Servicios municipales"
+
 ---
 # Dictamen C-232-2015
 

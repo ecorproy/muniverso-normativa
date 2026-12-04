@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Municipalidad de Osa. Visado municipal de fraccionamiento o segregación. Planos de agrimensura y topografía. Profesional competente para dar el visado. Artículos 33 y 34 de la Ley de Planificación Urbana. Artículos 9, 11 y 12 de la ley orgánica Colegio Federado de Ingenieros y Arquitectos de Costa R"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18284&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Empleo público municipal; Alcaldía"
+
 ---
 # Dictamen C-242-2014
 

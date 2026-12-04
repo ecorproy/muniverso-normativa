@@ -8,6 +8,8 @@ materia: "Contabilidad, tesorería y patrimonio"
 temas: "Transferencias bancarias institucionales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25308&param2=0"
 descargado: "2026-11-17"
+fondo: "Contabilidad, tesorería y patrimonio; Control interno, probidad y transparencia; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-031-2026
 

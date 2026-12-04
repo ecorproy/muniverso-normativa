@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Conflictos de competencia administrativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17596&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal"
+
 ---
 # Dictamen C-049-2013
 

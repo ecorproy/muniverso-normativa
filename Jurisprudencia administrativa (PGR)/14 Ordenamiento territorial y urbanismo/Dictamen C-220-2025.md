@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "caminos públicos; Transferencia de competencias"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25183&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-220-2025
 

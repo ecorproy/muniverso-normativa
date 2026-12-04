@@ -9,6 +9,8 @@ temas: "Proyecto 18.353: límite de crédito bancario al sector público y munic
 enlace: ""
 descargado: "2026-11-21"
 fuente: "Texto aportado por Edward Cortés García"
+fondo: "Contabilidad, tesorería y patrimonio"
+
 ---
 # Opinión jurídica OJ-028-2012
 

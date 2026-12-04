@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Presupuesto ordinario municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23551&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Concejo Municipal; Alcaldía"
+
 ---
 # Dictamen C-199-2022
 

@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Municipalidad de Montes de Oro. Beligerancia. Reelección del alcalde municipal. Uso de vehículos discrecionales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18430&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía; Empleo público municipal; Código de Trabajo; Partidos y procesos internos"
+
 ---
 # Dictamen C-340-2014
 

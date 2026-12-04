@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Construcción de aceras; Movilidad peatonal; Mantenimiento de parques; Tasas por servicios municipales; Gestión de aseo de vías; Construcción de cunetas; Prestación de servicios municipales; Gestión integral de residuos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24678&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública; Servicios municipales; Tributación municipal"
+
 ---
 # Dictamen C-245-2024
 

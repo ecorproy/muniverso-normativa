@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Naturaleza jurídica de las municipalidades"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18437&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Contratación pública; Alcaldía; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-107-2014
 

@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Descentralización territorial; Permisos de construcción"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25141&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Concejo Municipal"
+
 ---
 # Dictamen C-206-2025
 

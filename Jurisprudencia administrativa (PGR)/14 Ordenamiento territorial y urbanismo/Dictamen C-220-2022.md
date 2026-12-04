@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "uso de suelo; Reglamentos de zonificación; Certificados de uso de suelo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23575&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Autonomía y régimen municipal"
+
 ---
 # Dictamen C-220-2022
 

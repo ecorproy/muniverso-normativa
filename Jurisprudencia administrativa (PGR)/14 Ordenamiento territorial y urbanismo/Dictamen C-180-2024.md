@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "bienes demaniales; Afectación al dominio público"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24558&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-180-2024
 

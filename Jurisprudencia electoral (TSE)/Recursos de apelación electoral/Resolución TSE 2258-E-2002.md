@@ -17,6 +17,8 @@ temas: "Recursos de apelación electoral"
 enlace: "https://www.tse.go.cr/juris/municipales/2258-E-2002.HTM"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Partidos y procesos internos; Veto y recursos contra acuerdos"
+
 ---
 # Resolución N.° 2258-E-2002 del Tribunal Supremo de Elecciones
 

@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "arrendamiento"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22864&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-247-2020
 

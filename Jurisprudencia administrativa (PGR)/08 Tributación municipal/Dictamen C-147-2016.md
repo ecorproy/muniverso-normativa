@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "tributos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19500&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Servicios municipales"
+
 ---
 # Dictamen C-147-2016
 

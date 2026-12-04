@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Sobre la relación de parentesco entre miembros de comisiones municipales, funcionarios, regidores, síndicos, alcalde y relaciones interpersonales entre servidores"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19905&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-061-2017
 

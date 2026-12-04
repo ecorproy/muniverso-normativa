@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Régimen jurídico de la zona marítimo terrestre: construcciones y servicios públicos. Órgano municipal competente en la demolición de construcciones en ZMT. Autorización acto previo; plan regulador costero. Distribución interna de competencias"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23528&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Gestión ambiental"
+
 ---
 # Dictamen C-181-2022
 

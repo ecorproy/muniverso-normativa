@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "No es procedente asignar un vehículo de uso discrecional al alcalde. Vehículo que use el alcalde municipal debe utilizar placa especial y debe estar rotulado. Automotor municipal. Municipalidad de San José"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21170&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía"
+
 ---
 # Dictamen C-323-2018
 

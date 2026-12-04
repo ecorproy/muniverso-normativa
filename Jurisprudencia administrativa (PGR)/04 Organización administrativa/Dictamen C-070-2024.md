@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Evaluación de gestión directiva; Escalas salariales municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24351&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Empleo público municipal; Empleo público (Ley Marco y Ley de Salarios); Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-070-2024
 

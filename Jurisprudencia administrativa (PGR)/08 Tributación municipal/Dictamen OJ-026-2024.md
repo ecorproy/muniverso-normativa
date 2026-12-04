@@ -9,6 +9,8 @@ temas: "Redistribución por ley del impuesto sobre licores (art. 40 de la Ley N.
 enlace: ""
 descargado: "2026-11-26"
 fuente: "Texto de SINALEVI aportado por Edward Cortés García el 26 de noviembre de 2026"
+fondo: "Tributación municipal"
+
 ---
 # Opinión jurídica OJ-026-2024
 

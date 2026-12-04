@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Juntas de educación. Competencia de los integrantes del consejo municipal para el nombramiento de los miembros de las juntas de educación. Integración de la terna como requisito previo. Potestad de las direcciones regionales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24084&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Concejo Municipal"
+
 ---
 # Dictamen C-190-2023
 

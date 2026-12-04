@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "fondos públicos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23960&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Contabilidad, tesorería y patrimonio; Tributación municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-166-2022
 

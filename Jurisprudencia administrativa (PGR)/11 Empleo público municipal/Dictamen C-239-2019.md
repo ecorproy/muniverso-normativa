@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "plus salarial"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22202&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Empleo público (Ley Marco y Ley de Salarios); Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-239-2019
 

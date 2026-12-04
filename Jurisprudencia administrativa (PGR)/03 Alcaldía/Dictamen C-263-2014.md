@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Sobre las funciones de los vice-alcaldes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18343&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía"
+
 ---
 # Dictamen C-263-2014
 

@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Desarrollo cultural local"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20196&param2=0"
 descargado: "2026-11-17"
+fondo: "Desarrollo social, cultura y deporte; Catastro, valoración y bienes inmuebles; Tributación municipal"
+
 ---
 # Dictamen C-289-2017
 

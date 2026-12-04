@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Consulta. Distinciones honoríficas. Principio de legalidad. Competencia del concejo municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19486&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Alcaldía; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-154-2016
 

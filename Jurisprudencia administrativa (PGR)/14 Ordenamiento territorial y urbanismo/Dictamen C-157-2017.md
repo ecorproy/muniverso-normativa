@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Reglamentos de zonificación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19964&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-157-2017
 

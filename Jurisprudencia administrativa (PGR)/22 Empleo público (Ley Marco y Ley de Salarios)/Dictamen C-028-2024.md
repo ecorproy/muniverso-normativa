@@ -8,6 +8,8 @@ materia: "Empleo público (Ley Marco y Ley de Salarios)"
 temas: "Ley Marco de Empleo Público"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24247&param2=0"
 descargado: "2026-11-21"
+fondo: "Empleo público (Ley Marco y Ley de Salarios); Código de Trabajo"
+
 ---
 # Dictamen C-028-2024
 

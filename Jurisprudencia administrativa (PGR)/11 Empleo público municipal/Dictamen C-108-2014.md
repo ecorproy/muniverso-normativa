@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Municipalidad de Garabito. Nominas elegibles. Concurso interno"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18074&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Alcaldía"
+
 ---
 # Dictamen C-108-2014
 

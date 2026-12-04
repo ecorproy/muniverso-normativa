@@ -8,6 +8,8 @@ materia: "Planificación y participación ciudadana"
 temas: "Evaluación de proyectos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16813&param2=0"
 descargado: "2026-11-17"
+fondo: "Planificación y participación ciudadana; Empleo público municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-182-2011
 

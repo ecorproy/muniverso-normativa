@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Asesoría técnica institucional"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25057&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa"
+
 ---
 # Dictamen C-165-2025
 

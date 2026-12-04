@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "eficacia del acto"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22255&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Control interno, probidad y transparencia; Concejo Municipal"
+
 ---
 # Dictamen C-356-2020
 

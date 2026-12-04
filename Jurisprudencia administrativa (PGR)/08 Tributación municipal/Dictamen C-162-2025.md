@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "impuesto sobre bienes inmuebles; intereses moratorios; Impuestos específicos municipales; Impuesto sobre bienes inmuebles; Gestión de morosidad; Control de bienes inmuebles municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25049&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-162-2025
 

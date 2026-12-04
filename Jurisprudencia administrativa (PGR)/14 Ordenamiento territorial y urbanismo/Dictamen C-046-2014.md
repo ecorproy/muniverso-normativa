@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Visado municipal de fraccionamiento o segregación. Planos de agrimensura y topografía"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17971&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Empleo público municipal"
+
 ---
 # Dictamen C-046-2014
 

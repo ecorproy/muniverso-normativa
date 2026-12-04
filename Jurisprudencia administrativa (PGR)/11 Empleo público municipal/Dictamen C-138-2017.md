@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Tipos de funcionarios; los que ocupan un puesto en propiedad, con una carrera administrativa municipal, los de confianza y los interinos. Código municipal, artículos 118,130 y 145. Reconocimiento de las vacaciones y el aguinaldo proporcionales al tiempo laborado. Derechos irrenunciables, indistintam"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19959&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Código de Trabajo"
+
 ---
 # Dictamen C-138-2017
 

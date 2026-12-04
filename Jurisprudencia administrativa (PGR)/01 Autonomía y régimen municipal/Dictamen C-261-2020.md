@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "auditor municipal; Valoración de bienes inmuebles"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22245&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-261-2020
 

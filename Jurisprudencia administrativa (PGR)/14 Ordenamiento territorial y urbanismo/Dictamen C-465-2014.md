@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Funciones de ingeniero municipal. Visado de planos. Ejercicio liberal de la profesión dentro del mismo cantón. Conflicto de intereses. Distribución de funciones. No pueden invadirse competencias que corresponden a otras plazas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18849&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Control interno, probidad y transparencia; Autonomía y régimen municipal; Catastro, valoración y bienes inmuebles; Empleo público municipal"
+
 ---
 # Dictamen C-465-2014
 

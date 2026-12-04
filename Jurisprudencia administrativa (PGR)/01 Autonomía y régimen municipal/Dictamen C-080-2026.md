@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "concejo municipal de distrito; intendente; zona marítimo terrestre; concesión; debido proceso; Concejo Municipal de Distrito; Licencias comerciales municipales; Concejo Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25414&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Legalidad, reglamentos y procedimiento; Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-080-2026
 

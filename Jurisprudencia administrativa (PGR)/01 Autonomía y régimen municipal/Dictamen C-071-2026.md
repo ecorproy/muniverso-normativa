@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Competencias propias municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25367&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Concejo Municipal; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-071-2026
 

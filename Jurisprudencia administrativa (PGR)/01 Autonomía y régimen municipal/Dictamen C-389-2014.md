@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Concejo municipal de distrito de Paquera. Dedicación exclusiva. Nulidad absoluta evidente y manifiesta. Lesividad. Resolución contractual. Contratación administrativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18588&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Contratación pública; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-389-2014
 

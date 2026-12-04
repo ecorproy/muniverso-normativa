@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Publicidad de las sesiones"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21928&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-136-2020
 

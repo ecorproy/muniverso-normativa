@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "gobiernos locales; Unión Nacional de Gobiernos Locales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24028&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal"
+
 ---
 # Dictamen C-156-2023
 

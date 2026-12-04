@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "bienes municipales; Desarrollo urbano sostenible; Operación de mataderos municipales; Impuesto de patentes municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19425&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Gestión ambiental; Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-222-2015
 

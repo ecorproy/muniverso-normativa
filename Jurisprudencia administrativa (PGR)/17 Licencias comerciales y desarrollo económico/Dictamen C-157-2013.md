@@ -9,6 +9,8 @@ temas: "Economía local (tema 36)"
 enlace: ""
 descargado: "2026-11-23"
 fuente: "Texto de SINALEVI aportado por Edward Cortés García el 23 de noviembre de 2026"
+fondo: "Licencias comerciales y desarrollo económico; Alcaldía; Autonomía y régimen municipal; Control interno, probidad y transparencia; Tributación municipal"
+
 ---
 # Dictamen C-157-2013
 

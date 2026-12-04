@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Actualización de bases imponibles"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15776&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal"
+
 ---
 # Dictamen C-073-2009
 

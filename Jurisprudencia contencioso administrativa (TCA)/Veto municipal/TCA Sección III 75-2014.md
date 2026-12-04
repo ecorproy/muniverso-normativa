@@ -16,6 +16,8 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-597442"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos; Servicios municipales; Alcaldía; Concejo Municipal"
+
 ---
 # Resolución N.° 75-2014 — Tribunal Contencioso Administrativo Sección III
 

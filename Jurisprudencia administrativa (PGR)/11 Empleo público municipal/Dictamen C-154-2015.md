@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Sistema tarifario de las pólizas del ins con respecto a primas retrospectivas anuales que se aplican al estado, instituciones públicas y municipalidades (art.331 del código de trabajo); salarios reportados en planilla por el patrono (art. 214 inciso c) del código de trabajo); art. 42 de la ley orgán"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18868&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Código de Trabajo"
+
 ---
 # Dictamen C-154-2015
 

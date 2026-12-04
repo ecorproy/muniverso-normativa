@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Existe un conflicto de intereses que impide que un regidor sea también integrante de una junta de educación o de una junta administrativa de un centro educativo. Deber de probidad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22402&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Control interno, probidad y transparencia; Empleo público municipal"
+
 ---
 # Dictamen C-413-2020
 

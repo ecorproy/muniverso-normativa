@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Municipalidad de Belén. Régimen de zonas francas. Incentivos. Exenciones. Artículos 20 incisos d), h), de la ley de zonas francas. Artículos 121 inciso 13), 169 y 170 constitución política, artículo 79 código municipal, ley 9102 ley de patentes de la municipalidad de Belén. Artículos 5 y 14 del códi"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18648&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico; Tributación municipal"
+
 ---
 # Dictamen C-461-2014
 

@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Auditoría interna; libre acceso a la información; expedientes personales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21192&param2=0"
 descargado: "2026-12-02"
+fondo: "Control interno, probidad y transparencia; Organización administrativa"
+
 ---
 # Dictamen C-123-2019
 

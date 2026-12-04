@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "áreas silvestres protegidas; expropiación; Otorgamiento de patentes; Permisos de construcción"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25332&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Gestión ambiental"
+
 ---
 # Dictamen C-047-2026
 

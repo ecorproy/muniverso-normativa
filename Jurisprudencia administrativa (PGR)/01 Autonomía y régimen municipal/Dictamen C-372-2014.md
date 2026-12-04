@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "La consulta presente problemas de admisibilidad. La naturaleza jurídica de las federaciones municipales y la relación laboral con sus empleados. Entidad de carácter público y municipal, regida por el código municipal, la ley general de la administración pública y sus propios estatutos. Los funcionar"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18565&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Código de Trabajo; Legalidad, reglamentos y procedimiento; Empleo público municipal"
+
 ---
 # Dictamen C-372-2014
 

@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "municipalidad de buenos aires. Funcionarios interinos. Vacaciones progresivas. Artículos 155 inciso e) del código municipal. Interpretación conforme a la constitución del numeral 127 del mismo cuerpo normativo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23785&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Código de Trabajo"
+
 ---
 # Dictamen C-023-2023
 

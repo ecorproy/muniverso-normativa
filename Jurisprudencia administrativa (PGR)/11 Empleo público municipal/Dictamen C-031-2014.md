@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "régimen disciplinario; Régimen disciplinario municipal; Infraestructura deportiva pública"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17944&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal"
+
 ---
 # Dictamen C-031-2014
 

@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "reasignación; caducidad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22989&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-288-2021
 

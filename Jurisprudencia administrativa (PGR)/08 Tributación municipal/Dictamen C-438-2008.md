@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Cobro de licencias comerciales; Fiscalización de negocios; Cobro administrativo municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15663&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal"
+
 ---
 # Dictamen C-438-2008
 

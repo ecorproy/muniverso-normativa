@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Sesiones extraordinarias del Concejo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13886&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-210-2006
 

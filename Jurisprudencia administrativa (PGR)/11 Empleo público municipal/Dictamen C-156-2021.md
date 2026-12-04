@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "incapacidad; salario escolar; Evaluación de riesgos laborales; Subsidios por incapacidad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22788&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal"
+
 ---
 # Dictamen C-156-2021
 

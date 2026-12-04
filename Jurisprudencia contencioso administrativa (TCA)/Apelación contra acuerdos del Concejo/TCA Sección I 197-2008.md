@@ -16,6 +16,8 @@ descriptores: "Acuerdo municipal, Impugnación de acuerdo municipal en sede admi
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-414532"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos"
+
 ---
 # Resolución N.° 197-2008 — Tribunal Contencioso Administrativo Sección I
 

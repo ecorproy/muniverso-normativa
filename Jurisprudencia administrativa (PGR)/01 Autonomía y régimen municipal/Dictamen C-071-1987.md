@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "consulta popular"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=1367&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Ordenamiento territorial y urbanismo; Planificación y participación ciudadana"
+
 ---
 # Dictamen C-071-1987
 

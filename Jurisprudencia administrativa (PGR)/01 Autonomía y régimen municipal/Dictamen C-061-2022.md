@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "autonomía municipal; Autonomía municipal; Mantenimiento de parques; Manual descriptivo de puestos; Auditoría interna municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23249&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Tributación municipal; Empleo público municipal"
+
 ---
 # Dictamen C-061-2022
 

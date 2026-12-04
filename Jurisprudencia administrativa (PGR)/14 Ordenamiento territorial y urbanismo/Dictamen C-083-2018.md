@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Nulidad de actos administrativos. Nulidad absoluta evidente y manifiesta. Solicitud prematura de dictamen a la procuraduría. Permisos de uso. Zona marítimo terrestre. Islas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20409&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-083-2018
 

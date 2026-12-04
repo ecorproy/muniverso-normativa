@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Responsabilidad de la jerarquía"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25078&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Control interno, probidad y transparencia; Contratación pública"
+
 ---
 # Dictamen C-171-2025
 

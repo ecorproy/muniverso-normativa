@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Continuidad de la administración municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18759&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Concejo Municipal; Empleo público municipal"
+
 ---
 # Dictamen C-436-2014
 

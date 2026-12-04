@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "incompatibilidad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22770&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Empleo público (Ley Marco y Ley de Salarios); Seguridad y gestión del riesgo; Código de Trabajo"
+
 ---
 # Dictamen C-160-2021
 

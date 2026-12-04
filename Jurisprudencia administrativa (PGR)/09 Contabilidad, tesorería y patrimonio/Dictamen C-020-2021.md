@@ -8,6 +8,8 @@ materia: "Contabilidad, tesorería y patrimonio"
 temas: "Evaluación de capacidad de endeudamiento; Autonomía municipal; Mantenimiento de alcantarillas; Financiamiento de conservación vial; autonomía municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22554&param2=0"
 descargado: "2026-11-17"
+fondo: "Contabilidad, tesorería y patrimonio; Infraestructura vial y obra pública; Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-020-2021
 

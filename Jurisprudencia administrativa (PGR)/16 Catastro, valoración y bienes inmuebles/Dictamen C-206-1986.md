@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Registro de servidumbres"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=901&param2=0"
 descargado: "2026-11-17"
+fondo: "Catastro, valoración y bienes inmuebles; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-206-1986
 

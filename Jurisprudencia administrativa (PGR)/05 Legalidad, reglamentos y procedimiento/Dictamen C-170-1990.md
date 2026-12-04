@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Ejecución de actos administrativos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=4151&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-170-1990
 

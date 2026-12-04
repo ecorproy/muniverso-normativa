@@ -8,6 +8,8 @@ materia: "Código de Trabajo"
 temas: "Código de Trabajo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16131&param2=0"
 descargado: "2026-11-21"
+fondo: "Código de Trabajo"
+
 ---
 # Dictamen C-327-2009
 

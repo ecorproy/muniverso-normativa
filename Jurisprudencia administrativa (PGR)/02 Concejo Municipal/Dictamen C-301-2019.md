@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Transcripción de actas del concejo municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21785&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-301-2019
 

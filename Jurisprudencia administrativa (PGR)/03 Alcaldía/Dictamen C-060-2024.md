@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Requisitos de admisibilidad de la consulta. Investidura formal como alcalde para plantear consultas. Consulta formulada por un alcalde electo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24320&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-060-2024
 

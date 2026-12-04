@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Nombramiento de representantes municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23489&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Organización administrativa"
+
 ---
 # Dictamen C-151-2022
 

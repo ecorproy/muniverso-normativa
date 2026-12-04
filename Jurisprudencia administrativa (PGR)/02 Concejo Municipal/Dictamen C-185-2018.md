@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Convocatoria a sesiones extraordinarias. Regidores. Concejo municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20655&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Alcaldía"
+
 ---
 # Dictamen C-185-2018
 

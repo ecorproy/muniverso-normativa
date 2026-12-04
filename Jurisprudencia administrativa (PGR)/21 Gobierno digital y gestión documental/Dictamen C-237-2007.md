@@ -8,6 +8,8 @@ materia: "Gobierno digital y gestión documental"
 temas: "Tablas de plazos de conservación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14667&param2=0"
 descargado: "2026-11-17"
+fondo: "Gobierno digital y gestión documental; Desarrollo social, cultura y deporte; Organización administrativa; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-237-2007
 

@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Patentes de licores; Reglamentos de zonificación; Otorgamiento de patentes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20066&param2=0"
 descargado: "2026-11-17"
+fondo: "Licencias comerciales y desarrollo económico; Ordenamiento territorial y urbanismo; Gestión ambiental"
+
 ---
 # Dictamen C-196-2017
 

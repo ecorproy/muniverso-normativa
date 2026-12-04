@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Sobre el pago de dedicación exclusiva a los funcionarios de la Municipalidad de Paraíso"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18408&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-271-2014
 

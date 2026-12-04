@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Federaciones de municipalidades; Confederaciones municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22047&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Organización administrativa; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-020-2020
 

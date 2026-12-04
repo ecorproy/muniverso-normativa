@@ -8,6 +8,8 @@ materia: "Gobierno digital y gestión documental"
 temas: "Expedientes electrónicos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21147&param2=0"
 descargado: "2026-11-17"
+fondo: "Gobierno digital y gestión documental; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-107-2019
 

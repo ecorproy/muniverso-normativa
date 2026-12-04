@@ -9,6 +9,8 @@ nota_sinalevi: ""
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20630&param2=0"
 descargado: "2026-11-24"
 fuente: "SINALEVI, pestaña «Pronunciamientos de la PGR» de la Ley 7789, versión 4 de 4"
+fondo: "Ley 7789 (ESPH); Tributación municipal"
+
 ---
 # Dictamen C-236-2018
 

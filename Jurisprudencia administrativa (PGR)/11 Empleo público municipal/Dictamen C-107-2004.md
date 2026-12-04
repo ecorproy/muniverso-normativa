@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Reclasificación de puestos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12468&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal"
+
 ---
 # Dictamen C-107-2004
 

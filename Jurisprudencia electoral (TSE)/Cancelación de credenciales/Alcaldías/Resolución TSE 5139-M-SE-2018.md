@@ -17,6 +17,8 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/5139-M-SE-2018.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Credenciales y cargos de elección popular; Contratación pública; Control interno, probidad y transparencia"
+
 ---
 # Resolución N.° 5139-M-SE-2018 del Tribunal Supremo de Elecciones
 

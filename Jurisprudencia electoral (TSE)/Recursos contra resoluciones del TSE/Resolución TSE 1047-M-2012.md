@@ -17,6 +17,8 @@ temas: "Recursos contra resoluciones del TSE"
 enlace: "https://www.tse.go.cr/juris/municipales/1047-M-2012.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Planificación y participación ciudadana; Credenciales y cargos de elección popular; Alcaldía; Concejo Municipal"
+
 ---
 # Resolución N.° 1047-M-2012 del Tribunal Supremo de Elecciones
 

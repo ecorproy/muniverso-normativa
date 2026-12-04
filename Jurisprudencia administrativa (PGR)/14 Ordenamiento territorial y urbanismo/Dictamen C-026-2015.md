@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Requisitos de admisibilidad.- caso concreto.- dominio público.- zona marítimo terrestre.- islas marítimas.- concesiones.- construcciones.- permisos de uso"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18695&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-026-2015
 

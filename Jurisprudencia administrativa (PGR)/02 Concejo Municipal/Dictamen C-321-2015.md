@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Municipalidad San Rafael de Heredia (horas extra secretario concejo municipal)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19174&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Código de Trabajo; Empleo público municipal"
+
 ---
 # Dictamen C-321-2015
 

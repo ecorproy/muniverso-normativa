@@ -8,6 +8,8 @@ materia: "Gestión ambiental"
 temas: "Biodiversidad urbana"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23962&param2=0"
 descargado: "2026-11-17"
+fondo: "Gestión ambiental"
+
 ---
 # Dictamen C-183-2022
 

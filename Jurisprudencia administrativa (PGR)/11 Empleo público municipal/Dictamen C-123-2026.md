@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "empleo público; Principio de legalidad administrativa; Escalas salariales municipales; Salario global; Salario compuesto; Alcalde"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25522&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Catastro, valoración y bienes inmuebles; Empleo público (Ley Marco y Ley de Salarios); Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-123-2026
 

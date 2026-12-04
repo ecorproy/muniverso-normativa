@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "reubicación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15041&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Control interno, probidad y transparencia; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-413-2007
 

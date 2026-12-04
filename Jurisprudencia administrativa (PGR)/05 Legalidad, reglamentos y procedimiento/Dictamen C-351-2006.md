@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Ejecución de actos administrativos; Turismo local sostenible; Evaluación de proyectos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14094&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Ordenamiento territorial y urbanismo; Gestión ambiental; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-351-2006
 

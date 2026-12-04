@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Vigencia de los nombramientos del concejo nacional de rehabilitación y educación especial"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18976&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Desarrollo social, cultura y deporte; Empleo público municipal"
+
 ---
 # Dictamen C-210-2015
 

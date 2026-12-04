@@ -16,6 +16,8 @@ descriptores: "Municipalidad, Derecho a un ambiente sano y ecológicamente equil
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-604036"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos; Alcaldía; Autonomía y régimen municipal; Concejo Municipal"
+
 ---
 # Resolución N.° 504-2012 — Tribunal Contencioso Administrativo Sección III
 

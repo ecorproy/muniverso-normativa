@@ -8,6 +8,8 @@ materia: "Código de Trabajo"
 temas: "Código de Trabajo 143; jornada ordinaria; exclusiones"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21648&param2=0"
 descargado: "2026-12-02"
+fondo: "Código de Trabajo"
+
 ---
 # Dictamen C-325-2019
 

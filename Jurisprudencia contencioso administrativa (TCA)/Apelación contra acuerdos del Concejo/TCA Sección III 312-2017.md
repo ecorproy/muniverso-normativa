@@ -16,6 +16,8 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-723885"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos; Control interno, probidad y transparencia; Empleo público municipal; Concejo Municipal; Alcaldía"
+
 ---
 # Resolución N.° 312-2017 — Tribunal Contencioso Administrativo Sección III
 

@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Expansión urbana"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=8267&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Gestión ambiental; Seguridad y gestión del riesgo; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-042-1999
 

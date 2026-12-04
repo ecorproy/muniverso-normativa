@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "municipalidad de corredores. Nulidad absoluta, evidente y manifiesta. Oportunidad para solicitar el dictamen favorable"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20854&param2=0"
 descargado: "2026-12-02"
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-191-2018
 

@@ -16,6 +16,8 @@ descriptores: "Veto de acuerdo municipal, Licencia de licores, Derecho a la salu
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-235289"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos; Alcaldía"
+
 ---
 # Resolución N.° 173-2003 — Tribunal Contencioso Administrativo Sección III
 

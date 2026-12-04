@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "gobiernos locales; Unión Nacional de Gobiernos Locales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23250&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-065-2022
 

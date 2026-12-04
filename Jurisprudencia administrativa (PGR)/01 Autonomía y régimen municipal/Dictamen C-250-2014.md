@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Competencias delegadas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18394&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Código de Trabajo; Legalidad, reglamentos y procedimiento; Empleo público municipal"
+
 ---
 # Dictamen C-250-2014
 

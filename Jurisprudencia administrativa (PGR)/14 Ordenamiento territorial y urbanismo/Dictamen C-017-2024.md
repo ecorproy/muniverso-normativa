@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "urbanismo; Servidumbres de paso; Reglamentos de zonificación; Renovación urbana; Gestión de aguas pluviales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24224&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-017-2024
 

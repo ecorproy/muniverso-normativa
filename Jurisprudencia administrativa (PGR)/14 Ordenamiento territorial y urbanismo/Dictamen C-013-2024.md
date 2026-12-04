@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "red vial cantonal; Señalización vial local; Gestión de seguridad vial; Red vial cantonal; Competencias concurrentes; Liquidación presupuestaria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24216&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-013-2024
 

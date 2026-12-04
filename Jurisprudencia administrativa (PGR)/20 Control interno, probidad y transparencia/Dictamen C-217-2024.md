@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "incompatibilidad; deber de probidad; funcionario público; Régimen de incompatibilidades"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24629&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Concejo Municipal"
+
 ---
 # Dictamen C-217-2024
 

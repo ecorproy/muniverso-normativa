@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "jornada laboral; Horas extraordinarias; Régimen de carrera administrativa municipal; Jornadas laborales; Seguimiento de recomendaciones"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24543&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Concejo Municipal; Organización administrativa; Empleo público (Ley Marco y Ley de Salarios); Código de Trabajo"
+
 ---
 # Dictamen C-162-2024
 

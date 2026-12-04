@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Formulación presupuestaria municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23071&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Organización administrativa"
+
 ---
 # Dictamen C-340-2021
 

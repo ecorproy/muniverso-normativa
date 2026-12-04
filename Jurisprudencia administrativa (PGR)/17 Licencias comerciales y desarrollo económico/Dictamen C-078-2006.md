@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Regulación de ventas estacionarias"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13707&param2=0"
 descargado: "2026-11-17"
+fondo: "Licencias comerciales y desarrollo económico; Legalidad, reglamentos y procedimiento; Tributación municipal; Empleo público municipal; Concejo Municipal"
+
 ---
 # Dictamen C-078-2006
 

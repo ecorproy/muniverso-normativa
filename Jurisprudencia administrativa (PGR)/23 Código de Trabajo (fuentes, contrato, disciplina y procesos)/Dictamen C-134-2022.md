@@ -8,6 +8,8 @@ materia: "Código de Trabajo"
 temas: "Código de Trabajo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23438&param2=0"
 descargado: "2026-11-21"
+fondo: "Código de Trabajo; Empleo público municipal; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-134-2022
 

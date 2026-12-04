@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Servidumbre. Retiros. Retiro frontal. Retiro lateral. Retiro posterior. Antejardín. Alineamiento. Fraccionamiento. Reglamento de construcciones. Urbanización. Vías públicas. Tapias. Vallas. Verjas. Línea de propiedad. Acera. Finca. Predio. Inseparabilidad. Limitaciones a la propiedad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18642&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-470-2014
 

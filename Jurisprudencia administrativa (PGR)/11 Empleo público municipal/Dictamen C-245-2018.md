@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Abogados municipales. Puestos de confianza. Prohibición. Compensación económica"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20638&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Control interno, probidad y transparencia; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-245-2018
 

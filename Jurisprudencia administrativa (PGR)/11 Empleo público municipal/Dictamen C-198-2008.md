@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Trabajo por turnos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15225&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Seguridad y gestión del riesgo; Código de Trabajo"
+
 ---
 # Dictamen C-198-2008
 

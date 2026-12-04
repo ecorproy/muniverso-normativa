@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "veto; Fiscalización de la Alcaldía por el Concejo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25300&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Alcaldía; Veto y recursos contra acuerdos; Concejo Municipal; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-018-2026
 

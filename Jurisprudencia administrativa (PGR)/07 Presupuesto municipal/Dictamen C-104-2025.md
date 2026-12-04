@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Clasificadores presupuestarios"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25052&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Organización administrativa; Concejo Municipal"
+
 ---
 # Dictamen C-104-2025
 

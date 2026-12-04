@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Financiamiento de servicios mediante tasas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10826&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Servicios municipales; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-301-2001
 

@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Distribución interna de competencias; avocación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23977&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Contratación pública"
+
 ---
 # Dictamen C-077-2023
 

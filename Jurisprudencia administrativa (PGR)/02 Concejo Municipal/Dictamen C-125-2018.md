@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Municipalidad de Aserrí. Regidores suplentes. Comisiones especiales. Comisiones permanentes. Código Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20528&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-125-2018
 

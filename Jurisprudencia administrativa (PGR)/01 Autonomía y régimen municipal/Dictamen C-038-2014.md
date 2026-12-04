@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Concejos Municipales de distrito. Competencia"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18035&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal"
+
 ---
 # Dictamen C-038-2014
 

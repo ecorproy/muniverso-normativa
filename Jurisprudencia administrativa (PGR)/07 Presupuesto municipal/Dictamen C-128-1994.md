@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Principio de especialidad presupuestaria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=2351&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-128-1994
 

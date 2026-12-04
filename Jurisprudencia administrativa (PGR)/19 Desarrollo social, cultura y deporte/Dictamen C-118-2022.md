@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Prevención de la violencia intrafamiliar; Control del crecimiento urbano; Presupuestos extraordinarios municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23467&param2=0"
 descargado: "2026-11-17"
+fondo: "Desarrollo social, cultura y deporte; Ley 7789 (ESPH)"
+
 ---
 # Dictamen C-118-2022
 

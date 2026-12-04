@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Actas del concejo municipal. Funciones del secretario del concejo. El secretario puede ser asistido en sus funciones"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20870&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Organización administrativa"
+
 ---
 # Dictamen C-309-2018
 

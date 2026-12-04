@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Nulidad absoluta, evidente y manifiesta; bienes demaniales; caducidad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21124&param2=0"
 descargado: "2026-12-02"
+fondo: "Legalidad, reglamentos y procedimiento; Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-085-2019
 

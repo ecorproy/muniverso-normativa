@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Ley de regulaciones especiales sobre la aplicación de la ley n° 7509, “ley de impuesto sobre bienes inmuebles”, del 09 de mayo de 1995, para terrenos de uso agropecuario"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18417&param2=0"
 descargado: "2026-12-02"
+fondo: "Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-322-2014
 

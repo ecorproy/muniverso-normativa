@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Junta vial cantonal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17940&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública; Concejo Municipal"
+
 ---
 # Dictamen C-306-2013
 

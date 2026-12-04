@@ -8,6 +8,8 @@ materia: "Gestión ambiental"
 temas: "Protección de nacientes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15250&param2=0"
 descargado: "2026-11-17"
+fondo: "Gestión ambiental; Catastro, valoración y bienes inmuebles; Tributación municipal"
+
 ---
 # Dictamen C-223-2008
 

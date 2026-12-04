@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Concejo Municipal de Distrito de Cóbano, Zona Marítimo Terrestre. Concesión. Canon. Reembolso y pago por adelantado. Prescripción. Compensación. Enriquecimiento sin causa. Laguna normativa. Principios de autosuficiencia y auto integración del ordenamiento jurídico administrativo. Ley sobre la zona m"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23576&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Empleo público (Ley Marco y Ley de Salarios); Contratación pública; Ordenamiento territorial y urbanismo; Concejo Municipal"
+
 ---
 # Dictamen C-216-2022
 

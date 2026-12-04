@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "comité cantonal de deportes; funcionario público; Fiscalización de la Alcaldía por el Concejo; Financiamiento del deporte cantonal; Comités cantonales de deportes y recreación; Recreación comunitaria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25171&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-217-2025
 

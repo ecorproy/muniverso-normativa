@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Contraloría General; Ley General de Control Interno; competencia"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25582&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Organización administrativa"
+
 ---
 # Dictamen C-155-2026
 

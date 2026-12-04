@@ -8,6 +8,8 @@ materia: "Contabilidad, tesorería y patrimonio"
 temas: "Control de bienes muebles"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=8491&param2=0"
 descargado: "2026-11-17"
+fondo: "Contabilidad, tesorería y patrimonio; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-236-2000
 

@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Manejo y disposición de bienes públicos. Autorización de donaciones a favor de las municipalidades. Imprenta nacional. Cobro obligatorio de tarifas por servicios"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23262&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Legalidad, reglamentos y procedimiento; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-034-2022
 

@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "vicealcalde"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21518&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Alcaldía"
+
 ---
 # Dictamen C-240-2019
 

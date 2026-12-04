@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Municipalidad de Carrillo. Control y planificación del desarrollo urbano. Zona marítimo terrestre. Permiso de construcción. Anulación de actos declaratorios de derechos en via administrativa. Nulidad absoluta, evidente y manifiesta. Supuestos en los que procede. Procedimiento"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20288&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Legalidad, reglamentos y procedimiento; Gestión ambiental"
+
 ---
 # Dictamen C-275-2017
 

@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Exenciones tributarias municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=2153&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Ley 7789 (ESPH)"
+
 ---
 # Dictamen C-049-1994
 

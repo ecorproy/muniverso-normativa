@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Recreación comunitaria; Financiamiento del deporte cantonal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25374&param2=0"
 descargado: "2026-11-17"
+fondo: "Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-072-2026
 

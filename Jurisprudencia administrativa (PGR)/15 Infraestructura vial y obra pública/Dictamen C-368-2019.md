@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Alineamiento vial en la red vial cantonal; criterio técnico"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21705&param2=0"
 descargado: "2026-12-02"
+fondo: "Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-368-2019
 

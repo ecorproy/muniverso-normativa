@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Mantenimiento de edificios municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23847&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública; Empleo público (Ley Marco y Ley de Salarios); Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-066-2023
 

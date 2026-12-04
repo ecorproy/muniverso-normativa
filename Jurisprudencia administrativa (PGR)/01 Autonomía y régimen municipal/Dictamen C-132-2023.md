@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Competencias concurrentes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23984&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Alcaldía; Concejo Municipal; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-132-2023
 

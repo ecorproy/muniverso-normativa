@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Sobre el cambio de sesiones del Concejo Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18040&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Control interno, probidad y transparencia; Organización administrativa"
+
 ---
 # Dictamen C-078-2014
 

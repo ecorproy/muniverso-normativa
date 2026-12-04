@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Fiscalización de obras privadas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15235&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-218-2008
 

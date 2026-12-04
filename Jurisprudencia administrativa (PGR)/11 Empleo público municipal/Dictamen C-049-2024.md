@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "carrera profesional; Prevención de corrupción municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24270&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal"
+
 ---
 # Dictamen C-049-2024
 

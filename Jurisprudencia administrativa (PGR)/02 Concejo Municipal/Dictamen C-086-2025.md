@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Publicidad de las sesiones; Concejos de distrito; Seguridad de la información institucional"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24938&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Control interno, probidad y transparencia; Organización administrativa"
+
 ---
 # Dictamen C-086-2025
 

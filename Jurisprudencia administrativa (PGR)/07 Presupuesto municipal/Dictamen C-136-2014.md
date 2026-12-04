@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Principio de anualidad presupuestaria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18145&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-136-2014
 

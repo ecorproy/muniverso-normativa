@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Municipalidad de Parrita, auditor interno, jornada laboral ordinaria y extraordinaria, pago de horas extras, ordinales 136, 139, 140, 143 del código de trabajo, artículo 58 constitución política. Si el servidor no ha realizado un trabajo efectivo fuera de los límites fijados en el ordinal 136 del có"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20249&param2=0"
 descargado: "2026-12-02"
+fondo: "Control interno, probidad y transparencia; Código de Trabajo; Empleo público municipal"
+
 ---
 # Dictamen C-314-2017
 

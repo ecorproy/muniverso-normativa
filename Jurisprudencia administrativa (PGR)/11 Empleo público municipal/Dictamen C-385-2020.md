@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Los funcionarios municipales pueden ser asesores ocasionales de las comisiones municipales. Corresponde a la respectiva comisión municipal convocar a los funcionarios municipales que deban participar como asesores"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22327&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Alcaldía; Servicios municipales; Concejo Municipal"
+
 ---
 # Dictamen C-385-2020
 

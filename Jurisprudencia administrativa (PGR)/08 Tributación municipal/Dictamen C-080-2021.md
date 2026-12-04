@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Arreglos de pago municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22675&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Contratación pública; Control interno, probidad y transparencia; Gestión ambiental"
+
 ---
 # Dictamen C-080-2021
 

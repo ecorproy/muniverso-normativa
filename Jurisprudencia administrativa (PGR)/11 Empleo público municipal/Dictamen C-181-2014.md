@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Municipalidad de san mateo. Contador municipal. Prohibición para el ejercicio de profesiones liberales. Compensación económica"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18161&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-181-2014
 

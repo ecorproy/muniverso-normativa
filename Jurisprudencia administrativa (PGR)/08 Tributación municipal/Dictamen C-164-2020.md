@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Municipalidad de Desamparados. Régimen de zona franca, ley N° 7210"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21972&param2=0"
 descargado: "2026-12-02"
+fondo: "Tributación municipal; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-164-2020
 

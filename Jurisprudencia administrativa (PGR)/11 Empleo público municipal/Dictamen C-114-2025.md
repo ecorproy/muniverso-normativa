@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "prohibición; auditoría interna; Régimen de incompatibilidades"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24983&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Organización administrativa; Empleo público (Ley Marco y Ley de Salarios); Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-114-2025
 

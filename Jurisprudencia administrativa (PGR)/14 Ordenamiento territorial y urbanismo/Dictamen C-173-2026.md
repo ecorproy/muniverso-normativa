@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Alcalde; impuesto sobre bienes inmuebles; municipalidad; impuesto; Impuesto sobre bienes inmuebles; Declaraciones tributarias municipales; Permisos de construcción; Identificación de fincas; Control de bienes inmuebles municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25595&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Tributación municipal"
+
 ---
 # Dictamen C-173-2026
 

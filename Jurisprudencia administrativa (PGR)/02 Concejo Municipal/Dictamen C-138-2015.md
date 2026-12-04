@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Sesiones ordinarias del Concejo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19519&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Alcaldía"
+
 ---
 # Dictamen C-138-2015
 

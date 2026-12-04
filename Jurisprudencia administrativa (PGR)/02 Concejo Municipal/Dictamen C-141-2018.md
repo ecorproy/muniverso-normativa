@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Concejo nacional de concesiones. Desconcentración máxima. Reglamento autónomo de servicio. Disposiciones generales. Publicación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20529&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Organización administrativa"
+
 ---
 # Dictamen C-141-2018
 

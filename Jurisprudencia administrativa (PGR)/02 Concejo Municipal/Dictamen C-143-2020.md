@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "En orden a la competencia del alcalde municipal para resolver los reclamos administrativos y la responsabilidad civil. Competencia del concejo municipal. Precedentes de la sección tercera del Tribunal Contencioso Administrativo sobre su competencia para conocer responsabilidad civil extracontractual"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22196&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Alcaldía"
+
 ---
 # Dictamen C-143-2020
 

@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "uso de suelo; Ordenamiento territorial cantonal; Reglamentos de zonificación; Certificados de uso de suelo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24206&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-006-2024
 

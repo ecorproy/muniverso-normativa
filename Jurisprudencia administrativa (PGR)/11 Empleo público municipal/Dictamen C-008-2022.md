@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "idoneidad; Manual descriptivo de puestos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23131&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal"
+
 ---
 # Dictamen C-008-2022
 

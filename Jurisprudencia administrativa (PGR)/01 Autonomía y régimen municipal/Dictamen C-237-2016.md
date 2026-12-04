@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Contraloría de servicios. Autonomía municipal. Ley n˚9158"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19704&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal"
+
 ---
 # Dictamen C-237-2016
 

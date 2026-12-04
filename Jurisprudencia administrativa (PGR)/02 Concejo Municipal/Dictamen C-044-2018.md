@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Municipalidad de Cartago. Comisiones. Ampliación de las conclusiones del dictamen c-243-2017"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21378&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Organización administrativa; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-044-2018
 

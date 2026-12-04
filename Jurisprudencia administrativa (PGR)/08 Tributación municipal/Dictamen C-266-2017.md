@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Impuesto de patentes municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20173&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-266-2017
 

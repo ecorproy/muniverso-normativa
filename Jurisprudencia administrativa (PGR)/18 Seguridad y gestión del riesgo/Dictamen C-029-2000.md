@@ -8,6 +8,8 @@ materia: "Seguridad y gestión del riesgo"
 temas: "Capacitación policial municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=8317&param2=0"
 descargado: "2026-11-17"
+fondo: "Seguridad y gestión del riesgo; Empleo público municipal; Código de Trabajo; Concejo Municipal"
+
 ---
 # Dictamen C-029-2000
 

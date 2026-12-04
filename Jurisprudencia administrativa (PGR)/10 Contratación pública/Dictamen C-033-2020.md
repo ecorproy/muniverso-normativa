@@ -8,6 +8,8 @@ materia: "Contratación pública"
 temas: "Pliegos de condiciones; Acto de adjudicación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21832&param2=0"
 descargado: "2026-11-17"
+fondo: "Contratación pública"
+
 ---
 # Dictamen C-033-2020
 

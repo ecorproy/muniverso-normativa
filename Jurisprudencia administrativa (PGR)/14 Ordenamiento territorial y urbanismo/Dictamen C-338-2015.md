@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Urbanizaciones. Permiso para urbanizar. Permiso de construcción. Órganos municipales competentes. Cesión de áreas públicas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19207&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-338-2015
 

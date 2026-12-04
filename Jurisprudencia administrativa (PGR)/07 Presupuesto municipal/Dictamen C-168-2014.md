@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Transferencia de recursos a las municipalidades provenientes de multas de tránsito"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18216&param2=0"
 descargado: "2026-12-02"
+fondo: "Presupuesto municipal"
+
 ---
 # Dictamen C-168-2014
 

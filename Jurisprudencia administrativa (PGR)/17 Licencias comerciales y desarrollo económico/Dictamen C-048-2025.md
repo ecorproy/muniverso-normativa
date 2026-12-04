@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Emprendimiento cantonal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24872&param2=0"
 descargado: "2026-11-17"
+fondo: "Licencias comerciales y desarrollo económico"
+
 ---
 # Dictamen C-048-2025
 

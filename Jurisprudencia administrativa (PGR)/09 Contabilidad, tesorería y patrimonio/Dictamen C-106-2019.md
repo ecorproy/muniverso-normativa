@@ -8,6 +8,8 @@ materia: "Contabilidad, tesorería y patrimonio"
 temas: "Disposición de inmuebles municipales; autorización legal; donación; traspaso"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21190&param2=0"
 descargado: "2026-12-02"
+fondo: "Contabilidad, tesorería y patrimonio; Catastro, valoración y bienes inmuebles; Autonomía y régimen municipal"
+
 ---
 # Dictamen C-106-2019
 

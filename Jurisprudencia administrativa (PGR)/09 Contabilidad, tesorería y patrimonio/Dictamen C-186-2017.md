@@ -8,6 +8,8 @@ materia: "Contabilidad, tesorería y patrimonio"
 temas: "Facultad de disposición en municipalidades. Donación en municipalidades. Artículo 18 ley de fundaciones. Artículo 62 código municipal. Desafectación del uso o fin público. Autorización legislativa previa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20198&param2=0"
 descargado: "2026-12-02"
+fondo: "Contabilidad, tesorería y patrimonio; Control interno, probidad y transparencia; Catastro, valoración y bienes inmuebles; Contratación pública"
+
 ---
 # Dictamen C-186-2017
 

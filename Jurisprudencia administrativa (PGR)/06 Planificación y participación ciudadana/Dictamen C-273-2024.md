@@ -8,6 +8,8 @@ materia: "Planificación y participación ciudadana"
 temas: "Metas institucionales; Presupuestos extraordinarios municipales; Uso de SICOP"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24745&param2=0"
 descargado: "2026-11-17"
+fondo: "Planificación y participación ciudadana; Presupuesto municipal; Legalidad, reglamentos y procedimiento; Credenciales y cargos de elección popular; Empleo público municipal"
+
 ---
 # Dictamen C-273-2024
 

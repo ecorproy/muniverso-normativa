@@ -8,6 +8,8 @@ materia: "Gestión ambiental"
 temas: "Concejo Municipal; Disposición final de residuos; Gestión integral de residuos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25580&param2=0"
 descargado: "2026-11-17"
+fondo: "Gestión ambiental; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-160-2026
 

@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Licencias de licores. Ley no. 10. Ley no. 9047. Artículo 9 prohibiciones. Aplicación de distancias. Principio de irretroactividad. Situación jurídica consolidada"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19117&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico"
+
 ---
 # Dictamen C-248-2015
 

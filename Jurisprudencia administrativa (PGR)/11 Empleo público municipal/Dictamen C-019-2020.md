@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Municipalidad de Atenas. Manual de puestos. Experiencia profesional. Incorporación al colegio profesional. Experiencia requerida en puestos profesionales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21790&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Autonomía y régimen municipal"
+
 ---
 # Dictamen C-019-2020
 

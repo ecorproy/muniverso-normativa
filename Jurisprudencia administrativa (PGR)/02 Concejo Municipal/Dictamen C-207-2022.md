@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Publicidad de las sesiones"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23560&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Control interno, probidad y transparencia; Código de Trabajo"
+
 ---
 # Dictamen C-207-2022
 

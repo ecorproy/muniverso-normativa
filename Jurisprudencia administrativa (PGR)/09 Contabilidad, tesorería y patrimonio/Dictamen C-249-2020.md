@@ -8,6 +8,8 @@ materia: "Contabilidad, tesorería y patrimonio"
 temas: "Registro de activos fijos; Protección de cuencas hidrográficas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22243&param2=0"
 descargado: "2026-11-17"
+fondo: "Contabilidad, tesorería y patrimonio; Tributación municipal; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-249-2020
 

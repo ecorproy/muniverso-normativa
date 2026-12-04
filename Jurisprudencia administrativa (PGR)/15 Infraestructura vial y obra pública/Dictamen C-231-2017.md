@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Artículo 5 de ley n°9329. Artículo 75.d código municipal. El artículo 75.d del código municipal no fue derogado por la promulgación de la ley n°9329. Corresponde a los propietarios y poseedores por cualquier título de bienes inmuebles, construir y dar mantenimiento de las aceras ubicadas frente a su"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20227&param2=0"
 descargado: "2026-12-02"
+fondo: "Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-231-2017
 

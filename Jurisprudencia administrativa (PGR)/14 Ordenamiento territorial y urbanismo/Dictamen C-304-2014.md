@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Ley sobre la zona marítimo terrestre. Actividades deportivas o culturales de carácter temporal. Cumplimiento de la afectación al uso común de la zona pública"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18412&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-304-2014
 

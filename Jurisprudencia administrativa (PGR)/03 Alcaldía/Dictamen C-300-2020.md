@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Informe anual de labores"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22173&param2=0"
 descargado: "2026-11-17"
+fondo: "Alcaldía; Código de Trabajo; Empleo público municipal; Presupuesto municipal; Organización administrativa"
+
 ---
 # Dictamen C-300-2020
 

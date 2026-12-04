@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Competencias concurrentes; Actas de sesiones municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24631&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-210-2024
 

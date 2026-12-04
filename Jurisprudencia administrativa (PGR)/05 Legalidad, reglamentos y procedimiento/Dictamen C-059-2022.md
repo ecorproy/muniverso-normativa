@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "prescripción"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23264&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-059-2022
 

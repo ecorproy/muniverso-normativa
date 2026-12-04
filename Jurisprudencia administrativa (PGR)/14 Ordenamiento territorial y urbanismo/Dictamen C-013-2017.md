@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Red vial cantonal. Competencias municipales. Ley especial para la transferencia de competencias: atención plena y exclusiva de la red vial cantonal. Construcción y mantenimiento de aceras. Corta de vegetación a la orilla de la vía pública"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19780&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-013-2017
 

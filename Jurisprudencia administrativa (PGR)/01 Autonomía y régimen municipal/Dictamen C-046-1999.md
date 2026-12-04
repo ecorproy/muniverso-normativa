@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Descentralización administrativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10095&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal"
+
 ---
 # Dictamen C-046-1999
 

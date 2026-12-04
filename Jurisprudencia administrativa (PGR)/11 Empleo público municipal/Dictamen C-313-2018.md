@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Municipalidad de Goicoechea, permisos con goce de salario, improcedencia de otorgar este tipo de permiso a los miembros de la junta directiva de una asociación solidarista de empleados para reunirse en horas laborales, utilizando como sustento el ordinal 153 del código municipal. Se relaciona con lo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20879&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Alcaldía"
+
 ---
 # Dictamen C-313-2018
 

@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "concesión"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25593&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-171-2026
 

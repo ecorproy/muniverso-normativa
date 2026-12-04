@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Revocación de actos administrativos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19638&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Concejo Municipal; Ordenamiento territorial y urbanismo; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-213-2016
 

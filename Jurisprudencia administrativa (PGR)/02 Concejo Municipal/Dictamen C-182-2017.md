@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Municipalidad de Coto Brus, el Concejo Municipal es el órgano competente para declarar, en vía administrativa, la nulidad absoluta, evidente y manifiesta de un acto declaratorio de derechos, y el que debe ordenar la apertura del procedimiento administrativo, artículo 173 de la ley general de la admi"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20048&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Alcaldía; Legalidad, reglamentos y procedimiento; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-182-2017
 

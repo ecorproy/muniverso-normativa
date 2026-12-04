@@ -8,6 +8,8 @@ materia: "Contratación pública"
 temas: "Municipalidad de la Cruz. Personal de confianza. Parentesco. Contratación de familiares. Artículo 136 del código municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21956&param2=0"
 descargado: "2026-12-02"
+fondo: "Contratación pública; Empleo público municipal; Alcaldía"
+
 ---
 # Dictamen C-084-2020
 

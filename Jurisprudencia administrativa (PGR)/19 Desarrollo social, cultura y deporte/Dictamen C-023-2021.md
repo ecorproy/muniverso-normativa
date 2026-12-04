@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Gestión de patrimonio cultural"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22544&param2=0"
 descargado: "2026-11-17"
+fondo: "Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-023-2021
 

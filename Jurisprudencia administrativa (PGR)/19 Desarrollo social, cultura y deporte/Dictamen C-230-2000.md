@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Programas de bienestar comunitario; avocación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=8841&param2=0"
 descargado: "2026-11-17"
+fondo: "Desarrollo social, cultura y deporte; Organización administrativa"
+
 ---
 # Dictamen C-230-2000
 

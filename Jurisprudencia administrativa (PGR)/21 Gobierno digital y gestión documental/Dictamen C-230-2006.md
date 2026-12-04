@@ -8,6 +8,8 @@ materia: "Gobierno digital y gestión documental"
 temas: "Conservación documental"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13898&param2=0"
 descargado: "2026-11-17"
+fondo: "Gobierno digital y gestión documental; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-230-2006
 

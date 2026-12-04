@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Orden del día municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=7635&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-154-2000
 

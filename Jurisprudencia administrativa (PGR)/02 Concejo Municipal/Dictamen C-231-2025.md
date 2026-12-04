@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Conflictos de interés en el Concejo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25227&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-231-2025
 

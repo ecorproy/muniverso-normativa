@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Modificaciones presupuestarias en las municipalidades. Aprobación por el alcalde. Competencia prevalente de la CRG. Normas técnicas sobre presupuesto público"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22777&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-158-2021
 

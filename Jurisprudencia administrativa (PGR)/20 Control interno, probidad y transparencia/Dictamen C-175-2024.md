@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Seguimiento de recomendaciones"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24554&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Organización administrativa"
+
 ---
 # Dictamen C-175-2024
 

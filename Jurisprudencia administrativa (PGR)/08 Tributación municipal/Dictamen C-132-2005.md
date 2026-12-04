@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "patentes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13102&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Licencias comerciales y desarrollo económico"
+
 ---
 # Dictamen C-132-2005
 

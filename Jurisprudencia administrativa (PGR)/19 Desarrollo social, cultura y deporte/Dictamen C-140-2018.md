@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Igualdad y equidad de género; Plan de desarrollo municipal; Plebiscitos municipales; Cabildos municipales; Referendos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20491&param2=0"
 descargado: "2026-11-17"
+fondo: "Desarrollo social, cultura y deporte; Alcaldía; Concejo Municipal; Empleo público municipal; Planificación y participación ciudadana"
+
 ---
 # Dictamen C-140-2018
 

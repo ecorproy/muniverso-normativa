@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Municipalidad Zarcero. Alcance del artículo 3 de la ley constitutiva de la Caja Costarricense del Seguro Social en relación con los numerales 2, 4, 18 y 24 inciso f) del código de trabajo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19516&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Código de Trabajo"
+
 ---
 # Dictamen C-169-2016
 

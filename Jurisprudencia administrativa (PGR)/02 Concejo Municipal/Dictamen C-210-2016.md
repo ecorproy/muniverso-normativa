@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Concejo Municipal Municipalidad de Cóbano,:"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19838&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-210-2016
 

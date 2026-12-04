@@ -8,6 +8,8 @@ materia: "Contabilidad, tesorería y patrimonio"
 temas: "Arqueos de caja"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18717&param2=0"
 descargado: "2026-11-17"
+fondo: "Contabilidad, tesorería y patrimonio; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-030-2015
 

@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Consejo de la persona joven. Comités cantonales de la persona joven. Principio de legalidad. Transferencia de fondos. Aprobación de proyectos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19629&param2=0"
 descargado: "2026-12-02"
+fondo: "Presupuesto municipal; Desarrollo social, cultura y deporte; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-189-2016
 

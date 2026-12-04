@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Municipalidad de Puriscal. Régimen de prohibición"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19002&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal"
+
 ---
 # Dictamen C-221-2015
 

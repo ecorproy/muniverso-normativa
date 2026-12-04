@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "autonomía municipal; Descentralización territorial; Gestión por procesos; Recuperación de servicios tras emergencias; Programa de gobierno de la Alcaldía; Autonomía municipal; Reglamentos autónomos de organización"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24758&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-287-2024
 

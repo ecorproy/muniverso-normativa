@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "cobro administrativo; Cobro administrativo municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16796&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Tributación municipal; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-186-2011
 

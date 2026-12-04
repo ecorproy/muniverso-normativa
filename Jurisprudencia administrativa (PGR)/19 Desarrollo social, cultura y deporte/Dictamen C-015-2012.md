@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Infraestructura deportiva pública"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16987&param2=0"
 descargado: "2026-11-17"
+fondo: "Desarrollo social, cultura y deporte; Gestión ambiental; Licencias comerciales y desarrollo económico"
+
 ---
 # Dictamen C-015-2012
 

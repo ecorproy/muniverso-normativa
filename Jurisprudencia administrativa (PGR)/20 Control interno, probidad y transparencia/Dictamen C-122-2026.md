@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Contraloría General; Plan anual de auditoría; competencia"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25515&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-122-2026
 

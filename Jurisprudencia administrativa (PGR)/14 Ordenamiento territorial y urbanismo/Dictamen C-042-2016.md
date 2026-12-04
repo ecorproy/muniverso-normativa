@@ -9,6 +9,8 @@ temas: "Modificación del plan regulador"
 enlace: ""
 descargado: "2026-11-21"
 fuente: "Texto del SCIJ aportado por Edward Cortés García"
+fondo: "Ordenamiento territorial y urbanismo; Gestión ambiental"
+
 ---
 # Dictamen C-042-2016
 

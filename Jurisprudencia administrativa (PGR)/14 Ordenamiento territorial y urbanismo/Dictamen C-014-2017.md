@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Medida de los accesos a la zona pública de la zona marítimo terrestre"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19783&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-014-2017
 

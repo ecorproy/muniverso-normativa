@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Admisibilidad; el concejo municipal no puede delegar la facultad de consultar"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21551&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-275-2019
 

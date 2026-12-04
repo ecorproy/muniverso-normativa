@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "prohibición; Código Municipal costarricense; Salario compuesto"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25629&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal"
+
 ---
 # Dictamen C-195-2026
 

@@ -8,6 +8,8 @@ materia: "Planificación y participación ciudadana"
 temas: "Indicadores de desempeño municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13755&param2=0"
 descargado: "2026-11-17"
+fondo: "Planificación y participación ciudadana; Código de Trabajo; Empleo público municipal"
+
 ---
 # Dictamen C-115-2006
 

@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Inventario de caminos cantonales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21933&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública; Ordenamiento territorial y urbanismo; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-146-2020
 

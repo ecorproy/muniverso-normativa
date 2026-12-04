@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Planes reguladores costeros; Leyes 9242 y 9408; patente en viviendas de uso temporal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21336&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Tributación municipal; Concejo Municipal"
+
 ---
 # Dictamen C-179-2019
 

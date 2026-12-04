@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Informes de auditoría municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24233&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Código de Trabajo"
+
 ---
 # Dictamen C-026-2024
 

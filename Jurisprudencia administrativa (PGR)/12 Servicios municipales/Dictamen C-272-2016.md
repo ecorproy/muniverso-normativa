@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Prestación de servicios municipales; Gestión de aseo de vías"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19769&param2=0"
 descargado: "2026-11-17"
+fondo: "Servicios municipales"
+
 ---
 # Dictamen C-272-2016
 

@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Publicidad del acto de alcance general; ineficacia de la norma no publicada"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21184&param2=0"
 descargado: "2026-12-02"
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-108-2019
 

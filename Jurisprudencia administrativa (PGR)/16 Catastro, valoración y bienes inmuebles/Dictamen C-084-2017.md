@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Municipalidad de Belén. Procedencia legal del cobro de las multas sobre el impuesto de bienes inmuebles"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19886&param2=0"
 descargado: "2026-12-02"
+fondo: "Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-084-2017
 

@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Regidurías suplentes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25321&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-044-2026
 

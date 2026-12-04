@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Restricciones de gasto público"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20178&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal"
+
 ---
 # Dictamen C-263-2017
 

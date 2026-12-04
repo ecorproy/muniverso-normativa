@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Ley General de Concejos Municipales de Distrito, artículo 9"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21176&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal"
+
 ---
 # Dictamen C-083-2019
 

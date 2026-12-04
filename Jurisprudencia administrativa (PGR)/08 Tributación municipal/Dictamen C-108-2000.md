@@ -9,6 +9,8 @@ temas: "Impuesto de patentes municipales; ventas ambulantes"
 enlace: ""
 descargado: "2026-11-22"
 fuente: "Texto de SINALEVI aportado por Edward Cortés García el 22 de noviembre de 2026"
+fondo: "Tributación municipal; Licencias comerciales y desarrollo económico; Gestión ambiental"
+
 ---
 # Dictamen C-108-2000
 

@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Federaciones de municipalidades; Metas institucionales; Superávit libre"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24029&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Desarrollo social, cultura y deporte; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-160-2023
 

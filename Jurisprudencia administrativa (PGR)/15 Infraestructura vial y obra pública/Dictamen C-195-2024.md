@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Construcción de aceras; Mantenimiento de alcantarillas; Alcantarillado pluvial; Movilidad peatonal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24632&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-195-2024
 

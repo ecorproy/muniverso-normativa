@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Ley General de Control Interno"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25637&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Organización administrativa; Empleo público municipal"
+
 ---
 # Dictamen C-179-2026
 

@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "En orden a la desintegración de un órgano colegiado por falta de nombramiento de uno de sus integrantes. Sobre la junta directiva de la junta administradora del servicio eléctrico municipal de Cartago. Funcionario de hecho"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22322&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-168-2020
 

@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Nombramientos en propiedad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21135&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Credenciales y cargos de elección popular; Código de Trabajo"
+
 ---
 # Dictamen C-069-2019
 

@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Municipalidad de Orotina. Naturaleza jurídica Banco Popular y de Desarrollo Comunal. Impuesto de patente municipal. exención de la ley n° 7246"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19465&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico; Tributación municipal"
+
 ---
 # Dictamen C-139-2016
 

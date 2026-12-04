@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Gestión de seguridad vial"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23904&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública; Veto y recursos contra acuerdos; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-096-2023
 

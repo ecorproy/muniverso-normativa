@@ -9,6 +9,8 @@ temas: "Tasa de limpieza de vías públicas (art. 83, antes 74, del Código Muni
 enlace: ""
 descargado: "2026-11-22"
 fuente: "Texto de SINALEVI aportado por Edward Cortés García el 22 de noviembre de 2026"
+fondo: "Tributación municipal; Servicios municipales; Infraestructura vial y obra pública; Gestión ambiental"
+
 ---
 # Dictamen C-202-2014
 

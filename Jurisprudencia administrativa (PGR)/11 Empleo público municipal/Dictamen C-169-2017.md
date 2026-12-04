@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "¿Para los puestos de Archivo Central, pueden las Administraciones Municipales contratar profesionales y/o técnicos en otras ramas como podría ser Bibliotecología, Historiadores y/o Administradores?"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20043&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Gobierno digital y gestión documental"
+
 ---
 # Dictamen C-169-2017
 

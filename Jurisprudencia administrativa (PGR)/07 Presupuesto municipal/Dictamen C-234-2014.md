@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Junta administradora del cementerio general y las Rosas de Alajuela. Órgano Municipal. Personalidad jurídica instrumental. Cementerios. Superavit"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18277&param2=0"
 descargado: "2026-12-02"
+fondo: "Presupuesto municipal; Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-234-2014
 

@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Concursos de oposición; Condiciones de admisibilidad; Nombramientos en propiedad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23423&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Credenciales y cargos de elección popular"
+
 ---
 # Dictamen C-123-2022
 

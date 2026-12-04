@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Mantenimiento preventivo institucional; Mantenimiento de edificios municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14696&param2=0"
 descargado: "2026-11-17"
+fondo: "Servicios municipales; Gestión ambiental"
+
 ---
 # Dictamen C-252-2007
 

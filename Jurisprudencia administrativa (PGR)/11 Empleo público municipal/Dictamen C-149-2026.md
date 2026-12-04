@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "pensión; Debido proceso administrativo; Identificación de necesidades comunales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25567&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Código de Trabajo"
+
 ---
 # Dictamen C-149-2026
 

@@ -17,6 +17,8 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/3951-M-2012.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Credenciales y cargos de elección popular; Concejo Municipal; Control interno, probidad y transparencia; Alcaldía; Gestión ambiental"
+
 ---
 # Resolución N.° 3951-M-2012 del Tribunal Supremo de Elecciones
 

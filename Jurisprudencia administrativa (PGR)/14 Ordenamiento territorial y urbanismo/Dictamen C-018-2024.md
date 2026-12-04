@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "uso de suelo; urbanismo; Certificados de uso de suelo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24226&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-018-2024
 

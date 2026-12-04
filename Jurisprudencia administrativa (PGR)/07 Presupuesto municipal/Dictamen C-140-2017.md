@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Fiscalización presupuestaria de la Contraloría"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19965&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Empleo público municipal"
+
 ---
 # Dictamen C-140-2017
 

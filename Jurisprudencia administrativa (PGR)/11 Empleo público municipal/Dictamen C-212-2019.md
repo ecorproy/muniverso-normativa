@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "régimen disciplinario; Régimen disciplinario municipal; Junta vial cantonal; Actas de sesiones municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21479&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Control interno, probidad y transparencia; Infraestructura vial y obra pública; Credenciales y cargos de elección popular; Concejo Municipal"
+
 ---
 # Dictamen C-212-2019
 

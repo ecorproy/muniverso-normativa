@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Renuncia de regidores y síndicos; incorporación a la carrera municipal; idoneidad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21591&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Control interno, probidad y transparencia; Concejo Municipal; Organización administrativa"
+
 ---
 # Dictamen C-262-2019
 

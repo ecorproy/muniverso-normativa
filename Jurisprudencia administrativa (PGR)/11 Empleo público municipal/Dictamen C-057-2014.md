@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Municipalidad de san mateo .manual de puestos.pago del prohibición.puesto de contador"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18167&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Tributación municipal"
+
 ---
 # Dictamen C-057-2014
 

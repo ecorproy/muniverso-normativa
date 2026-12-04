@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "estado de emergencia habilita el uso de la maquinaria y recurso humano sufragado por la ley N° 8114. Destino específico de los recursos de la ley N° 8114. Efectos de la declaratoria de emergencia (“estado de sitio”). Principio de necesidad y urgencia. Legalidad extraordinaria (“de crisis”). Particip"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22515&param2=0"
 descargado: "2026-12-02"
+fondo: "Infraestructura vial y obra pública; Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-007-2021
 

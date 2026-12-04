@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Superávit libre; Fiscalización presupuestaria de la Contraloría"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25491&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-077-2026
 

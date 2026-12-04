@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Construcción de cordón y caño"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19697&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-241-2016
 

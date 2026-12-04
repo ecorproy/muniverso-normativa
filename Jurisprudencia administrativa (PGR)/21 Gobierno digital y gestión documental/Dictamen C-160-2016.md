@@ -8,6 +8,8 @@ materia: "Gobierno digital y gestión documental"
 temas: "Gestión documental municipal; Unión Nacional de Gobiernos Locales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19511&param2=0"
 descargado: "2026-11-17"
+fondo: "Gobierno digital y gestión documental; Desarrollo social, cultura y deporte; Autonomía y régimen municipal"
+
 ---
 # Dictamen C-160-2016
 

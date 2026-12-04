@@ -8,6 +8,8 @@ materia: "Gestión ambiental"
 temas: "Protección de áreas ambientalmente frágiles"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15954&param2=0"
 descargado: "2026-11-17"
+fondo: "Gestión ambiental; Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-200-2009
 

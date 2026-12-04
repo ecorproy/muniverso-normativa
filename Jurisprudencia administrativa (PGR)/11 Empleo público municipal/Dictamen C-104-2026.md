@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "vacaciones; Jerarquía normativa municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25506&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Código de Trabajo; Veto y recursos contra acuerdos"
+
 ---
 # Dictamen C-104-2026
 

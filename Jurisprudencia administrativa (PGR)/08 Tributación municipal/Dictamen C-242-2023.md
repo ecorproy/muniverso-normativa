@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "impuesto sobre bienes inmuebles; Mejora regulatoria municipal; Impuesto sobre bienes inmuebles"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24166&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-242-2023
 

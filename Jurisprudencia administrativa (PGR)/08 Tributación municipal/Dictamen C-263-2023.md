@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "tributos municipales; Contribuciones especiales municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24173&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal"
+
 ---
 # Dictamen C-263-2023
 

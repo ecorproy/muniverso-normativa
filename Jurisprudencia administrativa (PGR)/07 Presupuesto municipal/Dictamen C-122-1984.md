@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Ejecución presupuestaria; Control de ejecución presupuestaria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23302&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-122-1984
 

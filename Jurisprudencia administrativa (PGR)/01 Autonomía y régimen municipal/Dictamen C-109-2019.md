@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Descentralización administrativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21180&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Seguridad y gestión del riesgo; Presupuesto municipal"
+
 ---
 # Dictamen C-109-2019
 
