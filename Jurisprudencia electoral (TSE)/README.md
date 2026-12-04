@@ -11,9 +11,9 @@ Total: 367 resoluciones · actualizado 2026-12-04
 | Cancelación de credenciales | 285 |
 | Recursos contra resoluciones del TSE | 31 |
 | Recursos de amparo electoral | 21 |
-| Paridad de género | 9 |
+| Paridad de género | 10 |
 | Consultas e interpretaciones | 7 |
-| Otros asuntos municipales | 6 |
+| Otros asuntos municipales | 5 |
 | Recursos de apelación electoral | 4 |
 | Violencia política | 3 |
 | Demandas de nulidad | 1 |
@@ -460,6 +460,7 @@ Total: 367 resoluciones · actualizado 2026-12-04
 | [0684-E8-2026](Paridad%20de%20género/Resolución%20TSE%200684-E8-2026.md) | 2026-01-28 |  | — | Rechazo de plano | Pleno |
 | [6315-E3-2025](Paridad%20de%20género/Resolución%20TSE%206315-E3-2025.md) | 2025-09-26 |  | — | Sin lugar | Pleno |
 | [5968-E3-2023](Paridad%20de%20género/Resolución%20TSE%205968-E3-2023.md) | 2023-07-12 | Montes de Oca | — | Con lugar | Pleno |
+| [2928-E8-2023](Paridad%20de%20género/Resolución%20TSE%202928-E8-2023.md) | 2023-05-02 |  | — | Consulta evacuada | Pleno |
 | [1724-E8-2019](Paridad%20de%20género/Resolución%20TSE%201724-E8-2019.md) | 2019-02-27 |  | — | Interpretación | Pleno |
 
 ## Consultas e interpretaciones
@@ -501,7 +502,6 @@ Total: 367 resoluciones · actualizado 2026-12-04
 | Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
 |---|---|---|---|---|---|
 | [3916-E2-2025](Otros%20asuntos%20municipales/Resolución%20TSE%203916-E2-2025.md) | 2025-06-05 | Garabito | — | Con lugar | Pleno |
-| [2928-E8-2023](Otros%20asuntos%20municipales/Resolución%20TSE%202928-E8-2023.md) | 2023-05-02 |  | — | Consulta evacuada | Pleno |
 | [1983-E-2002](Otros%20asuntos%20municipales/Resolución%20TSE%201983-E-2002.md) | 2002-10-29 | Alajuelita | — | Rechazo de plano | Pleno |
 
 ## Recursos de apelación electoral
