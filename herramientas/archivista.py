@@ -219,7 +219,7 @@ def causal(serie, asunto, pt, cuerpo):
 
 def resultado_tse(pt):
     p = pt.lower()[:400]
-    for pat, r in [(r"rechaz\w* de plano", "Rechazo de plano"), (r"canc[eé]l\w*|se ordena cancelar", "Se cancela la credencial"),
+    for pat, r in [(r"^\W*se var[ií]a", "Variación de criterio"), (r"rechaz\w* de plano", "Rechazo de plano"), (r"canc[eé]l\w*|se ordena cancelar", "Se cancela la credencial"),
                    (r"con lugar", "Con lugar"), (r"sin lugar", "Sin lugar"), (r"rechaz\w* por el fondo|se rechaza", "Rechazada"),
                    (r"evacua|se aclara la consulta|se contesta la (?:opini[oó]n )?consult", "Consulta evacuada"), (r"interpret", "Interpretación"),
                    (r"archív|archiv", "Archivo"), (r"improcedente", "Improcedente"), (r"téngase|designa", "Designación o sustitución")]:
