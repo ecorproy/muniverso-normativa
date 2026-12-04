@@ -4,14 +4,14 @@ Catálogo de las resoluciones del TSE sobre cargos municipales de elección popu
 en cancelación de credenciales y amparo electoral, por cargo. Cada ficha indica causal, resultado, municipalidad, órgano y fecha,
 tomados del encabezado, el asunto y el «Por tanto» de cada resolución.
 
-Total: 303 resoluciones · actualizado 2026-12-04
+Total: 304 resoluciones · actualizado 2026-12-04
 
 | Serie | Resoluciones |
 |---|---|
 | Cancelación de credenciales | 239 |
 | Recursos contra resoluciones del TSE | 31 |
 | Recursos de amparo electoral | 18 |
-| Consultas e interpretaciones | 5 |
+| Consultas e interpretaciones | 6 |
 | Otros asuntos municipales | 3 |
 | Violencia política | 3 |
 | Recursos de apelación electoral | 2 |
@@ -407,6 +407,7 @@ Total: 303 resoluciones · actualizado 2026-12-04
 | Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
 |---|---|---|---|---|---|
 | [7852-E8-2025](Consultas%20e%20interpretaciones/Resolución%20TSE%207852-E8-2025.md) | 2025-11-10 |  | — | Consulta evacuada | Pleno |
+| [5027-E8-2010](Consultas%20e%20interpretaciones/Resolución%20TSE%205027-E8-2010.md) | 2010-07-26 |  | — | Interpretación | Pleno |
 
 ### Vicealcaldías
 
