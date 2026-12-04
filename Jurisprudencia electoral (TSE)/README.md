@@ -4,7 +4,7 @@ Catálogo de las resoluciones del TSE sobre cargos municipales de elección popu
 en cancelación de credenciales y amparo electoral, por cargo. Cada ficha indica causal, resultado, municipalidad, órgano y fecha,
 tomados del encabezado, el asunto y el «Por tanto» de cada resolución.
 
-Total: 364 resoluciones · actualizado 2026-12-04
+Total: 365 resoluciones · actualizado 2026-12-04
 
 | Serie | Resoluciones |
 |---|---|
@@ -13,8 +13,8 @@ Total: 364 resoluciones · actualizado 2026-12-04
 | Recursos de amparo electoral | 21 |
 | Recursos de apelación electoral | 7 |
 | Consultas e interpretaciones | 7 |
+| Paridad de género | 5 |
 | Otros asuntos municipales | 5 |
-| Paridad de género | 4 |
 | Violencia política | 3 |
 | Demandas de nulidad | 1 |
 
@@ -484,6 +484,23 @@ Total: 364 resoluciones · actualizado 2026-12-04
 |---|---|---|---|---|---|
 | [1296-M-2011](Consultas%20e%20interpretaciones/Resolución%20TSE%201296-M-2011.md) | 2011-03-03 | Acosta | — | Se cancela la credencial | Pleno |
 
+## Paridad de género
+
+### Alcaldías
+
+| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
+|---|---|---|---|---|---|
+| [9202-E8-2026](Paridad%20de%20género/Resolución%20TSE%209202-E8-2026.md) | 2026-10-09 |  | — | Variación de criterio | Pleno |
+| [1330-E8-2023](Paridad%20de%20género/Resolución%20TSE%201330-E8-2023.md) | 2023-03-06 |  | — | Interpretación | Pleno |
+
+### Varios cargos
+
+| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
+|---|---|---|---|---|---|
+| [6055-E8-2026](Paridad%20de%20género/Resolución%20TSE%206055-E8-2026.md) | 2026-07-14 | San José | — | Rechazo de plano | Pleno |
+| [0684-E8-2026](Paridad%20de%20género/Resolución%20TSE%200684-E8-2026.md) | 2026-01-28 |  | — | Rechazo de plano | Pleno |
+| [1724-E8-2019](Paridad%20de%20género/Resolución%20TSE%201724-E8-2019.md) | 2019-02-27 |  | — | Interpretación | Pleno |
+
 ## Otros asuntos municipales
 
 ### Alcaldías
@@ -500,22 +517,6 @@ Total: 364 resoluciones · actualizado 2026-12-04
 |---|---|---|---|---|---|
 | [3916-E2-2025](Otros%20asuntos%20municipales/Resolución%20TSE%203916-E2-2025.md) | 2025-06-05 | Garabito | — | Con lugar | Pleno |
 | [1983-E-2002](Otros%20asuntos%20municipales/Resolución%20TSE%201983-E-2002.md) | 2002-10-29 | Alajuelita | — | Rechazo de plano | Pleno |
-
-## Paridad de género
-
-### Alcaldías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [9202-E8-2026](Paridad%20de%20género/Resolución%20TSE%209202-E8-2026.md) | 2026-10-09 |  | — | Variación de criterio | Pleno |
-
-### Varios cargos
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [6055-E8-2026](Paridad%20de%20género/Resolución%20TSE%206055-E8-2026.md) | 2026-07-14 | San José | — | Rechazo de plano | Pleno |
-| [0684-E8-2026](Paridad%20de%20género/Resolución%20TSE%200684-E8-2026.md) | 2026-01-28 |  | — | Rechazo de plano | Pleno |
-| [1724-E8-2019](Paridad%20de%20género/Resolución%20TSE%201724-E8-2019.md) | 2019-02-27 |  | — | Interpretación | Pleno |
 
 ## Violencia política
 
