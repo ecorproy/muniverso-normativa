@@ -42,4 +42,12 @@ jobs:
           [ -d "Jurisprudencia judicial (NexusPJ)" ] && git add -A "Jurisprudencia judicial (NexusPJ)"
           if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
           git commit -q -m "Sentencias de NexusPJ por tema" -m "$(tail -n 2 herramientas/ultimo_nexus.md)"
-          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push && exit 0; echo "push falló, reintento $i"; sleep $((i * 20)); done; exit 1
+          # Otra tanda (o el TSE) pudo publicar mientras esta corría: se reaplica encima y, si chocan, se fusiona el estado.
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main
+            if ! git rebase -q origin/main; then
+              python herramientas/resolver_conflictos.py && GIT_EDITOR=true git rebase --continue || { git rebase --abort; sleep $((i * 20)); continue; }
+            fi
+            git push && exit 0
+            echo "push falló, reintento $i"; sleep $((i * 20))
+          done; exit 1
