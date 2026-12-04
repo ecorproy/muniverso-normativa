@@ -39,6 +39,18 @@ class Detener(Exception):
 
 
 def pedir(ruta, cuerpo):
+    """Una petición; si el sitio corta la conexión, espera 2 minutos y lo intenta una sola vez más antes de detenerse."""
+    try:
+        return _pedir(ruta, cuerpo)
+    except Detener as e:
+        if "sin conexión" not in str(e):
+            raise
+        print(f"(pausa de 2 minutos: {e})", flush=True)
+        time.sleep(120)
+        return _pedir(ruta, cuerpo)
+
+
+def _pedir(ruta, cuerpo):
     req = urllib.request.Request(API + ruta, data=json.dumps(cuerpo).encode(), method="POST",
                                  headers={"Content-Type": "application/json", "Accept": "application/json", "User-Agent": AGENTE})
     try:
