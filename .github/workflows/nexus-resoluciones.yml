@@ -1,7 +1,7 @@
 name: Sentencias de NexusPJ por tema
 
 # Baja de NexusPJ (Poder Judicial) sentencias sobre veto municipal, apelación contra acuerdos del Concejo y contra actos
-# del alcalde, y jerarquía impropia municipal (herramientas/nexus_resoluciones.py). Una petición cada 3 segundos; solo
+# del alcalde, y jerarquía impropia municipal (herramientas/nexus_resoluciones.py). Una petición cada 8 segundos; solo
 # sentencias completas no protegidas. Si el sitio deja de responder con datos, se detiene sin evadir nada y sigue al día
 # siguiente. Reanudable (herramientas/nexus_estado.json).
 on:
@@ -31,7 +31,7 @@ jobs:
       - name: Descarga desde nexuspj.poder-judicial.go.cr
         env:
           MINUTOS: "100"
-        run: python herramientas/nexus_resoluciones.py --max 600 --pausa 3 | tee herramientas/ultimo_nexus.md
+        run: python herramientas/nexus_resoluciones.py --max 600 --pausa 8 | tee herramientas/ultimo_nexus.md
       - name: Guardar cambios
         if: always()
         run: |
