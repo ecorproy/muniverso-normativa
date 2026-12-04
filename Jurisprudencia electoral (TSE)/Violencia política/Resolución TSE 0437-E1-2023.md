@@ -1,17 +1,23 @@
 ---
 numero: "0437-E1-2023"
 codigo: "0437-E1-2023"
-nombre: "Tribunal Supremo de Elecciones, N.° 0437-E1-2023 — Recurso de amparo electoral promovido por la señora Silvia Alvarado Martínez, Vicealcaldesa primera de Cartago, contra el señor Mario Redondo Poveda, Alcalde de Cartago"
+nombre: "Tribunal Supremo de Elecciones, N.° 0437-E1-2023 — Recurso de amparo electoral promovido por la señora Silvia Alvarado Martínez, Vicealcaldesa primera de Cartago, contra el señor Mario Redondo Poveda, Alcalde de"
 ente_emisor: "Tribunal Supremo de Elecciones"
+organo: "Pleno"
 tipo: "Resolución"
 fecha: "2023-01-20"
-materia: "Electoral"
-temas: "Violencia política, Vicealcaldías, Alcaldías"
+hora: "09:00"
+materia: "Electoral municipal"
+serie: "Violencia política"
+cargo: "Vicealcaldías"
+causal: ""
+resultado: "Con lugar"
+municipalidad: "Cartago"
+temas: "Violencia política"
 enlace: "https://www.tse.go.cr/juris/relevantes/0437-E1-2023.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
 ---
-
 # Resolución N.° 0437-E1-2023 del Tribunal Supremo de Elecciones
 
 N.° 0437-E1-2023.-  TRIBUNAL SUPREMO DE ELECCIONES. San José, a las nueve horas del veinte de enero de dos mil veintitrés.
