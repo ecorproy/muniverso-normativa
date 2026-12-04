@@ -4,18 +4,18 @@ Catálogo de las resoluciones del TSE sobre cargos municipales de elección popu
 en cancelación de credenciales y amparo electoral, por cargo. Cada ficha indica causal, resultado, municipalidad, órgano y fecha,
 tomados del encabezado, el asunto y el «Por tanto» de cada resolución.
 
-Total: 352 resoluciones · actualizado 2026-12-04
+Total: 364 resoluciones · actualizado 2026-12-04
 
 | Serie | Resoluciones |
 |---|---|
-| Cancelación de credenciales | 283 |
+| Cancelación de credenciales | 285 |
 | Recursos contra resoluciones del TSE | 31 |
-| Recursos de amparo electoral | 19 |
+| Recursos de amparo electoral | 21 |
+| Recursos de apelación electoral | 7 |
 | Consultas e interpretaciones | 7 |
-| Otros asuntos municipales | 4 |
+| Otros asuntos municipales | 5 |
+| Paridad de género | 4 |
 | Violencia política | 3 |
-| Recursos de apelación electoral | 3 |
-| Paridad de género | 1 |
 | Demandas de nulidad | 1 |
 
 ## Cancelación de credenciales
@@ -26,13 +26,13 @@ Total: 352 resoluciones · actualizado 2026-12-04
 |---|---|---|---|---|---|
 | [5702-M-SE-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%205702-M-SE-2026.md) | 2026-07-07 | Garabito | Denuncia de parte por faltas en el cargo | Archivo | Sección Especializada |
 | [3382-M-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%203382-M-2026.md) | 2026-04-27 | Río Cuarto | Renuncia | Se cancela la credencial | Pleno |
-| [2866-M-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202866-M-2026.md) | 2026-04-09 | Heredia | Elección a otro cargo | Se cancela la credencial | Pleno |
 | [2873-M-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202873-M-2026.md) | 2026-04-09 | Santa Bárbara | Elección a otro cargo | Se cancela la credencial | Pleno |
+| [2866-M-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202866-M-2026.md) | 2026-04-09 | Heredia | Elección a otro cargo | Se cancela la credencial | Pleno |
 | [2656-M-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202656-M-2026.md) | 2026-04-06 | San Mateo | Elección a otro cargo | Se cancela la credencial | Pleno |
 | [2144-M-SE-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202144-M-SE-2026.md) | 2026-03-12 |  | Ausencias injustificadas | Se cancela la credencial | Sección Especializada |
 | [0551-M-SE-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200551-M-SE-2026.md) | 2026-01-23 | Los Chiles | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
-| [0550-M-SE-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200550-M-SE-2026.md) | 2026-01-23 | Garabito | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
 | [0546-M-SE-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200546-M-SE-2026.md) | 2026-01-23 | Quepos | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
+| [0550-M-SE-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200550-M-SE-2026.md) | 2026-01-23 | Garabito | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
 | [3721-M-SE-2025](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%203721-M-SE-2025.md) | 2025-05-28 |  | Denuncia de parte por faltas en el cargo | Rechazada | Sección Especializada |
 | [3442-M-SE-2025](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%203442-M-SE-2025.md) | 2025-05-23 | San Isidro | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
 | [7560-M-SE-2024](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%207560-M-SE-2024.md) | 2024-10-14 | Cañas | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
@@ -58,6 +58,7 @@ Total: 352 resoluciones · actualizado 2026-12-04
 | [1156-M-SE-2017](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201156-M-SE-2017.md) | 2017-02-08 | Garabito | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
 | [1345-M-2016](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201345-M-2016.md) | 2016-02-25 | Puntarenas | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
 | [6969-M-2012](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%206969-M-2012.md) | 2012-09-28 | Liberia | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
+| [1904-M-2012](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201904-M-2012.md) | 2012-03-08 | Goicoechea | Denuncia de parte por faltas en el cargo | Rechazada | Pleno |
 | [1703-M-2012](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201703-M-2012.md) | 2012-02-24 | San José | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
 | [0401-M-2012](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200401-M-2012.md) | 2012-01-18 | Pérez Zeledón | Ausencias injustificadas | Rechazo de plano | Pleno |
 | [8184-M-2011](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%208184-M-2011.md) | 2011-12-16 | Goicoechea | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
@@ -159,9 +160,9 @@ Total: 352 resoluciones · actualizado 2026-12-04
 | [9789-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%209789-M-2026.md) | 2026-11-06 | Coto Brus | Renuncia | Se cancela la credencial | Pleno |
 | [9188-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%209188-M-2026.md) | 2026-10-07 | San Mateo | Renuncia | Se cancela la credencial | Pleno |
 | [9162-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%209162-M-2026.md) | 2026-10-06 | Coto Brus | Ausencias injustificadas | Se cancela la credencial | Pleno |
+| [8837-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%208837-M-2026.md) | 2026-09-21 | Vázquez de Coronado | Renuncia | Se cancela la credencial | Pleno |
 | [8838-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%208838-M-2026.md) | 2026-09-21 | Dota | Renuncia | Se cancela la credencial | Pleno |
 | [8914-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%208914-M-2026.md) | 2026-09-21 | Buenos Aires | Ausencias injustificadas | Se cancela la credencial | Pleno |
-| [8837-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%208837-M-2026.md) | 2026-09-21 | Vázquez de Coronado | Renuncia | Se cancela la credencial | Pleno |
 | [8604-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%208604-M-2026.md) | 2026-09-18 | Santa Bárbara | Renuncia | Se cancela la credencial | Pleno |
 | [8257-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%208257-M-2026.md) | 2026-09-16 | Nandayure | Renuncia | Se cancela la credencial | Pleno |
 | [8222-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%208222-M-2026.md) | 2026-09-08 | Hojancha | Ausencias injustificadas | Se cancela la credencial | Pleno |
@@ -172,8 +173,8 @@ Total: 352 resoluciones · actualizado 2026-12-04
 | [7114-M-SE-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%207114-M-SE-2026.md) | 2026-08-11 | Limón | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Sección Especializada |
 | [7115-M-SE-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%207115-M-SE-2026.md) | 2026-08-11 | Puntarenas | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
 | [5722-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205722-M-2026.md) | 2026-07-07 | Monteverde | Renuncia | Se cancela la credencial | Pleno |
-| [5724-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205724-M-2026.md) | 2026-07-07 | Nandayure | Renuncia | Se cancela la credencial | Pleno |
 | [5720-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205720-M-2026.md) | 2026-07-07 | Puriscal | Renuncia | Se cancela la credencial | Pleno |
+| [5724-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205724-M-2026.md) | 2026-07-07 | Nandayure | Renuncia | Se cancela la credencial | Pleno |
 | [5473-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205473-M-2026.md) | 2026-07-01 | Bagaces | Renuncia | Se cancela la credencial | Pleno |
 | [5125-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205125-M-2026.md) | 2026-06-23 | Puntarenas | Renuncia | Se cancela la credencial | Pleno |
 | [4862-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%204862-M-2026.md) | 2026-06-12 | Monteverde | Renuncia | Se cancela la credencial | Pleno |
@@ -182,20 +183,20 @@ Total: 352 resoluciones · actualizado 2026-12-04
 | [3778-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203778-M-2026.md) | 2026-05-28 | Turrubares | Renuncia | Se cancela la credencial | Pleno |
 | [3394-M-SE-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203394-M-SE-2026.md) | 2026-04-29 | San Ramón | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
 | [3019-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203019-M-2026.md) | 2026-04-14 | Puntarenas | Renuncia | Se cancela la credencial | Pleno |
-| [2867-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202867-M-2026.md) | 2026-04-09 | Alajuela | Elección a otro cargo | Se cancela la credencial | Pleno |
 | [2874-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202874-M-2026.md) | 2026-04-09 | San José | Elección a otro cargo | Se cancela la credencial | Pleno |
+| [2867-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202867-M-2026.md) | 2026-04-09 | Alajuela | Elección a otro cargo | Se cancela la credencial | Pleno |
 | [2864-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202864-M-2026.md) | 2026-04-08 | Coto Brus | Elección a otro cargo | Se cancela la credencial | Pleno |
 | [2654-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202654-M-2026.md) | 2026-04-06 | Goicoechea | Elección a otro cargo | Se cancela la credencial | Pleno |
 | [2356-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202356-M-2026.md) | 2026-03-19 | Guatuso | Ausencias injustificadas | Se cancela la credencial | Pleno |
 | [2245-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202245-M-2026.md) | 2026-03-17 | Abangares | Renuncia | Se cancela la credencial | Pleno |
-| [2140-M-SE-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202140-M-SE-2026.md) | 2026-03-12 | Turrialba | Denuncia de parte por faltas en el cargo | Sin lugar | Sección Especializada |
 | [2145-M-SE-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202145-M-SE-2026.md) | 2026-03-12 | Desamparados | Renuncia | Se cancela la credencial | Sección Especializada |
+| [2140-M-SE-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202140-M-SE-2026.md) | 2026-03-12 | Turrialba | Denuncia de parte por faltas en el cargo | Sin lugar | Sección Especializada |
 | [1564-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201564-M-2026.md) | 2026-02-19 | Guatuso | Renuncia | Se cancela la credencial | Pleno |
 | [0956-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200956-M-2026.md) | 2026-02-06 | Jiménez | Renuncia | Se cancela la credencial | Pleno |
 | [0950-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200950-M-2026.md) | 2026-02-05 | Nicoya | Renuncia | Se cancela la credencial | Pleno |
 | [0549-M-SE-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200549-M-SE-2026.md) | 2026-01-23 | Grecia | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
-| [0512-M-SE-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200512-M-SE-2026.md) | 2026-01-23 | Alajuelita | Denuncia de parte por faltas en el cargo | Rechazada | Sección Especializada |
 | [0552-M-SE-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200552-M-SE-2026.md) | 2026-01-23 | Flores | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
+| [0512-M-SE-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200512-M-SE-2026.md) | 2026-01-23 | Alajuelita | Denuncia de parte por faltas en el cargo | Rechazada | Sección Especializada |
 | [6431-M-SE-2025](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%206431-M-SE-2025.md) | 2025-09-30 | Garabito | Ausencias injustificadas | Se cancela la credencial | Sección Especializada |
 | [3913-M-2025](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203913-M-2025.md) | 2025-06-04 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
 | [8374-M-2024](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%208374-M-2024.md) | 2024-11-12 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
@@ -203,10 +204,10 @@ Total: 352 resoluciones · actualizado 2026-12-04
 | [8867-M-2023](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%208867-M-2023.md) | 2023-10-30 | Pococí | Ausencias injustificadas | Rechazo de plano | Pleno |
 | [5992-M-SE-2023](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205992-M-SE-2023.md) | 2023-07-14 | Alajuela | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
 | [5848-M-2020](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205848-M-2020.md) | 2020-10-30 | Guácimo | Renuncia | Se cancela la credencial | Pleno |
-| [5607-M-2020](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205607-M-2020.md) | 2020-10-13 | Quepos | Fallecimiento | Se cancela la credencial | Pleno |
-| [5620-M-2020](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205620-M-2020.md) | 2020-10-13 | Siquirres | Gestión de la Procuraduría de la Ética Pública | Se cancela la credencial | Pleno |
 | [5608-M-2020](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205608-M-2020.md) | 2020-10-13 | Upala | Ausencias injustificadas | Se cancela la credencial | Pleno |
+| [5607-M-2020](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205607-M-2020.md) | 2020-10-13 | Quepos | Fallecimiento | Se cancela la credencial | Pleno |
 | [5597-M-2020](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205597-M-2020.md) | 2020-10-13 | San José | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
+| [5620-M-2020](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205620-M-2020.md) | 2020-10-13 | Siquirres | Gestión de la Procuraduría de la Ética Pública | Se cancela la credencial | Pleno |
 | [3783-M-SE-2019](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203783-M-SE-2019.md) | 2019-06-10 | Desamparados | Ausencias injustificadas | Rechazo de plano | Sección Especializada |
 | [1787-M-SE-2019](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201787-M-SE-2019.md) | 2019-03-01 | La Unión | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
 | [7062-M-SE-2018](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%207062-M-SE-2018.md) | 2018-10-19 | San José | Faltas a la probidad (gestión de la Contraloría) | Sin lugar | Sección Especializada |
@@ -214,6 +215,7 @@ Total: 352 resoluciones · actualizado 2026-12-04
 | [1319-M-SE-2018](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201319-M-SE-2018.md) | 2018-03-02 | Puntarenas | Incompatibilidad o prohibición | Se cancela la credencial | Sección Especializada |
 | [4692-M-SE-2017](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%204692-M-SE-2017.md) | 2017-07-28 | Buenos Aires | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Sección Especializada |
 | [1938-M-SE-2017](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201938-M-SE-2017.md) | 2017-03-20 | Santa Ana | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Sección Especializada |
+| [2408-M-2015](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202408-M-2015.md) | 2015-05-27 | Abangares | Ausencias injustificadas | Se cancela la credencial | Pleno |
 | [3591-M-2014](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203591-M-2014.md) | 2014-09-23 | Santa Bárbara | Renuncia | Se cancela la credencial | Pleno |
 | [0648-M-2014](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200648-M-2014.md) | 2014-02-21 | Moravia | Cambio de domicilio | Se cancela la credencial | Pleno |
 | [4569-M-2013](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%204569-M-2013.md) | 2013-10-15 | Tibás | Gestión de la Procuraduría de la Ética Pública | Archivo | Pleno |
@@ -250,10 +252,10 @@ Total: 352 resoluciones · actualizado 2026-12-04
 | [2320-M-2006](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202320-M-2006.md) | 2006-08-04 | San Carlos | Renuncia | Archivo | Pleno |
 | [2027-M-2006](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202027-M-2006.md) | 2006-07-04 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
 | [1599-M-2006](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201599-M-2006.md) | 2006-05-17 | Osa | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
+| [1538-M-2006](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201538-M-2006.md) | 2006-05-11 | Montes de Oca | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
 | [1540-M-2006](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201540-M-2006.md) | 2006-05-11 | Puntarenas | Otra causal | Archivo | Pleno |
 | [1528-M-2006](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201528-M-2006.md) | 2006-05-11 | Escazú | Ausencias injustificadas | Se cancela la credencial | Pleno |
 | [1539-M-2006](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201539-M-2006.md) | 2006-05-11 | Garabito | Otra causal | Se cancela la credencial | Pleno |
-| [1538-M-2006](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201538-M-2006.md) | 2006-05-11 | Montes de Oca | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
 | [1469-M-2005](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201469-M-2005.md) | 2005-06-24 | Tibás | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
 | [0856-M-2005](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200856-M-2005.md) | 2005-04-25 | Curridabat | Denuncia de parte por faltas en el cargo | Se cancela la credencial | Pleno |
 | [2932-M-2004](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202932-M-2004.md) | 2004-11-15 | Pococí | Faltas a la probidad (gestión de la Contraloría) | Otro | Pleno |
@@ -422,8 +424,10 @@ Total: 352 resoluciones · actualizado 2026-12-04
 
 | Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
 |---|---|---|---|---|---|
+| [4615-E1-2026](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%204615-E1-2026.md) | 2026-06-08 |  | — | Rechazo de plano | Pleno |
 | [2794-E-2004](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%202794-E-2004.md) | 2004-10-28 | Oreamuno | — | Rechazo de plano | Pleno |
 | [2295-E-2002](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%202295-E-2002.md) | 2002-12-10 |  | — | Con lugar | Pleno |
+| [1815-E-2002](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%201815-E-2002.md) | 2002-10-03 | Alajuelita | — | Rechazada | Pleno |
 
 ### Vicealcaldías
 
@@ -436,6 +440,25 @@ Total: 352 resoluciones · actualizado 2026-12-04
 | [1263-E1-2009](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%201263-E1-2009.md) | 2009-03-18 | Grecia | — | Con lugar | Pleno |
 | [0025-E1-2009](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%200025-E1-2009.md) | 2009-01-06 | Guatuso | — | Con lugar | Pleno |
 | [1394-E1-2008](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%201394-E1-2008.md) | 2008-04-23 | Barva | — | Con lugar | Pleno |
+
+## Recursos de apelación electoral
+
+### Regidurías
+
+| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
+|---|---|---|---|---|---|
+| [2655-M-2009](Recursos%20de%20apelación%20electoral/Resolución%20TSE%202655-M-2009.md) | 2009-06-12 | Curridabat | — | Se cancela la credencial | Pleno |
+| [3233-M-2004](Recursos%20de%20apelación%20electoral/Resolución%20TSE%203233-M-2004.md) | 2004-12-20 | Garabito | — | Rechazada | Pleno |
+
+### Varios cargos
+
+| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
+|---|---|---|---|---|---|
+| [9629-E3-2026](Recursos%20de%20apelación%20electoral/Resolución%20TSE%209629-E3-2026.md) | 2026-10-21 | Corredores | — | Sin lugar | Pleno |
+| [9173-E3-2026](Recursos%20de%20apelación%20electoral/Resolución%20TSE%209173-E3-2026.md) | 2026-10-07 | San Carlos | — | Sin lugar | Pleno |
+| [6315-E3-2025](Recursos%20de%20apelación%20electoral/Resolución%20TSE%206315-E3-2025.md) | 2025-09-26 |  | — | Sin lugar | Pleno |
+| [5953-E3-2025](Recursos%20de%20apelación%20electoral/Resolución%20TSE%205953-E3-2025.md) | 2025-09-17 |  | — | Sin lugar | Pleno |
+| [2258-E-2002](Recursos%20de%20apelación%20electoral/Resolución%20TSE%202258-E-2002.md) | 2002-11-29 | Vázquez de Coronado | — | Sin lugar | Pleno |
 
 ## Consultas e interpretaciones
 
@@ -475,7 +498,24 @@ Total: 352 resoluciones · actualizado 2026-12-04
 
 | Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
 |---|---|---|---|---|---|
+| [3916-E2-2025](Otros%20asuntos%20municipales/Resolución%20TSE%203916-E2-2025.md) | 2025-06-05 | Garabito | — | Con lugar | Pleno |
 | [1983-E-2002](Otros%20asuntos%20municipales/Resolución%20TSE%201983-E-2002.md) | 2002-10-29 | Alajuelita | — | Rechazo de plano | Pleno |
+
+## Paridad de género
+
+### Alcaldías
+
+| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
+|---|---|---|---|---|---|
+| [9202-E8-2026](Paridad%20de%20género/Resolución%20TSE%209202-E8-2026.md) | 2026-10-09 |  | — | Otro | Pleno |
+
+### Varios cargos
+
+| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
+|---|---|---|---|---|---|
+| [6055-E8-2026](Paridad%20de%20género/Resolución%20TSE%206055-E8-2026.md) | 2026-07-14 | San José | — | Rechazo de plano | Pleno |
+| [0684-E8-2026](Paridad%20de%20género/Resolución%20TSE%200684-E8-2026.md) | 2026-01-28 |  | — | Rechazo de plano | Pleno |
+| [1724-E8-2019](Paridad%20de%20género/Resolución%20TSE%201724-E8-2019.md) | 2019-02-27 |  | — | Interpretación | Pleno |
 
 ## Violencia política
 
@@ -491,29 +531,6 @@ Total: 352 resoluciones · actualizado 2026-12-04
 |---|---|---|---|---|---|
 | [7363-E1-2026](Violencia%20política/Resolución%20TSE%207363-E1-2026.md) | 2026-08-17 | Coto Brus | — | Sin lugar | Pleno |
 | [0437-E1-2023](Violencia%20política/Resolución%20TSE%200437-E1-2023.md) | 2023-01-20 | Cartago | — | Con lugar | Pleno |
-
-## Recursos de apelación electoral
-
-### Regidurías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [2655-M-2009](Recursos%20de%20apelación%20electoral/Resolución%20TSE%202655-M-2009.md) | 2009-06-12 | Curridabat | — | Se cancela la credencial | Pleno |
-| [3233-M-2004](Recursos%20de%20apelación%20electoral/Resolución%20TSE%203233-M-2004.md) | 2004-12-20 | Garabito | — | Rechazada | Pleno |
-
-### Varios cargos
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [2258-E-2002](Recursos%20de%20apelación%20electoral/Resolución%20TSE%202258-E-2002.md) | 2002-11-29 | Vázquez de Coronado | — | Sin lugar | Pleno |
-
-## Paridad de género
-
-### Varios cargos
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [1724-E8-2019](Paridad%20de%20género/Resolución%20TSE%201724-E8-2019.md) | 2019-02-27 |  | — | Interpretación | Pleno |
 
 ## Demandas de nulidad
 
