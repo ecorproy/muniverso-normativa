@@ -3,7 +3,7 @@ name: Sentencias de NexusPJ por tema
 # Baja de NexusPJ (Poder Judicial) sentencias sobre veto municipal, apelación contra acuerdos del Concejo y contra actos
 # del alcalde, y jerarquía impropia municipal (herramientas/nexus_resoluciones.py). Una petición cada 8 segundos; solo
 # sentencias completas no protegidas. Si el sitio deja de responder con datos, se detiene sin evadir nada y sigue al día
-# siguiente hora. Tandas de 12 cada hora: Nexus corta la conexión tras unas 12 seguidas. Reanudable (herramientas/nexus_estado.json).
+# siguiente hora. Tandas de hasta 40 cada hora: Nexus corta la conexión tras unas 12 seguidas y vuelve a atender tras 2 minutos (máx. 6 esperas por tanda). Reanudable (herramientas/nexus_estado.json).
 on:
   schedule:
     - cron: "43 * * * *"
@@ -22,7 +22,7 @@ concurrency:
 jobs:
   nexus:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,8 +30,8 @@ jobs:
           python-version: "3.12"
       - name: Descarga desde nexuspj.poder-judicial.go.cr
         env:
-          MINUTOS: "15"
-        run: python herramientas/nexus_resoluciones.py --max 12 --pausa 8 | tee herramientas/ultimo_nexus.md
+          MINUTOS: "40"
+        run: python herramientas/nexus_resoluciones.py --max 40 --pausa 8 | tee herramientas/ultimo_nexus.md
       - name: Guardar cambios
         if: always()
         run: |
