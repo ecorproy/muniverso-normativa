@@ -17,7 +17,7 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/2120-M-SE-2017.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Credenciales y cargos de elección popular; Presupuesto municipal; Alcaldía; Concejo Municipal; Control interno, probidad y transparencia"
+fondo: "Credenciales y cargos de elección popular; Presupuesto municipal; Alcaldía; Control interno, probidad y transparencia; Concejo Municipal"
 
 ---
 # Resolución N.° 2120-M-SE-2017 del Tribunal Supremo de Elecciones
