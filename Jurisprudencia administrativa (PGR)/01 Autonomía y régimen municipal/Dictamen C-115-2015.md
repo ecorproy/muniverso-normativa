@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "auditor municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18835&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Empleo público municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-115-2015
 

@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Municipalidad de Curridabat. Ley de Impuesto sobre el Valor Agregado N°6826"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22860&param2=0"
 descargado: "2026-12-02"
+fondo: "Tributación municipal"
+
 ---
 # Dictamen C-217-2020
 

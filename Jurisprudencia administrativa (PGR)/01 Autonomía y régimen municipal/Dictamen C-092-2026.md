@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Concejo Municipal; concejo municipal de distrito; intendente; Concejo Municipal de Distrito; Ejecución de acuerdos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25449&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Servicios municipales; Veto y recursos contra acuerdos; Concejo Municipal"
+
 ---
 # Dictamen C-092-2026
 

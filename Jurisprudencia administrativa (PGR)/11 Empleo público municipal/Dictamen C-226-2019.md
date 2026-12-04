@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "horas extra; Plebiscitos municipales; Cabildos municipales; Referendos municipales; Consultas populares cantonales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21484&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Concejo Municipal; Planificación y participación ciudadana; Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-226-2019
 

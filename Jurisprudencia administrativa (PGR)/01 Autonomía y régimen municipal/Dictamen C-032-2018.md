@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Descentralización administrativa; Secretaría del Concejo Municipal; Junta vial cantonal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20337&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Infraestructura vial y obra pública; Concejo Municipal; Alcaldía; Empleo público municipal"
+
 ---
 # Dictamen C-032-2018
 

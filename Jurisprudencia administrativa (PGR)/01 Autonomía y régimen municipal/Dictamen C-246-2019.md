@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Patrimonio municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22195&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Concejo Municipal; Partidos y procesos internos"
+
 ---
 # Dictamen C-246-2019
 

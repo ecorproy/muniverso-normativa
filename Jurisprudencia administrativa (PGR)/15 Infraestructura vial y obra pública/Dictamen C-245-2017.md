@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Unidad técnica de gestión vial; Plan vial quinquenal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20180&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública; Autonomía y régimen municipal; Tributación municipal; Concejo Municipal"
+
 ---
 # Dictamen C-245-2017
 

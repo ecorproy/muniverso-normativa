@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Potestad para confeccionar el orden del día en materia municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18947&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-194-2015
 

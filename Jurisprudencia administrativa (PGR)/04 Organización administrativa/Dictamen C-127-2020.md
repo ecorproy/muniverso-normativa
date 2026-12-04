@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Continuidad de la administración municipal; delegación; Competencias delegadas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22311&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Alcaldía"
+
 ---
 # Dictamen C-127-2020
 

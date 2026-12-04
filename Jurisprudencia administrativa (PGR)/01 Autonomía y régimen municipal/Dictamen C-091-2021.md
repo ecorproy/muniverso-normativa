@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "autonomía municipal; tributos municipales; Límites de la autonomía municipal; Autonomía municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22685&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Tributación municipal"
+
 ---
 # Dictamen C-091-2021
 

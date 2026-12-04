@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "vivienda; Protección de datos personales; protección de datos personales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25127&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Gobierno digital y gestión documental"
+
 ---
 # Dictamen C-189-2025
 

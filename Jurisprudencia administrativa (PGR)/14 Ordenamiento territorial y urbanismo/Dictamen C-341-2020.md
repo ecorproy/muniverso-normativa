@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Ordenamiento territorial cantonal; Ética en la función pública; Plan de desarrollo municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22338&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Contratación pública; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-341-2020
 

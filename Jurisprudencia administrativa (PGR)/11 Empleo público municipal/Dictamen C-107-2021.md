@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "carrera administrativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22701&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-107-2021
 

@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Sobre la posibilidad de los comités cantonales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17943&param2=0"
 descargado: "2026-12-02"
+fondo: "Desarrollo social, cultura y deporte; Gestión ambiental"
+
 ---
 # Dictamen C-010-2014
 

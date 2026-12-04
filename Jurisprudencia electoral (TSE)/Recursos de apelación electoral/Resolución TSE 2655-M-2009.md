@@ -17,6 +17,8 @@ temas: "Recursos de apelación electoral"
 enlace: "https://www.tse.go.cr/juris/municipales/2655-M-2009.htm"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Partidos y procesos internos; Credenciales y cargos de elección popular; Concejo Municipal"
+
 ---
 # Resolución N.° 2655-M-2009 del Tribunal Supremo de Elecciones
 

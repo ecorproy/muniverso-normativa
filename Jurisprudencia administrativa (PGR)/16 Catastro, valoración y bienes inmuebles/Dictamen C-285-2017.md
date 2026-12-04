@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Fideicomiso. Fideicomiso de garantía. Fideicomisos de administración. Exoneración tributaria. Prohibición de identidad fideicomitente-fideicomisario. Registro bienes inmuebles. Registro de bienes muebles"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20520&param2=0"
 descargado: "2026-12-02"
+fondo: "Catastro, valoración y bienes inmuebles; Tributación municipal"
+
 ---
 # Dictamen C-285-2017
 

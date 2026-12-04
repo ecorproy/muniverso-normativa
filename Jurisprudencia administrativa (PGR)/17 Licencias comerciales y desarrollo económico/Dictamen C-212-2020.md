@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Municipalidad De Tibás. Calculo del impuesto de patente de los expendedores de combustible"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22859&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico; Tributación municipal"
+
 ---
 # Dictamen C-212-2020
 

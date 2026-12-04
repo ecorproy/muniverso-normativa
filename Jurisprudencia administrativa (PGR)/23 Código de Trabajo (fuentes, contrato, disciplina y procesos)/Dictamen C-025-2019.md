@@ -8,6 +8,8 @@ materia: "Código de Trabajo"
 temas: "Jornada ordinaria y extraordinaria; cuerpos policiales; Código de Trabajo 143"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20969&param2=0"
 descargado: "2026-12-02"
+fondo: "Código de Trabajo"
+
 ---
 # Dictamen C-025-2019
 

@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Acceso de la correspondencia del concejo municipal. Acceso de los alcaldes y sindicos a la correspondencia del concejo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18323&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Alcaldía"
+
 ---
 # Dictamen C-174-2014
 

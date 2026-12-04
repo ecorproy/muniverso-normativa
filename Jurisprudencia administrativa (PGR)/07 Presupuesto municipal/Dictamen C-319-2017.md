@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Transferencia de presupuesto municipal. Declaratoria de utilidad pública"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20253&param2=0"
 descargado: "2026-12-02"
+fondo: "Presupuesto municipal; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-319-2017
 

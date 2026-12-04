@@ -8,6 +8,8 @@ materia: "Planificación y participación ciudadana"
 temas: "Plan de gobierno local"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18075&param2=0"
 descargado: "2026-11-17"
+fondo: "Planificación y participación ciudadana; Alcaldía; Legalidad, reglamentos y procedimiento; Organización administrativa"
+
 ---
 # Dictamen C-109-2014
 

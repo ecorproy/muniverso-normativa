@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Dietas de regidores"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=9731&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Código de Trabajo"
+
 ---
 # Dictamen C-123-1997
 

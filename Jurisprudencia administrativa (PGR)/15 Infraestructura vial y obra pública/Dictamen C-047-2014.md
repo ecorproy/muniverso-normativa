@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Dominio público.- Caminos Públicos.- Desafectación Legal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17970&param2=0"
 descargado: "2026-12-02"
+fondo: "Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-047-2014
 

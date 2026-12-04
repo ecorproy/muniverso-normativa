@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "concurso"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21146&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Contratación pública"
+
 ---
 # Dictamen C-099-1985
 

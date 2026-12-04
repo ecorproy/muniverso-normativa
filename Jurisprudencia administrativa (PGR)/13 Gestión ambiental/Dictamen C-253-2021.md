@@ -8,6 +8,8 @@ materia: "Gestión ambiental"
 temas: "Protección de cuencas hidrográficas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23100&param2=0"
 descargado: "2026-11-17"
+fondo: "Gestión ambiental; Contabilidad, tesorería y patrimonio"
+
 ---
 # Dictamen C-253-2021
 

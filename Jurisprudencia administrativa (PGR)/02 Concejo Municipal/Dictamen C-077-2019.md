@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Sesiones ordinarias del Concejo; Sesiones extraordinarias del Concejo; Presidencia del Concejo Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21504&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Alcaldía"
+
 ---
 # Dictamen C-077-2019
 

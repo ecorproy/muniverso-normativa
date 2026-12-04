@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Control del crecimiento urbano"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22604&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Presupuesto municipal"
+
 ---
 # Dictamen C-055-2021
 

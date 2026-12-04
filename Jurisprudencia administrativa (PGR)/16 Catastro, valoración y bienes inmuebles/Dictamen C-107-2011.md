@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Valoración de bienes inmuebles; Fiscalización de valores declarados"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16711&param2=0"
 descargado: "2026-11-17"
+fondo: "Catastro, valoración y bienes inmuebles; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-107-2011
 

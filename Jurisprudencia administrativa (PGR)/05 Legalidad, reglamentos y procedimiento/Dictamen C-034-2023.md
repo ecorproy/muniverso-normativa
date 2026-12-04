@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Municipalidad de Siquirres. Mecanismo de reposición de expedientes, ante un suceso de fuerza mayor como inundación, incendio, extravío. Art. 25.3 CPC. Principio de derecho administrativo de preservación del acto, artículos 168 y 186 LGAP. Principio “in dubio pro administrado”"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23806&param2=0"
 descargado: "2026-12-02"
+fondo: "Legalidad, reglamentos y procedimiento; Contratación pública; Alcaldía; Concejo Municipal"
+
 ---
 # Dictamen C-034-2023
 

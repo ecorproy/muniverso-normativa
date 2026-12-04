@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "derecho de petición"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17876&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Tributación municipal"
+
 ---
 # Dictamen C-303-2013
 

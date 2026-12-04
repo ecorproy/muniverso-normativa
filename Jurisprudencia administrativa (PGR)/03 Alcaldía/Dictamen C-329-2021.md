@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Requisitos de admisibilidad de las consultas. Alcalde que consulta en su condición personal. No atendemos consultas de particulares"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23365&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía"
+
 ---
 # Dictamen C-329-2021
 

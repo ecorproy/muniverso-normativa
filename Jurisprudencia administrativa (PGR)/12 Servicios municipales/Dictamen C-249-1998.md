@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Mantenimiento de cementerios"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=7455&param2=0"
 descargado: "2026-11-17"
+fondo: "Servicios municipales; Tributación municipal"
+
 ---
 # Dictamen C-249-1998
 

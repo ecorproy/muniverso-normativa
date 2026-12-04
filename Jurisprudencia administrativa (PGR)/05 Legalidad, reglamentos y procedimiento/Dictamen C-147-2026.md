@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "prescripción; Prestación de servicios municipales; Arreglos de pago municipales; Ley General de Control Interno"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25617&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Control interno, probidad y transparencia; Tributación municipal; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-147-2026
 

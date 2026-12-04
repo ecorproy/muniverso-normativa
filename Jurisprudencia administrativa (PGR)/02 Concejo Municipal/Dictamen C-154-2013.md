@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Atribuciones del Concejo Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17744&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Empleo público municipal"
+
 ---
 # Dictamen C-154-2013
 

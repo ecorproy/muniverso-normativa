@@ -8,6 +8,8 @@ materia: "Contabilidad, tesorería y patrimonio"
 temas: "Transferencias bancarias institucionales; Accidentes de trabajo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23978&param2=0"
 descargado: "2026-11-17"
+fondo: "Contabilidad, tesorería y patrimonio; Tributación municipal"
+
 ---
 # Dictamen C-117-2023
 

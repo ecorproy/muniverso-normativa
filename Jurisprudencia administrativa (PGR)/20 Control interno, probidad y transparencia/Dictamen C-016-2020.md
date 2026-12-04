@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Generalidades sobre la admisibilidad de las consultas planteadas por el auditor interno; y sobre la donación de parcelas de la ley n° 2570: debe estar regulada por reglamento municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22055&param2=0"
 descargado: "2026-12-02"
+fondo: "Control interno, probidad y transparencia; Concejo Municipal"
+
 ---
 # Dictamen C-016-2020
 

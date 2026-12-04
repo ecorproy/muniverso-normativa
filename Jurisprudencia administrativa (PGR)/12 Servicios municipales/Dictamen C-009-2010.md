@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Regulación del estacionamiento cantonal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16180&param2=0"
 descargado: "2026-11-17"
+fondo: "Servicios municipales; Gestión ambiental; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-009-2010
 

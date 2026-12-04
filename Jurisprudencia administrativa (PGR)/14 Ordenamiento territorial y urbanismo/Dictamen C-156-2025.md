@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "zona marítimo terrestre; concesión; Jerarquía normativa municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25041&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-156-2025
 

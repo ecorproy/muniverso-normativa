@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "dietas; dedicación exclusiva; Dedicación exclusiva; Asesoría técnica institucional"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25249&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Empleo público (Ley Marco y Ley de Salarios); Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-238-2025
 

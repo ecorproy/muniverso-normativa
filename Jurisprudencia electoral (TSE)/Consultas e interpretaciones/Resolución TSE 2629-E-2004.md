@@ -17,6 +17,8 @@ temas: "Consultas e interpretaciones"
 enlace: "https://www.tse.go.cr/juris/relevantes/2629-E-2004.HTM"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Alcaldía"
+
 ---
 # Resolución N.° 2629-E-2004 del Tribunal Supremo de Elecciones
 

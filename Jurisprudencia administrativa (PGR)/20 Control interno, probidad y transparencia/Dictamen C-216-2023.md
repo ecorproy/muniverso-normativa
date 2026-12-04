@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Rendición de cuentas pública; Rendición de cuentas comunitaria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24131&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Desarrollo social, cultura y deporte; Gobierno digital y gestión documental"
+
 ---
 # Dictamen C-216-2023
 

@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Municipalidad de Abangares"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19065&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal"
+
 ---
 # Dictamen C-171-2015
 

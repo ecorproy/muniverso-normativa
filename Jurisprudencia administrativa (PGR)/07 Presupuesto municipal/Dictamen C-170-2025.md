@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Modificaciones presupuestarias"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25077&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Contratación pública; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-170-2025
 

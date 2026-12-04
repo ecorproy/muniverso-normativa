@@ -17,6 +17,8 @@ temas: "Recursos de amparo electoral"
 enlace: ""
 descargado: "2026-11-25"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Amparo electoral y derechos políticos; Planificación y participación ciudadana; Concejo Municipal; Alcaldía"
+
 ---
 # Resolución N.° 790-E1-2012 del Tribunal Supremo de Elecciones
 

@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "permiso de construcción; Mejora regulatoria municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23561&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Gestión ambiental"
+
 ---
 # Dictamen C-188-2022
 

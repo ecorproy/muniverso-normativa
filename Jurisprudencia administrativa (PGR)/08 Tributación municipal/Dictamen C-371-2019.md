@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Impuesto al valor agregado (Municipalidad de Alvarado)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21707&param2=0"
 descargado: "2026-12-02"
+fondo: "Tributación municipal"
+
 ---
 # Dictamen C-371-2019
 

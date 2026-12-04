@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Manual de clases de puestos; Régimen de carrera administrativa municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20631&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Legalidad, reglamentos y procedimiento; Concejo Municipal"
+
 ---
 # Dictamen C-172-2018
 

@@ -4,6 +4,8 @@ tipo: "Opinión jurídica de la Procuraduría General de la República"
 fecha: "02/10/2025"
 materia: "Legalidad, reglamentos y procedimiento"
 nota: "Texto recuperado de un archivo con el número equivocado; sin ficha de SINALEVI."
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Opinión jurídica OJ-152-2025
 

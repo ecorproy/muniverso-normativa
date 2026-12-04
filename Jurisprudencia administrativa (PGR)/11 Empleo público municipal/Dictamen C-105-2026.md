@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "dedicación exclusiva; Distribución interna de competencias; Dedicación exclusiva"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25503&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-105-2026
 

@@ -17,6 +17,8 @@ temas: "Consultas e interpretaciones"
 enlace: "https://www.tse.go.cr/juris/electorales/8652-E8-2012.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Alcaldía"
+
 ---
 # Resolución N.° 8652-E8-2012 del Tribunal Supremo de Elecciones
 

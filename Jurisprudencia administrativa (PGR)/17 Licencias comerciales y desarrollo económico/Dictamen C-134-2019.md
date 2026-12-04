@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Fiscalización de montas de toros; funcionarios municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21203&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico; Legalidad, reglamentos y procedimiento; Veto y recursos contra acuerdos"
+
 ---
 # Dictamen C-134-2019
 

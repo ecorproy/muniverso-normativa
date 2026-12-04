@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Concursos internos municipales; vacaciones"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25017&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Código de Trabajo; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-142-2025
 

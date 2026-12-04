@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Dirección de servicios públicos; delegación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24155&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-251-2023
 

@@ -16,6 +16,8 @@ descriptores: "Veto de acuerdo municipal"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-897887"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Contratación pública; Empleo público municipal; Alcaldía"
+
 ---
 # Resolución N.° 574-2018 — Tribunal Contencioso Administrativo Sección III
 

@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Suspensión de licencias"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10266&param2=0"
 descargado: "2026-11-17"
+fondo: "Licencias comerciales y desarrollo económico; Desarrollo social, cultura y deporte; Gestión ambiental; Tributación municipal"
+
 ---
 # Dictamen C-271-2000
 

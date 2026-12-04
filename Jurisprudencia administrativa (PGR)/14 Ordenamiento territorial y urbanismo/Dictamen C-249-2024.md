@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "plan regulador; Presidencia del Concejo Municipal; Comisiones especiales del Concejo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24682&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Concejo Municipal"
+
 ---
 # Dictamen C-249-2024
 

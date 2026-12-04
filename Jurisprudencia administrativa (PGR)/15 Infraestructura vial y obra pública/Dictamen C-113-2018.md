@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Permisos a título precario sobre bienes de dominio público. Calles municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20446&param2=0"
 descargado: "2026-12-02"
+fondo: "Infraestructura vial y obra pública; Contabilidad, tesorería y patrimonio; Gestión ambiental; Concejo Municipal"
+
 ---
 # Dictamen C-113-2018
 

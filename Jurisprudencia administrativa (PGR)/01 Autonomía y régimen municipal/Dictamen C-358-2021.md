@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Confederaciones municipales; Recolección selectiva; Compostaje comunitario"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23111&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Gestión ambiental; Servicios municipales"
+
 ---
 # Dictamen C-358-2021
 

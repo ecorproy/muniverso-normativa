@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Potestades del concejo y del alcalde; vacaciones, permisos e incapacidades"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21204&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía; Código de Trabajo; Empleo público municipal; Concejo Municipal; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-135-2019
 

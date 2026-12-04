@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "despido; Servicio Civil"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23445&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-137-2022
 

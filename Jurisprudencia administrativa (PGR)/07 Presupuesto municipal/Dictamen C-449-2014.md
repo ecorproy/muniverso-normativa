@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Fiscalización presupuestaria de la Contraloría"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18619&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Catastro, valoración y bienes inmuebles; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-449-2014
 

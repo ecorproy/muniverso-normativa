@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "nulidad absoluta evidente y manifiesta; Gestión del despacho de Alcaldía"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16270&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Ordenamiento territorial y urbanismo; Concejo Municipal"
+
 ---
 # Dictamen C-085-2010
 

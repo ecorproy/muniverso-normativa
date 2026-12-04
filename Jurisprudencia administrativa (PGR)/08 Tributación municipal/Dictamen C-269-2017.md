@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Base imponible municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20177&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-269-2017
 

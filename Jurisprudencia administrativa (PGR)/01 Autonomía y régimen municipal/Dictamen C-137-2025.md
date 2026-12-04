@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Instituto de Fomento y Asesoría Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25027&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-137-2025
 

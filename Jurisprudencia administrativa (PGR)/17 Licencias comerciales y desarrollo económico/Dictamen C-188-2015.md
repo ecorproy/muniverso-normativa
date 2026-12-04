@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Municipalidad de Sarapiquí. “ley de regulación y comercialización de bebidas con contenido alcohólico”"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18951&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico; Tributación municipal"
+
 ---
 # Dictamen C-188-2015
 

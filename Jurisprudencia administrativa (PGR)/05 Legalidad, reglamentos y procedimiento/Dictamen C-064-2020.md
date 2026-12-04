@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "delegación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22050&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Servicios municipales"
+
 ---
 # Dictamen C-064-2020
 

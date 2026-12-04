@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "servidumbre; expropiación; Operación de centros de acopio; Mantenimiento de alcantarillas; Plan vial quinquenal; Servidumbres de paso"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20625&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Infraestructura vial y obra pública; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-248-2018
 

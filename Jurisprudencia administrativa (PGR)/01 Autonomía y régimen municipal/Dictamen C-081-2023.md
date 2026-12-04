@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Concejo municipal distrito de Peñas Blancas. Tema vacaciones pendientes del intendente municipal, correspondiente a períodos anteriores. Criterios de admisibilidad de las consultas. Incumplimiento de 4 requisitos. No fue planteada por la persona competente. No se adjuntó el acuerdo del concejo ni el"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23864&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Código de Trabajo; Concejo Municipal"
+
 ---
 # Dictamen C-081-2023
 

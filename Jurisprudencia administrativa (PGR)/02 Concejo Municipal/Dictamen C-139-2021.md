@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Sesiones del Concejo Municipal. Comisiones municipales como órganos auxiliares. Orden del día. Dictamen previo. Deliberación. Dispensa de trámite"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22778&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-139-2021
 

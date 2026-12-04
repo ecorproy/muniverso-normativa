@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Facultad de las municipalidades para construir aceras en sustitución de los munícipes. Cobro por construcción de aceras"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23979&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Infraestructura vial y obra pública; Autonomía y régimen municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-148-2022
 

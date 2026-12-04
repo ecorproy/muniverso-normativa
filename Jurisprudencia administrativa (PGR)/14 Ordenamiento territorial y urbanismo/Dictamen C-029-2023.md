@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "permiso de construcción; tarifas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23800&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Tributación municipal"
+
 ---
 # Dictamen C-029-2023
 

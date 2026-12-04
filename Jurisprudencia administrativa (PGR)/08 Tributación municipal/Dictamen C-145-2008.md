@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Declaraciones tributarias municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15155&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal"
+
 ---
 # Dictamen C-145-2008
 

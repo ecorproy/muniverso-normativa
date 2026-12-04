@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Dirección de servicios públicos; Manual de organización institucional"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22019&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Empleo público municipal"
+
 ---
 # Dictamen C-353-2019
 

@@ -17,6 +17,8 @@ temas: "Consultas e interpretaciones"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=68423&param2=81667&param3=1&param4="
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Veda publicitaria y beligerancia"
+
 ---
 # Resolución N.° 5027-E8-2010 del Tribunal Supremo de Elecciones
 

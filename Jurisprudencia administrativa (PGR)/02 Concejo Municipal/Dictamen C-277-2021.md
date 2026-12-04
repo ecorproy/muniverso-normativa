@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Nulidad absoluta, evidente y manifiesta; art. 173 de la ley general de la administración pública –LGAP-; omisión de formalidades sustanciales legalmente previstas que vician lo actuado: indeterminación del objeto y fin del procedimiento administrativo ordenado por el concejo municipal en este asunto"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22971&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Legalidad, reglamentos y procedimiento; Servicios municipales; Empleo público municipal"
+
 ---
 # Dictamen C-277-2021
 

@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Construcción y mantenimiento de aceras; accesibilidad; Ley 7600"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21514&param2=0"
 descargado: "2026-12-02"
+fondo: "Infraestructura vial y obra pública; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-088-2019
 

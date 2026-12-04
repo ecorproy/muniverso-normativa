@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Seguro de riesgos del trabajo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23324&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Tributación municipal; Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-122-2021
 

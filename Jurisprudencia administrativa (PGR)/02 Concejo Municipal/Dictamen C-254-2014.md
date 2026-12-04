@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Municipalidad de Montes de Oca. Puesto de regidor . Renuncia de credencial y participación en puestos administrativos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18300&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Credenciales y cargos de elección popular"
+
 ---
 # Dictamen C-254-2014
 

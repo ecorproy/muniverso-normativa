@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Federación Occidental de municipalidades de Alajuela (fedoma)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18101&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal"
+
 ---
 # Dictamen C-132-2014
 

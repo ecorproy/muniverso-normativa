@@ -8,6 +8,8 @@ materia: "Contabilidad, tesorería y patrimonio"
 temas: "Transferencias de capital"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24501&param2=0"
 descargado: "2026-11-17"
+fondo: "Contabilidad, tesorería y patrimonio"
+
 ---
 # Dictamen C-155-2023
 

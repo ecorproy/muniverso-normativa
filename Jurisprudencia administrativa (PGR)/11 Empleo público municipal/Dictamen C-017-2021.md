@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Municipalidad de Abangares. Deducciones salariales. Artículo 44 ter de la ley contra la competencia y defensa efectiva del consumidor. Vigencia del Dictamen C-078-2020"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22551&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Código de Trabajo"
+
 ---
 # Dictamen C-017-2021
 

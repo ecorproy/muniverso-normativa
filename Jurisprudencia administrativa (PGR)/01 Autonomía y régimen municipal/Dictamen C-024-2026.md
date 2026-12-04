@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Autonomía política local; Escalas salariales municipales; Reglamentos autónomos de servicio; Estudios integrales de puestos; Manual de organización institucional"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25288&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Empleo público (Ley Marco y Ley de Salarios); Empleo público municipal; Tributación municipal"
+
 ---
 # Dictamen C-024-2026
 

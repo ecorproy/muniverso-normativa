@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Plan regulador costero. Concesión en zona pública. Zona pública. Zona marítimo terrestre"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22123&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Gestión ambiental"
+
 ---
 # Dictamen C-268-2020
 

@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Prohibición de ejercer profesiones liberales; compensación; aplicación a puestos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22220&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Tributación municipal"
+
 ---
 # Dictamen C-285-2019
 

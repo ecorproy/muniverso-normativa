@@ -8,6 +8,8 @@ materia: "Gobierno digital y gestión documental"
 temas: "Expedientes electrónicos municipales; Presidencia del Concejo Municipal; Plebiscitos municipales; Cabildos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18829&param2=0"
 descargado: "2026-11-17"
+fondo: "Gobierno digital y gestión documental; Concejo Municipal"
+
 ---
 # Dictamen C-111-2015
 

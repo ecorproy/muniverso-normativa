@@ -17,6 +17,8 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/1302-M-2006.HTM"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Credenciales y cargos de elección popular; Control interno, probidad y transparencia; Ordenamiento territorial y urbanismo; Alcaldía"
+
 ---
 # Resolución N.° 1302-M-2006 del Tribunal Supremo de Elecciones
 

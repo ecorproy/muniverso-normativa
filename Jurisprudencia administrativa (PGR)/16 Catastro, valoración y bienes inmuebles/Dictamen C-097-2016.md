@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Municipalidad de Alajuela. exoneración del pago del impuesto sobre bienes inmuebles a las empresas adscritas al régimen de zona franca"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19401&param2=0"
 descargado: "2026-12-02"
+fondo: "Catastro, valoración y bienes inmuebles; Tributación municipal"
+
 ---
 # Dictamen C-097-2016
 

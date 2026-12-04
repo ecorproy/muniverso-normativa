@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "bienes demaniales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25546&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Contabilidad, tesorería y patrimonio"
+
 ---
 # Dictamen C-140-2026
 

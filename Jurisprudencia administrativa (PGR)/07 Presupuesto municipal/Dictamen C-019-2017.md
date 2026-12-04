@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Principio de anualidad presupuestaria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19776&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Contratación pública; Gobierno digital y gestión documental; Control interno, probidad y transparencia; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-019-2017
 

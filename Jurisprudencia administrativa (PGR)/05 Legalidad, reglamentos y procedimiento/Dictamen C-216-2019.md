@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Anulación en vía administrativa; artículo 173 de la LGAP"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22115&param2=0"
 descargado: "2026-12-02"
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-216-2019
 

@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Sobre aplicación del ordinal 127 del Código Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19461&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Concejo Municipal; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-112-2016
 

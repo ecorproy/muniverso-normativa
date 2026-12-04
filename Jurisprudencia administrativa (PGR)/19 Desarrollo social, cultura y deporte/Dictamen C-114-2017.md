@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Prevención del consumo de drogas; Informe anual de labores"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20002&param2=0"
 descargado: "2026-11-17"
+fondo: "Desarrollo social, cultura y deporte; Empleo público municipal"
+
 ---
 # Dictamen C-114-2017
 

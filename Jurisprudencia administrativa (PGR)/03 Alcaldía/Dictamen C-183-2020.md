@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Vacaciones y cómputo del período mínimo; compensación de las vacaciones no disfrutadas; servidores públicos gobernantes –alcalde y vice-alcaldes-; jurisprudencia administrativa con eficacia general y normativa; auto-integración del ordenamiento jurídico administrativo ante la ausencia de norma escri"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22005&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía; Código de Trabajo"
+
 ---
 # Dictamen C-183-2020
 

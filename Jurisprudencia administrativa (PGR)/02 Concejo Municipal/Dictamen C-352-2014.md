@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Concejo municipal. Regidores. Artículo 31 inciso a) del código municipal. Causal de inhibición. Interés directo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18451&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-352-2014
 

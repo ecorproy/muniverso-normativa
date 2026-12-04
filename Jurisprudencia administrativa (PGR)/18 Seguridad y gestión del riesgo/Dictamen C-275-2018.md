@@ -8,6 +8,8 @@ materia: "Seguridad y gestión del riesgo"
 temas: "Policía de Transito Municipal. Ley de transito. Dirección general de transito"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20893&param2=0"
 descargado: "2026-12-02"
+fondo: "Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-275-2018
 

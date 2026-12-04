@@ -16,6 +16,8 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1136110"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos; Alcaldía"
+
 ---
 # Resolución N.° 310-2022 — Tribunal Contencioso Administrativo Sección III
 

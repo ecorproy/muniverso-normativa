@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "avocación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18162&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Organización administrativa"
+
 ---
 # Dictamen C-183-2014
 

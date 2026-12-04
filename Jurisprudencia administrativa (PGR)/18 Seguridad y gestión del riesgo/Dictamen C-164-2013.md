@@ -8,6 +8,8 @@ materia: "Seguridad y gestión del riesgo"
 temas: "Comités municipales de emergencia"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17723&param2=0"
 descargado: "2026-11-17"
+fondo: "Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-164-2013
 

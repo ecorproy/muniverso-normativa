@@ -8,6 +8,8 @@ materia: "Contratación pública"
 temas: "Administración de contratos; Mantenimiento preventivo institucional"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22927&param2=0"
 descargado: "2026-11-17"
+fondo: "Contratación pública; Gestión ambiental; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-228-2021
 

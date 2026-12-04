@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Atención a personas adultas mayores"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19306&param2=0"
 descargado: "2026-11-17"
+fondo: "Desarrollo social, cultura y deporte; Código de Trabajo"
+
 ---
 # Dictamen C-063-2016
 

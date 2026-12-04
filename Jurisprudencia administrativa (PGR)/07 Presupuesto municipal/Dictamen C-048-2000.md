@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Principio de especialidad presupuestaria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=7523&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-048-2000
 

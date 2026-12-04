@@ -8,6 +8,8 @@ materia: "Contratación pública"
 temas: "Especificaciones técnicas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24243&param2=0"
 descargado: "2026-11-17"
+fondo: "Contratación pública; Gestión ambiental"
+
 ---
 # Dictamen C-027-2024
 

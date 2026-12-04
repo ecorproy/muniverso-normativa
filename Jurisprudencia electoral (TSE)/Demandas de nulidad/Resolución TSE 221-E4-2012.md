@@ -17,6 +17,8 @@ temas: "Demandas de nulidad"
 enlace: ""
 descargado: "2026-11-25"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Planificación y participación ciudadana"
+
 ---
 # Resolución N.° 221-E4-2012 del Tribunal Supremo de Elecciones
 

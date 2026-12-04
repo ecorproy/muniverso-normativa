@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Concejo Municipal; Fiscalización de la Alcaldía por el Concejo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25563&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Concejo Municipal; Alcaldía; Catastro, valoración y bienes inmuebles; Credenciales y cargos de elección popular"
+
 ---
 # Dictamen C-083-2026
 

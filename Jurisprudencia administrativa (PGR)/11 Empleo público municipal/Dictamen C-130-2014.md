@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Sobre el pago de prohibición a los abogados municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18184&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Legalidad, reglamentos y procedimiento; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-130-2014
 

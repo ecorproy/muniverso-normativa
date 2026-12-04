@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "acueducto; Expansión urbana; Gestión de aguas pluviales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24670&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Gestión ambiental"
+
 ---
 # Dictamen C-240-2024
 

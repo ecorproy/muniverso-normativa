@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Pago de prohibición, salario del alcalde, dedicación exclusiva, disponibilidad, pago de horas extras"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19270&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía; Empleo público (Ley Marco y Ley de Salarios); Control interno, probidad y transparencia; Presupuesto municipal; Empleo público municipal"
+
 ---
 # Dictamen C-295-2015
 

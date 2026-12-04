@@ -8,6 +8,8 @@ materia: "Planificación y participación ciudadana"
 temas: "Síndicos municipales; Régimen de carrera administrativa municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24752&param2=0"
 descargado: "2026-11-17"
+fondo: "Planificación y participación ciudadana; Alcaldía; Código de Trabajo; Empleo público municipal"
+
 ---
 # Dictamen C-284-2024
 

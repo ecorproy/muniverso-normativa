@@ -8,6 +8,8 @@ materia: "Código de Trabajo"
 temas: "Código de Trabajo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=297&param2=0"
 descargado: "2026-11-21"
+fondo: "Código de Trabajo; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-010-1993
 

@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Compromisos presupuestarios"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21740&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal"
+
 ---
 # Dictamen C-380-2019
 

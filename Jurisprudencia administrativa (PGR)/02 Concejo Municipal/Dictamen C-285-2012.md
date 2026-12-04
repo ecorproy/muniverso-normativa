@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Mociones de regidores; Competencias de la Alcaldía"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17428&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Alcaldía; Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-285-2012
 

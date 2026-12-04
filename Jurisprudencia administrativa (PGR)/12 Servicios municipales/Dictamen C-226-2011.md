@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Operación de mataderos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16843&param2=0"
 descargado: "2026-11-17"
+fondo: "Servicios municipales; Gestión ambiental"
+
 ---
 # Dictamen C-226-2011
 

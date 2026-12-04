@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "acto administrativo; Despido con responsabilidad patronal; Despido sin responsabilidad patronal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25603&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Empleo público municipal"
+
 ---
 # Dictamen C-139-2026
 

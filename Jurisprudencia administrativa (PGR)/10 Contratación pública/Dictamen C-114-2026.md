@@ -8,6 +8,8 @@ materia: "Contratación pública"
 temas: "Ley General de Contratación Pública; Competencias propias municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25525&param2=0"
 descargado: "2026-11-17"
+fondo: "Contratación pública; Concejo Municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-114-2026
 

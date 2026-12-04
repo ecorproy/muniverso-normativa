@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "fraccionamiento; caminos públicos; red vial cantonal; urbanismo; vivienda; Red vial cantonal; Especificaciones técnicas; Expansión urbana; Renovación urbana; Transferencia de competencias"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25341&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-248-2025
 

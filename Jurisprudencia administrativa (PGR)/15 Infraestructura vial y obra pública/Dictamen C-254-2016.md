@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Convenios de cooperación, red vial cantonal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19690&param2=0"
 descargado: "2026-12-02"
+fondo: "Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-254-2016
 

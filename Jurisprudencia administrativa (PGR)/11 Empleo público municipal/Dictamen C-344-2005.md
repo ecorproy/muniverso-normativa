@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Salud ocupacional municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13442&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Gestión ambiental; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-344-2005
 

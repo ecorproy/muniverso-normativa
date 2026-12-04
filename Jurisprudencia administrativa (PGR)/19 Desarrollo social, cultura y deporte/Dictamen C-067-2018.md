@@ -9,6 +9,8 @@ temas: "Centros de cuido y desarrollo infantil (CECUDI)"
 enlace: ""
 descargado: "2026-11-21"
 fuente: "Texto del SCIJ aportado por Edward Cortés García"
+fondo: "Desarrollo social, cultura y deporte; Empleo público municipal; Alcaldía"
+
 ---
 # Dictamen C-067-2018
 

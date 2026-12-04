@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Continuidad de la administración municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23510&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Infraestructura vial y obra pública; Empleo público municipal"
+
 ---
 # Dictamen C-170-2022
 

@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Artículo 173 de la ley general de la administración pública; nulidad absoluta, evidente y manifiesta; indebida intimación del objeto y fines del procedimiento administrativo instaurado al efecto; incompetencia del alcalde municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19380&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía; Legalidad, reglamentos y procedimiento; Concejo Municipal; Empleo público municipal; Veto y recursos contra acuerdos"
+
 ---
 # Dictamen C-080-2016
 

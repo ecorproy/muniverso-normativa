@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Administración de terrenos municipales; Reunión de fincas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18989&param2=0"
 descargado: "2026-11-17"
+fondo: "Catastro, valoración y bienes inmuebles; Contabilidad, tesorería y patrimonio; Gestión ambiental; Desarrollo social, cultura y deporte; Contratación pública"
+
 ---
 # Dictamen C-223-2015
 

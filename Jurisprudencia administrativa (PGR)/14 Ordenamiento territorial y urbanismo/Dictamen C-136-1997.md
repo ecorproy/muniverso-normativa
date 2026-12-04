@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Desarrollo urbano sostenible"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=9069&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-136-1997
 

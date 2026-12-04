@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Suspensión de licencia municipal; cierre de local comercial (Municipalidad de Tibás)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21352&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico"
+
 ---
 # Dictamen C-191-2019
 

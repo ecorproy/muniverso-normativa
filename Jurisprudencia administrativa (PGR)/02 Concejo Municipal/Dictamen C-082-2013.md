@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Secretaría del Concejo Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17617&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-082-2013
 

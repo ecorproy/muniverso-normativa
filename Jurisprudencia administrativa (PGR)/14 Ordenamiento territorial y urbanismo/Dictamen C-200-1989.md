@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Ley Forestal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=1907&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Concejo Municipal"
+
 ---
 # Dictamen C-200-1989
 

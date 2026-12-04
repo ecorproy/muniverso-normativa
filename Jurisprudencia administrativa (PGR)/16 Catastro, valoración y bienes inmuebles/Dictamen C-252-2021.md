@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Municipalidad de San José. Cobro del impuesto de bienes inmuebles"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23328&param2=0"
 descargado: "2026-12-02"
+fondo: "Catastro, valoración y bienes inmuebles; Tributación municipal"
+
 ---
 # Dictamen C-252-2021
 

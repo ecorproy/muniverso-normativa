@@ -16,6 +16,8 @@ descriptores: "Veto de acuerdo municipal, Municipalidad"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-480023"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos; Autonomía y régimen municipal"
+
 ---
 # Resolución N.° 1075-2010 — Tribunal Contencioso Administrativo Sección III
 

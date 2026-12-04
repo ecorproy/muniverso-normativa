@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Negociación colectiva en el ámbito municipal; competencia del Concejo municipal y del alcalde municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20130&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Código de Trabajo; Alcaldía; Presupuesto municipal"
+
 ---
 # Dictamen C-256-2017
 

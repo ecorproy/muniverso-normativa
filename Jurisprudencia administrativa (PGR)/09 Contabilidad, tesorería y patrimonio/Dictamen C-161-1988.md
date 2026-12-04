@@ -8,6 +8,8 @@ materia: "Contabilidad, tesorería y patrimonio"
 temas: "Contabilidad municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=3679&param2=0"
 descargado: "2026-11-17"
+fondo: "Contabilidad, tesorería y patrimonio; Control interno, probidad y transparencia; Código de Trabajo"
+
 ---
 # Dictamen C-161-1988
 

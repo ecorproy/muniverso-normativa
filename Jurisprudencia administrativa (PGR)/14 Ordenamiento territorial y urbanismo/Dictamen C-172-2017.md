@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "servidumbre; Sistemas de información geográfica"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20017&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Gestión ambiental; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-172-2017
 

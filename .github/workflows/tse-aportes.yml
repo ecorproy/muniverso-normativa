@@ -27,6 +27,9 @@ jobs:
       - run: pip install ftfy==6.3.1
       - name: Tomar y clasificar los aportes
         run: python herramientas/tse_aportes.py | tee herramientas/ultimo_tse_aportes.md
+      - name: Clasificar por el fondo (tesauro)
+        if: always()
+        run: python herramientas/tesauro.py
       - name: Guardar cambios
         run: |
           git config user.name "Muniverso (aportes TSE)"

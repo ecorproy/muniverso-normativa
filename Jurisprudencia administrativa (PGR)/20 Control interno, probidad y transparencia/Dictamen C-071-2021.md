@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "fondos públicos; Informe anual de labores"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22674&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Contratación pública"
+
 ---
 # Dictamen C-071-2021
 

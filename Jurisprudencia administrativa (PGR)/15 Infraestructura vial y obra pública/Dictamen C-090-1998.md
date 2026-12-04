@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Mantenimiento periódico de caminos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=7557&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública; Tributación municipal"
+
 ---
 # Dictamen C-090-1998
 

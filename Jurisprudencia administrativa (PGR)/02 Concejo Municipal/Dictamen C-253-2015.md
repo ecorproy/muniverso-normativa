@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Municipalidad de Zarcero. Sesiones del concejo municipal. Jornada extraordinaria. Secretario del concejo municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19108&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Código de Trabajo"
+
 ---
 # Dictamen C-253-2015
 

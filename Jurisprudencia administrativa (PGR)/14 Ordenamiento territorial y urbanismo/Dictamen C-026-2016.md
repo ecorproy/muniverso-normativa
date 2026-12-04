@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Anulación del plano. Calle pública. Camino público. Declaratoria de una calle pública. Declaratoria de un camino público. Invertir recursos. Municipalidad. Obras de infraestructura. Plano catastrado. Servidumbre. Servidumbre de paso. Servidumbre de uso agrícola. Uso público. Vías públicas. Visado mu"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19377&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Infraestructura vial y obra pública; Catastro, valoración y bienes inmuebles; Contabilidad, tesorería y patrimonio"
+
 ---
 # Dictamen C-026-2016
 

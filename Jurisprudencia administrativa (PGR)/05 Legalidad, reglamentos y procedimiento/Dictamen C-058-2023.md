@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Procedimiento para declarar la nulidad absoluta, evidente y manifiesta, artículo 173 LGAP. Potestad de la administración pública de anular un acto declarativo de derechos en vía administrativa. Imposibilidad de la procuraduría de emitir el dictamen favorable requerido por la Municipalidad de Cartago"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23833&param2=0"
 descargado: "2026-12-02"
+fondo: "Legalidad, reglamentos y procedimiento; Concejo Municipal; Empleo público municipal"
+
 ---
 # Dictamen C-058-2023
 

@@ -8,6 +8,8 @@ materia: "Seguridad y gestión del riesgo"
 temas: "La consulta no es admisible. La declaratoria de emergencia no exime a la municipalidad de cumplir los requisitos de admisibilidad cuyo cumplimiento es necesario para consultar a la Procuraduría general de la republica. Jurisprudencia de la Procuraduría General de la República sobre el funcionamiento"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22324&param2=0"
 descargado: "2026-12-02"
+fondo: "Seguridad y gestión del riesgo; Concejo Municipal"
+
 ---
 # Dictamen C-374-2020
 

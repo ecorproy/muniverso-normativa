@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Probidad administrativa; Principio de legalidad administrativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20474&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Desarrollo social, cultura y deporte; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-120-2018
 

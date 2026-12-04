@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "¿Es necesario para conciliar en proceso jurisdiccional la autorización del Concejo Municipal o puede hacerlo el Alcalde en virtud de ostentar la representación judicial y extrajudicial de la Municipalidad?"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21830&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Alcaldía"
+
 ---
 # Dictamen C-021-2020
 

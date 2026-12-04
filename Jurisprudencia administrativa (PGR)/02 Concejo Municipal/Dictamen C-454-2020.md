@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "En orden a la gestión de aclaración y adición del dictamen C-413-2020. Adición y aclaración de dictámenes, regidor y síndico como miembro de junta administrativa de centros educativos, el síndico puede participar en la deliberación de la junta administrativa de centros educativos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22442&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Control interno, probidad y transparencia; Empleo público municipal"
+
 ---
 # Dictamen C-454-2020
 

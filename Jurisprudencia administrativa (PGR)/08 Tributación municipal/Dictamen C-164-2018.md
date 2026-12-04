@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Municipalidad de Heredia . La tasa por de mantenimiento de parques y zonas verdes. Artículo 74 del Código Municipal condominios"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20523&param2=0"
 descargado: "2026-12-02"
+fondo: "Tributación municipal; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-164-2018
 

@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Consulta sobre construcciones en zona marítimo terrestre"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18076&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Gestión ambiental; Concejo Municipal"
+
 ---
 # Dictamen C-110-2014
 

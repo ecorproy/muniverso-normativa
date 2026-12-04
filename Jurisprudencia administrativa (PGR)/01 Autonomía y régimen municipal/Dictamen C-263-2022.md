@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Solicitud de reconsideración. Concejos municipales de distrito. Potestad tributaria. Alcances y límites de la administración de tributos por parte de los concejos municipales de distrito"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23666&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Tributación municipal; Concejo Municipal"
+
 ---
 # Dictamen C-263-2022
 

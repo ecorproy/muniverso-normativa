@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Dirección de desarrollo social"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=8037&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Código de Trabajo"
+
 ---
 # Dictamen C-181-1999
 

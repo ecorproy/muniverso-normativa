@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Dirección de desarrollo social; Gestión de tesorería municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12019&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-243-2003
 

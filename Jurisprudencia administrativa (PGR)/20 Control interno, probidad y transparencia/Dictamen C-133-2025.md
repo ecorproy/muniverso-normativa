@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "auditoría interna; Informes de auditoría municipal; Comisiones especiales del Concejo; Justificación de la necesidad pública"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25005&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Legalidad, reglamentos y procedimiento; Organización administrativa"
+
 ---
 # Dictamen C-133-2025
 

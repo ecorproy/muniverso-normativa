@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Código Municipal costarricense; Desarrollo de competencias"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25638&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-200-2026
 

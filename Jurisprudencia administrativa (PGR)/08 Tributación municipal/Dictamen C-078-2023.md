@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "licores"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23868&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Gestión ambiental"
+
 ---
 # Dictamen C-078-2023
 

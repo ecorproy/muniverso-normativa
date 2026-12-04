@@ -8,6 +8,8 @@ materia: "Contabilidad, tesorería y patrimonio"
 temas: "Administración de fideicomisos públicos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=7701&param2=0"
 descargado: "2026-11-17"
+fondo: "Contabilidad, tesorería y patrimonio; Contratación pública"
+
 ---
 # Dictamen C-152-1999
 

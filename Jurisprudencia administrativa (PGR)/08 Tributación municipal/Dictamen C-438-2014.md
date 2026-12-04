@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Prohibición para el ejercicio liberal de la profesión. Naturaleza. Requisitos. Pago. Municipalidades. Funciones de administración tributaria. Aplicación del art. 118 del código de normas y procedimientos tributarios. En via consultiva no juzgamos legalidad de actos ya realizados ni casos concretos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18631&param2=0"
 descargado: "2026-12-02"
+fondo: "Tributación municipal; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-438-2014
 

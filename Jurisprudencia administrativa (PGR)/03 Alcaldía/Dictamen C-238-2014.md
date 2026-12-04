@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "JUDESUR. Junta directiva. Nombramiento de representante de municipalidad. Vínculo entre el representante y la municipalidad. Alcalde. Incompatibilidad. Ley contra la corrupción y el enriquecimiento ilícito en la función publica"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18534&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-238-2014
 

@@ -8,6 +8,8 @@ materia: "Contabilidad, tesorería y patrimonio"
 temas: "Control de bienes muebles"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17125&param2=0"
 descargado: "2026-11-17"
+fondo: "Contabilidad, tesorería y patrimonio; Gestión ambiental; Legalidad, reglamentos y procedimiento; Licencias comerciales y desarrollo económico"
+
 ---
 # Dictamen C-074-2012
 

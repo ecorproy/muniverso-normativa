@@ -8,6 +8,8 @@ materia: "Contratación pública"
 temas: "Estudios de mercado"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19481&param2=0"
 descargado: "2026-11-17"
+fondo: "Contratación pública"
+
 ---
 # Dictamen C-144-2016
 

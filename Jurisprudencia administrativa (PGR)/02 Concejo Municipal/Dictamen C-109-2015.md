@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Ley n° 4919 del 9 de diciembre de 1971. Competencia del concejo municipal para autorizar al alcalde a firmar escrituras públicas de traspaso"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18821&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Alcaldía"
+
 ---
 # Dictamen C-109-2015
 

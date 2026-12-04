@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Modificaciones presupuestarias; Acceso a la información pública; Escalas salariales municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24954&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Control interno, probidad y transparencia; Gobierno digital y gestión documental"
+
 ---
 # Dictamen C-094-2025
 

@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Programación del gasto; Compromisos presupuestarios; Principio de universalidad presupuestaria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22764&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Catastro, valoración y bienes inmuebles; Contabilidad, tesorería y patrimonio; Organización administrativa"
+
 ---
 # Dictamen C-151-2021
 

@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "intendente; Derechos de vía"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25607&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal"
+
 ---
 # Dictamen C-188-2026
 

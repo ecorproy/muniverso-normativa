@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Sobre la administración y operación del acueducto y alcantarillado municipal: traslado al AYA es un acto voluntario. Administración y operación de acueducto y alcantarillado nacional. Competencia del AYA. Traslado del sistema de saneamiento de aguas residuales. Principio de prestación conjunta"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22286&param2=0"
 descargado: "2026-12-02"
+fondo: "Servicios municipales; Autonomía y régimen municipal"
+
 ---
 # Dictamen C-360-2020
 

@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Municipalidad de Montes de Oro. Deber de probidad. Sustitución alcalde municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18414&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía"
+
 ---
 # Dictamen C-311-2014
 

@@ -17,6 +17,8 @@ temas: "Recursos contra resoluciones del TSE"
 enlace: "https://www.tse.go.cr/juris/municipales/2696-M-2006.HTM"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Credenciales y cargos de elección popular; Control interno, probidad y transparencia; Alcaldía; Legalidad, reglamentos y procedimiento"
+
 ---
 # Resolución N.° 2696-M-2006 del Tribunal Supremo de Elecciones
 

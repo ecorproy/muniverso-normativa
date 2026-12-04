@@ -8,6 +8,8 @@ materia: "Contratación pública"
 temas: "Pliegos de condiciones"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24864&param2=0"
 descargado: "2026-11-17"
+fondo: "Contratación pública; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-052-2025
 

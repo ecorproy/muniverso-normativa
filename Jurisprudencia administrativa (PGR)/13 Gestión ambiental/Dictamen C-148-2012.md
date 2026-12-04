@@ -8,6 +8,8 @@ materia: "Gestión ambiental"
 temas: "Protección de nacientes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17196&param2=0"
 descargado: "2026-11-17"
+fondo: "Gestión ambiental"
+
 ---
 # Dictamen C-148-2012
 

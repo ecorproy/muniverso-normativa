@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "agotamiento de la vía administrativa; Agotamiento de la vía administrativa; recurso de apelación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20132&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-202-2017
 

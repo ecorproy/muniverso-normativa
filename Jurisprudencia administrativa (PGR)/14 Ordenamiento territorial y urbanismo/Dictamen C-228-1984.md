@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Reglamentos de fraccionamiento"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24317&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-228-1984
 

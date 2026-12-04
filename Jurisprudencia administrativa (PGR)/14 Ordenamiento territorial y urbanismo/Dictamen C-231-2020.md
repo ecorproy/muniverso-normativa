@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Reunión de fincas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22862&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Catastro, valoración y bienes inmuebles; Tributación municipal"
+
 ---
 # Dictamen C-231-2020
 

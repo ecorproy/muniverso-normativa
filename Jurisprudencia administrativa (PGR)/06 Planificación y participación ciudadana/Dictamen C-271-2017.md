@@ -8,6 +8,8 @@ materia: "Planificación y participación ciudadana"
 temas: "Evaluación de proyectos municipales; Principio de legalidad administrativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20168&param2=0"
 descargado: "2026-11-17"
+fondo: "Planificación y participación ciudadana; Contratación pública; Empleo público municipal"
+
 ---
 # Dictamen C-271-2017
 

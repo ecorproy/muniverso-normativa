@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Planes reguladores urbanos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20131&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-259-2017
 

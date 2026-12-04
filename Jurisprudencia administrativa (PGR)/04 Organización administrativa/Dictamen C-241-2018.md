@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Dirección de servicios públicos; Registro de activos fijos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20613&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-241-2018
 

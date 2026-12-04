@@ -8,6 +8,8 @@ materia: "Contabilidad, tesorería y patrimonio"
 temas: "Acto traslativo de dominio gratuito. Donación. Acto complejo notarial. Escritura pública donación. Requisitos de la donación. Donación municipalidades"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23924&param2=0"
 descargado: "2026-12-02"
+fondo: "Contabilidad, tesorería y patrimonio; Alcaldía; Concejo Municipal"
+
 ---
 # Dictamen C-251-2022
 

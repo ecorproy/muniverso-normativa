@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Consulta JAPDEVA. Reorganización administrativa, financiera y operativa para asegurar su equilibrio financiero, su sostenibilidad y el cumplimiento de sus objetivos. Análisis ley 9764 “transforma la junta de administración portuaria y de desarrollo económico de la vertiente atlántica de costa rica ("
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22476&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Código de Trabajo; Empleo público municipal"
+
 ---
 # Dictamen C-475-2020
 

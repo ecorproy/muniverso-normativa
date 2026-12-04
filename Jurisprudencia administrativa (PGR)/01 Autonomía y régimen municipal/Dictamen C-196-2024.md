@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "intendente; Ciberseguridad municipal; Seguridad de la información institucional"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24581&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Gobierno digital y gestión documental; Veto y recursos contra acuerdos; Organización administrativa; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-196-2024
 

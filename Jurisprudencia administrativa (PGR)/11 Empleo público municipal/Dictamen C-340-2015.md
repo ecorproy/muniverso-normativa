@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "régimen disciplinario; Régimen disciplinario municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19355&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal"
+
 ---
 # Dictamen C-340-2015
 

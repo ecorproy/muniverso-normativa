@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "cobro judicial; cobro administrativo; Cobro administrativo municipal; Cobro judicial municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22867&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal"
+
 ---
 # Dictamen C-404-2020
 

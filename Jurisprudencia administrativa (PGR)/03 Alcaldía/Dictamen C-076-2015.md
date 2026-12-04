@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Sobre el pago de incapacidad al alcalde"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18795&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía"
+
 ---
 # Dictamen C-076-2015
 

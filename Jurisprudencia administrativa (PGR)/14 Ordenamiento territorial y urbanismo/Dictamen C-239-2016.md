@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Artículo 75.d del Código Municipal. Ley especial para la transferencia de competencias. Atención plena y exclusiva de la red vial cantonal. Coordinación y colaboración interinstitucional. Mantenimiento y construcción de aceras. Red vial nacional"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19736&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-239-2016
 

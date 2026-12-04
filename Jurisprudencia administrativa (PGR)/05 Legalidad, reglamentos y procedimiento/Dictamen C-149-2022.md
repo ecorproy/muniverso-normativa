@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Procedimiento administrativo ordinario; Recursos de revocatoria; caducidad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23481&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Tributación municipal; Concejo Municipal"
+
 ---
 # Dictamen C-149-2022
 

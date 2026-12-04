@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Unión Nacional de Gobiernos Locales; Federaciones de municipalidades"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19882&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Empleo público municipal"
+
 ---
 # Dictamen C-081-2017
 

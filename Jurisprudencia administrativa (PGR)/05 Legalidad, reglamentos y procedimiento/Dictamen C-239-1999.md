@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "licitación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=7509&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Contratación pública"
+
 ---
 # Dictamen C-239-1999
 

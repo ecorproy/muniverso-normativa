@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Nulidad absoluta, evidente y manifiesta -art. 173 de la LGAP-. Inadmisible porque no fue el concejo municipal, sino el alcalde, el que ordenó la apertura y delegó la instrucción del procedimiento ordinario"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24967&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Legalidad, reglamentos y procedimiento; Alcaldía; Veto y recursos contra acuerdos"
+
 ---
 # Dictamen C-099-2025
 

@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Municipalidad de Moravia, vacaciones alcalde y vicealcalde primero, compensación de vacaciones improcedencia mientras se mantenga vigente la relación de servicios con la municipalidad. Procedencia disfrute de vacaciones generadas (acumuladas) en el periodo cuatrienal anterior"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22757&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía; Código de Trabajo"
+
 ---
 # Dictamen C-142-2021
 

@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Municipalidad de Vásquez de Coronado, auditora interna, régimen de prohibición, procedencia del pago de la prohibición establecida en la ley 5867, para la clase de puesto de “analista financiera”, a la luz de lo dispuesto en el manual descriptivo de puestos vigente para la municipalidad de Vásquez d"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19503&param2=0"
 descargado: "2026-12-02"
+fondo: "Control interno, probidad y transparencia; Tributación municipal; Empleo público municipal"
+
 ---
 # Dictamen C-162-2016
 

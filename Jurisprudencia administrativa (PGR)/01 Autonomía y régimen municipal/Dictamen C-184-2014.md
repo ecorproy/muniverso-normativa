@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Regulación de telecomunicaciones. Instalación de antenas celulares. Competencia nacional. Autonomía municipal. Reglamentaciones. No se pueden obstaculizar políticas nacionales ni el acceso a los servicios de telecomunicaciones. Dictámenes de la PGR. Alcance general por constituirse en jurisprudencia"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18442&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Gestión ambiental; Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-184-2014
 

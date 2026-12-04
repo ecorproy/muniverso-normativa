@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Déficit presupuestario"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13143&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Veto y recursos contra acuerdos; Concejo Municipal"
+
 ---
 # Dictamen C-176-2005
 

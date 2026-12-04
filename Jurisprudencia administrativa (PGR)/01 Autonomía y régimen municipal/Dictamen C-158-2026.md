@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "municipalidad; Idoneidad comprobada; Despido con responsabilidad patronal; Despido sin responsabilidad patronal; Ley Marco de Empleo Público"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25573&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Código de Trabajo; Empleo público municipal"
+
 ---
 # Dictamen C-158-2026
 

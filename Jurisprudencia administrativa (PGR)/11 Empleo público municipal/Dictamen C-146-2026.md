@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "salario escolar; Competencias propias municipales; Componentes salariales; Salario global"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25555&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Empleo público (Ley Marco y Ley de Salarios); Código de Trabajo"
+
 ---
 # Dictamen C-146-2026
 

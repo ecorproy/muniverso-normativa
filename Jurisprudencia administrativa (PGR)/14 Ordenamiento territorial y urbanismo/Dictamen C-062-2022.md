@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Zona marítimo terrestre. Zona pública. Permisos de uso en zona pública. Actividades temporales que no impliquen construcciones permanentes, que no impidan uso común ni afecten condiciones naturales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23372&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Desarrollo social, cultura y deporte; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-062-2022
 

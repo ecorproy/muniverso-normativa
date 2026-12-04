@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Salario escolar en municipalidades"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20774&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal"
+
 ---
 # Dictamen C-285-2018
 

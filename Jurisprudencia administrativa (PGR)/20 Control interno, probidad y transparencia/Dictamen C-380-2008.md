@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Recomendaciones de auditoría"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15581&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Organización administrativa"
+
 ---
 # Dictamen C-380-2008
 

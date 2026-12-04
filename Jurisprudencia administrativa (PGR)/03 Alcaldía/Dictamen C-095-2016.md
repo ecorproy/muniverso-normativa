@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Fondo de capitalización laboral. Aplicación a los alcaldes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19391&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía; Código de Trabajo; Credenciales y cargos de elección popular"
+
 ---
 # Dictamen C-095-2016
 

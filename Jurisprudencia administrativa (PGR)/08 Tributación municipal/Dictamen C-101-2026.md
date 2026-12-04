@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "impuesto; Plan vial quinquenal; Administración de áreas verdes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25475&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-101-2026
 

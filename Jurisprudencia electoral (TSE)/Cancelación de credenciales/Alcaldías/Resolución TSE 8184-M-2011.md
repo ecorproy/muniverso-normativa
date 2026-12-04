@@ -17,6 +17,8 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/8184-M-2011.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Credenciales y cargos de elección popular; Alcaldía; Control interno, probidad y transparencia; Empleo público municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Resolución N.° 8184-M-2011 del Tribunal Supremo de Elecciones
 

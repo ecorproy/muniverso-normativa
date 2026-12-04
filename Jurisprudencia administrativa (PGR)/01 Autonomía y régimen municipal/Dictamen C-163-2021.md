@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Municipalidad de Barva. Incumplimiento de requisitos de admisibilidad para el trámite de consultas ante la Procuraduría General de la República. Caso concreto y revisión de actuaciones de la municipalidad -control de legalidad de actuaciones concretas que no resulta procedente"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22769&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Organización administrativa; Código de Trabajo; Concejo Municipal"
+
 ---
 # Dictamen C-163-2021
 

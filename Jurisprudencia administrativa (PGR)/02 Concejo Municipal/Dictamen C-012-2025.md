@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Regidurías suplentes; Convocatoria a sesiones municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24811&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-012-2025
 

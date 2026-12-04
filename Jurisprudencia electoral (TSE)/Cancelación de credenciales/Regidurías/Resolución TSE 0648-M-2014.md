@@ -17,6 +17,8 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/0648-M-2014.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Credenciales y cargos de elección popular; Concejo Municipal"
+
 ---
 # Resolución N.° 0648-M-2014 del Tribunal Supremo de Elecciones
 

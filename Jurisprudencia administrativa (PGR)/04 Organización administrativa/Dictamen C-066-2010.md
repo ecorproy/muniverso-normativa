@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Gestión del despacho de Alcaldía"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16744&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa"
+
 ---
 # Dictamen C-066-2010
 

@@ -9,6 +9,8 @@ temas: "Economía local (tema 36)"
 enlace: ""
 descargado: "2026-11-23"
 fuente: "Texto de SINALEVI aportado por Edward Cortés García el 23 de noviembre de 2026"
+fondo: "Contabilidad, tesorería y patrimonio; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-328-2009
 

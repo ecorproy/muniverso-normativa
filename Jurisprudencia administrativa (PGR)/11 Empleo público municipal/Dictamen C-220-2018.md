@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Profesión liberal definición. Artículo 157 inciso j) código municipal prevé la prohibición a los servidores municipales que ocupen puestos de abogado para el ejercicio liberal de la profesión, excepto en labores de docencia o capacitación y en la atención de asuntos propios del funcionario o de sus "
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20597&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Control interno, probidad y transparencia; Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-220-2018
 

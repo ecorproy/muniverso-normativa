@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Sobre el plan regulador"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18713&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Autonomía y régimen municipal"
+
 ---
 # Dictamen C-037-2015
 

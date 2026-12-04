@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "disponibilidad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20388&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Código de Trabajo; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-054-2018
 

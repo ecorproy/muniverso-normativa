@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "plazo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18981&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Empleo público municipal; Alcaldía"
+
 ---
 # Dictamen C-124-2015
 

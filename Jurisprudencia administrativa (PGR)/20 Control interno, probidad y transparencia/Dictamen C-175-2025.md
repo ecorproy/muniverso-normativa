@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "incompatibilidad; deber de probidad; funcionario público; Autonomía financiera municipal; Planificación estratégica municipal; Régimen de incompatibilidades"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25114&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Empleo público municipal"
+
 ---
 # Dictamen C-175-2025
 

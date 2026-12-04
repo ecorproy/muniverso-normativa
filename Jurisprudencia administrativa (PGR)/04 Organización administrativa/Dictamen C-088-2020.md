@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Asesoría jurídica municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21901&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-088-2020
 

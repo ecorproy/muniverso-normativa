@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Nulidad absoluta, evidente y manifiesta. Contrato de dedicación exclusiva. Profesiones liberales. Reglamento de dedicación exclusiva de la municipalidad de Santa Bárbara"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18142&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Empleo público (Ley Marco y Ley de Salarios); Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-116-2014
 

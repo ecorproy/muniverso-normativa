@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Municipalidad de Turrialba.servicios municipales .distinción entre impuesto sobre los bienes inmuebles y tasas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18888&param2=0"
 descargado: "2026-12-02"
+fondo: "Catastro, valoración y bienes inmuebles; Tributación municipal; Servicios municipales; Gestión ambiental"
+
 ---
 # Dictamen C-017-2015
 

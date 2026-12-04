@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Contribuciones especiales municipales; Distribución interna de competencias"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25177&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-198-2025
 

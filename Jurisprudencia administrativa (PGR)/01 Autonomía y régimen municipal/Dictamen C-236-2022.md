@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Personalidad jurídica municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23965&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Organización administrativa; Presupuesto municipal; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-236-2022
 

@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Duplicidad de cargos públicos. Regidores. Incompatibilidades. Deber de probidad. Deber de abstención"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20626&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-253-2018
 

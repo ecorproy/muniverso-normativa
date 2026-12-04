@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "municipalidad de Coto Brus. “obligatoriedad de los dictámenes o similares emitidos por la procuraduría general de la república; cancelación de tributos por parte de los pobladores de territorios indígenas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20699&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Tributación municipal"
+
 ---
 # Dictamen C-230-2018
 

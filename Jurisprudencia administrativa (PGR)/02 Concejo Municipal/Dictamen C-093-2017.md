@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Gobierno municipal como órgano bifronte (concejo y alcalde municipal) y su necesaria participación, conforme al ámbito específico de sus competencias, en la negociación, celebración y aprobación de convenciones colectivas de trabajo en el ámbito municipal; homologación por ratificación de requisitos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19893&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Alcaldía; Código de Trabajo; Presupuesto municipal"
+
 ---
 # Dictamen C-093-2017
 

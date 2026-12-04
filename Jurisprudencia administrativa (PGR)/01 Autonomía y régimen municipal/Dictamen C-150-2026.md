@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Alcalde; prohibición; Contraloría General; Presupuesto ordinario municipal; Ley Marco de Empleo Público; Salario global; Salario compuesto; competencia"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25566&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Alcaldía; Control interno, probidad y transparencia; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-150-2026
 

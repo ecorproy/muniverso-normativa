@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Liquidación presupuestaria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25016&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-136-2025
 

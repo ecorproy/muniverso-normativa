@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "patrimonio histórico"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24980&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Desarrollo social, cultura y deporte; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-108-2025
 

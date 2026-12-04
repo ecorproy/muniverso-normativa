@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Sobre las facultades del Concejo Municipal respecto del alcalde"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19615&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Alcaldía; Autonomía y régimen municipal"
+
 ---
 # Dictamen C-195-2016
 

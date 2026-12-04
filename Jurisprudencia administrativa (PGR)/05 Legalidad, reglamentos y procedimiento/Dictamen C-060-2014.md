@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Municipalidad de Poás. Publicación de reglamentos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18036&param2=0"
 descargado: "2026-12-02"
+fondo: "Legalidad, reglamentos y procedimiento; Planificación y participación ciudadana; Concejo Municipal"
+
 ---
 # Dictamen C-060-2014
 

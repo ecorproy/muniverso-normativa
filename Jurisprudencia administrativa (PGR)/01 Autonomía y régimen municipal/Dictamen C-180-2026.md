@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Concejo Municipal; concejo municipal de distrito; intendente; Concejo Municipal de Distrito; acto administrativo; Anulación en sede administrativa; Auditoría interna municipal; Acto de adjudicación; Código Municipal costarricense"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25619&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Legalidad, reglamentos y procedimiento; Contratación pública; Control interno, probidad y transparencia; Concejo Municipal"
+
 ---
 # Dictamen C-180-2026
 

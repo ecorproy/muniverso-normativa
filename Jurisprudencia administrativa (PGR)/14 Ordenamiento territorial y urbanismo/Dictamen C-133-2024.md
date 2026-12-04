@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "plan regulador; caminos públicos; red vial cantonal; Red vial cantonal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24483&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-133-2024
 

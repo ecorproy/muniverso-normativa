@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Catastro municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11445&param2=0"
 descargado: "2026-11-17"
+fondo: "Catastro, valoración y bienes inmuebles; Tributación municipal; Licencias comerciales y desarrollo económico; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-259-2002
 

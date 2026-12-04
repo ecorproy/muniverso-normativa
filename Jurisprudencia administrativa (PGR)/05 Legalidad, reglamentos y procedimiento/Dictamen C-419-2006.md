@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "ejecutoriedad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14193&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Empleo público municipal"
+
 ---
 # Dictamen C-419-2006
 

@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Acto administrativo municipal; Elección de la persona alcaldesa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10372&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Concejo Municipal"
+
 ---
 # Dictamen C-093-2001
 

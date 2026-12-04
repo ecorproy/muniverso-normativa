@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Municipalidad de Escazú. Actualización de valor bienes inmuebles. Artículo 16 y 17 ley del impuesto sobre bienes inmuebles"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19626&param2=0"
 descargado: "2026-12-02"
+fondo: "Catastro, valoración y bienes inmuebles; Tributación municipal"
+
 ---
 # Dictamen C-208-2016
 

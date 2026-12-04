@@ -8,6 +8,8 @@ materia: "Contratación pública"
 temas: "Procedimientos de excepción"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16642&param2=0"
 descargado: "2026-11-17"
+fondo: "Contratación pública; Legalidad, reglamentos y procedimiento; Empleo público municipal"
+
 ---
 # Dictamen C-068-2011
 

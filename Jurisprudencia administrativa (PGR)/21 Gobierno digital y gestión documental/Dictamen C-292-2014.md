@@ -8,6 +8,8 @@ materia: "Gobierno digital y gestión documental"
 temas: "Tablas de plazos de conservación; Gestión documental municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18366&param2=0"
 descargado: "2026-11-17"
+fondo: "Gobierno digital y gestión documental; Organización administrativa; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-292-2014
 

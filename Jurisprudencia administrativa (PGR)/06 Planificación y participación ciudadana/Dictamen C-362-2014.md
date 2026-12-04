@@ -8,6 +8,8 @@ materia: "Planificación y participación ciudadana"
 temas: "Plan de desarrollo municipal; Reglamento de sesiones del Concejo; Ejecución de acuerdos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18536&param2=0"
 descargado: "2026-11-17"
+fondo: "Planificación y participación ciudadana; Concejo Municipal; Alcaldía; Autonomía y régimen municipal"
+
 ---
 # Dictamen C-362-2014
 

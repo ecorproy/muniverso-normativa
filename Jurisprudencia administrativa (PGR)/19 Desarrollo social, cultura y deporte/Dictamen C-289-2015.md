@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Ministerio de trabajo y seguridad social.comités cantonales de deportes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19147&param2=0"
 descargado: "2026-12-02"
+fondo: "Desarrollo social, cultura y deporte; Organización administrativa; Tributación municipal"
+
 ---
 # Dictamen C-289-2015
 

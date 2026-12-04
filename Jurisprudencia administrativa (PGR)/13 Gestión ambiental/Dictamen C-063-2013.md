@@ -8,6 +8,8 @@ materia: "Gestión ambiental"
 temas: "Recolección selectiva; Disposición final de residuos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17585&param2=0"
 descargado: "2026-11-17"
+fondo: "Gestión ambiental"
+
 ---
 # Dictamen C-063-2013
 

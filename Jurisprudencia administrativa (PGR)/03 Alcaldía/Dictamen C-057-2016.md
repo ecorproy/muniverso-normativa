@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Municipalidad de Turrubares. Pago del sobresueldo de prohibición a los alcaldes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19343&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-057-2016
 

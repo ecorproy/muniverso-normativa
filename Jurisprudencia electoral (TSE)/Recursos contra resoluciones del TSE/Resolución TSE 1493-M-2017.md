@@ -17,6 +17,8 @@ temas: "Recursos contra resoluciones del TSE"
 enlace: "https://www.tse.go.cr/juris/municipales/1493-M-2017.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Credenciales y cargos de elección popular; Control interno, probidad y transparencia; Amparo electoral y derechos políticos; Gestión ambiental; Ordenamiento territorial y urbanismo"
+
 ---
 # Resolución N.° 1493-M-2017 del Tribunal Supremo de Elecciones
 

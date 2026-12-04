@@ -9,6 +9,8 @@ temas: "Bienes municipales; Ley 10092 (activos ociosos)"
 enlace: ""
 descargado: "2026-11-21"
 fuente: "Texto aportado por Edward Cortés García"
+fondo: "Contabilidad, tesorería y patrimonio; Contratación pública"
+
 ---
 # Dictamen C-172-2023
 

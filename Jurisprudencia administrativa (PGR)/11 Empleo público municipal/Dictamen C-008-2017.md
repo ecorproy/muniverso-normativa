@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "permiso sin goce de salario"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19847&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Alcaldía"
+
 ---
 # Dictamen C-008-2017
 

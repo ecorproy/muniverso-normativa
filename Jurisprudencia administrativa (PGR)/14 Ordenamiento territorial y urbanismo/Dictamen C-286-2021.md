@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "patrimonio histórico; Gestión de patrimonio cultural"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22986&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-286-2021
 

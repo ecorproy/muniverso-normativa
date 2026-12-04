@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Consulta formulada por un regidor. Requisitos de admisibilidad de la consulta. Legitimación de un órgano colegiado para plantear consultas. Las consultas deben plantearse en términos generales. El objeto de la consulta no debe estar relacionado con asuntos de interés particular o personal del funcio"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24673&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-246-2024
 

@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Vigencia de reglamentos locales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24478&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Desarrollo social, cultura y deporte; Planificación y participación ciudadana; Concejo Municipal; Alcaldía"
+
 ---
 # Dictamen C-126-2024
 

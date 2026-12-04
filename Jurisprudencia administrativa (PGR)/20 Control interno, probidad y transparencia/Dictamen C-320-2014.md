@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "control interno; Plan de desarrollo municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18413&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Alcaldía; Concejo Municipal; Autonomía y régimen municipal"
+
 ---
 # Dictamen C-320-2014
 

@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "secretario del concejo; impuesto sobre bienes inmuebles; Impuesto sobre bienes inmuebles"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23853&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Catastro, valoración y bienes inmuebles; Tributación municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-059-2023
 

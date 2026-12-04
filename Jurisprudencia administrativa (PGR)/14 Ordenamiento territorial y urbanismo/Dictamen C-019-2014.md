@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Visado municipal de planos. Zona marítimo terrestre"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17921&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-019-2014
 

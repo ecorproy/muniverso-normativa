@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Aplicabilidad de la multa por la omisión o presentación tardía de la declaración de bienes inmuebles establecida en el artículo 17 de la ley de impuesto sobre bienes inmuebles"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19572&param2=0"
 descargado: "2026-12-02"
+fondo: "Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-181-2016
 

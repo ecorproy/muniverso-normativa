@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Estatuto del personal municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=4159&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal"
+
 ---
 # Dictamen C-175-1990
 

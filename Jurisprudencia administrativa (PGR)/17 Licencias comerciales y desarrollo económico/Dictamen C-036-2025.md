@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Encadenamientos productivos locales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24837&param2=0"
 descargado: "2026-11-17"
+fondo: "Licencias comerciales y desarrollo económico; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-036-2025
 

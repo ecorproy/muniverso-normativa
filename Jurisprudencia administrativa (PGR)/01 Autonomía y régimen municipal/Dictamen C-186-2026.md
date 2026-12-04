@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Alcalde; carrera profesional; municipalidad; Componentes salariales; Ley Marco de Empleo Público; Derechos de vía"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25601&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-186-2026
 

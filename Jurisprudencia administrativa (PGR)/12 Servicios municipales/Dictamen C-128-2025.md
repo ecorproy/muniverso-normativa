@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Prestación de servicios municipales; Plan anual de auditoría"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25022&param2=0"
 descargado: "2026-11-17"
+fondo: "Servicios municipales"
+
 ---
 # Dictamen C-128-2025
 

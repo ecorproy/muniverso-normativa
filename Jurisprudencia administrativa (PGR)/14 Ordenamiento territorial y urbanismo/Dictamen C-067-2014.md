@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Planes reguladores. Autorización municipal. Aguas subterráneas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18004&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-067-2014
 

@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Administración tributaria municipal. Tribunal fiscal administrativo. Contribuyentes. Impuestos. Declaración de bienes inmuebles. Procedimiento de cobro de multas. Recurso de apelación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23277&param2=0"
 descargado: "2026-12-02"
+fondo: "Catastro, valoración y bienes inmuebles; Tributación municipal"
+
 ---
 # Dictamen C-078-2022
 

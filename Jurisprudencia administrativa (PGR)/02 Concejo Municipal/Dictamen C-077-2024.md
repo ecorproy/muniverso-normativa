@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Consulta formulada por un regidor. Requisitos de admisibilidad de la consulta. Legitimación de un órgano colegiado para plantear consultas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24372&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-077-2024
 

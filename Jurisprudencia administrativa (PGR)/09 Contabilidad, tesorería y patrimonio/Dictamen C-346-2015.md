@@ -8,6 +8,8 @@ materia: "Contabilidad, tesorería y patrimonio"
 temas: "Áreas silvestres protegidas. Patrimonio natural del estado. Ejercicio de competencias municipales en áreas silvestres protegidas. Potestad de planificación territorial de las áreas silvestres protegidas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19204&param2=0"
 descargado: "2026-12-02"
+fondo: "Contabilidad, tesorería y patrimonio; Gestión ambiental; Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-346-2015
 

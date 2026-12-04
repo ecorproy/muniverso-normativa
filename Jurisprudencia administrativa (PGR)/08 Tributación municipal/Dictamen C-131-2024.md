@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "impuesto sobre bienes inmuebles; bienes demaniales; Auditoría interna municipal; Impuesto sobre bienes inmuebles; Tasas por servicios municipales; Gestión de morosidad; Prestación de servicios municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24470&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Servicios municipales; Catastro, valoración y bienes inmuebles; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-131-2024
 

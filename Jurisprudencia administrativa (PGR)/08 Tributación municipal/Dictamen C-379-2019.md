@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Declaraciones tributarias municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21754&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Control interno, probidad y transparencia; Contabilidad, tesorería y patrimonio"
+
 ---
 # Dictamen C-379-2019
 

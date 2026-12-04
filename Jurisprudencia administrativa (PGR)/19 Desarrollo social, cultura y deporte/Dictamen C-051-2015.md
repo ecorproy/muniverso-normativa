@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Desarrollo cultural local"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18768&param2=0"
 descargado: "2026-11-17"
+fondo: "Desarrollo social, cultura y deporte; Organización administrativa; Gestión ambiental; Concejo Municipal"
+
 ---
 # Dictamen C-051-2015
 

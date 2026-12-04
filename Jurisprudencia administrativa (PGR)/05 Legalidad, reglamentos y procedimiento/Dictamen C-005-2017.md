@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Potestad reglamentaria municipal; carrera profesional"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19815&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Empleo público municipal"
+
 ---
 # Dictamen C-005-2017
 

@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Nulidad absoluta, evidente y manifiesta. Artículo 173 LGAP. Licencia municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23297&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico"
+
 ---
 # Dictamen C-088-2022
 

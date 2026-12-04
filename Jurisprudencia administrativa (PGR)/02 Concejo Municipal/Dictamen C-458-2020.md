@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Otorgamiento licencias para la comercialización de bebidas con contenido alcohólico. Potestad reglamentaria municipal. Atribución del Concejo Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22466&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Tributación municipal; Alcaldía"
+
 ---
 # Dictamen C-458-2020
 

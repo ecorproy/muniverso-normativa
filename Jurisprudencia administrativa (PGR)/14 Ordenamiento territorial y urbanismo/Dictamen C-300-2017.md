@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Principio de jerarquía normativa. Visado previo del INVU en materia de urbanización y fraccionamientos con fines de urbanización"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20256&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-300-2017
 

@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Financiamiento de conservación vial"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24705&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública; Control interno, probidad y transparencia; Organización administrativa"
+
 ---
 # Dictamen C-259-2024
 

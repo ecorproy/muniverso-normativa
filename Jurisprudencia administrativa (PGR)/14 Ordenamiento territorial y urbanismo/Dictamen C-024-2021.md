@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "uso de suelo; Planificación del uso del suelo; Evaluación de impacto cantonal; Certificados de uso de suelo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22547&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Gestión ambiental"
+
 ---
 # Dictamen C-024-2021
 

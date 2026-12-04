@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "órgano director"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20537&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Empleo público municipal"
+
 ---
 # Dictamen C-174-2018
 

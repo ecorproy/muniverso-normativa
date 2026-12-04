@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Gerencias municipales; Organización de cuerpos policiales locales; Organización de direcciones municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25430&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Catastro, valoración y bienes inmuebles; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-088-2026
 

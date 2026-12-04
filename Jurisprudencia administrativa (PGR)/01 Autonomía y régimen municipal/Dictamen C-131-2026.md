@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Alcalde; Evaluación del desempeño; Asesoría técnica institucional; Despido con responsabilidad patronal; Salario global; Despido sin responsabilidad patronal; Salario compuesto"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25540&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-131-2026
 

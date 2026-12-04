@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Municipalidad de Acosta. Reconsideración dictamen C-083-2022 del 21 de abril del 2022.tarifa de impuestos municipales. Instalación de anuncios y rótulos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24940&param2=0"
 descargado: "2026-12-02"
+fondo: "Tributación municipal"
+
 ---
 # Dictamen C-043-2023
 

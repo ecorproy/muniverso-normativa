@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Federación de municipalidades de Heredia. Reforma de estatuto de la federación. Órgano competente"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20646&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Control interno, probidad y transparencia; Alcaldía; Concejo Municipal"
+
 ---
 # Dictamen C-186-2018
 

@@ -16,6 +16,8 @@ descriptores: "Veto de acuerdo municipal, Tribunal Contencioso Administrativo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-730916"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Alcaldía"
+
 ---
 # Resolución N.° 427-2017 — Tribunal Contencioso Administrativo Sección III
 

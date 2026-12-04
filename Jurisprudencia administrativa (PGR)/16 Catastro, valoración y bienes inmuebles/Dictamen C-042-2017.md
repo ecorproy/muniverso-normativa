@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Instituto Nacional de Vivienda y Urbanismo. ley Orgánica del INVU N° 1788. aplicación y alcances del artículo 38, inciso a). impuesto nacional por bienes inmuebles propiedad de la institución"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19834&param2=0"
 descargado: "2026-12-02"
+fondo: "Catastro, valoración y bienes inmuebles; Tributación municipal"
+
 ---
 # Dictamen C-042-2017
 

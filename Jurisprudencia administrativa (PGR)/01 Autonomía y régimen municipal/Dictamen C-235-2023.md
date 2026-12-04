@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "dietas; Síndicos municipales; Presupuesto ordinario municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24153&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Presupuesto municipal; Concejo Municipal; Alcaldía; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-235-2023
 

@@ -9,6 +9,8 @@ temas: "Retención del 2% (Ley del Impuesto sobre la Renta, art. 23, inciso g); 
 enlace: ""
 descargado: "2026-11-21"
 fuente: "Texto aportado por Edward Cortés García"
+fondo: "Tributación municipal"
+
 ---
 # Dictamen C-197-2012
 

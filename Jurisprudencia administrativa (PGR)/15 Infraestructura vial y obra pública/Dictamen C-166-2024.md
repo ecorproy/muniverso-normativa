@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Construcción de aceras"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24546&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-166-2024
 

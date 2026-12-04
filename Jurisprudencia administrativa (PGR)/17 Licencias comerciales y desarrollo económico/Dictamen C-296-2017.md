@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Municipalidad de Moravia. Impuesto de patente comercial. Instituto Costarricense de Electricidad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20215&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico; Tributación municipal"
+
 ---
 # Dictamen C-296-2017
 

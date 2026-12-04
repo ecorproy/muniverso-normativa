@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Presidencia del Concejo Municipal; Vicepresidencia del Concejo Municipal; Concejos de distrito"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25377&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Empleo público municipal"
+
 ---
 # Dictamen C-077-2025
 

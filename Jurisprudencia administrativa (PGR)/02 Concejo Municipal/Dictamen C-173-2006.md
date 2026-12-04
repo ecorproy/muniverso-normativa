@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Control político municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13833&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-173-2006
 

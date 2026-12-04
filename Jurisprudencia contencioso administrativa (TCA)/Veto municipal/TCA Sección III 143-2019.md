@@ -16,6 +16,8 @@ descriptores: "Recurso no jerárquico en materia municipal, Veto de acuerdo muni
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-910812"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Catastro, valoración y bienes inmuebles; Alcaldía"
+
 ---
 # Resolución N.° 143-2019 — Tribunal Contencioso Administrativo Sección III
 

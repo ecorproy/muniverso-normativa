@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "nepotismo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19293&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Desarrollo social, cultura y deporte; Concejo Municipal; Gestión ambiental; Empleo público municipal"
+
 ---
 # Dictamen C-055-2016
 

@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Ley especial. Transferencia de competencias. Atención plena y exclusiva de la red vial cantonal. Artículo 75.d del código municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19728&param2=0"
 descargado: "2026-12-02"
+fondo: "Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-188-2016
 

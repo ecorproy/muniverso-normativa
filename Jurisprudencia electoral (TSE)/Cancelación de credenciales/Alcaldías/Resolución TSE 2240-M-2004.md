@@ -17,6 +17,8 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/2240-M-2004.HTM"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Credenciales y cargos de elección popular; Gestión ambiental; Ordenamiento territorial y urbanismo; Legalidad, reglamentos y procedimiento; Alcaldía"
+
 ---
 # Resolución N.° 2240-M-2004 del Tribunal Supremo de Elecciones
 

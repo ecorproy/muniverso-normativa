@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "espectáculos públicos; Regulación de espectáculos públicos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19953&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal"
+
 ---
 # Dictamen C-148-2017
 

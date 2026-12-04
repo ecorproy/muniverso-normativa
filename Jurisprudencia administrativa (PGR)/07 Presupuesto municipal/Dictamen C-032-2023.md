@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Estimación de ingresos municipales; Superávit libre"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23804&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Contabilidad, tesorería y patrimonio; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-032-2023
 

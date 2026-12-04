@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Bibliotecas públicas municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14546&param2=0"
 descargado: "2026-11-17"
+fondo: "Desarrollo social, cultura y deporte; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-162-2007
 

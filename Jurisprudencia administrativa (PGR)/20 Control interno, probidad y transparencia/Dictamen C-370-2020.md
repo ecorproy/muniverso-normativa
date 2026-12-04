@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "control interno; Recomendaciones de auditoría"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22340&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Organización administrativa; Contratación pública"
+
 ---
 # Dictamen C-370-2020
 

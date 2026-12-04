@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Clasificador por objeto del gasto; Administración de contratos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18861&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Código de Trabajo"
+
 ---
 # Dictamen C-148-O-2015
 

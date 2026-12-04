@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Reconsideración de dictámenes PGR. Requisitos. Interés público. No es una vía recursiva. Asuntos excepcionales. Instituciones autónomas. Autonomía acentuada con asiento constitucional. Universidades y municipalidades. Interpretación de las normas. Métodos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23527&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-178-2022
 

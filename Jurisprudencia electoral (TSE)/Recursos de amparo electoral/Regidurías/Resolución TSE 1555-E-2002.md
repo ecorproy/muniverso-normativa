@@ -17,6 +17,8 @@ temas: "Recursos de amparo electoral"
 enlace: "https://www.tse.go.cr/juris/municipales/1555-E-2002.HTM"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Amparo electoral y derechos políticos"
+
 ---
 # Resolución N.° 1555-E-2002 del Tribunal Supremo de Elecciones
 

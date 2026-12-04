@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Pensiones del magisterio nacional. Imposibilidad de percibir simultáneamente salario y pensión. Excepciones. Banda municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20873&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-328-2018
 

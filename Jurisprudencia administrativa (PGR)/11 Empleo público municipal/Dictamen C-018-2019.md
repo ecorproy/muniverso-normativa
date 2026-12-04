@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Salario escolar; retenciones salariales; autonomía municipal (Municipalidad de San Ramón)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21040&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal"
+
 ---
 # Dictamen C-018-2019
 

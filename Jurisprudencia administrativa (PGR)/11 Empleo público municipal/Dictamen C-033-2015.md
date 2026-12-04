@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Acueducto. Pozo. Perforación. Permiso de uso. Donación. Bienes públicos. Contraloría General de la República. Instituto nacional de aprendizaje. Instituto de fomento y asesoría municipal. Préstamo. Criterio legal. Caso concreto"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18721&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Control interno, probidad y transparencia; Contabilidad, tesorería y patrimonio; Contratación pública"
+
 ---
 # Dictamen C-033-2015
 

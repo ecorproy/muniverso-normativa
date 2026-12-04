@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Municipalidad de Atenas. Proceso de lesividad. Conducta administrativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18065&param2=0"
 descargado: "2026-12-02"
+fondo: "Legalidad, reglamentos y procedimiento; Control interno, probidad y transparencia; Concejo Municipal"
+
 ---
 # Dictamen C-087-2014
 

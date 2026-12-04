@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Regulación del estacionamiento cantonal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17389&param2=0"
 descargado: "2026-11-17"
+fondo: "Servicios municipales; Tributación municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-276-2012
 

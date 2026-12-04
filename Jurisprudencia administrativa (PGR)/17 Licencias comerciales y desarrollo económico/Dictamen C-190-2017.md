@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Otorgamiento de patentes; Patentes de licores"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20062&param2=0"
 descargado: "2026-11-17"
+fondo: "Licencias comerciales y desarrollo económico"
+
 ---
 # Dictamen C-190-2017
 

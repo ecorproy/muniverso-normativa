@@ -17,6 +17,8 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/1011-M-2007.HTM"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Credenciales y cargos de elección popular; Partidos y procesos internos; Concejo Municipal"
+
 ---
 # Resolución N.° 1011-M-2007 del Tribunal Supremo de Elecciones
 

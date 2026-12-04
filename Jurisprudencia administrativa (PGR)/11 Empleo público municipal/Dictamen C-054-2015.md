@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "zonaje"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18733&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Legalidad, reglamentos y procedimiento; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-054-2015
 

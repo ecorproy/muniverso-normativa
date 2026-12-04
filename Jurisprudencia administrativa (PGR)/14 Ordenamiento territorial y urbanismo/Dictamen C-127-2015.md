@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Fraccionamientos. Urbanismo. Limitaciones a la propiedad urbanística. Plan regional de desarrollo urbano de la gran area metropolitana. Visado"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18856&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-127-2015
 

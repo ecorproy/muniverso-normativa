@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "fondos públicos; Financiamiento de conservación vial"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21768&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-338-2019
 

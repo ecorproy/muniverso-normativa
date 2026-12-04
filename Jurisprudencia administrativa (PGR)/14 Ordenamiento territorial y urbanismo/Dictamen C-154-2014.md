@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Municipalidad de San Carlos. Visado municipal de fraccionamiento o segregación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18118&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Empleo público municipal"
+
 ---
 # Dictamen C-154-2014
 

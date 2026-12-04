@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Sobre la integración del Comité Cantonal de Deportes y Recreación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19906&param2=0"
 descargado: "2026-12-02"
+fondo: "Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-025-2017
 

@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Personalidad jurídica municipal; Formulación presupuestaria municipal; Principio de universalidad presupuestaria; Fiscalización de subvenciones comunales; Organización de direcciones municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25476&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Desarrollo social, cultura y deporte; Organización administrativa"
+
 ---
 # Dictamen C-081-2026
 

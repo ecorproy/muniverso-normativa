@@ -8,6 +8,8 @@ materia: "Seguridad y gestión del riesgo"
 temas: "Municipalidad de Heredia.aplicación del transitorio i de la ley n° 8794 del 12 de enero de 2010"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19194&param2=0"
 descargado: "2026-12-02"
+fondo: "Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-331-2015
 

@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Relaciones intermunicipales; Clasificador por objeto del gasto; Administración de contratos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18399&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Alcaldía; Empleo público municipal"
+
 ---
 # Dictamen C-309-2014
 

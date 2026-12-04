@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Municipalidad de Abangares.tributos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18875&param2=0"
 descargado: "2026-12-02"
+fondo: "Tributación municipal"
+
 ---
 # Dictamen C-143-2015
 

@@ -9,6 +9,8 @@ temas: "Alcances del secreto de Estado (CP art. 30)"
 enlace: ""
 descargado: "2026-11-25"
 fuente: "Texto de SINALEVI aportado por Edward Cortés García el 25 de noviembre de 2026"
+fondo: "Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-249-1980
 

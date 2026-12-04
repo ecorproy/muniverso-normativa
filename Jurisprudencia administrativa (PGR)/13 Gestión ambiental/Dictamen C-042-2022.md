@@ -8,6 +8,8 @@ materia: "Gestión ambiental"
 temas: "Biodiversidad urbana"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23204&param2=0"
 descargado: "2026-11-17"
+fondo: "Gestión ambiental; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-042-2022
 

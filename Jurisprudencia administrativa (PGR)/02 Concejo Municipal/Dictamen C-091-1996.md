@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Recursos contra acuerdos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=8639&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Catastro, valoración y bienes inmuebles; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-091-1996
 

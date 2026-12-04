@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Firmeza de los acuerdos municipales; Mayorías calificadas en el Concejo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23624&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-243-2022
 

@@ -8,6 +8,8 @@ materia: "Seguridad y gestión del riesgo"
 temas: "Gestión de cámaras municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15424&param2=0"
 descargado: "2026-11-17"
+fondo: "Seguridad y gestión del riesgo; Tributación municipal; Organización administrativa; Desarrollo social, cultura y deporte; Presupuesto municipal"
+
 ---
 # Dictamen C-330-2008
 

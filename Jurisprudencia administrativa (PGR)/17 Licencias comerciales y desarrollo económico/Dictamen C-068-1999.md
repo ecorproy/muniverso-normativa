@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Patentes de actividades lucrativas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=7877&param2=0"
 descargado: "2026-11-17"
+fondo: "Licencias comerciales y desarrollo económico; Legalidad, reglamentos y procedimiento; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-068-1999
 

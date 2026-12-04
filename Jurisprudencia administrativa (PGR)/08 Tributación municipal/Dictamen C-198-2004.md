@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "intereses moratorios"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12616&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal"
+
 ---
 # Dictamen C-198-2004
 

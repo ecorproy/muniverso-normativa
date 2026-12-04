@@ -9,6 +9,8 @@ temas: "Red Nacional de Cuido; continuidad de los subsidios; no regresividad"
 enlace: ""
 descargado: "2026-11-23"
 fuente: "Texto del SCIJ aportado por Edward Cortés García"
+fondo: "Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-214-2021
 

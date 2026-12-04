@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Pavimentación de calles cantonales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=3397&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública; Gestión ambiental; Tributación municipal; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-176-1997
 

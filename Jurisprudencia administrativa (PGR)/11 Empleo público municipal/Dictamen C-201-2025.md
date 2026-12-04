@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Permisos sin goce de salario; Permisos con goce de salario; Administración de terminales municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25128&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-201-2025
 

@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "regidores"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18374&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-303-2014
 

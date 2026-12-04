@@ -17,6 +17,8 @@ temas: "Recursos de amparo electoral"
 enlace: "https://www.tse.go.cr/juris/relevantes/3803-E1-2017.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Amparo electoral y derechos políticos; Alcaldía; Catastro, valoración y bienes inmuebles; Concejo Municipal; Gestión ambiental"
+
 ---
 # Resolución N.° 3803-E1-2017 del Tribunal Supremo de Elecciones
 

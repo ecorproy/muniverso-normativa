@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Clasificadores presupuestarios"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16790&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Tributación municipal"
+
 ---
 # Dictamen C-184-2011
 

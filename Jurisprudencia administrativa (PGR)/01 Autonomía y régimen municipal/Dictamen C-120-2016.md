@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Pago de dietas. Miembros del consejo directivo. Federación de municipalidades de Heredia. Suplentes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19559&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Concejo Municipal; Presupuesto municipal"
+
 ---
 # Dictamen C-120-2016
 

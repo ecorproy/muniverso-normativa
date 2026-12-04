@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Conflictos de competencia administrativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13125&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-155-2005
 

@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Sobresueldo de riesgo; recolección de basura; jornada extraordinaria permanente"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21033&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Servicios municipales; Código de Trabajo"
+
 ---
 # Dictamen C-040-2019
 

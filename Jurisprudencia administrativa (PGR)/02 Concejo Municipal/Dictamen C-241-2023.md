@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Zona marítimo terrestre. Permisos de uso en reglamentos emitidos por concejos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24141&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Ordenamiento territorial y urbanismo; Gestión ambiental"
+
 ---
 # Dictamen C-241-2023
 

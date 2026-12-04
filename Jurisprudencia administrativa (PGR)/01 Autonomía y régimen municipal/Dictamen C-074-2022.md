@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "vicealcalde"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23393&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-074-2022
 

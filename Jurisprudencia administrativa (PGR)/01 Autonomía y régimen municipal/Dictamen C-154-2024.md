@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "policía municipal; Patrimonio municipal; Parquímetros municipales; Policía municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24721&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Seguridad y gestión del riesgo; Gestión ambiental; Legalidad, reglamentos y procedimiento; Contratación pública"
+
 ---
 # Dictamen C-154-2024
 

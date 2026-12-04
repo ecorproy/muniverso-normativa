@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Competencias de la Alcaldía"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16252&param2=0"
 descargado: "2026-11-17"
+fondo: "Alcaldía; Ordenamiento territorial y urbanismo; Concejo Municipal; Veto y recursos contra acuerdos; Tributación municipal"
+
 ---
 # Dictamen C-028-2010
 

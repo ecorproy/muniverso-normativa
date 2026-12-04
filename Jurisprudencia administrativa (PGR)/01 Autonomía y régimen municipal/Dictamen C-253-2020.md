@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Ley 9329, Ley especial para la transferencia de competencias. Ley 9660, ley de movilidad y seguridad ciclística. Ley 8114 ley de simplificación y eficiencia tributarias. Artículos 84 y 85 del código municipal. Obligación de construcción y mantenimiento de aceras"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22106&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-253-2020
 

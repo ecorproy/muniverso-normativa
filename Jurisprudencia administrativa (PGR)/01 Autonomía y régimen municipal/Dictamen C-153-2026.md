@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Concejo Municipal; Salario global; Salario compuesto"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25569&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Concejo Municipal; Alcaldía"
+
 ---
 # Dictamen C-153-2026
 

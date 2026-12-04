@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Formulación presupuestaria municipal; Programas presupuestarios municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23954&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Organización administrativa; Código de Trabajo"
+
 ---
 # Dictamen C-124-2023
 

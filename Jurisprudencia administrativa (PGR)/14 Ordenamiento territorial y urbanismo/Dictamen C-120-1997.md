@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "contaminación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=8971&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Gestión ambiental"
+
 ---
 # Dictamen C-120-1997
 

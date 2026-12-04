@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Formulación presupuestaria municipal; Compromisos presupuestarios; Metas institucionales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23448&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal"
+
 ---
 # Dictamen C-140-2022
 

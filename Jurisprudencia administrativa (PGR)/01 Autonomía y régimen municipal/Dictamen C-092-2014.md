@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Consulta sobre la aplicación del término Municipalidad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18052&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Ordenamiento territorial y urbanismo; Concejo Municipal"
+
 ---
 # Dictamen C-092-2014
 

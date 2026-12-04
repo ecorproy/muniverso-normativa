@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Municipalidad de San Carlos. Admisibilidad consulta. Caso concreto"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18800&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Empleo público municipal"
+
 ---
 # Dictamen C-065-2015
 

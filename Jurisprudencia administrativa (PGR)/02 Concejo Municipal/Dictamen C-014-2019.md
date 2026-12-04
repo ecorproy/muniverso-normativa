@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Admisibilidad; legitimación del concejo municipal para consultar"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20979&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-014-2019
 

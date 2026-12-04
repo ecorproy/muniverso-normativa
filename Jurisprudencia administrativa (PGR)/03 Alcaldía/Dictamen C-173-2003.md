@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Elección de la persona alcaldesa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12152&param2=0"
 descargado: "2026-11-17"
+fondo: "Alcaldía; Control interno, probidad y transparencia; Concejo Municipal"
+
 ---
 # Dictamen C-173-2003
 

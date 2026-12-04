@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Desarrollo cultural local; Distribución interna de competencias"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24149&param2=0"
 descargado: "2026-11-17"
+fondo: "Desarrollo social, cultura y deporte; Gestión ambiental"
+
 ---
 # Dictamen C-248-2023
 

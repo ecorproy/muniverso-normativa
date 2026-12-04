@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Municipalidad de Santa Cruz. Jerarquía Normativa. Convención colectiva"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18070&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Código de Trabajo"
+
 ---
 # Dictamen C-097-2014
 

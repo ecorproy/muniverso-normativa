@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "En orden a la posibilidad legal de nombrar suplentes de los representantes de la asociación de concesionarios del depósito libre de Golfito, Poder Ejecutivo y de las municipalidades en la junta directiva de la JUDESUR. Instituto de la suplencia; abstención como causal de suplencia. Quorum estructura"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22751&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Concejo Municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-134-2021
 

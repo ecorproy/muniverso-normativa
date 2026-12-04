@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Instrumento de Planificación. Plan maestro. Plan regulador costero. Reglamento a la ley de concesión y operación de marinas y atracaderos turísticos. Ley de zona marítimo terrestre. Propiedades privadas aledañas. Potestad expropiatoria. Ley de concesión y operación de marinas y atracaderos turístico"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22180&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Gestión ambiental"
+
 ---
 # Dictamen C-307-2020
 

@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "prohibición; Gerencias municipales; Principio de legalidad administrativa; Componentes salariales; Conflictos de interés en el Concejo; Salario compuesto"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25517&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Control interno, probidad y transparencia; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-119-2026
 

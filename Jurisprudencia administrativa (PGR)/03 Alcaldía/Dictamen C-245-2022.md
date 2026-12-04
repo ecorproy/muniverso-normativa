@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Alcaldía Municipal de Alajuela. Asociaciones cooperativas. Declaración de utilidad pública por el legislador. Impuesto sobre los bienes inmuebles. Supuesto de no sujeción. Diferencia con la exención tributaria. Ley de asociaciones cooperativas. Artículo 63 del código de normas y procedimientos tribu"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23619&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía; Catastro, valoración y bienes inmuebles; Tributación municipal"
+
 ---
 # Dictamen C-245-2022
 

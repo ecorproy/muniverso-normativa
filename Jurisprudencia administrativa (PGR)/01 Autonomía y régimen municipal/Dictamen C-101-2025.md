@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Intereses y servicios locales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24968&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Alcaldía"
+
 ---
 # Dictamen C-101-2025
 

@@ -16,6 +16,8 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1135699"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos; Alcaldía; Contratación pública"
+
 ---
 # Resolución N.° 292-2022 — Tribunal Contencioso Administrativo Sección III
 

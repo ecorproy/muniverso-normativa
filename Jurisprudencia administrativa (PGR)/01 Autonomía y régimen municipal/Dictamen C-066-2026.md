@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "comité cantonal de deportes; Comités cantonales de deportes y recreación; Conflictos de interés en el Concejo; Financiamiento del deporte cantonal; Recreación comunitaria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25362&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-066-2026
 

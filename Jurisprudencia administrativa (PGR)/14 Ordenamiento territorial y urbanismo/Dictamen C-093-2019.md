@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Tarifa por la certificación de uso de suelo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21178&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-093-2019
 

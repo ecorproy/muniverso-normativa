@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "nulidad absoluta evidente y manifiesta"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16135&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Empleo público municipal"
+
 ---
 # Dictamen C-324-2009
 

@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "secretario del concejo; Contabilidad municipal; Auditoría interna municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22980&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Legalidad, reglamentos y procedimiento; Empleo público municipal; Concejo Municipal; Organización administrativa"
+
 ---
 # Dictamen C-285-2021
 

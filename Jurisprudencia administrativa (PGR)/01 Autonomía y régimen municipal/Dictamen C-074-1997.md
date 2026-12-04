@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "ventas ambulantes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=2919&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Licencias comerciales y desarrollo económico; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-074-1997
 

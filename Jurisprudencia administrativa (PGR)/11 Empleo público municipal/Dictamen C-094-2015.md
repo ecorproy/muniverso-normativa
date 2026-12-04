@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "aguinaldo; auditor municipal; Gestión de aseo de vías"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18808&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Servicios municipales; Alcaldía; Ordenamiento territorial y urbanismo; Tributación municipal"
+
 ---
 # Dictamen C-094-2015
 

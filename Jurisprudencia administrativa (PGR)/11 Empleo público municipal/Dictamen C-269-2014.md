@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Régimen de prohibición a abogados municipales. Requisitos para que proceda el pago"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18344&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal"
+
 ---
 # Dictamen C-269-2014
 

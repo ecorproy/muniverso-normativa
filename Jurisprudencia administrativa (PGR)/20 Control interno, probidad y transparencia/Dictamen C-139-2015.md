@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Municipalidad de Tarrazú. Nulidad absoluta evidente y manifiesta. Prohibición. Compensación económica. Ley contra la corrupción y el enriquecimiento ilícito en la función pública. Inexistencia de nulidad absoluta, evidente y manifiesta"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18874&param2=0"
 descargado: "2026-12-02"
+fondo: "Control interno, probidad y transparencia; Legalidad, reglamentos y procedimiento; Concejo Municipal"
+
 ---
 # Dictamen C-139-2015
 

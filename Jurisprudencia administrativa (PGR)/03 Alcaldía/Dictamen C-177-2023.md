@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Dirección estratégica institucional; Registro de activos fijos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24060&param2=0"
 descargado: "2026-11-17"
+fondo: "Alcaldía; Contratación pública; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-177-2023
 

@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Consulta sobre la comparecencia y firma del alcalde las escrituras de traspaso que se establece la ley 4919"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18674&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía"
+
 ---
 # Dictamen C-004-2015
 

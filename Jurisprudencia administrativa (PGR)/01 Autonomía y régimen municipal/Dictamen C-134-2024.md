@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Régimen constitucional municipal; Reglamentos autónomos de organización; Reglamentos autónomos de servicio"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24489&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Organización administrativa; Código de Trabajo; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-134-2024
 

@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "planificación urbana; Renovación urbana"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22965&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-271-2021
 

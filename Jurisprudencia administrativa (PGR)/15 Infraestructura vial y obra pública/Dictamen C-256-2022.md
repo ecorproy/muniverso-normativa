@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Alcantarillado pluvial"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23649&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública; Ley 7789 (ESPH)"
+
 ---
 # Dictamen C-256-2022
 

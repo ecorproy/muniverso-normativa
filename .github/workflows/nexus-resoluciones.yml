@@ -33,6 +33,9 @@ jobs:
         env:
           MINUTOS: "40"
         run: python herramientas/nexus_resoluciones.py --max 40 --pausa 8 | tee herramientas/ultimo_nexus.md
+      - name: Clasificar por el fondo (tesauro)
+        if: always()
+        run: python herramientas/tesauro.py
       - name: Guardar cambios
         if: always()
         run: |

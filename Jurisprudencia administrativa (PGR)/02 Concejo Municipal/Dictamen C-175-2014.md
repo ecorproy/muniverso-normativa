@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Asesores de las comisiones municipales. Obligación de asistencia. No procede pago alguno por ello"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18186&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Empleo público municipal"
+
 ---
 # Dictamen C-175-2014
 

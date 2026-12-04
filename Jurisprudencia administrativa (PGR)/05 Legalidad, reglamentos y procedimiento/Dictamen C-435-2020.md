@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "fideicomiso"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22458&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-435-2020
 

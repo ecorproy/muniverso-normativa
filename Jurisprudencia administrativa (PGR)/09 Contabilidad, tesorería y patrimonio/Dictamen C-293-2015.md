@@ -8,6 +8,8 @@ materia: "Contabilidad, tesorería y patrimonio"
 temas: "Cuentas por cobrar municipales; Custodia de valores públicos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19121&param2=0"
 descargado: "2026-11-17"
+fondo: "Contabilidad, tesorería y patrimonio"
+
 ---
 # Dictamen C-293-2015
 

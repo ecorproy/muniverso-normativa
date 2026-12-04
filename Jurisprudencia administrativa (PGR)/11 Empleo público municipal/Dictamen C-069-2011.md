@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Períodos de prueba; Régimen de empleo público municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16643&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Alcaldía; Código de Trabajo"
+
 ---
 # Dictamen C-069-2011
 

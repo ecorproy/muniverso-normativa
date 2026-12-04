@@ -8,6 +8,8 @@ materia: "Planificación y participación ciudadana"
 temas: "Consejos de distrito"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20518&param2=0"
 descargado: "2026-11-17"
+fondo: "Planificación y participación ciudadana; Concejo Municipal; Credenciales y cargos de elección popular"
+
 ---
 # Dictamen C-132-2018
 

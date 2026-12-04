@@ -9,6 +9,8 @@ temas: "Supuesta antinomia entre los arts. 37 a 40 de la Ley N.° 10 y los arts.
 enlace: ""
 descargado: "2026-11-26"
 fuente: "Texto de SINALEVI aportado por Edward Cortés García el 26 de noviembre de 2026"
+fondo: "Tributación municipal; Licencias comerciales y desarrollo económico"
+
 ---
 # Opinión jurídica OJ-090-2026
 

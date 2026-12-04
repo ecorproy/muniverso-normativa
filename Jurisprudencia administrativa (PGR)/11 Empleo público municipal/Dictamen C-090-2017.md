@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Municipalidad de Turrialba. Pluses salariales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19901&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Empleo público (Ley Marco y Ley de Salarios); Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-090-2017
 

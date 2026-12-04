@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Nulidad absoluta, evidente y manifiesta. Lesividad. Órgano municipal encargado de declarar la nulidad absoluta, evidente y manifiesta. Órgano municipal encargado de declarar la lesividad de un acto. Órgano municipal encargado de ejecutar lo resuelto por el concejo municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20090&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Legalidad, reglamentos y procedimiento; Alcaldía"
+
 ---
 # Dictamen C-259-2016
 

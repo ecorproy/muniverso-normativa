@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Nulidad absoluta, evidente y manifiesta. Artículo 173 de la ley general de la administración pública. Permiso de construcción. Certificado de uso de suelo. Plano de urbanización como mapa oficial y zonificación preestablecida"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19574&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-198-2016
 

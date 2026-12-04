@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "capacitación; Capacitación institucional"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19937&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Código de Trabajo"
+
 ---
 # Dictamen C-129-2017
 

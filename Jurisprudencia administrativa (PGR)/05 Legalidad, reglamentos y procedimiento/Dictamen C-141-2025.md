@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "procedimiento administrativo; Jerarquía administrativa municipal; Procedimientos disciplinarios"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25038&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-141-2025
 

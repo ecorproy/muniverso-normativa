@@ -17,6 +17,8 @@ temas: "Violencia política"
 enlace: "https://www.tse.go.cr/juris/relevantes/0437-E1-2023.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Violencia política; Alcaldía; Amparo electoral y derechos políticos"
+
 ---
 # Resolución N.° 0437-E1-2023 del Tribunal Supremo de Elecciones
 

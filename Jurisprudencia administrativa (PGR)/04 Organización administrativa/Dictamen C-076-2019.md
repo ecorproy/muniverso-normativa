@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Jefaturas de departamento"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21129&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Alcaldía"
+
 ---
 # Dictamen C-076-2019
 

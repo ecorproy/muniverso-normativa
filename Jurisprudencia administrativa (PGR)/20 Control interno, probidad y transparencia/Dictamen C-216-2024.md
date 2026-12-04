@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Seguimiento de recomendaciones"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24616&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Empleo público municipal"
+
 ---
 # Dictamen C-216-2024
 

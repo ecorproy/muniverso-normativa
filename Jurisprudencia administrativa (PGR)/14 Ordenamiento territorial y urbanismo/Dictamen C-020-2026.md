@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "urbanismo; vivienda"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25287&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-020-2026
 

@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "jornada laboral; Sesiones ordinarias del Concejo; Horas extraordinarias; Jornadas laborales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24531&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Concejo Municipal; Código de Trabajo"
+
 ---
 # Dictamen C-151-2024
 

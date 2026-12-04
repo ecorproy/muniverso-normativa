@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Atracción de inversiones cantonales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=491&param2=0"
 descargado: "2026-11-17"
+fondo: "Licencias comerciales y desarrollo económico; Tributación municipal"
+
 ---
 # Dictamen C-085-1989
 

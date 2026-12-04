@@ -9,6 +9,8 @@ temas: "Agua potable y acueductos municipales"
 enlace: ""
 descargado: "2026-11-22"
 fuente: "Texto de SINALEVI aportado por Edward Cortés García el 22 de noviembre de 2026"
+fondo: "Servicios municipales; Gestión ambiental; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-089-1988
 

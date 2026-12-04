@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Suspensión de licencias"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16304&param2=0"
 descargado: "2026-11-17"
+fondo: "Licencias comerciales y desarrollo económico"
+
 ---
 # Dictamen C-103-2010
 

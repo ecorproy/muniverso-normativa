@@ -8,6 +8,8 @@ materia: "Código de Trabajo"
 temas: "Asociaciones solidaristas; cesantía; nombramientos a plazo fijo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21424&param2=0"
 descargado: "2026-12-02"
+fondo: "Código de Trabajo"
+
 ---
 # Dictamen C-193-2019
 

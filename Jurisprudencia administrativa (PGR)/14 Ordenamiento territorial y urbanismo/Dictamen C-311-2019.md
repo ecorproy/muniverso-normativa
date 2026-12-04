@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Artículo 83 bis de la Ley de Construcciones; obras menores; plan regulador"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21637&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-311-2019
 

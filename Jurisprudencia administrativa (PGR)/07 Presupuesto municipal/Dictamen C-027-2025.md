@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Presupuesto inicial; Plan operativo institucional; Manual descriptivo de puestos; Seguimiento del plan operativo; Modificaciones presupuestarias; Régimen constitucional municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24819&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Empleo público municipal; Concejo Municipal; Control interno, probidad y transparencia; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-027-2025
 

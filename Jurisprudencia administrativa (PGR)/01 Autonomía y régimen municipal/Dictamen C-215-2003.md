@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Límites cantonales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11965&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal"
+
 ---
 # Dictamen C-215-2003
 

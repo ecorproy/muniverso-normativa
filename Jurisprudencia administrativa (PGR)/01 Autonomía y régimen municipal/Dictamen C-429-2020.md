@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "cementerios; Gestión de cementerios municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22452&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-429-2020
 

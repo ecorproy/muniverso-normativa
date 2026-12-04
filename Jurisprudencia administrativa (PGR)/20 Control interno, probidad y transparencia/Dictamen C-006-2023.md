@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Requisitos de admisibilidad de consultas. Plan de trabajo de la auditoría municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23750&param2=0"
 descargado: "2026-12-02"
+fondo: "Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-006-2023
 

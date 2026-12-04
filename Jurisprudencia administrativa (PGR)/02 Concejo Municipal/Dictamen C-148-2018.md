@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Municipalidad de Zarcero. Responsabilidad. Funcionarios de elección popular libros de actas/medios para convocar a sesiones"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20502&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Credenciales y cargos de elección popular; Control interno, probidad y transparencia; Alcaldía; Organización administrativa"
+
 ---
 # Dictamen C-148-2018
 

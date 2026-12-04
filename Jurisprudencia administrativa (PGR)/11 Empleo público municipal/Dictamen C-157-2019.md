@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "acoso laboral; responsabilidad del funcionario; Prevención del acoso laboral"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21528&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Código de Trabajo; Legalidad, reglamentos y procedimiento; Control interno, probidad y transparencia; Gestión ambiental"
+
 ---
 # Dictamen C-157-2019
 

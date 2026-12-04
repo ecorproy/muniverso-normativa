@@ -8,6 +8,8 @@ materia: "Gobierno digital y gestión documental"
 temas: "Gestión de correspondencia oficial"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=4331&param2=0"
 descargado: "2026-11-17"
+fondo: "Gobierno digital y gestión documental"
+
 ---
 # Dictamen C-235-1988
 

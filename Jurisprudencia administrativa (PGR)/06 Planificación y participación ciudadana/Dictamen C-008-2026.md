@@ -8,6 +8,8 @@ materia: "Planificación y participación ciudadana"
 temas: "Audiencias públicas locales; Comisiones especiales del Concejo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25303&param2=0"
 descargado: "2026-11-17"
+fondo: "Planificación y participación ciudadana; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-008-2026
 

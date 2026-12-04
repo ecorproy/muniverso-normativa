@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Sistema específico de valoración del riesgo; Informes de auditoría municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24245&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Organización administrativa"
+
 ---
 # Dictamen C-021-2024
 

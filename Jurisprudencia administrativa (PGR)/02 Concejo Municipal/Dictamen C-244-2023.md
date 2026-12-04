@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Convocatoria a sesiones municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24147&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Empleo público (Ley Marco y Ley de Salarios); Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-244-2023
 

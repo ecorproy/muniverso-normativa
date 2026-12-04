@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Recursos de apelación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25069&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Organización administrativa; Concejo Municipal"
+
 ---
 # Dictamen C-161-2025
 

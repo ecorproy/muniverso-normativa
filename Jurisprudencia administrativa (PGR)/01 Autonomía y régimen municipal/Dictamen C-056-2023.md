@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "IFAM. Municipalidades. Préstamos para construcción de obras y servicios municipales. Compra de deudas bancarias por parte del IFAM. Poder de reglamentación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23861&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Servicios municipales"
+
 ---
 # Dictamen C-056-2023
 

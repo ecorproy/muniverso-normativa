@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Momento procedimental oportuno para solicitar dictamen preceptivo y favorable. Subsanación del procedimiento. Obligación de aportar copia del acuerdo del concejo municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18139&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Legalidad, reglamentos y procedimiento; Concejo Municipal"
+
 ---
 # Dictamen C-145-2014
 

@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Reglamentos de zonificación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19725&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Concejo Municipal; Contratación pública; Control interno, probidad y transparencia; Servicios municipales"
+
 ---
 # Dictamen C-179-2016
 

@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Manual de organización institucional"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24821&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa"
+
 ---
 # Dictamen C-025-2025
 

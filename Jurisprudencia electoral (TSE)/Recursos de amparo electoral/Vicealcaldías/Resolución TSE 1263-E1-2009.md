@@ -17,6 +17,8 @@ temas: "Recursos de amparo electoral"
 enlace: "https://www.tse.go.cr/juris/electorales/1263-E1-2009.htm"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Amparo electoral y derechos políticos; Alcaldía; Concejo Municipal"
+
 ---
 # Resolución N.° 1263-E1-2009 del Tribunal Supremo de Elecciones
 

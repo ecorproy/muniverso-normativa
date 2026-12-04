@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Sujeto pasivo tributario municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20254&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Organización administrativa"
+
 ---
 # Dictamen C-313-2017
 

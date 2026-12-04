@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Régimen de empleo público municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16232&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Código de Trabajo"
+
 ---
 # Dictamen C-049-2010
 

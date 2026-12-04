@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Dirección financiera municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23333&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa"
+
 ---
 # Dictamen C-321-2021
 

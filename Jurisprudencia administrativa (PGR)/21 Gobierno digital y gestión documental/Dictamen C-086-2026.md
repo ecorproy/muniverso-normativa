@@ -8,6 +8,8 @@ materia: "Gobierno digital y gestión documental"
 temas: "Protección de datos personales; protección de datos personales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25446&param2=0"
 descargado: "2026-11-17"
+fondo: "Gobierno digital y gestión documental; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-086-2026
 

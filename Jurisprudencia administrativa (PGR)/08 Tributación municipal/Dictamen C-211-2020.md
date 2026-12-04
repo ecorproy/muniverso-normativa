@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Exenciones tributarias municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22858&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-211-2020
 

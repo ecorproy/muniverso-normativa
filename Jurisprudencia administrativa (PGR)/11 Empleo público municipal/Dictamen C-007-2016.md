@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Nombramiento de personal municipal. Concursos. Manuales de puestos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19300&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Código de Trabajo; Autonomía y régimen municipal; Alcaldía"
+
 ---
 # Dictamen C-007-2016
 

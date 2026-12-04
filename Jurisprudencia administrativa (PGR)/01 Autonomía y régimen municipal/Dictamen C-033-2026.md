@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "concejo municipal de distrito; intendente; Concejo Municipal de Distrito"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25320&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Ordenamiento territorial y urbanismo; Catastro, valoración y bienes inmuebles; Infraestructura vial y obra pública; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-033-2026
 

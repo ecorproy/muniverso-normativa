@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Regulación de publicidad exterior"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21684&param2=0"
 descargado: "2026-11-17"
+fondo: "Licencias comerciales y desarrollo económico; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-351-2019
 

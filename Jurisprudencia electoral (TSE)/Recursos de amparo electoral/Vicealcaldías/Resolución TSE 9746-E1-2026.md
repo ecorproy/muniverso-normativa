@@ -17,6 +17,8 @@ temas: "Recursos de amparo electoral"
 enlace: "https://www.tse.go.cr/juris/electorales/9746-E1-2026.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Amparo electoral y derechos políticos; Alcaldía"
+
 ---
 # Resolución N.° 9746-E1-2026 del Tribunal Supremo de Elecciones
 

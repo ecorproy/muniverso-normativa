@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Principio de legalidad administrativa; Plebiscitos municipales; Cabildos municipales; Referendos municipales; Plan de desarrollo municipal; Consultas populares cantonales; Gestión del despacho de Alcaldía; Regulación de publicidad exterior"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20685&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Ordenamiento territorial y urbanismo; Concejo Municipal"
+
 ---
 # Dictamen C-251-2018
 

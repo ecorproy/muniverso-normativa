@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Requisitos de admisibilidad de las consultas. Legitimación para consultar. Regidores no pueden consultar sin acuerdo del concejo. Criterio legal. Caso concreto"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22885&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-215-2021
 

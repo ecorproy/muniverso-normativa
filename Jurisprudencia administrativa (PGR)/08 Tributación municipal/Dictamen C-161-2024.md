@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "impuesto sobre bienes inmuebles; No sujeción tributaria; Impuesto sobre bienes inmuebles; Control de bienes inmuebles municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24537&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-161-2024
 

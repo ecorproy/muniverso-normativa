@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Alcalde; municipalidad; permiso sin goce de salario; Permisos sin goce de salario; Ley Marco de Empleo Público; Salario global; Evaluación del desempeño; Salario compuesto; Permisos con goce de salario; Derechos de vía; Desarrollo de competencias; Código Municipal costarricense"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25635&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-197-2026
 

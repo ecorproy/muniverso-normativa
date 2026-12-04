@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Agotamiento de la vía administrativa; Recursos de apelación; agotamiento de la vía administrativa; recurso de apelación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25156&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-204-2025
 

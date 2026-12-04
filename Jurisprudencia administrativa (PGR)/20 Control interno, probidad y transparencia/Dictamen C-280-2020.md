@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "En general sobre la admisibilidad de las consultas de los auditores. En relación con la comunicación electrónica de una convocatoria a sesión de una comisión municipal. Reglas aplicables a las comisiones municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22209&param2=0"
 descargado: "2026-12-02"
+fondo: "Control interno, probidad y transparencia; Concejo Municipal; Gestión ambiental; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-280-2020
 

@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Visado municipal.- planos catastrados.- principios de interpretación normativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20476&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-131-2018
 

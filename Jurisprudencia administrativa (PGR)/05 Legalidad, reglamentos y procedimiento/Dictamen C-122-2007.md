@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Procedimiento administrativo sumario"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14499&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Contabilidad, tesorería y patrimonio; Tributación municipal"
+
 ---
 # Dictamen C-122-2007
 

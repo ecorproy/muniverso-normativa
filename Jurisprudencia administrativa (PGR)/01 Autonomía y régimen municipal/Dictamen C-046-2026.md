@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Artículo 170 de la Constitución Política; Fiscalización de la Contraloría General"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25328&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-046-2026
 

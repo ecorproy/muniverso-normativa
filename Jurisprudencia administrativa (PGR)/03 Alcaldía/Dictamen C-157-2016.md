@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Programa de gobierno de la Alcaldía; Gestión documental municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19495&param2=0"
 descargado: "2026-11-17"
+fondo: "Alcaldía; Desarrollo social, cultura y deporte; Gobierno digital y gestión documental"
+
 ---
 # Dictamen C-157-2016
 

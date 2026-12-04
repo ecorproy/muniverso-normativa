@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Corresponde al Concejo Municipal autorizar las vacaciones y permisos del auditor interno. Asimismo, le corresponde al concejo municipal realizar la evaluación del auditor interno. Delegación del consejo municipal al alcalde sobre permisos y licencias del alcalde"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23460&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Alcaldía; Control interno, probidad y transparencia; Código de Trabajo"
+
 ---
 # Dictamen C-114-2022
 

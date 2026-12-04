@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "gobiernos locales; Confederaciones municipales; Unión Nacional de Gobiernos Locales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22297&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Empleo público municipal"
+
 ---
 # Dictamen C-186-2020
 

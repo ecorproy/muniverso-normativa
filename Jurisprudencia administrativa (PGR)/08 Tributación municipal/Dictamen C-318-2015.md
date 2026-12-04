@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Municipalidad de Tibás. Aplicación de impuestos directos en el cumplimiento de gastos operativos relacionados con los servicios comunales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19175&param2=0"
 descargado: "2026-12-02"
+fondo: "Tributación municipal; Servicios municipales; Gestión ambiental"
+
 ---
 # Dictamen C-318-2015
 

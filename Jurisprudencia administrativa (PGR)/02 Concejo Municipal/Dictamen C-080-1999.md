@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Elección de regidurías"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=7901&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-080-1999
 

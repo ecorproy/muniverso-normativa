@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Estudios integrales de puestos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=9861&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Catastro, valoración y bienes inmuebles; Credenciales y cargos de elección popular"
+
 ---
 # Dictamen C-228-1997
 

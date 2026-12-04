@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Espacios públicos urbanos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17697&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Gestión ambiental"
+
 ---
 # Dictamen C-159-2013
 

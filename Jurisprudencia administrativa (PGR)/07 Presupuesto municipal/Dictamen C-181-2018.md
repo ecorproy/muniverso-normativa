@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Fiscalización presupuestaria de la Contraloría; Principio de universalidad presupuestaria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20556&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Organización administrativa; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-181-2018
 

@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Ejecución de acuerdos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21978&param2=0"
 descargado: "2026-11-17"
+fondo: "Alcaldía; Control interno, probidad y transparencia; Organización administrativa"
+
 ---
 # Dictamen C-157-2020
 

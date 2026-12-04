@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "autonomía municipal; Programa de gobierno de la Alcaldía; Autonomía municipal; Autonomía financiera municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22717&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal"
+
 ---
 # Dictamen C-114-2021
 

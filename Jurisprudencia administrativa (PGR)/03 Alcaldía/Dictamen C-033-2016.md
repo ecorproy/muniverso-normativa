@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Sobre el pago de prohibición al primer vicealcalde"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19281&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía; Control interno, probidad y transparencia; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-033-2016
 

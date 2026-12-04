@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "caja chica"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18114&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Contabilidad, tesorería y patrimonio"
+
 ---
 # Dictamen C-141-2014
 

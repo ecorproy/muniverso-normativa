@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "ejecutoriedad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=8637&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-089-1996
 

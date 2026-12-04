@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Intereses y servicios locales; Jerarquía normativa municipal; Especificaciones técnicas; Mejora regulatoria municipal; Certificados de uso de suelo; Permisos de construcción"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25496&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Ordenamiento territorial y urbanismo; Gestión ambiental; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-107-2026
 

@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Integración del Concejo Municipal; Síndicos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22433&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-437-2020
 

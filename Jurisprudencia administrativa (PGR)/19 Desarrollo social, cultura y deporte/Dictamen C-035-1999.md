@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Atención a personas con discapacidad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10073&param2=0"
 descargado: "2026-11-17"
+fondo: "Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-035-1999
 

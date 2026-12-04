@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Informe anual de labores"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18156&param2=0"
 descargado: "2026-11-17"
+fondo: "Alcaldía; Desarrollo social, cultura y deporte; Empleo público municipal"
+
 ---
 # Dictamen C-119-2014
 

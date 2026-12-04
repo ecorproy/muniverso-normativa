@@ -9,6 +9,8 @@ temas: "Base imponible del impuesto sobre licores nacionales (Ley N.° 10, art. 
 enlace: ""
 descargado: "2026-11-26"
 fuente: "Texto de SINALEVI aportado por Edward Cortés García el 26 de noviembre de 2026"
+fondo: "Tributación municipal"
+
 ---
 # Dictamen C-140-80
 

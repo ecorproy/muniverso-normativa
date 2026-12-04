@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "becas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20889&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Paridad y participación política"
+
 ---
 # Dictamen C-324-2018
 

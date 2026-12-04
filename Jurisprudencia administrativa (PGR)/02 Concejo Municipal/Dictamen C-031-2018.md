@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Alcances de la palabra concejal. Prohibición de los sindicos de integrar comités cantonales de deportes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20330&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Desarrollo social, cultura y deporte; Control interno, probidad y transparencia; Alcaldía"
+
 ---
 # Dictamen C-031-2018
 

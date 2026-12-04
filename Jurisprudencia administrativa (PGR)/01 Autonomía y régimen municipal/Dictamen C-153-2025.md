@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Régimen constitucional municipal; Principio de universalidad presupuestaria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25053&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Control interno, probidad y transparencia; Catastro, valoración y bienes inmuebles; Desarrollo social, cultura y deporte; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-153-2025
 

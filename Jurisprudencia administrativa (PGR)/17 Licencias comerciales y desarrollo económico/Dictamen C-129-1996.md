@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Cancelación de licencias"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=8903&param2=0"
 descargado: "2026-11-17"
+fondo: "Licencias comerciales y desarrollo económico; Desarrollo social, cultura y deporte; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-129-1996
 

@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Comité cantonal de deportes y recreación de Curridabat. Inadmisión parcial. Irretroactividad de la ley. Art. 34 constitución política. Reforma reglamentaria. Puestos administrativos eliminados. Estructura administrativa. Horario. Director deportivo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23183&param2=0"
 descargado: "2026-12-02"
+fondo: "Desarrollo social, cultura y deporte; Empleo público municipal"
+
 ---
 # Dictamen C-038-2022
 

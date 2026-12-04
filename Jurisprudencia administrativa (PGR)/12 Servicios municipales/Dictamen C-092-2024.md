@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Mantenimiento de parques; Tasas por servicios municipales; Construcción de aceras"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24414&param2=0"
 descargado: "2026-11-17"
+fondo: "Servicios municipales; Tributación municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-092-2024
 

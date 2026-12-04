@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Competencias concurrentes; Jornadas laborales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24562&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Código de Trabajo; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-176-2024
 

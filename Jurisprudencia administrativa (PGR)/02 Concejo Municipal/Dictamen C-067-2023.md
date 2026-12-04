@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Municipalidad de Cartago. Consultante concejo municipal. Sobre la figura del contador municipal. Artículos 13 inciso f), 52, 133 y 161 del código municipal. Se reafirma jurisprudencia administrativa, en el sentido de que el cargo de contador municipal depende del Concejo Municipal y, en esa condició"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23849&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Alcaldía; Empleo público municipal; Código de Trabajo"
+
 ---
 # Dictamen C-067-2023
 

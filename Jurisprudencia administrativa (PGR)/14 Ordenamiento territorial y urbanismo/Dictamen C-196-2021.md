@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Caminos públicos. Vías para declarar caminos públicos. Red vial cantonal. Requisitos para declarar caminos públicos. Visado municipal no es vía para declarar caminos públicos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22820&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-196-2021
 

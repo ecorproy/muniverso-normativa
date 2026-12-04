@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Poda de árboles urbanos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10745&param2=0"
 descargado: "2026-11-17"
+fondo: "Servicios municipales; Contabilidad, tesorería y patrimonio; Gestión ambiental"
+
 ---
 # Dictamen C-295-2001
 

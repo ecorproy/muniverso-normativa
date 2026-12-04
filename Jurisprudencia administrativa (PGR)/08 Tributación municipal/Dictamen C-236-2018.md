@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "Impuesto de patentes municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20630&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Ley 7789 (ESPH)"
+
 ---
 # Dictamen C-236-2018
 

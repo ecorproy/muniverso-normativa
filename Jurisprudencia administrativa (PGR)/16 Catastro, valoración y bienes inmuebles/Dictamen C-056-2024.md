@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Declaratoria de emergencia cantonal. Valoración técnica del municipio. Declaratoria de emergencia del poder ejecutivo. Destino de recursos en caso de emergencia"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24296&param2=0"
 descargado: "2026-12-02"
+fondo: "Catastro, valoración y bienes inmuebles; Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-056-2024
 

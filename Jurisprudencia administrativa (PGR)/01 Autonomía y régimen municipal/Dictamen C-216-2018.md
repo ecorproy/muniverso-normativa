@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "auditor municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20692&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Control interno, probidad y transparencia; Alcaldía; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-216-2018
 

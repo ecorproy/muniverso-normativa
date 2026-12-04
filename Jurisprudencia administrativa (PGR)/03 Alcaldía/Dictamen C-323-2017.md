@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Vicealcalde. Régimen legal del puesto. Prohibición para el ejercicio de la prohibición liberal. Concepto y naturaleza de la profesión liberal. La titulación en trabajo social no es una profesión liberal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20321&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía"
+
 ---
 # Dictamen C-323-2017
 

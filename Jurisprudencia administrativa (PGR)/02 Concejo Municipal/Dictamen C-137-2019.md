@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Comisiones permanentes; regidores suplentes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21215&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-137-2019
 

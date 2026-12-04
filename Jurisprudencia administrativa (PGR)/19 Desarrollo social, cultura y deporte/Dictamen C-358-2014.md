@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Requisitos de admisibilidad. Caso concreto. Comités cantonales de deportes. Personalidad instrumental"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18453&param2=0"
 descargado: "2026-12-02"
+fondo: "Desarrollo social, cultura y deporte; Gestión ambiental"
+
 ---
 # Dictamen C-358-2014
 

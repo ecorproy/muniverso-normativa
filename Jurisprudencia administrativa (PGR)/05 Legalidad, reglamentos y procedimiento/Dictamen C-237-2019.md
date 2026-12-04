@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "recurso de revocatoria; Conflictos de competencia administrativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21517&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Veto y recursos contra acuerdos; Concejo Municipal; Control interno, probidad y transparencia; Organización administrativa"
+
 ---
 # Dictamen C-237-2019
 

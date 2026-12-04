@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Consulta. Admisibilidad. Sindicato. Naturaleza privada"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18270&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-235-2014
 

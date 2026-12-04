@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Asesoría jurídica municipal; Regidurías suplentes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24734&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Concejo Municipal; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-147-2024
 

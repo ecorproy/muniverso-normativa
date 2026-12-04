@@ -8,6 +8,8 @@ materia: "Seguridad y gestión del riesgo"
 temas: "Traslado de montos por multas de tránsito a municipalidades"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18020&param2=0"
 descargado: "2026-12-02"
+fondo: "Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-040-2014
 

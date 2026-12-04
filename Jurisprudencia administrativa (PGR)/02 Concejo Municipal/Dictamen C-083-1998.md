@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Recursos contra acuerdos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=6105&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Legalidad, reglamentos y procedimiento; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-083-1998
 

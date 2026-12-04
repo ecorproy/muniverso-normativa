@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Sobre el funcionamiento de los concejos de distrito y la participación del síndico suplente: órgano sometido a las normas generales de los órganos colegiados. Quorum estructural y funcional. Derecho de voto de los suplentes y limitación de participación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22298&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Concejo Municipal; Planificación y participación ciudadana"
+
 ---
 # Dictamen C-246-2020
 

@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Reglamento de sesiones del Concejo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=8669&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Planificación y participación ciudadana; Veto y recursos contra acuerdos; Servicios municipales; Alcaldía"
+
 ---
 # Dictamen C-143-2000
 

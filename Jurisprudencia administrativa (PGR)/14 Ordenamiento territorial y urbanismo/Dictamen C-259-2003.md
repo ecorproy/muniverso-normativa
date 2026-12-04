@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Fiscalización de obras privadas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12065&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-259-2003
 

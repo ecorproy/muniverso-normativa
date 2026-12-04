@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Sesiones ordinarias del Concejo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17719&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-180-2013
 

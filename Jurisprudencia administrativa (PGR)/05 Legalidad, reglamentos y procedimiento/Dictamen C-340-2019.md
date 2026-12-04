@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Procedimiento administrativo; gobierno municipal; órganos colegiados; nulidad absoluta"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21658&param2=0"
 descargado: "2026-12-02"
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-340-2019
 

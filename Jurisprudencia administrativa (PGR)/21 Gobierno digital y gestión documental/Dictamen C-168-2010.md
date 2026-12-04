@@ -8,6 +8,8 @@ materia: "Gobierno digital y gestión documental"
 temas: "Firma digital certificada"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16401&param2=0"
 descargado: "2026-11-17"
+fondo: "Gobierno digital y gestión documental"
+
 ---
 # Dictamen C-168-2010
 

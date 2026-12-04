@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Municipalidad de Esparza. Permiso o licencia de construcción. Regularización de obras sin permisos. Instituto nacional de seguros. Seguro de riesgos del trabajo. Reglamentos municipales. Procuraduría general de la república. Reconsideración de dictámenes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20123&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Código de Trabajo"
+
 ---
 # Dictamen C-145-2017
 

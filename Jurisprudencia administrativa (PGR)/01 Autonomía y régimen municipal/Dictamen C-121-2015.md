@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Asociatividad municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18978&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Código de Trabajo; Empleo público municipal"
+
 ---
 # Dictamen C-121-2015
 

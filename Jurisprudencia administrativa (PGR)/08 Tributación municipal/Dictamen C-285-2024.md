@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "tributos municipales; Permisos de construcción"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24774&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-285-2024
 

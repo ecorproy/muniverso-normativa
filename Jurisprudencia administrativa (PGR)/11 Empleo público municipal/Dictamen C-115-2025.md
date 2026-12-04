@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Despido con responsabilidad patronal; Despido sin responsabilidad patronal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24987&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Legalidad, reglamentos y procedimiento; Presupuesto municipal; Veto y recursos contra acuerdos"
+
 ---
 # Dictamen C-115-2025
 

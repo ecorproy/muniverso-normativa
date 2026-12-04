@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Prestación de servicios municipales; Construcción de cunetas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20627&param2=0"
 descargado: "2026-11-17"
+fondo: "Servicios municipales; Tributación municipal; Ordenamiento territorial y urbanismo; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-189-2018
 

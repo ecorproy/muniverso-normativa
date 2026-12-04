@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Urbanizaciones. Usos de suelo. Órgano municipal competente para aprobar urbanizaciones. Órgano competente para modificar zonificación de urbanizaciones. Reglamento de construcciones del INVU de aplicación supletoria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22852&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-212-2021
 

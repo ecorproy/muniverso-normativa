@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Formulación presupuestaria municipal; Metas institucionales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23275&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Organización administrativa; Contabilidad, tesorería y patrimonio; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-073-2022
 

@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Principio de especialidad presupuestaria; Reorganización del servicio municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=2269&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Catastro, valoración y bienes inmuebles; Gestión ambiental; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-034-1997
 

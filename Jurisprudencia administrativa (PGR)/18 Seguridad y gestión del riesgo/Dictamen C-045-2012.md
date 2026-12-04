@@ -9,6 +9,8 @@ temas: "Vigilancia electrónica como actividad comercial municipal en competenci
 enlace: ""
 descargado: "2026-11-21"
 fuente: "Texto aportado por Edward Cortés García"
+fondo: "Seguridad y gestión del riesgo; Ley 7789 (ESPH)"
+
 ---
 # Dictamen C-045-2012
 

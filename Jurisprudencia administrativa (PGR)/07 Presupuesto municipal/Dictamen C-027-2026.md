@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Formulación presupuestaria municipal; Liquidación presupuestaria; Gestión de maquinaria municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25297&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Control interno, probidad y transparencia; Tributación municipal"
+
 ---
 # Dictamen C-027-2026
 

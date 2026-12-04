@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Vinculación plan-presupuesto; Plan operativo institucional"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20684&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-235-2018
 

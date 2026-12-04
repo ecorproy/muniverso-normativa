@@ -8,6 +8,8 @@ materia: "Código de Trabajo"
 temas: "Deducciones salariales; salario mínimo; reserva de ley"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21188&param2=0"
 descargado: "2026-12-02"
+fondo: "Código de Trabajo"
+
 ---
 # Dictamen C-113-2019
 

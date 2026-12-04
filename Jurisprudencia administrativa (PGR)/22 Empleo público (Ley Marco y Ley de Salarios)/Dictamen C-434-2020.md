@@ -8,6 +8,8 @@ materia: "Empleo público (Ley Marco y Ley de Salarios)"
 temas: "2166"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22412&param2=0"
 descargado: "2026-11-21"
+fondo: "Empleo público (Ley Marco y Ley de Salarios); Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-434-2020
 

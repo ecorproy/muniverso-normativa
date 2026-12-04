@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Atribuciones del Concejo Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24130&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Contratación pública; Alcaldía; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-215-2023
 

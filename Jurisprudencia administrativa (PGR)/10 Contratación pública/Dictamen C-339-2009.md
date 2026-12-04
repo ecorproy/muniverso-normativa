@@ -8,6 +8,8 @@ materia: "Contratación pública"
 temas: "Administración de contratos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16160&param2=0"
 descargado: "2026-11-17"
+fondo: "Contratación pública; Código de Trabajo; Empleo público municipal"
+
 ---
 # Dictamen C-339-2009
 

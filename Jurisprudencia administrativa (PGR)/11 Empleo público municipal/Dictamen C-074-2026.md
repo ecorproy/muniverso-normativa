@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Permisos sin goce de salario; Permisos con goce de salario; Suspensiones disciplinarias"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25383&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Código de Trabajo"
+
 ---
 # Dictamen C-074-2026
 

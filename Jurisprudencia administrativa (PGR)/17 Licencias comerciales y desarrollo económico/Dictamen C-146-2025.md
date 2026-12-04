@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Encadenamientos productivos locales; Competitividad territorial; Registro de activos fijos; Atracción de inversiones cantonales; Jerarquía normativa municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25113&param2=0"
 descargado: "2026-11-17"
+fondo: "Licencias comerciales y desarrollo económico; Gestión ambiental; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-146-2025
 

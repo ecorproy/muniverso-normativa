@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Vacaciones de los alcaldes; compensación improcedente (Municipalidad de Goicoechea)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21623&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía; Código de Trabajo"
+
 ---
 # Dictamen C-300-2019
 

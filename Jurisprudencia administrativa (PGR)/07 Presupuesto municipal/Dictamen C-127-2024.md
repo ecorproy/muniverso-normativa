@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Presupuesto ordinario municipal; Síndicos municipales; Continuidad de la administración municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24475&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Alcaldía"
+
 ---
 # Dictamen C-127-2024
 

@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "permiso de construcción; planificación urbana; Descentralización territorial; Reglamentos autónomos de servicio"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23433&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Autonomía y régimen municipal; Gestión ambiental"
+
 ---
 # Dictamen C-125-2022
 

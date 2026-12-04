@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Áreas Silvestres Protegidas. Zonas protectoras. Zona protectora cerros de Escazú. Diferencia con las áreas de protección. Impuesto sobre bienes inmuebles"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19871&param2=0"
 descargado: "2026-12-02"
+fondo: "Catastro, valoración y bienes inmuebles; Gestión ambiental; Tributación municipal"
+
 ---
 # Dictamen C-063-2017
 

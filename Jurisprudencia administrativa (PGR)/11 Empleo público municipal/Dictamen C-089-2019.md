@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Nombramientos interinos; artículo 139 del Código Municipal; servicios especiales; salario del alcalde"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21134&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Control interno, probidad y transparencia; Alcaldía; Contratación pública; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-089-2019
 

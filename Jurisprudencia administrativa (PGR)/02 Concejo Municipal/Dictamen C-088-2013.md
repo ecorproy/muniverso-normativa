@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Mociones de regidores"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17619&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Alcaldía; Autonomía y régimen municipal; Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-088-2013
 

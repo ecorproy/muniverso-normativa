@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "concesión de obra pública"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17578&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Infraestructura vial y obra pública; Tributación municipal; Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-055-2013
 

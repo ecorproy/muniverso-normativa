@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Vinculatoriedad de los dictámenes de la PGR y de la CGR"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21561&param2=0"
 descargado: "2026-12-02"
+fondo: "Legalidad, reglamentos y procedimiento; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-251-2019
 

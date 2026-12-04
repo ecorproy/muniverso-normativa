@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Principio de anualidad presupuestaria; Principio de universalidad presupuestaria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21086&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal"
+
 ---
 # Dictamen C-072-2019
 

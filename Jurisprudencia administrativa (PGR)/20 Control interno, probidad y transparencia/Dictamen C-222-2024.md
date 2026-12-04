@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "auditoría interna; División territorial administrativa; Desarrollo cultural local; Régimen de carrera administrativa municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24635&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Desarrollo social, cultura y deporte; Empleo público municipal; Gestión ambiental; Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-222-2024
 

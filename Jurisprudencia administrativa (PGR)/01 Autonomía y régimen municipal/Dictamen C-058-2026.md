@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "autonomía municipal; Autonomía municipal; Artículo 170 de la Constitución Política; Autonomía política local; Reglamentos autónomos de organización"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25346&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Empleo público (Ley Marco y Ley de Salarios); Concejo Municipal; Empleo público municipal"
+
 ---
 # Dictamen C-058-2026
 

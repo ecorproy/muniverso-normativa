@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Conflictos de competencia administrativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18723&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Ley 7789 (ESPH)"
+
 ---
 # Dictamen C-048-2015
 

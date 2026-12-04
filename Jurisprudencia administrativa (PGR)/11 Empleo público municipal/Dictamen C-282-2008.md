@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Trabajo por turnos; Vacaciones de funcionarios"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15358&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Código de Trabajo"
+
 ---
 # Dictamen C-282-2008
 

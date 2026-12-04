@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Municipalidad de Goicoechea. Consulta no cumple con los requisitos de admisibilidad. Dictamen C-017-2021 del 21 de enero del 2021, se mantiene vigente, especialmente por el aval constitucional dado recientemente a la normativa en él aludida y en los términos establecidos por la sala constitucional, "
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23643&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Empleo público municipal"
+
 ---
 # Dictamen C-252-2022
 

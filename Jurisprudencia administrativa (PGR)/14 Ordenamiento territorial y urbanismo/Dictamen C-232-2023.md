@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "acueducto"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24165&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Contabilidad, tesorería y patrimonio; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-232-2023
 

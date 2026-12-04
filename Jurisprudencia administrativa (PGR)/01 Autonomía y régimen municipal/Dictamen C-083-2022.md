@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "En general sobre la admisibilidad de las consultas planteadas por las auditorías internas. Sobre la obligación de obtener la patente municipal en el cantón de Acosta para vallas y anuncios publicitarios. Artículo 22 de ley Nº 8649"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23458&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Gestión ambiental; Organización administrativa; Tributación municipal"
+
 ---
 # Dictamen C-083-2022
 

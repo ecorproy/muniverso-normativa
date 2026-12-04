@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "expropiación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22498&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-469-2020
 

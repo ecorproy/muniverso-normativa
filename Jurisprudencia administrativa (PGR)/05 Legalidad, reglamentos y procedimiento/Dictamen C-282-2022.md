@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Recursos de revocatoria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23700&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-282-2022
 

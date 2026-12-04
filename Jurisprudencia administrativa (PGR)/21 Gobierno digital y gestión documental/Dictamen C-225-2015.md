@@ -8,6 +8,8 @@ materia: "Gobierno digital y gestión documental"
 temas: "Conservación documental; Gestión documental municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19003&param2=0"
 descargado: "2026-11-17"
+fondo: "Gobierno digital y gestión documental; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-225-2015
 

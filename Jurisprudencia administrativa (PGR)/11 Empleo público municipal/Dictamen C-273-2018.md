@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Instituto de Fomento y Asesoría Municipal. Nombramiento. Acto declarativo de derechos subjetivos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20892&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-273-2018
 

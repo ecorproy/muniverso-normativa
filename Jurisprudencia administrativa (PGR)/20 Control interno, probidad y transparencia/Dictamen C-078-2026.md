@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Acceso a la información pública; Protección de datos personales; protección de datos personales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25409&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Gobierno digital y gestión documental; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-078-2026
 

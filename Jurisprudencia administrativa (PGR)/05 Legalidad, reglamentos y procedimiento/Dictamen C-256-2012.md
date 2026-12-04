@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Silencio administrativo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17381&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-256-2012
 

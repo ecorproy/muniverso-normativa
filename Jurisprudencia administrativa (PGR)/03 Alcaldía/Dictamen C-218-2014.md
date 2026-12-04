@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Sobre las vacaciones del alcalde"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18237&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía; Código de Trabajo"
+
 ---
 # Dictamen C-218-2014
 

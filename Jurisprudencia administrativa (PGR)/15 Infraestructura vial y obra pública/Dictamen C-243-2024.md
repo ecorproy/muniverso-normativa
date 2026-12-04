@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Alcantarillado pluvial; Financiamiento de conservación vial"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24691&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-243-2024
 

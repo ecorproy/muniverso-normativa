@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "debido proceso"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20724&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-219-2018
 

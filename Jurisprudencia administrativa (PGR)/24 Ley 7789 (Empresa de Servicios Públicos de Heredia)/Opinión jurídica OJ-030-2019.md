@@ -9,6 +9,8 @@ nota_sinalevi: ""
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21155&param2=0"
 descargado: "2026-11-24"
 fuente: "SINALEVI, pestaña «Pronunciamientos de la PGR» de la Ley 7789, versión 4 de 4"
+fondo: "Ley 7789 (ESPH); Contratación pública"
+
 ---
 # Opinión jurídica OJ-030-2019
 

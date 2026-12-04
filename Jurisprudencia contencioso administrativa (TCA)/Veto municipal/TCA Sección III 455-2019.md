@@ -16,6 +16,8 @@ descriptores: "Veto de acuerdo municipal, Concejo municipal"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-944670"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos; Alcaldía; Concejo Municipal"
+
 ---
 # Resolución N.° 455-2019 — Tribunal Contencioso Administrativo Sección III
 

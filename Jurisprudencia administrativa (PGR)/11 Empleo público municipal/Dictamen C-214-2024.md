@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Concursos de oposición; Concursos internos municipales; Concursos externos municipales; Nombramientos interinos; Régimen de incompatibilidades"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24620&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Catastro, valoración y bienes inmuebles; Credenciales y cargos de elección popular; Empleo público (Ley Marco y Ley de Salarios); Código de Trabajo"
+
 ---
 # Dictamen C-214-2024
 

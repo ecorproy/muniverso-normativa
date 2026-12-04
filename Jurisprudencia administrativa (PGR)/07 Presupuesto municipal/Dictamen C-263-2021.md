@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Compromisos presupuestarios; Principio de universalidad presupuestaria"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22993&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Empleo público (Ley Marco y Ley de Salarios); Control interno, probidad y transparencia; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-263-2021
 

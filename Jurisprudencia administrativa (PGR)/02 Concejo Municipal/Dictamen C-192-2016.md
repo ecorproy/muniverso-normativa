@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Municipalidad de Flores. Asesores de las comisiones permanentes o especiales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19649&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Empleo público municipal"
+
 ---
 # Dictamen C-192-2016
 

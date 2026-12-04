@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Municipalidad de Tibás. Ley de patentes de la Municipalidad de Tibás –ley n° 8523"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20628&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico; Tributación municipal"
+
 ---
 # Dictamen C-225-2018
 

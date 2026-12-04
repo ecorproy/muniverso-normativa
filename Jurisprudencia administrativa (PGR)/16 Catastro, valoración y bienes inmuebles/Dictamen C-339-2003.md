@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Fiscalización de valores declarados"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12256&param2=0"
 descargado: "2026-11-17"
+fondo: "Catastro, valoración y bienes inmuebles"
+
 ---
 # Dictamen C-339-2003
 

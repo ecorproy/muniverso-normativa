@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Planificación urbana. Fraccionamientos. Fraccionamiento simple. Fraccionamiento complejo. Urbanización. Uso agrícola. Visado de planos. Jerarquía normativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19273&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-046-2016
 

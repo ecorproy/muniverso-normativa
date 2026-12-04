@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Dirección de desarrollo social"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=2169&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa"
+
 ---
 # Dictamen C-055-1994
 

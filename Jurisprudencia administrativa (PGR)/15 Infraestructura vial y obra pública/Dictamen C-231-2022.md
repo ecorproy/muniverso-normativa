@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Aceras en rutas nacionales; Ley de Movilidad Peatonal; Coordinación interinstitucional"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23622"
 descargado: "2026-11-26"
+fondo: "Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-231-2022
 

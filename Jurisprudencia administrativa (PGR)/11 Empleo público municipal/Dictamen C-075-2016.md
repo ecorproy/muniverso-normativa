@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Vacaciones de funcionarios"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19551&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal"
+
 ---
 # Dictamen C-075-2016
 

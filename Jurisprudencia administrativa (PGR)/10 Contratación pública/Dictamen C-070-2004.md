@@ -8,6 +8,8 @@ materia: "Contratación pública"
 temas: "Formalización de contratos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12409&param2=0"
 descargado: "2026-11-17"
+fondo: "Contratación pública; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-070-2004
 

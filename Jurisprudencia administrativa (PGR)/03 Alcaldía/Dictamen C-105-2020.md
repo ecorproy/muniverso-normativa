@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Recusación del alcalde municipal. Relación no jerárquica. Órgano superior supremo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22078&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía; Concejo Municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-105-2020
 

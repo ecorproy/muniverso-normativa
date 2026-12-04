@@ -8,6 +8,8 @@ materia: "Tributación municipal"
 temas: "transferencias; partidas específicas; Transferencias de capital; Subsidios por incapacidad; Control de transferencias públicas; Programas presupuestarios municipales; Metas institucionales; Presupuestos extraordinarios municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24017&param2=0"
 descargado: "2026-11-17"
+fondo: "Tributación municipal; Presupuesto municipal"
+
 ---
 # Dictamen C-150-2023
 

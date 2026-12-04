@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Concejos de distrito y concejos municipales de distrito; impedimentos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21592&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Empleo público municipal; Concejo Municipal"
+
 ---
 # Dictamen C-269-2019
 

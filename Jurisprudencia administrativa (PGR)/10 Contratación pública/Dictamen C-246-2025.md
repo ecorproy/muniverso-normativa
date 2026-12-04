@@ -8,6 +8,8 @@ materia: "Contratación pública"
 temas: "Principios de contratación pública; Control de actividades en vía pública; Administración de terminales municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25263&param2=0"
 descargado: "2026-11-17"
+fondo: "Contratación pública; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-246-2025
 

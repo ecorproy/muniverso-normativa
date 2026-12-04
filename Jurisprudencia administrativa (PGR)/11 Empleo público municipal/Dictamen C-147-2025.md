@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "prohibición; nepotismo; deber de probidad; Artículo 169 de la Constitución Política; Reclutamiento de personal municipal; Elección de la persona alcaldesa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25032&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Control interno, probidad y transparencia; Alcaldía"
+
 ---
 # Dictamen C-147-2025
 

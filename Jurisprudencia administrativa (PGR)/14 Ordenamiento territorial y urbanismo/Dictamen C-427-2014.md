@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "patrimonio histórico; arrendamiento; Gestión de cementerios municipales; cementerios"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18904&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Servicios municipales"
+
 ---
 # Dictamen C-427-2014
 

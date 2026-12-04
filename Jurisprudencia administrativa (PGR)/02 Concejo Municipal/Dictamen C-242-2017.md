@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Municipalidad de Cartago. Comisiones"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20133&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Desarrollo social, cultura y deporte; Gestión ambiental"
+
 ---
 # Dictamen C-242-2017
 

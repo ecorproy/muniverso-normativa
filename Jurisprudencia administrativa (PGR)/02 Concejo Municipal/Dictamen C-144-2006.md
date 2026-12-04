@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Votación de acuerdos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13802&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-144-2006
 

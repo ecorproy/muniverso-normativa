@@ -16,6 +16,8 @@ descriptores: "Veto de acuerdo municipal, Permiso de construcción, Carreteras y
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-391130"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Infraestructura vial y obra pública; Autonomía y régimen municipal; Ordenamiento territorial y urbanismo"
+
 ---
 # Resolución N.° 428-2007 — Tribunal Contencioso Administrativo Sección I
 

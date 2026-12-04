@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "En orden a la aplicación del principios de proporcionalidad representativa a la integración de las comisiones municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22330&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Paridad y participación política"
+
 ---
 # Dictamen C-387-2020
 

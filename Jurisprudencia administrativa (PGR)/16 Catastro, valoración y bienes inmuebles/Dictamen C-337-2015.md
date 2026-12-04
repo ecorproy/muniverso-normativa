@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Municipalidad de San José. impuesto de bienes inmuebles e impuesto de patente comercial"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19193&param2=0"
 descargado: "2026-12-02"
+fondo: "Catastro, valoración y bienes inmuebles; Tributación municipal"
+
 ---
 # Dictamen C-337-2015
 

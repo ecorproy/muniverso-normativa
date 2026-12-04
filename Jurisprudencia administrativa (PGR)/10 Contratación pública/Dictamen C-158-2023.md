@@ -8,6 +8,8 @@ materia: "Contratación pública"
 temas: "Licitación menor; Licitación reducida; Régimen de incompatibilidades; Reglamentos autónomos de servicio"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24067&param2=0"
 descargado: "2026-11-17"
+fondo: "Contratación pública"
+
 ---
 # Dictamen C-158-2023
 

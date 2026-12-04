@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "fondos públicos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20872&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-305-2018
 

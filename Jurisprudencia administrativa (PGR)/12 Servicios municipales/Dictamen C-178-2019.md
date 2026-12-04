@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Impuesto al valor agregado y servicio de agua potable (Municipalidad de Cartago)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21357&param2=0"
 descargado: "2026-12-02"
+fondo: "Servicios municipales"
+
 ---
 # Dictamen C-178-2019
 

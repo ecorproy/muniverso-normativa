@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Nombramientos interinos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23780&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Código de Trabajo; Credenciales y cargos de elección popular"
+
 ---
 # Dictamen C-022-2023
 

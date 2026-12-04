@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Zona marítima terrestre. Planes reguladores costeros. Principios de legalidad y jerarquía normativa. Modificación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19517&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-174-2016
 

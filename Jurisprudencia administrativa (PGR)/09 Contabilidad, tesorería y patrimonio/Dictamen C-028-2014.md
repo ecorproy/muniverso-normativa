@@ -8,6 +8,8 @@ materia: "Contabilidad, tesorería y patrimonio"
 temas: "Consulta sobre donación de un bien inmueble municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17923&param2=0"
 descargado: "2026-12-02"
+fondo: "Contabilidad, tesorería y patrimonio"
+
 ---
 # Dictamen C-028-2014
 

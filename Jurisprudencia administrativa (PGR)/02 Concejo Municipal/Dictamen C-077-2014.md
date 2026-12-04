@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Sobre el lapso temporal para formular mociones en el Concejo Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18039&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-077-2014
 

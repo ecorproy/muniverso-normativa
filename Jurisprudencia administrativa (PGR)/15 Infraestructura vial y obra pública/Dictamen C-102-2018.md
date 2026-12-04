@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Aclaración de Dictamen C-013-2017. Red vial cantonal. Mantenimiento de aceras. Corta de vegetación a la orilla de la vía pública"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20477&param2=0"
 descargado: "2026-12-02"
+fondo: "Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-102-2018
 

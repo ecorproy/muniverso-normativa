@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Federaciones de municipalidades"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22194&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Empleo público municipal"
+
 ---
 # Dictamen C-376-2019
 

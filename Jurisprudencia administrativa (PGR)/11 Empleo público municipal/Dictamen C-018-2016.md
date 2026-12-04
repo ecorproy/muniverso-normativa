@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Convenciones colectivas en las corporaciones municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19260&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Código de Trabajo"
+
 ---
 # Dictamen C-018-2016
 

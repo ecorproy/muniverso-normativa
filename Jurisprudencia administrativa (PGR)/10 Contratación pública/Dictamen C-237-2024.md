@@ -8,6 +8,8 @@ materia: "Contratación pública"
 temas: "Reglamento a la Ley General de Contratación Pública; Licitación menor; Atención de personas en situación de calle"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24690&param2=0"
 descargado: "2026-11-17"
+fondo: "Contratación pública"
+
 ---
 # Dictamen C-237-2024
 

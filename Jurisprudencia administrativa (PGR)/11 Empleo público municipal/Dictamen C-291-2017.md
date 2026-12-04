@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Municipalidad de Tibás. Orden para el cierre de un negocio .permiso sanitario"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20195&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Licencias comerciales y desarrollo económico; Tributación municipal"
+
 ---
 # Dictamen C-291-2017
 

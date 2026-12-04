@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "red vial cantonal; Red vial cantonal; Construcción de aceras; Movilidad peatonal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24503&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-198-2023
 

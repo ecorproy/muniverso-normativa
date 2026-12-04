@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Patentes de actividades lucrativas; Gestión del despacho de Alcaldía"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16166&param2=0"
 descargado: "2026-11-17"
+fondo: "Licencias comerciales y desarrollo económico; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-337-2009
 

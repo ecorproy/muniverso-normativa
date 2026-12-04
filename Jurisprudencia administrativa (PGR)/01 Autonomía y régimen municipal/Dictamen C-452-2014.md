@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "bienes municipales; Infraestructura deportiva pública"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18635&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-452-2014
 

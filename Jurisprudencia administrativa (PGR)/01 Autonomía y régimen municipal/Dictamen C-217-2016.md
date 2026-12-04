@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Aceras. Cercas. Construcción de aceras. Terrenos agrícolas. Plan regulador. Código municipal. Ley de construcciones. Ley general de caminos públicos. Obligación de munícipes. Competencia municipal. Calle Urbanizada. Vía pública. Municipalidad. Compeler construcción"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19696&param2=0"
 descargado: "2026-12-02"
+fondo: "Autonomía y régimen municipal; Infraestructura vial y obra pública; Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-217-2016
 

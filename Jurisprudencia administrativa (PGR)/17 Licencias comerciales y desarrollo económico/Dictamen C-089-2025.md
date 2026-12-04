@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Desarrollo económico local"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24944&param2=0"
 descargado: "2026-11-17"
+fondo: "Licencias comerciales y desarrollo económico"
+
 ---
 # Dictamen C-089-2025
 

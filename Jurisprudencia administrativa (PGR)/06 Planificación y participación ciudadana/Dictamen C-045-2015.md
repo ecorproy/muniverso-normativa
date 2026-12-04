@@ -8,6 +8,8 @@ materia: "Planificación y participación ciudadana"
 temas: "Consejos de distrito"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18735&param2=0"
 descargado: "2026-11-17"
+fondo: "Planificación y participación ciudadana"
+
 ---
 # Dictamen C-045-2015
 

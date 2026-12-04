@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Concejo Municipal; dietas; Autonomía política local; Sesiones extraordinarias del Concejo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25542&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Concejo Municipal; Legalidad, reglamentos y procedimiento; Alcaldía"
+
 ---
 # Dictamen C-121-2026
 

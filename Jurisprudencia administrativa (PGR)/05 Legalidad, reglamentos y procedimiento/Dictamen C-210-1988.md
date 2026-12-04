@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "avocación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=4435&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Catastro, valoración y bienes inmuebles; Organización administrativa"
+
 ---
 # Dictamen C-210-1988
 

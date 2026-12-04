@@ -9,6 +9,8 @@ temas: "Agua potable y acueductos municipales"
 enlace: ""
 descargado: "2026-11-22"
 fuente: "Texto de SINALEVI aportado por Edward Cortés García el 22 de noviembre de 2026"
+fondo: "Servicios municipales; Control interno, probidad y transparencia"
+
 ---
 # Dictamen OJ-183-2003
 

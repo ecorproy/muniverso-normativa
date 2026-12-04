@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "concejo municipal de distrito; Concejo Municipal de Distrito; Potestad tributaria municipal; Gestión de morosidad; Gestión integral de residuos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25294&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Concejo Municipal"
+
 ---
 # Dictamen C-016-2026
 

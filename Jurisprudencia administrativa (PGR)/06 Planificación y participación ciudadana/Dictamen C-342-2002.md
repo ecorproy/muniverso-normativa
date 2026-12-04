@@ -8,6 +8,8 @@ materia: "Planificación y participación ciudadana"
 temas: "Indicadores de desempeño municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11613&param2=0"
 descargado: "2026-11-17"
+fondo: "Planificación y participación ciudadana"
+
 ---
 # Dictamen C-342-2002
 

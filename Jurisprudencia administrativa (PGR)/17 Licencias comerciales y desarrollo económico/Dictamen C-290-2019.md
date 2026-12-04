@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Licencias de actividades comerciales; improcedencia de patentes provisionales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21595&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico; Tributación municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-290-2019
 

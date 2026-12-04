@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Vinculatoriedad de normativa del INVU a las municipalidades. Planes reguladores"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20031&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Autonomía y régimen municipal"
+
 ---
 # Dictamen C-156-2017
 

@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Alcalde de Moravia. Solicitud de reconsideración. Improcedencia. La solicitud debe plantearla el órgano que formuló la consulta"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20381&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía"
+
 ---
 # Dictamen C-026-2018
 

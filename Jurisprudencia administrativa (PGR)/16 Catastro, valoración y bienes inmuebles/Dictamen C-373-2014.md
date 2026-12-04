@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Exención sobre bienes inmuebles otorgada entre otros, a las asociaciones mutualistas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18551&param2=0"
 descargado: "2026-12-02"
+fondo: "Catastro, valoración y bienes inmuebles; Tributación municipal"
+
 ---
 # Dictamen C-373-2014
 

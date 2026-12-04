@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "La municipalidad no tiene competencia para restringir el horario de los establecimientos expendidores de bebidas alcohólicas. Obligación de coordinación interinstitucional en estado de emergencia nacional decretado"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22802&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico; Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-154-2021
 

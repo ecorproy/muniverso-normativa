@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Autonomía administrativa municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17972&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-051-2014
 

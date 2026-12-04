@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Presupuesto inicial; Programas presupuestarios municipales; Modificaciones presupuestarias"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25477&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-087-2026
 

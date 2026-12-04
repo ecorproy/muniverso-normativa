@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Identificación de riesgos institucionales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24582&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Organización administrativa; Empleo público municipal"
+
 ---
 # Dictamen C-197-2024
 

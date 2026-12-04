@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "revocación"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18082&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento; Licencias comerciales y desarrollo económico; Autonomía y régimen municipal"
+
 ---
 # Dictamen C-105-2014
 

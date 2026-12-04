@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Sobre la potestad certificadora del secretario del Concejo Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19156&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-249-2015
 

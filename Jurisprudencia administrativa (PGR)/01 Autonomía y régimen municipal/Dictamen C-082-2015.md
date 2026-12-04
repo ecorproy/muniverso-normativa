@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "policía municipal; Policía municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19074&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-082-2015
 

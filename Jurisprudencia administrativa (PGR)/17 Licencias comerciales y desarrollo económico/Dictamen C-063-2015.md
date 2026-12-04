@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Encadenamientos productivos locales; Huella de carbono institucional"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18774&param2=0"
 descargado: "2026-11-17"
+fondo: "Licencias comerciales y desarrollo económico; Gestión ambiental; Desarrollo social, cultura y deporte"
+
 ---
 # Dictamen C-063-2015
 

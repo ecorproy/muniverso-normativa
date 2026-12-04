@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "Municipalidad de Santa Bárbara de Heredia. Nulidad absoluta, evidente y manifiesta. Artículo 173 de la ley general de administración pública. Presupuestos de forma y de fondo. Falta de competencia del alcalde municipal para requerir nuestro dictamen. Imposibilidad para determinar el cumplimiento de "
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19276&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía; Legalidad, reglamentos y procedimiento; Catastro, valoración y bienes inmuebles; Concejo Municipal"
+
 ---
 # Dictamen C-047-2016
 

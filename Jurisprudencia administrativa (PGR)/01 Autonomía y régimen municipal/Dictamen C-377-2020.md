@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "auditor municipal; nombramiento"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22309&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Empleo público (Ley Marco y Ley de Salarios); Empleo público municipal"
+
 ---
 # Dictamen C-377-2020
 

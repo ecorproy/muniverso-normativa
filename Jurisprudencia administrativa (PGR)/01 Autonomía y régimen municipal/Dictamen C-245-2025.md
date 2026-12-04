@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "concejo municipal de distrito; intendente; Concejo Municipal de Distrito"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25254&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal"
+
 ---
 # Dictamen C-245-2025
 

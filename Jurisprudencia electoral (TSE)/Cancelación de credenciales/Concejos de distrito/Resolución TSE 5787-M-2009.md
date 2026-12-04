@@ -17,6 +17,8 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/5787-M-2009.htm"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Credenciales y cargos de elección popular; Partidos y procesos internos; Concejo Municipal"
+
 ---
 # Resolución N.° 5787-M-2009 del Tribunal Supremo de Elecciones
 

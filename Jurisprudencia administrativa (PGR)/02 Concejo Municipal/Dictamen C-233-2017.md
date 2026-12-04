@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Secretaría del Concejo Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20218&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Alcaldía"
+
 ---
 # Dictamen C-233-2017
 

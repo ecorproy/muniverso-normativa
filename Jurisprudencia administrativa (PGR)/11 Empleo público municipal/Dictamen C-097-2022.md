@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "reasignación; Reclasificación de puestos; Supresión de plazas; Manual de organización institucional; Manual descriptivo de puestos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23374&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Credenciales y cargos de elección popular"
+
 ---
 # Dictamen C-097-2022
 

@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Publicación de reglamentos municipales. Sanción y promulgación. Aprobación. Concejo municipal. Alcalde"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18749&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Alcaldía; Veto y recursos contra acuerdos; Control interno, probidad y transparencia; Organización administrativa"
+
 ---
 # Dictamen C-002-2015
 

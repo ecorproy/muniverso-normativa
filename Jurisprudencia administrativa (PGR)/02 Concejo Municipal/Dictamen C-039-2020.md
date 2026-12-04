@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Regidurías propietarias; Dictámenes de comisiones municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21807&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-039-2020
 

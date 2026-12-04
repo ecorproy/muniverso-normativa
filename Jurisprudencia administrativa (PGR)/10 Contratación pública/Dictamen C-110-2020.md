@@ -8,6 +8,8 @@ materia: "Contratación pública"
 temas: "Estudios de mercado"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21895&param2=0"
 descargado: "2026-11-17"
+fondo: "Contratación pública; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-110-2020
 

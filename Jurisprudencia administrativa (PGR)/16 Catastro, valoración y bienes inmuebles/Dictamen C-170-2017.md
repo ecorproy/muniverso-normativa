@@ -8,6 +8,8 @@ materia: "Catastro, valoración y bienes inmuebles"
 temas: "Ley de creación de la ciudad de los niños, no. 7157. Ley de impuesto sobre bienes inmuebles. Exoneración. Artículo 63 del código tributario"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20020&param2=0"
 descargado: "2026-12-02"
+fondo: "Catastro, valoración y bienes inmuebles; Tributación municipal"
+
 ---
 # Dictamen C-170-2017
 

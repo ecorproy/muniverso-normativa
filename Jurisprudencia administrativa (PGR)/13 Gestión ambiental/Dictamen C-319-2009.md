@@ -8,6 +8,8 @@ materia: "Gestión ambiental"
 temas: "Evaluación ambiental de proyectos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16133&param2=0"
 descargado: "2026-11-17"
+fondo: "Gestión ambiental; Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-319-2009
 

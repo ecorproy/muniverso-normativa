@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Turismo local sostenible"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17839&param2=0"
 descargado: "2026-11-17"
+fondo: "Licencias comerciales y desarrollo económico; Tributación municipal"
+
 ---
 # Dictamen C-251-2013
 

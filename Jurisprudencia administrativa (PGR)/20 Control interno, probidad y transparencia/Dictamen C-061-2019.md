@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Auditoría interna; recursos humanos; concejo municipal (Municipalidad de Aserrí)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21168&param2=0"
 descargado: "2026-12-02"
+fondo: "Control interno, probidad y transparencia; Alcaldía"
+
 ---
 # Dictamen C-061-2019
 

@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Modificaciones presupuestarias; Programas presupuestarios municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25029&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal"
+
 ---
 # Dictamen C-143-2025
 

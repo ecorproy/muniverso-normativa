@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Movilidad peatonal; Gestión de morosidad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24823&param2=0"
 descargado: "2026-11-17"
+fondo: "Infraestructura vial y obra pública; Tributación municipal"
+
 ---
 # Dictamen C-029-2025
 

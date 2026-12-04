@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Gestión del despacho de Alcaldía; Asesoría jurídica municipal; Plan de desarrollo municipal; Plebiscitos municipales; Cabildos municipales; Referendos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19994&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Alcaldía; Concejo Municipal"
+
 ---
 # Dictamen C-089-2017
 

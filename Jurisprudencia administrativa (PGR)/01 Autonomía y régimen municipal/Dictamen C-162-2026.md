@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "comité cantonal de deportes; Infraestructura deportiva pública; Comités cantonales de deportes y recreación; Recreación comunitaria; Financiamiento del deporte cantonal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25583&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-162-2026
 

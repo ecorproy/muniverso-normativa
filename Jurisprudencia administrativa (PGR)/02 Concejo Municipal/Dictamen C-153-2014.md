@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Acceso de los regidores a la correspondencia dirigida a la municipalidad. Actas. Modificaciones. Nombramiento. Personal de confianza del Concejo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18311&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Empleo público municipal; Alcaldía"
+
 ---
 # Dictamen C-153-2014
 

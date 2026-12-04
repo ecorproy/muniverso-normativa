@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Alcalde; plan regulador; zona marítimo terrestre; concesión; municipalidad; Derechos de vía; Fiscalización de la Alcaldía por el Concejo; Desarrollo de competencias"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25633&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-199-2026
 

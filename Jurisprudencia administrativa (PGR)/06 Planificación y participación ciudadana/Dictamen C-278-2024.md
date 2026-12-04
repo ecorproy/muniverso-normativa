@@ -8,6 +8,8 @@ materia: "Planificación y participación ciudadana"
 temas: "Concejos de distrito; Regidurías suplentes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24738&param2=0"
 descargado: "2026-11-17"
+fondo: "Planificación y participación ciudadana; Concejo Municipal; Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-278-2024
 

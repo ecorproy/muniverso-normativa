@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Operación de mataderos municipales; Infraestructura deportiva pública; Declaraciones tributarias municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17186&param2=0"
 descargado: "2026-11-17"
+fondo: "Servicios municipales; Tributación municipal; Organización administrativa"
+
 ---
 # Dictamen C-135-2012
 

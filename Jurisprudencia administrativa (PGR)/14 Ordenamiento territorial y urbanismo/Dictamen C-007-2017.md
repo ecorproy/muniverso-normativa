@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "servidumbre"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19823&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Contabilidad, tesorería y patrimonio"
+
 ---
 # Dictamen C-007-2017
 

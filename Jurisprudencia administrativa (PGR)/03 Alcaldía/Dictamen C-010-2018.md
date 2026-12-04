@@ -8,6 +8,8 @@ materia: "Alcaldía"
 temas: "La Licenciada Ivonne G. Campos Romero, Auditora Interna de la Municipalidad de Vázquez de Coronado, mediante oficio número A.U 101-238-17 fechado 25 de octubre del 2017, peticiona criterio sobre rendición de cuentas de los Alcaldes. Específicamente, solicita dilucidar lo siguiente:"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20290&param2=0"
 descargado: "2026-12-02"
+fondo: "Alcaldía"
+
 ---
 # Dictamen C-010-2018
 

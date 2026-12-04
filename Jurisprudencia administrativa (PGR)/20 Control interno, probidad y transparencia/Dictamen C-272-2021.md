@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Seguimiento de recomendaciones"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22968&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Desarrollo social, cultura y deporte; Organización administrativa"
+
 ---
 # Dictamen C-272-2021
 

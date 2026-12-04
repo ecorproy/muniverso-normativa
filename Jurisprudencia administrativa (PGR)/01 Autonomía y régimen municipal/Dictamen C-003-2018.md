@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Competencias delegadas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20274&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Catastro, valoración y bienes inmuebles; Tributación municipal"
+
 ---
 # Dictamen C-003-2018
 

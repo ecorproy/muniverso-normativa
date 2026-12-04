@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "concesión; Administración de terminales municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25370&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Desarrollo social, cultura y deporte; Control interno, probidad y transparencia"
+
 ---
 # Dictamen C-026-2026
 

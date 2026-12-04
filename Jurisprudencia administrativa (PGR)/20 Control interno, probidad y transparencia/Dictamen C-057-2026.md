@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "Fiscalización de la Contraloría General"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25345&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Código de Trabajo; Empleo público (Ley Marco y Ley de Salarios)"
+
 ---
 # Dictamen C-057-2026
 

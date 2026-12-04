@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Existencia y quórum en los órganos colegiados. Participación de los regidores suplentes para asegurar la correcta integración del Órgano Colegiado. En la elección del directorio del concejo municipal únicamente pueden votar los regidores propietarios"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23431&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-091-2022
 

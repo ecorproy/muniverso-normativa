@@ -17,6 +17,8 @@ temas: "Recursos contra resoluciones del TSE"
 enlace: "https://www.tse.go.cr/juris/municipales/5810-M-2017.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Credenciales y cargos de elección popular; Presupuesto municipal; Veto y recursos contra acuerdos; Concejo Municipal; Alcaldía"
+
 ---
 # Resolución N.° 5810-M-2017 del Tribunal Supremo de Elecciones
 

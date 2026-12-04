@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "Convenios intermunicipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23454&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal"
+
 ---
 # Dictamen C-138-2022
 

@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Evaluación de cobertura de servicios"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21834&param2=0"
 descargado: "2026-11-17"
+fondo: "Servicios municipales; Credenciales y cargos de elección popular; Empleo público municipal"
+
 ---
 # Dictamen C-305-1985
 

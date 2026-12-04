@@ -8,6 +8,8 @@ materia: "Desarrollo social, cultura y deporte"
 temas: "Sobre la naturaleza jurídica del comité cantonal de deportes y recreación, sobre el nombramiento de funcionarios de confianza en la municipalidad, sobre el desempeño simultaneo de cargos públicos y sobre la restricciones impuestas en el código municipal y sus alcances"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20406&param2=0"
 descargado: "2026-12-02"
+fondo: "Desarrollo social, cultura y deporte; Control interno, probidad y transparencia; Empleo público municipal; Seguridad y gestión del riesgo"
+
 ---
 # Dictamen C-069-2018
 

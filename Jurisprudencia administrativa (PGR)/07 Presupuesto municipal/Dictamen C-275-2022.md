@@ -8,6 +8,8 @@ materia: "Presupuesto municipal"
 temas: "Clasificador por objeto del gasto; Clasificadores presupuestarios"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23711&param2=0"
 descargado: "2026-11-17"
+fondo: "Presupuesto municipal"
+
 ---
 # Dictamen C-275-2022
 

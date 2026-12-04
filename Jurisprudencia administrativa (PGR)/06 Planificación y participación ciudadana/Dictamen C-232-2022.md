@@ -8,6 +8,8 @@ materia: "Planificación y participación ciudadana"
 temas: "Evaluación de proyectos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23597&param2=0"
 descargado: "2026-11-17"
+fondo: "Planificación y participación ciudadana; Contabilidad, tesorería y patrimonio"
+
 ---
 # Dictamen C-232-2022
 

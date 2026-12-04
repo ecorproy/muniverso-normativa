@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Concejo Municipal de Moravia. Órganos adscritos al Concejo Municipal. Creación de plazas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22665&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal"
+
 ---
 # Dictamen C-069-2021
 

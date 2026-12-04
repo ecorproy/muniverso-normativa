@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Servicio Civil"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25002&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Control interno, probidad y transparencia; Código de Trabajo"
+
 ---
 # Dictamen C-125-2025
 

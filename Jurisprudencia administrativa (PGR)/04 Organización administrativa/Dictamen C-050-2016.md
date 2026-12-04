@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Asesoría jurídica municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20013&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-050-2016
 

@@ -8,6 +8,8 @@ materia: "Licencias comerciales y desarrollo económico"
 temas: "Municipalidad de Nicoya. Condonación de tributos por acuerdo municipal. Reserva de ley. Patentes de licores. Emergencia nacional"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23206&param2=0"
 descargado: "2026-12-02"
+fondo: "Licencias comerciales y desarrollo económico"
+
 ---
 # Dictamen C-044-2022
 

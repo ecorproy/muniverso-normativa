@@ -8,6 +8,8 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Reglamentos autónomos de organización; Estados financieros municipales; Plan anual de auditoría; Control de cumplimiento de acuerdos; Ejecución de acuerdos municipales; Seguimiento del plan operativo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25325&param2=0"
 descargado: "2026-11-17"
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Dictamen C-042-2026
 

@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "Secretaría técnica nacional ambiental. Evaluación ambiental estratégica. Planes reguladores"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18340&param2=0"
 descargado: "2026-12-02"
+fondo: "Ordenamiento territorial y urbanismo; Gestión ambiental; Concejo Municipal"
+
 ---
 # Dictamen C-268-2014
 

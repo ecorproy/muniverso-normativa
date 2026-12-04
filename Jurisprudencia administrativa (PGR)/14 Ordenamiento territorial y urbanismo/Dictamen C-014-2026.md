@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "permiso de construcción; red vial cantonal; impuesto; Transferencia de competencias; Red vial cantonal; Administración de áreas verdes"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25379&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-014-2026
 

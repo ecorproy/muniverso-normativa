@@ -8,6 +8,8 @@ materia: "Ordenamiento territorial y urbanismo"
 temas: "planificación urbana; Recuperación de riberas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22596&param2=0"
 descargado: "2026-11-17"
+fondo: "Ordenamiento territorial y urbanismo; Autonomía y régimen municipal"
+
 ---
 # Dictamen C-394-2020
 

@@ -8,6 +8,8 @@ materia: "Planificación y participación ciudadana"
 temas: "Plan de desarrollo municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19479&param2=0"
 descargado: "2026-11-17"
+fondo: "Planificación y participación ciudadana; Desarrollo social, cultura y deporte; Concejo Municipal; Organización administrativa; Credenciales y cargos de elección popular"
+
 ---
 # Dictamen C-315-2015
 

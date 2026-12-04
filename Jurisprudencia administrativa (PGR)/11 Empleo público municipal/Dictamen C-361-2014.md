@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Manual de clases de puestos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18466&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal; Autonomía y régimen municipal; Concejo Municipal"
+
 ---
 # Dictamen C-361-2014
 

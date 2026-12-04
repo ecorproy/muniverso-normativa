@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Municipalidad de San José. Jornada laboral"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18718&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal; Código de Trabajo"
+
 ---
 # Dictamen C-038-2015
 

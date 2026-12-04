@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "fondos públicos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22828&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Ordenamiento territorial y urbanismo"
+
 ---
 # Dictamen C-201-2021
 

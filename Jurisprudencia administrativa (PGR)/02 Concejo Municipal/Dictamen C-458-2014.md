@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Dietas de regidores; Recomendaciones de auditoría; auditor municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18665&param2=0"
 descargado: "2026-11-17"
+fondo: "Concejo Municipal; Control interno, probidad y transparencia; Legalidad, reglamentos y procedimiento; Código de Trabajo"
+
 ---
 # Dictamen C-458-2014
 

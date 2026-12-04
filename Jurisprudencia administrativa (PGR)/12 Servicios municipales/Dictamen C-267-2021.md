@@ -8,6 +8,8 @@ materia: "Servicios municipales"
 temas: "Gestión de ferias del agricultor"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22956&param2=0"
 descargado: "2026-11-17"
+fondo: "Servicios municipales; Empleo público municipal"
+
 ---
 # Dictamen C-267-2021
 

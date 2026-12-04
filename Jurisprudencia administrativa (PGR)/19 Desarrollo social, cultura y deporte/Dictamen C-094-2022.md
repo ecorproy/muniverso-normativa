@@ -9,6 +9,8 @@ temas: "Becas municipales (CM art. 71); convención colectiva; becas para hijos 
 enlace: ""
 descargado: "2026-11-25"
 fuente: "Texto de SINALEVI aportado por Edward Cortés García el 25 de noviembre de 2026"
+fondo: "Desarrollo social, cultura y deporte; Código de Trabajo"
+
 ---
 # Dictamen C-094-2022
 

@@ -8,6 +8,8 @@ materia: "Organización administrativa"
 temas: "Dirección de desarrollo social; Control de bienes muebles"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=191&param2=0"
 descargado: "2026-11-17"
+fondo: "Organización administrativa; Desarrollo social, cultura y deporte; Contabilidad, tesorería y patrimonio"
+
 ---
 # Dictamen C-264-1995
 

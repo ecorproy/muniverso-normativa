@@ -8,6 +8,8 @@ materia: "Gestión ambiental"
 temas: "Gestión de aguas pluviales; Alcantarillado pluvial"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24109&param2=0"
 descargado: "2026-11-17"
+fondo: "Gestión ambiental; Empleo público (Ley Marco y Ley de Salarios); Ley 7789 (ESPH)"
+
 ---
 # Dictamen C-210-2023
 

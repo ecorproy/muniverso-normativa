@@ -8,6 +8,8 @@ materia: "Control interno, probidad y transparencia"
 temas: "viáticos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15766&param2=0"
 descargado: "2026-11-17"
+fondo: "Control interno, probidad y transparencia; Código de Trabajo"
+
 ---
 # Dictamen C-069-2009
 

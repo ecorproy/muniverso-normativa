@@ -8,6 +8,8 @@ materia: "Concejo Municipal"
 temas: "Fideicomiso de obra publica. Fiduciario. Fideicomisario. Banco. Crédito. Deber de lealtad. Imparcialidad e independencia. Conflictos de interés. Crédito sindicado"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20465&param2=0"
 descargado: "2026-12-02"
+fondo: "Concejo Municipal; Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-109-2018
 

@@ -8,6 +8,8 @@ materia: "Infraestructura vial y obra pública"
 temas: "Vigencia de las competencias del MOPT para ejecutar las operaciones individuales de préstamo del programa de proyectos de inversión cr-x1007. La ley n.° 8845 autoriza al ministerio de obras públicas a cumplir una función complementaria en relación con las competencias de las municipalidades de admin"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20236&param2=0"
 descargado: "2026-12-02"
+fondo: "Infraestructura vial y obra pública"
+
 ---
 # Dictamen C-232-2017
 

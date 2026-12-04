@@ -8,6 +8,8 @@ materia: "Autonomía y régimen municipal"
 temas: "comité cantonal de deportes; Comités cantonales de deportes y recreación; Recreación comunitaria; Financiamiento del deporte cantonal; Ley General de Control Interno"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25559&param2=0"
 descargado: "2026-11-17"
+fondo: "Autonomía y régimen municipal; Código de Trabajo"
+
 ---
 # Dictamen C-143-2026
 

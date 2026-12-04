@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "Faesutp. Consejo directivo. Eleccion de miembros representantes de las municipalidades de Puntarenas. Nóminas y ternas para la elección"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19529&param2=0"
 descargado: "2026-12-02"
+fondo: "Empleo público municipal"
+
 ---
 # Dictamen C-353-2015
 

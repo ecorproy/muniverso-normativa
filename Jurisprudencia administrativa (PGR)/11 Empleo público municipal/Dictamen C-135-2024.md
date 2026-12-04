@@ -8,6 +8,8 @@ materia: "Empleo público municipal"
 temas: "permiso sin goce de salario; Patrimonio municipal; Nombramientos interinos; Permisos sin goce de salario; Régimen de carrera administrativa municipal; Permisos con goce de salario"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24487&param2=0"
 descargado: "2026-11-17"
+fondo: "Empleo público municipal"
+
 ---
 # Dictamen C-135-2024
 
