@@ -20,19 +20,21 @@ fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
 ---
 # Resolución N.° 2928-E8-2023 del Tribunal Supremo de Elecciones
 
+TSE, 2928-E8-2023
+
 N.° 2928-E8-2023.-TRIBUNAL SUPREMO DE ELECCIONES. San José, a las diez horas del dos de mayo de dos mil veintitrés.
 
 Solicitud de opinión consultiva formulada por el partido Nueva República (PNR) acerca de la expiración del plazo conferido por este Tribunal para fijar el sexo de los encabezamientos de las nóminas de candidaturas con ocasión de los comicios municipales 2024.
 
 RESULTANDO
 
-          1.- Por oficio n.° SG-NR-049-2023 del 12 de abril de 2023, recibido en la Secretaría del Despacho ese día, los señores Juan Diego López Quirós y Fabricio Alvarado Muñoz, por su orden Presidente a.i. y Secretario General del partido Nueva República (PNR), solicitaron opinión consultiva sobre la expiración del plazo para fijar el sexo de los encabezamientos de las nóminas de candidaturas a los diferentes cargos de elección popular que se disputarán en febrero de 2024 (folio 2).
+1.- Por oficio n.° SG-NR-049-2023 del 12 de abril de 2023, recibido en la Secretaría del Despacho ese día, los señores Juan Diego López Quirós y Fabricio Alvarado Muñoz, por su orden Presidente a.i. y Secretario General del partido Nueva República (PNR), solicitaron opinión consultiva sobre la expiración del plazo para fijar el sexo de los encabezamientos de las nóminas de candidaturas a los diferentes cargos de elección popular que se disputarán en febrero de 2024 (folio 2).
 
 2.- El señor Fabricio Alvarado Muñoz, Secretario General del PNR, junto con el oficio n.° SG-NR-055-2023 del 16 de abril de 2023 (recibido en este Tribunal el día siguiente), envió copia certificada del acuerdo del Comité Ejecutivo Superior que respalda la gestión consultiva reseñada en el punto anterior (folios 9 a 11).
 
 3.- En el procedimiento se han observado las prescripciones de ley.
 
-Redacta la Magistrada Zamora Chavarría, y;                 
+Redacta la Magistrada Zamora Chavarría, y;
 
 CONSIDERANDO
 
@@ -80,7 +82,7 @@ De acuerdo con el párrafo segundo del artículo 60 del Código Electoral y el c
 
 Pese a que sería deseable que sean las nuevas autoridades las que resuelvan sobre el sexo de los primeros lugares de las nóminas (puesto que son las que, por regla de principio, validarán las posteriores nominaciones), si un partido, en proceso de renovación, no alcanza a remozar su estructura antes del referido 3 de agosto, deberá su asamblea superior vigente fijar el sexo de los encabezamientos, a más tardar ese día.
 
-  Ahora bien, las agrupaciones con estructuras vencidas que, de serles posible, renueven sus autoridades después de agosto próximo y antes de la convocatoria a elecciones, deberán determinar el sexo de los encabezamientos de sus nóminas en la asamblea superior que se celebre para dar por culminado tal proceso de renovación.
+Ahora bien, las agrupaciones con estructuras vencidas que, de serles posible, renueven sus autoridades después de agosto próximo y antes de la convocatoria a elecciones, deberán determinar el sexo de los encabezamientos de sus nóminas en la asamblea superior que se celebre para dar por culminado tal proceso de renovación.
 
 Importa señalar que los partidos con estructuras ya renovadas o cuyo vencimiento no se de en los próximos meses deberán estarse al plazo indicado en la resolución n.° 1330-E8-2023, por lo que deberán establecer qué sexo ocupará el primer lugar de sus listas de candidaturas a más tardar el 31 de mayo de 2023. En caso de que haya algún error en la asamblea que deba subsanarse o que el órgano no se pueda constituir por falta de quórum, la Dirección General del Registro Electoral se entiende habilitada para autorizar un nuevo acto partidario después del repetidamente citado 31 de mayo.
 
@@ -94,6 +96,6 @@ Se evacua la solicitud de opinión consultiva en los siguientes términos: A) Aq
 
 Eugenia María Zamora Chavarría
 
-Max Alberto Esquivel Faerron      Fernando del Castillo Riggioni
+Max Alberto Esquivel Faerron      		Fernando del Castillo Riggioni
 
 ACT.-

@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-04T18:01Z",
+"actualizado": "2026-12-04T18:29Z",
 "pendientes": [
 {
 "codigo": "3603-E8-2016",
@@ -481,30 +481,6 @@
 ]
 },
 {
-"codigo": "10157-E3-2023",
-"urls": [
-"https://www.tse.go.cr/juris/electorales/10157-E3-2023.html"
-]
-},
-{
-"codigo": "10145-E3-2023",
-"urls": [
-"https://www.tse.go.cr/juris/electorales/10145-E3-2023.html"
-]
-},
-{
-"codigo": "10290-E3-2023",
-"urls": [
-"https://www.tse.go.cr/juris/electorales/10290-E3-2023.html"
-]
-},
-{
-"codigo": "1330-E8-2023",
-"urls": [
-"https://www.tse.go.cr/juris/electorales/1330-E8-2023.html"
-]
-},
-{
 "codigo": "6434-E1-2025",
 "urls": [
 "https://www.tse.go.cr/juris/relevantes/6434-E1-2025.html"
@@ -520,12 +496,6 @@
 "codigo": "3893-E1-2025",
 "urls": [
 "https://www.tse.go.cr/juris/relevantes/3893-E1-2025.html"
-]
-},
-{
-"codigo": "5430-E1-2025",
-"urls": [
-"https://www.tse.go.cr/juris/relevantes/5430-E1-2025.html"
 ]
 },
 {
@@ -697,12 +667,6 @@
 "codigo": "8913-M-2025",
 "urls": [
 "https://www.tse.go.cr/juris/municipales/8913-M-2025.html"
-]
-},
-{
-"codigo": "8997-M-2024",
-"urls": [
-"https://www.tse.go.cr/juris/municipales/8997-M-2024.html"
 ]
 },
 {
@@ -1018,12 +982,6 @@
 "codigo": "8310-M-SE-2016",
 "urls": [
 "https://www.tse.go.cr/juris/municipales/8310-M-SE-2016.html"
-]
-},
-{
-"codigo": "8197-M-2015",
-"urls": [
-"https://www.tse.go.cr/juris/municipales/8197-M-2015.html"
 ]
 },
 {
@@ -1993,6 +1951,56 @@
 "urls": [
 "https://www.tse.go.cr/juris/electorales/7104-E1-2011.html",
 "https://www.tse.go.cr/juris/relevantes/7104-E1-2011.html"
+]
+},
+{
+"codigo": "0003-E-2012",
+"urls": [
+"https://www.tse.go.cr/juris/electorales/0003-E-2012.html",
+"https://www.tse.go.cr/juris/relevantes/0003-E-2012.html"
+]
+},
+{
+"codigo": "3853-E-2006",
+"urls": [
+"https://www.tse.go.cr/juris/electorales/3853-E-2006.HTM",
+"https://www.tse.go.cr/juris/relevantes/3853-E-2006.HTM"
+]
+},
+{
+"codigo": "3641-M-2006",
+"urls": [
+"https://www.tse.go.cr/juris/municipales/3641-M-2006.HTM"
+]
+},
+{
+"codigo": "4089-E8-2015",
+"urls": [
+"https://www.tse.go.cr/juris/electorales/4089-E8-2015.html",
+"https://www.tse.go.cr/juris/relevantes/4089-E8-2015.html"
+]
+},
+{
+"codigo": "2039-E4-2016",
+"urls": [
+"https://www.tse.go.cr/juris/electorales/2039-E4-2016.html",
+"https://www.tse.go.cr/juris/relevantes/2039-E4-2016.html"
+]
+},
+{
+"codigo": "3281-E1-2010",
+"urls": [
+"https://www.tse.go.cr/juris/electorales/3281-E1-2010.htm",
+"https://www.tse.go.cr/juris/electorales/3281-E1-2010.HTM",
+"https://www.tse.go.cr/juris/relevantes/3281-E1-2010.htm",
+"https://www.tse.go.cr/juris/relevantes/3281-E1-2010.HTM"
+]
+},
+{
+"codigo": "2384-E-2002",
+"urls": [
+"https://www.tse.go.cr/juris/electorales/2384-E-2002.HTM",
+"https://www.tse.go.cr/juris/relevantes/2384-E-2002.HTM"
 ]
 }
 ]
