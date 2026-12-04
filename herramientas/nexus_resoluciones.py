@@ -10,6 +10,9 @@ Uso: nexus_resoluciones.py [--max 300] [--pausa 3] [--paginas 20]
 """
 import argparse, datetime, html, json, os, pathlib, re, sys, time, urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import archivista as A  # noqa: E402
+
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 ESTADO = RAIZ / "herramientas" / "nexus_estado.json"
 API = "https://nexuspj.poder-judicial.go.cr/api/"
@@ -137,6 +140,8 @@ def guardar(doc, tema):
         "",
     ])
     (carpeta / nombre_archivo).write_text(md, encoding="utf-8")
+    if raiz(despacho).startswith("Jurisprudencia contencioso"):   # el archivista la pone en su serie con su ficha
+        return A.archivar_tca(carpeta / nombre_archivo).relative_to(RAIZ)
     return (carpeta / nombre_archivo).relative_to(RAIZ)
 
 
@@ -191,6 +196,8 @@ def main():
     finally:
         estado["hechos"] = sorted(hechos)
         ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=1))
+    if nuevas:
+        A.catalogo_tca()
     print(f"\nSentencias nuevas: {len(nuevas)}")
     print(f"Fin: {motivo}")
 

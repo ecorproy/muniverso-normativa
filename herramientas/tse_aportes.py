@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Aportes del TSE: resoluciones que la app Muniverso bajó en los teléfonos (el sitio del TSE bloquea las descargas
 desde servidores, no las de una persona que navega). Las toma de la bandeja pública de solo lectura del servidor de
-Muniverso, valida que vengan del sitio oficial del TSE, las clasifica por tema y las publica en
-«Jurisprudencia electoral (TSE)/<tema>/». El avance queda en herramientas/tse_aportes_estado.json.
+Muniverso, valida que vengan del sitio oficial del TSE, las describe y clasifica con herramientas/archivista.py y las publica en
+«Jurisprudencia electoral (TSE)/<serie>/<cargo>/». El avance queda en herramientas/tse_aportes_estado.json.
 Uso: python herramientas/tse_aportes.py
 """
 import json
@@ -13,6 +13,7 @@ import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import tse_resoluciones as T  # noqa: E402
+import archivista as A  # noqa: E402
 
 BANDEJA = os.environ.get("APORTES_URL", "https://tuvztydhamkictiiqzkd.supabase.co/functions/v1/muniverso-aportes")
 ESTADO = os.path.join(T.RAIZ, "herramientas", "tse_aportes_estado.json")
@@ -50,16 +51,19 @@ def main():
                 rechazadas += 1
                 continue
             codigo = T.codigo_canonico(*m.groups())
-            texto = cuerpo.strip()
+            texto = A.reparar(cuerpo.strip())
             asu = T.asunto(texto)
             temas = T.clasificar(texto, asu)
             if codigo in rastreo["cola"]:
                 rastreo["cola"].remove(codigo)
             rastreo["intentos"].pop(codigo, None)
-            if not temas:   # de otro tema: no se publica ni se siguen sus citas
+            if not temas and "-M" not in codigo:   # ni municipal ni de los temas: no se publica ni se siguen sus citas
                 rastreo["vistos"][codigo] = "otro tema"
                 continue
-            rastreo["guardados"][codigo] = T.guardar(codigo, enlace.group(1).split("?")[0], texto, asu, temas)
+            # El archivista la describe (serie, cargo, causal, resultado, municipalidad, fecha) y la pone en su lugar.
+            destino = A.archivar_tse(codigo, enlace.group(1).split("?")[0], texto)
+            rastreo["guardados"][codigo] = destino.relative_to(A.RAIZ).as_posix()
+            temas = temas or [A.leer_ficha(destino)["serie"]]
             rastreo["vistos"][codigo] = temas[0]
             nuevas += 1
             for c in T.CODIGO.finditer(texto):     # las resoluciones que cita pasan a la lista por bajar
@@ -91,6 +95,8 @@ def main():
     est["rechazadas"] += rechazadas
     with open(ESTADO, "w", encoding="utf-8") as f:
         json.dump(est, f, ensure_ascii=False, indent=1)
+    if nuevas:
+        A.catalogo_tse()
     print(f"Aportes publicados: {nuevas} · rechazados: {rechazadas} · último id: {est['desde']} · por bajar: {len(rastreo['cola'])} (lista de hoy: {len(lista)})")
 
 
