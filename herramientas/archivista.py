@@ -165,7 +165,7 @@ def serie_tse(asunto, pt, cuerpo):
         return "Violencia política"
     if "amparo electoral" in a:
         return "Recursos de amparo electoral"
-    if re.search(r"^(consulta|interpretaci[oó]n)", a) or re.search(r"evacua la consulta|se aclara la consulta|se interpreta", p):
+    if re.search(r"^(consulta|interpretaci[oó]n|opini[oó]n consultiva)", a) or re.search(r"evacua la consulta|se aclara la consulta|se interpreta", p):
         return "Consultas e interpretaciones"
     if re.search(r"^(recursos?\s+de\s+(reconsideraci|revocatoria|revisi|adici|aclaraci)|incidente|gesti[oó]n\s+de\s+(adici|aclaraci)|solicitud\s+de\s+(adici|aclaraci))", a):
         return "Recursos contra resoluciones del TSE"
@@ -221,7 +221,7 @@ def resultado_tse(pt):
     p = pt.lower()[:400]
     for pat, r in [(r"rechaz\w* de plano", "Rechazo de plano"), (r"canc[eé]l\w*|se ordena cancelar", "Se cancela la credencial"),
                    (r"con lugar", "Con lugar"), (r"sin lugar", "Sin lugar"), (r"rechaz\w* por el fondo|se rechaza", "Rechazada"),
-                   (r"evacua|se aclara la consulta", "Consulta evacuada"), (r"interpret", "Interpretación"),
+                   (r"evacua|se aclara la consulta|se contesta la (?:opini[oó]n )?consult", "Consulta evacuada"), (r"interpret", "Interpretación"),
                    (r"archív|archiv", "Archivo"), (r"improcedente", "Improcedente"), (r"téngase|designa", "Designación o sustitución")]:
         if re.search(pat, p):
             return r
