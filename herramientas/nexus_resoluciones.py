@@ -168,7 +168,12 @@ def main():
                     for i in ids:
                         if len(nuevas) >= a.max or time.time() > fin:
                             raise Detener("límite de la tanda")
-                        doc = pedir("document", {"id": i}).get("hits") or {}
+                        try:
+                            doc = pedir("document", {"id": i}).get("hits") or {}
+                        except Detener as e:
+                            if "respondió 404" not in str(e):
+                                raise
+                            doc = {}   # el documento ya no existe en Nexus: se salta, no detiene la tanda
                         time.sleep(a.pausa)
                         hechos.add(i)
                         if str(doc.get("esProtegida", "0")) == "1" or not doc.get("html"):
