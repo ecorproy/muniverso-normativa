@@ -17,6 +17,8 @@ temas: "Paridad de género"
 enlace: "https://www.tse.go.cr/juris/electorales/7393-E3-2025.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Paridad y participación política; Partidos y procesos internos; Credenciales y cargos de elección popular"
+
 ---
 # Resolución N.° 7393-E3-2025 del Tribunal Supremo de Elecciones
 

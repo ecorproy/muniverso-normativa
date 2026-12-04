@@ -8,7 +8,7 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "procedimiento administrativo; Procedimiento administrativo ordinario; Anulación en sede administrativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25097&param2=0"
 descargado: "2026-11-17"
-fondo: "Legalidad, reglamentos y procedimiento; Alcaldía"
+fondo: "Legalidad, reglamentos y procedimiento"
 
 ---
 # Dictamen C-172-2025

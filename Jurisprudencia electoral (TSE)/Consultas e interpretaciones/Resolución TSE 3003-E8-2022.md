@@ -17,6 +17,8 @@ temas: "Consultas e interpretaciones"
 enlace: "https://www.tse.go.cr/juris/electorales/3003-E8-2022.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Paridad y participación política"
+
 ---
 # Resolución N.° 3003-E8-2022 del Tribunal Supremo de Elecciones
 

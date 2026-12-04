@@ -17,6 +17,8 @@ temas: "Paridad de género"
 enlace: "https://www.tse.go.cr/juris/electorales/0411-E8-2021.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Paridad y participación política; Gobierno digital y gestión documental"
+
 ---
 # Resolución N.° 0411-E8-2021 del Tribunal Supremo de Elecciones
 

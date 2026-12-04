@@ -8,7 +8,7 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "Municipalidad de Turrialba, día declarado de asueto, forma de pago. Artículos 149 y 152 del Código de Trabajo. Guarda relación con los dictámenes C-240-2004 del 19 de agosto del 2004, C-173-2000 del 04 de agosto del 2000 y el C-305-2014 24 de setiembre de 2014. Resoluciones de la sala segunda n° 201"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20816&param2=0"
 descargado: "2026-12-02"
-fondo: "Legalidad, reglamentos y procedimiento; Paridad y participación política; Código de Trabajo"
+fondo: "Legalidad, reglamentos y procedimiento; Código de Trabajo; Paridad y participación política"
 
 ---
 # Dictamen C-292-2018

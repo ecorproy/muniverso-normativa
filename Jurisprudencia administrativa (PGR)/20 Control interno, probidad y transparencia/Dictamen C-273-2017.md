@@ -8,7 +8,7 @@ materia: "Control interno, probidad y transparencia"
 temas: "Ética en la función pública"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20169&param2=0"
 descargado: "2026-11-17"
-fondo: "Control interno, probidad y transparencia; Empleo público municipal"
+fondo: "Control interno, probidad y transparencia; Empleo público municipal; Código de Trabajo"
 
 ---
 # Dictamen C-273-2017

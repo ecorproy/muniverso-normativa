@@ -17,6 +17,8 @@ temas: "Otros asuntos municipales"
 enlace: "https://www.tse.go.cr/juris/relevantes/1205-E7-2024.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Paridad y participación política"
+
 ---
 # Resolución N.° 1205-E7-2024 del Tribunal Supremo de Elecciones
 

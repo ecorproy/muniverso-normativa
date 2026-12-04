@@ -17,7 +17,7 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/0211-M-2001.HTM"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Credenciales y cargos de elección popular; Concejo Municipal; Ordenamiento territorial y urbanismo; Gestión ambiental"
+fondo: "Credenciales y cargos de elección popular; Concejo Municipal; Ordenamiento territorial y urbanismo; Gestión ambiental; Legalidad, reglamentos y procedimiento"
 
 ---
 # Resolución N.° 0211-M-2001 del Tribunal Supremo de Elecciones

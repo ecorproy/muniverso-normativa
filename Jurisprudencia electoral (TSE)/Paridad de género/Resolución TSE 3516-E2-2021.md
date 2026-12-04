@@ -17,6 +17,8 @@ temas: "Paridad de género"
 enlace: "https://www.tse.go.cr/juris/electorales/3516-E2-2021.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Paridad y participación política; Contratación pública; Partidos y procesos internos"
+
 ---
 # Resolución N.° 3516-E2-2021 del Tribunal Supremo de Elecciones
 

@@ -17,6 +17,8 @@ temas: "Otros asuntos municipales"
 enlace: "https://www.tse.go.cr/juris/relevantes/6018-E8-2023.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Partidos y procesos internos; Paridad y participación política"
+
 ---
 # Resolución N.° 6018-E8-2023 del Tribunal Supremo de Elecciones
 

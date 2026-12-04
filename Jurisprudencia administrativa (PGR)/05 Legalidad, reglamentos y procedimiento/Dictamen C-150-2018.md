@@ -8,7 +8,7 @@ materia: "Legalidad, reglamentos y procedimiento"
 temas: "plazo; Plebiscitos municipales; Cabildos municipales; Referendos municipales; órgano director"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20535&param2=0"
 descargado: "2026-11-17"
-fondo: "Legalidad, reglamentos y procedimiento; Planificación y participación ciudadana; Ordenamiento territorial y urbanismo; Concejo Municipal; Alcaldía"
+fondo: "Legalidad, reglamentos y procedimiento; Ordenamiento territorial y urbanismo; Planificación y participación ciudadana; Concejo Municipal; Alcaldía"
 
 ---
 # Dictamen C-150-2018

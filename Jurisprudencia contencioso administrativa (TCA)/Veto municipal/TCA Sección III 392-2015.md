@@ -16,7 +16,7 @@ descriptores: "Veto de acuerdo municipal, Acuerdo municipal, Comisión municipal
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-644703"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Alcaldía; Seguridad y gestión del riesgo"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Seguridad y gestión del riesgo; Alcaldía"
 
 ---
 # Resolución N.° 392-2015 — Tribunal Contencioso Administrativo Sección III

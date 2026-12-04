@@ -17,7 +17,7 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/2932-M-2004.HTM"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Credenciales y cargos de elección popular; Concejo Municipal; Control interno, probidad y transparencia; Empleo público municipal"
+fondo: "Credenciales y cargos de elección popular; Control interno, probidad y transparencia; Concejo Municipal; Empleo público municipal"
 
 ---
 # Resolución N.° 2932-M-2004 del Tribunal Supremo de Elecciones

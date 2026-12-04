@@ -7,16 +7,16 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 |---|---|
 | Empleo público municipal | 684 |
 | Legalidad, reglamentos y procedimiento | 539 |
-| Control interno, probidad y transparencia | 442 |
+| Control interno, probidad y transparencia | 443 |
 | Concejo Municipal | 400 |
-| Código de Trabajo | 375 |
+| Código de Trabajo | 376 |
 | Empleo público (Ley Marco y Ley de Salarios) | 347 |
 | Autonomía y régimen municipal | 326 |
 | Tributación municipal | 305 |
 | Ordenamiento territorial y urbanismo | 291 |
 | Organización administrativa | 251 |
-| Alcaldía | 234 |
-| Desarrollo social, cultura y deporte | 229 |
+| Alcaldía | 233 |
+| Desarrollo social, cultura y deporte | 230 |
 | Gestión ambiental | 180 |
 | Catastro, valoración y bienes inmuebles | 167 |
 | Infraestructura vial y obra pública | 135 |
@@ -28,11 +28,11 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Servicios municipales | 87 |
 | Gobierno digital y gestión documental | 60 |
 | Planificación y participación ciudadana | 50 |
-| Credenciales y cargos de elección popular | 47 |
 | Ley 7789 (ESPH) | 45 |
+| Credenciales y cargos de elección popular | 45 |
 | Veto y recursos contra acuerdos | 44 |
-| Partidos y procesos internos | 4 |
-| Paridad y participación política | 4 |
+| Partidos y procesos internos | 3 |
+| Paridad y participación política | 3 |
 
 ## Empleo público municipal (684)
 
@@ -1263,7 +1263,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Dictamen C-002-2009](05%20Legalidad,%20reglamentos%20y%20procedimiento/Dictamen%20C-002-2009.md)
 - [Dictamen C-001-2022](22%20Empleo%20público%20(Ley%20Marco%20y%20Ley%20de%20Salarios)/Dictamen%20C-001-2022.md)
 
-## Control interno, probidad y transparencia (442)
+## Control interno, probidad y transparencia (443)
 
 - [Opinión jurídica OJ-109-2003](24%20Ley%207789%20(Empresa%20de%20Servicios%20Públicos%20de%20Heredia)/Opinión%20jurídica%20OJ-109-2003.md)
 - [Opinión jurídica OJ-056-2001](24%20Ley%207789%20(Empresa%20de%20Servicios%20Públicos%20de%20Heredia)/Opinión%20jurídica%20OJ-056-2001.md)
@@ -1462,6 +1462,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Dictamen C-195-2023](11%20Empleo%20público%20municipal/Dictamen%20C-195-2023.md)
 - [Dictamen C-194-2021](11%20Empleo%20público%20municipal/Dictamen%20C-194-2021.md)
 - [Dictamen C-193-2023](14%20Ordenamiento%20territorial%20y%20urbanismo/Dictamen%20C-193-2023.md)
+- [Dictamen C-192-2016](02%20Concejo%20Municipal/Dictamen%20C-192-2016.md)
 - [Dictamen C-192-2015](11%20Empleo%20público%20municipal/Dictamen%20C-192-2015.md)
 - [Dictamen C-190-2013](11%20Empleo%20público%20municipal/Dictamen%20C-190-2013.md)
 - [Dictamen C-189-2016](07%20Presupuesto%20municipal/Dictamen%20C-189-2016.md)
@@ -2111,7 +2112,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Dictamen C-002-2015](02%20Concejo%20Municipal/Dictamen%20C-002-2015.md)
 - [Dictamen C-001-2013](14%20Ordenamiento%20territorial%20y%20urbanismo/Dictamen%20C-001-2013.md)
 
-## Código de Trabajo (375)
+## Código de Trabajo (376)
 
 - [Dictamen C-486-2006](11%20Empleo%20público%20municipal/Dictamen%20C-486-2006.md)
 - [Dictamen C-484-2006](11%20Empleo%20público%20municipal/Dictamen%20C-484-2006.md)
@@ -2179,6 +2180,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Dictamen C-278-2010](11%20Empleo%20público%20municipal/Dictamen%20C-278-2010.md)
 - [Dictamen C-277-2019](22%20Empleo%20público%20(Ley%20Marco%20y%20Ley%20de%20Salarios)/Dictamen%20C-277-2019.md)
 - [Dictamen C-273-2019](11%20Empleo%20público%20municipal/Dictamen%20C-273-2019.md)
+- [Dictamen C-273-2017](20%20Control%20interno,%20probidad%20y%20transparencia/Dictamen%20C-273-2017.md)
 - [Dictamen C-272-2017](23%20Código%20de%20Trabajo%20(fuentes,%20contrato,%20disciplina%20y%20procesos)/Dictamen%20C-272-2017.md)
 - [Dictamen C-271-2019](11%20Empleo%20público%20municipal/Dictamen%20C-271-2019.md)
 - [Dictamen C-271-2009](23%20Código%20de%20Trabajo%20(fuentes,%20contrato,%20disciplina%20y%20procesos)/Dictamen%20C-271-2009.md)
@@ -4024,7 +4026,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Dictamen C-004-1993](04%20Organización%20administrativa/Dictamen%20C-004-1993.md)
 - [Dictamen C-002-2015](02%20Concejo%20Municipal/Dictamen%20C-002-2015.md)
 
-## Alcaldía (234)
+## Alcaldía (233)
 
 - [Opinión jurídica OJ-103-1999](01%20Autonomía%20y%20régimen%20municipal/Opinión%20jurídica%20OJ-103-1999.md)
 - [Dictamen C-490-2006](03%20Alcaldía/Dictamen%20C-490-2006.md)
@@ -4128,7 +4130,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Dictamen C-174-2012](03%20Alcaldía/Dictamen%20C-174-2012.md)
 - [Dictamen C-173-2016](04%20Organización%20administrativa/Dictamen%20C-173-2016.md)
 - [Dictamen C-173-2003](03%20Alcaldía/Dictamen%20C-173-2003.md)
-- [Dictamen C-172-2025](05%20Legalidad,%20reglamentos%20y%20procedimiento/Dictamen%20C-172-2025.md)
 - [Dictamen C-171-2016](03%20Alcaldía/Dictamen%20C-171-2016.md)
 - [Dictamen C-169-2020](22%20Empleo%20público%20(Ley%20Marco%20y%20Ley%20de%20Salarios)/Dictamen%20C-169-2020.md)
 - [Dictamen C-164-2011](01%20Autonomía%20y%20régimen%20municipal/Dictamen%20C-164-2011.md)
@@ -4261,7 +4262,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Dictamen C-002-2025](05%20Legalidad,%20reglamentos%20y%20procedimiento/Dictamen%20C-002-2025.md)
 - [Dictamen C-002-2015](02%20Concejo%20Municipal/Dictamen%20C-002-2015.md)
 
-## Desarrollo social, cultura y deporte (229)
+## Desarrollo social, cultura y deporte (230)
 
 - [Dictamen OJ-115-2024](09%20Contabilidad,%20tesorería%20y%20patrimonio/Dictamen%20OJ-115-2024.md)
 - [Dictamen C-476-2020](11%20Empleo%20público%20municipal/Dictamen%20C-476-2020.md)
@@ -4403,6 +4404,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Dictamen C-147-1998](04%20Organización%20administrativa/Dictamen%20C-147-1998.md)
 - [Dictamen C-140-2018](19%20Desarrollo%20social,%20cultura%20y%20deporte/Dictamen%20C-140-2018.md)
 - [Dictamen C-136-2014](07%20Presupuesto%20municipal/Dictamen%20C-136-2014.md)
+- [Dictamen C-134-2017](18%20Seguridad%20y%20gestión%20del%20riesgo/Dictamen%20C-134-2017.md)
 - [Dictamen C-132-2025](11%20Empleo%20público%20municipal/Dictamen%20C-132-2025.md)
 - [Dictamen C-130-1999](18%20Seguridad%20y%20gestión%20del%20riesgo/Dictamen%20C-130-1999.md)
 - [Dictamen C-129-1996](17%20Licencias%20comerciales%20y%20desarrollo%20económico/Dictamen%20C-129-1996.md)
@@ -5751,56 +5753,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Dictamen C-008-2026](06%20Planificación%20y%20participación%20ciudadana/Dictamen%20C-008-2026.md)
 - [Dictamen C-005-2018](06%20Planificación%20y%20participación%20ciudadana/Dictamen%20C-005-2018.md)
 
-## Credenciales y cargos de elección popular (47)
-
-- [Dictamen C-450-2020](22%20Empleo%20público%20(Ley%20Marco%20y%20Ley%20de%20Salarios)/Dictamen%20C-450-2020.md)
-- [Dictamen C-388-2020](11%20Empleo%20público%20municipal/Dictamen%20C-388-2020.md)
-- [Dictamen C-378-2020](11%20Empleo%20público%20municipal/Dictamen%20C-378-2020.md)
-- [Dictamen C-361-2020](11%20Empleo%20público%20municipal/Dictamen%20C-361-2020.md)
-- [Dictamen C-340-2020](11%20Empleo%20público%20municipal/Dictamen%20C-340-2020.md)
-- [Dictamen C-315-2015](06%20Planificación%20y%20participación%20ciudadana/Dictamen%20C-315-2015.md)
-- [Dictamen C-305-1985](12%20Servicios%20municipales/Dictamen%20C-305-1985.md)
-- [Dictamen C-302-2021](11%20Empleo%20público%20municipal/Dictamen%20C-302-2021.md)
-- [Dictamen C-301-2015](11%20Empleo%20público%20municipal/Dictamen%20C-301-2015.md)
-- [Dictamen C-280-2019](11%20Empleo%20público%20municipal/Dictamen%20C-280-2019.md)
-- [Dictamen C-273-2024](06%20Planificación%20y%20participación%20ciudadana/Dictamen%20C-273-2024.md)
-- [Dictamen C-264-1985](11%20Empleo%20público%20municipal/Dictamen%20C-264-1985.md)
-- [Dictamen C-263-2019](11%20Empleo%20público%20municipal/Dictamen%20C-263-2019.md)
-- [Dictamen C-254-2014](02%20Concejo%20Municipal/Dictamen%20C-254-2014.md)
-- [Dictamen C-231-2023](01%20Autonomía%20y%20régimen%20municipal/Dictamen%20C-231-2023.md)
-- [Dictamen C-228-1997](11%20Empleo%20público%20municipal/Dictamen%20C-228-1997.md)
-- [Dictamen C-214-2024](11%20Empleo%20público%20municipal/Dictamen%20C-214-2024.md)
-- [Dictamen C-212-2019](11%20Empleo%20público%20municipal/Dictamen%20C-212-2019.md)
-- [Dictamen C-195-2023](11%20Empleo%20público%20municipal/Dictamen%20C-195-2023.md)
-- [Dictamen C-192-2010](11%20Empleo%20público%20municipal/Dictamen%20C-192-2010.md)
-- [Dictamen C-152-2024](11%20Empleo%20público%20municipal/Dictamen%20C-152-2024.md)
-- [Dictamen C-148-2018](02%20Concejo%20Municipal/Dictamen%20C-148-2018.md)
-- [Dictamen C-141-2013](07%20Presupuesto%20municipal/Dictamen%20C-141-2013.md)
-- [Dictamen C-138-2018](11%20Empleo%20público%20municipal/Dictamen%20C-138-2018.md)
-- [Dictamen C-136-2026](11%20Empleo%20público%20municipal/Dictamen%20C-136-2026.md)
-- [Dictamen C-132-2018](06%20Planificación%20y%20participación%20ciudadana/Dictamen%20C-132-2018.md)
-- [Dictamen C-126-2018](11%20Empleo%20público%20municipal/Dictamen%20C-126-2018.md)
-- [Dictamen C-123-2022](11%20Empleo%20público%20municipal/Dictamen%20C-123-2022.md)
-- [Dictamen C-119-2025](22%20Empleo%20público%20(Ley%20Marco%20y%20Ley%20de%20Salarios)/Dictamen%20C-119-2025.md)
-- [Dictamen C-099-2014](11%20Empleo%20público%20municipal/Dictamen%20C-099-2014.md)
-- [Dictamen C-097-2022](11%20Empleo%20público%20municipal/Dictamen%20C-097-2022.md)
-- [Dictamen C-095-2016](03%20Alcaldía/Dictamen%20C-095-2016.md)
-- [Dictamen C-092-2017](02%20Concejo%20Municipal/Dictamen%20C-092-2017.md)
-- [Dictamen C-083-2026](01%20Autonomía%20y%20régimen%20municipal/Dictamen%20C-083-2026.md)
-- [Dictamen C-078-2025](11%20Empleo%20público%20municipal/Dictamen%20C-078-2025.md)
-- [Dictamen C-069-2019](11%20Empleo%20público%20municipal/Dictamen%20C-069-2019.md)
-- [Dictamen C-067-2017](11%20Empleo%20público%20municipal/Dictamen%20C-067-2017.md)
-- [Dictamen C-061-2016](11%20Empleo%20público%20municipal/Dictamen%20C-061-2016.md)
-- [Dictamen C-060-2025](01%20Autonomía%20y%20régimen%20municipal/Dictamen%20C-060-2025.md)
-- [Dictamen C-037-2021](11%20Empleo%20público%20municipal/Dictamen%20C-037-2021.md)
-- [Dictamen C-036-2012](11%20Empleo%20público%20municipal/Dictamen%20C-036-2012.md)
-- [Dictamen C-033-2010](11%20Empleo%20público%20municipal/Dictamen%20C-033-2010.md)
-- [Dictamen C-022-2023](11%20Empleo%20público%20municipal/Dictamen%20C-022-2023.md)
-- [Dictamen C-009-2023](06%20Planificación%20y%20participación%20ciudadana/Dictamen%20C-009-2023.md)
-- [Dictamen C-008-2008](02%20Concejo%20Municipal/Dictamen%20C-008-2008.md)
-- [Dictamen C-004-2025](11%20Empleo%20público%20municipal/Dictamen%20C-004-2025.md)
-- [Dictamen C-002-2019](11%20Empleo%20público%20municipal/Dictamen%20C-002-2019.md)
-
 ## Ley 7789 (ESPH) (45)
 
 - [Opinión jurídica OJ-121-2005](24%20Ley%207789%20(Empresa%20de%20Servicios%20Públicos%20de%20Heredia)/Opinión%20jurídica%20OJ-121-2005.md)
@@ -5849,6 +5801,54 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Dictamen C-019-2024](14%20Ordenamiento%20territorial%20y%20urbanismo/Dictamen%20C-019-2024.md)
 - [Dictamen C-018-2021](17%20Licencias%20comerciales%20y%20desarrollo%20económico/Dictamen%20C-018-2021.md)
 
+## Credenciales y cargos de elección popular (45)
+
+- [Dictamen C-450-2020](22%20Empleo%20público%20(Ley%20Marco%20y%20Ley%20de%20Salarios)/Dictamen%20C-450-2020.md)
+- [Dictamen C-388-2020](11%20Empleo%20público%20municipal/Dictamen%20C-388-2020.md)
+- [Dictamen C-378-2020](11%20Empleo%20público%20municipal/Dictamen%20C-378-2020.md)
+- [Dictamen C-361-2020](11%20Empleo%20público%20municipal/Dictamen%20C-361-2020.md)
+- [Dictamen C-340-2020](11%20Empleo%20público%20municipal/Dictamen%20C-340-2020.md)
+- [Dictamen C-315-2015](06%20Planificación%20y%20participación%20ciudadana/Dictamen%20C-315-2015.md)
+- [Dictamen C-305-1985](12%20Servicios%20municipales/Dictamen%20C-305-1985.md)
+- [Dictamen C-302-2021](11%20Empleo%20público%20municipal/Dictamen%20C-302-2021.md)
+- [Dictamen C-280-2019](11%20Empleo%20público%20municipal/Dictamen%20C-280-2019.md)
+- [Dictamen C-273-2024](06%20Planificación%20y%20participación%20ciudadana/Dictamen%20C-273-2024.md)
+- [Dictamen C-264-1985](11%20Empleo%20público%20municipal/Dictamen%20C-264-1985.md)
+- [Dictamen C-263-2019](11%20Empleo%20público%20municipal/Dictamen%20C-263-2019.md)
+- [Dictamen C-254-2014](02%20Concejo%20Municipal/Dictamen%20C-254-2014.md)
+- [Dictamen C-231-2023](01%20Autonomía%20y%20régimen%20municipal/Dictamen%20C-231-2023.md)
+- [Dictamen C-228-1997](11%20Empleo%20público%20municipal/Dictamen%20C-228-1997.md)
+- [Dictamen C-214-2024](11%20Empleo%20público%20municipal/Dictamen%20C-214-2024.md)
+- [Dictamen C-212-2019](11%20Empleo%20público%20municipal/Dictamen%20C-212-2019.md)
+- [Dictamen C-195-2023](11%20Empleo%20público%20municipal/Dictamen%20C-195-2023.md)
+- [Dictamen C-152-2024](11%20Empleo%20público%20municipal/Dictamen%20C-152-2024.md)
+- [Dictamen C-148-2018](02%20Concejo%20Municipal/Dictamen%20C-148-2018.md)
+- [Dictamen C-141-2013](07%20Presupuesto%20municipal/Dictamen%20C-141-2013.md)
+- [Dictamen C-138-2018](11%20Empleo%20público%20municipal/Dictamen%20C-138-2018.md)
+- [Dictamen C-136-2026](11%20Empleo%20público%20municipal/Dictamen%20C-136-2026.md)
+- [Dictamen C-132-2018](06%20Planificación%20y%20participación%20ciudadana/Dictamen%20C-132-2018.md)
+- [Dictamen C-126-2018](11%20Empleo%20público%20municipal/Dictamen%20C-126-2018.md)
+- [Dictamen C-123-2022](11%20Empleo%20público%20municipal/Dictamen%20C-123-2022.md)
+- [Dictamen C-119-2025](22%20Empleo%20público%20(Ley%20Marco%20y%20Ley%20de%20Salarios)/Dictamen%20C-119-2025.md)
+- [Dictamen C-099-2014](11%20Empleo%20público%20municipal/Dictamen%20C-099-2014.md)
+- [Dictamen C-097-2022](11%20Empleo%20público%20municipal/Dictamen%20C-097-2022.md)
+- [Dictamen C-095-2016](03%20Alcaldía/Dictamen%20C-095-2016.md)
+- [Dictamen C-092-2017](02%20Concejo%20Municipal/Dictamen%20C-092-2017.md)
+- [Dictamen C-083-2026](01%20Autonomía%20y%20régimen%20municipal/Dictamen%20C-083-2026.md)
+- [Dictamen C-078-2025](11%20Empleo%20público%20municipal/Dictamen%20C-078-2025.md)
+- [Dictamen C-069-2019](11%20Empleo%20público%20municipal/Dictamen%20C-069-2019.md)
+- [Dictamen C-067-2017](11%20Empleo%20público%20municipal/Dictamen%20C-067-2017.md)
+- [Dictamen C-061-2016](11%20Empleo%20público%20municipal/Dictamen%20C-061-2016.md)
+- [Dictamen C-060-2025](01%20Autonomía%20y%20régimen%20municipal/Dictamen%20C-060-2025.md)
+- [Dictamen C-037-2021](11%20Empleo%20público%20municipal/Dictamen%20C-037-2021.md)
+- [Dictamen C-036-2012](11%20Empleo%20público%20municipal/Dictamen%20C-036-2012.md)
+- [Dictamen C-033-2010](11%20Empleo%20público%20municipal/Dictamen%20C-033-2010.md)
+- [Dictamen C-022-2023](11%20Empleo%20público%20municipal/Dictamen%20C-022-2023.md)
+- [Dictamen C-009-2023](06%20Planificación%20y%20participación%20ciudadana/Dictamen%20C-009-2023.md)
+- [Dictamen C-008-2008](02%20Concejo%20Municipal/Dictamen%20C-008-2008.md)
+- [Dictamen C-004-2025](11%20Empleo%20público%20municipal/Dictamen%20C-004-2025.md)
+- [Dictamen C-002-2019](11%20Empleo%20público%20municipal/Dictamen%20C-002-2019.md)
+
 ## Veto y recursos contra acuerdos (44)
 
 - [Dictamen C-470-2006](01%20Autonomía%20y%20régimen%20municipal/Dictamen%20C-470-2006.md)
@@ -5896,16 +5896,14 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Dictamen C-004-2026](11%20Empleo%20público%20municipal/Dictamen%20C-004-2026.md)
 - [Dictamen C-002-2015](02%20Concejo%20Municipal/Dictamen%20C-002-2015.md)
 
-## Partidos y procesos internos (4)
+## Partidos y procesos internos (3)
 
-- [Dictamen C-340-2014](03%20Alcaldía/Dictamen%20C-340-2014.md)
 - [Dictamen C-276-2020](01%20Autonomía%20y%20régimen%20municipal/Dictamen%20C-276-2020.md)
 - [Dictamen C-246-2019](01%20Autonomía%20y%20régimen%20municipal/Dictamen%20C-246-2019.md)
 - [Dictamen C-134-2017](18%20Seguridad%20y%20gestión%20del%20riesgo/Dictamen%20C-134-2017.md)
 
-## Paridad y participación política (4)
+## Paridad y participación política (3)
 
 - [Dictamen C-387-2020](02%20Concejo%20Municipal/Dictamen%20C-387-2020.md)
 - [Dictamen C-324-2018](11%20Empleo%20público%20municipal/Dictamen%20C-324-2018.md)
 - [Dictamen C-292-2018](05%20Legalidad,%20reglamentos%20y%20procedimiento/Dictamen%20C-292-2018.md)
-- [Dictamen C-219-2023](19%20Desarrollo%20social,%20cultura%20y%20deporte/Dictamen%20C-219-2023.md)

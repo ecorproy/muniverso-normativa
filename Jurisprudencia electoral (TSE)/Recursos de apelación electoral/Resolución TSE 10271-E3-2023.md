@@ -17,6 +17,8 @@ temas: "Recursos de apelación electoral"
 enlace: "https://www.tse.go.cr/juris/electorales/10271-E3-2023.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Partidos y procesos internos; Alcaldía"
+
 ---
 # Resolución N.° 10271-E3-2023 del Tribunal Supremo de Elecciones
 
