@@ -10,6 +10,7 @@ materia electoral municipal.
 
 Uso: tesauro.py               anota el campo «fondo» en todas las colecciones y rehace los índices temáticos
                               (el primer tema es el de la carpeta o serie donde el archivista guardó el documento)
+     tesauro.py --solo TCA,SC     anota solo esas colecciones (las demás se leen para medir la rareza de cada tema)
      tesauro.py --muestra N   muestra N fichas al azar con sus temas, sin escribir
 """
 import collections, pathlib, random, re, sys
@@ -203,8 +204,9 @@ def main():
                 print(f"{col} {d[2].stem[:34]:34} | {d[2].parent.name[:26]:26} | {'; '.join(elegir(d[5], d[6], idf, base_de(d[2], d[1])))}")
         print({t: round(v, 2) for t, v in sorted(idf.items(), key=lambda x: x[1])[:8]})
         return
+    solo = set(sys.argv[sys.argv.index("--solo") + 1].split(",")) if "--solo" in sys.argv else set(COLECCIONES)
     for col, carpeta in COLECCIONES.items():
-        if not carpeta.exists():
+        if not carpeta.exists() or col not in solo:   # la rareza de cada tema se mide con todo; solo se escribe lo pedido
             continue
         fichas = []
         for c0, carp, p, cab, cuerpo, c, largo in datos:

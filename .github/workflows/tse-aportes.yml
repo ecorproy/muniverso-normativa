@@ -29,7 +29,7 @@ jobs:
         run: python herramientas/tse_aportes.py | tee herramientas/ultimo_tse_aportes.md
       - name: Clasificar por el fondo (tesauro)
         if: always()
-        run: python herramientas/tesauro.py
+        run: python herramientas/tesauro.py --solo TSE
       - name: Guardar cambios
         run: |
           git config user.name "Muniverso (aportes TSE)"
@@ -37,4 +37,5 @@ jobs:
           git add -A "Jurisprudencia electoral (TSE)" herramientas/tse_aportes_estado.json herramientas/tse_estado.json herramientas/tse_pendientes.json
           if git diff --cached --quiet; then echo "Sin aportes nuevos"; exit 0; fi
           git commit -q -m "Aportes del TSE desde la app" -m "$(cat herramientas/ultimo_tse_aportes.md)"
+          git stash -u -q || true   # lo que no se guarda (p. ej. otras colecciones) no debe impedir el rebase
           for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push && exit 0; echo "push falló, reintento $i"; sleep $((i * 20)); done; exit 1
