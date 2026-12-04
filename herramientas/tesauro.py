@@ -19,6 +19,7 @@ COLECCIONES = {
     "PGR": RAIZ / "Jurisprudencia administrativa (PGR)",
     "TSE": RAIZ / "Jurisprudencia electoral (TSE)",
     "TCA": RAIZ / "Jurisprudencia contencioso administrativa (TCA)",
+    "SC": RAIZ / "Jurisprudencia constitucional (Sala Constitucional)" / "Paridad de género municipal",
 }
 
 # Tema → indicadores (expresiones regulares, sin distinguir mayúsculas). Un indicador cuenta cada vez que aparece.
@@ -71,12 +72,17 @@ BASE = {
     "Apelación contra acuerdos del Concejo": "Veto y recursos contra acuerdos",
     "Apelación contra actos del alcalde": "Veto y recursos contra acuerdos",
     "Jerarquía impropia municipal": "Veto y recursos contra acuerdos",
+    "Apelación por inadmisión": "Veto y recursos contra acuerdos",
+    "Apelación contra actos de funcionarios municipales": "Veto y recursos contra acuerdos",
+    "Paridad de género municipal": "Paridad y participación política",
     "Código de Trabajo (fuentes, contrato, disciplina y procesos)": "Código de Trabajo",
     "Ley 7789 (Empresa de Servicios Públicos de Heredia)": "Ley 7789 (ESPH)",
 }
 
 
 def base_de(p, carpeta):
+    if carpeta.name in BASE:
+        return BASE[carpeta.name]
     for parte in p.relative_to(carpeta).parts[:-1]:
         nombre = re.sub(r"^\d+\s+", "", parte)
         if nombre in BASE:
@@ -144,7 +150,7 @@ def documentos(coleccion, carpeta):
     for p in sorted(carpeta.rglob("*.md")):
         if p.name in ("README.md", "Índice temático.md"):
             continue
-        if coleccion == "TCA" and "NexusPJ (Poder Judicial)" not in p.read_text(encoding="utf-8")[:3000]:
+        if coleccion in ("TCA", "SC") and "NexusPJ (Poder Judicial)" not in p.read_text(encoding="utf-8")[:3000]:
             continue
         yield p
 
@@ -198,6 +204,8 @@ def main():
         print({t: round(v, 2) for t, v in sorted(idf.items(), key=lambda x: x[1])[:8]})
         return
     for col, carpeta in COLECCIONES.items():
+        if not carpeta.exists():
+            continue
         fichas = []
         for c0, carp, p, cab, cuerpo, c, largo in datos:
             if c0 != col:

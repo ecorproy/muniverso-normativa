@@ -17,7 +17,6 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-364590"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Alcaldía; Concejo Municipal; Empleo público municipal"
-
 ---
 # Resolución N.° 530-2006 — Tribunal Contencioso Administrativo Sección II
 

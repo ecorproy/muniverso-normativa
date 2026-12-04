@@ -17,7 +17,6 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-557461"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Alcaldía; Concejo Municipal; Legalidad, reglamentos y procedimiento; Infraestructura vial y obra pública"
-
 ---
 # Resolución N.° 395-2011 — Tribunal Contencioso Administrativo Sección III
 

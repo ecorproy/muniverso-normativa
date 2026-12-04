@@ -8,8 +8,8 @@ hora: "11:42"
 expediente: "200030161027CA"
 clase: "Jerarquía Impropia"
 redactor: "Victoria Andrea Fallas García"
-materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Apelación contra acuerdos del Concejo"
+materia: "Municipal (Apelación por inadmisión)"
+serie: "Apelación por inadmisión"
 resultado: "Inadmisible"
 municipalidad: "Tibás"
 descriptores: ""
@@ -17,7 +17,6 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1136119"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Concejo Municipal"
-
 ---
 # Resolución N.° 360-2022 — Tribunal Contencioso Administrativo Sección III
 

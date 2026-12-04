@@ -17,7 +17,6 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-723923"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Alcaldía; Código de Trabajo"
-
 ---
 # Resolución N.° 355-2017 — Tribunal Contencioso Administrativo Sección III
 

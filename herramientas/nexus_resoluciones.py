@@ -20,13 +20,25 @@ AGENTE = "Muniverso/1.0 (normativa municipal de Costa Rica; github.com/ecorproy/
 
 # Tema → consultas (sintaxis del buscador de Nexus). El orden importa: una sentencia queda en el primer tema que la halla.
 TEMAS = {
+    "Paridad de género municipal": ['"paridad" AND "concejo municipal"', '"paridad de género" AND municipalidad', '"paridad" AND regidora',
+                                    '"paridad" AND alcaldía', '"paridad" AND vicealcaldía', '"alternancia" AND "concejo municipal"',
+                                    '"paridad" AND sindicatura', '"paridad" AND "concejo de distrito"'],
+    "Apelación por inadmisión": ['"apelación por inadmisión" AND municipal', '"apelación por inadmisión" AND "acuerdo municipal"',
+                                 '"apelación por inadmisión" AND alcalde', '"apelación por inadmisión" AND concejo',
+                                 '"por inadmisión" AND "jerarca impropio"'],
+    "Apelación contra actos de funcionarios municipales": ['"recurso de apelación" AND "servidor municipal"', '"recurso de apelación" AND "funcionario municipal"',
+                                                           '"recurso de apelación" AND "trabajador municipal"', '"jerarca impropio" AND "funcionario municipal"'],
     "Veto municipal": ['"veto" AND alcalde AND acuerdo', '"veto" AND alcaldía', '"veto" AND "acuerdo municipal"', '"veto" AND "concejo municipal"'],
     "Apelación contra acuerdos del Concejo": ['"recurso de apelación" AND "acuerdo municipal"', '"apelación" AND "acuerdo del concejo"',
                                               '"jerárquico impropio" AND "concejo municipal"'],
     "Apelación contra actos del alcalde": ['"recurso de apelación" AND "alcalde municipal"', '"jerarquía impropia" AND alcalde',
                                            '"jerárquico impropio" AND alcaldía'],
-    "Jerarquía impropia municipal": ['"jerarca impropio" AND municipalidad', '"jerarquía impropia" AND municipalidad', '"jerárquico impropio" AND municipal'],
+    "Jerarquía impropia municipal": ['"jerarca impropio municipal"', '"jerarquía impropia municipal"', '"jerarca impropio" AND municipal',
+                                     '"jerarca impropio" AND municipalidad', '"jerarquía impropia" AND municipalidad', '"jerárquico impropio" AND municipal'],
 }
+
+# Temas que solo se buscan en un despacho: los resultados de otros despachos se ignoran.
+SOLO = {"Paridad de género municipal": "Sala Constitucional"}
 
 # Despacho → carpeta raíz del repositorio (las que ya existen); el resto va a una carpeta común.
 RAICES = [
@@ -167,6 +179,8 @@ def main():
                     hits = r.get("hits") or []
                     ids = []
                     for h in hits:
+                        if tema in SOLO and SOLO[tema].lower() not in str(h.get("despacho", "")).lower():
+                            continue
                         for i in (h.get("idDocument"), h.get("numeroDocumentoPadre")):
                             if i and str(i).startswith("sen-") and i not in hechos and i not in ids:
                                 ids.append(i)

@@ -17,7 +17,6 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-477185"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Gestión ambiental"
-
 ---
 # Resolución N.° 1573-2010 — Tribunal Contencioso Administrativo Sección III
 

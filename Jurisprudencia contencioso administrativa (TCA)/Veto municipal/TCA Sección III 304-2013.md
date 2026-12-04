@@ -17,7 +17,6 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-596841"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Contratación pública; Concejo Municipal; Alcaldía"
-
 ---
 # Resolución N.° 304-2013 — Tribunal Contencioso Administrativo Sección III
 
