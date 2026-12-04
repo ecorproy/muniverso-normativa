@@ -1,47 +1,37 @@
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 13-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 95-2004.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 304-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 11382-2025.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección I 349-2008.md
 (pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección I 423-2007.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 578-2015.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 145-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 233-2014.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 1959-2026.md
-(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 172-2020.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 638-2014.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 221-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 271-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 192-2011.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 6884-2021.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 19373-2014.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 6910-2021.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 4622-2016.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 3980-2022.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 6121-2022.md
 (pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia constitucional (Sala Constitucional)/Veto municipal/Sala Constitucional 8332-2006.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 244-2014.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 1781-2010.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 160-2018.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 452-2013.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 12419-2020.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 15949-2021.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 20482-2014.md
 (pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 451-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 1284-2008.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección II 582-2007.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 500-2015.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 403-2015.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 310-2022.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 259-2022.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 25156-2021.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 30946-2025.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 34312-2025.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 38629-2025.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 23370-2026.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 2259-2026.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 18367-2016.md
 (pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 561-2015.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección II 199-2009.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 43-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 478-2014.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 254-2018.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 7552-2016.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 26429-2024.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 1226-2025.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 38327-2025.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 36356-2024.md
 (pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 2902-2010.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 353-2017.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 203-2014.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 334-2016.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 86-2015.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 18-2014.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 13445-2026.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 1232-2023.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 20115-2026.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 31957-2025.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 26097-2022.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 10086-2022.md
+- Jurisprudencia constitucional (Sala Constitucional)/Paridad de género municipal/Sala Constitucional 8915-2005.md
 
-Sentencias nuevas: 38
+Sentencias nuevas: 28
 Fin: document: sin conexión ([Errno 111] Connection refused)
