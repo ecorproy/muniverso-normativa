@@ -1,0 +1,177 @@
+#!/usr/bin/env python3
+"""Sentencias de NexusPJ (Poder Judicial) sobre recursos municipales, por tema.
+
+Usa la misma interfaz pública que el buscador de nexuspj.poder-judicial.go.cr (búsqueda y documento), una petición
+a la vez y con pausa. Solo sentencias completas («sen-…»); las marcadas como protegidas por el Poder Judicial no se bajan.
+Si el sitio deja de responder con datos (por ejemplo, una verificación anti-robots), se detiene sin evadirla.
+Reanudable: herramientas/nexus_estado.json guarda lo ya bajado y la página de cada consulta.
+
+Uso: nexus_resoluciones.py [--max 300] [--pausa 3] [--paginas 20]
+"""
+import argparse, datetime, html, json, os, pathlib, re, sys, time, urllib.request
+
+RAIZ = pathlib.Path(__file__).resolve().parent.parent
+ESTADO = RAIZ / "herramientas" / "nexus_estado.json"
+API = "https://nexuspj.poder-judicial.go.cr/api/"
+AGENTE = "Muniverso/1.0 (normativa municipal de Costa Rica; github.com/ecorproy/muniverso-normativa)"
+
+# Tema → consultas (sintaxis del buscador de Nexus). El orden importa: una sentencia queda en el primer tema que la halla.
+TEMAS = {
+    "Veto municipal": ['"veto" AND alcalde AND acuerdo', '"veto" AND alcaldía', '"veto" AND "acuerdo municipal"', '"veto" AND "concejo municipal"'],
+    "Apelación contra acuerdos del Concejo": ['"recurso de apelación" AND "acuerdo municipal"', '"apelación" AND "acuerdo del concejo"',
+                                              '"jerárquico impropio" AND "concejo municipal"'],
+    "Apelación contra actos del alcalde": ['"recurso de apelación" AND "alcalde municipal"', '"jerarquía impropia" AND alcalde',
+                                           '"jerárquico impropio" AND alcaldía'],
+    "Jerarquía impropia municipal": ['"jerarca impropio" AND municipalidad', '"jerarquía impropia" AND municipalidad', '"jerárquico impropio" AND municipal'],
+}
+
+# Despacho → carpeta raíz del repositorio (las que ya existen); el resto va a una carpeta común.
+RAICES = [
+    ("Contencioso Administrativo", "Jurisprudencia contencioso administrativa (TCA)"),
+    ("Sala Constitucional", "Jurisprudencia constitucional (Sala Constitucional)"),
+    ("Sala Primera", "Jurisprudencia de casación (Sala Primera)"),
+]
+OTROS = "Jurisprudencia judicial (NexusPJ)"
+
+
+class Detener(Exception):
+    pass
+
+
+def pedir(ruta, cuerpo):
+    req = urllib.request.Request(API + ruta, data=json.dumps(cuerpo).encode(), method="POST",
+                                 headers={"Content-Type": "application/json", "Accept": "application/json", "User-Agent": AGENTE})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            datos = r.read()
+            if r.status != 200:
+                raise Detener(f"{ruta}: respondió {r.status}")
+    except urllib.error.HTTPError as e:
+        raise Detener(f"{ruta}: respondió {e.code}")
+    except urllib.error.URLError as e:
+        raise Detener(f"{ruta}: sin conexión ({e.reason})")
+    try:
+        return json.loads(datos)
+    except ValueError:
+        raise Detener(f"{ruta}: no devolvió datos (posible verificación del sitio)")
+
+
+def texto_de(h):
+    h = re.sub(r"(?is)<(head|style|script)\b.*?</\1>|<!--.*?-->", " ", h)
+    h = re.sub(r"(?i)<br\s*/?>|</p>|</div>|</h\d>|</li>|</tr>", "\n", h)
+    t = html.unescape(re.sub(r"<[^>]+>", " ", h)).replace("\xa0", " ")
+    lineas = [re.sub(r"[ \t\r\f\v]+", " ", l).strip() for l in t.split("\n")]
+    # Restos del sistema de gestión judicial (ruta del machote, símbolos sin texto).
+    lineas = [l for l in lineas if not l.startswith("EV Generación de Machote") and not re.fullmatch(r"[?\s]+", l or "x")]
+    salida = []
+    for l in lineas:
+        if l or (salida and salida[-1]):
+            salida.append(l)
+    return "\n".join(salida).strip()
+
+
+def raiz(despacho):
+    return next((r for clave, r in RAICES if clave.lower() in despacho.lower()), OTROS)
+
+
+def corto(despacho):
+    d = despacho.replace("Tribunal Contencioso Administrativo", "TCA").replace("Sala Constitucional", "Sala Constitucional")
+    return re.sub(r"\s+", " ", d).strip()
+
+
+def q(s):
+    return str(s or "").replace('"', "'").replace("\n", " ").strip()
+
+
+def guardar(doc, tema):
+    despacho = doc.get("despacho", "")
+    numero, anno = str(doc.get("numeroDocumento", "")).lstrip("0") or "0", str(doc.get("anno", ""))
+    nombre_archivo = re.sub(r'[\\/:*?"<>|]', "-", f"{corto(despacho)} {numero}-{anno}.md")
+    carpeta = RAIZ / raiz(despacho) / tema
+    carpeta.mkdir(parents=True, exist_ok=True)
+    cuerpo = texto_de(doc.get("html", ""))
+    if len(cuerpo) < 400:
+        return None
+    descriptores = []
+    for c in doc.get("contenidosInteres") or []:
+        d = (c.get("doc") or {}).get("descriptores")
+        descriptores += d if isinstance(d, list) else [x.strip() for x in str(d or "").split(",") if x.strip()]
+    md = "\n".join([
+        "---",
+        f'numero: "{anno}-{str(doc.get("numeroDocumento", "")).zfill(6)}"',
+        f'nombre: "{q(despacho)}, N.° {numero}-{anno}"',
+        f'ente_emisor: "{q(despacho)}"',
+        'tipo: "Sentencia"',
+        f'fecha: "{q(doc.get("fecha"))}"',
+        f'hora: "{q(doc.get("hora"))}"',
+        f'expediente: "{q(doc.get("expediente"))}"',
+        f'clase: "{q(doc.get("claseAsunto"))}"',
+        f'resultado: "{q(doc.get("tipoResolucion"))}"',
+        f'redactor: "{q(doc.get("redactor"))}"',
+        f'materia: "Municipal ({tema})"',
+        f'descriptores: "{q(", ".join(dict.fromkeys(descriptores)))}"',
+        f'enlace: "https://nexuspj.poder-judicial.go.cr/document/{doc.get("id")}"',
+        f'descargado: "{datetime.date.today().isoformat()}"',
+        'fuente: "NexusPJ (Poder Judicial)"',
+        "---",
+        f"# Resolución N.° {numero}-{anno} — {despacho}",
+        "",
+        cuerpo,
+        "",
+    ])
+    (carpeta / nombre_archivo).write_text(md, encoding="utf-8")
+    return (carpeta / nombre_archivo).relative_to(RAIZ)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--max", type=int, default=300)
+    ap.add_argument("--pausa", type=float, default=3)
+    ap.add_argument("--paginas", type=int, default=20)
+    a = ap.parse_args()
+    fin = time.time() + float(os.environ.get("MINUTOS", "60")) * 60
+    estado = json.loads(ESTADO.read_text()) if ESTADO.exists() else {"hechos": [], "paginas": {}}
+    hechos = set(estado["hechos"])
+    nuevas, motivo = [], "terminó"
+    try:
+        for tema, consultas in TEMAS.items():
+            for consulta in consultas:
+                pagina = estado["paginas"].get(consulta, 1)
+                while pagina <= a.paginas:
+                    if len(nuevas) >= a.max or time.time() > fin:
+                        raise Detener("límite de la tanda")
+                    r = pedir("search", {"q": consulta, "nq": "", "advanced": False, "facets": "", "size": 50, "page": pagina, "exp": ""})
+                    time.sleep(a.pausa)
+                    hits = r.get("hits") or []
+                    ids = []
+                    for h in hits:
+                        for i in (h.get("idDocument"), h.get("numeroDocumentoPadre")):
+                            if i and str(i).startswith("sen-") and i not in hechos and i not in ids:
+                                ids.append(i)
+                    for i in ids:
+                        if len(nuevas) >= a.max or time.time() > fin:
+                            raise Detener("límite de la tanda")
+                        doc = pedir("document", {"id": i}).get("hits") or {}
+                        time.sleep(a.pausa)
+                        hechos.add(i)
+                        if str(doc.get("esProtegida", "0")) == "1" or not doc.get("html"):
+                            continue
+                        ruta = guardar(doc, tema)
+                        if ruta:
+                            nuevas.append(str(ruta))
+                            print(f"- {ruta}")
+                    estado["paginas"][consulta] = pagina + 1
+                    if len(hits) < 50:
+                        break
+                    pagina += 1
+    except Detener as e:
+        motivo = str(e)
+    finally:
+        estado["hechos"] = sorted(hechos)
+        ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=1))
+    print(f"\nSentencias nuevas: {len(nuevas)}")
+    print(f"Fin: {motivo}")
+
+
+if __name__ == "__main__":
+    main()
