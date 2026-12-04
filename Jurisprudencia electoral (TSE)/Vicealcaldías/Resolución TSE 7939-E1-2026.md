@@ -7,7 +7,7 @@ tipo: "Resolución"
 fecha: "2026-08-28"
 materia: "Electoral"
 temas: "Vicealcaldías, Alcaldías"
-enlace: "https://www.tse.go.cr/juris/electorales/7939-E1-2026.html"
+enlace: "https://www.tse.go.cr/juris/relevantes/7939-E1-2026.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
 ---
