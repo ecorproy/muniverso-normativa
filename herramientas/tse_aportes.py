@@ -57,7 +57,9 @@ def main():
             if codigo in rastreo["cola"]:
                 rastreo["cola"].remove(codigo)
             rastreo["intentos"].pop(codigo, None)
-            if not temas and "-M" not in codigo:   # ni municipal ni de los temas: no se publica ni se siguen sus citas
+            # Ni municipal ni de los temas: no se publica ni se siguen sus citas. Las electorales que tratan de alcaldías,
+            # concejos o municipalidades (veda publicitaria del art. 142, opiniones consultivas) sí son municipales.
+            if not temas and "-M" not in codigo and not re.search(r"(?i)municipal|alcald|concejo", texto[:4000]):
                 rastreo["vistos"][codigo] = "otro tema"
                 continue
             # El archivista la describe (serie, cargo, causal, resultado, municipalidad, fecha) y la pone en su lugar.
