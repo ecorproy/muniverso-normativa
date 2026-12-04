@@ -4,7 +4,7 @@ Catálogo de las resoluciones del TSE sobre cargos municipales de elección popu
 en cancelación de credenciales y amparo electoral, por cargo. Cada ficha indica causal, resultado, municipalidad, órgano y fecha,
 tomados del encabezado, el asunto y el «Por tanto» de cada resolución.
 
-Total: 366 resoluciones · actualizado 2026-12-04
+Total: 367 resoluciones · actualizado 2026-12-04
 
 | Serie | Resoluciones |
 |---|---|
@@ -13,7 +13,7 @@ Total: 366 resoluciones · actualizado 2026-12-04
 | Recursos de amparo electoral | 21 |
 | Paridad de género | 9 |
 | Consultas e interpretaciones | 7 |
-| Otros asuntos municipales | 5 |
+| Otros asuntos municipales | 6 |
 | Recursos de apelación electoral | 4 |
 | Violencia política | 3 |
 | Demandas de nulidad | 1 |
@@ -501,6 +501,7 @@ Total: 366 resoluciones · actualizado 2026-12-04
 | Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
 |---|---|---|---|---|---|
 | [3916-E2-2025](Otros%20asuntos%20municipales/Resolución%20TSE%203916-E2-2025.md) | 2025-06-05 | Garabito | — | Con lugar | Pleno |
+| [2928-E8-2023](Otros%20asuntos%20municipales/Resolución%20TSE%202928-E8-2023.md) | 2023-05-02 |  | — | Consulta evacuada | Pleno |
 | [1983-E-2002](Otros%20asuntos%20municipales/Resolución%20TSE%201983-E-2002.md) | 2002-10-29 | Alajuelita | — | Rechazo de plano | Pleno |
 
 ## Recursos de apelación electoral
