@@ -17,7 +17,7 @@ temas: "Otros asuntos municipales"
 enlace: "https://www.tse.go.cr/juris/electorales/2704-E2-2021.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Contabilidad, tesorería y patrimonio; Paridad y participación política; Partidos y procesos internos; Credenciales y cargos de elección popular"
+fondo: "Contabilidad, tesorería y patrimonio; Partidos y procesos internos; Paridad y participación política; Credenciales y cargos de elección popular"
 
 ---
 # Resolución N.° 2704-E2-2021 del Tribunal Supremo de Elecciones

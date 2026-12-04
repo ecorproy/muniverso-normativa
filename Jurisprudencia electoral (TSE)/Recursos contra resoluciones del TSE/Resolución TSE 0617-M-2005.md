@@ -17,7 +17,7 @@ temas: "Recursos contra resoluciones del TSE"
 enlace: "https://www.tse.go.cr/juris/municipales/0617-M-2005.HTM"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Alcaldía; Credenciales y cargos de elección popular; Control interno, probidad y transparencia"
+fondo: "Alcaldía; Control interno, probidad y transparencia; Credenciales y cargos de elección popular"
 
 ---
 # Resolución N.° 0617-M-2005 del Tribunal Supremo de Elecciones

@@ -17,7 +17,7 @@ temas: "Otros asuntos municipales"
 enlace: "https://www.tse.go.cr/juris/municipales/0358-M-2006.HTM"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Alcaldía; Concejo Municipal; Control interno, probidad y transparencia; Credenciales y cargos de elección popular"
+fondo: "Alcaldía; Control interno, probidad y transparencia; Concejo Municipal; Credenciales y cargos de elección popular"
 
 ---
 # Resolución N.° 0358-M-2006 del Tribunal Supremo de Elecciones
