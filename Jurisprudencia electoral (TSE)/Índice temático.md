@@ -7,7 +7,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 |---|---|
 | Credenciales y cargos de elección popular | 362 |
 | Concejo Municipal | 262 |
-| Alcaldía | 149 |
+| Alcaldía | 148 |
 | Control interno, probidad y transparencia | 102 |
 | Partidos y procesos internos | 89 |
 | Paridad y participación política | 82 |
@@ -660,7 +660,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0006-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200006-M-2001.md)
 - [Resolución TSE 0001-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200001-M-2001.md)
 
-## Alcaldía (149)
+## Alcaldía (148)
 
 - [Resolución TSE 9746-E1-2026](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%209746-E1-2026.md)
 - [Resolución TSE 9538-E3-2023](Paridad%20de%20género/Resolución%20TSE%209538-E3-2023.md)
@@ -802,7 +802,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0358-M-2006](Otros%20asuntos%20municipales/Resolución%20TSE%200358-M-2006.md)
 - [Resolución TSE 0342-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200342-M-2005.md)
 - [Resolución TSE 0337-M-2006](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200337-M-2006.md)
-- [Resolución TSE 0326-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200326-M-2008.md)
 - [Resolución TSE 0317-M-2007](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200317-M-2007.md)
 - [Resolución TSE 0275-M-2007](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200275-M-2007.md)
 - [Resolución TSE 0185-M-2007](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200185-M-2007.md)
