@@ -5,7 +5,7 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 333 · actualizado 2026-12-05
+Total: 361 · actualizado 2026-12-05
 
 ### Veto municipal (192)
 
@@ -231,7 +231,7 @@ Total: 333 · actualizado 2026-12-05
 | [TCA 2578-2025](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%202578-2025.md) | 2025-03-14 |  | Inadmisible | 220026451027CA |
 | [TCA Sección III 236-2012](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%20Sección%20III%20236-2012.md) | 2012-06-15 | San Isidro | Sin lugar (se rechaza o confirma) | 110064471027CA |
 
-### Apelación por inadmisión (123)
+### Apelación por inadmisión (151)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
@@ -352,10 +352,38 @@ Total: 333 · actualizado 2026-12-05
 | [TCA Sección III 7844-1998](Apelación%20por%20inadmisión/TCA%20Sección%20III%207844-1998.md) | 1998-04-30 | Montes de Oca | Con lugar (se acoge) | 980002520015CA |
 | [TCA Sección III 7558-1998](Apelación%20por%20inadmisión/TCA%20Sección%20III%207558-1998.md) | 1998-03-06 | Belén | Con lugar (se acoge) | 970005580015CA |
 | [TCA Sección III 7284-1997](Apelación%20por%20inadmisión/TCA%20Sección%20III%207284-1997.md) | 1997-10-30 | Esparza | Otro | 970004940015CA |
+| [TCA Sección III 5097-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205097-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004150161CA |
+| [TCA Sección III 5081-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205081-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004040161CA |
+| [TCA Sección III 5094-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205094-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004180161CA |
+| [TCA Sección III 5077-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205077-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004140161CA |
+| [TCA Sección III 5087-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205087-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004270161CA |
+| [TCA Sección III 5078-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205078-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004020161CA |
+| [TCA Sección III 5091-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205091-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004290161CA |
+| [TCA Sección III 5076-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205076-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004120161CA |
+| [TCA Sección III 5084-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205084-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004340161CA |
+| [TCA Sección III 5103-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205103-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004060161CA |
+| [TCA Sección III 5102-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205102-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004170161CA |
+| [TCA Sección III 5095-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205095-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004090161CA |
 | [TCA Sección III 5108-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205108-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004380161CA |
+| [TCA Sección III 5079-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205079-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004130161CA |
+| [TCA Sección III 5089-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205089-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004300161CA |
 | [TCA Sección III 5106-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205106-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004250161CA |
+| [TCA Sección III 5098-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205098-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004320161CA |
 | [TCA Sección III 5107-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205107-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004080161CA |
+| [TCA Sección III 5092-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205092-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004110161CA |
+| [TCA Sección III 5088-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205088-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004260161CA |
 | [TCA Sección III 5105-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205105-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004050161CA |
+| [TCA Sección III 5083-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205083-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004200161CA |
+| [TCA Sección III 5085-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205085-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004330161CA |
+| [TCA Sección III 5101-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205101-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004240161CA |
+| [TCA Sección III 5086-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205086-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004310161CA |
+| [TCA Sección III 5093-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205093-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004160161CA |
+| [TCA Sección III 5100-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205100-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004100161CA |
+| [TCA Sección III 5099-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205099-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004010161CA |
+| [TCA Sección III 5082-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205082-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004000161CA |
+| [TCA Sección III 5096-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205096-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004230161CA |
+| [TCA Sección III 5080-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205080-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004420161CA |
+| [TCA Sección III 5090-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205090-1996.md) | 1996-03-21 | Puntarenas | Sin lugar (se rechaza o confirma) | 950004190161CA |
 | [TCA Sección III 3624-1995](Apelación%20por%20inadmisión/TCA%20Sección%20III%203624-1995.md) | 1995-01-20 | Palmares | Mal elevado | 950000930161CA |
 | [TCA Sección III 3151-1994](Apelación%20por%20inadmisión/TCA%20Sección%20III%203151-1994.md) | 1994-11-08 | Parrita | Con lugar (se acoge) | 940009590161CA |
 
