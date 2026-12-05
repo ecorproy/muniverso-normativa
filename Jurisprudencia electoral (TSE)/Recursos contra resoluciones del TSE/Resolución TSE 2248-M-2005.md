@@ -17,7 +17,7 @@ temas: "Recursos contra resoluciones del TSE"
 enlace: "https://www.tse.go.cr/juris/municipales/2248-M-2005.HTM"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Legalidad, reglamentos y procedimiento; Alcaldía; Control interno, probidad y transparencia"
+fondo: "Legalidad, reglamentos y procedimiento; Control interno, probidad y transparencia; Alcaldía"
 
 ---
 # Resolución N.° 2248-M-2005 del Tribunal Supremo de Elecciones

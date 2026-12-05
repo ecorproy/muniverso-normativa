@@ -7,8 +7,8 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 |---|---|
 | Credenciales y cargos de elección popular | 362 |
 | Concejo Municipal | 263 |
-| Alcaldía | 150 |
-| Control interno, probidad y transparencia | 101 |
+| Alcaldía | 149 |
+| Control interno, probidad y transparencia | 102 |
 | Partidos y procesos internos | 89 |
 | Paridad y participación política | 82 |
 | Amparo electoral y derechos políticos | 46 |
@@ -661,7 +661,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0006-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200006-M-2001.md)
 - [Resolución TSE 0001-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200001-M-2001.md)
 
-## Alcaldía (150)
+## Alcaldía (149)
 
 - [Resolución TSE 9746-E1-2026](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%209746-E1-2026.md)
 - [Resolución TSE 9538-E3-2023](Paridad%20de%20género/Resolución%20TSE%209538-E3-2023.md)
@@ -692,7 +692,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 6179-M-2010](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%206179-M-2010.md)
 - [Resolución TSE 6061-M-2010](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%206061-M-2010.md)
 - [Resolución TSE 5984-M-SE-2023](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%205984-M-SE-2023.md)
-- [Resolución TSE 5810-M-2017](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%205810-M-2017.md)
 - [Resolución TSE 5708-M-SE-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205708-M-SE-2026.md)
 - [Resolución TSE 5702-M-SE-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%205702-M-SE-2026.md)
 - [Resolución TSE 5593-M-2009](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%205593-M-2009.md)
@@ -814,7 +813,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0025-E1-2009](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%200025-E1-2009.md)
 - [Resolución TSE 0006-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200006-M-2001.md)
 
-## Control interno, probidad y transparencia (101)
+## Control interno, probidad y transparencia (102)
 
 - [Resolución TSE 8370-M-2018](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%208370-M-2018.md)
 - [Resolución TSE 8197-M-2015](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%208197-M-2015.md)
@@ -828,6 +827,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 6578-M-2010](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%206578-M-2010.md)
 - [Resolución TSE 6061-M-2010](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%206061-M-2010.md)
 - [Resolución TSE 5984-M-SE-2023](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%205984-M-SE-2023.md)
+- [Resolución TSE 5810-M-2017](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%205810-M-2017.md)
 - [Resolución TSE 5702-M-SE-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%205702-M-SE-2026.md)
 - [Resolución TSE 5415-M-2012](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205415-M-2012.md)
 - [Resolución TSE 5220-M-SE-2016](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205220-M-SE-2016.md)
