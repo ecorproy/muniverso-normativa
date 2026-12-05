@@ -6,7 +6,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Tema | Documentos |
 |---|---|
 | Credenciales y cargos de elección popular | 362 |
-| Concejo Municipal | 263 |
+| Concejo Municipal | 262 |
 | Alcaldía | 149 |
 | Control interno, probidad y transparencia | 102 |
 | Partidos y procesos internos | 89 |
@@ -395,7 +395,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0006-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200006-M-2001.md)
 - [Resolución TSE 0001-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200001-M-2001.md)
 
-## Concejo Municipal (263)
+## Concejo Municipal (262)
 
 - [Resolución TSE 9789-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%209789-M-2026.md)
 - [Resolución TSE 9188-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%209188-M-2026.md)
@@ -475,7 +475,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 4504-M-2013](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%204504-M-2013.md)
 - [Resolución TSE 4490-M-2009](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%204490-M-2009.md)
 - [Resolución TSE 4386-M-2009](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%204386-M-2009.md)
-- [Resolución TSE 4335-M-SE-2018](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%204335-M-SE-2018.md)
 - [Resolución TSE 4089-M-2013](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%204089-M-2013.md)
 - [Resolución TSE 3955-M-2012](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203955-M-2012.md)
 - [Resolución TSE 3951-M-2012](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203951-M-2012.md)
