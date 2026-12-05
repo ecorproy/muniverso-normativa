@@ -123,18 +123,7 @@ def front(ruta):
     return dict(re.findall(r'(?m)^(\w+):\s*"(.*)"\s*$', t.split("\n---", 1)[0]))
 
 
-MATERIAS = [("Municipal", r"municip|cantonal|patente"), ("Laboral", r"trabaj|laboral|salari|empleo"),
-            ("Tributario", r"impuest|tribut|fiscal|\brenta\b"), ("Hacienda pública", r"presupuest|hacienda|deuda|credito publico"),
-            ("Ambiental", r"ambient|forestal|agua|residu|biodivers|mineri"), ("Penal", r"\bpenal|delit|\bpenas?\b"),
-            ("Electoral", r"electoral|partido"), ("Seguridad social", r"seguro social|pension|salud"),
-            ("Familia", r"famili|\bnin[oa]s?\b|\bnine[zs]|adolesc|matrimon"), ("Agrario", r"agrari|agricol|ganad|pesca"),
-            ("Comercial", r"comerci|consumidor|competencia|financ|banc|mora"),
-            ("Internacional", r"convenio|tratado|acuerdo|protocolo|aprobacion"), ("Constitucional", r"constituci")]
-
-
-def materia(nombre):
-    t = norm(nombre)
-    return next((m for m, r in MATERIAS if re.search(r, t)), "Administrativo")
+from materias import materia  # noqa: E402  política única de materias (herramientas/materias.py)
 
 
 def actualizar(pg, numero):
