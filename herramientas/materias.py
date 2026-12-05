@@ -18,7 +18,7 @@ REGLAS = [
     ("Internacional", r"\b(convenio|convencion|tratado|protocolo|estatuto de la comision|acuerdo (entre|de cooperacion|marco|sobre)|carta (de la|internacional)|aprobacion del (convenio|tratado|acuerdo|protocolo))"),
     ("Constitucional", r"constitucion politica|jurisdiccion constitucional|reglamento de la asamblea|defensoria de los habitantes|simbolos nacionales|pabellon|uso de la bandera|himno nacional|escudo nacional"),
     ("Comercial", r"patentes de invencion|propiedad intelectual|marcas y otros signos|derechos de autor"),
-    ("Electoral", r"electoral|partidos politicos|tribunal supremo de elecciones|registro civil|eleccion"),
+    ("Electoral", r"violencia contra las mujeres en la politica|electoral|partidos politicos|tribunal supremo de elecciones|registro civil|eleccion"),
     ("Municipal", r"municip|gobiernos locales|cantonal|canton|concejo|alcald|regidor|distrit|patentes?\b|contenido alcoholico|bienes inmuebles|planificacion urbana|ley de construcciones|zona maritimo|transferencia de competencias|cementerio|mercado municipal|red vial cantonal|aceras"),
     ("Laboral", r"trabaj|laboral|salari|empleo publico|servicio civil|estatuto de servicio|aguinaldo|sindica|teletrabajo|vacaciones|policia penitenciaria"),
     ("Seguridad social", r"seguro social|caja costarricense|pension|jubilacion|regimen de invalidez|riesgos del trabajo"),
@@ -54,6 +54,7 @@ EXCEPCIONES = {
     "Ley 8221": "Penal",              # Fiscalía Penal de Hacienda y de la Función Pública
     "Ley 9635": "Laboral",            # su título III reforma la Ley de Salarios (empleo público)
     "Ley 7410": "Administrativo",     # Ley General de Policía (organización administrativa)
+    "Ley 10235": "Electoral",         # violencia contra las mujeres en la política: credenciales, partidos, concejos
 }
 
 
