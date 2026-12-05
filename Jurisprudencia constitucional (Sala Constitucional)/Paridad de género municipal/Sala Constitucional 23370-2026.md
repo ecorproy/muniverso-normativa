@@ -14,7 +14,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1407518"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Paridad y participación política; Ley 7789 (ESPH); Desarrollo social, cultura y deporte; Concejo Municipal; Empleo público municipal"
+fondo: "Paridad y participación política; Ley 7789 (ESPH); Desarrollo social, cultura y deporte; Empleo público municipal; Concejo Municipal"
 
 ---
 # Resolución N.° 23370-2026 — Sala Constitucional

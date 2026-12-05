@@ -12,11 +12,11 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Alcaldía | 8 |
 | Autonomía y régimen municipal | 5 |
 | Partidos y procesos internos | 4 |
+| Organización administrativa | 4 |
 | Control interno, probidad y transparencia | 4 |
 | Ley 7789 (ESPH) | 4 |
 | Credenciales y cargos de elección popular | 3 |
 | Legalidad, reglamentos y procedimiento | 3 |
-| Organización administrativa | 3 |
 | Infraestructura vial y obra pública | 3 |
 | Amparo electoral y derechos políticos | 3 |
 | Código de Trabajo | 2 |
@@ -205,6 +205,13 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Sala Constitucional 16270-2023](Sala%20Constitucional%2016270-2023.md)
 - [Sala Constitucional 1160-2025](Sala%20Constitucional%201160-2025.md)
 
+## Organización administrativa (4)
+
+- [Sala Constitucional 9658-2021](Sala%20Constitucional%209658-2021.md)
+- [Sala Constitucional 6910-2021](Sala%20Constitucional%206910-2021.md)
+- [Sala Constitucional 37622-2026](Sala%20Constitucional%2037622-2026.md)
+- [Sala Constitucional 12119-2021](Sala%20Constitucional%2012119-2021.md)
+
 ## Control interno, probidad y transparencia (4)
 
 - [Sala Constitucional 9658-2021](Sala%20Constitucional%209658-2021.md)
@@ -230,12 +237,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Sala Constitucional 27907-2026](Sala%20Constitucional%2027907-2026.md)
 - [Sala Constitucional 15369-2025](Sala%20Constitucional%2015369-2025.md)
 - [Sala Constitucional 11850-2025](Sala%20Constitucional%2011850-2025.md)
-
-## Organización administrativa (3)
-
-- [Sala Constitucional 9658-2021](Sala%20Constitucional%209658-2021.md)
-- [Sala Constitucional 37622-2026](Sala%20Constitucional%2037622-2026.md)
-- [Sala Constitucional 12119-2021](Sala%20Constitucional%2012119-2021.md)
 
 ## Infraestructura vial y obra pública (3)
 

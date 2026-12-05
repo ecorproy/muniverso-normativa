@@ -14,7 +14,7 @@ descriptores: "MINORÍAS"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1024137"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Paridad y participación política; Concejo Municipal; Desarrollo social, cultura y deporte; Empleo público municipal"
+fondo: "Paridad y participación política; Concejo Municipal; Desarrollo social, cultura y deporte; Empleo público municipal; Organización administrativa"
 
 ---
 # Resolución N.° 6910-2021 — Sala Constitucional
