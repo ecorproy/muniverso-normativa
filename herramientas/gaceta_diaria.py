@@ -140,9 +140,9 @@ def actualizar(pg, numero):
     estado = "derogada" if d["derogada"] else ("vigente" if d["ficha_ok"] else "no indicado")
     q = lambda s: str(s or "").replace('"', "'")
     nombre = previo.get("nombre") or elegido["nombre"]
-    mat = previo.get("materia") or materia(nombre).lower()
+    mat = previo.get("materia") or materia(nombre, numero=f"Ley {numero}").lower()
     if not ruta:
-        ruta = os.path.join(NACIONALES, materia(nombre), f"Ley {numero}.md")
+        ruta = os.path.join(NACIONALES, materia(nombre, numero=f"Ley {numero}"), f"Ley {numero}.md")
         os.makedirs(os.path.dirname(ruta), exist_ok=True)
     cuerpo = limpiar(d["vista"])
     fm = ["---", f'numero: "Ley {numero}"', f'nombre: "{q(nombre)}"', f'materia: "{q(mat)}"', f'estado: "{estado}"',

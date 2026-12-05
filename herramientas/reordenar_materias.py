@@ -9,7 +9,7 @@ Uso: reordenar_materias.py            → informe (no mueve nada)
 """
 import pathlib, re, subprocess, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from materias import por_nombre, norm, REGLAS
+from materias import por_nombre, norm, REGLAS, EXCEPCIONES
 APOYO = dict(REGLAS)
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
@@ -27,6 +27,11 @@ for f in sorted(NAC.rglob("*.md")):
     if not m:
         continue
     actual, nueva = rel.split("/")[0], por_nombre(m.group(1))
+    num = re.search(r'^numero:\s*"(.*)"', cab, re.M)
+    if num and num.group(1) in EXCEPCIONES:
+        if EXCEPCIONES[num.group(1)] != actual:
+            mov.append((rel, EXCEPCIONES[num.group(1)], m.group(1)))
+        continue
     # Eficiente y conservador: solo se mueve lo que está claramente mal. Si el nombre respalda la carpeta actual, o la
     # carpeta es la general (Administrativo), se queda: una ley puede tocar dos materias y no se reordena por gusto.
     if actual == "Administrativo" or (actual in APOYO and re.search(APOYO[actual], norm(m.group(1)))):
