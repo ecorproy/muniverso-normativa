@@ -5,7 +5,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 
 | Tema | Documentos |
 |---|---|
-| Veto y recursos contra acuerdos | 333 |
+| Veto y recursos contra acuerdos | 361 |
 | Alcaldía | 212 |
 | Concejo Municipal | 185 |
 | Legalidad, reglamentos y procedimiento | 17 |
@@ -27,7 +27,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Gobierno digital y gestión documental | 1 |
 | Seguridad y gestión del riesgo | 1 |
 
-## Veto y recursos contra acuerdos (333)
+## Veto y recursos contra acuerdos (361)
 
 - [TCA Sección III 99-2013](Veto%20municipal/TCA%20Sección%20III%2099-2013.md)
 - [TCA Sección III 95-2004](Veto%20municipal/TCA%20Sección%20III%2095-2004.md)
@@ -92,7 +92,35 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [TCA Sección III 5107-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205107-1996.md)
 - [TCA Sección III 5106-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205106-1996.md)
 - [TCA Sección III 5105-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205105-1996.md)
+- [TCA Sección III 5103-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205103-1996.md)
+- [TCA Sección III 5102-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205102-1996.md)
+- [TCA Sección III 5101-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205101-1996.md)
+- [TCA Sección III 5100-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205100-1996.md)
+- [TCA Sección III 5099-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205099-1996.md)
+- [TCA Sección III 5098-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205098-1996.md)
+- [TCA Sección III 5097-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205097-1996.md)
+- [TCA Sección III 5096-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205096-1996.md)
+- [TCA Sección III 5095-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205095-1996.md)
+- [TCA Sección III 5094-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205094-1996.md)
+- [TCA Sección III 5093-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205093-1996.md)
+- [TCA Sección III 5092-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205092-1996.md)
+- [TCA Sección III 5091-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205091-1996.md)
+- [TCA Sección III 5090-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205090-1996.md)
+- [TCA Sección III 5089-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205089-1996.md)
+- [TCA Sección III 5088-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205088-1996.md)
+- [TCA Sección III 5087-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205087-1996.md)
+- [TCA Sección III 5086-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205086-1996.md)
+- [TCA Sección III 5085-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205085-1996.md)
+- [TCA Sección III 5084-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205084-1996.md)
+- [TCA Sección III 5083-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205083-1996.md)
+- [TCA Sección III 5082-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205082-1996.md)
+- [TCA Sección III 5081-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205081-1996.md)
+- [TCA Sección III 5080-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205080-1996.md)
 - [TCA Sección III 508-2014](Veto%20municipal/TCA%20Sección%20III%20508-2014.md)
+- [TCA Sección III 5079-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205079-1996.md)
+- [TCA Sección III 5078-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205078-1996.md)
+- [TCA Sección III 5077-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205077-1996.md)
+- [TCA Sección III 5076-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205076-1996.md)
 - [TCA Sección III 505-2016](Apelación%20por%20inadmisión/TCA%20Sección%20III%20505-2016.md)
 - [TCA Sección III 505-2013](Apelación%20por%20inadmisión/TCA%20Sección%20III%20505-2013.md)
 - [TCA Sección III 504-2012](Veto%20municipal/TCA%20Sección%20III%20504-2012.md)
