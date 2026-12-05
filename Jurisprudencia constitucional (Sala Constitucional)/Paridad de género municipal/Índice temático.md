@@ -7,7 +7,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 |---|---|
 | Paridad y participación política | 69 |
 | Concejo Municipal | 33 |
-| Empleo público municipal | 20 |
+| Empleo público municipal | 21 |
 | Desarrollo social, cultura y deporte | 16 |
 | Alcaldía | 8 |
 | Autonomía y régimen municipal | 5 |
@@ -136,12 +136,13 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Sala Constitucional 12119-2021](Sala%20Constitucional%2012119-2021.md)
 - [Sala Constitucional 10086-2022](Sala%20Constitucional%2010086-2022.md)
 
-## Empleo público municipal (20)
+## Empleo público municipal (21)
 
 - [Sala Constitucional 9658-2021](Sala%20Constitucional%209658-2021.md)
 - [Sala Constitucional 9545-2019](Sala%20Constitucional%209545-2019.md)
 - [Sala Constitucional 9544-2019](Sala%20Constitucional%209544-2019.md)
 - [Sala Constitucional 7552-2016](Sala%20Constitucional%207552-2016.md)
+- [Sala Constitucional 751-2026](Sala%20Constitucional%20751-2026.md)
 - [Sala Constitucional 6910-2021](Sala%20Constitucional%206910-2021.md)
 - [Sala Constitucional 5277-2025](Sala%20Constitucional%205277-2025.md)
 - [Sala Constitucional 4622-2016](Sala%20Constitucional%204622-2016.md)

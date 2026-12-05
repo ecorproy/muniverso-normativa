@@ -5,7 +5,7 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 207 · actualizado 2026-12-04
+Total: 227 · actualizado 2026-12-05
 
 ### Veto municipal (192)
 
@@ -222,9 +222,34 @@ Total: 207 · actualizado 2026-12-04
 | [TCA Sección III 383-2008](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20383-2008.md) | 2008-06-11 | Puntarenas | Otro | 080001581027CA |
 | [TCA Sección II 208-2005](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20II%20208-2005.md) | 2005-05-11 | Goicoechea | Sin lugar (se rechaza o confirma) | 040004060161CA |
 
-### Apelación por inadmisión (2)
+### Apelación contra actos de funcionarios municipales (1)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Expediente |
+|---|---|---|---|---|
+| [TCA Sección III 236-2012](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%20Sección%20III%20236-2012.md) | 2012-06-15 | San Isidro | Sin lugar (se rechaza o confirma) | 110064471027CA |
+
+### Apelación por inadmisión (21)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
 | [TCA Sección III 360-2022](Apelación%20por%20inadmisión/TCA%20Sección%20III%20360-2022.md) | 2022-08-08 | Tibás | Inadmisible | 200030161027CA |
+| [TCA Sección III 595-2019](Apelación%20por%20inadmisión/TCA%20Sección%20III%20595-2019.md) | 2019-11-22 | Tibás | Inadmisible | 190008621027CA |
+| [TCA Sección III 591-2019](Apelación%20por%20inadmisión/TCA%20Sección%20III%20591-2019.md) | 2019-11-15 | San José | Inadmisible | 190026801027CA |
+| [TCA Sección III 628-2018](Apelación%20por%20inadmisión/TCA%20Sección%20III%20628-2018.md) | 2018-12-20 | Escazú | Con lugar (se acoge) | 170025151027CA |
+| [TCA Sección III 177-2018](Apelación%20por%20inadmisión/TCA%20Sección%20III%20177-2018.md) | 2018-04-27 | Grecia | Otro | 160105261027CA |
+| [TCA Sección III 60-2018](Apelación%20por%20inadmisión/TCA%20Sección%20III%2060-2018.md) | 2018-02-16 | San José | Sin lugar (se rechaza o confirma) | 160019131027CA |
+| [TCA Sección III 489-2017](Apelación%20por%20inadmisión/TCA%20Sección%20III%20489-2017.md) | 2017-11-22 | Talamanca | Con lugar (se acoge) | 140101041027CA |
+| [TCA Sección III 452-2016](Apelación%20por%20inadmisión/TCA%20Sección%20III%20452-2016.md) | 2016-10-21 | Escazú | Inadmisible | 160006631028CA |
+| [TCA Sección III 34-2014](Apelación%20por%20inadmisión/TCA%20Sección%20III%2034-2014.md) | 2014-01-29 | San Rafael | Sin lugar (se rechaza o confirma) | 140003141027CA |
+| [TCA Sección III 1-2014](Apelación%20por%20inadmisión/TCA%20Sección%20III%201-2014.md) | 2014-01-08 | Naranjo | Sin lugar (se rechaza o confirma) | 130067201027CA |
+| [TCA Sección III 531-2013](Apelación%20por%20inadmisión/TCA%20Sección%20III%20531-2013.md) | 2013-12-11 | Aserrí | Sin lugar (se rechaza o confirma) | 130070251027CA |
+| [TCA Sección III 83-2012](Apelación%20por%20inadmisión/TCA%20Sección%20III%2083-2012.md) | 2012-02-23 |  | Otro | 120001191027CA |
+| [TCA Sección III 11-2012](Apelación%20por%20inadmisión/TCA%20Sección%20III%2011-2012.md) | 2012-01-20 | San Rafael | Otro | 110069981027CA |
+| [TCA Sección I 551-2011](Apelación%20por%20inadmisión/TCA%20Sección%20I%20551-2011.md) | 2011-12-23 |  | Sin lugar (se rechaza o confirma) | 060006180163CA |
+| [TCA Sección III 282-2011](Apelación%20por%20inadmisión/TCA%20Sección%20III%20282-2011.md) | 2011-08-05 | San Rafael | Otro | 110032741027CA |
+| [TCA Sección III 278-2011](Apelación%20por%20inadmisión/TCA%20Sección%20III%20278-2011.md) | 2011-07-29 | San Rafael | Otro | 110016331027CA |
+| [TCA Sección III 276-2011](Apelación%20por%20inadmisión/TCA%20Sección%20III%20276-2011.md) | 2011-07-29 | Limón | Otro | 110033851027CA |
+| [TCA Sección III 1434-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%201434-2010.md) | 2010-04-22 | San Ramón | Sin lugar (se rechaza o confirma) | 100000431027CA |
 | [TCA Sección II 582-2007](Apelación%20por%20inadmisión/TCA%20Sección%20II%20582-2007.md) | 2007-12-20 | Oreamuno | Sin lugar (se rechaza o confirma) | 070003060161CA |
+| [TCA Sección III 321-2001](Apelación%20por%20inadmisión/TCA%20Sección%20III%20321-2001.md) | 2001-04-27 | San José | Con lugar (se acoge) | 000011390161CA |
+| [TCA Sección III 125-2001](Apelación%20por%20inadmisión/TCA%20Sección%20III%20125-2001.md) | 2001-02-09 |  | Rechazo de plano | 000013980161CA |
