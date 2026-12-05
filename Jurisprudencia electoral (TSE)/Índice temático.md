@@ -21,8 +21,8 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Organización administrativa | 6 |
 | Presupuesto municipal | 5 |
 | Violencia política | 5 |
+| Desarrollo social, cultura y deporte | 4 |
 | Veda publicitaria y beligerancia | 4 |
-| Desarrollo social, cultura y deporte | 3 |
 | Contabilidad, tesorería y patrimonio | 2 |
 | Veto y recursos contra acuerdos | 2 |
 | Tributación municipal | 1 |
@@ -1310,18 +1310,19 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 10468-E1-2026](Violencia%20política/Resolución%20TSE%2010468-E1-2026.md)
 - [Resolución TSE 0437-E1-2023](Violencia%20política/Resolución%20TSE%200437-E1-2023.md)
 
+## Desarrollo social, cultura y deporte (4)
+
+- [Resolución TSE 8753-E8-2025](Consultas%20e%20interpretaciones/Resolución%20TSE%208753-E8-2025.md)
+- [Resolución TSE 4579-M-SE-2017](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%204579-M-SE-2017.md)
+- [Resolución TSE 1681-M-2011](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201681-M-2011.md)
+- [Resolución TSE 0185-M-2007](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200185-M-2007.md)
+
 ## Veda publicitaria y beligerancia (4)
 
 - [Resolución TSE 8753-E8-2025](Consultas%20e%20interpretaciones/Resolución%20TSE%208753-E8-2025.md)
 - [Resolución TSE 7852-E8-2025](Consultas%20e%20interpretaciones/Resolución%20TSE%207852-E8-2025.md)
 - [Resolución TSE 5027-E8-2010](Consultas%20e%20interpretaciones/Resolución%20TSE%205027-E8-2010.md)
 - [Resolución TSE 4724-M-2022](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%204724-M-2022.md)
-
-## Desarrollo social, cultura y deporte (3)
-
-- [Resolución TSE 4579-M-SE-2017](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%204579-M-SE-2017.md)
-- [Resolución TSE 1681-M-2011](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201681-M-2011.md)
-- [Resolución TSE 0185-M-2007](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200185-M-2007.md)
 
 ## Contabilidad, tesorería y patrimonio (2)
 
