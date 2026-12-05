@@ -45,6 +45,17 @@ TEXTO = {
 }
 CARPETAS = [m for m, _ in REGLAS] + ["Administrativo"]
 
+# Leyes cuyo nombre engaña a las reglas (revisadas una por una): el número manda.
+EXCEPCIONES = {
+    "Ley 9406": "Familia",            # uniones impropias con personas menores de edad
+    "Ley 8956": "Comercial",          # contrato de seguros
+    "Ley 10724": "Agrario",           # acceso de las mujeres a la tierra
+    "Decreto Ejecutivo 41553": "Laboral",  # comisión para negociar convenciones colectivas
+    "Ley 8221": "Penal",              # Fiscalía Penal de Hacienda y de la Función Pública
+    "Ley 9635": "Laboral",            # su título III reforma la Ley de Salarios (empleo público)
+    "Ley 7410": "Administrativo",     # Ley General de Policía (organización administrativa)
+}
+
 
 def por_nombre(nombre):
     """Materia que el nombre decide, o None si el nombre no dice nada inequívoco."""
@@ -52,8 +63,11 @@ def por_nombre(nombre):
     return next((m for m, r in REGLAS if re.search(r, t)), None)
 
 
-def materia(nombre, texto=""):
-    """Carpeta de la ley: por el nombre; si no decide, por el texto (al menos 3 apariciones); si no, Administrativo."""
+def materia(nombre, texto="", numero=""):
+    """Carpeta de la ley: excepción por número; luego por el nombre; si no decide, por el texto (al menos 3 apariciones);
+    si no, Administrativo."""
+    if numero in EXCEPCIONES:
+        return EXCEPCIONES[numero]
     m = por_nombre(nombre)
     if m:
         return m
