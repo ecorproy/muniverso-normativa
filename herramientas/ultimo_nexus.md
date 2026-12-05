@@ -1,30 +1,43 @@
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 125-2001.md
-- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal de Apelación Civil y Trabajo Guanacaste Sede Liberia Materia Laboral 235-2020.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 321-2001.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 1-2014.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 452-2016.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 34-2014.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 83-2012.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 11-2012.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 278-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 276-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 282-2011.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 60-2018.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 489-2017.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección I 551-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 1434-2010.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 531-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 236-2012.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 595-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 591-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 177-2018.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 628-2018.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 593-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 534-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 39-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación por inadmisión/Sala Constitucional 3393-2007.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 94-2011.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 241-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 9590-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA 307-2020.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 498-2021.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 1976-2010.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 237-2015.md
+- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal de Apelación Civil y Trabajo Heredia Sede Heredia Materia Laboral 18-2021.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 178-2015.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección I 172-2006.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 162-2022.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 74-2011.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 845-2002.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 3151-1994.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 299-2014.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 250-2021.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 49-2011.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 1261-2009.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 236-2015.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 3624-1995.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 772-2002.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA 2578-2025.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 108-2015.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección I 15-2008.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 320-2022.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 505-2016.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 256-2015.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 505-2013.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 298-2016.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 14-2012.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 205-2012.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 865-2001.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 72-2015.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 238-2016.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 460-2015.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 271-2012.md
 
-Sentencias nuevas: 21
-Fin: document: sin conexión ([Errno 111] Connection refused)
+Sentencias nuevas: 40
+Fin: límite de la tanda
