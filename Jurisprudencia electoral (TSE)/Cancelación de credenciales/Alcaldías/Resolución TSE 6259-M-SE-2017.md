@@ -17,7 +17,7 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/6259-M-SE-2017.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Credenciales y cargos de elección popular; Alcaldía"
+fondo: "Credenciales y cargos de elección popular; Alcaldía; Empleo público municipal"
 
 ---
 # Resolución N.° 6259-M-SE-2017 del Tribunal Supremo de Elecciones
