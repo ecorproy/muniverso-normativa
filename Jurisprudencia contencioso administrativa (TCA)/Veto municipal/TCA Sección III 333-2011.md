@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-557135"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Infraestructura vial y obra pública; Concejo Municipal; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Infraestructura vial y obra pública; Concejo Municipal"
 ---
 # Resolución N.° 333-2011 — Tribunal Contencioso Administrativo Sección III
 
