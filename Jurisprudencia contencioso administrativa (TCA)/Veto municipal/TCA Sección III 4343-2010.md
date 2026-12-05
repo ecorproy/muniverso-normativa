@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-503115"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Contratación pública; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Contratación pública; Alcaldía; Control interno, probidad y transparencia"
 ---
 # Resolución N.° 4343-2010 — Tribunal Contencioso Administrativo Sección III
 
