@@ -14,7 +14,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-672368"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Paridad y participación política; Ley 7789 (ESPH); Empleo público municipal; Concejo Municipal"
+fondo: "Paridad y participación política; Ley 7789 (ESPH); Empleo público municipal"
 
 ---
 # Resolución N.° 7552-2016 — Sala Constitucional
