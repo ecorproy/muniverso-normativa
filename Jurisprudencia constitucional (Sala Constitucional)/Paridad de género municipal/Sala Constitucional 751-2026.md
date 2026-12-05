@@ -14,7 +14,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1364487"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Paridad y participación política; Alcaldía"
+fondo: "Paridad y participación política; Alcaldía; Empleo público municipal"
 
 ---
 # Resolución N.° 751-2026 — Sala Constitucional
