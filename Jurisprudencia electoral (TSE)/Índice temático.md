@@ -6,14 +6,14 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Tema | Documentos |
 |---|---|
 | Credenciales y cargos de elección popular | 362 |
-| Concejo Municipal | 262 |
+| Concejo Municipal | 260 |
 | Alcaldía | 148 |
 | Control interno, probidad y transparencia | 102 |
 | Partidos y procesos internos | 89 |
 | Paridad y participación política | 82 |
 | Amparo electoral y derechos políticos | 46 |
 | Empleo público municipal | 45 |
-| Legalidad, reglamentos y procedimiento | 32 |
+| Legalidad, reglamentos y procedimiento | 33 |
 | Contratación pública | 16 |
 | Ordenamiento territorial y urbanismo | 13 |
 | Gestión ambiental | 12 |
@@ -395,7 +395,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0006-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200006-M-2001.md)
 - [Resolución TSE 0001-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200001-M-2001.md)
 
-## Concejo Municipal (262)
+## Concejo Municipal (260)
 
 - [Resolución TSE 9789-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%209789-M-2026.md)
 - [Resolución TSE 9188-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%209188-M-2026.md)
@@ -529,7 +529,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 2633-M-2013](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%202633-M-2013.md)
 - [Resolución TSE 2615-M-SE-2018](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202615-M-SE-2018.md)
 - [Resolución TSE 2614-M-SE-2018](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%202614-M-SE-2018.md)
-- [Resolución TSE 2555-M-2005](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%202555-M-2005.md)
 - [Resolución TSE 2520-M-2024](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202520-M-2024.md)
 - [Resolución TSE 2492-M-2009](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%202492-M-2009.md)
 - [Resolución TSE 2457-M-2011](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%202457-M-2011.md)
@@ -548,7 +547,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 2245-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202245-M-2026.md)
 - [Resolución TSE 2230-M-2011](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%202230-M-2011.md)
 - [Resolución TSE 2218-M-2004](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%202218-M-2004.md)
-- [Resolución TSE 2211-M-2003](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%202211-M-2003.md)
 - [Resolución TSE 2204-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202204-M-2008.md)
 - [Resolución TSE 2191-M-2009](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202191-M-2009.md)
 - [Resolución TSE 2190-E1-2019](Recursos%20de%20amparo%20electoral/Regidurías/Resolución%20TSE%202190-E1-2019.md)
@@ -1190,7 +1188,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0326-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200326-M-2008.md)
 - [Resolución TSE 0289-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200289-M-2008.md)
 
-## Legalidad, reglamentos y procedimiento (32)
+## Legalidad, reglamentos y procedimiento (33)
 
 - [Resolución TSE 8184-M-2011](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%208184-M-2011.md)
 - [Resolución TSE 7992-M-2011](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%207992-M-2011.md)
@@ -1223,6 +1221,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 1703-M-2012](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201703-M-2012.md)
 - [Resolución TSE 1276-M-2006](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201276-M-2006.md)
 - [Resolución TSE 0452-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200452-M-2005.md)
+- [Resolución TSE 0408-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200408-M-2008.md)
 - [Resolución TSE 0211-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200211-M-2001.md)
 
 ## Contratación pública (16)
