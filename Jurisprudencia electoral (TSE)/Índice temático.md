@@ -7,7 +7,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 |---|---|
 | Credenciales y cargos de elección popular | 362 |
 | Concejo Municipal | 257 |
-| Alcaldía | 146 |
+| Alcaldía | 145 |
 | Control interno, probidad y transparencia | 102 |
 | Partidos y procesos internos | 89 |
 | Paridad y participación política | 82 |
@@ -655,7 +655,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0006-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200006-M-2001.md)
 - [Resolución TSE 0001-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200001-M-2001.md)
 
-## Alcaldía (146)
+## Alcaldía (145)
 
 - [Resolución TSE 9746-E1-2026](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%209746-E1-2026.md)
 - [Resolución TSE 9538-E3-2023](Paridad%20de%20género/Resolución%20TSE%209538-E3-2023.md)
@@ -664,7 +664,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 8837-E3-2019](Recursos%20de%20apelación%20electoral/Resolución%20TSE%208837-E3-2019.md)
 - [Resolución TSE 8652-E8-2012](Consultas%20e%20interpretaciones/Resolución%20TSE%208652-E8-2012.md)
 - [Resolución TSE 8371-M-2016](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%208371-M-2016.md)
-- [Resolución TSE 8370-M-2018](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%208370-M-2018.md)
 - [Resolución TSE 8255-E1-2026](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%208255-E1-2026.md)
 - [Resolución TSE 8252-M-2026](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%208252-M-2026.md)
 - [Resolución TSE 8197-M-2015](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%208197-M-2015.md)

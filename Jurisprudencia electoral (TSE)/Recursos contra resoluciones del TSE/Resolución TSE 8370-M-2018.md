@@ -17,7 +17,7 @@ temas: "Recursos contra resoluciones del TSE"
 enlace: "https://www.tse.go.cr/juris/municipales/8370-M-2018.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Control interno, probidad y transparencia; Credenciales y cargos de elección popular; Empleo público municipal; Alcaldía"
+fondo: "Control interno, probidad y transparencia; Credenciales y cargos de elección popular; Empleo público municipal"
 
 ---
 # Resolución N.° 8370-M-2018 del Tribunal Supremo de Elecciones
