@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-359399"
 descargado: "2026-12-06"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Empleo público municipal; Alcaldía; Legalidad, reglamentos y procedimiento"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Empleo público municipal; Legalidad, reglamentos y procedimiento; Alcaldía"
 
 ---
 # Resolución N.° 479-2006 — Tribunal Contencioso Administrativo Sección II
