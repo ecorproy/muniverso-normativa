@@ -1006,6 +1006,18 @@
   "sen-1-0034-910783",
   "sen-1-0034-910796",
   "sen-1-0034-910812",
+  "sen-1-0034-913899",
+  "sen-1-0034-913900",
+  "sen-1-0034-913901",
+  "sen-1-0034-913903",
+  "sen-1-0034-913904",
+  "sen-1-0034-913905",
+  "sen-1-0034-913907",
+  "sen-1-0034-913908",
+  "sen-1-0034-913909",
+  "sen-1-0034-913910",
+  "sen-1-0034-913911",
+  "sen-1-0034-913912",
   "sen-1-0034-913928",
   "sen-1-0034-914274",
   "sen-1-0034-916465",
@@ -1083,6 +1095,6 @@
   "\"apelación por inadmisión\" AND alcalde": 21,
   "\"apelación por inadmisión\" AND concejo": 21,
   "\"por inadmisión\" AND \"jerarca impropio\"": 21,
-  "\"recurso de apelación\" AND \"servidor municipal\"": 10
+  "\"recurso de apelación\" AND \"servidor municipal\"": 12
  }
 }
