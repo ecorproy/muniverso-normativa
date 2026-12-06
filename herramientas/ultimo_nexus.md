@@ -1,43 +1,34 @@
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 124-2017.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 152-2012.md
-- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 963-2025.md
-- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 1216-2023.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 931-2001.md
-- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Agrario 557-2020.md
-- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal de Apelación Civil y Trabajo Alajuela Sede Alajuela Materia Civil 1377-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 501-2014.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación por inadmisión/Sala Constitucional 10710-2004.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 10291-1999.md
-- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 2077-2026.md
-- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 1315-2026.md
-- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 367-2023.md
-- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 1451-2022.md
-- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 1263-2022.md
-- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 674-2022.md
-- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 689-2021.md
-- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Sala Segunda de la Corte 610-2016.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 290-2004.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 406-2021.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 87-2017.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 21-2012.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación por inadmisión/Sala Constitucional 9356-2002.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 192-2006.md
-- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 1851-2026.md
-- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 952-2020.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 347-2011.md
-- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero Civil 193-2016.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 363-2015.md
-- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal de Apelación Civil y Trabajo Alajuela Sede Alajuela Materia Civil 133-2021.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 134-2003.md
-- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 307-2022.md
-- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 496-2021.md
-- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 35-2021.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 20-2011.md
-- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero Civil 21-2010.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 433-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección II 47-2008.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 258-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 325-2014.md
+- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 44-2023.md
+(pausa de 2 minutos: document: sin conexión (timed out))
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 359-2016.md
+- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 1331-2025.md
+- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 715-2024.md
+- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 712-2024.md
+- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 1345-2023.md
+(pausa de 2 minutos: document: sin conexión (timed out))
+- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 181-2023.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 330-2014.md
+- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal de Apelación Civil y Trabajo Alajuela Sede Alajuela Materia Civil 235-2021.md
+- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero Civil 971-2015.md
+- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero Civil 938-2013.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 578-2010.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 327-2011.md
+- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 1934-2026.md
+- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal de Apelación Civil y Trabajo Alajuela Sede Alajuela Materia Civil 579-2026.md
+(pausa de 2 minutos: document: sin conexión (timed out))
+- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Agrario 532-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección II 479-2006.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 10964-2025.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 9279-1999.md
+- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 1677-2026.md
+- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 906-2022.md
+(pausa de 2 minutos: document: sin conexión (timed out))
+- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 288-2022.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 102-2015.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 1184-2010.md
+- Jurisprudencia judicial (NexusPJ)/Apelación por inadmisión/Tribunal Primero de Apelación Civil de San José 1574-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 432-2011.md
+(pausa de 2 minutos: document: sin conexión (timed out))
 
-Sentencias nuevas: 40
-Fin: límite de la tanda
+Sentencias nuevas: 26
+Fin: document: no devolvió datos (posible verificación del sitio)

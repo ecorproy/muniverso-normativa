@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-647569"
 descargado: "2026-12-05"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Control interno, probidad y transparencia; Alcaldía; Concejo Municipal; Credenciales y cargos de elección popular"
+fondo: "Veto y recursos contra acuerdos; Control interno, probidad y transparencia; Concejo Municipal; Alcaldía; Credenciales y cargos de elección popular"
 
 ---
 # Resolución N.° 442-2015 — Tribunal Contencioso Administrativo Sección III
