@@ -17,8 +17,8 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Contratación pública | 16 |
 | Ordenamiento territorial y urbanismo | 13 |
 | Gestión ambiental | 12 |
+| Organización administrativa | 7 |
 | Planificación y participación ciudadana | 7 |
-| Organización administrativa | 6 |
 | Presupuesto municipal | 5 |
 | Violencia política | 5 |
 | Desarrollo social, cultura y deporte | 4 |
@@ -1269,6 +1269,16 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 1402-M-2003](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201402-M-2003.md)
 - [Resolución TSE 0211-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200211-M-2001.md)
 
+## Organización administrativa (7)
+
+- [Resolución TSE 6431-M-SE-2025](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%206431-M-SE-2025.md)
+- [Resolución TSE 2490-M-2015](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%202490-M-2015.md)
+- [Resolución TSE 2388-M-2018](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%202388-M-2018.md)
+- [Resolución TSE 2388-M-2011](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%202388-M-2011.md)
+- [Resolución TSE 2144-M-SE-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202144-M-SE-2026.md)
+- [Resolución TSE 1319-M-SE-2018](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201319-M-SE-2018.md)
+- [Resolución TSE 0157-M-SE-2018](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200157-M-SE-2018.md)
+
 ## Planificación y participación ciudadana (7)
 
 - [Resolución TSE 790-E1-2012](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%20790-E1-2012.md)
@@ -1278,15 +1288,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 221-E4-2012](Demandas%20de%20nulidad/Resolución%20TSE%20221-E4-2012.md)
 - [Resolución TSE 1047-M-2012](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%201047-M-2012.md)
 - [Resolución TSE 0401-M-2012](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200401-M-2012.md)
-
-## Organización administrativa (6)
-
-- [Resolución TSE 6431-M-SE-2025](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%206431-M-SE-2025.md)
-- [Resolución TSE 2490-M-2015](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%202490-M-2015.md)
-- [Resolución TSE 2388-M-2018](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%202388-M-2018.md)
-- [Resolución TSE 2388-M-2011](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%202388-M-2011.md)
-- [Resolución TSE 1319-M-SE-2018](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201319-M-SE-2018.md)
-- [Resolución TSE 0157-M-SE-2018](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200157-M-SE-2018.md)
 
 ## Presupuesto municipal (5)
 
