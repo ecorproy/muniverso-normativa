@@ -25,6 +25,8 @@ def buscar_numero_y_nombre(pg, tipo, numero, nombre):
     if pg.evaluate(JS_AMPLIAR) > 10: pg.wait_for_timeout(1500)
     cands = [dict(c, **tj) for c in pg.evaluate(JS_TARJETAS) for tj in [tarjeta(c["tarjeta"])] if tj]
     ok = [c for c in cands if norm(c["tipo"]).startswith(norm(tipo)) and c["numero"].split("-")[0] == numero and norm(nombre) in norm(c.get("nombre", ""))]
+    # «Código Fiscal» y «Reforma Código Fiscal» comparten número: si hay varias, vale la de nombre exacto.
+    if len(ok) > 1: ok = [c for c in ok if norm(c.get("nombre", "")) == norm(nombre)] or ok
     return (ok[0] if len(ok) == 1 else None), cands
 from gaceta_diaria import materia  # noqa: E402
 
