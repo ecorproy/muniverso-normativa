@@ -5,7 +5,7 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 693 · actualizado 2026-12-06
+Total: 696 · actualizado 2026-12-06
 
 ### Veto municipal (196)
 
@@ -208,7 +208,7 @@ Total: 693 · actualizado 2026-12-06
 | [TCA Sección III 173-2003](Veto%20municipal/TCA%20Sección%20III%20173-2003.md) | 2003-06-20 | Pococí | Sin lugar (se rechaza o confirma) | 030000880161CA |
 | [TCA Sección III 616-2001](Veto%20municipal/TCA%20Sección%20III%20616-2001.md) | 2001-07-30 | Parrita | Otro | 000010240161CA |
 
-### Apelación contra acuerdos del Concejo (59)
+### Apelación contra acuerdos del Concejo (60)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
@@ -271,6 +271,7 @@ Total: 693 · actualizado 2026-12-06
 | [TCA Sección I 186-2001](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20I%20186-2001.md) | 2001-06-27 | Montes de Oca | Otro | 950011480184CA |
 | [TCA Sección III 128-2001](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20128-2001.md) | 2001-02-16 | Carrillo | Con lugar (se acoge) | 00001140161CA |
 | [TCA Sección III 5493-1996](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%205493-1996.md) | 1996-06-21 | Escazú | Inadmisible | 950012710161CA |
+| [TCA Sección III 4518-1995](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%204518-1995.md) | 1995-10-27 | Montes de Oca | Con lugar (se acoge) | 940006570161CA |
 
 ### Apelación contra actos del alcalde (2)
 
@@ -701,7 +702,7 @@ Total: 693 · actualizado 2026-12-06
 | [TCA Sección III 3151-1994](Apelación%20por%20inadmisión/TCA%20Sección%20III%203151-1994.md) | 1994-11-08 | Parrita | Con lugar (se acoge) | 940009590161CA |
 | [TCA Sección III 2667-1994](Apelación%20por%20inadmisión/TCA%20Sección%20III%202667-1994.md) | 1994-06-28 | San Pablo | Sin lugar (se rechaza o confirma) | 940005500161CA |
 
-### Jerarquía impropia municipal (24)
+### Jerarquía impropia municipal (26)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
@@ -719,6 +720,8 @@ Total: 693 · actualizado 2026-12-06
 | [TCA Sección III 408-2021](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20408-2021.md) | 2021-09-29 | San José | Inadmisible | 200044951027CA |
 | [TCA Sección III 664-2020](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20664-2020.md) | 2020-11-25 | Flores | Inadmisible | 190067991027CA |
 | [TCA Sección III 423-2020](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20423-2020.md) | 2020-07-29 | San Pablo | Inadmisible | 190064111027CA |
+| [TCA Sección VI 157-2018](Jerarquía%20impropia%20municipal/TCA%20Sección%20VI%20157-2018.md) | 2018-12-21 | Quepos | Con lugar (se acoge) | 160033481027CA |
+| [TCA Sección III 382-2017](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20382-2017.md) | 2017-09-29 | Pococí | Sin lugar (se rechaza o confirma) | 150009171027CA |
 | [TCA 2243-2016](Jerarquía%20impropia%20municipal/TCA%202243-2016.md) | 2016-10-05 | Montes de Oca | Sin lugar (se rechaza o confirma) | 150112071027CA |
 | [TCA Sección VIII 3-2016](Jerarquía%20impropia%20municipal/TCA%20Sección%20VIII%203-2016.md) | 2016-01-11 | Parrita | Con lugar (se acoge) | 120063851027CA |
 | [TCA Sección III 501-2014](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20501-2014.md) | 2014-10-22 | Santo Domingo | Sin lugar (se rechaza o confirma) | 130044041027CA |
