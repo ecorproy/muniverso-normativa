@@ -13,7 +13,19 @@ from datetime import date
 
 sys.path.insert(0, os.path.dirname(__file__))
 from reglamentos_comun import REFORMA  # noqa: E402
-from descargar_normas import buscar_numero, descargar, limpiar, ultima_reforma  # noqa: E402
+from descargar_normas import BASE, JS_AMPLIAR, JS_TARJETAS, buscar_numero, descargar, esperar, limpiar, norm, tarjeta, ultima_reforma  # noqa: E402
+from urllib.parse import quote  # noqa: E402
+
+
+def buscar_numero_y_nombre(pg, tipo, numero, nombre):
+    """Búsqueda selectiva por número y nombre a la vez: para números que comparten muchas normas (Ley 8, Ley 10)."""
+    pg.goto(f"{BASE}/Resultados?TipoBusqueda=2&Pagina=1&Numero={numero}&Nombre={quote(nombre)}&NormasHistoricas=true&CantidadResultados=-1",
+            wait_until="domcontentloaded", timeout=40000)
+    esperar(pg, 20)
+    if pg.evaluate(JS_AMPLIAR) > 10: pg.wait_for_timeout(1500)
+    cands = [dict(c, **tj) for c in pg.evaluate(JS_TARJETAS) for tj in [tarjeta(c["tarjeta"])] if tj]
+    ok = [c for c in cands if norm(c["tipo"]).startswith(norm(tipo)) and c["numero"].split("-")[0] == numero and norm(nombre) in norm(c.get("nombre", ""))]
+    return (ok[0] if len(ok) == 1 else None), cands
 from gaceta_diaria import materia  # noqa: E402
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -34,12 +46,9 @@ def existente(etiqueta):
 def bajar(pg, p):
     tipo, numero = p["tipo"], p["numero"]
     etiqueta = f"{tipo} {numero}"
-    elegido, cands, _ = buscar_numero(pg, tipo, numero)
-    if p.get("nombre_contiene"):
-        # Varias normas comparten número (la Ley 8 de 1885 es el Código Fiscal; la Ley 8 de 1937, la Orgánica del Poder Judicial).
-        clave = p["nombre_contiene"].lower()
-        mismas = [c for c in cands if clave in (c.get("nombre") or "").lower() and str(c.get("numero", "")).split("-")[0] == numero]
-        elegido = mismas[0] if len(mismas) == 1 else None
+    # Varias normas comparten número (la Ley 8 de 1885 es el Código Fiscal; la Ley 8 de 1937, la Orgánica del Poder Judicial).
+    if p.get("nombre_contiene"): elegido, cands = buscar_numero_y_nombre(pg, tipo, numero, p["nombre_contiene"])
+    else: elegido, cands, _ = buscar_numero(pg, tipo, numero)
     if not elegido:
         return False, "sin coincidencia única en SINALEVI: " + "; ".join(f"{c.get('tipo')} {c.get('numero')} {c.get('nombre', '')[:60]}" for c in cands[:6])
     if REFORMA.match(elegido["nombre"]) and "integral" not in elegido["nombre"].lower() and not p.get("aceptar_reforma"):
