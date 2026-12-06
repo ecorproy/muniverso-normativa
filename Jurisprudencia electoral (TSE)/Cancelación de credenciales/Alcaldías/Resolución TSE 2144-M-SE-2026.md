@@ -17,7 +17,7 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/2144-M-SE-2026.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Credenciales y cargos de elección popular; Alcaldía; Concejo Municipal"
+fondo: "Credenciales y cargos de elección popular; Alcaldía; Concejo Municipal; Organización administrativa"
 
 ---
 # Resolución N.° 2144-M-SE-2026 del Tribunal Supremo de Elecciones
