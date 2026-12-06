@@ -17,7 +17,7 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/2633-M-2013.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Credenciales y cargos de elección popular; Alcaldía; Control interno, probidad y transparencia; Concejo Municipal"
+fondo: "Credenciales y cargos de elección popular; Control interno, probidad y transparencia; Alcaldía; Concejo Municipal"
 
 ---
 # Resolución N.° 2633-M-2013 del Tribunal Supremo de Elecciones
