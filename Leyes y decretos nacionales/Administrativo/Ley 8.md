@@ -1,7 +1,7 @@
 ---
 numero: "Ley 8"
 nombre: "Ley Orgánica del Poder Judicial (1937)"
-materia: "laboral"
+materia: "administrativo"
 estado: "vigente"
 version_sinalevi: "54 de 54"
 fecha_version: "12/05/2026"

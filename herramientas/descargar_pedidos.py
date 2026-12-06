@@ -2,7 +2,9 @@
 """Descarga desde SINALEVI las normas pedidas en herramientas/pedidos_descarga.json y las guarda en el repositorio.
 
 Cada pedido: {"tipo": "Ley" | "Decreto Ejecutivo" | ..., "numero": "7130", "carpeta": "Civil",
-              "estado": (opcional, sustituye al de la ficha), "articulos_vigentes": (opcional, p. ej. "709-818,825-870")}
+              "estado": (opcional, sustituye al de la ficha), "articulos_vigentes": (opcional, p. ej. "709-818,825-870"),
+              "nombre_contiene": (opcional: elige entre normas del mismo número, p. ej. «Código Fiscal» frente a la Ley 8 de 1937),
+              "archivo": (opcional: nombre del archivo cuando el número ya lo usa otra norma, p. ej. "Ley 8 (Código Fiscal)")}
 Una norma a la vez y con pausas, igual que la descarga diaria. Los pedidos resueltos salen de la lista;
 los que fallan quedan con el motivo para el siguiente intento. Resultado en herramientas/ultimo_pedido.md.
 """
@@ -33,6 +35,11 @@ def bajar(pg, p):
     tipo, numero = p["tipo"], p["numero"]
     etiqueta = f"{tipo} {numero}"
     elegido, cands, _ = buscar_numero(pg, tipo, numero)
+    if p.get("nombre_contiene"):
+        # Varias normas comparten número (la Ley 8 de 1885 es el Código Fiscal; la Ley 8 de 1937, la Orgánica del Poder Judicial).
+        clave = p["nombre_contiene"].lower()
+        mismas = [c for c in cands if clave in (c.get("nombre") or "").lower() and str(c.get("numero", "")).split("-")[0] == numero]
+        elegido = mismas[0] if len(mismas) == 1 else None
     if not elegido:
         return False, "sin coincidencia única en SINALEVI: " + "; ".join(f"{c.get('tipo')} {c.get('numero')} {c.get('nombre', '')[:60]}" for c in cands[:6])
     if REFORMA.match(elegido["nombre"]) and "integral" not in elegido["nombre"].lower() and not p.get("aceptar_reforma"):
@@ -44,7 +51,9 @@ def bajar(pg, p):
     if not p.get("carpeta"): p["carpeta"] = materia(elegido["nombre"])
     q = lambda s: str(s or "").replace('"', "'")
     estado = p.get("estado") or ("derogada" if d["derogada"] else ("vigente" if d["ficha_ok"] else "no indicado"))
-    ruta = existente(etiqueta) or os.path.join(NACIONALES, p.get("carpeta", "Administrativo"), f"{etiqueta}.md")
+    # Con «archivo» propio no se busca por número: el número ya lo usa otra norma y no se la debe sobrescribir.
+    ruta = (os.path.join(NACIONALES, p.get("carpeta", "Administrativo"), f'{p["archivo"]}.md') if p.get("archivo")
+            else existente(etiqueta) or os.path.join(NACIONALES, p.get("carpeta", "Administrativo"), f"{etiqueta}.md"))
     os.makedirs(os.path.dirname(ruta), exist_ok=True)
     fm = ["---", f'numero: "{etiqueta}"', f'nombre: "{q(elegido["nombre"])}"', f'materia: "{q(p.get("carpeta", "Administrativo")).lower()}"',
           f'estado: "{q(estado)}"', f'version_sinalevi: "{d["version"]}"', f'fecha_version: "{d["fecha_version"]}"',
