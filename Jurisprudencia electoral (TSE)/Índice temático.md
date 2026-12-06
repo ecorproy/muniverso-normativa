@@ -6,7 +6,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Tema | Documentos |
 |---|---|
 | Credenciales y cargos de elección popular | 362 |
-| Concejo Municipal | 259 |
+| Concejo Municipal | 257 |
 | Alcaldía | 146 |
 | Control interno, probidad y transparencia | 102 |
 | Partidos y procesos internos | 89 |
@@ -395,7 +395,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0006-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200006-M-2001.md)
 - [Resolución TSE 0001-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200001-M-2001.md)
 
-## Concejo Municipal (259)
+## Concejo Municipal (257)
 
 - [Resolución TSE 9789-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%209789-M-2026.md)
 - [Resolución TSE 9188-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%209188-M-2026.md)
@@ -548,7 +548,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 2230-M-2011](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%202230-M-2011.md)
 - [Resolución TSE 2218-M-2004](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%202218-M-2004.md)
 - [Resolución TSE 2204-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202204-M-2008.md)
-- [Resolución TSE 2191-M-2009](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202191-M-2009.md)
 - [Resolución TSE 2190-E1-2019](Recursos%20de%20amparo%20electoral/Regidurías/Resolución%20TSE%202190-E1-2019.md)
 - [Resolución TSE 2161-M-2006](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%202161-M-2006.md)
 - [Resolución TSE 2145-M-SE-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202145-M-SE-2026.md)
@@ -608,7 +607,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 1208-M-2026](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%201208-M-2026.md)
 - [Resolución TSE 1193-M-2004](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%201193-M-2004.md)
 - [Resolución TSE 1179-E-2000](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201179-E-2000.md)
-- [Resolución TSE 1149-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201149-M-2008.md)
 - [Resolución TSE 1133-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201133-M-2001.md)
 - [Resolución TSE 1047-M-2012](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%201047-M-2012.md)
 - [Resolución TSE 1034-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201034-M-2005.md)
