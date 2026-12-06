@@ -1,80 +1,80 @@
 [
- {
-  "tipo": "Ley",
-  "numero": "8",
-  "nombre_contiene": "código fiscal",
-  "archivo": "Ley 8 (Código Fiscal)",
-  "carpeta": "Hacienda pública",
-  "prioridad": "Código Fiscal de 1885: disposiciones municipales",
-  "ultimo": "sin coincidencia única en SINALEVI: Decreto TSE 8 Reglamento de la División Territorial Electoral; Reglamento 8 Reforma Integral Fideicomiso Banco de Costa Rica - IMAS - BA; Directriz 8 Salarios globales para las clases de puesto del Instituto Co; Aviso 8 Ejecución de recomendaciones aprobadas por el Consejo Superi; Circular 8 Reforma Lineamientos para la transición de salario compuesto; Acuerdo 8 Proceso de desmaterialización de acciones"
- },
- {
-  "tipo": "Ley",
-  "numero": "8151",
-  "solo_vigentes": true,
-  "prioridad": "consolidar reforma (10982 u 8823)",
-  "ultimo": "sin coincidencia única en SINALEVI: Reglamento 8151 Reforma Reglamento para la Contratación de Servicios Profesi; Reglamento 8151 Reglamento del Programa del Régimen no Contributivo de Pensi; Decreto Ejecutivo 8151 Reforma Lista Mercancías Gravadas con Impuesto Selectivo de "
- },
- {
-  "tipo": "Ley",
-  "numero": "43",
-  "solo_vigentes": true,
-  "ultimo": "sin coincidencia única en SINALEVI: Reglamento municipal 43 Reglamento para el uso de dispositivos móviles institucional; Reglamento municipal 43-A Reglamento del Centro de Monitoreo Electrónico de la Municip; Circular 43 Reubicación y modificación de la competencia territorial del; Resolución 43 Procedimiento y requisitos técnicos para la emisión de dictá; Resolución 43 Modifiaciones a las resoluciones generales que implementan l; Resolución 43 Determinación de la tasa de rentabilidad para reglas de cálc"
- },
- {
-  "tipo": "Ley",
-  "numero": "74",
-  "solo_vigentes": true,
-  "ultimo": "sin coincidencia única en SINALEVI: Reglamento 74 Reforma Reglamento para la rendición de caucionaes de los fu; Resolución 74 Se establece en 7,97% anual la tasa de interés tanto a cargo; Reglamento municipal 74 Reglamento de fiscalización, regulación y comercialización d; Reglamento municipal 74 Reglamento de caja chica Comité Cantonal de Deportes y Recre; Reglamento municipal 74 Reglamento de cajas chicas; Reglamento municipal 74 Reglamento para el procedimiento de decomisos de mercadería "
- },
- {
-  "tipo": "Ley",
-  "numero": "761",
-  "solo_vigentes": true,
-  "ultimo": "sin coincidencia única en SINALEVI: Reglamento 761 Reglamento de la Comisión de Sostenibilidad de Popular SAFI; Resolución 761 Eliminación de la aplicación de las herramientas complementa; Resolución 761 ARESEP: Aprueba Tarifas de Agua Localidad de Golfito; Ley 761 Ley de Estructura Orgánica del Ministerio de Educación Públi; Ley 761 Asigna pensión a particulares por discapacidad"
- },
- {
-  "tipo": "Ley",
-  "numero": "9999",
-  "solo_vigentes": true,
-  "ultimo": "sin coincidencia única en SINALEVI: Ley 9999 Aprueba Ley para prevenir la revictimización y garantizar lo; Ley 9999-A Ley para prevenir la revictimización y garantizar los derech; Decreto Ejecutivo 9999 Otorga Incentivos Casos Especiales Empresas Bananeras; Ley 9999 Norma Temporal"
- },
- {
-  "tipo": "Ley",
-  "numero": "8050",
-  "solo_vigentes": true,
-  "ultimo": "sin coincidencia única en SINALEVI: Reglamento 8050 Reglamento Incentivo por disponibilidad para directores y su"
- },
- {
-  "tipo": "Ley",
-  "numero": "8653",
-  "carpeta": "Comercial",
-  "solo_vigentes": true,
-  "prioridad": "Seguridad Municipal 360°",
-  "ultimo": "sin coincidencia única en SINALEVI: "
- },
- {
-  "tipo": "Ley",
-  "numero": "10",
-  "carpeta": "Social",
-  "solo_vigentes": true,
-  "prioridad": "Seguridad Municipal 360°",
-  "ultimo": "sin coincidencia única en SINALEVI: Directriz 10 Modificación y creación de manuales descriptivos de clases d; Acuerdo 10 Tarifas de canon de regulación del transporte público para e; Acuerdo 10 Aprueba Procedimiento ECA-MCC20 Criterios para la participac; Acuerdo 10-A Reforma Procedimiento ECA-MC-C20: Criterios para la particip; Acuerdo 10-B Procedimiento ECA-SE-P01-I03 Aval de certificado de equipos ; Acuerdo 10-C Procedimiento ECA-SE-P01-I04 Aval técnico exoneración dispos"
- },
- {
-  "tipo": "Ley",
-  "numero": "1982",
-  "carpeta": "Municipal",
-  "solo_vigentes": true,
-  "prioridad": "Seguridad Municipal 360°",
-  "ultimo": "texto vacío"
- },
- {
-  "tipo": "Ley",
-  "numero": "4825",
-  "carpeta": "Municipal",
-  "solo_vigentes": true,
-  "prioridad": "Seguridad Municipal 360°",
-  "ultimo": "texto vacío"
- }
+  {
+    "tipo": "Ley",
+    "numero": "8",
+    "nombre_contiene": "Código Fiscal",
+    "archivo": "Ley 8 (Código Fiscal)",
+    "carpeta": "Hacienda pública",
+    "prioridad": "Código Fiscal de 1885: disposiciones municipales",
+    "ultimo": "sin coincidencia única en SINALEVI: Decreto TSE 8 Reglamento de la División Territorial Electoral; Reglamento 8 Reforma Integral Fideicomiso Banco de Costa Rica - IMAS - BA; Directriz 8 Salarios globales para las clases de puesto del Instituto Co; Aviso 8 Ejecución de recomendaciones aprobadas por el Consejo Superi; Circular 8 Reforma Lineamientos para la transición de salario compuesto; Acuerdo 8 Proceso de desmaterialización de acciones"
+  },
+  {
+    "tipo": "Ley",
+    "numero": "8151",
+    "solo_vigentes": true,
+    "prioridad": "consolidar reforma (10982 u 8823)",
+    "ultimo": "sin coincidencia única en SINALEVI: Reglamento 8151 Reforma Reglamento para la Contratación de Servicios Profesi; Reglamento 8151 Reglamento del Programa del Régimen no Contributivo de Pensi; Decreto Ejecutivo 8151 Reforma Lista Mercancías Gravadas con Impuesto Selectivo de "
+  },
+  {
+    "tipo": "Ley",
+    "numero": "43",
+    "solo_vigentes": true,
+    "ultimo": "sin coincidencia única en SINALEVI: Reglamento municipal 43 Reglamento para el uso de dispositivos móviles institucional; Reglamento municipal 43-A Reglamento del Centro de Monitoreo Electrónico de la Municip; Circular 43 Reubicación y modificación de la competencia territorial del; Resolución 43 Procedimiento y requisitos técnicos para la emisión de dictá; Resolución 43 Modifiaciones a las resoluciones generales que implementan l; Resolución 43 Determinación de la tasa de rentabilidad para reglas de cálc"
+  },
+  {
+    "tipo": "Ley",
+    "numero": "74",
+    "solo_vigentes": true,
+    "ultimo": "sin coincidencia única en SINALEVI: Reglamento 74 Reforma Reglamento para la rendición de caucionaes de los fu; Resolución 74 Se establece en 7,97% anual la tasa de interés tanto a cargo; Reglamento municipal 74 Reglamento de fiscalización, regulación y comercialización d; Reglamento municipal 74 Reglamento de caja chica Comité Cantonal de Deportes y Recre; Reglamento municipal 74 Reglamento de cajas chicas; Reglamento municipal 74 Reglamento para el procedimiento de decomisos de mercadería "
+  },
+  {
+    "tipo": "Ley",
+    "numero": "761",
+    "solo_vigentes": true,
+    "ultimo": "sin coincidencia única en SINALEVI: Reglamento 761 Reglamento de la Comisión de Sostenibilidad de Popular SAFI; Resolución 761 Eliminación de la aplicación de las herramientas complementa; Resolución 761 ARESEP: Aprueba Tarifas de Agua Localidad de Golfito; Ley 761 Ley de Estructura Orgánica del Ministerio de Educación Públi; Ley 761 Asigna pensión a particulares por discapacidad"
+  },
+  {
+    "tipo": "Ley",
+    "numero": "9999",
+    "solo_vigentes": true,
+    "ultimo": "sin coincidencia única en SINALEVI: Ley 9999 Aprueba Ley para prevenir la revictimización y garantizar lo; Ley 9999-A Ley para prevenir la revictimización y garantizar los derech; Decreto Ejecutivo 9999 Otorga Incentivos Casos Especiales Empresas Bananeras; Ley 9999 Norma Temporal"
+  },
+  {
+    "tipo": "Ley",
+    "numero": "8050",
+    "solo_vigentes": true,
+    "ultimo": "sin coincidencia única en SINALEVI: Reglamento 8050 Reglamento Incentivo por disponibilidad para directores y su"
+  },
+  {
+    "tipo": "Ley",
+    "numero": "8653",
+    "carpeta": "Comercial",
+    "solo_vigentes": true,
+    "prioridad": "Seguridad Municipal 360°",
+    "ultimo": "sin coincidencia única en SINALEVI: "
+  },
+  {
+    "tipo": "Ley",
+    "numero": "10",
+    "carpeta": "Social",
+    "solo_vigentes": true,
+    "prioridad": "Seguridad Municipal 360°",
+    "ultimo": "sin coincidencia única en SINALEVI: Directriz 10 Modificación y creación de manuales descriptivos de clases d; Acuerdo 10 Tarifas de canon de regulación del transporte público para e; Acuerdo 10 Aprueba Procedimiento ECA-MCC20 Criterios para la participac; Acuerdo 10-A Reforma Procedimiento ECA-MC-C20: Criterios para la particip; Acuerdo 10-B Procedimiento ECA-SE-P01-I03 Aval de certificado de equipos ; Acuerdo 10-C Procedimiento ECA-SE-P01-I04 Aval técnico exoneración dispos"
+  },
+  {
+    "tipo": "Ley",
+    "numero": "1982",
+    "carpeta": "Municipal",
+    "solo_vigentes": true,
+    "prioridad": "Seguridad Municipal 360°",
+    "ultimo": "texto vacío"
+  },
+  {
+    "tipo": "Ley",
+    "numero": "4825",
+    "carpeta": "Municipal",
+    "solo_vigentes": true,
+    "prioridad": "Seguridad Municipal 360°",
+    "ultimo": "texto vacío"
+  }
 ]
