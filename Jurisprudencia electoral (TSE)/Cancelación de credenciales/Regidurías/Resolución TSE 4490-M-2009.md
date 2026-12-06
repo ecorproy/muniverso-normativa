@@ -17,7 +17,7 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/4490-M-2009.htm"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Credenciales y cargos de elección popular; Concejo Municipal; Control interno, probidad y transparencia; Legalidad, reglamentos y procedimiento"
+fondo: "Credenciales y cargos de elección popular; Control interno, probidad y transparencia; Concejo Municipal; Legalidad, reglamentos y procedimiento"
 
 ---
 # Resolución N.° 4490-M-2009 del Tribunal Supremo de Elecciones
