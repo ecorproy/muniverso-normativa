@@ -5,7 +5,7 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 549 · actualizado 2026-12-06
+Total: 600 · actualizado 2026-12-06
 
 ### Veto municipal (194)
 
@@ -206,13 +206,14 @@ Total: 549 · actualizado 2026-12-06
 | [TCA Sección III 173-2003](Veto%20municipal/TCA%20Sección%20III%20173-2003.md) | 2003-06-20 | Pococí | Sin lugar (se rechaza o confirma) | 030000880161CA |
 | [TCA Sección III 616-2001](Veto%20municipal/TCA%20Sección%20III%20616-2001.md) | 2001-07-30 | Parrita | Otro | 000010240161CA |
 
-### Apelación contra acuerdos del Concejo (46)
+### Apelación contra acuerdos del Concejo (47)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
 | [TCA 419-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20419-2026.md) | 2026-01-21 | Santa Ana | Inadmisible | 230017921027CA |
 | [TCA 9590-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%209590-2024.md) | 2024-12-17 | Curridabat | Sin lugar (se rechaza o confirma) | 240020701027CA |
 | [TCA 740-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20740-2024.md) | 2024-02-07 |  | Con lugar (se acoge) | 230014201027CA |
+| [TCA 308-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20308-2024.md) | 2024-01-17 | Barva | Sin lugar (se rechaza o confirma) | 220020481027CA |
 | [TCA 4139-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%204139-2023.md) | 2023-10-05 | Atenas | Mal elevado | 230001331027CA |
 | [TCA 2809-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%202809-2023.md) | 2023-08-31 | Flores | Inadmisible | 220001141027CA |
 | [TCA Sección III 223-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20223-2023.md) | 2023-05-31 | Nicoya | Inadmisible | 220004221027CA |
@@ -267,14 +268,17 @@ Total: 549 · actualizado 2026-12-06
 | [TCA Sección III 432-2011](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%20Sección%20III%20432-2011.md) | 2011-11-11 | Liberia | Sin lugar (se rechaza o confirma) | 110032621027AC |
 | [TCA Sección III 327-2011](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%20Sección%20III%20327-2011.md) | 2011-09-09 | Liberia | Sin lugar (se rechaza o confirma) | 110032631027CA |
 
-### Apelación por inadmisión (293)
+### Apelación por inadmisión (341)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
+| [TCA Sección III 274-2023](Apelación%20por%20inadmisión/TCA%20Sección%20III%20274-2023.md) | 2023-06-29 | Heredia | Inadmisible | 210049101027CA |
 | [TCA Sección III 360-2022](Apelación%20por%20inadmisión/TCA%20Sección%20III%20360-2022.md) | 2022-08-08 | Tibás | Inadmisible | 200030161027CA |
 | [TCA Sección III 320-2022](Apelación%20por%20inadmisión/TCA%20Sección%20III%20320-2022.md) | 2022-07-22 | San José | Sin lugar (se rechaza o confirma) | 210011221027CA |
+| [TCA Sección III 265-2022](Apelación%20por%20inadmisión/TCA%20Sección%20III%20265-2022.md) | 2022-06-13 | Desamparados | Sin lugar (se rechaza o confirma) | 200020841027CA |
 | [TCA Sección III 169-2022](Apelación%20por%20inadmisión/TCA%20Sección%20III%20169-2022.md) | 2022-04-22 | Nicoya | Sin lugar (se rechaza o confirma) | 210022091027CA |
 | [TCA Sección III 162-2022](Apelación%20por%20inadmisión/TCA%20Sección%20III%20162-2022.md) | 2022-04-18 | San Ramón | Sin lugar (se rechaza o confirma) | 220010501027CA |
+| [TCA Sección III 60-2022](Apelación%20por%20inadmisión/TCA%20Sección%20III%2060-2022.md) | 2022-02-24 | Flores | Inadmisible | 200050071027CA |
 | [TCA Sección III 498-2021](Apelación%20por%20inadmisión/TCA%20Sección%20III%20498-2021.md) | 2021-11-05 | Cartago | Sin lugar (se rechaza o confirma) | 200048171027CA |
 | [TCA Sección III 406-2021](Apelación%20por%20inadmisión/TCA%20Sección%20III%20406-2021.md) | 2021-09-29 | San José | Inadmisible | 210051621027CA |
 | [TCA Sección III 411-2021](Apelación%20por%20inadmisión/TCA%20Sección%20III%20411-2021.md) | 2021-09-29 | Turrialba | Inadmisible | 200047171027CA |
@@ -288,12 +292,16 @@ Total: 549 · actualizado 2026-12-06
 | [TCA Sección III 591-2019](Apelación%20por%20inadmisión/TCA%20Sección%20III%20591-2019.md) | 2019-11-15 | San José | Inadmisible | 190026801027CA |
 | [TCA Sección III 534-2019](Apelación%20por%20inadmisión/TCA%20Sección%20III%20534-2019.md) | 2019-10-25 | San José | Inadmisible | 180108431027CA |
 | [TCA Sección III 543-2019](Apelación%20por%20inadmisión/TCA%20Sección%20III%20543-2019.md) | 2019-10-25 | San José | Inadmisible | 190019571027CA |
+| [TCA Sección III 458-2019](Apelación%20por%20inadmisión/TCA%20Sección%20III%20458-2019.md) | 2019-08-31 | Heredia | Sin lugar (se rechaza o confirma) | 180003791027CA |
+| [TCA Sección III 393-2019](Apelación%20por%20inadmisión/TCA%20Sección%20III%20393-2019.md) | 2019-07-31 | San José | Inadmisible | 170101291027CA |
 | [TCA 1735-2019](Apelación%20por%20inadmisión/TCA%201735-2019.md) | 2019-07-29 | Golfito | Con lugar (se acoge) | 180038041027CA |
 | [TCA Sección III 241-2019](Apelación%20por%20inadmisión/TCA%20Sección%20III%20241-2019.md) | 2019-05-07 | Escazú | Inadmisible | 190028641027CA |
+| [TCA Sección III 125-2019](Apelación%20por%20inadmisión/TCA%20Sección%20III%20125-2019.md) | 2019-02-27 | Turrialba | Sin lugar (se rechaza o confirma) | 170099451027CA |
 | [TCA Sección III 109-2019](Apelación%20por%20inadmisión/TCA%20Sección%20III%20109-2019.md) | 2019-02-27 | Garabito | Con lugar (se acoge) | 170098911027CA |
 | [TCA Sección III 39-2019](Apelación%20por%20inadmisión/TCA%20Sección%20III%2039-2019.md) | 2019-01-30 | Limón | Con lugar (se acoge) | 170123971027CA |
 | [TCA Sección III 628-2018](Apelación%20por%20inadmisión/TCA%20Sección%20III%20628-2018.md) | 2018-12-20 | Escazú | Con lugar (se acoge) | 170025151027CA |
 | [TCA Sección III 401-2018](Apelación%20por%20inadmisión/TCA%20Sección%20III%20401-2018.md) | 2018-08-31 | Pérez Zeledón | Inadmisible | 170119411027CA |
+| [TCA Sección III 305-2018](Apelación%20por%20inadmisión/TCA%20Sección%20III%20305-2018.md) | 2018-07-13 | Palmares | Sin lugar (se rechaza o confirma) | 170073771027CA |
 | [TCA Sección III 260-2018](Apelación%20por%20inadmisión/TCA%20Sección%20III%20260-2018.md) | 2018-06-26 | Curridabat | Mal elevado | 170097371027CA |
 | [TCA Sección III 177-2018](Apelación%20por%20inadmisión/TCA%20Sección%20III%20177-2018.md) | 2018-04-27 | Grecia | Otro | 160105261027CA |
 | [TCA Sección III 127-2018](Apelación%20por%20inadmisión/TCA%20Sección%20III%20127-2018.md) | 2018-03-21 | Escazú | Inadmisible | 170117471027CA |
@@ -305,16 +313,20 @@ Total: 549 · actualizado 2026-12-06
 | [TCA Sección III 505-2016](Apelación%20por%20inadmisión/TCA%20Sección%20III%20505-2016.md) | 2016-11-15 | La Unión | Inadmisible | 160048101027CA |
 | [TCA Sección III 452-2016](Apelación%20por%20inadmisión/TCA%20Sección%20III%20452-2016.md) | 2016-10-21 | Escazú | Inadmisible | 160006631028CA |
 | [TCA Sección III 359-2016](Apelación%20por%20inadmisión/TCA%20Sección%20III%20359-2016.md) | 2016-08-10 | Nicoya | Otro | 160073391027CA |
+| [TCA Sección III 315-2016](Apelación%20por%20inadmisión/TCA%20Sección%20III%20315-2016.md) | 2016-07-14 | Orotina | Otro | 160049321027CA |
 | [TCA Sección III 309-2016](Apelación%20por%20inadmisión/TCA%20Sección%20III%20309-2016.md) | 2016-07-08 | El Guarco | Con lugar (se acoge) | 150052241027CA |
 | [TCA Sección III 298-2016](Apelación%20por%20inadmisión/TCA%20Sección%20III%20298-2016.md) | 2016-06-28 | Santa Bárbara | Inadmisible | 160033181027CA |
 | [TCA Sección III 238-2016](Apelación%20por%20inadmisión/TCA%20Sección%20III%20238-2016.md) | 2016-06-07 | Escazú | Inadmisible | 160001221027CA |
 | [TCA Sección III 194-2016](Apelación%20por%20inadmisión/TCA%20Sección%20III%20194-2016.md) | 2016-05-25 | Pérez Zeledón | Inadmisible | 160029581027CA |
 | [TCA Sección III 127-2016](Apelación%20por%20inadmisión/TCA%20Sección%20III%20127-2016.md) | 2016-04-21 | Zarcero | Inadmisible | 150113041027CA |
+| [TCA Sección III 98-2016](Apelación%20por%20inadmisión/TCA%20Sección%20III%2098-2016.md) | 2016-03-16 | Acosta | Otro | 150102771027CA |
 | [TCA Sección III 33-2016](Apelación%20por%20inadmisión/TCA%20Sección%20III%2033-2016.md) | 2016-01-29 | Quepos | Sin lugar (se rechaza o confirma) | 150090281027CA |
 | [TCA Sección III 31-2016](Apelación%20por%20inadmisión/TCA%20Sección%20III%2031-2016.md) | 2016-01-29 | Quepos | Sin lugar (se rechaza o confirma) | 150096741027CA |
+| [TCA Sección III 495-2015](Apelación%20por%20inadmisión/TCA%20Sección%20III%20495-2015.md) | 2015-10-01 | Talamanca | Con lugar (se acoge) | 140090691027CA |
 | [TCA Sección III 460-2015](Apelación%20por%20inadmisión/TCA%20Sección%20III%20460-2015.md) | 2015-09-21 | Cartago | Inadmisible | 150048151027CA |
 | [TCA Sección III 457-2015](Apelación%20por%20inadmisión/TCA%20Sección%20III%20457-2015.md) | 2015-09-14 | Cartago | Inadmisible | 150048121027CA |
 | [TCA Sección III 456-2015](Apelación%20por%20inadmisión/TCA%20Sección%20III%20456-2015.md) | 2015-09-14 | Cartago | Inadmisible | 150048131027CA |
+| [TCA Sección III 455-2015](Apelación%20por%20inadmisión/TCA%20Sección%20III%20455-2015.md) | 2015-09-11 | San José | Inadmisible | 150032931027CA |
 | [TCA Sección III 398-2015](Apelación%20por%20inadmisión/TCA%20Sección%20III%20398-2015.md) | 2015-08-06 | Escazú | Sin lugar (se rechaza o confirma) | 150030391027CA |
 | [TCA Sección III 369-2015](Apelación%20por%20inadmisión/TCA%20Sección%20III%20369-2015.md) | 2015-07-23 | Nicoya | Con lugar (se acoge) | 140067641027CA |
 | [TCA Sección III 363-2015](Apelación%20por%20inadmisión/TCA%20Sección%20III%20363-2015.md) | 2015-07-20 | Alajuela | Inadmisible | 140083821027CA |
@@ -335,6 +347,7 @@ Total: 549 · actualizado 2026-12-06
 | [TCA Sección III 612-2014](Apelación%20por%20inadmisión/TCA%20Sección%20III%20612-2014.md) | 2014-12-10 | San José | Sin lugar (se rechaza o confirma) | 140073461027CA |
 | [TCA Sección III 468-2014](Apelación%20por%20inadmisión/TCA%20Sección%20III%20468-2014.md) | 2014-09-30 | Barva | Inadmisible | 130050881027CA |
 | [TCA Sección III 408-2014](Apelación%20por%20inadmisión/TCA%20Sección%20III%20408-2014.md) | 2014-08-28 | San Ramón | Inadmisible | 140027201027CA |
+| [TCA Sección III 340-2014](Apelación%20por%20inadmisión/TCA%20Sección%20III%20340-2014.md) | 2014-07-31 | Sarchí | Inadmisible | 130065131027CA |
 | [TCA Sección III 330-2014](Apelación%20por%20inadmisión/TCA%20Sección%20III%20330-2014.md) | 2014-07-23 | San José | Sin lugar (se rechaza o confirma) | 140019821027CA |
 | [TCA Sección III 325-2014](Apelación%20por%20inadmisión/TCA%20Sección%20III%20325-2014.md) | 2014-07-23 | Escazú | Con lugar (se acoge) | 130001161027CA |
 | [TCA Sección III 299-2014](Apelación%20por%20inadmisión/TCA%20Sección%20III%20299-2014.md) | 2014-06-30 | San Mateo | Sin lugar (se rechaza o confirma) | 140004971027CA |
@@ -349,6 +362,7 @@ Total: 549 · actualizado 2026-12-06
 | [TCA Sección III 505-2013](Apelación%20por%20inadmisión/TCA%20Sección%20III%20505-2013.md) | 2013-11-26 | Heredia | Sin lugar (se rechaza o confirma) | 130041631027CA |
 | [TCA Sección III 305-2013](Apelación%20por%20inadmisión/TCA%20Sección%20III%20305-2013.md) | 2013-07-24 | Belén | Sin lugar (se rechaza o confirma) | 130043801027CA |
 | [TCA Sección III 257-2013](Apelación%20por%20inadmisión/TCA%20Sección%20III%20257-2013.md) | 2013-06-27 | Escazú | Inadmisible | 120068701027CA |
+| [TCA Sección III 528-2012](Apelación%20por%20inadmisión/TCA%20Sección%20III%20528-2012.md) | 2012-12-06 | Tibás | Sin lugar (se rechaza o confirma) | 110050461027CA |
 | [TCA Sección III 328-2012](Apelación%20por%20inadmisión/TCA%20Sección%20III%20328-2012.md) | 2012-08-23 | La Unión | Sin lugar (se rechaza o confirma) | 120001641027CA |
 | [TCA Sección III 271-2012](Apelación%20por%20inadmisión/TCA%20Sección%20III%20271-2012.md) | 2012-06-29 | San Rafael | Con lugar (se acoge) | 120026651027CA |
 | [TCA Sección III 205-2012](Apelación%20por%20inadmisión/TCA%20Sección%20III%20205-2012.md) | 2012-05-25 | Alajuela | Otro | 120012781027CA |
@@ -364,7 +378,10 @@ Total: 549 · actualizado 2026-12-06
 | [TCA Sección III 466-2011](Apelación%20por%20inadmisión/TCA%20Sección%20III%20466-2011.md) | 2011-11-25 | Golfito | Otro | 110059131027CA |
 | [TCA Sección III 433-2011](Apelación%20por%20inadmisión/TCA%20Sección%20III%20433-2011.md) | 2011-11-11 | Quepos | Sin lugar (se rechaza o confirma) | 110034781027CA |
 | [TCA Sección III 427-2011](Apelación%20por%20inadmisión/TCA%20Sección%20III%20427-2011.md) | 2011-11-10 | Vázquez de Coronado | Sin lugar (se rechaza o confirma) | 110027591027CA |
+| [TCA Sección III 416-2011](Apelación%20por%20inadmisión/TCA%20Sección%20III%20416-2011.md) | 2011-11-10 | Heredia | Con lugar (se acoge) | 100017571027CA |
 | [TCA Sección III 347-2011](Apelación%20por%20inadmisión/TCA%20Sección%20III%20347-2011.md) | 2011-09-14 | Liberia | Sin lugar (se rechaza o confirma) | 110032751027CA |
+| [TCA Sección III 348-2011](Apelación%20por%20inadmisión/TCA%20Sección%20III%20348-2011.md) | 2011-09-14 | Liberia | Sin lugar (se rechaza o confirma) | 110032761027CA |
+| [TCA Sección III 346-2011](Apelación%20por%20inadmisión/TCA%20Sección%20III%20346-2011.md) | 2011-09-14 | Liberia | Sin lugar (se rechaza o confirma) | 110032641027CA |
 | [TCA Sección III 282-2011](Apelación%20por%20inadmisión/TCA%20Sección%20III%20282-2011.md) | 2011-08-05 | San Rafael | Otro | 110032741027CA |
 | [TCA Sección III 278-2011](Apelación%20por%20inadmisión/TCA%20Sección%20III%20278-2011.md) | 2011-07-29 | San Rafael | Otro | 110016331027CA |
 | [TCA Sección III 276-2011](Apelación%20por%20inadmisión/TCA%20Sección%20III%20276-2011.md) | 2011-07-29 | Limón | Otro | 110033851027CA |
@@ -374,12 +391,21 @@ Total: 549 · actualizado 2026-12-06
 | [TCA Sección III 49-2011](Apelación%20por%20inadmisión/TCA%20Sección%20III%2049-2011.md) | 2011-02-25 | San José | Sin lugar (se rechaza o confirma) | 100046451027CA |
 | [TCA Sección III 22-2011](Apelación%20por%20inadmisión/TCA%20Sección%20III%2022-2011.md) | 2011-01-31 | San José | Con lugar (se acoge) | 100024341027CA |
 | [TCA Sección III 20-2011](Apelación%20por%20inadmisión/TCA%20Sección%20III%2020-2011.md) | 2011-01-31 | Grecia | Sin lugar (se rechaza o confirma) | 100044561027CA |
+| [TCA Sección II 407-2010](Apelación%20por%20inadmisión/TCA%20Sección%20II%20407-2010.md) | 2010-10-14 | Escazú | Sin lugar (se rechaza o confirma) | 060007350163CA |
 | [TCA Sección III 3432-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%203432-2010.md) | 2010-09-10 | Heredia | Sin lugar (se rechaza o confirma) | 100027381027CA |
 | [TCA 3295-2010](Apelación%20por%20inadmisión/TCA%203295-2010.md) | 2010-08-31 | Tibás | Sin lugar (se rechaza o confirma) | 100022631027CA |
 | [TCA Sección III 3200-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%203200-2010.md) | 2010-08-27 | San José | Sin lugar (se rechaza o confirma) | 100020351027CA |
+| [TCA Sección III 3120-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%203120-2010.md) | 2010-08-20 | Palmares | Mal elevado | 090002841027CA |
 | [TCA Sección III 2901-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%202901-2010.md) | 2010-08-05 | Naranjo | Sin lugar (se rechaza o confirma) | 100024191027CA |
+| [TCA Sección III 2689-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%202689-2010.md) | 2010-07-22 | Escazú | Sin lugar (se rechaza o confirma) | 090012261027CA |
+| [TCA Sección III 2141-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%202141-2010.md) | 2010-07-04 | Grecia | Sin lugar (se rechaza o confirma) | 100004841027CA |
+| [TCA Sección III 2180-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%202180-2010.md) | 2010-06-07 | Grecia | Sin lugar (se rechaza o confirma) | 100004841027CA |
+| [TCA Sección III 2179-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%202179-2010.md) | 2010-06-07 | Grecia | Sin lugar (se rechaza o confirma) | 100004841027CA |
+| [TCA Sección III 2178-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%202178-2010.md) | 2010-06-07 | Grecia | Sin lugar (se rechaza o confirma) | 100004841027CA |
 | [TCA Sección III 2187-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%202187-2010.md) | 2010-06-07 | Desamparados | Sin lugar (se rechaza o confirma) | 100014551027CA |
+| [TCA Sección III 2177-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%202177-2010.md) | 2010-06-07 | Grecia | Sin lugar (se rechaza o confirma) | 100004841027CA |
 | [TCA Sección III 2174-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%202174-2010.md) | 2010-06-07 | Grecia | Sin lugar (se rechaza o confirma) | 100004771027CA |
+| [TCA Sección III 2176-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%202176-2010.md) | 2010-06-07 | Grecia | Sin lugar (se rechaza o confirma) | 100004841027CA |
 | [TCA Sección III 2175-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%202175-2010.md) | 2010-06-07 | Grecia | Sin lugar (se rechaza o confirma) | 100004711027CA |
 | [TCA Sección III 2148-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%202148-2010.md) | 2010-06-04 | Grecia | Sin lugar (se rechaza o confirma) | 100004881027CA |
 | [TCA Sección III 2149-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%202149-2010.md) | 2010-06-04 | Grecia | Sin lugar (se rechaza o confirma) | 100004851027CA |
@@ -389,6 +415,7 @@ Total: 549 · actualizado 2026-12-06
 | [TCA Sección III 2152-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%202152-2010.md) | 2010-06-04 | Grecia | Sin lugar (se rechaza o confirma) | 100004941027CA |
 | [TCA Sección III 2151-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%202151-2010.md) | 2010-06-04 | Grecia | Sin lugar (se rechaza o confirma) | 100004971027CA |
 | [TCA Sección III 2150-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%202150-2010.md) | 2010-06-04 | Grecia | Sin lugar (se rechaza o confirma) | 100004821027CA |
+| [TCA Sección III 2145-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%202145-2010.md) | 2010-06-04 | Grecia | Sin lugar (se rechaza o confirma) | 100004871027CA |
 | [TCA Sección III 2091-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%202091-2010.md) | 2010-05-31 | Golfito | Sin lugar (se rechaza o confirma) | 100012901027CA |
 | [TCA Sección III 2081-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%202081-2010.md) | 2010-05-31 | Grecia | Sin lugar (se rechaza o confirma) | 100004721027CA |
 | [TCA Sección III 2079-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%202079-2010.md) | 2010-05-31 | Grecia | Sin lugar (se rechaza o confirma) | 100004781027CA |
@@ -427,19 +454,27 @@ Total: 549 · actualizado 2026-12-06
 | [TCA Sección III 1184-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%201184-2010.md) | 2010-03-25 | Nandayure | Con lugar (se acoge) | 090020621027CA |
 | [TCA Sección III 1179-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%201179-2010.md) | 2010-03-25 | Nandayure | Sin lugar (se rechaza o confirma) | 100007651027CA |
 | [TCA Sección III 82-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%2082-2010.md) | 2010-03-25 | Parrita | Con lugar (se acoge) | 090019351027CA |
+| [TCA Sección III 757-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%20757-2010.md) | 2010-02-26 | San José | Con lugar (se acoge) | 090031561027CA |
+| [TCA Sección III 764-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%20764-2010.md) | 2010-02-25 | San Rafael | Con lugar (se acoge) | 090017931027CA |
 | [TCA Sección III 707-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%20707-2010.md) | 2010-02-25 | San José | Sin lugar (se rechaza o confirma) | 090033691027CA |
+| [TCA Sección III 577-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%20577-2010.md) | 2010-02-18 | Parrita | Con lugar (se acoge) | 090019371027CA |
 | [TCA Sección III 578-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%20578-2010.md) | 2010-02-18 | Alajuelita | Sin lugar (se rechaza o confirma) | 090027621027CA |
 | [TCA Sección III 262-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%20262-2010.md) | 2010-01-29 | Belén | Sin lugar (se rechaza o confirma) | 090031671027CA |
+| [TCA Sección III 100-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%20100-2010.md) | 2010-01-15 | San José | Con lugar (se acoge) | 090015721027CA |
 | [TCA Sección III 65-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%2065-2010.md) | 2010-01-12 | San Isidro | Sin lugar (se rechaza o confirma) | 090019531027CA |
+| [TCA Sección VIII 85-2009](Apelación%20por%20inadmisión/TCA%20Sección%20VIII%2085-2009.md) | 2009-11-30 | Nicoya | Inadmisible | 040012250163CA |
 | [TCA Sección III 2599-2009](Apelación%20por%20inadmisión/TCA%20Sección%20III%202599-2009.md) | 2009-11-20 | Moravia | Con lugar (se acoge) | 090019361027CA |
 | [TCA Sección III 2605-2009](Apelación%20por%20inadmisión/TCA%20Sección%20III%202605-2009.md) | 2009-11-20 | Santa Cruz | Otro | 090017941027CA |
 | [TCA Sección III 2208-2009](Apelación%20por%20inadmisión/TCA%20Sección%20III%202208-2009.md) | 2009-10-08 | Santo Domingo | Sin lugar (se rechaza o confirma) | 080015141027CA |
 | [TCA Sección II 259-2009](Apelación%20por%20inadmisión/TCA%20Sección%20II%20259-2009.md) | 2009-07-08 | Cartago | Sin lugar (se rechaza o confirma) | 070003850161CA |
 | [TCA Sección III 1261-2009](Apelación%20por%20inadmisión/TCA%20Sección%20III%201261-2009.md) | 2009-06-26 | Oreamuno | Sin lugar (se rechaza o confirma) | 090010851027CA |
 | [TCA Sección I 146-2009](Apelación%20por%20inadmisión/TCA%20Sección%20I%20146-2009.md) | 2009-03-31 | Santa Ana | Rechazo de plano | 060010200163CA |
+| [TCA Sección III 82-2009](Apelación%20por%20inadmisión/TCA%20Sección%20III%2082-2009.md) | 2009-01-23 | San José | Sin lugar (se rechaza o confirma) | 080009621027CA |
 | [TCA Sección III 1281-2008](Apelación%20por%20inadmisión/TCA%20Sección%20III%201281-2008.md) | 2008-12-18 | Paquera | Con lugar (se acoge) | 080008231027CA |
 | [TCA Sección III 938-2008](Apelación%20por%20inadmisión/TCA%20Sección%20III%20938-2008.md) | 2008-10-30 | San José | Con lugar (se acoge) | 080010371027CA |
+| [TCA Sección III 821-2008](Apelación%20por%20inadmisión/TCA%20Sección%20III%20821-2008.md) | 2008-10-10 | Belén | Rechazo de plano | 080009291027CA |
 | [TCA Sección II 303-2008](Apelación%20por%20inadmisión/TCA%20Sección%20II%20303-2008.md) | 2008-09-23 | Jiménez | Sin lugar (se rechaza o confirma) | 060004220161CA |
+| [TCA Sección III 573-2008](Apelación%20por%20inadmisión/TCA%20Sección%20III%20573-2008.md) | 2008-08-28 | Tibás | Con lugar (se acoge) | 080005251027CA |
 | [TCA Sección II 236-2008](Apelación%20por%20inadmisión/TCA%20Sección%20II%20236-2008.md) | 2008-07-04 | Osa | Otro | 070003840161CA |
 | [TCA Sección III 340-2008](Apelación%20por%20inadmisión/TCA%20Sección%20III%20340-2008.md) | 2008-05-28 | San José | Sin lugar (se rechaza o confirma) | 080001061027CA |
 | [TCA Sección II 115-2008](Apelación%20por%20inadmisión/TCA%20Sección%20II%20115-2008.md) | 2008-04-02 | Esparza | Inadmisible | 070003090161CA |
@@ -448,6 +483,7 @@ Total: 549 · actualizado 2026-12-06
 | [TCA Sección II 582-2007](Apelación%20por%20inadmisión/TCA%20Sección%20II%20582-2007.md) | 2007-12-20 | Oreamuno | Sin lugar (se rechaza o confirma) | 070003060161CA |
 | [TCA Sección III 488-2007](Apelación%20por%20inadmisión/TCA%20Sección%20III%20488-2007.md) | 2007-11-28 | Jiménez | Con lugar (se acoge) | 060004220161CA |
 | [TCA Sección III 466-2007](Apelación%20por%20inadmisión/TCA%20Sección%20III%20466-2007.md) | 2007-11-09 | Carrillo | Sin lugar (se rechaza o confirma) | 050004780161CA |
+| [TCA Sección I 365-2007](Apelación%20por%20inadmisión/TCA%20Sección%20I%20365-2007.md) | 2007-09-14 | San José | Rechazo de plano | 070002550161CA |
 | [TCA Sección II 136-2007](Apelación%20por%20inadmisión/TCA%20Sección%20II%20136-2007.md) | 2007-03-09 | Santa Ana | Rechazo de plano | 070000030161CA |
 | [TCA Sección III 79-2007](Apelación%20por%20inadmisión/TCA%20Sección%20III%2079-2007.md) | 2007-02-20 | Esparza | Sin lugar (se rechaza o confirma) | 050003320161CA |
 | [TCA Sección I 65-2007](Apelación%20por%20inadmisión/TCA%20Sección%20I%2065-2007.md) | 2007-02-16 | Escazú | Sin lugar (se rechaza o confirma) | 060004600161CA |
@@ -455,6 +491,7 @@ Total: 549 · actualizado 2026-12-06
 | [TCA Sección II 479-2006](Apelación%20por%20inadmisión/TCA%20Sección%20II%20479-2006.md) | 2006-10-25 | Tarrazú | Otro | 040002880161CA |
 | [TCA Sección II 387-2006](Apelación%20por%20inadmisión/TCA%20Sección%20II%20387-2006.md) | 2006-08-31 | Carrillo | Sin lugar (se rechaza o confirma) | 060002250163CA |
 | [TCA Sección II 244-2006](Apelación%20por%20inadmisión/TCA%20Sección%20II%20244-2006.md) | 2006-05-30 | Escazú | Rechazo de plano | 060001420161CA |
+| [TCA Sección I 198-2006](Apelación%20por%20inadmisión/TCA%20Sección%20I%20198-2006.md) | 2006-05-03 | Quepos | Rechazo de plano | 060001260161CA |
 | [TCA Sección II 174-2006](Apelación%20por%20inadmisión/TCA%20Sección%20II%20174-2006.md) | 2006-04-07 | San José | Mal elevado | 060000830161CA |
 | [TCA Sección I 172-2006](Apelación%20por%20inadmisión/TCA%20Sección%20I%20172-2006.md) | 2006-03-31 | Montes de Oca | Mal elevado | 040002830161CA |
 | [TCA Sección I 85-2006](Apelación%20por%20inadmisión/TCA%20Sección%20I%2085-2006.md) | 2006-03-01 | Carrillo | Rechazo de plano | 060000420161CA |
@@ -470,6 +507,7 @@ Total: 549 · actualizado 2026-12-06
 | [TCA Sección III 290-2004](Apelación%20por%20inadmisión/TCA%20Sección%20III%20290-2004.md) | 2004-08-19 | Nicoya | Sin lugar (se rechaza o confirma) | 040001170161CA |
 | [TCA Sección III 28-2004](Apelación%20por%20inadmisión/TCA%20Sección%20III%2028-2004.md) | 2004-02-13 | Palmares | Otro | 030003270161CA |
 | [TCA Sección III 393-2003](Apelación%20por%20inadmisión/TCA%20Sección%20III%20393-2003.md) | 2003-12-18 | Mora | Sin lugar (se rechaza o confirma) | 030000590161CA |
+| [TCA Sección III 395-2003](Apelación%20por%20inadmisión/TCA%20Sección%20III%20395-2003.md) | 2003-12-18 | Liberia | Rechazo de plano | 030004270161CA |
 | [TCA Sección III 168-2003](Apelación%20por%20inadmisión/TCA%20Sección%20III%20168-2003.md) | 2003-06-20 | Parrita | Con lugar (se acoge) | 000005810161CA |
 | [TCA Sección III 158-2003](Apelación%20por%20inadmisión/TCA%20Sección%20III%20158-2003.md) | 2003-05-23 | Carrillo | Con lugar (se acoge) | 020007390161CA |
 | [TCA Sección III 146-2003](Apelación%20por%20inadmisión/TCA%20Sección%20III%20146-2003.md) | 2003-05-09 | Santa Cruz | Otro | 020004520161CA |
@@ -488,11 +526,18 @@ Total: 549 · actualizado 2026-12-06
 | [TCA Sección III 608-2002](Apelación%20por%20inadmisión/TCA%20Sección%20III%20608-2002.md) | 2002-06-27 | Santa Ana | Rechazo de plano | 020003640161CA |
 | [TCA Sección III 533-2002](Apelación%20por%20inadmisión/TCA%20Sección%20III%20533-2002.md) | 2002-05-17 | Moravia | Sin lugar (se rechaza o confirma) | 020003510161CA |
 | [TCA Sección III 526-2002](Apelación%20por%20inadmisión/TCA%20Sección%20III%20526-2002.md) | 2002-05-17 | San José | Sin lugar (se rechaza o confirma) | 010007750161CA |
+| [TCA Sección I 383-2002](Apelación%20por%20inadmisión/TCA%20Sección%20I%20383-2002.md) | 2002-04-10 | San José | Sin lugar (se rechaza o confirma) | 020002800161CA |
 | [TCA Sección III 94-2002](Apelación%20por%20inadmisión/TCA%20Sección%20III%2094-2002.md) | 2002-02-15 | San José | Sin lugar (se rechaza o confirma) | 000013780161CA |
 | [TCA Sección III 18-2002](Apelación%20por%20inadmisión/TCA%20Sección%20III%2018-2002.md) | 2002-01-25 | Nicoya | Con lugar (se acoge) | 010004810161CA |
 | [TCA Sección III 931-2001](Apelación%20por%20inadmisión/TCA%20Sección%20III%20931-2001.md) | 2001-11-08 | Belén | Con lugar (se acoge) | 010000020161CA |
 | [TCA Sección III 865-2001](Apelación%20por%20inadmisión/TCA%20Sección%20III%20865-2001.md) | 2001-10-16 | Siquirres | Sin lugar (se rechaza o confirma) | 010004100161CA |
 | [TCA Sección III 634-2001](Apelación%20por%20inadmisión/TCA%20Sección%20III%20634-2001.md) | 2001-07-30 | Limón | Rechazo de plano | 010004510161CA |
+| [TCA Sección III 615-2001](Apelación%20por%20inadmisión/TCA%20Sección%20III%20615-2001.md) | 2001-07-27 | Nicoya | Con lugar (se acoge) | 000004490161CA |
+| [TCA Sección III 436-2001](Apelación%20por%20inadmisión/TCA%20Sección%20III%20436-2001.md) | 2001-05-31 | Nandayure | Rechazo de plano | 010001260161CA |
+| [TCA Sección III 434-2001](Apelación%20por%20inadmisión/TCA%20Sección%20III%20434-2001.md) | 2001-05-31 | Nandayure | Rechazo de plano | 010001270161CA |
+| [TCA Sección III 435-2001](Apelación%20por%20inadmisión/TCA%20Sección%20III%20435-2001.md) | 2001-05-31 | Nandayure | Rechazo de plano | 010001240161CA |
+| [TCA Sección III 433-2001](Apelación%20por%20inadmisión/TCA%20Sección%20III%20433-2001.md) | 2001-05-31 | Nandayure | Rechazo de plano | 010001250161CA |
+| [TCA Sección III 437-2001](Apelación%20por%20inadmisión/TCA%20Sección%20III%20437-2001.md) | 2001-05-31 | Nandayure | Rechazo de plano | 010001230161CA |
 | [TCA Sección III 321-2001](Apelación%20por%20inadmisión/TCA%20Sección%20III%20321-2001.md) | 2001-04-27 | San José | Con lugar (se acoge) | 000011390161CA |
 | [TCA Sección III 125-2001](Apelación%20por%20inadmisión/TCA%20Sección%20III%20125-2001.md) | 2001-02-09 |  | Rechazo de plano | 000013980161CA |
 | [TCA Sección III 127-2001](Apelación%20por%20inadmisión/TCA%20Sección%20III%20127-2001.md) | 2001-02-09 | Heredia | Rechazo de plano | 000013660161CA |
@@ -501,9 +546,12 @@ Total: 549 · actualizado 2026-12-06
 | [TCA Sección III 10399-1999](Apelación%20por%20inadmisión/TCA%20Sección%20III%2010399-1999.md) | 1999-12-10 | Belén | Sin lugar (se rechaza o confirma) | 990010660161CA |
 | [TCA Sección III 10291-1999](Apelación%20por%20inadmisión/TCA%20Sección%20III%2010291-1999.md) | 1999-10-22 | Vázquez de Coronado | Sin lugar (se rechaza o confirma) | 990001540161CA |
 | [TCA Sección III 10207-1999](Apelación%20por%20inadmisión/TCA%20Sección%20III%2010207-1999.md) | 1999-09-30 |  | Rechazo de plano | 990011380161CA |
+| [TCA Sección III 9604-1999](Apelación%20por%20inadmisión/TCA%20Sección%20III%209604-1999.md) | 1999-05-07 |  | Sin lugar (se rechaza o confirma) | 990001430161CA |
 | [TCA Sección III 9461-1999](Apelación%20por%20inadmisión/TCA%20Sección%20III%209461-1999.md) | 1999-04-09 | Limón | Con lugar (se acoge) | 980005990015CA |
 | [TCA Sección III 9279-1999](Apelación%20por%20inadmisión/TCA%20Sección%20III%209279-1999.md) | 1999-03-05 | Barva | Con lugar (se acoge) | 980011570015CA |
+| [TCA Sección III 9011-1999](Apelación%20por%20inadmisión/TCA%20Sección%20III%209011-1999.md) | 1999-02-05 | Vázquez de Coronado | Otro | 990001540161CA |
 | [TCA Sección III 8293-1998](Apelación%20por%20inadmisión/TCA%20Sección%20III%208293-1998.md) | 1998-08-21 | Montes de Oca | Sin lugar (se rechaza o confirma) | 970002580015CA |
+| [TCA Sección III 7902-1998](Apelación%20por%20inadmisión/TCA%20Sección%20III%207902-1998.md) | 1998-05-29 | Heredia | Sin lugar (se rechaza o confirma) | 970008460015CA |
 | [TCA Sección III 7905-1998](Apelación%20por%20inadmisión/TCA%20Sección%20III%207905-1998.md) | 1998-05-29 | Quepos | Con lugar (se acoge) | 970008270015CA |
 | [TCA Sección III 7844-1998](Apelación%20por%20inadmisión/TCA%20Sección%20III%207844-1998.md) | 1998-04-30 | Montes de Oca | Con lugar (se acoge) | 980002520015CA |
 | [TCA Sección III 7563-1998](Apelación%20por%20inadmisión/TCA%20Sección%20III%207563-1998.md) | 1998-03-13 |  | Sin lugar (se rechaza o confirma) | 980001950015CA |
@@ -514,6 +562,7 @@ Total: 549 · actualizado 2026-12-06
 | [TCA Sección III 6605-1997](Apelación%20por%20inadmisión/TCA%20Sección%20III%206605-1997.md) | 1997-05-13 | Puntarenas | Sin lugar (se rechaza o confirma) | 960007790161CA |
 | [TCA Sección III 5588-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205588-1996.md) | 1996-07-31 | Pérez Zeledón | Sin lugar (se rechaza o confirma) | 960007550161CA |
 | [TCA Sección III 5366-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205366-1996.md) | 1996-05-29 | Alajuela | Sin lugar (se rechaza o confirma) | 950002140161CA |
+| [TCA Sección III 5324-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205324-1996.md) | 1996-05-13 | Golfito | Con lugar (se acoge) | 950008300161CA |
 | [TCA Sección III 5268-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205268-1996.md) | 1996-04-26 | Heredia | Sin lugar (se rechaza o confirma) | 940018710161CA |
 | [TCA Sección III 5134-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205134-1996.md) | 1996-03-28 | Heredia | Sin lugar (se rechaza o confirma) | 950000600161CA |
 | [TCA Sección III 5112-1996](Apelación%20por%20inadmisión/TCA%20Sección%20III%205112-1996.md) | 1996-03-22 | Carrillo | Rechazo de plano | 950007190161CA |
@@ -565,18 +614,20 @@ Total: 549 · actualizado 2026-12-06
 | [TCA Sección III 3151-1994](Apelación%20por%20inadmisión/TCA%20Sección%20III%203151-1994.md) | 1994-11-08 | Parrita | Con lugar (se acoge) | 940009590161CA |
 | [TCA Sección III 2667-1994](Apelación%20por%20inadmisión/TCA%20Sección%20III%202667-1994.md) | 1994-06-28 | San Pablo | Sin lugar (se rechaza o confirma) | 940005500161CA |
 
-### Jerarquía impropia municipal (11)
+### Jerarquía impropia municipal (13)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
 | [TCA 10964-2025](Jerarquía%20impropia%20municipal/TCA%2010964-2025.md) | 2025-11-27 | Moravia | Rechazo de plano | 250024301027CA |
 | [TCA 9881-2025](Jerarquía%20impropia%20municipal/TCA%209881-2025.md) | 2025-10-15 | Esparza | Mal elevado | 250019181027CA |
+| [TCA 2412-2024](Jerarquía%20impropia%20municipal/TCA%202412-2024.md) | 2024-04-12 |  | Otro | 240022531027CA |
 | [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 116-2022](Jerarquía%20impropia%20municipal/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20116-2022.md) | 2022-04-01 | Alajuela | Sin lugar (se rechaza o confirma) | 190081041027CA |
 | [TCA Sección III 408-2021](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20408-2021.md) | 2021-09-29 | San José | Inadmisible | 200044951027CA |
 | [TCA Sección III 664-2020](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20664-2020.md) | 2020-11-25 | Flores | Inadmisible | 190067991027CA |
 | [TCA Sección III 423-2020](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20423-2020.md) | 2020-07-29 | San Pablo | Inadmisible | 190064111027CA |
 | [TCA Sección VIII 3-2016](Jerarquía%20impropia%20municipal/TCA%20Sección%20VIII%203-2016.md) | 2016-01-11 | Parrita | Con lugar (se acoge) | 120063851027CA |
 | [TCA Sección III 501-2014](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20501-2014.md) | 2014-10-22 | Santo Domingo | Sin lugar (se rechaza o confirma) | 130044041027CA |
+| [TCA Sección III 421-2012](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20421-2012.md) | 2012-10-11 | San José | Con lugar (se acoge) | 120010561027CA |
 | [TCA Sección VIII 11-2010](Jerarquía%20impropia%20municipal/TCA%20Sección%20VIII%2011-2010.md) | 2010-01-29 | Abangares | Con lugar (se acoge) | 040001120161CA |
 | [TCA Sección II 526-2007](Jerarquía%20impropia%20municipal/TCA%20Sección%20II%20526-2007.md) | 2007-11-09 | Belén | Inadmisible | 020000240163CA |
 | [TCA Sección I 155-2001](Jerarquía%20impropia%20municipal/TCA%20Sección%20I%20155-2001.md) | 2001-06-08 | Montes de Oca | Otro | 950011480184CA |
