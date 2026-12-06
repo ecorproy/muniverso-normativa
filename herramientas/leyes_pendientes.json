@@ -1,13 +1,19 @@
 {
  "10372": {
   "desde": "04/12/2026",
-  "intentos": 1,
+  "intentos": 2,
   "motivo": "Publicada en Alcance número 161 (04/12/2026)",
   "ultimo": "SINALEVI aún no la incorpora"
  },
- "4573": {
+ "10996": {
   "desde": "04/12/2026",
   "intentos": 1,
+  "motivo": "Publicada en Alcance número 161 (04/12/2026)",
+  "ultimo": "SINALEVI sigue en la versión 1 de 1"
+ },
+ "4573": {
+  "desde": "04/12/2026",
+  "intentos": 2,
   "motivo": "Reformada por la Ley 10996 (04/12/2026)",
   "ultimo": "SINALEVI sigue en la versión 104 de 104"
  }
