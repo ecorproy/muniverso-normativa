@@ -14,7 +14,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1294143"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Paridad y participación política; Legalidad, reglamentos y procedimiento; Concejo Municipal; Empleo público municipal; Control interno, probidad y transparencia"
+fondo: "Paridad y participación política; Legalidad, reglamentos y procedimiento; Concejo Municipal; Control interno, probidad y transparencia; Empleo público municipal"
 
 ---
 # Resolución N.° 15369-2025 — Sala Constitucional
