@@ -1,0 +1,3 @@
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 85-2011.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 233-2003.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 25-2003.md
