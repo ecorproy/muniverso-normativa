@@ -1,44 +1,36 @@
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Sala Segunda de la Corte 481-2007.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Sala Segunda de la Corte 2-2001.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Sala Segunda de la Corte 2-2001.md
-- Jurisprudencia de casación (Sala Primera)/Apelación contra actos de funcionarios municipales/Sala Primera de la Corte 328-2026.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Trabajo Sección III 44-2017.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 120-2015.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 120-2015.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 322-2011.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Sala Segunda de la Corte 890-2007.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 4182-2025.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Sala Segunda de la Corte 230-2015.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Sala Segunda de la Corte 1164-2013.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Sala Segunda de la Corte 1164-2013.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Trabajo Sección III 394-2007.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 5596-2007.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 5116-2006.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Sala Segunda de la Corte 231-1998.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Sala Segunda de la Corte 231-1998.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Apelación Civil y Trabajo Cartago Sede Cartago Materia Laboral 250-2022.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Sala Segunda de la Corte 197-1993.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 67-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 1093-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 613-2020.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 638-2018.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 2136-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 315-2018.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 666-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 798-2007.md
+- Jurisprudencia de casación (Sala Primera)/Apelación contra actos de funcionarios municipales/Sala Primera de la Corte 39-2010.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 3488-2005.md
+- Jurisprudencia de casación (Sala Primera)/Apelación contra actos de funcionarios municipales/Sala Primera de la Corte 776-2008.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 34-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 6532-2008.md
 (pausa de 2 minutos: document: sin conexión (timed out))
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 322-2016.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 66-2018.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Apelación Civil y Trabajo Cartago Sede Cartago Materia Laboral 250-2025.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 166-2017.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Familia 1944-2005.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Familia 1617-2005.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos del alcalde/TCA Sección III 478-2015.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 512-2006.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 12841-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA 4566-1995.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 4245-2005.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 2809-2004.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 2510-2007.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA 187-2023.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 152-2018.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 167-2017.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 278-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos del alcalde/TCA Sección III 72-2018.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 69-2011.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Sala Segunda de la Corte 1078-2006.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 394-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 32-2019.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Familia 272-1997.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 123-2014.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 232-2013.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 9717-2001.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Apelación de Trabajo del I Circuito Judicial de San José 948-2021.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 2793-2018.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Apelación de Sentencia Penal de Cartago 123-2016.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 4324-2006.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Apelación Civil y Trabajo Cartago Sede Cartago Materia Laboral 267-2025.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Apelación Civil y Trabajo Cartago Sede Cartago Materia Laboral 150-2023.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección VI 654-2009.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA 287-2023.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA 240-2023.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 547-2018.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Apelación Civil y Trabajo Heredia Sede Heredia Materia Laboral 195-2025.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Trabajo Sección I 394-2012.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 49-2012.md
 
-Sentencias nuevas: 40
-Fin: límite de la tanda
+Sentencias nuevas: 32
+Fin: document: no devolvió datos (posible verificación del sitio)
