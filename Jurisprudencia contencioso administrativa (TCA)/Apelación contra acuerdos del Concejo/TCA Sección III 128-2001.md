@@ -16,7 +16,7 @@ descriptores: "Zona marítimo terrestre, Acuerdo municipal, Ejecución de senten
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-159310"
 descargado: "2026-12-05"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Gestión ambiental; Legalidad, reglamentos y procedimiento; Ordenamiento territorial y urbanismo; Concejo Municipal"
+fondo: "Veto y recursos contra acuerdos; Gestión ambiental; Ordenamiento territorial y urbanismo; Legalidad, reglamentos y procedimiento; Concejo Municipal"
 
 ---
 # Resolución N.° 128-2001 — Tribunal Contencioso Administrativo Sección III
