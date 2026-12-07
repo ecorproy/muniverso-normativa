@@ -10,6 +10,8 @@ temas: "Alcaldías"
 enlace: "https://www.tse.go.cr/juris/electorales/7871-E1-2011.html"
 descargado: "2026-12-07"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Planificación y participación ciudadana; Amparo electoral y derechos políticos"
+
 ---
 
 # Resolución N.° 7871-E1-2011 del Tribunal Supremo de Elecciones

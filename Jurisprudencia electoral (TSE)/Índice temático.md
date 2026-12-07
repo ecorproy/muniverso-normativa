@@ -11,14 +11,14 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Control interno, probidad y transparencia | 102 |
 | Partidos y procesos internos | 89 |
 | Paridad y participación política | 82 |
-| Amparo electoral y derechos políticos | 46 |
+| Amparo electoral y derechos políticos | 47 |
 | Empleo público municipal | 45 |
 | Legalidad, reglamentos y procedimiento | 31 |
 | Contratación pública | 16 |
 | Ordenamiento territorial y urbanismo | 13 |
 | Gestión ambiental | 12 |
+| Planificación y participación ciudadana | 8 |
 | Organización administrativa | 7 |
-| Planificación y participación ciudadana | 7 |
 | Presupuesto municipal | 5 |
 | Violencia política | 5 |
 | Desarrollo social, cultura y deporte | 4 |
@@ -1085,7 +1085,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0439-E8-2023](Paridad%20de%20género/Resolución%20TSE%200439-E8-2023.md)
 - [Resolución TSE 0411-E8-2021](Paridad%20de%20género/Resolución%20TSE%200411-E8-2021.md)
 
-## Amparo electoral y derechos políticos (46)
+## Amparo electoral y derechos políticos (47)
 
 - [Resolución TSE 9746-E1-2026](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%209746-E1-2026.md)
 - [Resolución TSE 9049-E1-2019](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%209049-E1-2019.md)
@@ -1093,6 +1093,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 8255-E1-2026](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%208255-E1-2026.md)
 - [Resolución TSE 7939-E1-2026](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%207939-E1-2026.md)
 - [Resolución TSE 790-E1-2012](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%20790-E1-2012.md)
+- [Resolución TSE 7871-E1-2011](Alcaldías/Resolución%20TSE%207871-E1-2011.md)
 - [Resolución TSE 7363-E1-2026](Violencia%20política/Resolución%20TSE%207363-E1-2026.md)
 - [Resolución TSE 7302-E1-2023](Paridad%20de%20género/Resolución%20TSE%207302-E1-2023.md)
 - [Resolución TSE 5430-E1-2025](Violencia%20política/Resolución%20TSE%205430-E1-2025.md)
@@ -1266,6 +1267,17 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 1402-M-2003](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201402-M-2003.md)
 - [Resolución TSE 0211-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200211-M-2001.md)
 
+## Planificación y participación ciudadana (8)
+
+- [Resolución TSE 790-E1-2012](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%20790-E1-2012.md)
+- [Resolución TSE 7871-E1-2011](Alcaldías/Resolución%20TSE%207871-E1-2011.md)
+- [Resolución TSE 4814-E1-2025](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%204814-E1-2025.md)
+- [Resolución TSE 4613-E1-2026](Recursos%20de%20amparo%20electoral/Regidurías/Resolución%20TSE%204613-E1-2026.md)
+- [Resolución TSE 2794-E-2004](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%202794-E-2004.md)
+- [Resolución TSE 221-E4-2012](Demandas%20de%20nulidad/Resolución%20TSE%20221-E4-2012.md)
+- [Resolución TSE 1047-M-2012](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%201047-M-2012.md)
+- [Resolución TSE 0401-M-2012](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200401-M-2012.md)
+
 ## Organización administrativa (7)
 
 - [Resolución TSE 6431-M-SE-2025](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%206431-M-SE-2025.md)
@@ -1275,16 +1287,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 2144-M-SE-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202144-M-SE-2026.md)
 - [Resolución TSE 1319-M-SE-2018](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201319-M-SE-2018.md)
 - [Resolución TSE 0157-M-SE-2018](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200157-M-SE-2018.md)
-
-## Planificación y participación ciudadana (7)
-
-- [Resolución TSE 790-E1-2012](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%20790-E1-2012.md)
-- [Resolución TSE 4814-E1-2025](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%204814-E1-2025.md)
-- [Resolución TSE 4613-E1-2026](Recursos%20de%20amparo%20electoral/Regidurías/Resolución%20TSE%204613-E1-2026.md)
-- [Resolución TSE 2794-E-2004](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%202794-E-2004.md)
-- [Resolución TSE 221-E4-2012](Demandas%20de%20nulidad/Resolución%20TSE%20221-E4-2012.md)
-- [Resolución TSE 1047-M-2012](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%201047-M-2012.md)
-- [Resolución TSE 0401-M-2012](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200401-M-2012.md)
 
 ## Presupuesto municipal (5)
 

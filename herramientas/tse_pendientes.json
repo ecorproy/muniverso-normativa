@@ -1,13 +1,6 @@
 {
-"actualizado": "2026-12-07T09:07Z",
+"actualizado": "2026-12-07T10:49Z",
 "pendientes": [
-{
-"codigo": "7871-E1-2011",
-"urls": [
-"https://www.tse.go.cr/juris/electorales/7871-E1-2011.html",
-"https://www.tse.go.cr/juris/relevantes/7871-E1-2011.html"
-]
-},
 {
 "codigo": "0451-E-2011",
 "urls": [
@@ -1922,6 +1915,12 @@
 "codigo": "4304-M-2023",
 "urls": [
 "https://www.tse.go.cr/juris/municipales/4304-M-2023.html"
+]
+},
+{
+"codigo": "3492-M-2023",
+"urls": [
+"https://www.tse.go.cr/juris/municipales/3492-M-2023.html"
 ]
 }
 ]
