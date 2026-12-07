@@ -16,7 +16,7 @@ descriptores: "Proceso contencioso administrativo, Alcalde municipal, Concejo mu
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-747960"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Alcaldía; Concejo Municipal; Empleo público municipal"
+fondo: "Veto y recursos contra acuerdos; Alcaldía; Concejo Municipal; Empleo público municipal; Organización administrativa"
 ---
 # Resolución N.° 187-2018 — Tribunal Contencioso Administrativo Sección III
 
