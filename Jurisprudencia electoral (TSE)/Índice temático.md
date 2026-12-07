@@ -6,7 +6,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Tema | Documentos |
 |---|---|
 | Credenciales y cargos de elección popular | 362 |
-| Concejo Municipal | 257 |
+| Concejo Municipal | 256 |
 | Alcaldía | 145 |
 | Control interno, probidad y transparencia | 102 |
 | Partidos y procesos internos | 89 |
@@ -395,7 +395,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0006-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200006-M-2001.md)
 - [Resolución TSE 0001-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200001-M-2001.md)
 
-## Concejo Municipal (257)
+## Concejo Municipal (256)
 
 - [Resolución TSE 9789-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%209789-M-2026.md)
 - [Resolución TSE 9188-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%209188-M-2026.md)
@@ -436,7 +436,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 6431-M-SE-2025](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%206431-M-SE-2025.md)
 - [Resolución TSE 6311-M-2026](Cancelación%20de%20credenciales/Intendencias/Resolución%20TSE%206311-M-2026.md)
 - [Resolución TSE 6093-M-2019](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%206093-M-2019.md)
-- [Resolución TSE 5994-M-2020](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%205994-M-2020.md)
 - [Resolución TSE 5992-M-SE-2023](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205992-M-SE-2023.md)
 - [Resolución TSE 5887-M-2024](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%205887-M-2024.md)
 - [Resolución TSE 5848-M-2020](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205848-M-2020.md)
