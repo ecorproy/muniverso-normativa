@@ -1,45 +1,32 @@
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Apelación de Trabajo del I Circuito Judicial de San José 230-2024.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Apelación Civil y Trabajo Puntarenas Sede Puntarenas Materia Laboral 144-2022.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 26936-2025.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 11228-2022.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 8668-2022.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Sala Segunda de la Corte 1047-2013.md
-- Jurisprudencia de casación (Sala Primera)/Apelación contra actos de funcionarios municipales/Sala Primera de la Corte 1022-2011.md
-- Jurisprudencia de casación (Sala Primera)/Apelación contra actos de funcionarios municipales/Sala Primera de la Corte 1022-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 72-2011.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 4450-2005.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 4280-2005.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 11670-2003.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal Agrario 599-2014.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Apelación de Trabajo de San José 746-2024.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 28266-2021.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Apelación Civil y Trabajo Alajuela Sede Alajuela Materia Laboral 14-2021.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal Agrario 641-2011.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 3743-2009.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 3248-2009.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 3247-2009.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 3246-2009.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 3245-2009.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 3244-2009.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 657-2008.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 7507-2008.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Familia 921-2006.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Sala Segunda de la Corte 997-2005.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Sala Segunda de la Corte 997-2005.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Apelación Civil y Trabajo Puntarenas Sede Puntarenas Materia Laboral 149-2024.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 4116-2000.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 1096-2000.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección II 144-1999.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos del alcalde/TCA Sección III 1688-2009.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos del alcalde/TCA Sección III 1323-2009.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 277-2009.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 14634-2009.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Sala Segunda de la Corte 386-2006.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Sala Segunda de la Corte 187-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA 6195-2023.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Apelación Civil y Trabajo Puntarenas Sede Puntarenas Materia Laboral 199-2024.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Trabajo Sección IV 692-2000.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Trabajo Sección II 309-2012.md
+(pausa de 2 minutos: document: sin conexión (timed out))
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Trabajo Sección II 344-2012.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Sala Segunda de la Corte 1136-2013.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Trabajo Sección III 21-2013.md
+(pausa de 2 minutos: document: sin conexión (timed out))
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Apelación Civil y Trabajo Guanacaste Sede Liberia Materia Laboral 147-2019.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Trabajo Sección II 278-2015.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Sala Segunda de la Corte 1137-2013.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Trabajo Sección II 453-2012.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Trabajo Sección II 424-2012.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Trabajo Sección III 463-2012.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Trabajo Sección II 464-2012.md
+(pausa de 2 minutos: document: sin conexión (timed out))
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Sala Segunda de la Corte 591-2016.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Trabajo Sección IV 295-2007.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Familia 1314-2005.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Apelación de Trabajo del II Circuito Judicial de San José 1308-2017.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Apelación Civil y Trabajo Zona Atlántica Sede Limón Materia Laboral 184-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos de funcionarios municipales/Sala Constitucional 17649-2007.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Apelación Civil y Trabajo Puntarenas Sede Puntarenas Materia Laboral 190-2022.md
+(pausa de 2 minutos: document: sin conexión (timed out))
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Sala Segunda de la Corte 560-2013.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Sala Segunda de la Corte 313-2013.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Apelación Civil y Trabajo Zona Atlántica Sede Limón Materia Laboral 69-2023.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Apelación de Trabajo del II Circuito Judicial de San José 178-2017.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos de funcionarios municipales/Tribunal de Apelación Civil y Trabajo Zona Atlántica Sede Limón Materia Laboral 41-2023.md
+(pausa de 2 minutos: document: sin conexión (timed out))
 
-Sentencias nuevas: 40
-Fin: límite de la tanda
+Sentencias nuevas: 24
+Fin: document: no devolvió datos (posible verificación del sitio)
