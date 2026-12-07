@@ -1,6 +1,5 @@
 {
 "cola": [
-"7871-E1-2011",
 "0451-E-2011",
 "6033-M-2010",
 "1774-M-2022",
@@ -778,7 +777,11 @@
 "4775-E7-2016",
 "3126-E-2004",
 "1896-M-2007",
-"0093-E-2003"
+"0093-E-2003",
+"7545-E3-2011",
+"2236-E1-2009",
+"0790-E-2007",
+"0484-E-2011"
 ],
 "dia_lista": "2026-12-07",
 "guardados": {
@@ -1240,6 +1243,7 @@
 "7683-M-2026": "Jurisprudencia electoral (TSE)/Cancelación de credenciales/Concejos de distrito/Resolución TSE 7683-M-2026.md",
 "7799-M-2012": "Jurisprudencia electoral (TSE)/Recursos contra resoluciones del TSE/Resolución TSE 7799-M-2012.md",
 "7812-E3-2023": "Jurisprudencia electoral (TSE)/Paridad de género/Resolución TSE 7812-E3-2023.md",
+"7871-E1-2011": "Jurisprudencia electoral (TSE)/Alcaldías/Resolución TSE 7871-E1-2011.md",
 "7924-M-2026": "Jurisprudencia electoral (TSE)/Cancelación de credenciales/Regidurías/Resolución TSE 7924-M-2026.md",
 "7929-M-2026": "Jurisprudencia electoral (TSE)/Cancelación de credenciales/Regidurías/Resolución TSE 7929-M-2026.md",
 "7939-E1-2026": "Jurisprudencia electoral (TSE)/Recursos de amparo electoral/Vicealcaldías/Resolución TSE 7939-E1-2026.md",
@@ -2152,6 +2156,7 @@
 "7799-M-2012": "Alcaldías",
 "7812-E3-2023": "Paridad de género",
 "7852-E8-2025": "Consultas e interpretaciones",
+"7871-E1-2011": "Alcaldías",
 "7924-M-2026": "Regidurías",
 "7929-M-2026": "Regidurías",
 "7939-E1-2026": "Vicealcaldías",

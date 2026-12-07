@@ -1,3 +1,3 @@
-ALTO: el TSE pidió verificación (redirigido a validate.perfdrive.com desde https://www.tse.go.cr/juris/relevantes/3603-E8-2016.html); se detiene sin evadirla. La cola queda para la próxima corrida.
-Pedidas 2 páginas · 0 resoluciones nuevas · en cola 1045 · vistas 626
-Guardadas por tema: {"Cancelación de credenciales": 327, "Recursos de amparo electoral": 28, "Otros asuntos municipales": 12, "Recursos contra resoluciones del TSE": 33, "Paridad de género": 64, "Violencia política": 5, "Consultas e interpretaciones": 8, "Recursos de apelación electoral": 27, "Alcaldías": 1, "Declaratorias y sustituciones": 1}
+ALTO: el TSE pidió verificación (redirigido a validate.perfdrive.com desde https://www.tse.go.cr/juris/electorales/0451-E-2011.html); se detiene sin evadirla. La cola queda para la próxima corrida.
+Pedidas 2 páginas · 1 resoluciones nuevas · en cola 782 · vistas 893
+Guardadas por tema: {"Cancelación de credenciales": 327, "Recursos de amparo electoral": 28, "Otros asuntos municipales": 12, "Recursos contra resoluciones del TSE": 33, "Paridad de género": 64, "Violencia política": 5, "Consultas e interpretaciones": 8, "Recursos de apelación electoral": 27, "Alcaldías": 2, "Declaratorias y sustituciones": 1}
