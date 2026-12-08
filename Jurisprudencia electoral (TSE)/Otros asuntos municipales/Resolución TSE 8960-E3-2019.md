@@ -17,7 +17,7 @@ temas: "Otros asuntos municipales"
 enlace: "https://www.tse.go.cr/juris/electorales/8960-E3-2019.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Partidos y procesos internos; Alcaldía; Concejo Municipal"
+fondo: "Partidos y procesos internos; Alcaldía"
 
 ---
 # Resolución N.° 8960-E3-2019 del Tribunal Supremo de Elecciones
