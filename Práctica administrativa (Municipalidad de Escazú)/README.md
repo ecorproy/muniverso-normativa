@@ -2,6 +2,8 @@
 
 Criterios jurídicos (COR-AJ) y dictámenes (DIC-DAJ) del Subproceso de Asuntos Jurídicos de la Municipalidad de Escazú, 2024-2026, aportados por su autor.
 
+La carpeta `Resoluciones de recursos/` reúne resoluciones y proyectos de resolución de recursos contra actos municipales, con el mismo criterio de anonimización. Un proyecto se identifica así en su ficha (`numero: "Sin número (proyecto)"`) y se sustituye por la versión firmada cuando exista.
+
 ## Anonimización
 
 Cada texto se publica sin datos que identifiquen a personas: nombres de personas físicas (incluidas autoridades y funcionarios, sustituidos por [PERSONA A], [PERSONA B]… con la misma letra dentro de cada documento), cédulas, DIMEX, fincas, planos, cuentas municipales, correos, teléfonos, números de trámite, expedientes administrativos y nombres de sociedades mercantiles. Se conservan las instituciones públicas, las asociaciones y fundaciones que reciben fondos o firman convenios, los números de oficio y acuerdo, y las citas de normas, dictámenes y votos.
