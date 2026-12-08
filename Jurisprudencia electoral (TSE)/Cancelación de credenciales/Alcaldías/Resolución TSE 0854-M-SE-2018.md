@@ -17,7 +17,7 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/0854-M-SE-2018.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Credenciales y cargos de elección popular; Alcaldía; Empleo público municipal"
+fondo: "Credenciales y cargos de elección popular; Empleo público municipal; Alcaldía"
 
 ---
 # Resolución N.° 0854-M-SE-2018 del Tribunal Supremo de Elecciones
