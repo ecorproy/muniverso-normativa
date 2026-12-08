@@ -20,6 +20,10 @@ AGENTE = "Muniverso/1.0 (normativa municipal de Costa Rica; github.com/ecorproy/
 
 # Tema → consultas (sintaxis del buscador de Nexus). El orden importa: una sentencia queda en el primer tema que la halla.
 TEMAS = {
+    # Sentencias en que es parte la Municipalidad de Escazú (pedido de la Asesoría Jurídica, 8-12-2026). Va primero para no esperar
+    # a que se agoten los temas generales; las del TCA el archivista las reubica igual por serie.
+    "Municipalidad de Escazú": ['"Municipalidad de Escazú"', '"Municipalidad del Cantón de Escazú"', '"Concejo Municipal de Escazú"',
+                                '"Alcaldía de Escazú"', '"Alcalde de Escazú"'],
     "Paridad de género municipal": ['"paridad" AND "concejo municipal"', '"paridad de género" AND municipalidad', '"paridad" AND regidora',
                                     '"paridad" AND alcaldía', '"paridad" AND vicealcaldía', '"alternancia" AND "concejo municipal"',
                                     '"paridad" AND sindicatura', '"paridad" AND "concejo de distrito"'],
@@ -35,9 +39,6 @@ TEMAS = {
                                            '"jerárquico impropio" AND alcaldía'],
     "Jerarquía impropia municipal": ['"jerarca impropio municipal"', '"jerarquía impropia municipal"', '"jerarca impropio" AND municipal',
                                      '"jerarca impropio" AND municipalidad', '"jerarquía impropia" AND municipalidad', '"jerárquico impropio" AND municipal'],
-    # Sentencias en que es parte la Municipalidad de Escazú (pedido de la Asesoría Jurídica, 8-12-2026).
-    "Municipalidad de Escazú": ['"Municipalidad de Escazú"', '"Municipalidad del Cantón de Escazú"', '"Concejo Municipal de Escazú"',
-                                '"Alcaldía de Escazú"', '"Alcalde de Escazú"'],
 }
 
 # Filtros por tema: año mínimo, despachos admitidos (por fragmento del nombre) y páginas por consulta.
