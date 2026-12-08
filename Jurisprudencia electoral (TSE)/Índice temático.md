@@ -5,7 +5,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 
 | Tema | Documentos |
 |---|---|
-| Credenciales y cargos de elección popular | 362 |
+| Credenciales y cargos de elección popular | 363 |
 | Concejo Municipal | 256 |
 | Alcaldía | 143 |
 | Control interno, probidad y transparencia | 102 |
@@ -30,7 +30,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Gobierno digital y gestión documental | 1 |
 | Catastro, valoración y bienes inmuebles | 1 |
 
-## Credenciales y cargos de elección popular (362)
+## Credenciales y cargos de elección popular (363)
 
 - [Resolución TSE 9789-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%209789-M-2026.md)
 - [Resolución TSE 9773-M-2026](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%209773-M-2026.md)
@@ -312,6 +312,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 1465-M-2018](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201465-M-2018.md)
 - [Resolución TSE 1403-M-2003](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%201403-M-2003.md)
 - [Resolución TSE 1402-M-2003](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201402-M-2003.md)
+- [Resolución TSE 1394-E1-2008](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%201394-E1-2008.md)
 - [Resolución TSE 1385-M-SE-2019](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201385-M-SE-2019.md)
 - [Resolución TSE 1370-M-2006](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%201370-M-2006.md)
 - [Resolución TSE 1367-M-2006](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%201367-M-2006.md)
