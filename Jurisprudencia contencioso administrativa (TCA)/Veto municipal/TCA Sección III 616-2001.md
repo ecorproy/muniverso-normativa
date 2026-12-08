@@ -16,7 +16,7 @@ descriptores: "Zona marítimo terrestre, Acuerdo municipal, Ejecución de senten
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-160036"
 descargado: "2026-12-05"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo; Legalidad, reglamentos y procedimiento; Concejo Municipal; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo; Legalidad, reglamentos y procedimiento; Concejo Municipal"
 
 ---
 # Resolución N.° 616-2001 — Tribunal Contencioso Administrativo Sección III
