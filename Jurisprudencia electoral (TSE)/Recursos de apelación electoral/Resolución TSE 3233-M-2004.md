@@ -17,7 +17,7 @@ temas: "Recursos de apelación electoral"
 enlace: "https://www.tse.go.cr/juris/municipales/3233-M-2004.HTM"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Partidos y procesos internos; Credenciales y cargos de elección popular; Ordenamiento territorial y urbanismo; Gestión ambiental; Concejo Municipal"
+fondo: "Partidos y procesos internos; Credenciales y cargos de elección popular; Ordenamiento territorial y urbanismo; Gestión ambiental"
 
 ---
 # Resolución N.° 3233-M-2004 del Tribunal Supremo de Elecciones
