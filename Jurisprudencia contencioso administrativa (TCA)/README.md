@@ -5,9 +5,9 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 1071 · actualizado 2026-12-08
+Total: 1078 · actualizado 2026-12-08
 
-### Veto municipal (361)
+### Veto municipal (363)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
@@ -41,6 +41,7 @@ Total: 1071 · actualizado 2026-12-08
 | [TCA 5826-2024](Veto%20municipal/TCA%205826-2024.md) | 2024-09-05 |  | Con lugar (se acoge) | 240042041027CA |
 | [TCA 5838-2024](Veto%20municipal/TCA%205838-2024.md) | 2024-09-05 |  | Con lugar (se acoge) | 240028641027CA |
 | [TCA 5093-2024](Veto%20municipal/TCA%205093-2024.md) | 2024-08-08 |  | Sin lugar (se rechaza o confirma) | 240042071027CA |
+| [TCA 4080-2024](Veto%20municipal/TCA%204080-2024.md) | 2024-06-26 |  | Sin lugar (se rechaza o confirma) | 240036501027CA |
 | [TCA 3595-2024](Veto%20municipal/TCA%203595-2024.md) | 2024-06-06 | Nicoya | Sin lugar (se rechaza o confirma) | 240029251027CA |
 | [TCA 3309-2024](Veto%20municipal/TCA%203309-2024.md) | 2024-05-23 | Santa Cruz | Con lugar (se acoge) | 230005741027CA |
 | [TCA 2345-2024](Veto%20municipal/TCA%202345-2024.md) | 2024-04-10 | Quepos | Inadmisible | 240022191027CA |
@@ -59,6 +60,7 @@ Total: 1071 · actualizado 2026-12-08
 | [TCA 3283-2023](Veto%20municipal/TCA%203283-2023.md) | 2023-09-13 | Nandayure | Archivo | 230046251027CA |
 | [TCA 2226-2023](Veto%20municipal/TCA%202226-2023.md) | 2023-08-17 | Nandayure | Sin lugar (se rechaza o confirma) | 200017551028CA |
 | [TCA 293-2023](Veto%20municipal/TCA%20293-2023.md) | 2023-07-06 | Goicoechea | Inadmisible | 210077421027CA |
+| [TCA 292-2023](Veto%20municipal/TCA%20292-2023.md) | 2023-07-05 |  | Inadmisible | 210082141027CA |
 | [TCA 265-2023](Veto%20municipal/TCA%20265-2023.md) | 2023-06-28 | Liberia | Inadmisible | 230035131027CA |
 | [TCA 264-2023](Veto%20municipal/TCA%20264-2023.md) | 2023-06-28 | Liberia | Inadmisible | 230035141027CA |
 | [TCA Sección III 243-2023](Veto%20municipal/TCA%20Sección%20III%20243-2023.md) | 2023-06-15 | San Rafael | Con lugar (se acoge) | 210008841027CA |
@@ -373,7 +375,7 @@ Total: 1071 · actualizado 2026-12-08
 | [TCA Sección III 6732-1997](Veto%20municipal/TCA%20Sección%20III%206732-1997.md) | 1997-07-04 | Montes de Oca | Con lugar (se acoge) | 970001610015CA |
 | [TCA Sección III 5550-1996](Veto%20municipal/TCA%20Sección%20III%205550-1996.md) | 1996-07-04 | Cartago | Con lugar (se acoge) | 950008320161CA |
 
-### Apelación contra acuerdos del Concejo (137)
+### Apelación contra acuerdos del Concejo (142)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
@@ -386,9 +388,12 @@ Total: 1071 · actualizado 2026-12-08
 | [TCA 9590-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%209590-2024.md) | 2024-12-17 | Curridabat | Sin lugar (se rechaza o confirma) | 240020701027CA |
 | [TCA 8291-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%208291-2024.md) | 2024-11-14 |  | Sin lugar (se rechaza o confirma) | 220055621027CA |
 | [TCA 4419-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%204419-2024.md) | 2024-07-09 | Santo Domingo | Sin lugar (se rechaza o confirma) | 220069511027CA |
+| [TCA 1406-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%201406-2024.md) | 2024-03-06 |  | Sin lugar (se rechaza o confirma) | 230039551027CA |
 | [TCA 762-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20762-2024.md) | 2024-02-08 | Parrita | Con lugar (se acoge) | 220046111027CA |
 | [TCA 740-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20740-2024.md) | 2024-02-07 |  | Con lugar (se acoge) | 230014201027CA |
+| [TCA 439-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20439-2024.md) | 2024-01-24 |  | Inadmisible | 220055621027CA |
 | [TCA 308-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20308-2024.md) | 2024-01-17 | Barva | Sin lugar (se rechaza o confirma) | 220020481027CA |
+| [TCA 6625-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%206625-2023.md) | 2023-12-21 |  | Inadmisible | 220018951027CA |
 | [TCA 5325-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%205325-2023.md) | 2023-11-10 |  | Improcedente | 230062141027CA |
 | [TCA 5007-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%205007-2023.md) | 2023-10-31 |  | Inadmisible | 230054721027CA |
 | [TCA 4139-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%204139-2023.md) | 2023-10-05 | Atenas | Mal elevado | 230001331027CA |
@@ -400,6 +405,8 @@ Total: 1071 · actualizado 2026-12-08
 | [TCA Sección III 180-2022](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20180-2022.md) | 2022-04-28 | Santa Cruz | Con lugar (se acoge) | 220011651027CA |
 | [TCA Sección III 192-2022](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20192-2022.md) | 2022-04-28 | Buenos Aires | Sin lugar (se rechaza o confirma) | 210010291027CA |
 | [TCA Sección II 11-2022](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20II%2011-2022.md) | 2022-02-24 | Escazú | Inadmisible | 200010621027CA |
+| [TCA Sección III 38-2022](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2038-2022.md) | 2022-01-28 | Escazú | Sin lugar (se rechaza o confirma) | 210000501027CA |
+| [TCA Sección III 521-2021](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20521-2021.md) | 2021-11-25 | Escazú | Inadmisible | 210000501027CA |
 | [TCA Sección III 463-2021](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20463-2021.md) | 2021-10-29 | San Carlos | Sin lugar (se rechaza o confirma) | 200046471027CA |
 | [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 311-2021](Apelación%20contra%20acuerdos%20del%20Concejo/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20311-2021.md) | 2021-08-23 | Sarapiquí | Sin lugar (se rechaza o confirma) | 200044711027CA |
 | [TCA Sección III 310-2021](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20310-2021.md) | 2021-07-29 | Santa Cruz | Inadmisible | 200000181027CA |
