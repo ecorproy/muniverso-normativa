@@ -1703,7 +1703,7 @@
   "\"por inadmisión\" AND \"jerarca impropio\"": 21,
   "\"recurso de apelación\" AND \"servidor municipal\"": 21,
   "\"recurso de apelación\" AND \"funcionario municipal\"": 21,
-  "\"recurso de apelación\" AND \"trabajador municipal\"": 17,
+  "\"recurso de apelación\" AND \"trabajador municipal\"": 18,
   "\"jerarca impropio\" AND \"funcionario municipal\"": 21,
   "\"veto\" AND alcaldía": 13
  }
