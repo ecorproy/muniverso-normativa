@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-426435"
 descargado: "2026-12-06"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Alcaldía; Empleo público municipal"
+fondo: "Veto y recursos contra acuerdos; Empleo público municipal; Alcaldía"
 
 ---
 # Resolución N.° 21-2009 — Tribunal Contencioso Administrativo Sección III
