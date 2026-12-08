@@ -4,7 +4,7 @@ Repositorio de normas y dictámenes en Markdown, cada uno con su ficha (número,
 
 ## Organización
 
-- **Leyes y decretos nacionales/** (457 documentos): leyes, códigos, decretos ejecutivos y tratados, por materia.
+- **Leyes y decretos nacionales/** (460 documentos): leyes, códigos, decretos ejecutivos y tratados, por materia.
 - **Leyes locales/** (108 documentos): leyes de patentes, impuestos municipales y licencias comerciales, por provincia y cantón.
 - **Reglamentos municipales/** (4311 documentos): reglamentos de cada municipalidad y concejo municipal de distrito, por provincia y cantón; los de federaciones, UNGL e IFAM van en «Entes intermunicipales».
 - **Jurisprudencia constitucional (Sala Constitucional)/**: sentencias de la Sala Constitucional bajadas de NexusPJ (texto anonimizado por el Poder Judicial), por tema.
@@ -16,15 +16,15 @@ Repositorio de normas y dictámenes en Markdown, cada uno con su ficha (número,
 
 - Administrativo: 64
 - Agrario: 1
-- Ambiental: 29
+- Ambiental: 30
 - Civil: 4
 - Comercial: 1
-- Constitucional: 44
+- Constitucional: 45
 - Derechos humanos: 1
 - Electoral: 4
 - Familia: 3
 - Hacienda pública: 21
-- Internacional: 13
+- Internacional: 14
 - Laboral: 41
 - Municipal: 152
 - Penal: 14
