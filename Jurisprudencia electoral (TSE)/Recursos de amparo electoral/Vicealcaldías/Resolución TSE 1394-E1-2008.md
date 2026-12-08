@@ -17,7 +17,7 @@ temas: "Recursos de amparo electoral"
 enlace: "https://www.tse.go.cr/juris/electorales/1394-E1-2008.HTM"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Amparo electoral y derechos políticos; Alcaldía"
+fondo: "Amparo electoral y derechos políticos; Alcaldía; Credenciales y cargos de elección popular"
 
 ---
 # Resolución N.° 1394-E1-2008 del Tribunal Supremo de Elecciones
