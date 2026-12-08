@@ -17,7 +17,7 @@ temas: "Recursos contra resoluciones del TSE"
 enlace: "https://www.tse.go.cr/juris/municipales/2033-M-2016.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Credenciales y cargos de elección popular; Control interno, probidad y transparencia; Legalidad, reglamentos y procedimiento; Concejo Municipal"
+fondo: "Credenciales y cargos de elección popular; Control interno, probidad y transparencia; Legalidad, reglamentos y procedimiento"
 
 ---
 # Resolución N.° 2033-M-2016 del Tribunal Supremo de Elecciones
