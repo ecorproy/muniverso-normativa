@@ -5,7 +5,7 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 1056 · actualizado 2026-12-08
+Total: 1071 · actualizado 2026-12-08
 
 ### Veto municipal (361)
 
@@ -373,7 +373,7 @@ Total: 1056 · actualizado 2026-12-08
 | [TCA Sección III 6732-1997](Veto%20municipal/TCA%20Sección%20III%206732-1997.md) | 1997-07-04 | Montes de Oca | Con lugar (se acoge) | 970001610015CA |
 | [TCA Sección III 5550-1996](Veto%20municipal/TCA%20Sección%20III%205550-1996.md) | 1996-07-04 | Cartago | Con lugar (se acoge) | 950008320161CA |
 
-### Apelación contra acuerdos del Concejo (133)
+### Apelación contra acuerdos del Concejo (137)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
@@ -384,15 +384,19 @@ Total: 1056 · actualizado 2026-12-08
 | [TCA 7767-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%207767-2025.md) | 2025-07-31 |  | Otro | 220034231027CA |
 | [TCA 6454-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%206454-2025.md) | 2025-06-30 | Goicoechea | Sin lugar (se rechaza o confirma) | 220045761027CA |
 | [TCA 9590-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%209590-2024.md) | 2024-12-17 | Curridabat | Sin lugar (se rechaza o confirma) | 240020701027CA |
+| [TCA 8291-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%208291-2024.md) | 2024-11-14 |  | Sin lugar (se rechaza o confirma) | 220055621027CA |
 | [TCA 4419-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%204419-2024.md) | 2024-07-09 | Santo Domingo | Sin lugar (se rechaza o confirma) | 220069511027CA |
 | [TCA 762-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20762-2024.md) | 2024-02-08 | Parrita | Con lugar (se acoge) | 220046111027CA |
 | [TCA 740-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20740-2024.md) | 2024-02-07 |  | Con lugar (se acoge) | 230014201027CA |
 | [TCA 308-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20308-2024.md) | 2024-01-17 | Barva | Sin lugar (se rechaza o confirma) | 220020481027CA |
+| [TCA 5325-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%205325-2023.md) | 2023-11-10 |  | Improcedente | 230062141027CA |
+| [TCA 5007-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%205007-2023.md) | 2023-10-31 |  | Inadmisible | 230054721027CA |
 | [TCA 4139-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%204139-2023.md) | 2023-10-05 | Atenas | Mal elevado | 230001331027CA |
 | [TCA 2809-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%202809-2023.md) | 2023-08-31 | Flores | Inadmisible | 220001141027CA |
 | [TCA 298-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20298-2023.md) | 2023-07-12 | Nicoya | Inadmisible | 220008501027CA |
 | [TCA Sección III 223-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20223-2023.md) | 2023-05-31 | Nicoya | Inadmisible | 220004221027CA |
 | [TCA Sección III 208-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20208-2023.md) | 2023-05-30 | La Unión | Con lugar (se acoge) | 200053711027CA |
+| [TCA Sección III 146-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20146-2023.md) | 2023-04-21 |  | Mal elevado | 210018611027CA |
 | [TCA Sección III 180-2022](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20180-2022.md) | 2022-04-28 | Santa Cruz | Con lugar (se acoge) | 220011651027CA |
 | [TCA Sección III 192-2022](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20192-2022.md) | 2022-04-28 | Buenos Aires | Sin lugar (se rechaza o confirma) | 210010291027CA |
 | [TCA Sección II 11-2022](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20II%2011-2022.md) | 2022-02-24 | Escazú | Inadmisible | 200010621027CA |
@@ -533,12 +537,14 @@ Total: 1056 · actualizado 2026-12-08
 | [TCA Sección III 1536-2009](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%201536-2009.md) | 2009-08-06 | Heredia | Otro | 090010031027CA |
 | [TCA Sección III 1323-2009](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%201323-2009.md) | 2009-07-06 | Puntarenas | Otro | 090012231027CA |
 
-### Apelación contra actos de funcionarios municipales (67)
+### Apelación contra actos de funcionarios municipales (70)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
+| [TCA 6572-2025](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%206572-2025.md) | 2025-07-03 |  | Otro | 230020951027CA |
 | [TCA 5751-2025](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%205751-2025.md) | 2025-06-11 |  | Otro | 230020931027CA |
 | [TCA 4347-2025](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%204347-2025.md) | 2025-05-09 |  | Otro | 250025731027CA |
+| [TCA 4283-2025](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%204283-2025.md) | 2025-05-07 |  | Sin lugar (se rechaza o confirma) | 220039911027CA |
 | [TCA 2578-2025](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%202578-2025.md) | 2025-03-14 |  | Inadmisible | 220026451027CA |
 | [TCA 2045-2025](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%202045-2025.md) | 2025-03-04 | Mora | Otro | 240083721027CA |
 | [TCA 9222-2024](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%209222-2024.md) | 2024-12-06 | San Carlos | Rechazo de plano | 230076481027CA |
@@ -552,6 +558,7 @@ Total: 1056 · actualizado 2026-12-08
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 89-2023](Apelación%20contra%20actos%20de%20funcionarios%20municipales/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2089-2023.md) | 2023-05-31 |  | Sin lugar (se rechaza o confirma) | 180012521027CA |
 | [TCA 187-2023](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%20187-2023.md) | 2023-05-23 | Grecia | Otro | 220024591027CA |
 | [TCA 106-2023](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%20106-2023.md) | 2023-03-17 | Escazú | Otro | 230015421027CA |
+| [TCA Sección III 161-2022](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%20Sección%20III%20161-2022.md) | 2022-04-18 | Escazú | Otro | 220006761027CA |
 | [TCA Sección III 264-2021](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%20Sección%20III%20264-2021.md) | 2021-06-29 | Tibás | Inadmisible | 200032831027CA |
 | [TCA Sección III 145-2021](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%20Sección%20III%20145-2021.md) | 2021-03-26 | Pérez Zeledón | Sin lugar (se rechaza o confirma) | 190042561027CA |
 | [TCA Sección III 613-2020](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%20Sección%20III%20613-2020.md) | 2020-10-30 | Tibás | Con lugar (se acoge) | 190031191027CA |
@@ -1004,7 +1011,7 @@ Total: 1056 · actualizado 2026-12-08
 | [TCA Sección III 3151-1994](Apelación%20por%20inadmisión/TCA%20Sección%20III%203151-1994.md) | 1994-11-08 | Parrita | Con lugar (se acoge) | 940009590161CA |
 | [TCA Sección III 2667-1994](Apelación%20por%20inadmisión/TCA%20Sección%20III%202667-1994.md) | 1994-06-28 | San Pablo | Sin lugar (se rechaza o confirma) | 940005500161CA |
 
-### Jerarquía impropia municipal (84)
+### Jerarquía impropia municipal (92)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
@@ -1017,7 +1024,10 @@ Total: 1056 · actualizado 2026-12-08
 | [TCA 10964-2025](Jerarquía%20impropia%20municipal/TCA%2010964-2025.md) | 2025-11-27 | Moravia | Rechazo de plano | 250024301027CA |
 | [TCA 9881-2025](Jerarquía%20impropia%20municipal/TCA%209881-2025.md) | 2025-10-15 | Esparza | Mal elevado | 250019181027CA |
 | [TCA 9469-2025](Jerarquía%20impropia%20municipal/TCA%209469-2025.md) | 2025-09-29 |  | Sin lugar (se rechaza o confirma) | 170120831027CA |
+| [TCA 9431-2025](Jerarquía%20impropia%20municipal/TCA%209431-2025.md) | 2025-09-26 |  | Sin lugar (se rechaza o confirma) | 230059521027CA |
 | [TCA 9041-2025](Jerarquía%20impropia%20municipal/TCA%209041-2025.md) | 2025-09-10 | San Pablo | Sin lugar (se rechaza o confirma) | 200044911027CA |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 281-2025](Jerarquía%20impropia%20municipal/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20281-2025.md) | 2025-07-21 |  | Inadmisible | 230018870173LA |
+| [TCA Sección IV 4613-2025](Jerarquía%20impropia%20municipal/TCA%20Sección%20IV%204613-2025.md) | 2025-05-16 |  | Sin lugar (se rechaza o confirma) | 110074061027CA |
 | [TCA 4182-2025](Jerarquía%20impropia%20municipal/TCA%204182-2025.md) | 2025-05-04 | Garabito | Otro | 240073081027CA |
 | [TCA 3848-2025](Jerarquía%20impropia%20municipal/TCA%203848-2025.md) | 2025-04-24 |  | Otro | 230020941027CA |
 | [TCA 3505-2025](Jerarquía%20impropia%20municipal/TCA%203505-2025.md) | 2025-04-08 | Nicoya | Rechazo de plano | 250015571027CA |
@@ -1028,6 +1038,7 @@ Total: 1056 · actualizado 2026-12-08
 | [TCA 8901-2024](Jerarquía%20impropia%20municipal/TCA%208901-2024.md) | 2024-11-28 | Barva | Sin lugar (se rechaza o confirma) | 150045601027CA |
 | [TCA 7798-2024](Jerarquía%20impropia%20municipal/TCA%207798-2024.md) | 2024-11-01 | Escazú | Sin lugar (se rechaza o confirma) | 190061831027CA |
 | [TCA 7123-2024](Jerarquía%20impropia%20municipal/TCA%207123-2024.md) | 2024-10-16 | La Unión | Otro | 210002870641LA |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 414-2024](Jerarquía%20impropia%20municipal/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20414-2024.md) | 2024-10-16 |  | Sin lugar (se rechaza o confirma) | 240029951027CA |
 | [TCA 4595-2024](Jerarquía%20impropia%20municipal/TCA%204595-2024.md) | 2024-07-16 | Bagaces | Rechazo de plano | 230029681027CA |
 | [TCA 4301-2024](Jerarquía%20impropia%20municipal/TCA%204301-2024.md) | 2024-07-03 |  | Sin lugar (se rechaza o confirma) | 240029951027CA |
 | [TCA Sección IV 3461-2024](Jerarquía%20impropia%20municipal/TCA%20Sección%20IV%203461-2024.md) | 2024-05-30 |  | Con lugar (se acoge) | 180046031027CA |
@@ -1036,7 +1047,9 @@ Total: 1056 · actualizado 2026-12-08
 | [TCA 2412-2024](Jerarquía%20impropia%20municipal/TCA%202412-2024.md) | 2024-04-12 |  | Otro | 240022531027CA |
 | [TCA 5912-2023](Jerarquía%20impropia%20municipal/TCA%205912-2023.md) | 2023-11-28 |  | Sin lugar (se rechaza o confirma) | 230042601027CA |
 | [TCA 5184-2023](Jerarquía%20impropia%20municipal/TCA%205184-2023.md) | 2023-11-06 | Alajuela | Sin lugar (se rechaza o confirma) | 230017321027CA |
+| [TCA 4676-2023](Jerarquía%20impropia%20municipal/TCA%204676-2023.md) | 2023-10-24 | Montes de Oca | Sin lugar (se rechaza o confirma) | 210051341027CA |
 | [TCA 326-2023](Jerarquía%20impropia%20municipal/TCA%20326-2023.md) | 2023-07-31 | Carrillo | Inadmisible | 230039091027CA |
+| [TCA 1394-2023](Jerarquía%20impropia%20municipal/TCA%201394-2023.md) | 2023-06-14 |  | Archivo | 230009321027CA |
 | [TCA Sección I 47-2023](Jerarquía%20impropia%20municipal/TCA%20Sección%20I%2047-2023.md) | 2023-06-07 | San Pablo | Con lugar (se acoge) | 180054341027CA |
 | [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 226-2023](Jerarquía%20impropia%20municipal/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20226-2023.md) | 2023-06-01 | Garabito | Rechazo de plano | 230012661027CA |
 | [TCA Sección VIII 43-2023](Jerarquía%20impropia%20municipal/TCA%20Sección%20VIII%2043-2023.md) | 2023-05-30 | Quepos | Con lugar (se acoge) | 180041131027CA |
@@ -1053,6 +1066,7 @@ Total: 1056 · actualizado 2026-12-08
 | [TCA Sección III 457-2021](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20457-2021.md) | 2021-10-28 | Curridabat | Inadmisible | 200047511027CA |
 | [TCA 1441-2021](Jerarquía%20impropia%20municipal/TCA%201441-2021.md) | 2021-10-20 |  | Sin lugar (se rechaza o confirma) | 210055461027CA |
 | [TCA Sección III 408-2021](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20408-2021.md) | 2021-09-29 | San José | Inadmisible | 200044951027CA |
+| [TCA Sección III 337-2021](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20337-2021.md) | 2021-07-29 | Escazú | Con lugar (se acoge) | 190052911027CA |
 | [TCA Sección V 45-2021](Jerarquía%20impropia%20municipal/TCA%20Sección%20V%2045-2021.md) | 2021-05-27 | Escazú | Con lugar (se acoge) | 110062171027CA |
 | [TCA Sección VI 59-2021](Jerarquía%20impropia%20municipal/TCA%20Sección%20VI%2059-2021.md) | 2021-05-10 | La Unión | Con lugar (se acoge) | 180029431027CA |
 | [TCA Sección III 200-2021](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20200-2021.md) | 2021-04-29 | San José | Otro | 210009201027CA |
@@ -1060,6 +1074,7 @@ Total: 1056 · actualizado 2026-12-08
 | [TCA Sección III 664-2020](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20664-2020.md) | 2020-11-25 | Flores | Inadmisible | 190067991027CA |
 | [TCA Sección IV 131-2020](Jerarquía%20impropia%20municipal/TCA%20Sección%20IV%20131-2020.md) | 2020-11-25 | Limón | Con lugar (se acoge) | 180081411027CA |
 | [TCA Sección V 91-2020](Jerarquía%20impropia%20municipal/TCA%20Sección%20V%2091-2020.md) | 2020-10-30 | Montes de Oro | Con lugar (se acoge) | 180066751027CA |
+| [TCA Sección III 592-2020](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20592-2020.md) | 2020-10-21 |  | Inadmisible | 190083071027CA |
 | [TCA Sección III 519-2020](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20519-2020.md) | 2020-08-28 | Atenas | Con lugar (se acoge) | 180086921027CA |
 | [TCA Sección III 423-2020](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20423-2020.md) | 2020-07-29 | San Pablo | Inadmisible | 190064111027CA |
 | [TCA 1022-2020](Jerarquía%20impropia%20municipal/TCA%201022-2020.md) | 2020-06-15 | Escazú | Sin lugar (se rechaza o confirma) | 190034051027CA |
