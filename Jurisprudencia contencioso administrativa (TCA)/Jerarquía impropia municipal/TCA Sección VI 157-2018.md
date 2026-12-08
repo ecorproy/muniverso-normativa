@@ -16,7 +16,7 @@ descriptores: "Recurso jerárquico impropio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-897929"
 descargado: "2026-12-06"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Empleo público municipal; Legalidad, reglamentos y procedimiento; Alcaldía; Código de Trabajo"
+fondo: "Veto y recursos contra acuerdos; Empleo público municipal; Legalidad, reglamentos y procedimiento; Código de Trabajo; Alcaldía"
 
 ---
 # Resolución N.° 157-2018 — Tribunal Contencioso Administrativo Sección VI
