@@ -1,13 +1,6 @@
 {
-"actualizado": "2026-12-08T07:58Z",
+"actualizado": "2026-12-08T09:46Z",
 "pendientes": [
-{
-"codigo": "2910-E-2004",
-"urls": [
-"https://www.tse.go.cr/juris/electorales/2910-E-2004.HTM",
-"https://www.tse.go.cr/juris/relevantes/2910-E-2004.HTM"
-]
-},
 {
 "codigo": "0108-E-2008",
 "urls": [
@@ -1901,6 +1894,12 @@
 "codigo": "1441-M-2023",
 "urls": [
 "https://www.tse.go.cr/juris/municipales/1441-M-2023.html"
+]
+},
+{
+"codigo": "1442-M-2023",
+"urls": [
+"https://www.tse.go.cr/juris/municipales/1442-M-2023.html"
 ]
 }
 ]

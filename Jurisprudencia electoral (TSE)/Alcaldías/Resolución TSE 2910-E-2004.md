@@ -10,6 +10,8 @@ temas: "Alcaldías"
 enlace: "https://www.tse.go.cr/juris/electorales/2910-E-2004.HTM"
 descargado: "2026-12-08"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
+fondo: "Control interno, probidad y transparencia; Alcaldía"
+
 ---
 
 # Resolución N.° 2910-E-2004 del Tribunal Supremo de Elecciones
