@@ -1,43 +1,39 @@
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 22461-2021.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 20354-2021.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 3693-2023.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 13167-2021.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 12400-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 157-2021.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 12087-2023.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 27811-2021.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 519-2020.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección VI 20-2022.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección V 45-2021.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 34375-2024.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 1907-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 5923-2022.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 32-2023.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 2459-2020.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 1022-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 3232-2023.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 25523-2023.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 2585-2026.md
-- Jurisprudencia judicial (NexusPJ)/Municipalidad de Escazú/Tribunal de Apelación de Trabajo de San José 780-2024.md
-- Jurisprudencia de casación (Sala Primera)/Municipalidad de Escazú/Sala Primera de la Corte 1497-2026.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 9721-2024.md
-- Jurisprudencia de casación (Sala Primera)/Municipalidad de Escazú/Sala Primera de la Corte 1867-2024.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 575-2023.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 8929-2020.md
-- Jurisprudencia judicial (NexusPJ)/Municipalidad de Escazú/Tribunal de Apelación de Trabajo del I Circuito Judicial de San José 1084-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 8504-2026.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 248-2022.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 32665-2025.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 35820-2025.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 33030-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA 5751-2025.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 27388-2022.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 31574-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 5912-2023.md
-- Jurisprudencia de casación (Sala Primera)/Municipalidad de Escazú/Sala Primera de la Corte 754-2026.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 6839-2025.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 10407-2024.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 1818-2020.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 11080-2020.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 4609-2021.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 11805-2025.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección II 9419-2024.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 23204-2021.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 2531-2021.md
+(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 10600-2022.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 19214-2022.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 26065-2021.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 7067-2021.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 10028-2025.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 4301-2024.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 16752-2023.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 4406-2026.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 6796-2025.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 21352-2025.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 1441-2021.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 19244-2026.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 1998-2026.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 33260-2025.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 3848-2025.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 23283-2024.md
+(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 27077-2022.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 33-2025.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 3196-2024.md
+- Jurisprudencia de casación (Sala Primera)/Municipalidad de Escazú/Sala Primera de la Corte 2126-2020.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 1903-2020.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 877-2020.md
+- Jurisprudencia de casación (Sala Primera)/Municipalidad de Escazú/Sala Primera de la Corte 1479-2023.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 4099-2022.md
+(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
 
-Sentencias nuevas: 40
-Fin: límite de la tanda
+Sentencias nuevas: 30
+Fin: search: respondió 404
