@@ -16,7 +16,7 @@ descriptores: "Proceso contencioso administrativo, Licencia y autorización muni
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-614350"
 descargado: "2026-12-07"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Concejo Municipal"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Ordenamiento territorial y urbanismo"
 
 ---
 # Resolución N.° 40-2014 — Tribunal Contencioso Administrativo Sección III

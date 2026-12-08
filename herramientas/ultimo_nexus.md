@@ -1,43 +1,41 @@
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 98-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 304-2014.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 3438-2010.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 162-2015.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 187-2006.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 473-2014.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 296-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 365-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 140-2016.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección I 189-2005.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 69-2016.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 440-2014.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 178-2021.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 38-2017.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 36-2018.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 6875-2025.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 36-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 609-2025.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 3864-2026.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 104-2022.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 48-2017.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 3836-2026.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 8655-2025.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 379-2016.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 191-2021.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 333-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 6143-2023.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 130-2022.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 655-2020.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 5477-2023.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 481-2026.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 268-2018.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 193-2010.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 2756-2009.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 189-2022.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 34-2018.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 302-2015.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 64-2016.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 5619-2026.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 5838-2024.md
-
-Sentencias nuevas: 40
-Fin: límite de la tanda
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 455-2013.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 95-2018.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 183-2018.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 356-2017.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 97-2015.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 234-2021.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 5158-2025.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 491-2013.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 220-2013.md
+(pausa de 2 minutos: search: sin conexión (timed out))
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 227-2016.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 283-2018.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 63-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 180-2022.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 267-2018.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 8964-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 3309-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 4117-2026.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 4341-2023.md
+(pausa de 2 minutos: search: sin conexión (timed out))
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 30128-2023.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 3356-2026.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 304-2018.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 5445-2026.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 374-2015.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 343-2015.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 193-2016.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 6629-2023.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 7183-2025.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 208-2023.md
+(pausa de 2 minutos: document: sin conexión (timed out))
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 145-2012.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 391-2014.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 69-2014.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 214-2023.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 396-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 35-2018.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección I 356-2009.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 65-2016.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 72-2016.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 1777-2010.md
