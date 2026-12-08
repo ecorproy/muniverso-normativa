@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-624882"
 descargado: "2026-12-07"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Control interno, probidad y transparencia; Alcaldía; Empleo público municipal; Legalidad, reglamentos y procedimiento"
+fondo: "Veto y recursos contra acuerdos; Control interno, probidad y transparencia; Empleo público municipal; Alcaldía; Legalidad, reglamentos y procedimiento"
 
 ---
 # Resolución N.° 10-2015 — Tribunal Contencioso Administrativo Sección VI

@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-604022"
 descargado: "2026-12-07"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Alcaldía; Empleo público municipal; Legalidad, reglamentos y procedimiento"
+fondo: "Veto y recursos contra acuerdos; Empleo público municipal; Alcaldía; Legalidad, reglamentos y procedimiento"
 
 ---
 # Resolución N.° 490-2012 — Tribunal Contencioso Administrativo Sección III
