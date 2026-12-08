@@ -35,7 +35,36 @@ TEMAS = {
                                            '"jerárquico impropio" AND alcaldía'],
     "Jerarquía impropia municipal": ['"jerarca impropio municipal"', '"jerarquía impropia municipal"', '"jerarca impropio" AND municipal',
                                      '"jerarca impropio" AND municipalidad', '"jerarquía impropia" AND municipalidad', '"jerárquico impropio" AND municipal'],
+    # Sentencias en que es parte la Municipalidad de Escazú (pedido de la Asesoría Jurídica, 8-12-2026).
+    "Municipalidad de Escazú": ['"Municipalidad de Escazú"', '"Municipalidad del Cantón de Escazú"', '"Concejo Municipal de Escazú"',
+                                '"Alcaldía de Escazú"', '"Alcalde de Escazú"'],
 }
+
+# Filtros por tema: año mínimo, despachos admitidos (por fragmento del nombre) y páginas por consulta.
+FILTROS = {
+    "Municipalidad de Escazú": {"desde": 2020, "paginas": 60, "municipalidad": "Escazú",
+                                "despachos": ["Sala Constitucional", "Contencioso", "Sala Primera", "Sala Segunda", "Trabajo"]},
+}
+
+
+def anno_de(x):
+    """Año de un resultado o documento de Nexus, si lo trae (campo «anno» o fecha con año de cuatro cifras)."""
+    for v in (x.get("anno"), x.get("fecha"), x.get("fechaDocumento")):
+        m = re.search(r"(19|20)\d{2}", str(v or ""))
+        if m:
+            return int(m.group(0))
+    return None
+
+
+def admitido(tema, x):
+    f = FILTROS.get(tema)
+    if not f:
+        return True
+    despacho = str(x.get("despacho", "")).lower()
+    if despacho and not any(d.lower() in despacho for d in f["despachos"]):
+        return False
+    a = anno_de(x)
+    return a is None or a >= f["desde"]
 
 # Temas que solo se buscan en un despacho: los resultados de otros despachos se ignoran.
 SOLO = {"Paridad de género municipal": "Sala Constitucional"}
@@ -141,6 +170,7 @@ def guardar(doc, tema):
         f'resultado: "{q(doc.get("tipoResolucion"))}"',
         f'redactor: "{q(doc.get("redactor"))}"',
         f'materia: "Municipal ({tema})"',
+        *([f'municipalidad: "{FILTROS[tema]["municipalidad"]}"'] if FILTROS.get(tema, {}).get("municipalidad") else []),
         f'descriptores: "{q(", ".join(dict.fromkeys(descriptores)))}"',
         f'enlace: "https://nexuspj.poder-judicial.go.cr/document/{doc.get("id")}"',
         f'descargado: "{datetime.date.today().isoformat()}"',
@@ -171,7 +201,8 @@ def main():
         for tema, consultas in TEMAS.items():
             for consulta in consultas:
                 pagina = estado["paginas"].get(consulta, 1)
-                while pagina <= a.paginas:
+                tope = FILTROS.get(tema, {}).get("paginas", a.paginas)
+                while pagina <= tope:
                     if len(nuevas) >= a.max or time.time() > fin:
                         raise Detener("límite de la tanda")
                     r = pedir("search", {"q": consulta, "nq": "", "advanced": False, "facets": "", "size": 50, "page": pagina, "exp": ""})
@@ -180,6 +211,8 @@ def main():
                     ids = []
                     for h in hits:
                         if tema in SOLO and SOLO[tema].lower() not in str(h.get("despacho", "")).lower():
+                            continue
+                        if not admitido(tema, h):
                             continue
                         for i in (h.get("idDocument"), h.get("numeroDocumentoPadre")):
                             if i and str(i).startswith("sen-") and i not in hechos and i not in ids:
@@ -195,7 +228,7 @@ def main():
                             doc = {}   # el documento ya no existe en Nexus: se salta, no detiene la tanda
                         time.sleep(a.pausa)
                         hechos.add(i)
-                        if str(doc.get("esProtegida", "0")) == "1" or not doc.get("html"):
+                        if str(doc.get("esProtegida", "0")) == "1" or not doc.get("html") or not admitido(tema, doc):
                             continue
                         ruta = guardar(doc, tema)
                         if ruta:
