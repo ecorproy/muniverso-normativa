@@ -1,6 +1,5 @@
 {
 "cola": [
-"2910-E-2004",
 "0108-E-2008",
 "0084-E-2003",
 "2389-M-2011",
@@ -748,7 +747,9 @@
 "7545-E3-2011",
 "2236-E1-2009",
 "0790-E-2007",
-"0484-E-2011"
+"0484-E-2011",
+"1197-E-2002",
+"0232-E-2003"
 ],
 "dia_lista": "2026-12-08",
 "guardados": {
@@ -1038,6 +1039,7 @@
 "2874-M-2026": "Jurisprudencia electoral (TSE)/Cancelación de credenciales/Regidurías/Resolución TSE 2874-M-2026.md",
 "2885-M-2012": "Jurisprudencia electoral (TSE)/Cancelación de credenciales/Concejos de distrito/Resolución TSE 2885-M-2012.md",
 "2891-M-2004": "Jurisprudencia electoral (TSE)/Cancelación de credenciales/Regidurías/Resolución TSE 2891-M-2004.md",
+"2910-E-2004": "Jurisprudencia electoral (TSE)/Alcaldías/Resolución TSE 2910-E-2004.md",
 "2925-M-2020": "Jurisprudencia electoral (TSE)/Cancelación de credenciales/Concejos de distrito/Resolución TSE 2925-M-2020.md",
 "2928-E8-2023": "Jurisprudencia electoral (TSE)/Paridad de género/Resolución TSE 2928-E8-2023.md",
 "2932-M-2004": "Jurisprudencia electoral (TSE)/Cancelación de credenciales/Regidurías/Resolución TSE 2932-M-2004.md",
@@ -2056,6 +2058,7 @@
 "2888-M-2004": "no hallada",
 "2891-M-2004": "Regidurías",
 "2892-E-2004": "no hallada",
+"2910-E-2004": "Alcaldías",
 "2910-E7-2023": "no hallada",
 "2917-E6-SE-2026": "otro tema",
 "2925-M-2020": "Cancelación de credenciales",
