@@ -9,18 +9,18 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Concejo Municipal | 31 |
 | Empleo público municipal | 21 |
 | Desarrollo social, cultura y deporte | 16 |
-| Alcaldía | 8 |
+| Alcaldía | 7 |
 | Autonomía y régimen municipal | 5 |
 | Partidos y procesos internos | 4 |
 | Organización administrativa | 4 |
 | Control interno, probidad y transparencia | 4 |
 | Ley 7789 (ESPH) | 4 |
 | Credenciales y cargos de elección popular | 3 |
+| Gestión ambiental | 3 |
 | Legalidad, reglamentos y procedimiento | 3 |
 | Infraestructura vial y obra pública | 3 |
 | Amparo electoral y derechos políticos | 3 |
 | Código de Trabajo | 2 |
-| Gestión ambiental | 2 |
 | Violencia política | 2 |
 | Catastro, valoración y bienes inmuebles | 2 |
 | Gobierno digital y gestión documental | 1 |
@@ -177,12 +177,11 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Sala Constitucional 10798-2023](Sala%20Constitucional%2010798-2023.md)
 - [Sala Constitucional 10086-2022](Sala%20Constitucional%2010086-2022.md)
 
-## Alcaldía (8)
+## Alcaldía (7)
 
 - [Sala Constitucional 8157-2023](Sala%20Constitucional%208157-2023.md)
 - [Sala Constitucional 751-2026](Sala%20Constitucional%20751-2026.md)
 - [Sala Constitucional 37622-2026](Sala%20Constitucional%2037622-2026.md)
-- [Sala Constitucional 36356-2024](Sala%20Constitucional%2036356-2024.md)
 - [Sala Constitucional 29648-2022](Sala%20Constitucional%2029648-2022.md)
 - [Sala Constitucional 2672-2015](Sala%20Constitucional%202672-2015.md)
 - [Sala Constitucional 2259-2026](Sala%20Constitucional%202259-2026.md)
@@ -230,6 +229,12 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Sala Constitucional 16947-2022](Sala%20Constitucional%2016947-2022.md)
 - [Sala Constitucional 10086-2022](Sala%20Constitucional%2010086-2022.md)
 
+## Gestión ambiental (3)
+
+- [Sala Constitucional 36356-2024](Sala%20Constitucional%2036356-2024.md)
+- [Sala Constitucional 1160-2025](Sala%20Constitucional%201160-2025.md)
+- [Sala Constitucional 10798-2023](Sala%20Constitucional%2010798-2023.md)
+
 ## Legalidad, reglamentos y procedimiento (3)
 
 - [Sala Constitucional 27907-2026](Sala%20Constitucional%2027907-2026.md)
@@ -251,11 +256,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 ## Código de Trabajo (2)
 
 - [Sala Constitucional 26520-2021](Sala%20Constitucional%2026520-2021.md)
-- [Sala Constitucional 10798-2023](Sala%20Constitucional%2010798-2023.md)
-
-## Gestión ambiental (2)
-
-- [Sala Constitucional 1160-2025](Sala%20Constitucional%201160-2025.md)
 - [Sala Constitucional 10798-2023](Sala%20Constitucional%2010798-2023.md)
 
 ## Violencia política (2)

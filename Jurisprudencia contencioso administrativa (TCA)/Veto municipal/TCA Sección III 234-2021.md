@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1032043"
 descargado: "2026-12-08"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Organización administrativa; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Organización administrativa; Concejo Municipal; Alcaldía"
 
 ---
 # Resolución N.° 234-2021 — Tribunal Contencioso Administrativo Sección III
