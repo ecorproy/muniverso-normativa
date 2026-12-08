@@ -14,7 +14,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1090160"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Paridad y participación política; Desarrollo social, cultura y deporte; Credenciales y cargos de elección popular; Concejo Municipal"
+fondo: "Paridad y participación política; Desarrollo social, cultura y deporte; Credenciales y cargos de elección popular"
 
 ---
 # Resolución N.° 10086-2022 — Sala Constitucional
