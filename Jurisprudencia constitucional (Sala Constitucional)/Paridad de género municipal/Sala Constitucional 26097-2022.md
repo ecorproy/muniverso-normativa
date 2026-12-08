@@ -14,7 +14,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1124824"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Paridad y participación política; Desarrollo social, cultura y deporte; Concejo Municipal"
+fondo: "Paridad y participación política; Desarrollo social, cultura y deporte"
 
 ---
 # Resolución N.° 26097-2022 — Sala Constitucional

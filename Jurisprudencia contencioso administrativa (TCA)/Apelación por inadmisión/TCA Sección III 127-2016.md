@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-664178"
 descargado: "2026-12-05"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Alcaldía; Legalidad, reglamentos y procedimiento"
 
 ---
 # Resolución N.° 127-2016 — Tribunal Contencioso Administrativo Sección III

@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-486599"
 descargado: "2026-12-05"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Autonomía y régimen municipal"
+fondo: "Veto y recursos contra acuerdos; Autonomía y régimen municipal; Concejo Municipal"
 
 ---
 # Resolución N.° 3292-2010 — Tribunal Contencioso Administrativo Sección III
