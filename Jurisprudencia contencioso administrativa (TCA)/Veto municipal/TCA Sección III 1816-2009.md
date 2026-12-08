@@ -1,0 +1,55 @@
+---
+numero: "2009-001816"
+nombre: "Tribunal Contencioso Administrativo Sección III, N.° 1816-2009"
+ente_emisor: "Tribunal Contencioso Administrativo Sección III"
+tipo: "Sentencia"
+fecha: "2009-08-28"
+hora: "10:35"
+expediente: "090008961027CA"
+clase: "Veto"
+redactor: "Rose Mary Chambers Rivas"
+materia: "Municipal (Veto municipal)"
+serie: "Veto municipal"
+resultado: "Sin lugar (se rechaza o confirma)"
+municipalidad: "Quepos"
+descriptores: ""
+enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-448715"
+descargado: "2026-12-08"
+fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos"
+
+---
+# Resolución N.° 1816-2009 — Tribunal Contencioso Administrativo Sección III
+
+N°1816-2009
+TRIBUNAL CONTENCIOSO ADMINISTRATIVO SECCION TERCERA . Goicoechea a las diez horas treinta y cinco minutos del veintiocho de agosto del dos mil nueve.
+Veto interpuesto, por el Nombre20665 de la Municipalidad de Aguirre, Oscar Monge Maykall, mayor, casado, empresario, cédula CED77357, de calidades desconocidas, contra el acuerdo de sesión ordinaria número 262, artículo número 5, acuerdo número 16, celebrada el día tres de enero del año dos mil nueve tomado por la Municipalidad de esa localidad.-
+Redacta la Juez Chambers Rivas; y,
+CONSIDERANDO
+UNICO : Que con independencia de los alegatos, de ilegalidad e inoportunidad que según aduce el Alcalde, padece el acto en cuestión, es lo cierto, que la mayoría de este órgano colegiado estima, que tratándose como se trata aquí, de un acuerdo por el que se aprueba un Manual de Procedimientos, para el otorgamiento de permisos de Uso de Suelo en la Zona Marítimo Terrreste, que recomendó la Contraloría General de la República, el mismo no es suceptible de ser objetado a través del veto, toda vez, que no constituye un acuerdo municipal concreto, sino un acto de alcance normativo general, (reglamentario), siendo que el artículo 158 del Código Municipal, autoriza únicamente vetar aquéllos actos concretos, tesis que resulta acorde a lo sostenido por este Tribunal, en casos similares al presente. (Artículo citado y 121 de la Ley General de la Administración Pública).-
+POR TANTO
+
+Se rechaza el veto interpuesto.
+
+Rose Mary Chambers Rivas
+
+Hubert Fernández Argüello Iris Rocío Rojas Morales
+
+VOTO SALVADO:
+
+Esta juzgadora se aparta del voto de mayoría que rechaza el veto interpuesto por el Nombre20665 de Pococí contra una disposición reglamentaria por los siguientes motivos:
+De acuerdo con el artículo 173 inciso 1) de la Constitución Política, el Nombre20665 Municipal puede controlar a través del veto, la actividad del Concejo Municipal cuyos acuerdos firmes debe ejecutar, lo que podría hacerle incurrir en responsabilidad, si el acto tuviere vicios de nulidad ( artículo 146 de la Ley General de la Administración Pública) y no hubiere hecho uso oportuno de tal instituto. El Código Municipal, en desarrollo de aquella norma del orden constitucional, indica expresamente -artículo 160- las materias que están excluidas del veto, a saber:
+a.-las no aprobadas definitivamente.
+b.- aquellos en que el Nombre20665 municipal tenga interés personal o directo
+c.-derogado
+d.- los que deba aprobar la Contraloría General de la República
+f.- Los de mero trámite o los de ratificación, confirmación o ejecución de otros anteriores.
+Esa norma no excluye de la inteposición del veto las disposiciones reglamentarias, limitación que, en contraste, el mismo Código establece para el "particular interesado" quien para impugnar una disposición de esta naturaleza debe acudir directamente a un proceso de conocimiento, sin necesidad de agotar la vío administrativa. En efecto, el numeral 154.d) del Código Municipal excluye los actos "reglamentarios" del recurso ordinario en sede administrativa y, por ende, la revisión de tal tipo de actos -para los particulares interesados- está excluido a través de la jerarquía impropia. En este supuesto el particular puede acudir directamente a la vía jurisdiccional, sin necesidad de agotar la vía ante este Tribunal. Ahora bien, estima esta juzgadora que al no incluir el legislador las normas reglamentarias como aquellas excluidas del veto, si corresponde a este Tribunal por la vía del veto presentado hacer el análisis correspondiente. Existe además, una clara razón de economía procesal para atender el veto del Nombre20665 contra una disposición reglamentaria. Debe tenerse en cuenta que, si el veto se interpuso en tiempo l a disposición vetada no está firme, en consecuencia, cualquier vicio que pueda ser detectado por la Alcaldía y por este Tribunal, podría ser corregido antes de que surta efectos generales para todos los administrados, resultando absolutamente contrario a los principios de celeridad procesal, el plantearse que el Nombre20665 tenga que esperar que la disposición surta todos su efectos para -en esa eventualidad- impugnarla a través de un proceso de conociento, posibilidad técnicamente inviable en tanto se enfrenta al principio procesal de derecho público según el cual un órgano de la administración -Nombre20665- no puede demandar a otro -Concejo- ante los tribunales ordinarios.
+Para esta juzgadora esta sección del Tribunal tiene amplia competencia para revisar una disposición reglamentaria o de carácter general no firme -como es el caso del Manual de Procedimientos aquí vetado- y lo propio sucede con aquellas materias antes encomendadas a procesos jurisdiccionales especiales - v.gr. tributario, contratación administrativa- , ya que la reforma introducida por ley Nº 8508 expresamente incluyó dentro de las asuntos en que es admisible el veto, aquellos asuntos; ello a pesar de que anteriormente estuvieron excluidas de tal instituto.
+En conclusión, estimo que el Código Municipal no ha excluido del veto la materia reglamentaria lo que incluye, en general, disposiciones de carácter general emitidas por el gobierrno local y, por tal motivo esta sección del Tribunal debe conocer el interpuesto por el Nombre20665 de Aguirre, por lo que ordena continuar con el trámite correspondiente.
+
+I. Rocío Rojas Morales
+
+Exp 09-896-1027-ca Veto
+Oscar Monge Maykall Dirección4361/
+Nombre35676

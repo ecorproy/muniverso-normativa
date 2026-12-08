@@ -16,7 +16,7 @@ descriptores: "Veto de acuerdo municipal, Municipalidad, Concejo municipal"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-479711"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Alcaldía; Desarrollo social, cultura y deporte; Ordenamiento territorial y urbanismo"
+fondo: "Veto y recursos contra acuerdos; Alcaldía; Desarrollo social, cultura y deporte; Ordenamiento territorial y urbanismo; Autonomía y régimen municipal"
 ---
 # Resolución N.° 2015-2010 — Tribunal Contencioso Administrativo Sección III
 
