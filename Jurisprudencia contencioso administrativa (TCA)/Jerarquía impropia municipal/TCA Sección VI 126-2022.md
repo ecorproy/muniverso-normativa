@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1166723"
 descargado: "2026-12-07"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento; Gestión ambiental; Empleo público municipal; Control interno, probidad y transparencia"
+fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento; Empleo público municipal; Gestión ambiental; Control interno, probidad y transparencia"
 
 ---
 # Resolución N.° 126-2022 — Tribunal Contencioso Administrativo Sección VI

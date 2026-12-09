@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1032087"
 descargado: "2026-12-08"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento; Contratación pública; Código de Trabajo; Organización administrativa"
+fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento; Código de Trabajo; Contratación pública; Organización administrativa"
 
 ---
 # Resolución N.° 35-2021 — Tribunal Contencioso Administrativo Sección VII
