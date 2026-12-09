@@ -1,0 +1,25 @@
+---
+numero: "R-DCP-SICOP-02154-2026"
+tipo: "Resolución de la División de Contratación Pública (recurso de objeción)"
+fecha: "24/11/2026"
+hora: "10:44"
+emisor: "Contraloría General de la República, División de Contratación Pública"
+institucion: "Municipalidad de Sarapiquí"
+materia: "Contratación pública (Recursos)"
+temas: "Malla perimetral del salón comunal de Finca Cuatro; Incompetencia de la Contraloría por el tipo de procedimiento o la cuantía; resultado: Rechazo de plano por inadmisibilidad"
+enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2026/SIGYD_D/SIGYD_D_2026020419.pdf"
+descargado: "2026-12-09"
+---
+# Resolución R-DCP-SICOP-02154-2026 de la Contraloría General de la República
+
+Recurso de objeción en el procedimiento de Municipalidad de Sarapiquí: malla perimetral del salón comunal de Finca Cuatro. Resultado: Rechazo de plano por inadmisibilidad.
+
+RESULTANDO
+
+I. La presente resolución se emite dentro del plazo de ley, y en su trámite se han observado las prescripciones legales y reglamentarias correspondientes.
+
+CONSIDERANDO
+
+SOBRE LA ADMISIBILIDAD: De conformidad con lo dispuesto en los artículos 95 inciso a) de la Ley General de Contratación Pública, 244 inciso c) y 254 del Reglamento a la Ley General de Contratación Pública, la Contraloría General de la República conocerá de los recursos de objeción interpuestos contra los pliegos de condiciones de las licitaciones mayores. En ese sentido, se tiene que la Administración ha promovido el procedimiento de licitación reducida No. 2026LD-000072-0002300005, por lo que este órgano contralor no cuenta con competencia para conocer el recurso, lo que trae como consecuencia su rechazo de plano. Finalmente, se hace ver al recurrente que en materia de contratación pública aplica el principio de taxatividad de los recursos, en el que los recursos aplicables al proceso son los expresamente dispuestos a nivel normativo, sea: objeción contra el pliego de condiciones y sus modificaciones, y apelación o revocatoria contra el acto final.
+
+Firmada digitalmente por Fernando Madrigal Morera.
