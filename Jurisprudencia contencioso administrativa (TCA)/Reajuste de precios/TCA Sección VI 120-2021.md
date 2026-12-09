@@ -29,7 +29,7 @@ DEMANDADO: Municipalidad de Cartago.
 No. 0120-2021-VI.
 
 TRIBUNAL CONTENCIOSO ADMINISTRATIVO, SECCIÓN SEXTA, SEGUNDO CIRCUITO JUDICIAL DE SAN JOSÉ. Goicoechea, a las 07 horas 20 minutos del dieciséis de septiembre del dos mil veintiuno.
-Proceso de conocimiento declarado de puro derecho establecido por la empresa denominada WPP Continental de Costa Rica S . A., cédula de personería jurídica CED9191, representada por su apoderado especial judicial, licenciado [nombre suprimido], carné CED8139, contra la Municipalidad de Cartago, representada en este proceso por su apoderada judicial, Licenciada Shirley Sánchez Garita, carné CED108819.
+Proceso de conocimiento declarado de puro derecho establecido por la empresa denominada WPP Continental de Costa Rica S . A., cédula de personería jurídica CED9191, representada por su apoderado especial judicial, licenciado [apoderado de la actora], carné CED8139, contra la Municipalidad de Cartago, representada en este proceso por su apoderada judicial, Licenciada Shirley Sánchez Garita, carné CED108819.
 RESULTANDO
 1.- En fecha 21 de febrero del 2020, la empresa accionante formula la demanda que ha dado origen al presente proceso para que, en lo medular, en sentencia se disponga: “ 1. Que la resolución administrativa de 9:00 horas del 27 de agosto de 2019, dictada por el Alcalde Municipal de Cartago, es absolutamente nula. 2. Que la Municipalidad debe pagar a mi representada los siguientes montos, en concepto de reajustes de precio e indexación (calculada al 17 de febrero de 2020):
 Fecha de la solicitud
