@@ -9,6 +9,7 @@ ultima_reforma: ""
 ente_emisor: ""
 fecha_norma: "15/11/2021"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=96025&param2=131677&param3=1"
+fuente_mtss: "https://drive.google.com/file/d/14R-VxkdjqXZLQqYLf4I9YGRN30qTHkYE/view"
 descargado: "2026-12-09"
 ---
 Decreto Ejecutivo 43365

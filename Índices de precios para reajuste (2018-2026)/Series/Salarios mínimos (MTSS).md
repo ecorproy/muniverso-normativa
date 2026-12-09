@@ -1,0 +1,27 @@
+---
+indice: "Salarios mínimos del sector privado: decretos y listas por ocupación"
+ente: "Ministerio de Trabajo y Seguridad Social (MTSS), Departamento de Salarios Mínimos"
+periodicidad: "anual (semestral en 2022)"
+uso_en_reajuste: "Mano de obra en bienes y servicios mientras no existan los nuevos índices (transitorio II del Decreto 44937); supletorio del índice de salarios mínimos nominales del BCCR"
+fuente: "Panel de datos de salarios mínimos del MTSS y la OIT (documentos en Google Drive del MTSS) y SINALEVI"
+panel: "https://mtss.go.cr/temas-laborales/salarios/salario_minimo.html"
+actualizado: "2026-12-09"
+---
+# Salarios mínimos · MTSS (2018-2026)
+
+Decretos de salarios mínimos del sector privado y listas de salarios mínimos por ocupación que publica el Departamento de Salarios Mínimos del MTSS en su panel de datos. Cada decreto enlaza su ficha en este repositorio, el PDF que difunde el MTSS y el texto en SINALEVI.
+
+| Vigencia | Decreto | Texto del MTSS | SINALEVI | Lista de salarios mínimos por ocupación |
+|---|---|---|---|---|
+| 2018 | [40743-MTSS](https://github.com/ecorproy/muniverso-normativa/blob/main/Leyes%20y%20decretos%20nacionales/Laboral/Decreto%20Ejecutivo%2040743.md) | [PDF](https://drive.google.com/file/d/1BSKpbB3TLUoW4oML-OTiHZvo7kc0tFra/view) | [norma](https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=85417&param2=126894&param3=1) | [2018](https://drive.google.com/file/d/1KiDhOSWlcxRQcboIZbarZnJ7eH0hL5Vr/view) |
+| 2019 | [41434-MTSS](https://github.com/ecorproy/muniverso-normativa/blob/main/Leyes%20y%20decretos%20nacionales/Laboral/Decreto%20Ejecutivo%2041434.md) | [PDF](https://drive.google.com/file/d/1j2KX7RiMf3ErpUeof1J5T_9z_SE_4h7q/view) | [norma](https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=87852&param2=118935&param3=1) | [2019](https://drive.google.com/file/d/1WjnxDMdtOq5H6Ekdst6bm7V-NsDNeGGq/view) |
+| 2020 | [42104-MTSS](https://github.com/ecorproy/muniverso-normativa/blob/main/Leyes%20y%20decretos%20nacionales/Laboral/Decreto%20Ejecutivo%2042104.md) | [PDF](https://drive.google.com/file/d/1pJNmBqYLgF58a4LryxAtKkloBuQTYCY2/view) | [norma](https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=90315&param2=123782&param3=1) | [2020](https://drive.google.com/file/d/1-UCPvc0-M5ppyA6NKgT2bpohOBk4wa8u/view) |
+| 2021 | [42748-MTSS](https://github.com/ecorproy/muniverso-normativa/blob/main/Leyes%20y%20decretos%20nacionales/Laboral/Decreto%20Ejecutivo%2042748.md) | [PDF](https://drive.google.com/file/d/1BEiQMzg7xFJMOGfZzBM3b3sxY4zAkXyf/view) | [norma](https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=93249&param2=128364&param3=1) | [2021](https://drive.google.com/file/d/1Sfy8ORZeeaZrhelmcLsKpKaK7pJWwidS/view) |
+| 2022-I semestre | [43365-MTSS](https://github.com/ecorproy/muniverso-normativa/blob/main/Leyes%20y%20decretos%20nacionales/Laboral/Decreto%20Ejecutivo%2043365.md) | [PDF](https://drive.google.com/file/d/14R-VxkdjqXZLQqYLf4I9YGRN30qTHkYE/view) | [norma](https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=96025&param2=131677&param3=1) | [2022-I semestre](https://drive.google.com/file/d/1aiPirArAKezxJUs0wnVgS4G3HvMIVFoK/view) |
+| 2022-II semestre | [43633-MTSS](https://github.com/ecorproy/muniverso-normativa/blob/main/Leyes%20y%20decretos%20nacionales/Laboral/Decreto%20Ejecutivo%2043633.md) | [PDF](https://drive.google.com/file/d/1vXbVTDTUnNF9bprRHlpyis4YR8ZeWhpu/view) | [norma](https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=97482&param2=134044&param3=1) | — |
+| 2023 | [43849-MTSS](https://github.com/ecorproy/muniverso-normativa/blob/main/Leyes%20y%20decretos%20nacionales/Laboral/Decreto%20Ejecutivo%2043849.md) | [PDF](https://drive.google.com/file/d/1J4sTuD6DouCzyb997sT0gyRCBQEIUpdP/view) | [norma](https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=98525&param2=139033&param3=1) | [2023](https://drive.google.com/file/d/1Xx7kUdqIUYruNFVaJDkhyBXqG_60gQnZ/view) |
+| 2024 | [44293-MTSS](https://github.com/ecorproy/muniverso-normativa/blob/main/Leyes%20y%20decretos%20nacionales/Laboral/Decreto%20Ejecutivo%2044293.md) | [PDF](https://drive.google.com/file/d/1Xobk10lgzdejm5bG6AoGG-XHqTOb6yfO/view) | [norma](https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=101042&param2=144102&param3=1) | [2024](https://drive.google.com/file/d/1wO-AY_t4B_ELNzeuPu3XBhBJ8hszzzpc/view) |
+| 2025 | [44756-MTSS](https://github.com/ecorproy/muniverso-normativa/blob/main/Leyes%20y%20decretos%20nacionales/Laboral/Decreto%20Ejecutivo%2044756.md) | [PDF](https://drive.google.com/file/d/1KQybP9EYE5aJ7oxEEQTwhpM1J-j8eV6u/view) | [norma](https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=103431&param2=148973&param3=1) | [2025-I semestre](https://drive.google.com/file/d/1wMKY6I_jXSrUtZ6jrhKmIlVP2ZCTvCi-/view) · [2025-II semestre](https://drive.google.com/file/d/1PS9rU1fia_KAdM3ofYEDo2F74SKlnavg/view) |
+| 2026 | [45303-MTSS](https://github.com/ecorproy/muniverso-normativa/blob/main/Leyes%20y%20decretos%20nacionales/Laboral/Decreto%20Ejecutivo%2045303.md) | [PDF](https://drive.google.com/file/d/1FGZA0lfvKnqtnGlcm_N7rt0ItGFg8oFv/view) | [norma](https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=105838&param2=148681&param3=1) | [2026](https://drive.google.com/file/d/1hTIxhJuf73bi58CdZvA2FyJxmDM9m9U_/view) |
+
+Pendientes: el Decreto 45944-MTSS, que fija los salarios mínimos desde el 1.º de enero de 2027, y la lista por ocupación del segundo semestre de 2022.

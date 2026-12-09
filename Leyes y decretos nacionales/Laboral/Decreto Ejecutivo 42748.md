@@ -9,6 +9,7 @@ ultima_reforma: ""
 ente_emisor: ""
 fecha_norma: "03/12/2020"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=93249&param2=128364&param3=1"
+fuente_mtss: "https://drive.google.com/file/d/1BEiQMzg7xFJMOGfZzBM3b3sxY4zAkXyf/view"
 descargado: "2026-12-09"
 ---
 Decreto Ejecutivo 42748

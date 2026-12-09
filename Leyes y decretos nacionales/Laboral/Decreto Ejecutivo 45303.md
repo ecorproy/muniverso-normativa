@@ -9,6 +9,7 @@ ultima_reforma: ""
 ente_emisor: "Poder Ejecu"
 fecha_norma: "08/11/2025"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=105838&param2=148681&param3=1"
+fuente_mtss: "https://drive.google.com/file/d/1FGZA0lfvKnqtnGlcm_N7rt0ItGFg8oFv/view"
 descargado: "2026-12-09"
 ---
 Decreto Ejecutivo 45303

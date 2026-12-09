@@ -9,6 +9,7 @@ ultima_reforma: ""
 ente_emisor: ""
 fecha_norma: "13/11/2017"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=85417&param2=126894&param3=1"
+fuente_mtss: "https://drive.google.com/file/d/1BSKpbB3TLUoW4oML-OTiHZvo7kc0tFra/view"
 descargado: "2026-12-09"
 ---
 Decreto Ejecutivo 40743

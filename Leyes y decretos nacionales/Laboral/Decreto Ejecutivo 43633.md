@@ -9,6 +9,7 @@ ultima_reforma: ""
 ente_emisor: ""
 fecha_norma: "11/07/2022"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=97482&param2=134044&param3=1"
+fuente_mtss: "https://drive.google.com/file/d/1vXbVTDTUnNF9bprRHlpyis4YR8ZeWhpu/view"
 descargado: "2026-12-09"
 ---
 Decreto Ejecutivo 43633

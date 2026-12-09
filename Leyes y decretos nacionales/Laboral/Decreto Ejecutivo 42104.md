@@ -9,6 +9,7 @@ ultima_reforma: ""
 ente_emisor: ""
 fecha_norma: "16/12/2019"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=90315&param2=123782&param3=1"
+fuente_mtss: "https://drive.google.com/file/d/1pJNmBqYLgF58a4LryxAtKkloBuQTYCY2/view"
 descargado: "2026-12-09"
 ---
 Decreto Ejecutivo 42104

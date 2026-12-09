@@ -9,6 +9,7 @@ ultima_reforma: ""
 ente_emisor: ""
 fecha_norma: "09/11/2023"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=101042&param2=144102&param3=1"
+fuente_mtss: "https://drive.google.com/file/d/1Xobk10lgzdejm5bG6AoGG-XHqTOb6yfO/view"
 descargado: "2026-12-09"
 ---
 Decreto Ejecutivo 44293

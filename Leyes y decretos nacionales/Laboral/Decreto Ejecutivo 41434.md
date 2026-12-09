@@ -9,6 +9,7 @@ ultima_reforma: ""
 ente_emisor: ""
 fecha_norma: "08/11/2018"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=87852&param2=118935&param3=1"
+fuente_mtss: "https://drive.google.com/file/d/1j2KX7RiMf3ErpUeof1J5T_9z_SE_4h7q/view"
 descargado: "2026-12-09"
 ---
 Decreto Ejecutivo 41434

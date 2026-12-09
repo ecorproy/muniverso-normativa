@@ -9,6 +9,7 @@ ultima_reforma: ""
 ente_emisor: ""
 fecha_norma: "21/11/2022"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=98525&param2=139033&param3=1"
+fuente_mtss: "https://drive.google.com/file/d/1J4sTuD6DouCzyb997sT0gyRCBQEIUpdP/view"
 descargado: "2026-12-09"
 ---
 Decreto Ejecutivo 43849

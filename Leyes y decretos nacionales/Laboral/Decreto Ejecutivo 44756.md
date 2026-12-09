@@ -9,6 +9,7 @@ ultima_reforma: ""
 ente_emisor: ""
 fecha_norma: "07/11/2024"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=103431&param2=148973&param3=1"
+fuente_mtss: "https://drive.google.com/file/d/1KQybP9EYE5aJ7oxEEQTwhpM1J-j8eV6u/view"
 descargado: "2026-12-09"
 ---
 Decreto Ejecutivo 44756
