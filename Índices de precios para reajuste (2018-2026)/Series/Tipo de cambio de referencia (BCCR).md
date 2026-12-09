@@ -5,8 +5,7 @@ periodicidad: "diaria"
 moneda: "colones por dólar estadounidense"
 uso_en_reajuste: "Conversión de costos en moneda extranjera; Directriz 044-H"
 cobertura: "2018-01-01 a 2026-12-09"
-enlace_compra: "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/124"
-enlace_venta: "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/125"
+enlace: "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/6?Cuadro=1"
 fuente_datos: "Portal de indicadores económicos del BCCR (sdd.bccr.fi.cr), descarga en CSV del 2026-12-09"
 actualizado: "2026-12-09"
 ---
@@ -14,7 +13,7 @@ actualizado: "2026-12-09"
 
 Tipo de cambio de referencia de compra y de venta, diario, tal como lo publica el Banco Central. La tabla muestra el dato del último día publicado de cada mes; la serie diaria completa está en el CSV.
 
-- Cuadros oficiales: [compra](https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/124) · [venta](https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/125)
+- Cuadro oficial: [https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/6?Cuadro=1](https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/6?Cuadro=1)
 - Serie diaria en CSV: [Tipo de cambio de referencia (BCCR).csv](https://github.com/ecorproy/muniverso-normativa/blob/main/%C3%8Dndices%20de%20precios%20para%20reajuste%20%282018-2026%29/Series/Tipo%20de%20cambio%20de%20referencia%20%28BCCR%29.csv)
 
 | Mes | Último día publicado | Compra | Venta |

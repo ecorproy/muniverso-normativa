@@ -5,7 +5,7 @@ periodicidad: "mensual"
 base: "2012=100"
 uso_en_reajuste: "Insumos manufacturados en colones (art. 9 del Decreto 44937)"
 cobertura: "2018-01 a 2026-11"
-enlace: "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/194"
+enlace: "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/194?Cuadro=49"
 fuente_datos: "Portal de indicadores económicos del BCCR (sdd.bccr.fi.cr), descarga en CSV del 2026-12-09"
 actualizado: "2026-12-09"
 ---
@@ -13,7 +13,7 @@ actualizado: "2026-12-09"
 
 Índice de precios al productor de la manufactura (IPP-MAN). Niveles y variaciones (2012=100). Datos tal como los descarga el portal de indicadores económicos del Banco Central, con fecha al cierre de cada periodo. Ningún valor fue calculado.
 
-- Cuadro oficial: [https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/194](https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/194)
+- Cuadro oficial: [https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/194?Cuadro=49](https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/194?Cuadro=49)
 - Serie completa en CSV: [IPP-MAN (BCCR).csv](https://github.com/ecorproy/muniverso-normativa/blob/main/%C3%8Dndices%20de%20precios%20para%20reajuste%20%282018-2026%29/Series/IPP-MAN%20%28BCCR%29.csv)
 
 | Fecha | Índice de precios al productor de la manufactura, nivel | Variación mensual (%) |

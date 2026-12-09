@@ -5,7 +5,7 @@ periodicidad: "trimestral"
 base: "2012=100"
 uso_en_reajuste: "Insumos de construcción por tipo de obra (art. 9 del Decreto 44937)"
 cobertura: "2018-03 a 2026-09"
-enlace: "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/209"
+enlace: "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/209?Cuadro=640"
 fuente_datos: "Portal de indicadores económicos del BCCR (sdd.bccr.fi.cr), descarga en CSV del 2026-12-09"
 actualizado: "2026-12-09"
 ---
@@ -13,7 +13,7 @@ actualizado: "2026-12-09"
 
 Índice de precios de insumos para la construcción (IPi-CTR): por tipo de obra. Niveles y variaciones (2012=100). Datos tal como los descarga el portal de indicadores económicos del Banco Central, con fecha al cierre de cada periodo. Ningún valor fue calculado.
 
-- Cuadro oficial: [https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/209](https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/209)
+- Cuadro oficial: [https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/209?Cuadro=640](https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/209?Cuadro=640)
 - Serie completa en CSV: [IPi-CTR por tipo de obra (BCCR).csv](https://github.com/ecorproy/muniverso-normativa/blob/main/%C3%8Dndices%20de%20precios%20para%20reajuste%20%282018-2026%29/Series/IPi-CTR%20por%20tipo%20de%20obra%20%28BCCR%29.csv)
 
 | Fecha | Vivienda de interés social, en concreto | Vivienda de interés social, prefabricada | Viviendaclase media | Viviendaclase alta | Bodega industrial | Nave industrial | Local comercial | Plaza comercial | Edificio (uso mixto residencial- comercial) |

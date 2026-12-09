@@ -5,7 +5,7 @@ periodicidad: "mensual"
 base: "2022=100"
 uso_en_reajuste: "Mano de obra por ocupación (transitorio II del Decreto 44937)"
 cobertura: "2018-01 a 2026-11"
-enlace: "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/1223"
+enlace: "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/1223?Cuadro=791"
 fuente_datos: "Portal de indicadores económicos del BCCR (sdd.bccr.fi.cr), descarga en CSV del 2026-12-09"
 actualizado: "2026-12-09"
 ---
@@ -13,7 +13,7 @@ actualizado: "2026-12-09"
 
 Índice de salarios mínimos nominales (ISMN): por ocupación. Niveles (2022=100). Datos tal como los descarga el portal de indicadores económicos del Banco Central, con fecha al cierre de cada periodo. Ningún valor fue calculado.
 
-- Cuadro oficial: [https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/1223](https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/1223)
+- Cuadro oficial: [https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/1223?Cuadro=791](https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/1223?Cuadro=791)
 - Serie completa en CSV: [ISMN por ocupación (BCCR).csv](https://github.com/ecorproy/muniverso-normativa/blob/main/%C3%8Dndices%20de%20precios%20para%20reajuste%20%282018-2026%29/Series/ISMN%20por%20ocupaci%C3%B3n%20%28BCCR%29.csv)
 
 | Fecha | No calificado | Semicalificado | Calificado | Especializado | No calificado genérico | Semicalificado genérico | Calificado genérico | Técnico medio en educación diversificada | Especializado genérico | Técnico en educación superior | Diplomado de educación superior |

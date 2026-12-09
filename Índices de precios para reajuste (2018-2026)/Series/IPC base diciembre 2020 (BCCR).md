@@ -5,7 +5,7 @@ periodicidad: "mensual"
 base: "Diciembre 2020=100"
 uso_en_reajuste: "IPC republicado por el BCCR, base diciembre 2020 (hasta octubre 2026)"
 cobertura: "2018-01 a 2026-10"
-enlace: "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/2035"
+enlace: "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/2035?Cuadro=51"
 fuente_datos: "Portal de indicadores económicos del BCCR (sdd.bccr.fi.cr), descarga en CSV del 2026-12-09"
 actualizado: "2026-12-09"
 ---
@@ -13,7 +13,7 @@ actualizado: "2026-12-09"
 
 Índice de precios al consumidor (IPC). Niveles y variaciones, (Diciembre 2020=100). Datos tal como los descarga el portal de indicadores económicos del Banco Central, con fecha al cierre de cada periodo. Ningún valor fue calculado.
 
-- Cuadro oficial: [https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/2035](https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/2035)
+- Cuadro oficial: [https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/2035?Cuadro=51](https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/2035?Cuadro=51)
 - Serie completa en CSV: [IPC base diciembre 2020 (BCCR).csv](https://github.com/ecorproy/muniverso-normativa/blob/main/%C3%8Dndices%20de%20precios%20para%20reajuste%20%282018-2026%29/Series/IPC%20base%20diciembre%202020%20%28BCCR%29.csv)
 
 | Fecha | IPC, nivel | IPC, variación mensual (%) |

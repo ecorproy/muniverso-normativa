@@ -5,7 +5,7 @@ periodicidad: "mensual"
 base: "Junio 2026=100"
 uso_en_reajuste: "IPC republicado por el BCCR; serie continua para costos indirectos"
 cobertura: "2018-01 a 2026-11"
-enlace: "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/969"
+enlace: "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/969?Cuadro=1016"
 fuente_datos: "Portal de indicadores económicos del BCCR (sdd.bccr.fi.cr), descarga en CSV del 2026-12-09"
 actualizado: "2026-12-09"
 ---
@@ -13,7 +13,7 @@ actualizado: "2026-12-09"
 
 Índice de precios al consumidor (IPC). Niveles y variaciones, (Junio 2026=100). Datos tal como los descarga el portal de indicadores económicos del Banco Central, con fecha al cierre de cada periodo. Ningún valor fue calculado.
 
-- Cuadro oficial: [https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/969](https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/969)
+- Cuadro oficial: [https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/969?Cuadro=1016](https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/969?Cuadro=1016)
 - Serie completa en CSV: [IPC base junio 2026 enlazado (BCCR).csv](https://github.com/ecorproy/muniverso-normativa/blob/main/%C3%8Dndices%20de%20precios%20para%20reajuste%20%282018-2026%29/Series/IPC%20base%20junio%202026%20enlazado%20%28BCCR%29.csv)
 
 | Fecha | Indice de Precios al Consumidor (IPC), (Junio 2026 = 100) | Índice de Precios al Consumidor (Junio 2026 = 100) variación mensual |

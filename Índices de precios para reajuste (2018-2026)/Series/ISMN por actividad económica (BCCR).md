@@ -5,7 +5,7 @@ periodicidad: "mensual"
 base: "2022=100"
 uso_en_reajuste: "Mano de obra por actividad (transitorio II del Decreto 44937)"
 cobertura: "2018-01 a 2026-11"
-enlace: "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/1222"
+enlace: "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/1222?Cuadro=789"
 fuente_datos: "Portal de indicadores económicos del BCCR (sdd.bccr.fi.cr), descarga en CSV del 2026-12-09"
 actualizado: "2026-12-09"
 ---
@@ -13,7 +13,7 @@ actualizado: "2026-12-09"
 
 Índice de salarios mínimos nominales (ISMN): por actividad económica. Niveles (2022=100). Datos tal como los descarga el portal de indicadores económicos del Banco Central, con fecha al cierre de cada periodo. Ningún valor fue calculado.
 
-- Cuadro oficial: [https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/1222](https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/1222)
+- Cuadro oficial: [https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/1222?Cuadro=789](https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/1222?Cuadro=789)
 - Serie completa en CSV: [ISMN por actividad económica (BCCR).csv](https://github.com/ecorproy/muniverso-normativa/blob/main/%C3%8Dndices%20de%20precios%20para%20reajuste%20%282018-2026%29/Series/ISMN%20por%20actividad%20econ%C3%B3mica%20%28BCCR%29.csv)
 
 | Fecha | Agropecuario | Manufactura | Electricidad y agua | Construcción | Comercio | Transporte y almacenamiento | Servicios (total) | Alojamiento y servicios de comida | Enseñanza y salud | Servicios financieras | Otros servicios |

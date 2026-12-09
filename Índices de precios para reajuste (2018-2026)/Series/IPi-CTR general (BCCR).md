@@ -5,7 +5,7 @@ periodicidad: "trimestral"
 base: "2012=100"
 uso_en_reajuste: "Insumos de construcción privada (art. 9 del Decreto 44937)"
 cobertura: "2018-03 a 2026-09"
-enlace: "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/208"
+enlace: "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/208?Cuadro=50"
 fuente_datos: "Portal de indicadores económicos del BCCR (sdd.bccr.fi.cr), descarga en CSV del 2026-12-09"
 actualizado: "2026-12-09"
 ---
@@ -13,7 +13,7 @@ actualizado: "2026-12-09"
 
 Índice de precios de insumos para la construcción (IPi-CTR). Niveles y variaciones (2012=100). Datos tal como los descarga el portal de indicadores económicos del Banco Central, con fecha al cierre de cada periodo. Ningún valor fue calculado.
 
-- Cuadro oficial: [https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/208](https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/208)
+- Cuadro oficial: [https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/208?Cuadro=50](https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/208?Cuadro=50)
 - Serie completa en CSV: [IPi-CTR general (BCCR).csv](https://github.com/ecorproy/muniverso-normativa/blob/main/%C3%8Dndices%20de%20precios%20para%20reajuste%20%282018-2026%29/Series/IPi-CTR%20general%20%28BCCR%29.csv)
 
 | Fecha | Nivel | Variación trimestral (%) |
