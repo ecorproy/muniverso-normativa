@@ -6,12 +6,13 @@ moneda: "colones por litro"
 uso_en_reajuste: "Costos de combustible en contratos de obra y servicios; complementa el índice de combustibles del INEC"
 cobertura: "fijación vigente al 1 de enero de 2018 (21 de diciembre de 2017) hasta la que rige desde el 8 de diciembre de 2026"
 fuente: "RECOPE, archivo «Precios históricos consumidor final, enero 1994 a la fecha»"
-fuente_oficial: "https://www.recope.go.cr/productos/precios-nacionales/tabla-precios/"
+fuente_oficial: "https://www.recope.go.cr/wp-content/uploads/2026/12/PRECIOS-HISTORICOS-CONSUMIDOR-FINAL.xls"
+publicaciones: "https://www.recope.go.cr/productos/precios-nacionales/publicaciones-de-variacion-de-precios/"
 actualizado: "2026-12-09"
 ---
 # Precios de los combustibles · RECOPE (2018-2026)
 
-Cada fila es una fijación de precios, con la fecha en que rige y el número de La Gaceta donde se publicó, tal como las registra RECOPE en su archivo de precios históricos. Para cada producto el archivo trae tres columnas: precio en plantel, impuesto único y precio al consumidor final. El precio en plantel no incluye el margen de comercialización promedio de las estaciones de servicio.
+Cada fila es una fijación de precios, con la fecha en que rige y el número de La Gaceta donde se publicó, tal como las registra RECOPE en su [archivo de precios históricos](https://www.recope.go.cr/wp-content/uploads/2026/12/PRECIOS-HISTORICOS-CONSUMIDOR-FINAL.xls). Las resoluciones de cada variación están en [Publicaciones de variación de precios](https://www.recope.go.cr/productos/precios-nacionales/publicaciones-de-variacion-de-precios/). Para cada producto el archivo trae tres columnas: precio en plantel, impuesto único y precio al consumidor final. El precio en plantel no incluye el margen de comercialización promedio de las estaciones de servicio.
 
 - [Todas las fijaciones (CSV)](https://github.com/ecorproy/muniverso-normativa/blob/main/%C3%8Dndices%20de%20precios%20para%20reajuste%20%282018-2026%29/Series/Combustibles%20-%20precios%20hist%C3%B3ricos%20%28RECOPE%29.csv): plantel, impuesto único y consumidor final de los siete productos, y los precios para pescadores.
 - [Precio vigente al cierre de cada mes (CSV)](https://github.com/ecorproy/muniverso-normativa/blob/main/%C3%8Dndices%20de%20precios%20para%20reajuste%20%282018-2026%29/Series/Combustibles%20-%20precio%20vigente%20al%20cierre%20de%20mes%20%28RECOPE%29.csv): la fijación que regía el último día de cada mes, de enero 2018 a diciembre 2026, sin promedios ni cálculos.
