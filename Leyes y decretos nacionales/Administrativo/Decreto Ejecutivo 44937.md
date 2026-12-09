@@ -8,7 +8,8 @@ fecha_version: "29/01/2025"
 ultima_reforma: ""
 ente_emisor: "Poder Ejecutivo"
 fecha_norma: "29/01/2025"
-enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=104169&param2=145476&param3=1"
+enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=104169&param2=145476&param3=3&param4=2"
+edicion_con_formulas: "https://www.hacienda.go.cr/docs/1.REGLAMENTODEREAJUSTEDEPRECIOS.pdf"
 descargado: "2026-12-09"
 ---
 Decreto Ejecutivo 44937
@@ -1475,3 +1476,24 @@ Ficha Artículo 3 Transitorio
 **Artículo 66. **Vigencia. El presente reglamento rige cuatro meses después de su publicación en el diario oficial La Gaceta.
 
 Dado en la Presidencia de la República, San José, a los veintinueve días del mes de enero del dos mil veinticinco.
+
+## Anexo: fórmulas del reglamento
+
+El texto de SINALEVI no reproduce las fórmulas, que se publicaron como imágenes. Se transcriben de la edición del reglamento publicada por el Ministerio de Hacienda (enlace en `edicion_con_formulas`). Notación: ΔI = (I del mes calendario específico ÷ I del mes de la oferta) − 1; ΔI* = (I del mes en que se efectuó el pago anticipado ÷ I del mes de la oferta) − 1.
+
+**Artículo 15 (estructura de precio).** PC = Σ CD_m + Σ CD_i + Σ CD_s + Σ CI_m + Σ CI_i + Σ CAD + U + I, en valores absolutos; y 100 % = Σ CD_Pm + Σ CD_Pi + Σ CD_Ps + Σ CI_Pm + Σ CI_Pi + Σ CAD_P + U_p + I_p, en valores porcentuales con dos decimales.
+
+**Artículo 25 (reajuste del precio unitario).** R_PC = PC × [ Σ CD_Pm·ΔI_Mod + Σ CD_Pi·ΔI_Ind + Σ CD_Ps·ΔI_IPG + Σ CI_Pm·ΔI_Moi + Σ CI_Pi·ΔI_Ini ], con ponderaciones en decimal de cuatro dígitos. El artículo 51 (revisión) tiene la misma fórmula.
+
+**Artículo 27 (con pago anticipado de los costos directos de los insumos, mientras se amortiza).** R_PCa = PC × [ Σ CD_Pm·ΔI_Mod + ((Σ CD_Pi) − a)·Σ(CDa_Pi·ΔI_Ind) + Σ CD_Ps·ΔI_IPG + Σ CI_Pm·ΔI_Moi + Σ CI_Pi·ΔI_Ini ], donde a es el porcentaje del pago anticipado sobre el monto contractual y las CDa_Pi suman 100 % de los costos directos de insumos. El artículo 53 tiene la misma fórmula.
+
+**Artículo 28 (con pago anticipado excepcional, mientras se amortiza).** R_PCae = PC × [ ((Σ CD_Pm) − a_dm)·FV_CDm + ((Σ CD_Pi) − a_di)·FV_CDi + ((Σ CD_Ps) − a_ds)·FV_CDs + ((Σ CI_Pm) − a_im)·FV_CIm + ((Σ CI_Pi) − a_ii)·FV_CIi ], donde cada FV es la suma de las ponderaciones internas del componente (100 %) por la variación de sus índices, y a_dm + a_di + a_ds + a_im + a_ii = porcentaje del pago anticipado sobre el monto contractual. El artículo 54 tiene la misma fórmula.
+
+**Artículo 29 (reajuste del pago anticipado de los insumos, una sola vez).** R_A = a × Mrp × Σ(CDa_Pi·ΔI*_Ind), donde Mrp = precio unitario × cantidad total del renglón. El artículo 55 tiene la misma fórmula.
+
+**Artículo 30 (reajuste del pago anticipado excepcional, una sola vez).** R_Ae = a × Mrp × [ Σ CDe_Pm·ΔI*_Mod + Σ CDe_Pi·ΔI*_Ind + Σ CDe_Ps·ΔI*_IPG + Σ CIe_Pm·ΔI*_Moi + Σ CIe_Pi·ΔI*_Ini ], donde las CDe y CIe son las ponderaciones de cada costo cubierto respecto del total de costos cubiertos (suman 100 %) y valen cero en los costos no cubiertos. El artículo 56 tiene la misma fórmula.
+
+**Artículo 32 (reajuste de la estimación de avance).** R_re = Σ (R_PCc × C_c), donde R_PCc es el reajuste unitario del mes que corresponde según la condición de ejecución (a tiempo o adelantada: mes de ejecución; atrasada por el contratista: mes programado) y C_c la cantidad aprobada. El artículo 57 tiene la misma fórmula para las valoraciones de pago.
+
+**Artículo 35 (método analítico-documental).** R_i = P_if − P_io, donde P_if es el precio unitario del insumo o servicio en la fecha de compra y P_io en la fecha de la oferta; R_i se multiplica por la cantidad aprobada en la estimación. El artículo 60 tiene la misma fórmula.
+
