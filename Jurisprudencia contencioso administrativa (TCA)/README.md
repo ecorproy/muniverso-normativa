@@ -5,7 +5,7 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 1152 · actualizado 2026-12-09
+Total: 1153 · actualizado 2026-12-09
 
 ### Veto municipal (363)
 
