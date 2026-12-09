@@ -6,7 +6,7 @@ bases: "febrero 2025 = 100"
 uso_en_reajuste: "Grupos de insumos y servicios de obra pública (art. 14 Decreto 33114 reformado; Decreto 44937)"
 contenido: "variación porcentual mensual publicada; los niveles están en los cuadros oficiales del INEC"
 cobertura: "marzo 2025 a octubre 2026"
-metodologia: "https://admin.inec.cr/sites/default/files/2025-04/meeconomipconsbasefebrero2025.pdf"
+metodologia: "https://stinecdtiprod01.blob.core.windows.net/inec/admin.inec.cr/2025-04/meeconomipconsbasefebrero2025.pdf"
 actualizado: "2026-12-09"
 ---
 # Índices de precios por insumos para obras de infraestructura · INEC (base febrero 2025)

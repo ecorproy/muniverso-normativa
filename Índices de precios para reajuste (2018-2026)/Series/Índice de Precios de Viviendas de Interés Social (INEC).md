@@ -5,7 +5,7 @@ periodicidad: "mensual"
 bases: "febrero 2012 = 100 (hasta enero 2025); febrero 2025 = 100 (desde febrero 2025)"
 uso_en_reajuste: "Insumos directos de vivienda de interés social (art. 13 Decreto 33114 reformado); índices de edificaciones del Decreto 44937"
 cobertura: "niveles publicados en comunicados localizados entre noviembre 2019 y octubre 2026"
-metodologia: "https://admin.inec.cr/sites/default/files/2025-04/meeconomipconsbasefebrero2025.pdf"
+metodologia: "https://stinecdtiprod01.blob.core.windows.net/inec/admin.inec.cr/2025-04/meeconomipconsbasefebrero2025.pdf"
 actualizado: "2026-12-09"
 ---
 # Índice de Precios de Viviendas de Interés Social · INEC
