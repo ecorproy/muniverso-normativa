@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-524485"
 descargado: "2026-12-06"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo; Catastro, valoración y bienes inmuebles; Alcaldía; Tributación municipal"
+fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo; Alcaldía; Catastro, valoración y bienes inmuebles; Tributación municipal"
 
 ---
 # Resolución N.° 346-2011 — Tribunal Contencioso Administrativo Sección III

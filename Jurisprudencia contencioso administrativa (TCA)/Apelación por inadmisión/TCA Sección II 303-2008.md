@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-418061"
 descargado: "2026-12-05"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Legalidad, reglamentos y procedimiento; Empleo público municipal"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Empleo público municipal; Legalidad, reglamentos y procedimiento"
 
 ---
 # Resolución N.° 303-2008 — Tribunal Contencioso Administrativo Sección II

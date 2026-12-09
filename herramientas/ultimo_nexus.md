@@ -1,43 +1,38 @@
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 3296-1999.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 1333-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 1-2023.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 7935-2003.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 1425-2020.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 1235-2011.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 1235-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección VI 3340-2010.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 1028-2000.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos del alcalde/TCA Sección III 287-2022.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 11843-2018.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 10530-2013.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 38191-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 6866-2024.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 11669-2009.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 7734-2005.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 5489-2009.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 1215-2010.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 1215-2010.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 721-2022.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 4122-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección I 21-2008.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 18-2020.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 16-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 6223-1996.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 8002-1997.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección I 235-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección I 125-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 3141-2018.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección I 569-2010.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección II 295-2013.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 11550-2000.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 3465-2009.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 10130-2007.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 5248-1996.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 9-2024.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 6003-2002.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 8551-1999.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 1548-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección I 355-2010.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 10799-2005.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 7174-2004.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 145-2005.md
+- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 1199-2013.md
+- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 1199-2013.md
+(pausa de 2 minutos: document: sin conexión (timed out))
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 4477-2007.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 7261-1994.md
+- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 1137-2019.md
+- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 195-2018.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección I 390-2011.md
+(pausa de 2 minutos: document: sin conexión (timed out))
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 1875-1999.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección I 273-2011.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección I 356-2010.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección I 213-2008.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección II 53-2013.md
+(pausa de 2 minutos: document: sin conexión (timed out))
+- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 1006-2024.md
+- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 745-2008.md
+- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 745-2008.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 4060-2001.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 13634-2004.md
+(pausa de 2 minutos: document: sin conexión (timed out))
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 9067-1999.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 2797-1998.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 10748-2018.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 1196-2016.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 904-1999.md
+(pausa de 2 minutos: document: sin conexión (timed out))
+- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 531-2000.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 426-2007.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección I 45-2013.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección I 607-2010.md
+(pausa de 2 minutos: document: sin conexión (timed out))
 
-Sentencias nuevas: 40
-Fin: límite de la tanda
+Sentencias nuevas: 29
+Fin: document: no devolvió datos (posible verificación del sitio)
