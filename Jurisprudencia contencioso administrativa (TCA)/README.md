@@ -5,7 +5,7 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 1173 · actualizado 2026-12-09
+Total: 1175 · actualizado 2026-12-09
 
 ### Veto municipal (363)
 
@@ -1037,12 +1037,14 @@ Total: 1173 · actualizado 2026-12-09
 | [TCA Sección III 3151-1994](Apelación%20por%20inadmisión/TCA%20Sección%20III%203151-1994.md) | 1994-11-08 | Parrita | Con lugar (se acoge) | 940009590161CA |
 | [TCA Sección III 2667-1994](Apelación%20por%20inadmisión/TCA%20Sección%20III%202667-1994.md) | 1994-06-28 | San Pablo | Sin lugar (se rechaza o confirma) | 940005500161CA |
 
-### Jerarquía impropia municipal (168)
+### Jerarquía impropia municipal (170)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
-| [TCA 5083-2026](Jerarquía%20impropia%20municipal/TCA%205083-2026.md) | 2026-07-28 |  | Con lugar (se acoge) | 200050511027CA |
-| [TCA 4640-2026](Jerarquía%20impropia%20municipal/TCA%204640-2026.md) | 2026-07-13 | Alajuela | Con lugar (se acoge) | 210019221027CA |
+| [TCA 6039-2026](Reajuste%20de%20precios/TCA%206039-2026.md) | 2026-08-28 |  | Sin lugar | 21-001672-1027-CA |
+| [TCA Sección II 5769-2026](Reajuste%20de%20precios/TCA%20Sección%20II%205769-2026.md) | 2026-08-20 |  | Actividad procesal defectuosa | 25-003551-1027-CA |
+| [TCA 5083-2026](Reajuste%20de%20precios/TCA%205083-2026.md) | 2026-07-28 |  | Sin lugar | 20-005051-1027-CA |
+| [TCA Sección IX 4640-2026](Reajuste%20de%20precios/TCA%20Sección%20IX%204640-2026.md) | 2026-07-13 |  | Sin lugar | 21-001922-1027-CA |
 | [TCA 4495-2026](Reajuste%20de%20precios/TCA%204495-2026.md) | 2026-07-07 |  | Con lugar parcialmente | 24-005606-1027-CA |
 | [TCA 3255-2026](Reajuste%20de%20precios/TCA%203255-2026.md) | 2026-05-21 |  | Con lugar parcialmente | 17-001883-1027-CA |
 | [TCA 3759-2026](Jerarquía%20impropia%20municipal/TCA%203759-2026.md) | 2026-06-09 |  | Sin lugar (se rechaza o confirma) | 240002841557LA |
@@ -1066,7 +1068,7 @@ Total: 1173 · actualizado 2026-12-09
 | [TCA 3848-2025](Jerarquía%20impropia%20municipal/TCA%203848-2025.md) | 2025-04-24 |  | Otro | 230020941027CA |
 | [TCA 3505-2025](Jerarquía%20impropia%20municipal/TCA%203505-2025.md) | 2025-04-08 | Nicoya | Rechazo de plano | 250015571027CA |
 | [TCA 2340-2025](Jerarquía%20impropia%20municipal/TCA%202340-2025.md) | 2025-03-10 | Coto Brus | Sin lugar (se rechaza o confirma) | 240082421027CA |
-| [TCA 1662-2025](Jerarquía%20impropia%20municipal/TCA%201662-2025.md) | 2025-02-25 |  | Con lugar (se acoge) | 200029081027CA |
+| [TCA 1662-2025](Reajuste%20de%20precios/TCA%201662-2025.md) | 2025-02-25 |  | Sin lugar (casada por la Sala Primera, voto N.° 1666-2026) | 20-002908-1027-CA |
 | [TCA Sección III 719-2025](Reajuste%20de%20precios/TCA%20Sección%20III%20719-2025.md) | 2025-01-31 |  | Con lugar parcialmente | 20-002522-1027-CA |
 | [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 33-2025](Jerarquía%20impropia%20municipal/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2033-2025.md) | 2025-01-29 | Escazú | Otro | 240068401027CA |
 | [TCA 9678-2024](Jerarquía%20impropia%20municipal/TCA%209678-2024.md) | 2024-12-19 | Garabito | Sin lugar (se rechaza o confirma) | 240036381027CA |

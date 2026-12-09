@@ -240,3 +240,9 @@ Votos que Edward Cortés García aportó desde NexusPJ mientras se escribían lo
 | [2005-012698](Sentencia%202005-012698.md) | 2005-09-14 | 05-009165-0007-CO | la Municipalidad de Santa Ana y el Ministerio de Salud (ruido de un bar y discoteca temporal en las fiestas cívicas; aportado el 23 de noviembre de 2026) | Con lugar |
 | [2007-009162](Sentencia%202007-009162.md) | 2007-06-26 | 06-015495-0007-CO | la Municipalidad de Flores y el Área Rectora de Salud de Belén-Flores (ruido de un bar y una sala de eventos; aportado el 23 de noviembre de 2026) | Con lugar |
 | [2010-010119](Sentencia%202010-010119.md) | 2010-06-11 | 10-006097-0007-CO | la Municipalidad de Atenas y el Área Rectora de Salud de Atenas (ruido de una discoteca; orden de fijar horario; aportado el 23 de noviembre de 2026) | Con lugar |
+
+## Aportadas por Edward Cortés García (9 de diciembre de 2026)
+
+| Voto | Fecha | Expediente | Contra | Resultado |
+|---|---|---|---|---|
+| [2026-035744](Sentencia%202026-035744.md) | 17-09-2026 | 26-028987-0007-CO | Municipalidad de Puerto Jiménez | Sin lugar el amparo por la demora del Concejo en aprobar la decisión inicial de pavimentación de una calle; nota a las autoridades recurridas (considerando III) y nota del magistrado Salazar Alvarado |
