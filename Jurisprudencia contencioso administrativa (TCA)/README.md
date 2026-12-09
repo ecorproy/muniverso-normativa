@@ -1044,12 +1044,13 @@ Total: 1173 · actualizado 2026-12-09
 | [TCA 5083-2026](Jerarquía%20impropia%20municipal/TCA%205083-2026.md) | 2026-07-28 |  | Con lugar (se acoge) | 200050511027CA |
 | [TCA 4640-2026](Jerarquía%20impropia%20municipal/TCA%204640-2026.md) | 2026-07-13 | Alajuela | Con lugar (se acoge) | 210019221027CA |
 | [TCA 4495-2026](Reajuste%20de%20precios/TCA%204495-2026.md) | 2026-07-07 |  | Con lugar parcialmente | 24-005606-1027-CA |
+| [TCA 3255-2026](Reajuste%20de%20precios/TCA%203255-2026.md) | 2026-05-21 |  | Con lugar parcialmente | 17-001883-1027-CA |
 | [TCA 3759-2026](Jerarquía%20impropia%20municipal/TCA%203759-2026.md) | 2026-06-09 |  | Sin lugar (se rechaza o confirma) | 240002841557LA |
 | [TCA 3061-2026](Jerarquía%20impropia%20municipal/TCA%203061-2026.md) | 2026-05-14 | Atenas | Otro | 250082671027CA |
 | [TCA 2663-2026](Jerarquía%20impropia%20municipal/TCA%202663-2026.md) | 2026-04-29 | Carrillo | Sin lugar (se rechaza o confirma) | 250013561027CA |
 | [TCA 2392-2026](Jerarquía%20impropia%20municipal/TCA%202392-2026.md) | 2026-04-20 | Montes de Oro | Rechazo de plano | 240091561027CA |
 | [TCA 1998-2026](Jerarquía%20impropia%20municipal/TCA%201998-2026.md) | 2026-03-27 |  | Otro | 230020941027CA |
-| [TCA 237-2026](Reajuste%20de%20precios/TCA%20237-2026.md) | 2026-01-13 |  | Con lugar (se acoge) | 190055471027CA |
+| [TCA 237-2026](Reajuste%20de%20precios/TCA%20237-2026.md) | 2026-01-13 |  | Sin lugar | 19-005547-1027-CA |
 | [TCA 11412-2025](Jerarquía%20impropia%20municipal/TCA%2011412-2025.md) | 2025-12-18 |  | Con lugar (se acoge) | 230002941125LA |
 | [TCA 10964-2025](Jerarquía%20impropia%20municipal/TCA%2010964-2025.md) | 2025-11-27 | Moravia | Rechazo de plano | 250024301027CA |
 | [TCA 9936-2025](Jerarquía%20impropia%20municipal/TCA%209936-2025.md) | 2025-10-16 | Escazú | Con lugar (se acoge) | 110062171027CA |
@@ -1066,7 +1067,7 @@ Total: 1173 · actualizado 2026-12-09
 | [TCA 3505-2025](Jerarquía%20impropia%20municipal/TCA%203505-2025.md) | 2025-04-08 | Nicoya | Rechazo de plano | 250015571027CA |
 | [TCA 2340-2025](Jerarquía%20impropia%20municipal/TCA%202340-2025.md) | 2025-03-10 | Coto Brus | Sin lugar (se rechaza o confirma) | 240082421027CA |
 | [TCA 1662-2025](Jerarquía%20impropia%20municipal/TCA%201662-2025.md) | 2025-02-25 |  | Con lugar (se acoge) | 200029081027CA |
-| [TCA Sección III 719-2025](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20719-2025.md) | 2025-01-31 |  | Con lugar (se acoge) | 200025221027CA |
+| [TCA Sección III 719-2025](Reajuste%20de%20precios/TCA%20Sección%20III%20719-2025.md) | 2025-01-31 |  | Con lugar parcialmente | 20-002522-1027-CA |
 | [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 33-2025](Jerarquía%20impropia%20municipal/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2033-2025.md) | 2025-01-29 | Escazú | Otro | 240068401027CA |
 | [TCA 9678-2024](Jerarquía%20impropia%20municipal/TCA%209678-2024.md) | 2024-12-19 | Garabito | Sin lugar (se rechaza o confirma) | 240036381027CA |
 | [TCA Sección II 9419-2024](Jerarquía%20impropia%20municipal/TCA%20Sección%20II%209419-2024.md) | 2024-12-12 |  | Otro | 230076191027CA |
