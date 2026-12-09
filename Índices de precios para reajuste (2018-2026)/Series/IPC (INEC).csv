@@ -30,24 +30,24 @@ mes,nivel,base,variacion_mensual_%,origen,fuente_oficial
 2020-05,105.880,junio 2015,,nivel publicado,https://admin.inec.cr/sites/default/files/2022-09/coeconomipc052020-01.pdf
 2020-06,105.857,junio 2015,,nivel publicado,https://admin.inec.cr/sites/default/files/2022-09/coeconomipc062020-01.pdf
 2020-07,106.127,junio 2015,,nivel publicado,https://admin.inec.cr/sites/default/files/2022-09/coeconomipc072020-01.pdf
-2020-08,,,,no localizado,
+2020-08,99.124,diciembre 2020 (serie enlazada por el BCCR),-0.004,"nivel publicado por el BCCR (IPC base diciembre 2020, serie del INEC)",https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/2035
 2020-09,106.412,junio 2015,,nivel del mes anterior en el comunicado siguiente,https://admin.inec.cr/sites/default/files/2022-08/coeconomipc102020-01.pdf
 2020-10,106.497,junio 2015,,nivel publicado,https://admin.inec.cr/sites/default/files/2022-08/coeconomipc102020-01.pdf
-2020-11,,,,no localizado,
-2020-12,,,,no localizado,
-2021-01,,,,no localizado,
-2021-02,,,,no localizado,
-2021-03,,,,no localizado,
-2021-04,,,,no localizado,
+2020-11,99.474,diciembre 2020 (serie enlazada por el BCCR),0.001,"nivel publicado por el BCCR (IPC base diciembre 2020, serie del INEC)",https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/2035
+2020-12,100.000,diciembre 2020,0.528,"nivel publicado por el BCCR (IPC base diciembre 2020, serie del INEC)",https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/2035
+2021-01,100.177,diciembre 2020,0.177,"nivel publicado por el BCCR (IPC base diciembre 2020, serie del INEC)",https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/2035
+2021-02,99.921,diciembre 2020,-0.255,"nivel publicado por el BCCR (IPC base diciembre 2020, serie del INEC)",https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/2035
+2021-03,99.949,diciembre 2020,0.028,"nivel publicado por el BCCR (IPC base diciembre 2020, serie del INEC)",https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/2035
+2021-04,100.238,diciembre 2020,0.289,"nivel publicado por el BCCR (IPC base diciembre 2020, serie del INEC)",https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/2035
 2021-05,100.223,diciembre 2020,,nivel del mes anterior en el comunicado siguiente,https://admin.inec.cr/sites/default/files/2022-08/coeconomipc062021-01.pdf
 2021-06,100.762,diciembre 2020,,nivel publicado,https://admin.inec.cr/sites/default/files/2022-08/coeconomipc062021-01.pdf
-2021-07,,,,no localizado,
-2021-08,,,,no localizado,
-2021-09,,,,no localizado,
-2021-10,,,,no localizado,
-2021-11,,,,no localizado,
-2021-12,,,,no localizado,
-2022-01,,,,no localizado,
+2021-07,100.555,diciembre 2020,-0.205,"nivel publicado por el BCCR (IPC base diciembre 2020, serie del INEC)",https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/2035
+2021-08,100.833,diciembre 2020,0.277,"nivel publicado por el BCCR (IPC base diciembre 2020, serie del INEC)",https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/2035
+2021-09,101.467,diciembre 2020,0.629,"nivel publicado por el BCCR (IPC base diciembre 2020, serie del INEC)",https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/2035
+2021-10,101.964,diciembre 2020,0.489,"nivel publicado por el BCCR (IPC base diciembre 2020, serie del INEC)",https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/2035
+2021-11,102.802,diciembre 2020,0.823,"nivel publicado por el BCCR (IPC base diciembre 2020, serie del INEC)",https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/2035
+2021-12,103.299,diciembre 2020,0.483,"nivel publicado por el BCCR (IPC base diciembre 2020, serie del INEC)",https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/2035
+2022-01,103.681,diciembre 2020,0.370,"nivel publicado por el BCCR (IPC base diciembre 2020, serie del INEC)",https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/2035
 2022-02,104.815,diciembre 2020,,nivel del mes anterior en el comunicado siguiente,https://admin.inec.cr/sites/default/files/2022-09/coeconomipc032022-01.pdf
 2022-03,105.739,diciembre 2020,,nivel publicado,https://admin.inec.cr/sites/default/files/2022-09/coeconomipc032022-01.pdf
 2022-04,107.407,diciembre 2020,,nivel publicado,https://admin.inec.cr/sites/default/files/2022-09/coeconomipc042022-01.pdf
