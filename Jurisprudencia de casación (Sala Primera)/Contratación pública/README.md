@@ -5,3 +5,4 @@ Sentencias de la Sala Primera sobre contratos administrativos y concesiones que 
 | Sentencia | Fecha | Partes | Resultado | Tema |
 |---|---|---|---|---|
 | [1500-2026](Sala%20Primera%20de%20la%20Corte%201500-2026.md) | 22-09-2026 | Buses INA Uruca S.A. c/ Estado, CTP, ARESEP y Tribunal Administrativo de Transporte | Sin lugar el recurso de casación | Concesión de transporte público; equilibrio económico y metodología tarifaria; prueba para mejor resolver; caducidad |
+| [54-2025](Sala%20Primera%20de%20la%20Corte%2054-2025.md) | 16-01-2025 | [integrante de un consorcio] c/ CNE, Municipalidad de Sarchí y Estado | Sin lugar el recurso de casación | Consorcio: capacidad procesal y legitimación; el integrante no puede reclamar a título personal los derechos del contrato sin acuerdo o poder de los demás |
