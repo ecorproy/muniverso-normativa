@@ -8,8 +8,8 @@ hora: "10:20"
 expediente: "940006160177CA"
 clase: "Proceso contencioso administrativo"
 redactor: "Horacio González Quiroga"
-materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Jerarquía impropia municipal"
+materia: "Contratación pública (Reajuste de precios)"
+serie: "Reajuste de precios"
 resultado: "Sin lugar (se rechaza o confirma)"
 municipalidad: ""
 descriptores: ""
@@ -23,7 +23,7 @@ fondo: "Veto y recursos contra acuerdos; Contratación pública"
 
 No. 14-2003
 SECCION PRIMERA, TRIBUNAL CONTENCIOSO ADMINISTRATIVO. Segundo Circuito Judicial de San José, a las diez horas veinte minutos del treinta y uno de enero del dos mil tres.-
-Proceso ordinario, tramitado en el Juzgado de lo Contencioso Administrativo y Civil de Hacienda, establecido por SERVICIOS DE AIRE Y REFRIGERACION LIMITADA , representada por su apoderado generalísimo Mario Francisco Rojas Víndas, contador, vecino de Heredia, cédula CED28446; contra la CAJA COSTARRICENSE DE SEGURO SOCIAL , representado por su apoderado general judicial licenciado Rodrigo Cordero Fernández, abogado, cédula CED28447. Interviene como apoderado especial judicial de la actora el doctor Enrique Rojas Franco, abogado. Todos son mayores, casados y vecinos de San José con la salvedad dicha.
+Proceso ordinario, tramitado en el Juzgado de lo Contencioso Administrativo y Civil de Hacienda, establecido por SERVICIOS DE AIRE Y REFRIGERACION LIMITADA , representada por su apoderado generalísimo [representante de la actora], contador, vecino de Heredia, cédula CED28446; contra la CAJA COSTARRICENSE DE SEGURO SOCIAL , representado por su apoderado general judicial licenciado Rodrigo Cordero Fernández, abogado, cédula CED28447. Interviene como apoderado especial judicial de la actora el doctor[apoderado de la actora], abogado. Todos son mayores, casados y vecinos de San José con la salvedad dicha.
 RESULTANDO:
 1°.- Fijada en definitiva la cuantía en la suma de diez millones de colones, la presente demanda es para que en sentencia se declare: “1.- La inconformidad con el ordenamiento jurídico nacional –ilegalidad- del artículo 23 de la sesión número 6771 del 21 de octubre de 1993 de la Junta Directiva de la Caja Costarricense de Seguro Social. 2.- La inconformidad con el ordenamiento jurídico nacional- ilegalidad del artículo 30 de la sesión número 6849 del 8 de agosto de 1994 de la Junta Directiva de la Caja Costarricense de Seguro Social. 3.- Que la Caja Costarricense de Seguro Social debe reconocer a mi representada, en virtud de la adjudicación de las Licitación Privada número 91-546 C.C.S.S, los reajustes de precios presentados de conformidad con el método sintético alterno, los cuales ascienden a la suma de c5.172.871.90 más C2.919.253.85 a título de intereses. 4.- Que la Caja Costarricense de Seguro Social debe cancelar a mi representada las sumas liquidadas con ocasión de los reajustes de precios según el método sintético alterno, e indicados anteriormente, más los intereses al tipo legal a título de daños y perjuicios que se produzcan hasta el momento de pago efectivo. Estos daños y perjuicios, por demandarse una suma de dinero, consisten en los intereses que al tipo legal se produzcan sobre la suma demanda, y tienen su origen en la incorrecta e ilegal actuación administrativa de no reconocer los reajustes liquidados oportunamente, ocasionando con ello serios transtornos al giro comercial de la empresa actora. Finalmente en caso de oposición, ruego condenar en ambas costas a la parte demandada”.
 2°.- Que el representante de la Caja Costarricense de Seguro Social
