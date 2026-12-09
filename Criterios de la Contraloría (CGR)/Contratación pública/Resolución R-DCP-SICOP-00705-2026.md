@@ -26,7 +26,7 @@ IV. Que la presente resolución se emite dentro del plazo de ley, y en su trámi
 
 CONSIDERANDO
 
-Recurso de Gbm De Costa Rica S. A.
+Recurso de GBM de Costa Rica S. A.
 
 I. SOBRE EL CONCURSO. De conformidad con la información que consta en el expediente del concurso en el Sistema Integrado de Compras Públicas (SICOP), se observa que el Fideicomiso No. 872 Ministerio de Salud - Banco Nacional de Costa Rica promovió la Licitación Mayor No. 2025LY-000007-0013600001 para la adquisición de solución de colaboración en línea como servicio – en la nube de Microsoft 365 para el Ministerio de Salud, bajo la modalidad de reserva abierta. Acto final recaído a favor de la empresa Segacorp de Costa Rica Sociedad Anónima.
 
