@@ -1043,7 +1043,7 @@ Total: 1173 · actualizado 2026-12-09
 |---|---|---|---|---|
 | [TCA 5083-2026](Jerarquía%20impropia%20municipal/TCA%205083-2026.md) | 2026-07-28 |  | Con lugar (se acoge) | 200050511027CA |
 | [TCA 4640-2026](Jerarquía%20impropia%20municipal/TCA%204640-2026.md) | 2026-07-13 | Alajuela | Con lugar (se acoge) | 210019221027CA |
-| [TCA 4495-2026](Jerarquía%20impropia%20municipal/TCA%204495-2026.md) | 2026-07-07 |  | Con lugar (se acoge) | 240056061027CA |
+| [TCA 4495-2026](Reajuste%20de%20precios/TCA%204495-2026.md) | 2026-07-07 |  | Con lugar parcialmente | 24-005606-1027-CA |
 | [TCA 3759-2026](Jerarquía%20impropia%20municipal/TCA%203759-2026.md) | 2026-06-09 |  | Sin lugar (se rechaza o confirma) | 240002841557LA |
 | [TCA 3061-2026](Jerarquía%20impropia%20municipal/TCA%203061-2026.md) | 2026-05-14 | Atenas | Otro | 250082671027CA |
 | [TCA 2663-2026](Jerarquía%20impropia%20municipal/TCA%202663-2026.md) | 2026-04-29 | Carrillo | Sin lugar (se rechaza o confirma) | 250013561027CA |
