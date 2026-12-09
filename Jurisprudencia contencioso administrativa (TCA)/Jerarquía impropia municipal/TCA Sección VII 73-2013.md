@@ -16,7 +16,7 @@ descriptores: "Contratación administrativa, Prescripción en materia administra
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-589846"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Contratación pública"
+fondo: "Veto y recursos contra acuerdos; Contratación pública; Catastro, valoración y bienes inmuebles"
 
 ---
 # Resolución N.° 73-2013 — Tribunal Contencioso Administrativo Sección VII

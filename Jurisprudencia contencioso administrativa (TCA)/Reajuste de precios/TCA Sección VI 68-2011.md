@@ -17,7 +17,7 @@ descriptores: "Procedimiento para reconocer y determinar el reajuste de precios;
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-507343"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial), copia tomada el 09-12-2026"
-fondo: "Contratación pública"
+fondo: "Seguridad y gestión del riesgo; Contratación pública"
 ---
 # Resolución N.° 68-2011 — Tribunal Contencioso Administrativo, Sección VI
 
