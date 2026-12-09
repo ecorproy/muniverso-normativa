@@ -20,6 +20,11 @@ AGENTE = "Muniverso/1.0 (normativa municipal de Costa Rica; github.com/ecorproy/
 
 # Tema → consultas (sintaxis del buscador de Nexus). El orden importa: una sentencia queda en el primer tema que la halla.
 TEMAS = {
+    # Reajuste de precios en contratación pública (pedido de la jefatura de la Asesoría Jurídica de Escazú, 9-12-2026, para un
+    # módulo de cálculo de reajustes). Va primero por urgencia.
+    "Reajuste de precios": ['"reajuste de precios"', '"reajustes de precios"', '"reajuste de precio"', '"revisión de precios" AND contrato',
+                            '"fórmula de reajuste"', '"equilibrio económico" AND reajuste', '"equilibrio financiero" AND reajuste',
+                            '"índices de precios" AND contrato AND reajuste'],
     # Sentencias en que es parte la Municipalidad de Escazú (pedido de la Asesoría Jurídica, 8-12-2026). Va primero para no esperar
     # a que se agoten los temas generales; las del TCA el archivista las reubica igual por serie.
     "Municipalidad de Escazú": ['"Municipalidad de Escazú"', '"Municipalidad del Cantón de Escazú"', '"Concejo Municipal de Escazú"',
@@ -43,6 +48,8 @@ TEMAS = {
 
 # Filtros por tema: año mínimo, despachos admitidos (por fragmento del nombre) y páginas por consulta.
 FILTROS = {
+    "Reajuste de precios": {"desde": 1990, "paginas": 40,
+                            "despachos": ["Sala Primera", "Contencioso", "Sala Constitucional", "Tribunal de Apelación", "Sala Segunda", "Civil de Hacienda"]},
     "Municipalidad de Escazú": {"desde": 2020, "paginas": 60, "municipalidad": "Escazú",
                                 "despachos": ["Sala Constitucional", "Contencioso", "Sala Primera", "Sala Segunda", "Trabajo"]},
 }
@@ -170,7 +177,7 @@ def guardar(doc, tema):
         f'clase: "{q(doc.get("claseAsunto"))}"',
         f'resultado: "{q(doc.get("tipoResolucion"))}"',
         f'redactor: "{q(doc.get("redactor"))}"',
-        f'materia: "Municipal ({tema})"',
+        f'materia: "{"Contratación pública" if tema == "Reajuste de precios" else "Municipal"} ({tema})"',
         *([f'municipalidad: "{FILTROS[tema]["municipalidad"]}"'] if FILTROS.get(tema, {}).get("municipalidad") else []),
         f'descriptores: "{q(", ".join(dict.fromkeys(descriptores)))}"',
         f'enlace: "https://nexuspj.poder-judicial.go.cr/document/{doc.get("id")}"',
