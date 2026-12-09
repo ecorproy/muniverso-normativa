@@ -23,7 +23,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Licencias comerciales y desarrollo económico | 114 |
 | Seguridad y gestión del riesgo | 112 |
 | Contabilidad, tesorería y patrimonio | 110 |
-| Contratación pública | 109 |
+| Contratación pública | 110 |
 | Presupuesto municipal | 101 |
 | Servicios municipales | 87 |
 | Gobierno digital y gestión documental | 60 |
@@ -5332,7 +5332,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Dictamen C-006-2004](09%20Contabilidad,%20tesorería%20y%20patrimonio/Dictamen%20C-006-2004.md)
 - [Dictamen C-002-2014](09%20Contabilidad,%20tesorería%20y%20patrimonio/Dictamen%20C-002-2014.md)
 
-## Contratación pública (109)
+## Contratación pública (110)
 
 - [Opinión jurídica OJ-157-2021](21%20Gobierno%20digital%20y%20gestión%20documental/Opinión%20jurídica%20OJ-157-2021.md)
 - [Opinión jurídica OJ-109-2003](24%20Ley%207789%20(Empresa%20de%20Servicios%20Públicos%20de%20Heredia)/Opinión%20jurídica%20OJ-109-2003.md)
@@ -5443,6 +5443,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Dictamen C-010-2025](19%20Desarrollo%20social,%20cultura%20y%20deporte/Dictamen%20C-010-2025.md)
 - [Dictamen C-004-2024](05%20Legalidad,%20reglamentos%20y%20procedimiento/Dictamen%20C-004-2024.md)
 - [Dictamen C-001-1997](08%20Tributación%20municipal/Dictamen%20C-001-1997.md)
+- [Opinión jurídica OJ-104-1998](10%20Contratación%20pública/Opinión%20jurídica%20OJ-104-1998.md)
 
 ## Presupuesto municipal (101)
 
