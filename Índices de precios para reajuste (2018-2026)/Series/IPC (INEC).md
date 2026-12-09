@@ -14,7 +14,7 @@ actualizado: "2026-12-09"
 Cada fila trae el nivel o la variación tal como los publicó el INEC en su comunicado mensual, con el enlace al comunicado. No hay valores calculados.
 
 - **Base junio 2015** hasta noviembre de 2020; **base diciembre 2020** desde diciembre de 2020; **base junio 2026** desde julio de 2026. Los niveles de bases distintas no se comparan entre sí sin el factor de enlace del INEC.
-- Desde julio de 2026 los comunicados publican la variación mensual y no el nivel; el nivel de la base junio 2026 debe tomarse de los cuadros del INEC.
+- Desde julio de 2026 los comunicados publican la variación mensual y no el nivel; el nivel de la base junio 2026 se toma del [indicador del IPC del INEC](https://inec.cr/indicadores/indice-precios-al-consumidor).
 - Meses sin dato localizado en los comunicados públicos: 2020-08, 2020-11, 2020-12, 2021-01, 2021-02, 2021-03, 2021-04, 2021-07, 2021-08, 2021-09, 2021-10, 2021-11, 2021-12, 2022-01. Se completan con los cuadros oficiales del INEC.
 
 Serie en CSV: [IPC (INEC).csv](https://github.com/ecorproy/muniverso-normativa/blob/main/%C3%8Dndices%20de%20precios%20para%20reajuste%20%282018-2026%29/Series/IPC%20%28INEC%29.csv)
@@ -123,8 +123,8 @@ Serie en CSV: [IPC (INEC).csv](https://github.com/ecorproy/muniverso-normativa/b
 | 2026-04 | 108.064 | diciembre 2020 | — | nivel publicado | [comunicado](https://admin.inec.cr/sites/default/files/2026-05/coEconomIPC042026-01.pdf) |
 | 2026-05 | 108.355 | diciembre 2020 | — | nivel publicado | [comunicado](https://admin.inec.cr/sites/default/files/2026-06/coEconomIPC052026-01.pdf) |
 | 2026-06 | 109.121 | diciembre 2020 | — | nivel publicado | [comunicado](https://admin.inec.cr/sites/default/files/2026-07/coEconomIPC062026-01.pdf) |
-| 2026-07 | — | junio 2026 | -0.47 | solo variación publicada | [comunicado](https://admin.inec.cr/sites/default/files/2026-08/coEconomIPC072026-01.pdf) |
-| 2026-08 | — | junio 2026 | -0.11 | solo variación publicada | [comunicado](https://admin.inec.cr/sites/default/files/2026-09/coEconomIPC082026-01.pdf) |
-| 2026-09 | — | junio 2026 | 0.11 | solo variación publicada | [comunicado](https://admin.inec.cr/sites/default/files/2026-10/coEconomIPC092026-01.pdf) |
-| 2026-10 | — | junio 2026 | 0.39 | solo variación publicada | [comunicado](https://admin.inec.cr/sites/default/files/2026-11/coEconomIPC102026-01.pdf) |
-| 2026-11 | — | junio 2026 | 0.70 | solo variación publicada | [comunicado](https://admin.inec.cr/sites/default/files/2026-12/coEconomIPC112026-01.pdf) |
+| 2026-07 | 99.52 | junio 2026 | -0.47 | nivel publicado en el indicador del INEC (consultado el 2026-12-09); variación según el comunicado | [indicador del INEC](https://inec.cr/indicadores/indice-precios-al-consumidor) |
+| 2026-08 | 99.42 | junio 2026 | -0.11 | nivel publicado en el indicador del INEC (consultado el 2026-12-09); variación según el comunicado | [indicador del INEC](https://inec.cr/indicadores/indice-precios-al-consumidor) |
+| 2026-09 | 99.53 | junio 2026 | 0.11 | nivel publicado en el indicador del INEC (consultado el 2026-12-09); variación según el comunicado | [indicador del INEC](https://inec.cr/indicadores/indice-precios-al-consumidor) |
+| 2026-10 | 99.91 | junio 2026 | 0.39 | nivel publicado en el indicador del INEC (consultado el 2026-12-09); variación según el comunicado | [indicador del INEC](https://inec.cr/indicadores/indice-precios-al-consumidor) |
+| 2026-11 | 100.61 | junio 2026 | 0.70 | nivel publicado en el indicador del INEC (consultado el 2026-12-09); variación según el comunicado | [indicador del INEC](https://inec.cr/indicadores/indice-precios-al-consumidor) |
