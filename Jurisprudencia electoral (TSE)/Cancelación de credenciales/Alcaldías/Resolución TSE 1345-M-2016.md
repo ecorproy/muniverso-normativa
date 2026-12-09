@@ -17,7 +17,7 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/1345-M-2016.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Credenciales y cargos de elección popular; Contratación pública; Control interno, probidad y transparencia; Alcaldía"
+fondo: "Credenciales y cargos de elección popular; Control interno, probidad y transparencia; Contratación pública; Alcaldía"
 
 ---
 # Resolución N.° 1345-M-2016 del Tribunal Supremo de Elecciones
