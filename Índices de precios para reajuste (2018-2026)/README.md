@@ -52,8 +52,3 @@ Universo de normas y series de precios que citan los reglamentos de reajuste y r
 | [Índices de insumos y servicios especiales base febrero 2012, niveles (18)](https://github.com/ecorproy/muniverso-normativa/blob/main/%C3%8Dndices%20de%20precios%20para%20reajuste%20%282018-2026%29/Series/Insumos%20y%20servicios%20especiales%20base%20febrero%202012%20-%20niveles%20%28INEC%29.md) | INEC | mensual | 2018-01 a 2025-01 | [CSV](https://github.com/ecorproy/muniverso-normativa/blob/main/%C3%8Dndices%20de%20precios%20para%20reajuste%20%282018-2026%29/Series/Insumos%20y%20servicios%20especiales%20base%20febrero%202012%20-%20niveles%20%28INEC%29.csv) |
 | [Construcción base febrero 2012 enlazada a la base febrero 2025 (17)](https://github.com/ecorproy/muniverso-normativa/blob/main/%C3%8Dndices%20de%20precios%20para%20reajuste%20%282018-2026%29/Series/Construcci%C3%B3n%20base%20febrero%202012%20enlazada%20a%20febrero%202025%20%28INEC%29.md) | [INEC](https://admin.inec.cr/node/56036) | mensual | 2018-01 a 2025-02 | [CSV](https://github.com/ecorproy/muniverso-normativa/blob/main/%C3%8Dndices%20de%20precios%20para%20reajuste%20%282018-2026%29/Series/Construcci%C3%B3n%20base%20febrero%202012%20enlazada%20a%20febrero%202025%20%28INEC%29.csv) |
 
-## Series por incorporar
-
-| Índice | Ente | Fuente oficial |
-|---|---|---|
-| Niveles de Hierro Fundido, Cable Eléctrico y Explosivos (base febrero 2012), enero 2018 a junio 2022: el INEC los dejó de calcular y no los incluyó en la serie de enlace | INEC | [INEC](https://inec.cr) |
