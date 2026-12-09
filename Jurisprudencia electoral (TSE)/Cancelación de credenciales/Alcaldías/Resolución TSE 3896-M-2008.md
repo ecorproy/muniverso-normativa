@@ -17,7 +17,7 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/3896-M-2008.htm"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Credenciales y cargos de elección popular; Control interno, probidad y transparencia; Amparo electoral y derechos políticos"
+fondo: "Credenciales y cargos de elección popular; Control interno, probidad y transparencia; Amparo electoral y derechos políticos; Empleo público municipal"
 
 ---
 # Resolución N.° 3896-M-2008 del Tribunal Supremo de Elecciones

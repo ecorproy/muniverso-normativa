@@ -12,7 +12,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Partidos y procesos internos | 89 |
 | Paridad y participación política | 82 |
 | Amparo electoral y derechos políticos | 47 |
-| Empleo público municipal | 43 |
+| Empleo público municipal | 44 |
 | Legalidad, reglamentos y procedimiento | 28 |
 | Contratación pública | 16 |
 | Ordenamiento territorial y urbanismo | 13 |
@@ -1125,7 +1125,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0437-E1-2023](Violencia%20política/Resolución%20TSE%200437-E1-2023.md)
 - [Resolución TSE 0025-E1-2009](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%200025-E1-2009.md)
 
-## Empleo público municipal (43)
+## Empleo público municipal (44)
 
 - [Resolución TSE 9629-E3-2026](Paridad%20de%20género/Resolución%20TSE%209629-E3-2026.md)
 - [Resolución TSE 8370-M-2018](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%208370-M-2018.md)
@@ -1142,6 +1142,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 4578-M-SE-2017](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%204578-M-SE-2017.md)
 - [Resolución TSE 4335-M-SE-2018](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%204335-M-SE-2018.md)
 - [Resolución TSE 4262-M-SE-2025](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%204262-M-SE-2025.md)
+- [Resolución TSE 3896-M-2008](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%203896-M-2008.md)
 - [Resolución TSE 3721-M-SE-2025](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%203721-M-SE-2025.md)
 - [Resolución TSE 3704-M-SE-2018](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%203704-M-SE-2018.md)
 - [Resolución TSE 3544-M-2008](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%203544-M-2008.md)
