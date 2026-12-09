@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-640992"
 descargado: "2026-12-07"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Contratación pública"
+fondo: "Veto y recursos contra acuerdos; Contratación pública; Infraestructura vial y obra pública"
 
 ---
 # Resolución N.° 208-2015 — Tribunal Contencioso Administrativo Sección III
