@@ -16,7 +16,7 @@ descriptores: "Allanamiento del demandado en materia contencioso administrativa,
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-552891"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos"
+fondo: "Contratación pública"
 
 ---
 # Resolución N.° 279-2012 — Tribunal Contencioso Administrativo Sección VI

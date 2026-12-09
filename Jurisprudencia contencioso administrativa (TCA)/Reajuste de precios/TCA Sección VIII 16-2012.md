@@ -16,7 +16,7 @@ descriptores: "Caja Costarricense de Seguro Social, Contratación administrativa
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-551068"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Gestión ambiental; Contratación pública"
+fondo: "Gestión ambiental; Contratación pública"
 
 ---
 # Resolución N.° 16-2012 — Tribunal Contencioso Administrativo Sección VIII

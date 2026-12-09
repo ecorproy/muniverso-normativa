@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-607125"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Contratación pública; Tributación municipal"
+fondo: "Contratación pública; Tributación municipal"
 
 ---
 # Resolución N.° 295-2013 — Tribunal Contencioso Administrativo Sección II

@@ -16,7 +16,7 @@ descriptores: "Contratación administrativa, Reajuste de precios en la contratac
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-589876"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Contratación pública; Gestión ambiental"
+fondo: "Contratación pública; Gestión ambiental"
 
 ---
 # Resolución N.° 101-2013 — Tribunal Contencioso Administrativo Sección V

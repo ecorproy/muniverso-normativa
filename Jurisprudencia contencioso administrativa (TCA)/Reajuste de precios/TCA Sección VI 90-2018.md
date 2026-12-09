@@ -16,7 +16,7 @@ descriptores: "Caducidad del proceso contencioso administrativo, Contratación a
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-859827"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Contratación pública"
+fondo: "Contratación pública"
 
 ---
 # Resolución N.° 90-2018 — Tribunal Contencioso Administrativo Sección VI

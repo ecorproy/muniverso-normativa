@@ -16,7 +16,7 @@ descriptores: "Contratación administrativa, Principio de intangibilidad patrimo
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1004808"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Infraestructura vial y obra pública; Contratación pública; Gobierno digital y gestión documental"
+fondo: "Infraestructura vial y obra pública; Contratación pública; Gobierno digital y gestión documental"
 
 ---
 # Resolución N.° 115-2019 — Tribunal Contencioso Administrativo Sección VIII

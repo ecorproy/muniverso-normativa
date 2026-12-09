@@ -16,7 +16,7 @@ descriptores: "Excusa y recusación en el proceso contencioso administrativo, Re
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1059896"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Contratación pública; Alcaldía; Concejo Municipal; Legalidad, reglamentos y procedimiento"
+fondo: "Contratación pública; Alcaldía; Concejo Municipal; Legalidad, reglamentos y procedimiento"
 
 ---
 # Resolución N.° 120-2021 — Tribunal Contencioso Administrativo Sección VI

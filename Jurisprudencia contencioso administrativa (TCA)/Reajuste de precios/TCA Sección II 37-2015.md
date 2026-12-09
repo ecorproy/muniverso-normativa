@@ -16,7 +16,7 @@ descriptores: "Contratación administrativa, Principio de intangibilidad patrimo
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-632037"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Catastro, valoración y bienes inmuebles; Contratación pública; Legalidad, reglamentos y procedimiento"
+fondo: "Catastro, valoración y bienes inmuebles; Contratación pública; Legalidad, reglamentos y procedimiento"
 
 ---
 # Resolución N.° 37-2015 — Tribunal Contencioso Administrativo Sección II

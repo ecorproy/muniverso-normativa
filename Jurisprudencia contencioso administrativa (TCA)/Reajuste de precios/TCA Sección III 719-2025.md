@@ -18,6 +18,8 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1277954"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial), copia tomada el 09-12-2026"
 anonimizacion: "Se suprimieron nombres de personas físicas privadas y números de cédula de personas físicas."
+fondo: "Contratación pública; Gestión ambiental"
+
 ---
 # Resolución N.° 719-2025 — Tribunal Contencioso Administrativo, Sección III
 

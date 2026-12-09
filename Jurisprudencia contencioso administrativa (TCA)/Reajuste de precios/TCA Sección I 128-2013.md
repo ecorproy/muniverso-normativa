@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-587030"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento"
+fondo: "Legalidad, reglamentos y procedimiento"
 
 ---
 # Resolución N.° 128-2013 — Tribunal Contencioso Administrativo Sección I

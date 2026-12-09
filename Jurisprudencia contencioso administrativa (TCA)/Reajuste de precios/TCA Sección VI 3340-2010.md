@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-486601"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Seguridad y gestión del riesgo"
+fondo: "Seguridad y gestión del riesgo"
 
 ---
 # Resolución N.° 3340-2010 — Tribunal Contencioso Administrativo Sección VI

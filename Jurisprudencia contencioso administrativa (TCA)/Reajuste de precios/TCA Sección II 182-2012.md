@@ -16,7 +16,7 @@ descriptores: "Contratación administrativa, Principio de legalidad en materia a
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-546904"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Contratación pública; Tributación municipal"
+fondo: "Contratación pública; Tributación municipal"
 
 ---
 # Resolución N.° 182-2012 — Tribunal Contencioso Administrativo Sección II

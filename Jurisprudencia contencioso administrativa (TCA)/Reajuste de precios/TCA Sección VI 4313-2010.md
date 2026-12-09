@@ -16,7 +16,7 @@ descriptores: "Litisconsorcio en el proceso contencioso administrativo, Litiscon
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-492655"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento"
+fondo: "Legalidad, reglamentos y procedimiento"
 
 ---
 # Resolución N.° 4313-2010 — Tribunal Contencioso Administrativo Sección VI

@@ -16,7 +16,7 @@ descriptores: "Contratación administrativa, Principio de intangibilidad patrimo
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-589822"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Catastro, valoración y bienes inmuebles"
+fondo: "Catastro, valoración y bienes inmuebles"
 
 ---
 # Resolución N.° 155-2013 — Tribunal Contencioso Administrativo Sección I

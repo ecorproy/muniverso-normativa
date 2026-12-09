@@ -16,7 +16,7 @@ descriptores: "Contratación administrativa, Reajuste de precios en la contratac
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-616821"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Contratación pública; Catastro, valoración y bienes inmuebles"
+fondo: "Contratación pública; Catastro, valoración y bienes inmuebles"
 
 ---
 # Resolución N.° 69-2014 — Tribunal Contencioso Administrativo Sección II

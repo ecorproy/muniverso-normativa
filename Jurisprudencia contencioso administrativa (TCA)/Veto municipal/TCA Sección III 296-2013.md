@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-585481"
 descargado: "2026-12-08"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Contratación pública; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Alcaldía; Contratación pública"
 
 ---
 # Resolución N.° 296-2013 — Tribunal Contencioso Administrativo Sección III

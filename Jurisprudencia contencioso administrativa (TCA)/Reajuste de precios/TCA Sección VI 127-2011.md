@@ -16,7 +16,7 @@ descriptores: "Contratación administrativa, Reajuste de precios en la contratac
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-514303"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Contratación pública"
+fondo: "Contratación pública"
 
 ---
 # Resolución N.° 127-2011 — Tribunal Contencioso Administrativo Sección VI

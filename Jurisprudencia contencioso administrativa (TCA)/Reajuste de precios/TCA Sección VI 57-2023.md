@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1185209"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Infraestructura vial y obra pública; Contratación pública; Código de Trabajo"
+fondo: "Infraestructura vial y obra pública; Contratación pública; Código de Trabajo"
 
 ---
 # Resolución N.° 57-2023 — Tribunal Contencioso Administrativo Sección VI

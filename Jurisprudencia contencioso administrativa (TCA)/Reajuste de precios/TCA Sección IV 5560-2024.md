@@ -16,7 +16,7 @@ descriptores: "Contratación administrativa, Reajuste de precios en la contratac
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1257118"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento; Contratación pública"
+fondo: "Legalidad, reglamentos y procedimiento; Contratación pública"
 
 ---
 # Resolución N.° 5560-2024 — Tribunal Contencioso Administrativo Sección IV

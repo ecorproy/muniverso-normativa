@@ -16,7 +16,7 @@ descriptores: "Contratación administrativa"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-425494"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Contratación pública"
+fondo: "Contratación pública"
 
 ---
 # Resolución N.° 2-2009 — Tribunal Contencioso Administrativo Sección VIII

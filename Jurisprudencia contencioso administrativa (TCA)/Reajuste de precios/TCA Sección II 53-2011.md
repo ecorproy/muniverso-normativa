@@ -16,7 +16,7 @@ descriptores: "Recurso de apelación en materia contencioso administrativa, Cont
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-515291"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Seguridad y gestión del riesgo"
+fondo: "Seguridad y gestión del riesgo"
 
 ---
 # Resolución N.° 53-2011 — Tribunal Contencioso Administrativo Sección II
