@@ -16,7 +16,7 @@ descriptores: "Concesión en zona marítimo terrestre, Zona marítimo terrestre"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-350563"
 descargado: "2026-12-05"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo; Catastro, valoración y bienes inmuebles"
+fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo; Catastro, valoración y bienes inmuebles; Concejo Municipal"
 
 ---
 # Resolución N.° 288-2006 — Tribunal Contencioso Administrativo Sección III

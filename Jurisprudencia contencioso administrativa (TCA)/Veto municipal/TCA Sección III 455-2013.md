@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-598847"
 descargado: "2026-12-08"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Gestión ambiental; Concejo Municipal; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Gestión ambiental; Alcaldía"
 
 ---
 # Resolución N.° 455-2013 — Tribunal Contencioso Administrativo Sección III

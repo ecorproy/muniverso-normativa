@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-509463"
 descargado: "2026-12-07"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo; Concejo Municipal"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Ordenamiento territorial y urbanismo"
 
 ---
 # Resolución N.° 72-2011 — Tribunal Contencioso Administrativo Sección III
