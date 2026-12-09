@@ -20,7 +20,7 @@ I. La presente resolución se emite dentro del plazo de ley, y en su trámite se
 
 CONSIDERANDO
 
-Recurso 8122026000001817 - [nombre suprimido]
+Recurso 8122026000001817 - [persona física 1]
 
 I. SOBRE LOS HECHOS PROBADOS. Los hechos que se han tenido por demostrados para efectos de la resolución, se han incorporado a la parte considerativa de la resolución con su respectiva referencia de prueba.
 
