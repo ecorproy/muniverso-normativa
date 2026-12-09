@@ -8,8 +8,8 @@ hora: "14:31"
 expediente: "170089741027CA"
 clase: "Proceso de conocimiento"
 redactor: "Felipe Córdoba Ramírez"
-materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Jerarquía impropia municipal"
+materia: "Contratación pública (Reajuste de precios)"
+serie: "Reajuste de precios"
 resultado: "Con lugar (se acoge)"
 municipalidad: ""
 descriptores: "Contratación administrativa, Reajuste de precios en la contratación administrativa"
@@ -41,7 +41,7 @@ N° 2024005560
 
 TRIBUNAL CONTENCIOSO ADMINISTRATIVO Y CIVIL DE HACIENDA, SECCI Ó N CUARTA, SEGUNDO CIRCUITO JUDICIAL, SAN JOS É , GOICOECHEA , a las catorce horas con treinta y uno minutos del ventiocho de Agosto del dos mil venticuatro .-
 
-Proceso ordinario o de conocimiento incoado por la compa ñí a denominada CONSORCIO GETINSA-GABINETE SOCIEDAD AN Ó NIMA , c é dula de persona jur í dica N ° 3-101-677048, representada por su apoderada especial judicial, Laura Cristina Rivera, c é dula de identidad N ° 1-0762-0667, contra el CONSEJO NACIONAL DE CONCESIONES (en adelante y a los efectos del dictado de la presente sentencia, denominado " CNC ") representado por su apoderado especial judicial, Fernando Arce Rivera, c é dula de identidad N ° 4-0154-0556 y el ESTADO , representado por la se ñ ora Procuradora, Mar í a del Rosario Le ó n Yannarella, c é dula de identidad N ° 1-0851-0444. Interviene en condici ó n de apoderada especial judicial de la empresa actora adem á s, la se ñ ora Ana Cristina V í quez Cerdas, carn é del Colegio de Abogados y Abogadas de la Rep ú blica de Costa Rica N ° 3116, y como apoderados especiales del Consejo Nacional de Concesiones, adem á s del se ñ or Arce Rivera, el se ñ or Francisco Alexander Santos M é ndez, c é dula de identidad N ° 1-1080-0564 y el se ñ or Mario Matamoros Acu ñ a, c é dula de identidad N ° 1-0627-0021.-
+Proceso ordinario o de conocimiento incoado por la compa ñí a denominada CONSORCIO GETINSA-GABINETE SOCIEDAD AN Ó NIMA , c é dula de persona jur í dica N ° 3-101-677048, representada por su apoderada especial judicial, Laura Cristina Rivera, c é dula de identidad N ° [cédula suprimida], contra el CONSEJO NACIONAL DE CONCESIONES (en adelante y a los efectos del dictado de la presente sentencia, denominado " CNC ") representado por su apoderado especial judicial, Fernando Arce Rivera, c é dula de identidad N ° [cédula suprimida] y el ESTADO , representado por la se ñ ora Procuradora, Mar í a del Rosario Le ó n Yannarella, c é dula de identidad N ° [cédula suprimida]. Interviene en condici ó n de apoderada especial judicial de la empresa actora adem á s, la se ñ ora Ana Cristina V í quez Cerdas, carn é del Colegio de Abogados y Abogadas de la Rep ú blica de Costa Rica N ° 3116, y como apoderados especiales del Consejo Nacional de Concesiones, adem á s del se ñ or Arce Rivera, el se ñ or Francisco Alexander Santos M é ndez, c é dula de identidad N ° [cédula suprimida] y el se ñ or Mario Matamoros Acu ñ a, c é dula de identidad N ° [cédula suprimida].-
 
 RESULTANDO:
 
