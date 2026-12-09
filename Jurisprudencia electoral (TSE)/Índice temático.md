@@ -13,7 +13,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Paridad y participación política | 82 |
 | Amparo electoral y derechos políticos | 47 |
 | Empleo público municipal | 44 |
-| Legalidad, reglamentos y procedimiento | 28 |
+| Legalidad, reglamentos y procedimiento | 27 |
 | Contratación pública | 16 |
 | Ordenamiento territorial y urbanismo | 13 |
 | Gestión ambiental | 12 |
@@ -1172,7 +1172,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0326-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200326-M-2008.md)
 - [Resolución TSE 0289-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200289-M-2008.md)
 
-## Legalidad, reglamentos y procedimiento (28)
+## Legalidad, reglamentos y procedimiento (27)
 
 - [Resolución TSE 8184-M-2011](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%208184-M-2011.md)
 - [Resolución TSE 7992-M-2011](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%207992-M-2011.md)
@@ -1197,7 +1197,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 1938-M-SE-2017](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201938-M-SE-2017.md)
 - [Resolución TSE 1904-M-2012](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201904-M-2012.md)
 - [Resolución TSE 1787-M-SE-2019](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201787-M-SE-2019.md)
-- [Resolución TSE 1773-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201773-M-2005.md)
 - [Resolución TSE 1733-E-2002](Recursos%20de%20amparo%20electoral/Sindicaturas/Resolución%20TSE%201733-E-2002.md)
 - [Resolución TSE 1703-M-2012](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201703-M-2012.md)
 - [Resolución TSE 1276-M-2006](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201276-M-2006.md)
