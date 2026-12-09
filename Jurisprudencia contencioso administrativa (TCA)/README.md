@@ -5,7 +5,7 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 1175 · actualizado 2026-12-09
+Total: 1178 · actualizado 2026-12-09
 
 ### Veto municipal (363)
 
@@ -1037,7 +1037,7 @@ Total: 1175 · actualizado 2026-12-09
 | [TCA Sección III 3151-1994](Apelación%20por%20inadmisión/TCA%20Sección%20III%203151-1994.md) | 1994-11-08 | Parrita | Con lugar (se acoge) | 940009590161CA |
 | [TCA Sección III 2667-1994](Apelación%20por%20inadmisión/TCA%20Sección%20III%202667-1994.md) | 1994-06-28 | San Pablo | Sin lugar (se rechaza o confirma) | 940005500161CA |
 
-### Jerarquía impropia municipal (170)
+### Jerarquía impropia municipal (173)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
@@ -1046,6 +1046,9 @@ Total: 1175 · actualizado 2026-12-09
 | [TCA 5083-2026](Reajuste%20de%20precios/TCA%205083-2026.md) | 2026-07-28 |  | Sin lugar | 20-005051-1027-CA |
 | [TCA Sección IX 4640-2026](Reajuste%20de%20precios/TCA%20Sección%20IX%204640-2026.md) | 2026-07-13 |  | Sin lugar | 21-001922-1027-CA |
 | [TCA 4495-2026](Reajuste%20de%20precios/TCA%204495-2026.md) | 2026-07-07 |  | Con lugar parcialmente | 24-005606-1027-CA |
+| [TCA Sección IV 4405-2026](Reajuste%20de%20precios/TCA%20Sección%20IV%204405-2026.md) | 2026-07-03 |  | Sin lugar (falta de interés actual) | 21-007228-1027-CA |
+| [TCA 3989-2026](Reajuste%20de%20precios/TCA%203989-2026.md) | 2026-06-17 | San Carlos | Sin lugar (falta de legitimación activa) | 21-000566-1027-CA |
+| [TCA Sección II 3726-2026](Reajuste%20de%20precios/TCA%20Sección%20II%203726-2026.md) | 2026-06-08 |  | Anula la sentencia de primera instancia | 06-001171-0163-CA |
 | [TCA 3255-2026](Reajuste%20de%20precios/TCA%203255-2026.md) | 2026-05-21 |  | Con lugar parcialmente | 17-001883-1027-CA |
 | [TCA 3759-2026](Jerarquía%20impropia%20municipal/TCA%203759-2026.md) | 2026-06-09 |  | Sin lugar (se rechaza o confirma) | 240002841557LA |
 | [TCA 3061-2026](Jerarquía%20impropia%20municipal/TCA%203061-2026.md) | 2026-05-14 | Atenas | Otro | 250082671027CA |

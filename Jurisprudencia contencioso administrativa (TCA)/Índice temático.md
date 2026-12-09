@@ -2473,8 +2473,11 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [TCA 1093-2019](Jerarquía%20impropia%20municipal/TCA%201093-2019.md)
 - [TCA 1056-2018](Apelación%20contra%20actos%20del%20alcalde/TCA%201056-2018.md)
 
-## Contratación pública (89)
+## Contratación pública (92)
 
+- [TCA Sección IV 4405-2026](Reajuste%20de%20precios/TCA%20Sección%20IV%204405-2026.md)
+- [TCA 3989-2026](Reajuste%20de%20precios/TCA%203989-2026.md)
+- [TCA Sección II 3726-2026](Reajuste%20de%20precios/TCA%20Sección%20II%203726-2026.md)
 - [TCA 6039-2026](Reajuste%20de%20precios/TCA%206039-2026.md)
 - [TCA Sección II 5769-2026](Reajuste%20de%20precios/TCA%20Sección%20II%205769-2026.md)
 - [TCA Sección VIII 88-2015](Reajuste%20de%20precios/TCA%20Sección%20VIII%2088-2015.md)
