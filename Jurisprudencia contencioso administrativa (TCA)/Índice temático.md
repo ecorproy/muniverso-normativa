@@ -2358,7 +2358,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [TCA Sección VI 57-2023](Reajuste%20de%20precios/TCA%20Sección%20VI%2057-2023.md)
 - [TCA Sección VI 279-2012](Reajuste%20de%20precios/TCA%20Sección%20VI%20279-2012.md)
 - [TCA Sección VI 1755-2009](Reajuste%20de%20precios/TCA%20Sección%20VI%201755-2009.md)
-- [TCA Sección VI 68-2011](Reajuste%20de%20precios/TCA%20Sección%20VI%2068-2011.md)
 - [TCA Sección VI 127-2011](Reajuste%20de%20precios/TCA%20Sección%20VI%20127-2011.md)
 - [TCA Sección VI 120-2021](Reajuste%20de%20precios/TCA%20Sección%20VI%20120-2021.md)
 - [TCA Sección VI 116-2017](Reajuste%20de%20precios/TCA%20Sección%20VI%20116-2017.md)
