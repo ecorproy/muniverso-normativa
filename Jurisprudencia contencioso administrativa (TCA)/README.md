@@ -5,7 +5,7 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 1148 · actualizado 2026-12-09
+Total: 1149 · actualizado 2026-12-09
 
 ### Veto municipal (363)
 
@@ -1031,7 +1031,7 @@ Total: 1148 · actualizado 2026-12-09
 | [TCA Sección III 3151-1994](Apelación%20por%20inadmisión/TCA%20Sección%20III%203151-1994.md) | 1994-11-08 | Parrita | Con lugar (se acoge) | 940009590161CA |
 | [TCA Sección III 2667-1994](Apelación%20por%20inadmisión/TCA%20Sección%20III%202667-1994.md) | 1994-06-28 | San Pablo | Sin lugar (se rechaza o confirma) | 940005500161CA |
 
-### Jerarquía impropia municipal (149)
+### Jerarquía impropia municipal (150)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
@@ -1148,6 +1148,7 @@ Total: 1148 · actualizado 2026-12-09
 | [TCA Sección VIII 88-2015](Jerarquía%20impropia%20municipal/TCA%20Sección%20VIII%2088-2015.md) | 2015-09-21 |  | Con lugar (se acoge) | 14 048641027CA |
 | [TCA Sección III 446-2015](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20446-2015.md) | 2015-09-08 | San José | Otro | 150011331027CA |
 | [TCA Sección II 37-2015](Jerarquía%20impropia%20municipal/TCA%20Sección%20II%2037-2015.md) | 2015-03-27 |  | Sin lugar (se rechaza o confirma) | 040006630163CA |
+| [TCA Sección VII 109-2014](Jerarquía%20impropia%20municipal/TCA%20Sección%20VII%20109-2014.md) | 2014-11-25 |  | Con lugar (se acoge) | 130079001027CA |
 | [TCA Sección III 501-2014](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20501-2014.md) | 2014-10-22 | Santo Domingo | Sin lugar (se rechaza o confirma) | 130044041027CA |
 | [TCA Sección VI 134-2014](Jerarquía%20impropia%20municipal/TCA%20Sección%20VI%20134-2014.md) | 2014-08-29 | San Rafael | Otro | 130034431027CA |
 | [TCA Sección II 108-2014](Jerarquía%20impropia%20municipal/TCA%20Sección%20II%20108-2014.md) | 2014-08-29 |  | Sin lugar (se rechaza o confirma) | 050011940163CA |
