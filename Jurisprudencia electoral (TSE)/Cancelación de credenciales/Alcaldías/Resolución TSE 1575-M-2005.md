@@ -17,7 +17,7 @@ temas: "Cancelación de credenciales"
 enlace: "https://www.tse.go.cr/juris/municipales/1575-M-2005.HTM"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Credenciales y cargos de elección popular; Alcaldía; Contratación pública; Control interno, probidad y transparencia; Concejo Municipal"
+fondo: "Credenciales y cargos de elección popular; Alcaldía; Control interno, probidad y transparencia; Contratación pública; Concejo Municipal"
 
 ---
 # Resolución N.° 1575-M-2005 del Tribunal Supremo de Elecciones
