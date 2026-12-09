@@ -12,7 +12,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 
 def git(*a, ok=False):
-    r = subprocess.run(["git", *a], capture_output=True, text=True)
+    r = subprocess.run(["git", "-c", "core.quotePath=false", *a], capture_output=True, text=True)
     if r.returncode and not ok:
         raise SystemExit(r.stderr)
     return r.stdout
@@ -23,7 +23,7 @@ def version(etapa, ruta):
 
 
 catalogos = False
-for ruta in [l for l in git("diff", "--name-only", "--diff-filter=U").splitlines() if l]:
+for ruta in [l for l in git("diff", "--name-only", "-z", "--diff-filter=U").split("\0") if l]:
     if ruta.endswith("nexus_estado.json"):
         a = json.loads(version(2, ruta) or "{}"); b = json.loads(version(3, ruta) or "{}")
         paginas = dict(a.get("paginas", {}))
