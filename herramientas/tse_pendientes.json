@@ -1,12 +1,6 @@
 {
-"actualizado": "2026-12-10T09:41Z",
+"actualizado": "2026-12-10T12:10Z",
 "pendientes": [
-{
-"codigo": "4330-M-2023",
-"urls": [
-"https://www.tse.go.cr/juris/municipales/4330-M-2023.html"
-]
-},
 {
 "codigo": "8893-E3-2023",
 "urls": [
@@ -1805,6 +1799,12 @@
 "codigo": "2715-M-2023",
 "urls": [
 "https://www.tse.go.cr/juris/municipales/2715-M-2023.html"
+]
+},
+{
+"codigo": "2083-M-2023",
+"urls": [
+"https://www.tse.go.cr/juris/municipales/2083-M-2023.html"
 ]
 }
 ]
