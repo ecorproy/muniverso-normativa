@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-631309"
 descargado: "2026-12-05"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Catastro, valoración y bienes inmuebles; Concejo Municipal; Tributación municipal; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Catastro, valoración y bienes inmuebles; Concejo Municipal; Alcaldía; Tributación municipal"
 
 ---
 # Resolución N.° 123-2015 — Tribunal Contencioso Administrativo Sección III
