@@ -5,7 +5,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 
 | Tema | Documentos |
 |---|---|
-| Veto y recursos contra acuerdos | 1192 |
+| Veto y recursos contra acuerdos | 1193 |
 | Concejo Municipal | 508 |
 | Alcaldía | 493 |
 | Legalidad, reglamentos y procedimiento | 152 |
@@ -31,7 +31,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Contabilidad, tesorería y patrimonio | 2 |
 | Ley 7789 (ESPH) | 1 |
 
-## Veto y recursos contra acuerdos (1192)
+## Veto y recursos contra acuerdos (1193)
 
 - [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 89-2023](Apelación%20contra%20actos%20de%20funcionarios%20municipales/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2089-2023.md)
 - [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 13-2019](Jerarquía%20impropia%20municipal/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2013-2019.md)
@@ -85,6 +85,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [TCA Sección IX 54-2012](Jerarquía%20impropia%20municipal/TCA%20Sección%20IX%2054-2012.md)
 - [TCA Sección IX 1809-2012](Jerarquía%20impropia%20municipal/TCA%20Sección%20IX%201809-2012.md)
 - [TCA Sección IX 1808-2012](Jerarquía%20impropia%20municipal/TCA%20Sección%20IX%201808-2012.md)
+- [TCA Sección IX 115-2013](Jerarquía%20impropia%20municipal/TCA%20Sección%20IX%20115-2013.md)
 - [TCA Sección IX 112-2009](Jerarquía%20impropia%20municipal/TCA%20Sección%20IX%20112-2009.md)
 - [TCA Sección IV 98-2012](Jerarquía%20impropia%20municipal/TCA%20Sección%20IV%2098-2012.md)
 - [TCA Sección IV 65-2016](Jerarquía%20impropia%20municipal/TCA%20Sección%20IV%2065-2016.md)
