@@ -16,7 +16,7 @@ descriptores: "Transporte remunerado de personas, Transporte público"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-670844"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Contratación pública; Concejo Municipal"
+fondo: "Veto y recursos contra acuerdos; Contratación pública; Concejo Municipal; Legalidad, reglamentos y procedimiento"
 
 ---
 # Resolución N.° 68-2016 — Tribunal Contencioso Administrativo Sección I
