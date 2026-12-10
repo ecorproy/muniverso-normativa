@@ -16,7 +16,7 @@ descriptores: "Veto de acuerdo municipal, Acuerdo municipal, Nulidad de acuerdo 
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-557461"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Alcaldía; Legalidad, reglamentos y procedimiento; Infraestructura vial y obra pública; Concejo Municipal"
+fondo: "Veto y recursos contra acuerdos; Alcaldía; Legalidad, reglamentos y procedimiento; Concejo Municipal; Infraestructura vial y obra pública"
 ---
 # Resolución N.° 395-2011 — Tribunal Contencioso Administrativo Sección III
 
