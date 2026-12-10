@@ -16,7 +16,7 @@ descriptores: "Acuerdo municipal, Agotamiento de la vía administrativa, Contral
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-580891"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Contratación pública; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Contratación pública; Alcaldía; Control interno, probidad y transparencia"
 
 ---
 # Resolución N.° 96-2013 — Tribunal Contencioso Administrativo Sección III
