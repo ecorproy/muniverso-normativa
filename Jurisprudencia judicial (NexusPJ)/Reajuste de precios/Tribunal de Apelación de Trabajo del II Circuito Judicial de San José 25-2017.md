@@ -3,67 +3,525 @@ numero: "2017-000025"
 nombre: "Tribunal de Apelación de Trabajo del II Circuito Judicial de San José, N.° 25-2017"
 ente_emisor: "Tribunal de Apelación de Trabajo del II Circuito Judicial de San José"
 tipo: "Sentencia"
-fecha: "2017-09-04"
-hora: "07:30"
-expediente: "130030931178LA"
+fecha: "2017-08-29"
+hora: "11:10"
+expediente: "140031141178LA"
 clase: "Proceso ordinario laboral"
-resultado: ""
-redactor: "Bertha Jimènez Alvarado"
+resultado: "De Fondo"
+redactor: "No indica redactor"
 materia: "Contratación pública (Reajuste de precios)"
 descriptores: ""
-enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-860654"
+enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-724575"
 descargado: "2026-12-10"
 fuente: "NexusPJ (Poder Judicial)"
 ---
 # Resolución N.° 25-2017 — Tribunal de Apelación de Trabajo del II Circuito Judicial de San José
 
+* 140031141178LA*
+
 EXPEDIENTE:
-13-003093-1178-LA
 
-PROCESO:
-ORDINARIO PUBLICO
+14-003114-1178-LA
 
-ACTOR/A:
-OLGA MARÍA RODRÍGUEZ BLANCO Y OTROS
+PROCESO :
 
-DEMANDADO/A:
+OR.S.PUB. EMPLEO PUBLICO
+
+ACTOR/A :
+
+LUIS ALBERTO JUAREZ RUIZ
+
+DEMANDADO/A :
+
 EL ESTADO
 
-SENTENCIA DE SEGUNDA INSTANCIA
-N°025-2017-07. TRIBUNAL DE TRABAJO, SEGUNDO CIRCUITO JUDICIAL DE SAN JOSE, GOICOECHEA, al ser las siete horas treinta minutos del cuatro de setiembre del año dos mil diecisiete.
-Proceso ordinario laboral promovido por Olga María Rodríguez Blanco, mayor, soltera, profesional en Bibliotecología, vecina de San Isidro de Vásquez de Coronado, cédula de identidad número 1-538-851, Adriana Castro Montes , mayor, casada, Licenciada en Recursos Humanos, vecina de San Sebastián, cédula de identidad número 1-493-481, Marietta de los Ángeles Arias Ramírez , mayor, casada, Administradora de Negocios, vecina de San Joaquín de Flores, cédula de identidad número 1-600-408, Rosa Elena Monge Rojas , mayor, casada, Administradora de Negocios, vecina de Cartago centro, cédula de identidad número 3-236-808, Ana Victoria Velásquez González , mayor, casada, Economista, vecina de San José centro, cédula de identidad número 1-599-535, Hazel María Orozco Chavarría, mayor, soltera, Licenciada en Administración de Empresas, vecina de Pozos de Santa Ana, cédula de identidad número 1-719-255, Sara Morales Núñez, mayor, divorciada, Licenciada en Administración de Negocios, vecina de Desamparados, cédula de identidad número 1-568-610, Hugo Antonio Bermúdez Gómez , mayor, casado, Ingeniero Industrial, vecino de San Sebastían, cédula de identidad número 1-640-701, Johnny Jiménez Bastos , mayor, divorciado, Economista, vecino de Santa Bárbara de Heredia, cédula de identidad número 4-151-702, Rolando Gerardo Marín Alvarado, mayor, soltero, Licenciado en Administración de Negocios, vecino de la Trinidad de Moravia, cédula de identidad número 1-540-443, Jose Antonio Blanco Olivares, mayor, divorciado, Economista, vecino de la Aurora de Heredia, cédula de identidad número 1-656-988, Harold Gerardo Hutt Herrera, mayor, soltero, Licenciado en Relaciones Públicas, vecino de Goicoechea, cédula de identidad número 1-810-803 y Luis Antonio González Soto , mayor, casado, Ingeniero Químico, vecino de San Francisco de Dos Ríos, cédula de identidad número 2-305-092, contra El Estado , representado por el licenciado Ricardo Vargas Vásquez , mayor, casado, Abogado, carnet 1807, vecino de San José, en su condición de Procurador Asesor, según Acuerdo del Ministerio de Justicia y Gracia, No. 71 del 28 de octubre del año 1989, publicado en La Gaceta No. 241 del 20 de diciembre del mencionado año.
+SENTENCIA DE SEGUNDA INSTANCIA N°25-2017-6
 
-RESULTANDO:
+TRIBUNAL DE TRABAJO SECCIÓN SEXTA , SEGUNDO CIRCUITO JUDICIAL
+DE SAN JOSÉ, a las once horas diez minutos del veintinueve de agosto del año dos mil
+diecisiete .-
 
-I.- Con base en relación de hecho y fundamentos de derechos expuestos por la parte actora en la demanda incorporada el 02 de diciembre del 2013 a las 09:59:18 (imagen 35 a 47), solicita la parte actora: 1. el reconocimiento de los beneficios salariales derivados de la resolución N°DG-078-89 de la Dirección General de Servicio Civil de las 13:00 horas del 14 de setiembre de 1989. Por lo que solicitan: a.- Se condene al Estado al pago de todos los ajustes y los beneficios, así como las diferencias salariales dejadas de percibir, hasta su correcta aplicación derivadas de la resolución de la Dirección General del Servicio Civil No. DG-078-89. b) El pago retroactivo a las bases salariales dejadas de percibir conforme a la fórmula del V3 en todo el curso de la relación laboral y ajustarse el el salario correcto en la clase de puesto que haya desempeñado cada uno y que ocupe en la actualidad. c) Se ordene a la Dirección General de Servicio Civil, para que realice las liquidaciones de esas diferencias salariales y pluses desde 1990, junto con las diferencias aplicadas por aguinaldo y salario escolar, indicando esta data 1990 cuando debieron darse las correcciones por la variación sufrida en la base del Veterinario 3 conforme a la Resolución DG-17-95, así como ordenar la totalidad del pago por las diferencias dejadas de percibir desde enero de 1993 y hasta la fecha en que se corrija la base salarial a la categoría de clase que ha venido desempeñando cada servidor. d) La deuda sea indexada, sea aplicar la cantidad adeudada actualizada a la fecha del efectivo pago y en forma subsidiaria se ordene pagar los intereses según la tasa básica pasiva que establece el Banco Central para los depósitos a 6 meses plazo del Banco Nacional o por el medio de actualización que corresponda en ese momento. e) Se condene al demandado al pago de ambas costas de la presente acción.
-II.- Encontrándose debidamente notificada la accionada, el procurador contestó negativamente la presente acción según escrito incorporado en fecha 04 de marzo del 2014, imagen 295 a 318, interponiendo la excepción de falta de derecho y solicita rechazar en sentencia los extremos pretendidos y condenar a la parte accionante al pago de ambas costas.
-III.- El A-quo en sentencia número 063-2017, de las diez horas del diecinueve de enero del dos mil diecisiete, resolvió: “POR TANTO: En mérito de lo expuesto, citas de ley invocadas, artículos 492 y siguientes del Código de Trabajo.- Se deniega la excepción de falta derecho planteada por la representación Estatal y se declara con lugar la demanda promovida por Olga María Rodríguez Blanco, Adriana Castro Montes , Marietta de los Ángeles Arias Ramírez , Rosa Elena Monge Rojas , Ana Victoria Velásquez González , Hazel María Orozco Chavarría, Sara Morales Núñez, Hugo Antonio Bermúdez Gómez , Johnny Jiménez Bastos , Rolando Gerardo Marín Alvarado, Jose Antonio Blanco Olivares, Harold Gerardo Hutt Herrera, y Luis Antonio González Soto contra El Estado , representado por el licenciado Ricardo Vargas Vásquez , en su condición de Procurador Asesor, debiendo el Estado reconocer y pagar las diferencias salariales dejadas de percibir que se derivan de la aplicación de la fórmula de ajuste salarial automático, contenida en la resolución N°DG 078-89 de las 13:00 horas del 14 de Setiembre de 1989, emitida por la Dirección General de Servicio Civil, estas diferencias deberán ser calculadas desde el año 1990, toda vez que así lo solicitó la parte actora en su acta inicial de demanda (pretensión c.-), o bien posterior a este año según el primer nombramiento como profesional de cada accionante, tomando en consideración los salarios bases percibidos en cada uno de los puestos desempeñados y por los períodos allí cumplidos, en virtud de nombramientos de primer ingreso como profesional o ascensos, abarcando también las de todos los beneficios y pluses, junto con las diferencias por aguinaldo y salario escolar. Estas diferencias se calcularán hasta tanto no se ajuste el salario base y los beneficios relacionados o vinculados con el salario base, hacia futuro, de acuerdo con la aplicación de la fórmula de ajuste automático ya indicada. En cuanto al extremo de indexación, los montos otorgados deben ser reajustados al valor de la moneda al momento de su efectivo pago, por lo que se debe concederse dicha pretensión. La indexación será calculada a partir de que cada una de las diferencias salariales, debieron ser canceladas y hasta su efectivo pago. Al haberse acogido el extremo de indexación, y por así haberlo solicitado la parte actora, se rechazan los intereses, siendo que se solicitaron como pretensión subsidiaria del extremo de indexación. Estos cálculos se realizarán en sede administrativa, y únicamente en caso de disconformidad se podrá acudir a la sede judicial mediante el respectivo proceso.- Se rechaza la excepción de falta de derecho opuesta por El Estado, por la forma en que fue resuelto este proceso.- Se condena a la parte demandada al pago de ambas costas de este proceso fijándose en el 15% del total de la condenatoria. Se advierte a las partes que, esta sentencia admite el recurso de apelación, el cual deberá interponerse ante este Juzgado en el término de tres días.
-4.- Conoce este Tribunal de ese fallo en apelación que contra la sentencia del a-quo interpone el Estado.
-5.- Se ha revisado el procedimiento, sin encontrar vicios que puedan causar nulidad o indefensión.
-Redacta la Jueza JIMÉNEZ ALVARADO y;
+Demanda ordinaria laboral
+interpuesta por LUIS ALBERTO JUÁREZ RUIZ, quien
+es mayor, casado, abogado, vecino de Sabanilla de Montes de Oca y con
+cédula de identidad 5-0197-0574; contra EL ESTADO, representado por su Procurador Asesor,
+Ricardo Vargas Vásquez, mayor, casado, abogado, vecino de San José y con cédula de
+identidad 2-0279- 0049. Figura como apoderada especial judicial del actor la Licda. Yamilett Garita Vindas Se integra el T ribunal por los jueces Ronald Cruz Alvarez, Javier Fallas
+Villaplana y Gerardo Salas Herrera, correspondiéndole a este último la redacción
+del fallo.-
+
+RESULTANDO
+
+PRIMERO: Con base en la relación de hechos
+y fundamentos de derecho expuestos en la demanda incorporada el 17 de
+noviembre del 2014 (imágenes a 1 a 9), el actor solicita que en sentencia se condene al Estado al
+pago de lo siguiente: 1) De todas las diferencias
+salariales dejadas de percibir derivadas de la aplicación de
+la fórmula de ajuste salarial automático contenida en la resolución
+DG-078-89, mismas que deberán ser calculadas a partir de la emisión de dicha resolución y tomando en
+cuenta la evolución de los salarios base de los puestos de las clases revaloradas, conforme a la
+fecha de su nombramiento en los puestos afectados, ya sea por primer ingreso, ascenso o
+cualquier otra situación laboral que le permitiera desempeñarse en esa clase de puestos; 2) Que además de las diferencias salariales calculadas sobre los salarios base, las diferencias de salario
+calculadas sobre todos los pluses salariales relacionados con el salario base, entre ellos
+prohibición, carrera profesional, anualidades, aguinaldo, salario escolar y todo otro plus que se determine
+le corresponde; 3) De los los intereses, calculados
+conforme al artículo 1163 del Código Civil, a partir del
+momento en que cada suma debió ser cancelada; y 4) De ambas costas de esta acción, las cuales no
+deberán ser inferiores al 15% del monto total de la condenatoria
+
+SEGUNDO: Encontrándose debidamente
+notificado, el representante estatal contesta la demanda en tiempo y en los términos del
+escrito incorporado el 28 de enero del 2015, oponiendo las excepciones de caducidad y falta
+de derecho
+
+TERCERO: El Juzgado de
+Trabajo del II Circuito judicial de San José, segunda sección, mediante
+sentencia de primera instancia de nueve horas y treinta y cinco minutos del once de mayo del año dos mil dieciséis , dictó sentencia en la cual estableció lo siguiente:
+" POR
+TANTO: De conformidad con lo antes expuesto y citas legales mencionadas, se
+acoge la excepción de falta de derecho y se rechaza la de
+caducidad, opuestas por el representante estatal; y por ende, SE DECLARA SIN LUGAR EN TODOS SUS EXTREMOS la demanda interpuesta por LUIS ALBERTO JUÁREZ RUIZ contra EL ESTADO. Se resuelve el presente asunto sin especial condenatoria
+en costas. Se advierte a las partes que esta sentencia admite el recurso de apelación, el cual
+deberá interponerse ante este juzgado en el término de tres días. En ese mismo plazo y ante este
+órgano jurisdiccional también se deberán exponer en forma verbal o escrita, los motivos de
+hecho o de derecho en que la parte recurrente apoya su inconformidad; lo anterior bajo
+el apercibimiento de declarar inatendible el recurso (artículos 500 y 501 -incisos c) y d)- del
+Código de Trabajo; Votos de la Sala Constitucional números 5798 de las 16:21 horas del 11 de
+agosto de 1998 y 1306 de las 16:27 horas del 23 de febrero de 1999; y Voto de la Sala Segunda número
+386 de las 14:20 horas del 10 de diciembre de 1999). NOTIFÍQUESE.- M.SC. ANDRÉS GROSSI CASTILLO, JUEZ.- En tiempo y forma la parte
+actora interpone recurso de Apelación. -*
+
+CUARTO: En virtud de la
+apelación interpuesta por el señor Luis Alberto Juarez Ruiz, es que conoce del
+citado fallo este tribunal.
+
+QUINTO: Que en los
+procedimientos se han observado los términos y prescripciones de Ley y no se observan defectos u omisiones causantes de nulidad
+e indefensión a las partes .
+
 CONSIDERANDO
-I.- Se avala el elenco de hechos probados y se agrega al hecho probado “Primero”, lo siguiente: Olga María Rodríguez Blanco, ocupo el puesto de Profesional 2 a partir del cuatro de abril de 1994. (ver la certificación DRH-CER-108-14, extendida por Jennifer Sánchez Monge, Jefa a.i. de Recursos Humanos incorporada en carpeta documentos escritos en fecha 06/06/2014, al ser las 16:46:52, pm.)
-II.- Asimismo, en atención al párrafo final de ese numeral y lo resuelto por la Sala Constitucional en Voto Nº 1306-99 de las dieciséis horas veintisiete minutos del veintitrés de febrero de mil novecientos noventa y nueve, al resolver una consulta judicial facultativa efectuada por el Tribunal de Trabajo del Primer Circuito Judicial de Alajuela, que literalmente expresa: "... no es inconstitucional el párrafo final del artículo 502 del Código de Trabajo que otorga al Tribunal Superior la posibilidad de "confirmar, enmendar o revocar, parte o totalmente lo resuelto por el Juez", siempre que forme parte de lo apelado y en sentido en que haya apelado la parte respectiva", este Tribunal advierte que únicamente, se procederá a resolver los motivos de disconformidad expresados por el recurrente al interponer el recurso de apelación y en el mismo sentido que lo fueron.
-III.- Apela el Estado y expone los siguientes reparos. 1.- Improcedencia del reconocimiento de diferencias salariales que se hiciera en la sentencia recurrida a favor de los aquí actores : Indica que la fundamentación utilizada por la sentencia impugnada fue lo resuelto por la Sala Segunda en su fallo 1288-2010, en cuanto reconoció el derecho a las diferencias salariales a los actores nombrado en un puesto profesional con anterioridad al 4 de mayo de 1994, es decir a quienes habían efectivamente disfrutado de los salarios derivados de la llamada "formula de reajuste salarial automático" contenida en la resolución DG-078-89, situación en fla que se encuentran los actores . Considera, que a pesar de que el nombramiento de esos actores en un puesto profesional ocurrió con anterioridad al citado 4 de mayo de 1994, a ellos tampoco les asiste derecho a las diferencias salariales pretendidas. Reclama, que si bien es cierto la resolución DG-046-94, es clara en "salvaguardar los derechos adquiridos de buena fe" , ello no podría tener implicaciones tan extremas o amplias como para hacer extensivos a perpetuidad los beneficios reconocidos en el laudo arbitral que dio origen a la resolución DG-078-89. Que en el fallo 1288-2010, se sostiene que la fuente de esos aumentos no fue el laudo sino la resolución, esto para tratar de justificar que en ese caso no aplica el dimensionamiento hecho por la Sala Constitucional en su sentencia 3285-92, donde se hicieron regir los regir los beneficios de los laudos sin plazo, caso del que aquí interesa- hasta el 31 de diciembre de 1993, posición que no comparte dicha representación. Insiste en que los derechos adquiridos por quienes disfrutaron de la referida "formula de reajuste salarial automático", no podrían extenderse "a perpetuidad", sino que lo que debe protegerse son las sumas que habían ingresado al patrimonio hasta el citado 31 de diciembre de 1993. 2.- Improcedencia de la condenatoria de diferencias salariales a favor de los actores "a partir de 1990" como se solicitó en el punto C. de sus pretensiones y fue acogida en el fallo apelado: Indico que en caso de que los argumentos expuestos no fueran compartidos por este Tribunal, el rige del reconocimiento de las diferencias salarias a favor de los accionante no podría ser "desde el año 1990" , por cuanto los salarios derivados de la llamada "Formula de reajuste salarial automático" se les pagaron cumplidamente a los actores hasta el 4 de mayo de 1994, fecha de la derogatoria de la resolución DG-078-89 por la DG-046-94, aunado que el reconocimiento a partir del citado 4 de mayo de 1994, quedó establecido en la sentencia de casación 1288-2010, invocada por los actores. Que le reconocimiento desde el períodos 1990 a mayo de 1994 resulta excesivo y contrario a derecho. 3.- Impugnación sobre las costas: Indica que considera del todo contraria a derecho la fijación porcentual del 15% de la condena, toda vez que por imperativo legal tendría que ser de una suma fija, por la cuantía de los procesos indiscutiblemente inestimables, debiendo ser la condena a conciencia.
-III.- En cuanto al fondo, se ha procedido a estudiar con detenimiento los agravios formulados, por el apelante y una vez, que ha sido revisado y discutido ampliamente este asunto, es criterio de las integrantes del Tribunal, que le asiste razón parcialmente a la parte, para variar lo que viene dispuesto, como posteriormente se explicará. Este Tribunal aprecia la seriedad de los reproches formulados, por el representante Estatal y después de un amplio análisis y discusión, confrontados con el mérito de los autos y la jurisprudencia nacional dictada, se llega a la conclusión, que en cuanto al primer agravio , no se puede variar lo resuelto, por cuanto todos los actores, y actoras, conforme se tuvo por demostrado, desempeñaron una plaza profesional, desde el 1° de diciembre de 1980 en adelante el de mayor antigüedad, pero sí todos con anterioridad al 04 de mayo de 1994. Sobre el tema, que aquí se discute, la Sala Segunda de la Corte Suprema de Justicia, en un voto, mantiene la tesis de los derechos adquiridos, que la parte pretende desconocer y desvirtuar, la cual desarrolló en la sentencia N° 1288-2010. En otras palabras, se mantiene la tesis, que el reajuste automático del salario es un derecho adquirido. Si bien es cierto, que la jurisprudencia de las Salas de Casación no es vinculante, sí constituyen una fuente de derecho muy importante, que se debe tomar en cuenta, por los Tribunales, a la hora de dictar sus sentencias, de conformidad con lo dispuesto en los artículos 5 de la Ley Orgánica del Poder Judicial y 9 del Código Civil. Como bien sabemos, ya la Sala Segunda de la Corte Suprema, ha estudiado y resuelto juicios similares, al que nos ocupa, por razones de Seguridad Jurídica, debemos observar lo sentenciado, en esa oportunidad, para proceder a dictar este fallo. Sobre todo, tomando en cuenta, que los pronunciamientos de la Sala son recientes y la tesis sustentada en la sentencia N° 1288-2010, se mantiene al momento del dictado de este voto. Así las cosas, para no hacer muy extenso y repetitivo este asunto, se debe mantener la línea de pensamiento, que se ha expresado en los Tribunales de Justicia, claro está con absoluto respecto de la independencia y autonomía, que tienen los Jueces de la República. Por consiguiente, podemos transcribir en lo conducente, la sentencia de la Sala Segunda, N° 196, de 10:00 hrs, de 18 de febrero de 2015, que dijo. "En la sentencia a la que se alude en el recurso número 1288 ­ 2010 invocada por la parte actora en la demanda como sustento de su pretensión, se explicaron los antecedentes relacionados con la resolución DG-078-89, en los siguientes términos: “En un proceso arbitral establecido por los profesionales del Ministerio de Obras Públicas y Transportes, el Tribunal Superior de Trabajo, mediante sentencia de las 8:00 horas, del 12 de julio de 1989, dispuso que 'en un plazo improrrogable de tres meses la Dirección General de Servicio Civil, deberá revisar el salario base y anualidades, así como definir las bases para futuras revaloraciones de los puestos Profesional 1, 2 y 3; Jefe Profesional 1, 2 y 3, y Director General, para ajustarlos a los dictámenes de la técnica, la realidad imperante, la equidad y la justicia'. En acatamiento de ese laudo, la Dirección General del Servicio Civil dictó la resolución DG-078-89 de las 13:00 horas, del 14 de setiembre de 1989, amparado en el Informe C-280-89 del órgano técnico Departamento de Clasificación y Valoración de Puestos, según el cual, '...con base en la realidad salarial del profesional amparado al Régimen y de acuerdo con lo que informa la técnica en la materia, se recomienda una nueva estructura salarial para la serie Profesional, así como un mecanismo automático para revalorar estos puestos en el futuro que garantice un equilibrio con el medio y las demás clases del sistema y a la vez se recomienda una modificación de la escala salarial que permite incrementar el monto de las anualidades de los profesionales y adecuarlos a las nuevas circunstancias'. Con esa resolución administrativa ejecutoria del laudo, entre otros aspectos, se revaloraron los puestos indicados, modificándose la escala salarial hasta entonces vigente; estableciéndose, en su artículo 4, las bases para revaloraciones de las clases Profesional 1, 2 y 3, Profesional Jefe 1, 2 y 3, y Directores Generales, así: 'Ajustar los salarios de los Profesionales cuando se otorgue un aumento general a los funcionarios amparados al Régimen de Servicio Civil, mediante la aplicación de la siguiente fórmula: (SBV3) (1.07) + D = SBPJ1, en donde SB = Salario base V 3 = Veterinario 3 PJ1 = Profesional Jefe 1 D = Diferencia entre el producto resultante y la categoría superior más cercana'. En el artículo 5, a la vez, se dispuso preservar la estructura de los salarios de los niveles profesionales, a partir de lo establecido en la norma anterior; fijando el salario base de cada nivel -o la respectiva fórmula para obtenerlo-. El derecho que reclaman los actores, proviene de la directa ejecución del laudo mediante la resolución DG-078-89, de haber formado parte del conflicto colectivo que originó el fallo arbitral y de no haberlo sido, se deriva del mencionado acto administrativo y no directamente de aquel laudo… Así las cosas, está claro que el derecho pretendido por los demandante (sic), a que se les aplique la mencionada fórmula automática, nació a la vida jurídica con el cumplimiento del laudo mediante aquel acto administrativo firme y ejecutorio -antes del cual no existía ningún derecho subjetivo para que la fórmula se aplicara-, acto que derogó la Dirección General de Servicio Civil mediante resolución DG 046-94 de las 9:00 horas del 4 de mayo de 1994, eliminando así el mecanismo automático de revaloración establecido en aquella resolución administrativa ejecutoria, por lo que se debe determinar si dicha fórmula se incorporó o no al contrato de trabajo de los actores, como derecho adquirido o situación jurídica consolidada”. Al momento de analizar el tema de los derechos adquiridos, se dio cuenta de que desde enero de 1993 la fórmula de cálculo explicada en la resolución DG-078-89 había sido dejada de aplicar, a pesar de que fue derogada por la resolución DG-046-94, del 4 de mayo de 1994. Según se indicó, esta última resolución derogó aquella otra, pero sin que se pudieran afectar los derechos adquiridos de las personas servidoras al amparo de la resolución que se dejaba sin efecto. De esa manera, se consideró que todas aquellas que hubieran estado en los supuestos de hecho de la resolución DG-078-89, o sea que estuvieran ostentando alguno de los puestos profesionales previstos y que hubieran disfrutado de la forma de ajuste salarial ahí contemplada tenían derecho a que esta les siguiera siendo aplicada a futuro, sin límite en el tiempo, y no hasta la fecha de la resolución que la derogó (4 de mayo de 1994). En ese sentido se explicó: “En el mes de enero de 1993 se dejó de aplicar aquella fórmula de ajuste automático, supuestamente por haberse derogado la resolución DG-078-89 con la n° DG-046-94 -lo que aconteció un año, cinco meses y cuatro días después de dejarse de aplicar la citada fórmula-, no obstante expresar esa última resolución que se respetarían los derechos adquiridos de los servidores afectados con la derogatoria de la primera… Los demandantes adquirieron el derecho a que se les siga aplicando la fórmula de ajuste automático que reclaman, por haberse consolidado e incorporado a su patrimonio como derecho adquirido, por lo cual continúan siendo acreedores de dicho beneficio. Esto es así porque la derogatoria de aquella resolución, en la que amparan sus derechos, se efectuó sin perjuicio de los derechos adquiridos de buena fe, que es el supuesto en que ellos estaban, por la sola razón de que se encontraban en la circunstancia de hecho prevista en dicha resolución, lo que significa que los profesionales que adquirieron el derecho a que se les aplicara la fórmula de ajuste automático a la fecha en que estaba vigente la resolución que lo acordaba, adquirieron el derecho a ese beneficio, en la forma que lo autorizaba entonces aquella resolución; lo que también significa que la resolución posterior no puede interpretarse ni aplicarse de manera tal que vaya en perjuicio del derecho adquirido y, por ende, de la aplicación de la mencionada fórmula de ajuste automático; lo anterior significa que si la resolución DG-046-94 eliminó o modificó el beneficio que establecía dicha fórmula, la enmienda solamente es aplicable a aquellos que llegaron a ocupar el puesto de profesional 1, 2 y 3, profesional jefe 1, 2 y 3, y de directores generales con posterioridad a la derogatoria de la resolución DG-078-89. ” (La negrita y el subrayado no son del original). De esa manera, si como se dijo, las y los actores trabajaron en un puesto profesional a partir del 01 de diciembre de 1980, resulta evidente que, tiene un derecho adquirido al amparo de la Resolución DG-078-89, pues, para la época en que estuvo vigente, cumplían con el supuesto contemplado en ella, a saber, prestar servicios como profesionales. Desde esa perspectiva, no le asiste razón a la parte recurrente, dado que las y los actores tienen derecho a las pretensiones contenidas en la demanda.
-2.- Con relación a la improcedencia de la condenatoria de diferencias salariales a favor de los actores "a partir de 1990" como se solicitó en el punto C. de sus pretensiones y fue acogida en el fallo apelado. Efectivamente, el A Quo, indico en su sentencia que el Estado debia de reconocer y pagar las diferencias salariales dejadas de percibir que se derivan de la aplicación de la fórmula de ajuste salarial automático, contenida en la resolución N°DG 078-89, ...estas diferencias deberán ser calculadas desde el año 1990, toda vez que así lo solicitó la parte actora en su acta inicial de demanda (pretensión c.-), o bien posterior a este año según el primer nombramiento como profesional de cada accionante". Ahora bien, se desprende de los hechos probados, que todos los actores fueron nombrados en propiedad como profesionales antes del 15 de marzo de 1990, es decir, de esa fecha hacia atras, por lo que todos ellos si fueron beneficiados con dicha formula. En el voto de la sala II, N° 196, de 10:00 hrs, de 18 de febrero de 2015, ya transcrito, se indico: " Al momento de analizar el tema de los derechos adquiridos, se dio cuenta de que desde enero de 1993 la fórmula de cálculo explicada en la resolución DG-078-89 había sido dejada de aplicar, a pesar de que fue derogada por la resolución DG-046-94, del 4 de mayo de 1994, por cuanto, fue a partir de esa fecha que se les suprimió el pago a los actores y actoras y no a partir de 1990. Siendo que lleva razón el recurrente, se revoca la sentencia de primera instancia en cuanto a este punto, y se determina que el pago de la diferencias deberán ser calculadas desde el año -1993- o bien posterior a este año según el primer nombramiento como profesional de cada accionante" y no como lo solicito la parte actora.
-3.- En cuanto a la impugnación sobre las costas, el artículo 494 del Código de Trabajo establece que en la sentencia se indicará si procede la condena en costas (procesales o en ambas) o si se resuelve sin especial condenatoria en cuanto a dichos gastos. Por su parte, el numeral 495 siguiente dispone que la sentencia también regulará prudencialmente los honorarios correspondientes a los abogados tomando en cuenta la labor realizada, la cuantía de la cosa litigada y la posición económica de las partes; sin que puedan ser menores del quince por ciento ni mayores del veinticinco por ciento del importe líquido de la condenatoria o de la absolución, según sea el caso. Además, tratándose de asuntos no susceptibles de estimación económica, expresamente se indica que quienes juzgan fijarán el monto correspondiente por honorarios de abogado, según les dicte su conciencia. A la luz de lo dispuesto en el artículo 452 de ese cuerpo normativo, también resultan de aplicación las normas contenidas en la legislación civil. Los numerales 221 y 222 del Código Procesal Civil se ocupan, de manera general, de dicho tema. El primero contempla la regla de que a la parte vencida debe imponérsele el pago de las costas personales y procesales. Y, el numeral 222 establece la potestad para el juzgador de eximir al vencido del pago de las costas personales y aún de las procesales, en los siguientes supuestos: cuando haya litigado con evidente buena fe, cuando la demanda o contrademanda comprendan pretensiones exageradas, cuando el fallo acoja solamente parte de las peticiones fundamentales de la demanda o reconvención, cuando el fallo admita defensas de importancia invocadas por el vencido, o cuando haya vencimiento recíproco. De ese elenco normativo se desprende que la regla es condenar en costas a la parte vencida, teniendo quien administra justicia la facultad de exonerar de tales gastos cuando se esté en presencia de alguna de las referidas hipótesis, entre las que se encuentra el haber litigado de evidente buena fe. Lleva razón el representante estatal y efectivamente, por tratarse de un asunto, de cuantía inestimable, con lo cual, los honorarios de abogado deben ser fijados en forma prudencial y no porcentual. En este punto, también se debe revocar el fallo recurrido.
-IV.- En consecuencia, sin necesidad de extenderse en otras consideraciones, se deben acoger parcialmente los agravios del apelante. Se debe revocar el fallo recurrido, determinándose que el pago de la diferencias deberán ser calculadas desde el año -1993- o bien posterior a este año según el primer nombramiento como profesional de cada accionante" y no como lo solicito la parte actora. Y se debe condenar al accionado al pago de ambas costas, fijándose prudencialmente los honorarios de abogado en la suma de trescientos mil colones por todo el proceso (artículo 221 del Código Procesal Civil y 495 del Código de Trabajo). Así las cosas, la excepción de falta de derecho, se debe acoger en lo denegado y rechazar en lo concedido. En todo lo demás, que ha sido objeto de recurso, se debe confirmar dicho pronunciamiento, por estar ajustado a derecho y responder fielmente al mérito de los autos.
+
+I.- Se aprueba el elenco de hechos probados
+contenidos en la sentencia venida en alzada, por ajustarse al mérito del
+expediente. -
+
+II.- La parte actora, impugna la
+sentencia de marras, señalando en la sentencia que el motivo de la resolución
+DG-078-89 de fecha 14 de setiembre de 1989, dictada por la Dirección General
+del Servicio Civil es el Laudo Arbitral del 12 de julio de 1989, el cual
+constituye antecedente y parte del motivo de la resolución DG-078-89; que al
+declararse la nulidad de ese Laudo por la Sala Constitucional resulta claro que
+la resolución Dg-046-94, que derogó la DG-078-89, fue dictada en cumplimiento
+de los votos constitucionales que anularon el laudo arbitral; que esos
+argumentos de la sentencia no los comparte el apelante, toda vez que considera
+que el verdadero antecedente y por ende el motivo de la citada resolución
+DG-078-89 lo constituye el estudio técnico que realizó el Departamento de
+Clasificación y Valoración de Planificación de puestos, de la Dirección General
+del Servicio Civil, mediante el cual se constató la desigualdad salarial que
+existía entre los empleados bajo el Régimen del servicio civil y otros
+empleados públicos; que este es el verdadero motivo del acto y no la orden
+emanada del Laudo Arbitral, orden que se emitió en virtud de la inercia y la
+negligencia del Servicio Civil, quien permanecía indiferente ante la
+desigualdad salarial que reinaba y no se hacia nada por corregirla; que a su
+juicio, que los hechos y circunstancias jurídicas en que se baso ese estudio
+técnico, en el que constan las razones por las cuales la Dirección General del
+Servicio Civil, decide dictar la resolución DG-078-89, tiene existencia propia
+y no dependen de la suerte que corrió el Laudo, el cual lo que hizo fue señalar
+el desorden que imperaba en esa materia. Como segundo motivo de agravio, tenemos que el impugnante refiere que indica la
+sentencia que no existen derechos adquiridos a favor de los suscritos,
+derivados de la mencionada resolución DG-078-089, por que al anularse el Laudo
+Arbitral, no les es posible reclamar el aumento salarial previsto en esa
+resolución, ya que no hay norma que se la conceda; que este argumento tampoco
+es compartido, por que el derecho adquirido proviene de la resolución
+DG-078-089, cuya validez no dependía de la validez del Laudo Arbitral anulado
+por la Sala Constitucional, derecho adquirido que se incorporó en sus contratos
+de trabajo; cita como argumento de autoridad la resolución 2010-1288, de la
+Sala Segunda de la Corte Suprema de Justicia; pide con base en lo anterior que
+la sentencia sea revocada y se declare con lugar en todos sus extremos la
+demanda interpuesta por el actor. Este Tribunal resuelve: De previo
+a resolver el fondo del asunto, considera esta cámara que debe de hacer un
+apunte concreto a la demanda que fuera formulada por la parte actora; debemos
+de recodar que los hechos que se describen en la demanda, determinan en gran
+medida las pretensiones que se formulen en un proceso judicial, de tal suerte
+que utilizando un dicho de la jerga futbolística, los hechos "marcan la
+cancha" a las partes, de tal manera que si algún aspecto no esta descrito
+en la narración fáctica, desde un plano jurídico este o estos no existen en el
+expediente; la parte actora con la formulación de este proceso no describe en la demanda, los períodos en los cuales afirma haber trabajado
+como profesional en las dependencias que refiere haber laborado; la demanda
+laboral debe de bastarse a si misma para conocer los hechos bajo los cuales se
+fundamenta un proceso judicial, y por mas informal que se quiera describir el
+proceso en materia laboral, es claro que este aspecto debió haber quedado
+claramente descrito en el hecho primero, mas cuando se pretende demostrar que
+en algunos de dichos períodos el actor afirma haber laborado como profesional y
+constituye uno de los argumentos mas importantes para sustentar sus
+pretensiones; reiteramos, no se tratar de cargar a la demanda laboral de
+formalidades innecesarias, si no que se trata de manera efectiva del
+cumplimiento de requisitos esenciales que todo proceso judicial debe de tener;
+la prueba sirve para demostrar los hechos que fueron descritos en la demanda, y
+si un hecho concreto y de relevancia como el apuntado no se cumple, es un
+defecto en la redacción de la demanda; el señor Juez de instancia, al tener por
+probado el hecho número uno, describe aspectos que no fueron incluidos en la
+narración de este hecho, utilizando una certificación emitida por el Ministerio
+de Hacienda (imagen once del expediente digital) para complementar la falta de
+descripción fáctica en el hecho apuntado; entiende esta cámara que esa
+situación la realizó el señor Juez de Trabajo, con la finalidad de no
+retrotraer los efectos del proceso a otra etapa anterior a la sentencia; en ese
+sentido, esta cámara va a admitir para el caso en concreto que se haya
+realizado la formulación del hecho probado número de esa forma, esto con la
+finalidad de no atrasar mas la resolución del presente asunto. Ahora bien con relación los
+agravios formulados por el actor ,
+considera este Tribunal que el señor Luis Alberto Juarez, tiene razón en su
+argumentación por lo siguiente: Como bien lo argumenta el recurrente, e l fallo Nº 1288-2010 de la Sala Segunda acogió favorablemente la
+demanda para un grupo de profesionales del MOPT pero dejó condicionado el
+reconocimiento salarial a la fecha de ingreso del funcionario que, también
+debía estar en un
+puesto profesional. En la referida sentencia, se estableció que: "...si la
+resolución DG-046-94 eliminó o modificó el beneficio que establecía dicha
+fórmula, la enmienda, entendida como el cambio al sistema salarial menos
+ventajoso, solamente es aplicable a aquellos que llegaron a ocupar el puesto de
+profesional 1, 2 y 3, profesional Jefe 1, 2
+y3 y de directores generales con posterioridad a la derogatoria de la
+resolución DG-078-89", derogatoria que, según se desprende de los términos
+de aquella resolución, ocurrió el 4 de mayo de 1994 ; en el
+caso del señor Luis Alberto Juarez, realizó su primer nombramiento como
+profesional el primero de enero de mil novecientos noventa y uno; a la luz de
+lo anterior, resulta necesario señalar que analizado el punto en cuestión, teniendo presente la
+normativa, y en especial la reiterada jurisprudencia de la Sala Segunda de la
+Corte Suprema de Justicia con respecto al tema, por ser la última instancia en
+materia laboral, y por ende, debe servir de guía y lineamiento a los tribunales
+laborales del país, de conformidad con lo dispuesto en el artículo 9 del Código
+Civil en relación con el artículo 5 de la Ley Orgánica del Poder Judicial, se
+resuelve: La resolución DG 078-89, de
+las 13:00 horas del día 14 de octubre de
+1989, refería, se transcribe esta:
+
+Resolución DG 078-89: "Dirección General
+del Servicio civil a las trece horas del
+día catorce de setiembre del mil novecientos ochenta y nueve. CONSIDERANDO. 1. - Que el Tribunal Superior de Trabajo, mediante
+sentencia de las 8 horas del día 12 de julio de 1989, dispone que: En un
+plazo improrrogable de tres meses la
+Dirección General de Servicio Civil, deberá revisar el salario base y
+anualidades, así como definir las bases para
+futuras revaloraciones de los puestos profesionales 1, 2 y 3; Jefe
+Profesional 1, 2 y 3, y Director general, para ajustarlos a los dictámenes de
+la técnica, la realidad imperante, la equidad y la justicia.- 2.- Que la Dirección General de Servicio Civil, con
+el fin de cumplir con el mandato enunciado en el considerando primero, llevó a
+cabo una serie de investigaciones y análisis técnicos, que se concretan en
+diversos informe cuyos resultados y
+referencias se plasman en el informe C-280-89 del Departamento de Clasificación
+y Valoración de puestos.- 3.- Que en el estudio citado, con base en la realidad
+salarial del profesional amparado al Régimen y de acuerdo con lo que estructura
+salarial para la seria profesional, así como un mecanismo automático para
+revalorar éstos puestos en el futuro que
+garantice un equilibrio con el medio y las demás clases del sistema y a
+la vez se recomienda una modificación de la escala salarial que permite
+incrementar el monto de las anualidades de los profesionales y adecuarlos a las
+nuevas circunstancias. 4.- Que de conformidad con el artículo 13 inciso a) de la
+Ley N°1581 del 30 de mayo de 1953 es atribución y función del Director General
+de Servicio Civil analizar, clasificar y valorar los puestos del Poder
+Ejecutivo comprendidos dentro del Régimen del Servicio Civil y asignar a la
+categoría de salarios correspondiente de la Escala de Sueldos de la Ley de Salarios
+de la Administración Pública N° 2166. 5.- Que el artículo 4 de la Ley de
+Salarios de la Administración Pública N° 2166, reformada por la Ley N°6835
+faculta a la Dirección General de Servicio Civil, a modificar la Escala de
+sueldos de la Administración Pública dentro de las circunstancias y condiciones
+que el mismo artículo se señalan. 6.- Que el artículo 11 de la misma Ley de Salarios
+de repetida cita, señala el marco general para las revaloraciones generales de
+salarios de los puestos cubiertos por el Régimen del Servicio Civil. Por tanto,
+EL DIRECTOR GENERAL DE SERVICIO CIVIL . En uso de las facultades que le otorga el Estatuto de Servicio Civil, su Reglamento,
+la Ley de Salarios de la Administración Pública y el acatamiento de la
+Sentencia de las ocho hora del doce de julio de mil novecientos ochenta y nueve
+del Tribunal Superior de Trabajo. RESUELVE : Artículo 1 : Revalorar las clases de puestos Profesional 1,
+2 y 3, y profesional Jefe 1, 2 y 3, y
+Director General de manera que sus nuevos salarios bases queden como a continuación se detallan (...). Artículo
+2: Modificar la Escala de
+Salarios vigentes, a partir de la categoría doscientos veintinueve inclusive,
+de manera que se lea en la forma en que se detalla en el anexo adjunto a la
+presente resolución. ARTÍCULO 3: Fijar de conformidad con el artículo anterior, los
+aumentos anuales del profesional 1,
+profesional 2, profesional 3, profesional Jefe 1, Profesional Jefe 2,
+Profesional Jefe 2, y Director General en la forma que a continuación se indica:
+(...). Artículo 4: Establecer las siguientes bases para la revaloraciones
+de las clases profesional 1, 2 y 3, profesional Jefe 1, 2 y 3, y Directores
+Generales a saber: Ajustar los salarios
+de los profesionales cuando se otorgue
+un aumento general a los funcionarios amparados al Régimen de Servicio Civil,
+mediante aplicación de la siguiente fórmula ( (SBV3) (1.07) + d =SBPJ1, en donde SB = salario base
+V3, PJ1 = profesional Jefe 1, D =Diferencia entre el producto resultante y la
+categoría superior más cercana .- Artículo 5: Preservar la estructura de los salarios de los
+niveles profesionales a partir de lo establecido en el punto anterior de manera
+que el salario base de cada nivel sea el
+siguiente (...). La valoración propuesta para el Director General y su
+revaloración con la estructura salarial, será revisada de Director vigentes
+actualmente, según Decreto Ejecutivo N°
+18997-= del 12 de junio de 1989 y Resolución DG-058-89 del 11 de julio de 1989.
+Artículo 6: Cuando se decretan aumentos generales por costo de
+vida según el artículo 4, los aumentos de los niveles profesionales deberán ser
+porcentuales con arreglo a las fórmulas
+de ajustar antes citadas. Artículo 7: En todo caso, la Dirección General de Servicio Civil, aplicará el artículo 11 de
+la Ley de Salarios de la Administración Pública, siempre que sea procedente, de
+conformidad con los términos que establece dicha Ley. Artículo
+8: Lo dispuesto en la presente
+resolución se aplicará, en cuanto al
+rige de la misma, de conformidad con lo
+que establece el artículo 118 del Reglamento del Estatuto de Servicio Civil, y
+para los profesionales del Ministerio de Obras Públicas y Transportes, a partir
+de la fecha en que la sentencia quede firme. Queda sujeto a disponibilidad
+presupuestaria". (resolución DG-078-89, incorporada a los autos).
+
+Pese a lo anterior
+y en virtud de la declaratoria de inconstitucionalidad de los laudos arbitrales
+que se produce como consecuencia de lo resuelto por la Sala Constitucional en
+voto Nº 1696-92, adicionado por el voto Nº
+3285- 92, se promulga la resolución Nº DG-046-94 de las 0 9 :00 h oras del 4 de mayo de 1994, en la que el Servicio Civil , establece:
+
+"Artículo 1º : Deróguense las Resoluciones: DG-078- 89 (de fecha
+catorce de setiembre de mil novecientos ochenta y nueve), DG-124-90 (de fecha
+catorce de setiembre de 1990), DG-015-91 (de fecha cuatro de febrero de mil
+novecientos noventa y uno) y DG-094-91 (de fecha veintiuno de octubre de mil
+novecientos noventa y uno). Artículo
+2º : Los
+servidores afectados por las resoluciones derogadas tendrán protección de sus
+derechos adquiridos, de conformidad con las normas legales vigentes .
+Artículo 3º : El
+Departamento de Salarios e Incentivos en coordinación con el Departamento
+Legal, emitirá las normas y criterios técnicos que se requieran para dar
+cumplimiento al artículo 2º anterior". (El resaltado fue incorporado)-
+
+Lo
+establecido en el artículo 2 de la resolución supra, tiene relación con lo
+señalado en el voto 3285-92 de la Sala Constitucional,
+en cuanto a que los derechos adquiridos de buena fe mediante un
+laudo arbitral debían ser respetados. Dichos Votos anulatorios - 1696-92, adicionado por el voto Nº
+3285- 92 - de la Sala Constitucional fueron claros en cuanto a que se dejaban a
+salvo los derechos adquiridos de buena fe .- Con respecto a este tema la doctrina y la
+jurisprudencia han sido coincidentes al señalar que se debe entender que este existe un derecho adquirido , cuando un determinado bien o derecho, anteriormente ajeno o
+inexistente, ingresa o afecta el patrimonio de una persona, de manera positiva .- En ese orden, el tratadista Guillermo Cabanellas de Torres, en su obra
+Diccionario Jurídico Elemental, décima sexta edición, define como "derecho adquirido" aquel "que por razón de la misma ley se
+encuentra irrevocable y definitivamente incorporado al patrimonio de una
+persona; como la propiedad ganada por usucapión, una vez transcurrido el tiempo
+y concurriendo los demás requisitos sobre intención, título y buena fe" .- la Sala Segunda de la Corte Suprema de Justicia , cuando resolvió de manera favorable un proceso ordinario laboral que presenta
+gran similitud con lo que aquí se discute, sea la aplicación de la fórmula de
+reajuste salarial automático contenida en la resolución DG-78-89, dictada por la Dirección General d el Servicio Civil, indicó en el
+Voto 2010-1288 :
+
+" IV.- De previo a determinar si el referido sistema de aumento automático en
+el salario de los citados profesionales, forma parte o no de los derechos
+adquiridos por los actores, en virtud de haber estado en los supuestos de la
+resolución DG-078-89 durante su vigencia, se debe señalar que el rige de
+las diferencias concedidas es a partir del mes de enero de 1993 -como falló el
+ad-quem-, por haberse solicitado así en la pretensión de la demanda y no como
+resolvió el a-quo, retrotrayendo el rige de ese derecho a la fecha de emisión
+de la resolución derogada. La aplicación de la fórmula de ajuste automático que
+reclaman los demandantes según su categoría (profesionales 1, 2 y 3,
+profesionales jefe 1, 2 y 3, y directores generales), se reguló como se dijo,
+por la resolución de la Dirección General de Servicio Civil DG-078-89, al
+amparo del Informe del órgano técnico Departamento de Clasificación y
+Valoración de Puestos C-280-89 de folios 342 a 417, resolución administrativa
+con la cual se revaloraron los puestos indicados, modificándose la Escala
+Salarial hasta entonces vigente; estableciendo, en su artículo 4, las bases
+para revaloraciones de las clases Profesional 1, 2 y 3, Profesional Jefe 1, 2 y
+3, y Directores Generales, así: “Ajustar los salarios de los Profesionales
+cuando se otorgue un aumento general a los funcionarios amparados al Régimen de
+Servicio Civil, mediante la aplicación de la siguiente fórmula: (SBV3) (1.07) +
+D = SBPJ1, en donde SB = Salario base V 3 = Veterinario 3 PJ1 = Profesional
+Jefe 1 D = Diferencia entre el producto resultante y la categoría superior más
+cercana”. En el artículo 5 se dispuso preservar la estructura de los salarios
+de los niveles profesionales, a partir de lo establecido en la norma anterior;
+fijando el salario base de cada nivel -o fórmula para obtenerlo-. En el mes de enero de 1993 se dejó de aplicar
+aquella fórmula de ajuste automático, supuestamente por haberse derogado la
+resolución DG-078-89 con la n° DG-046-94 -lo que aconteció un año, cinco
+meses y cuatro días después de dejarse de aplicar la citada fórmula-, no
+obstante expresar esa última resolución que se respetarían los derechos
+adquiridos de los servidores afectados con la derogatoria de la primera (folios
+1 a 6, 60 a 70, 335 a 336 y 337 a 341). Los demandantes adquirieron el derecho a que se les siga aplicando la
+fórmula de ajuste automático que reclaman, por haberse consolidado e
+incorporado a su patrimonio como derecho adquirido, por lo cual continúan
+siendo acreedores de dicho beneficio. Esto es así porque la
+derogatoria de aquella resolución, en la que amparan sus derechos, se efectuó
+sin perjuicio de los derechos adquiridos de buena fe, que es el supuesto en que
+ellos estaban, por la sola razón de que se encontraban en la circunstancia de
+hecho prevista en dicha resolución, lo que significa que los profesionales que adquirieron el derecho a que
+se les aplicara la fórmula de ajuste automático a la fecha en que estaba vigente
+la resolución que lo acordaba, adquirieron el derecho a ese beneficio, en la
+forma que lo autorizaba entonces aquella resolución;
+lo que también significa que la resolución posterior no puede interpretarse ni
+aplicarse de manera tal que vaya en perjuicio del derecho adquirido y, por
+ende, de la aplicación de la mencionada fórmula de ajuste automático; lo
+anterior significa que si la resolución DG-046-94 eliminó o modificó el
+beneficio que establecía dicha fórmula, la enmienda solamente es aplicable a aquellos
+que llegaron a ocupar el puesto de profesional 1, 2 y 3, profesional jefe 1, 2
+y 3, y de directores generales con posterioridad a la derogatoria de la
+resolución DG-078-89. (...).-
+(negritas no son parte del original).-
+
+Esta protección especial con respecto a los derechos
+adquiridos, se manifiesta entre otras formas
+en el principio de irretroactividad , contemplada en el artículo 34 de la
+Constitución Política, garantiza ndo no se le pueda modificar su estatus jurídico ó patrimonial , en el caso de que la situación
+fáctica exigida por la norma para que se den esos resultados, se hayan cumplido
+durante la vigencia de esa norma jurídica" ( se puede consultar el Voto 91-06, de la Sala Segunda de la Corte Suprema de Justicia). - En el caso que nos ocupa el
+señor Juez de instancia determina que los efectos
+de la temporal vigencia de lo dispuesto en la resolución DG 078-89, no le es
+aplicable al actor, señalando una tesis en la cual se establece que los derechos adquiridos, solo se pueden
+tener como si, si estos ya han ingresado a la esfera patrimonial de la persona
+que los reclama; esta cámara no la comparte y reafirma la tesis imperante en
+cuanto al efectivo reconocimiento de esos derechos, esto a la luz de la
+temporal vigencia del Dictamen DG-078-89; recordemos que
+la resolución DG 078-89, tenía origen en un laudo arbitral y en el Informe
+C-280-89 del Ó rgano t écnico Departamento de
+Clasificación y Valoración de Puestos , y al ser esta derogada
+por la DG 046-94, que se fundamento en la declaratoria de inconstitucionalidad
+de los laudos, el acto administrativo perdió uno de los elementos constitutivos , el motivo , por lo que no puede la resolución derogada,
+continuar con sus efectos jurídicos. Claro esta que los
+presupuestos o razones jurídicas (Derecho) y anteceden tes fácticos (hechos) que tornan posible la emisión del acto
+administrativo, y sobre los cuales la Administración Pública entiende sostener
+la legítima oportunidad o conveniencia de este (artículo 133 de la Ley General
+de la Administración Pública), considerando que si desaparece el motivo que
+sustenta el acto administrativo, en principio debiera correr la misma suerte
+dicho acto, toda vez que este no es más que la ejecución de dicho antecedente. Sin embargo la interpretaci ón hecha por la Sala Constitucional, y luego retomada
+por la Segunda, es sabía y acorde, al señalar que el ordenamiento jurídico brinda una protección especial, a efecto de
+garantizar a quien se beneficie del derecho adquirido o la situación jurídica
+consolidada, de manera que no se le pueda modificar su estatus jurídico y
+patrimonial, mant eniéndose el derecho a los efectos . Por lo
+cual aquellos funcionarios nombrados en plaza de profesionales a la fecha en que estaba vigente la resolución DG-078-89, se les reconoce un
+derecho adquirido en cuanto a la aplicación de la fórmula de a justar automático
+a sus salarios , cuando se otorgue un aumento general a los
+funcionarios amparados al Régimen de Servicio Civil, mediante la aplicación de la fórmula:
+(SBV3) (1.07) + D = SBPJ1, en donde SB = Salario base V 3 = Veterinario 3 PJ1 =
+Profesional Jefe 1 D = Diferencia entre el producto resultante y la categoría
+superior más cercana ; como lo establece el artículo 5 de esa resolución,
+por cuanto había obteniendo un aumento, beneficio verificable , ya incorporado a su
+patrimonio, habiendo con ello adquiri do el derecho en la forma que lo autorizaba la resolución DG-046-94 , en su artículo 2, al
+señalar que los
+servidores afectados por las resoluciones derogadas tendrán protección de los
+derechos adquiridos : De la prueba que consta en
+autos, tenemos que el actor fue nombrado en una plaza de profesional, antes que
+perdiera su vigencia la resolución DG 078-89, a saber ingresó a laborar para el Ministerio de Hacienda a partir del 01 de enero del año 1991
+como Profesional 1, ocupando hasta la actualidad diferentes puestos de
+profesional; p or ende, y según el cuadro
+fáctico de esta demanda y acorde con la ya reiterada jurisprudencia de la Sala
+Segunda sobre este mismo tema, no se puede negar el derecho del actor, el cual
+mediante un acto válido y eficaz de investidura, se encontraba nombrado antes
+del 04 de mayo del 1994, propiamente a partir del 01 de enero del año 1991, en
+una plaza de profesional 1 al momento de la vigencia de la resolución derogada
+DG 078-89-, toda vez que la fórmula cuya aplicación
+pretende el
+accionante , se encontraba vigente al momento de ser nombrado en la plaza de profesional, requisito
+para poder disfrutar del beneficio ahí establecido. Con fundamento en lo
+señalado, se debe de revocar sentencia impugnada, como consecuencia de lo
+anterior se
+declara con lugar presente proceso ordinario
+laboral, formulado por el señor LUIS ALBERTO JUAREZ RUIZ en contra del ESTADO, debiendo la demandada reconocer y pagar al actor las
+diferencias salariales dejadas de percibir que se derivan de la aplicación de
+la fórmula de ajuste salarial automático, contenida en la resolución N°DG
+078-89 de las 13:00 horas del 14 de Setiembre de 1989, emitida por la Dirección
+General de Servicio Civil, diferencias salariales que deben ser calculadas a
+partir de la emisión de dicha resolución, tomando en cuenta la evolución de los
+salarios base de los puestos de la clase revalorada del accionante, así como a
+las diferencias de salario calculadas sobre todos los pluses salariales, sea
+aguinaldo, vacaciones, salario escolar, anualidades, carrera profesional u
+otros que dependan directamente del salario base. Sobre el derecho concedido, se condena a la parte
+demandada al pago de los intereses legales , esto a partir de la fecha en que se le dejó de calcular al actor su salario y
+con ello los pluses salariales con la fórmula de ajuste automático referida y hasta su efectivo pago, al tipo
+legal establecido en el artículo 1163 del Código Civil y sus Reformas . De igual forma, e n cuanto al extremo de indexación, siendo que esta
+consiste en una indemnización que persigue reajustar la moneda con la cual se pactó
+una obligación, para contrarrestar los
+efectos de la inflación, conforme el Voto número 2009-000260, de
+las diez horas veinticinco minutos del veintiséis de marzo del año dos mil
+nueve, dictado por la Sala Segunda, V oto en donde
+se expresó:
+"...Lo así expuesto, se impone aplicar con
+mayor razón en una materia como la laboral, ocupada de la cuestión social y
+como tal en este punto, ajustada al principio constitucional de justa
+retribución. Aquí, la no aplicación de la figura de la indexación ante casos
+como el que nos ocupa, frente a la dilación culpable en el cumplimiento de las
+obligaciones laborales por parte del empleador, significaría privilegiar a la
+parte más fuerte de la relación, permitiéndole beneficiarse, a partir de la
+inflación, de su morosidad, con lo cual se violenta el principio protector que
+inspira el derecho de trabajo y que se recoge en el artículo 17 del Código de
+Trabajo" . De conformidad con lo expuesto, debido a que el
+actor no recibió oportunamente el pago de los derechos laborales concedidos
+supra, montos que merecen ser reajustados al valor de la moneda en el momento
+de su pago, se concede este extremo petitorio. En consecuencia los extremos
+aquí concedidos deberá pagarlos la demandada, actualizados al valor presente en
+el mismo porcentaje en que haya variado el índice de precios para los
+consumidores para el área metropolitana, que lleva el órgano competente de
+determinar ese porcentaje (excepto sobre los intereses legales otorgados ) . Estos cálculos se realizarán en sede administrativa, y en caso de disconformidad se
+podrá acudir a la sede judicial mediante un proceso de ejecución de sentencia.
+Se rechaza la excepción de falta de derecho opuesta por El Estado, por la forma en que fue resuelto este
+proceso. Con
+Relación a las costas: En materia laboral el tema de las costas está regulado en los artículos
+494 y 495 del Código de Trabajo, en concordancia con los numerales 221 y 222
+del Código Procesal Civil, aplicables en esta materia por disposici ón expresa del artículo 452 del Código de
+Trabajo. Con fundamento en esa normativa, la regla es condenar al vencido en el
+litigio a pagar ambas costas del juicio. Sin embargo al tenor del artículo 222
+del Código de rito se puede exonerar del pago de esos gastos a quien se
+encuentre en alguno de los supuestos señalados en ese numeral, esto es: cuando
+el vencido haya litigado con evidente buena fe; cuando la demanda o
+contrademanda comprenda pretensiones exageradas; cuando el fallo acoja
+solamente parte de esas pretensiones fundamentales de la demanda; cuando el
+fallo admita defensas de importancia invocadas por el vencido; o cuando haya
+vencimiento recíproco. Tomando en cuenta que la acción formulada es fundamentada en la interpretación que
+hiciera la Sala Constitucional, y aplicación por parte de
+la Sala
+Segunda de la Corte Suprema de Justicia que establece una determinada posición
+sobre el tema - jurisprudencia - criterio que se requiere se
+aplique a la presente hipótesis, no se puede asumir ni por
+asomo, que la accionada, hayan actuado temeraria o totalmente carente de
+asidero , por lo que se le debe de tener como litigante
+de buena fe, consecuentemente se resuelve este proceso sin especial
+condenatoria en costas .
 
 POR TANTO:
 
-Se declara, que en la tramitación de este asunto, no se advierte omisión alguna, que haya podido causar nulidad o indefensión y se revoca parcialmente la sentencia dictada. Se condena al Estado a aplicar a las y los actores, la fórmula de reajuste automático, establecida en la resolución del Servicio Civil, Nº DG-078-89, a partir de enero de 1993 o bien posterior a este año según el primer nombramiento como profesional de cada accionante" y no como lo solicito la parte actora. Se condena al Estado al pago de ambas costas, fijándose prudencialmente los honorarios de abogado en la suma de trescientos mil colones (artículo 221 del Código Procesal Civil y 495 del Código de Trabajo). La excepción de falta de derecho, se debe acoger en lo denegado y rechazar en lo concedido. En lo demás, se confirma dicho pronunciamiento.
+Que en los procedimientos se han
+observado los términos y prescripciones de Ley y no se observan defectos
+u omisiones causantes de nulidad e indefensión a las partes. Se revoca la
+resolución impugnada, por lo que se declara con lugar presente
+proceso ordinario laboral interpuesto por LUIS ALBERTO JUAREZ RUIZ en contra del ESTADO, debiendo la demandada reconocer y pagar al actor las
+diferencias salariales dejadas de percibir que se derivan de la aplicación de
+la fórmula de ajuste salarial automático, contenida en la resolución N°DG
+078-89 de las 13:00 horas del 14 de Setiembre de 1989, emitida por la Dirección
+General de Servicio Civil, diferencias salariales que deben ser calculadas a
+partir de la emisión de dicha resolución, tomando en cuenta la evolución de los
+salarios base de los puestos de la clase revalorada del accionante, así como a
+las diferencias de salario calculadas sobre todos los pluses salariales, sea
+aguinaldo, vacaciones, salario escolar, anualidades, carrera profesional u
+otros que dependan directamente del salario base. Sobre el derecho concedido, se condena a la parte
+demandada al pago de los intereses legales , esto a partir de la fecha en que se le dejó de calcular al actor su salario y
+con ello los pluses salariales con la fórmula de ajuste automático referida y hasta su efectivo pago, al tipo
+legal establecido en el artículo 1163 del Código Civil y sus Reformas . De igual forma, se concede e l extremo de indexación, por lo que deberá pagarl a la demandada, actualizad a al valor presente en el mismo porcentaje en que haya variado el índice
+de precios para los consumidores para el área metropolitana, que lleva el
+órgano competente de determinar ese porcentaje (excepto sobre los intereses
+legales otorgados ) . Estos cálculos se realizarán en sede administrativa, y en caso de disconformidad se
+podrá acudir a la sede judicial mediante un proceso de ejecución de sentencia.
+Se rechaza la excepción de falta de derecho opuesta por El Estado, por la forma en que fue resuelto este
+proceso.Se rechaza la excepción de falta de derecho opuesta por El Estado, por
+la forma en que fue resuelto este proceso. Costas: Se
+resuelve este asunto sin especial condenatoria en costas. NOTIFÍQUESE.
 
-*1KWKZQUNSV861*
-1KWKZQUNSV861
-BERTHA JIMÉNEZ ALVARADO - JUEZ/A DECISOR/A
+Gerardo Salas Herrera
 
-*OWFV47F043478461*
-OWFV47F043478461
+Javier Fallas Villaplana Ronald
+Cruz Alvarez
+
+GSALASH
+
+*J2LMCK5DATI61*
+
+J2LMCK5DATI61
+
 GERARDO SALAS HERRERA - JUEZ/A DECISOR/A
 
-*HG4HVJISBY K61*
-HG4HVJISBYK61
-SUSANA CAMPOS CABEZAS - JUEZ/A DECISOR/A
+*FMPSAAE4PKQ61*
 
-EXP:
+FMPSAAE4PKQ61
+
+JAVIER FALLAS VILLAPLANA - JUEZ/A DECISOR/A
+
+*XT43C4EFSFXW61*
+
+XT43C4EFSFXW61
+
+RONALD CRUZ ALVAREZ - JUEZ/A DECISOR/A
