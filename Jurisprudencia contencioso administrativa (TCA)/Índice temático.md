@@ -6,7 +6,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Tema | Documentos |
 |---|---|
 | Veto y recursos contra acuerdos | 1228 |
-| Concejo Municipal | 511 |
+| Concejo Municipal | 512 |
 | Alcaldía | 495 |
 | Legalidad, reglamentos y procedimiento | 159 |
 | Contratación pública | 142 |
@@ -1262,7 +1262,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [TCA 1022-2020](Jerarquía%20impropia%20municipal/TCA%201022-2020.md)
 - [TCA 10028-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%2010028-2025.md)
 
-## Concejo Municipal (511)
+## Concejo Municipal (512)
 
 - [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 311-2021](Apelación%20contra%20acuerdos%20del%20Concejo/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20311-2021.md)
 - [TCA Sección VIII 85-2009](Apelación%20por%20inadmisión/TCA%20Sección%20VIII%2085-2009.md)
@@ -1536,6 +1536,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [TCA Sección III 285-2012](Veto%20municipal/TCA%20Sección%20III%20285-2012.md)
 - [TCA Sección III 283-2018](Veto%20municipal/TCA%20Sección%20III%20283-2018.md)
 - [TCA Sección III 280-2018](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20280-2018.md)
+- [TCA Sección III 28-2011](Veto%20municipal/TCA%20Sección%20III%2028-2011.md)
 - [TCA Sección III 28-2004](Apelación%20por%20inadmisión/TCA%20Sección%20III%2028-2004.md)
 - [TCA Sección III 277-2009](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20277-2009.md)
 - [TCA Sección III 276-2011](Apelación%20por%20inadmisión/TCA%20Sección%20III%20276-2011.md)
