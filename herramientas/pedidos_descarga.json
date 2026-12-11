@@ -1,5 +1,12 @@
 [
  {
+  "tipo": "Normas internacionales sin aprobar",
+  "numero": "217",
+  "nombre_contiene": "Declaración Universal de Derechos Humanos",
+  "carpeta": "Internacional",
+  "prioridad": "temario DHR CP-007-2026"
+ },
+ {
   "tipo": "Ley",
   "numero": "8151",
   "solo_vigentes": true,
