@@ -4,17 +4,14 @@ nombre: "Convención Interamericana contra Toda Forma de Discriminación e Intol
 materia: "derechos humanos"
 ente_emisor: "Asamblea General de la Organización de los Estados Americanos"
 fecha_norma: "05/06/2013"
-estado_costa_rica: "firmada, no ratificada; el proyecto de aprobación (expediente legislativo 22.891) fue archivado"
+estado_costa_rica: "firmada, no ratificada; el proyecto de aprobación (expediente legislativo 22.891) fue archivado; no figura en SINALEVI"
 vigencia_internacional: "en vigor desde el 20/02/2020"
-fuente_texto: "Texto oficial en español anexo a la Ley 19.584 de Uruguay (IMPO); artículos 21 (final) y 22 completados con el Decreto Promulgatorio de México (Diario Oficial de la Federación, 20/02/2020)"
-enlace: "https://www.oas.org/es/sla/ddi/tratados_multilaterales_interamericanos_A-69_discriminacion_intolerancia.asp"
-enlace_texto: "https://www.impo.com.uy/bases/leyes-internacional/19584-2017"
+fuente_texto: "Texto oficial publicado por el Departamento de Derecho Internacional de la OEA"
+enlace: "https://www.oas.org/es/sla/ddi/docs/tratados_multilaterales_interamericanos_A-69_discriminacion_intolerancia.pdf"
 descargado: "2026-12-10"
 ---
 
 CONVENCIÓN INTERAMERICANA CONTRA TODA FORMA DE DISCRIMINACIÓN E INTOLERANCIA
-
-Adoptada en La Antigua, Guatemala, el 5 de junio de 2013, en el cuadragésimo tercer período ordinario de sesiones de la Asamblea General de la OEA.
 
 LOS ESTADOS PARTES DE LA PRESENTE CONVENCIÓN,
 
@@ -22,11 +19,11 @@ CONSIDERANDO que la dignidad inherente a toda persona humana y la igualdad entre
 
 REAFIRMANDO el compromiso determinado de los Estados Miembros de la Organización de los Estados Americanos con la erradicación total e incondicional de toda forma de discriminación e intolerancia, y la convicción de que tales actitudes discriminatorias representan la negación de valores universales como los derechos inalienables e inviolables de la persona humana y de los propósitos y principios consagrados en la Carta de la Organización de los Estados Americanos, la Declaración Americana de los Derechos y Deberes del Hombre, la Convención Americana sobre Derechos Humanos, la Carta Social de las Américas, la Carta Democrática Interamericana, la Declaración Universal de los Derechos Humanos y la Declaración Universal sobre el Genoma Humano y los Derechos Humanos;
 
-RECONOCIENDO la obligación de adoptar medidas en el ámbito nacional y regional para fomentar y estimular el respeto y la observancia de los derechos humanos y las libertades fundamentales de todos los individuos y grupos sometidos a su jurisdicción, sin distinción alguna por motivos de sexo, edad, orientación sexual, idioma, religión, opiniones políticas o de cualquier otra naturaleza, origen social, posición económica, condición de migrante, refugiado o desplazado, nacimiento, condición infectocontagiosa estigmatizada, característica genética, discapacidad, sufrimiento psíquico incapacitante o cualquier otra condición social:
+RECONOCIENDO la obligación de adoptar medidas en el ámbito nacional y regional para fomentar y estimular el respeto y la observancia de los derechos humanos y las libertades fundamentales de todos los individuos y grupos sometidos a su jurisdicción, sin distinción alguna por motivos de sexo, edad, orientación sexual, idioma, religión, opiniones políticas o de cualquier otra naturaleza, origen social, posición económica, condición de migrante, refugiado o desplazado, nacimiento, condición infectocontagiosa estigmatizada, característica genética, discapacidad, sufrimiento psíquico incapacitante o cualquier otra condición social;
 
 CONVENCIDOS de que los principios de la igualdad y de la no discriminación entre los seres humanos son conceptos democráticos dinámicos que propician el fomento de la igualdad jurídica efectiva y presuponen el deber del Estado de adoptar medidas especiales en favor de los derechos de los individuos o grupos que son víctimas de discriminación e intolerancia, en cualquier esfera de actividad, sea privada o pública, a fin de promover condiciones equitativas de igualdad de oportunidades y combatir la discriminación e intolerancia en todas sus manifestaciones individuales, estructurales e institucionales;
 
-TENIENDO EN CUENTA que las víctimas de discriminación e intolerancia en las Américas son, entre otros, los migrantes. los refugiados y desplazados y sus familiares, así como otros grupos y minorías sexuales, culturales, religiosas y lingüisticas afectados por tales manifestaciones;
+TENIENDO EN CUENTA que las víctimas de discriminación e intolerancia en las Américas son, entre otros, los migrantes, los refugiados y desplazados y sus familiares, así como otros grupos y minorías sexuales, culturales, religiosas y lingüísticas afectados por tales manifestaciones;
 
 CONVENCIDOS de que ciertas personas y grupos son objeto de formas múltiples o agravadas de discriminación e intolerancia motivadas por una combinación de factores como sexo, edad, orientación sexual, idioma, religión, opiniones políticas o de cualquier otra naturaleza, origen social, posición económica, condición de migrante, refugiado o desplazado, nacimiento, condición infectocontagiosa estigmatizada, característica genética, discapacidad, sufrimiento psíquico incapacitante o cualquier otra condición social, así como otros reconocidos en instrumentos internacionales;
 
@@ -72,7 +69,7 @@ Todo ser humano es igual ante la ley y tiene derecho a igual protección contra 
 
 Artículo 3
 
-Todo ser humano tiene derecho al reconocimiento, goce, ejercicio y protección, en condiciones de igualdad de todos los derechos humanos y libertades fundamentales consagrados en sus leyes nacionales y en los instrumentos internacionales aplicables a los Estados Partes, tanto a nivel individual como colectivo.
+Todo ser humano tiene derecho al reconocimiento, goce, ejercicio y protección, en condiciones de igualdad, de todos los derechos humanos y libertades fundamentales consagrados en sus leyes nacionales y en los instrumentos internacionales aplicables a los Estados Partes, tanto a nivel individual como colectivo.
 
 CAPÍTULO III
 
@@ -96,7 +93,7 @@ iv. Actos delictivos en los que intencionalmente se elige la propiedad de la ví
 
 v. Cualquier acción represiva fundamentada en cualquiera de los criterios enunciados en el artículo 1.1, en vez de basarse en el comportamiento de un individuo o en información objetiva que lo identifique como una persona involucrada en actividades delictivas.
 
-iv. La restricción, de manera irracional o indebida, del ejercicio de los derechos individuales de propiedad, administración y disposición de bienes de cualquier tipo en función de cualquiera de los criterios enunciados en el artículo 1.1.
+vi. La restricción, de manera irracional o indebida, del ejercicio de los derechos individuales de propiedad, administración y disposición de bienes de cualquier tipo en función de cualquiera de los criterios enunciados en el artículo 1.1.
 
 vii. Cualquier distinción, exclusión, restricción o preferencia aplicada a las personas con base en su condición de víctima de discriminación múltiple o agravada, cuyo objetivo o resultado sea anular o menoscabar el reconocimiento, goce o ejercicio de derechos y libertades fundamentales, así como su protección, en igualdad de condiciones.
 
@@ -110,13 +107,15 @@ xi. La denegación al acceso a la educación pública o privada, así como a bec
 
 xii. La denegación del acceso a cualquiera de los derechos sociales, económicos y culturales, en función de alguno de los criterios enunciados en el artículo 1.1 de esta Convención.
 
-xiii. La realización de investigaciones o la aplicación de los resultados de investigaciones sobre el genoma humano, en particular en los campos de la biología, la genética y la medicina, destinadas a la selección de personas o a la donación de seres humanos, que prevalezcan sobre el respeto a los derechos humanos, las libertades fundamentales y la dignidad humana, generando cualquier forma de discriminación basada en las características genéticas. xiv La restricción o limitación basada en algunos de los criterios enunciados en el artículo 1.1 de esta Convención, del derecho de todas las personas a acceder o usar sosteniblemente el agua, los recursos naturales, los ecosistemas, la biodiversidad y los servicios ecológicos que forman parte del patrimonio natural de cada Estado, protegido por los instrumentos internacionales pertinentes y por su propia legislación nacional.
+xiii. La realización de investigaciones o la aplicación de los resultados de investigaciones sobre el genoma humano, en particular en los campos de la biología, la genética y la medicina, destinadas a la selección de personas o a la clonación de seres humanos, que prevalezcan sobre el respeto a los derechos humanos, las libertades fundamentales y la dignidad humana, generando cualquier forma de discriminación basada en las características genéticas.
+
+xiv. La restricción o limitación basada en algunos de los criterios enunciados en el artículo 1.1 de esta Convención, del derecho de todas las personas a acceder o usar sosteniblemente el agua, los recursos naturales, los ecosistemas, la biodiversidad y los servicios ecológicos que forman parte del patrimonio natural de cada Estado, protegido por los instrumentos internacionales pertinentes y por su propia legislación nacional.
 
 xv. La restricción del ingreso a lugares públicos o privados con acceso al público por las causales recogidas en el artículo 1.1 de la presente Convención.
 
 Artículo 5
 
-Los Estados Partes se comprometen a adoptar las políticas especiales y acciones afirmativas para garantizar el goce o ejercicio de los derechos y libertades fundamentales de personas o grupos que sean sujetos de discriminación o intolerancia con el objetivo de promover condiciones equitativas de igualdad de oportunidades, inclusión y progreso para estas personas o grupos. Tales medidas o políticas no serán consideradas discriminatorias ni incompatibles con el objeto o intención de esta Convención, no deberán conducir al mantenimiento de derechos separados para grupos distintos, y no deberán perpetuarse más allá de un periodo razonable o después de alcanzado su objetivo.
+Los Estados Partes se comprometen a adoptar las políticas especiales y acciones afirmativas para garantizar el goce o ejercicio de los derechos y libertades fundamentales de personas o grupos que sean sujetos de discriminación o intolerancia con el objetivo de promover condiciones equitativas de igualdad de oportunidades, inclusión y progreso para estas personas o grupos. Tales medidas o políticas no serán consideradas discriminatorias ni incompatibles con el objeto o intención de esta Convención, no deberán conducir al mantenimiento de derechos separados para grupos distintos, y no deberán perpetuarse más allá de un período razonable o después de alcanzado su objetivo.
 
 Artículo 6
 
@@ -128,11 +127,11 @@ Los Estados Partes se comprometen a adoptar la legislación que defina y prohíb
 
 Artículo 8
 
-Los Estados Partes se comprometen a garantizar que la adopción de medidas de cualquier tipo, incluidas aquellas en materia de seguridad, no discriminen directa ni indirectamente a personas o grupos de personas por ninguno de los criterios mencionados en el artículo 1.1 de esta Convención.
+Los Estados Partes se comprometen a garantizar que la adopción de medidas de cualquier tipo, incluidas aquellas en materia de seguridad, no discriminen directa ni indirectamente a personas o grupos de personas por ninguno de los criterios mencionados en el artículo 1,1 de esta Convención.
 
 Artículo 9
 
-Los Estados Partes se comprometen a asegurar que sus sistemas políticos y legales reflejen apropiadamente la diversidad dentro de sus sociedades a fin de atender las necesidades especiales legitimas de cada sector de la población, de conformidad con el alcance de esta Convención.
+Los Estados Partes se comprometen a asegurar que sus sistemas políticos y legales reflejen apropiadamente la diversidad dentro de sus sociedades a fin de atender las necesidades especiales legítimas de cada sector de la población, de conformidad con el alcance de esta Convención.
 
 Artículo 10
 
@@ -148,7 +147,7 @@ Los Estados Partes se comprometen a llevar adelante estudios sobre la naturaleza
 
 Artículo 13
 
-Los Estados Partes se comprometen de conformidad con su normativa interna, a establecer o designar una institución nacional que será responsable de dar seguimiento al cumplimiento de la presente Convención, lo cual será comunicado a la Secretaría General de la OEA.
+Los Estados Partes se comprometen, de conformidad con su normativa interna, a establecer o designar una institución nacional que será responsable de dar seguimiento al cumplimiento de la presente Convención, lo cual será comunicado a la Secretaría General de la OEA.
 
 Artículo 14
 
@@ -166,7 +165,7 @@ i. Cualquier persona o grupo de personas, o entidad no gubernamental legalmente 
 
 ii. Los Estados Partes podrán formular consultas a la Comisión en cuestiones relacionadas con la efectiva aplicación de la presente Convención. Asimismo, podrán solicitar a la Comisión asesoramiento y cooperación técnica para asegurar la aplicación efectiva de cualquiera de las disposiciones de la presente Convención. La Comisión, dentro de sus posibilidades, les brindará asesoramiento y asistencia cuando le sean solicitados.
 
-iii. Todo Estado Parte puede en el momento del depósito de su instrumento de ratificación o de adhesión a esta Convención, o en cualquier momento posterior, declarar que reconoce como obligatoria y de pleno derecho y sin acuerdo especial, la competencia de la Corte Interamericana de Derechos Humanos sobre todos los casos relativos a la interpretación o aplicación de esta Convención. En dicho caso, se aplicarán todas las normas de procedimiento pertinentes contenidas en la Convención Americana sobre Derechos Humanos, así como el Estatuto y Reglamento de la Corte.
+iii. Todo Estado Parte puede, en el momento del depósito de su instrumento de ratificación o de adhesión a esta Convención, o en cualquier momento posterior, declarar que reconoce como obligatoria y de pleno derecho y sin acuerdo especial, la competencia de la Corte Interamericana de Derechos Humanos sobre todos los casos relativos a la interpretación o aplicación de esta Convención. En dicho caso, se aplicarán todas las normas de procedimiento pertinentes contenidas en la Convención Americana sobre Derechos Humanos, así como el Estatuto y Reglamento de la Corte.
 
 iv. Se establecerá un Comité Interamericano para la Prevención y Eliminación del Racismo, la Discriminación Racial y Todas las Formas de Discriminación e Intolerancia, el cual será conformado por un experto nombrado por cada Estado Parte quien ejercerá sus funciones en forma independiente y cuyo cometido será monitorear los compromisos asumidos en esta Convención. El Comité también se encargará de dar seguimiento a los compromisos asumidos por los Estados que sean parte de la Convención Interamericana contra el Racismo, la Discriminación Racial y Formas Conexas de Intolerancia. El Comité quedará establecido cuando entre en vigor la primera de las Convenciones y su primera reunión será convocada por la Secretaría General de la OEA tan pronto se haya recibido el décimo instrumento de ratificación de cualquiera de las convenciones. La primera reunión del Comité será celebrada en la sede de la Organización, tres meses después de haber sido convocada, para declararse constituido, aprobar su Reglamento y su metodología de trabajo, así como para elegir sus autoridades. Dicha reunión será presidida por el representante del país que deposite el primer instrumento de ratificación de la Convención con la que se establezca el Comité.
 
@@ -184,13 +183,13 @@ Artículo 16. Interpretación
 
 Artículo 17. Depósito
 
-El instrumento original de la presente Convención, cuyos textos en español, francés, inglés y portugués son igualmente auténticos, será depositado en la Secretaria General de la Organización de los Estados Americanos.
+El instrumento original de la presente Convención, cuyos textos en español, francés, inglés y portugués son igualmente auténticos, será depositado en la Secretaría General de la Organización de los Estados Americanos.
 
 Artículo 18. Firma y ratificación
 
-1. La presente Convención está abierta a la firma y ratificación por parte de todos los Estados Miembros de la Organización de los Estados Americanos, después de que entre en vigor, todos los Estados que no lo hayan Firmado estarán en posibilidad de adherirse a la Convención.
+1. La presente Convención está abierta a la firma y ratificación por parte de todos los Estados Miembros de la Organización de los Estados Americanos. Después de que entre en vigor, todos los Estados que no lo hayan firmado estarán en posibilidad de adherirse a la Convención.
 
-2. Esta Convención está sujeta a ratificación por parte de los Estados signatarios de acuerdo con sus respectivos procedimientos constitucionales. Los instrumentos de ratificación o adhesión se depositarán en la Secretaria General de la Organización de los Estados Americanos.
+2. Esta Convención está sujeta a ratificación por parte de los Estados signatarios de acuerdo con sus respectivos procedimientos constitucionales. Los instrumentos de ratificación o adhesión se depositarán en la Secretaría General de la Organización de los Estados Americanos.
 
 Artículo 19. Reservas
 
@@ -198,7 +197,7 @@ Los Estados Partes podrán formular reservas a la presente Convención al moment
 
 Artículo 20. Entrada en vigor
 
-1. La presente Convención entrará en vigor el trigésimo día a partir de la fecha en que se haya depositado el segundo instrumento de ratificación o adhesión de la Convención en la Secretaria General de la Organización de los Estados Americanos.
+1. La presente Convención entrará en vigor el trigésimo día a partir de la fecha en que se haya depositado el segundo instrumento de ratificación o adhesión de la Convención en la Secretaría General de la Organización de los Estados Americanos.
 
 2. Para cada Estado que ratifique o se adhiera a la Convención después de que haya sido depositado el segundo instrumento de ratificación o adhesión, la Convención entrará en vigor el trigésimo día a partir de la fecha en que tal Estado haya depositado el instrumento correspondiente.
 
