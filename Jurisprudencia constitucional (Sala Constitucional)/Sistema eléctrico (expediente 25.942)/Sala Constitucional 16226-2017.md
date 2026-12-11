@@ -69,7 +69,7 @@ SALA CONSTITUCIONAL DE LA CORTE SUPREMA DE JUSTICIA. San Jos?, a las nueve horas
 
                
 
-                Acci?n de inconstitucionalidad promovida por CENTRAL TORITOS DE COSTA RICA S.A., c?dula jur?dica 3-101-593443 representada por  JOS? GUILLERMO MART?NEZ BERROCAL, mayor, casado dos veces, T?cnico de Administraci?n de Empresas, portador de la c?dula de identidad n?mero [omitida], vecino de Heredia; contra la Ley No. 8955 que reform? la Ley No. 3284 "C?digo de Comercio" del 30 de abril de 1964 y la Ley No. 7969 "Ley Reguladora del Servicio P?blico de Transporte Remunerado de Personas en veh?culos modalidad Taxi" del 22 de diciembre de 1999. 
+                Acci?n de inconstitucionalidad promovida por CENTRAL TORITOS DE COSTA RICA S.A., c?dula jur?dica [omitida] representada por  [persona], en su condición de representante; contra la Ley No. 8955 que reform? la Ley No. 3284 "C?digo de Comercio" del 30 de abril de 1964 y la Ley No. 7969 "Ley Reguladora del Servicio P?blico de Transporte Remunerado de Personas en veh?culos modalidad Taxi" del 22 de diciembre de 1999. 
 
 RESULTANDO:
 
