@@ -4,16 +4,15 @@ nombre: "Principios relativos al estatuto de las instituciones nacionales de pro
 materia: "derechos humanos"
 ente_emisor: "Asamblea General de las Naciones Unidas"
 fecha_norma: "20/12/1993"
-naturaleza: "Anexo de una resolución de la Asamblea General; no es tratado ni fue aprobado por ley de la República"
-fuente_texto: "Texto en español del anexo publicado por la Institución Nacional de Derechos Humanos y Defensoría del Pueblo de Uruguay (gub.uy); numeración de párrafos repuesta según el anexo oficial"
-enlace: "https://digitallibrary.un.org/record/180217"
-enlace_texto: "https://www.gub.uy/institucion-nacional-derechos-humanos-uruguay/institucional/normativa/principios-paris"
+naturaleza: "Anexo de una resolución de la Asamblea General; no es tratado ni fue aprobado por ley de la República; no figura en SINALEVI"
+fuente_texto: "Texto oficial en español publicado por la Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos (ACNUDH)"
+enlace: "https://www.ohchr.org/es/instruments-mechanisms/instruments/principles-relating-status-national-institutions-paris"
 descargado: "2026-12-10"
 ---
 
-Principios relativos al estatuto y funcionamiento de las instituciones nacionales de protección y promoción de los derechos humanos
+Principios relativos al estatuto de las instituciones nacionales (Principios de París)
 
-Adoptados por la Asamblea General de las Naciones Unidas en su Resolución 48/134, del 20 de diciembre de 1993 (anexo). Fueron definidos en el primer Taller Internacional sobre Instituciones Nacionales para la Promoción y Protección de los Derechos Humanos (París, 7 al 9 de octubre de 1991) y adoptados por la Comisión de Derechos Humanos mediante la resolución 1992/54.
+Resolución 48/134 de la Asamblea General de las Naciones Unidas, anexo.
 
 ## Competencias y atribuciones
 
@@ -67,19 +66,19 @@ e) las administraciones (de incluirse, los representantes de las administracione
 
 En el marco de sus actividades, la institución nacional deberá:
 
-a) examinar libremente todas las cuestiones comprendidas en el ámbito de su competencia, que le sean sometidas por el gobierno o que decida conocer en virtud de sus atribuciones, a propuesta de sus miembros o de cualquier solicitante;
+1. Examinar libremente todas las cuestiones comprendidas en el ámbito de su competencia, que le sean sometidas por el gobierno o que decida conocer en virtud de sus atribuciones, a propuesta de sus miembros o de cualquier solicitante;
 
-b) recibir todos los testimonios y obtener todas las informaciones y documentos necesarios para el examen de las situaciones comprendidas en el ámbito de su competencia;
+2. recibir todos los testimonios y obtener todas las informaciones y documentos necesarios para el examen de las situaciones comprendidas en el ámbito de su competencia;
 
-c) dirigirse a la opinión pública, directamente o por intermedio de cualquier órgano de comunicación, especialmente para dar a conocer sus opiniones y recomendaciones;
+3. dirigirse a la opinión pública, directamente o por intermedio de cualquier órgano de comunicación, especialmente para dar a conocer sus opiniones y recomendaciones;
 
-d) reunirse de manera regular y cada vez que sea necesario, en presencia de todos sus miembros, debidamente convocados;
+4. reunirse de manera regular y cada vez que sea necesario, en presencia de todos sus miembros, debidamente convocados;
 
-e) establecer grupos de trabajo integrados por sus miembros, cada vez que sea necesario, así como secciones locales o regionales para facilitar el desempeño de sus funciones;
+5. establecer grupos de trabajo integrados por sus miembros, cada vez que sea necesario, así como secciones locales o regionales para facilitar el desempeño de sus funciones;
 
-f) mantener la coordinación con los demás órganos de carácter jurisdiccional o de otra índole encargados de la promoción y protección de los derechos humanos (en particular, Ombudsman, mediadores u otras instituciones similares);
+6. mantener la coordinación con los demás órganos de carácter jurisdiccional o de otra índole encargados de la promoción y protección de los derechos humanos (en particular, ombudsman, mediadores u otras instituciones similares);
 
-g) establecer relaciones con organizaciones no gubernamentales que se ocupen de la promoción y protección de los derechos humanos, el desarrollo económico y social, la lucha contra el racismo, la protección de los grupos especialmente vulnerables (en particular, niños, trabajadores migratorios, refugiados, incapacitados físicos y mentales) o de otras esferas especializadas, habida cuenta de la importancia fundamental de la labor de esas organizaciones para ampliar la acción de las instituciones nacionales.
+7. establecer relaciones con organizaciones no gubernamentales que se ocupen de la promoción y protección de los derechos humanos, el desarrollo económico y social, la lucha contra el racismo, la protección de los grupos especialmente vulnerables (en particular, niños, trabajadores migratorios, refugiados, incapacitados físicos y mentales) o de otras esferas especializadas, habida cuenta de la importancia fundamental de la labor de esas organizaciones para ampliar la acción de las instituciones nacionales.
 
 ## Principios complementarios relativos al estatuto de las comisiones dotadas de competencia cuasi jurisdiccional
 
