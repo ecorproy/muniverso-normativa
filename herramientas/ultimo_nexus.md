@@ -1,43 +1,44 @@
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 1010-2022.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 15375-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 17045-2005.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección II 38-2020.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 1359-2014.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 392-2010.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección II 431-2010.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 150-2012.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 6531-2025.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 1753-2024.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 1687-2012.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 88-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección VII 106-2010.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 1927-2022.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 16503-2005.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección II 59-2020.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección II 83-2020.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 294-2020.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección II 55-2020.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 577-2007.md
-- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 908-2000.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección I 31-2013.md
-- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 215-1992.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 15378-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección X 60-2009.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 6212-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 16640-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 15580-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 15574-2019.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 114-1990.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 1213-2010.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 1213-2010.md
-- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 9-1993.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 3844-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 3225-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 11422-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 492-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 12710-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 10348-2019.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 613-2010.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 22272-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 21514-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 19385-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 19200-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 17373-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 17236-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 17180-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 16912-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 16907-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 16874-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 16839-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 16822-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 666-2020.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 12592-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 12863-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 25110-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 21528-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 21516-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 13094-2019.md
+(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 15284-2020.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 22271-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 19201-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 19194-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 17376-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 17247-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 16908-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 16903-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 16873-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 16807-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 16635-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 11034-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 9955-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 9951-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 9426-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 9341-2020.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 3283-2020.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 1168-2020.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 1031-2020.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 671-2020.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 497-2020.md
 
 Sentencias nuevas: 40
 Fin: límite de la tanda
