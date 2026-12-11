@@ -15,6 +15,8 @@ municipalidad: "Santa Ana"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1163185"
 descargado: "2026-12-11"
 fuente: "NexusPJ (Poder Judicial), copia aportada por el usuario; representante y cédulas anonimizados"
+fondo: "Veto y recursos contra acuerdos; Infraestructura vial y obra pública; Ordenamiento territorial y urbanismo; Catastro, valoración y bienes inmuebles"
+
 ---
 
 Volver a la página principal

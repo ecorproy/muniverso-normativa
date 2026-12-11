@@ -15,6 +15,8 @@ municipalidad: "San José"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-730918"
 descargado: "2026-12-11"
 fuente: "NexusPJ (Poder Judicial), copia aportada por el usuario; apellido de la recurrente anonimizado"
+fondo: "Veto y recursos contra acuerdos; Alcaldía; Legalidad, reglamentos y procedimiento"
+
 ---
 
 Volver a la página principal
