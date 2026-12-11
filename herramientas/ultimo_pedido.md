@@ -1,11 +1,5 @@
 # Descarga de normas pedidas · 2026-12-11
 
-- Ley 9204: descargada · Leyes y decretos nacionales/Derechos humanos/Ley 9204.md · Creación del mecanismo nacional de prevención contra la tortura, y otros tratos o penas crueles, inhumanos o degradantes · versión 1 de 1 (última)
-- Decreto Ejecutivo 39062: descargada · Leyes y decretos nacionales/Derechos humanos/Decreto Ejecutivo 39062.md · Reglamento a la Ley de Creación del Mecanismo Nacional de Prevención de la Tortura y Otros tratos o Penas Crueles, Inhumanos o Degradantes, Ley 9204 · versión 1 de 1 (última)
-- Tratados Internacionales 8459: descargada · Leyes y decretos nacionales/Internacional/Tratados Internacionales 8459.md · Protocolo Facultativo de la Convención contra la Tortura y otros tratos o penas crueles, inhumanos o degradantes · versión 1 de 1 (última)
-- Tratados Internacionales 4229: descargada · Leyes y decretos nacionales/Internacional/Tratados Internacionales 4229.md · Pactos Internacionales de la Organización de Naciones Unidas ONU, Pacto de Derechos Económicos, Sociales y Culturales, Pacto de Derechos Civiles y Políticos y Protocolo Facultativo · versión 2 de 2 (última)
-- Tratados Internacionales 7499: descargada · Leyes y decretos nacionales/Internacional/Tratados Internacionales 7499.md · Convención Interamericana para prevenir, sancionar y erradicar la violencia contra la mujer "Convención Belem Do Pará" · versión 2 de 2 (última)
-- Tratados Internacionales 9358: descargada · Leyes y decretos nacionales/Internacional/Tratados Internacionales 9358.md · Convención Interamericana contra el Racismo, la Discriminación Racial y formas conexas de Intolerancia · versión 1 de 1 (última)
 - Reglamento 2493: PENDIENTE · sin coincidencia única en SINALEVI: 
 - Reglamento 528: PENDIENTE · sin coincidencia única en SINALEVI: 
 - Reglamento 2268: PENDIENTE · sin coincidencia única en SINALEVI: 
