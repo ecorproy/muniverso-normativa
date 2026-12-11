@@ -1,5 +1,11 @@
 [
  {
+  "tipo": "Tratados Internacionales",
+  "numero": "7316",
+  "carpeta": "Internacional",
+  "prioridad": "temario DHR CP-007-2026 (texto del Convenio 169 OIT)"
+ },
+ {
   "tipo": "Ley",
   "numero": "8151",
   "solo_vigentes": true,
