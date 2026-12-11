@@ -5,7 +5,7 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 1233 · actualizado 2026-12-11
+Total: 1236 · actualizado 2026-12-11
 
 ### Veto municipal (363)
 
@@ -1049,7 +1049,7 @@ Total: 1233 · actualizado 2026-12-11
 | [TCA Sección III 3151-1994](Apelación%20por%20inadmisión/TCA%20Sección%20III%203151-1994.md) | 1994-11-08 | Parrita | Con lugar (se acoge) | 940009590161CA |
 | [TCA Sección III 2667-1994](Apelación%20por%20inadmisión/TCA%20Sección%20III%202667-1994.md) | 1994-06-28 | San Pablo | Sin lugar (se rechaza o confirma) | 940005500161CA |
 
-### Jerarquía impropia municipal (216)
+### Jerarquía impropia municipal (219)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
@@ -1109,6 +1109,7 @@ Total: 1233 · actualizado 2026-12-11
 | [TCA 4896-2023](Jerarquía%20impropia%20municipal/TCA%204896-2023.md) | 2023-10-29 | Garabito | Rechazo de plano | 220068411027CA |
 | [TCA 4676-2023](Jerarquía%20impropia%20municipal/TCA%204676-2023.md) | 2023-10-24 | Montes de Oca | Sin lugar (se rechaza o confirma) | 210051341027CA |
 | [TCA 4611-2023](Jerarquía%20impropia%20municipal/TCA%204611-2023.md) | 2023-10-23 | Golfito | Rechazo de plano | 220020031027CA |
+| [TCA 3918-2023](Jerarquía%20impropia%20municipal/TCA%203918-2023.md) | 2023-09-28 |  | Con lugar (se acoge) | 170023361027CA |
 | [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 383-2023](Jerarquía%20impropia%20municipal/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20383-2023.md) | 2023-09-22 |  | Rechazo de plano | 070001200163CA |
 | [TCA 2797-2023](Jerarquía%20impropia%20municipal/TCA%202797-2023.md) | 2023-08-31 | Quepos | Inadmisible | 220007881028CA |
 | [TCA 2795-2023](Jerarquía%20impropia%20municipal/TCA%202795-2023.md) | 2023-08-31 | Quepos | Inadmisible | 220007881028CA |
@@ -1157,6 +1158,7 @@ Total: 1233 · actualizado 2026-12-11
 | [TCA 2459-2020](Jerarquía%20impropia%20municipal/TCA%202459-2020.md) | 2020-06-02 | Escazú | Con lugar (se acoge) | 200009411027CA |
 | [TCA Sección VII 58-2020](Jerarquía%20impropia%20municipal/TCA%20Sección%20VII%2058-2020.md) | 2020-05-29 | Escazú | Otro | 180043421027CA |
 | [TCA Sección III 300-2020](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20300-2020.md) | 2020-05-26 | Escazú | Con lugar (se acoge) | 190040581027CA |
+| [TCA Sección II 34-2020](Jerarquía%20impropia%20municipal/TCA%20Sección%20II%2034-2020.md) | 2020-04-29 |  | Con lugar (se acoge) | 170035581027CA |
 | [TCA Sección III 116-2020](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20116-2020.md) | 2020-03-18 | Cartago | Otro | 190078211027CA |
 | [TCA Sección III 74-2020](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%2074-2020.md) | 2020-02-21 | Cartago | Sin lugar (se rechaza o confirma) | 190078211027CA |
 | [TCA Sección III 51-2020](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%2051-2020.md) | 2020-02-14 |  | Otro | 190024561027CA |
@@ -1179,6 +1181,7 @@ Total: 1233 · actualizado 2026-12-11
 | [TCA Sección VI 157-2018](Jerarquía%20impropia%20municipal/TCA%20Sección%20VI%20157-2018.md) | 2018-12-21 | Quepos | Con lugar (se acoge) | 160033481027CA |
 | [TCA 621-2018](Jerarquía%20impropia%20municipal/TCA%20621-2018.md) | 2018-10-31 | San José | Sin lugar (se rechaza o confirma) | 180084521027CA |
 | [TCA 611-2018](Jerarquía%20impropia%20municipal/TCA%20611-2018.md) | 2018-04-10 |  | Sin lugar (se rechaza o confirma) | 170026941027CA |
+| [TCA 63-2018](Jerarquía%20impropia%20municipal/TCA%2063-2018.md) | 2018-03-07 | Tibás | Sin lugar (se rechaza o confirma) | 150003461027CA |
 | [TCA Sección IV 10-2018](Jerarquía%20impropia%20municipal/TCA%20Sección%20IV%2010-2018.md) | 2018-02-14 |  | Otro | 150071991027CA |
 | [TCA Sección III 382-2017](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20382-2017.md) | 2017-09-29 | Pococí | Sin lugar (se rechaza o confirma) | 150009171027CA |
 | [TCA Sección VIII 67-2017](Jerarquía%20impropia%20municipal/TCA%20Sección%20VIII%2067-2017.md) | 2017-07-13 | Jiménez | Con lugar (se acoge) | 10020891027CA |

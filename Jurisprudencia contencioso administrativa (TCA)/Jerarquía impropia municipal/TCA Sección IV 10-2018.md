@@ -16,7 +16,7 @@ descriptores: "Caja Costarricense de Seguro Social, Proceso contencioso administ
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1099715"
 descargado: "2026-12-10"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Contratación pública; Contabilidad, tesorería y patrimonio"
+fondo: "Veto y recursos contra acuerdos; Contratación pública; Contabilidad, tesorería y patrimonio; Gestión ambiental"
 
 ---
 # Resolución N.° 10-2018 — Tribunal Contencioso Administrativo Sección IV

@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-603885"
 descargado: "2026-12-06"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Alcaldía; Legalidad, reglamentos y procedimiento; Catastro, valoración y bienes inmuebles; Tributación municipal"
+fondo: "Veto y recursos contra acuerdos; Alcaldía; Legalidad, reglamentos y procedimiento; Tributación municipal; Catastro, valoración y bienes inmuebles"
 
 ---
 # Resolución N.° 421-2012 — Tribunal Contencioso Administrativo Sección III
