@@ -1,5 +1,6 @@
 ---
-numero: "Reglamento 0"
+numero: "Acuerdo 2268"
+numero_sinalevi: "Reglamento 0"
 nombre: "Manual de Macroproceso de defensa de los derechos e intereses de la Defensoría de los Habitantes de la República"
 materia: "derechos humanos"
 estado: "vigente"

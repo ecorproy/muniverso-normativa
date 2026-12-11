@@ -1,5 +1,6 @@
 ---
-numero: "Reglamento 0"
+numero: "Acuerdo 2493-DH"
+numero_sinalevi: "Reglamento 0"
 nombre: "Estatuto autónomo de servicio de la Defensoría de los Habitantes"
 materia: "derechos humanos"
 estado: "vigente"

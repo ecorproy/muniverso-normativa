@@ -1,5 +1,6 @@
 ---
-numero: "Reglamento 0"
+numero: "Acuerdo 528-DH"
+numero_sinalevi: "Reglamento 0"
 nombre: "Estatuto Autónomo de Organización de la Defensoría de los Habitantes de la República."
 materia: "derechos humanos"
 estado: "vigente"
