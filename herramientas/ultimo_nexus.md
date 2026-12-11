@@ -1,14 +1,10 @@
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 248-2021.md
-(pausa de 2 minutos: document: sin conexión (timed out))
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 2859-2011.md
-- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 192-2014.md
-(pausa de 2 minutos: document: sin conexión (timed out))
-- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 523-2017.md
-(pausa de 2 minutos: document: sin conexión (timed out))
-- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 550-2014.md
-- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 547-2014.md
-(pausa de 2 minutos: document: sin conexión (timed out))
-(pausa de 2 minutos: document: sin conexión (timed out))
-
-Sentencias nuevas: 6
-Fin: document: no devolvió datos (posible verificación del sitio)
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 261-2017.md
+(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 1275-2018.md
+- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Tribunal de Apelación de Trabajo del II Circuito Judicial de San José 464-2018.md
+- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Tribunal de Apelación de Trabajo del I Circuito Judicial de San José 76-2018.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 683-2014.md
+- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 452-2014.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
