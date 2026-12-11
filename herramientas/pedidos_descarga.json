@@ -1,59 +1,5 @@
 [
  {
-  "tipo": "Reglamento",
-  "numero": "0",
-  "nombre_contiene": "Estatuto autónomo de servicio de la Defensoría de los Habitantes",
-  "carpeta": "Derechos humanos",
-  "archivo": "Defensoría de los Habitantes/Estatuto Autónomo de Servicio (SINALEVI)",
-  "prioridad": "temario DHR CP-007-2026"
- },
- {
-  "tipo": "Reglamento",
-  "numero": "0",
-  "nombre_contiene": "Estatuto Autónomo de Organización de la Defensoría de los Habitantes de la República",
-  "carpeta": "Derechos humanos",
-  "archivo": "Defensoría de los Habitantes/Estatuto Autónomo de Organización (SINALEVI)",
-  "prioridad": "temario DHR CP-007-2026"
- },
- {
-  "tipo": "Reglamento",
-  "numero": "0",
-  "nombre_contiene": "Manual de Macroproceso de defensa de los derechos e intereses de la Defensoría de los Habitantes de la República",
-  "carpeta": "Derechos humanos",
-  "archivo": "Defensoría de los Habitantes/Manual de Macroproceso de Defensa (SINALEVI)",
-  "prioridad": "temario DHR CP-007-2026"
- },
- {
-  "tipo": "Acuerdo",
-  "numero": "2795",
-  "nombre_contiene": "Marco ético",
-  "carpeta": "Derechos humanos",
-  "archivo": "Defensoría de los Habitantes/Acuerdo 2795 (Marco ético y de valores)",
-  "prioridad": "temario DHR CP-007-2026"
- },
- {
-  "tipo": "Acuerdo",
-  "numero": "2604",
-  "nombre_contiene": "Dirección de Admisión",
-  "carpeta": "Derechos humanos",
-  "archivo": "Defensoría de los Habitantes/Acuerdo 2604 (Dirección de Admisión y Defensa Sumaria)",
-  "prioridad": "temario DHR CP-007-2026"
- },
- {
-  "tipo": "Decreto Ejecutivo",
-  "numero": "39386",
-  "carpeta": "Derechos humanos",
-  "prioridad": "temario DHR CP-007-2026"
- },
- {
-  "tipo": "Acuerdo",
-  "numero": "2876",
-  "nombre_contiene": "formulario",
-  "carpeta": "Derechos humanos",
-  "archivo": "Defensoría de los Habitantes/Acuerdo 2876 (formulario de quejas y reforma del Manual)",
-  "prioridad": "temario DHR CP-007-2026"
- },
- {
   "tipo": "Ley",
   "numero": "8151",
   "solo_vigentes": true,
