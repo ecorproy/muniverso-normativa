@@ -1,67 +1,35 @@
 [
  {
-  "tipo": "Ley",
-  "numero": "9204",
-  "carpeta": "Derechos humanos",
-  "prioridad": "temario DHR CP-007-2026"
- },
- {
-  "tipo": "Decreto Ejecutivo",
-  "numero": "39062",
-  "carpeta": "Derechos humanos",
-  "prioridad": "temario DHR CP-007-2026"
- },
- {
-  "tipo": "Tratados Internacionales",
-  "numero": "8459",
-  "carpeta": "Internacional",
-  "prioridad": "temario DHR CP-007-2026"
- },
- {
-  "tipo": "Tratados Internacionales",
-  "numero": "4229",
-  "carpeta": "Internacional",
-  "prioridad": "temario DHR CP-007-2026"
- },
- {
-  "tipo": "Tratados Internacionales",
-  "numero": "7499",
-  "carpeta": "Internacional",
-  "prioridad": "temario DHR CP-007-2026"
- },
- {
-  "tipo": "Tratados Internacionales",
-  "numero": "9358",
-  "carpeta": "Internacional",
-  "prioridad": "temario DHR CP-007-2026"
- },
- {
   "tipo": "Reglamento",
   "numero": "2493",
   "nombre_contiene": "Estatuto Autonomo de Servicio",
   "carpeta": "Derechos humanos",
-  "prioridad": "temario DHR CP-007-2026"
+  "prioridad": "temario DHR CP-007-2026",
+  "ultimo": "sin coincidencia única en SINALEVI: "
  },
  {
   "tipo": "Reglamento",
   "numero": "528",
   "nombre_contiene": "Estatuto Autonomo de Organizacion",
   "carpeta": "Derechos humanos",
-  "prioridad": "temario DHR CP-007-2026"
+  "prioridad": "temario DHR CP-007-2026",
+  "ultimo": "sin coincidencia única en SINALEVI: "
  },
  {
   "tipo": "Reglamento",
   "numero": "2268",
   "nombre_contiene": "Macroproceso",
   "carpeta": "Derechos humanos",
-  "prioridad": "temario DHR CP-007-2026"
+  "prioridad": "temario DHR CP-007-2026",
+  "ultimo": "sin coincidencia única en SINALEVI: "
  },
  {
   "tipo": "Reglamento",
   "numero": "2108",
   "nombre_contiene": "Marco",
   "carpeta": "Derechos humanos",
-  "prioridad": "temario DHR CP-007-2026"
+  "prioridad": "temario DHR CP-007-2026",
+  "ultimo": "sin coincidencia única en SINALEVI: "
  },
  {
   "tipo": "Ley",
