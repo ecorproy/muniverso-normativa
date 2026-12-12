@@ -1,3 +1,3 @@
-ALTO: el TSE pidió verificación (redirigido a validate.perfdrive.com desde https://www.tse.go.cr/juris/municipales/1444-M-2023.html); se detiene sin evadirla. La cola queda para la próxima corrida.
-Pedidas 2 páginas · 0 resoluciones nuevas · en cola 449 · vistas 1228
+ALTO: el TSE pidió verificación (redirigido a validate.perfdrive.com desde https://www.tse.go.cr/juris/municipales/1445-M-2023.html); se detiene sin evadirla. La cola queda para la próxima corrida.
+Pedidas 2 páginas · 0 resoluciones nuevas · en cola 448 · vistas 1229
 Guardadas por tema: {"Cancelación de credenciales": 327, "Recursos de amparo electoral": 28, "Otros asuntos municipales": 12, "Recursos contra resoluciones del TSE": 33, "Paridad de género": 64, "Violencia política": 5, "Consultas e interpretaciones": 8, "Recursos de apelación electoral": 27, "Alcaldías": 3, "Declaratorias y sustituciones": 1}
