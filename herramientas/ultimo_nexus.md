@@ -1,43 +1,17 @@
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 1625-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 1224-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 25230-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 16648-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 15585-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 15582-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 15581-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 15576-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 12879-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 11899-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 3141-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 20230-2018.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 18041-2018.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 15298-2018.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 15076-2018.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 14975-2018.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 14968-2018.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 14345-2018.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 14344-2018.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 12556-2018.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 12388-2018.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 12156-2018.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 25331-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 25302-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 25301-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 1221-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 1170-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 1169-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 21522-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 19770-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 19386-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 18124-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 17638-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 17234-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 16911-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 16909-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 16841-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 16823-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 16811-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 16641-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 7081-2020.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 4768-2005.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 2025-2020.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 16452-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 25407-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 11335-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 4882-2002.md
+(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 9594-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 16647-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 16221-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 18665-2019.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
 
-Sentencias nuevas: 40
-Fin: límite de la tanda
+Sentencias nuevas: 11
+Fin: search: no devolvió datos (posible verificación del sitio)
