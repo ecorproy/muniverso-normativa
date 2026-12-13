@@ -1,33 +1,34 @@
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 20224-2018.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 18291-2018.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 6044-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 2801-1998.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección II 199-2010.md
-(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 287-1995.md
-- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 114-1995.md
-- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 114-1995.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 5798-2014.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 11856-2004.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección I 24-2013.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección II 17-2014.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección IV 47-2016.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 582-2025.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 18-1992.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 415-2009.md
-- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 415-2009.md
-- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 1115-2013.md
-- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 1115-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección VIII 93-2015.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 1140-2017.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 1140-2017.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 23-1996.md
 - Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 8-2016.md
-
-Sentencias nuevas: 24
-Fin: document: sin conexión ([Errno 111] Connection refused)
+- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 23953-2022.md
+- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 313-2002.md
+- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 313-2002.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 8218-2024.md
+- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 547-2007.md
+- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 547-2007.md
+- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 314-1996.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección X 111-2009.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección II 273-2013.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 35643-2026.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 9471-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 284-2021.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 1334-2021.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 5847-2020.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 22502-2020.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 25-2022.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 21228-2026.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 3408-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 87-2023.md
+(pausa de 2 minutos: search: sin conexión (timed out))
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 17448-2025.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 24211-2021.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 16783-2021.md
+- Jurisprudencia de casación (Sala Primera)/Municipalidad de Escazú/Sala Primera de la Corte 2863-2020.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 33975-2024.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 12328-2021.md
+- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 18440-2020.md
+(pausa de 2 minutos: document: sin conexión (timed out))
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 61-2020.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 159-2008.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección II 3-2008.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 505-2014.md
+(pausa de 2 minutos: document: sin conexión (timed out))

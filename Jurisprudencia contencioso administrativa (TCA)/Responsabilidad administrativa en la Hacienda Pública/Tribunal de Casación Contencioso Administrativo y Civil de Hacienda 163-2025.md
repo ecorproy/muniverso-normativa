@@ -15,6 +15,8 @@ descriptores: "La potestad sancionadora de la CGR (LOCGR 68) no exige daño econ
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1351702"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+fondo: "Control interno, probidad y transparencia; Contratación pública"
+
 ---
 # Resolución N.° 163-F-TC-2025 — Tribunal de Casación de lo Contencioso Administrativo y Civil de Hacienda
 

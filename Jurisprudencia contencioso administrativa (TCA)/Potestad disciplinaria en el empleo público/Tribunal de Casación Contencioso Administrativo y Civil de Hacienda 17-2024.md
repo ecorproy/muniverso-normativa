@@ -15,6 +15,8 @@ descriptores: "Motivación por referencia a la recomendación del órgano direct
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1224093"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+fondo: "Contabilidad, tesorería y patrimonio; Control interno, probidad y transparencia; Presupuesto municipal; Legalidad, reglamentos y procedimiento; Empleo público municipal"
+
 ---
 # Resolución N.° 17-F-TC-2024 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

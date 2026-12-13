@@ -15,6 +15,8 @@ descriptores: "Falta de motivación como vicio procesal: solo cuando la motivaci
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1039775"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+fondo: "Contratación pública; Catastro, valoración y bienes inmuebles; Gestión ambiental; Legalidad, reglamentos y procedimiento"
+
 ---
 # Resolución N.° 72-A-TC-2021 — Tribunal de Casación de lo Contencioso Administrativo y Civil de Hacienda
 

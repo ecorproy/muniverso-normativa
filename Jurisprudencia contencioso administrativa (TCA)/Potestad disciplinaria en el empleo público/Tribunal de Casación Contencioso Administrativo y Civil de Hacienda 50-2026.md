@@ -15,6 +15,8 @@ descriptores: "Se mantiene la nulidad del despido porque la sanción no correspo
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1380403"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+fondo: "Empleo público municipal; Código de Trabajo; Legalidad, reglamentos y procedimiento; Gestión ambiental"
+
 ---
 # Resolución N.° 50-F-TC-2026 — Tribunal de Casación de lo Contencioso Administrativo y Civil de Hacienda
 

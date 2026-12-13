@@ -15,6 +15,8 @@ descriptores: "Falta de motivación en casación: solo si es inexistente o tan c
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1380409"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+fondo: "Control interno, probidad y transparencia; Empleo público municipal"
+
 ---
 # Resolución N.° 58-F-TC-2026 — Tribunal de Casación de lo Contencioso Administrativo y Civil de Hacienda
 

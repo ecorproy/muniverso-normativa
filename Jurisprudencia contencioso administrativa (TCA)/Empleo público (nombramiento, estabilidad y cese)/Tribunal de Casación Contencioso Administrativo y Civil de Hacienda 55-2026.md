@@ -15,6 +15,8 @@ descriptores: "La incompetencia es un agravio procesal (CPCA 137.1.b) y no de fo
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1380406"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+fondo: "Código de Trabajo; Empleo público municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Resolución N.° 55-F-TC-2026 — Tribunal de Casación de lo Contencioso Administrativo y Civil de Hacienda
 

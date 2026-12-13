@@ -15,6 +15,8 @@ descriptores: "Nulidad procesal exige indefensión material concreta, no la nuli
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1431050"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+fondo: "Desarrollo social, cultura y deporte; Credenciales y cargos de elección popular; Legalidad, reglamentos y procedimiento; Gobierno digital y gestión documental; Catastro, valoración y bienes inmuebles"
+
 ---
 # Resolución N.° 185-F-TC-2026 — Tribunal de Casación de lo Contencioso Administrativo y Civil de Hacienda
 

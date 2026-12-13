@@ -15,6 +15,8 @@ descriptores: "Art. 137.c CPCA no sirve para replantear valoración de prueba ni
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1403395"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+fondo: "Gobierno digital y gestión documental"
+
 ---
 # Resolución N.° 92-F-TC-2026 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 
