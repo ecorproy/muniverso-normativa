@@ -22,7 +22,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Presupuesto municipal | 5 |
 | Violencia política | 5 |
 | Desarrollo social, cultura y deporte | 4 |
-| Veda publicitaria y beligerancia | 4 |
+| Veda publicitaria y beligerancia | 3 |
 | Contabilidad, tesorería y patrimonio | 2 |
 | Tributación municipal | 1 |
 | Infraestructura vial y obra pública | 1 |
@@ -1298,12 +1298,11 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 1681-M-2011](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201681-M-2011.md)
 - [Resolución TSE 0185-M-2007](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200185-M-2007.md)
 
-## Veda publicitaria y beligerancia (4)
+## Veda publicitaria y beligerancia (3)
 
 - [Resolución TSE 8753-E8-2025](Consultas%20e%20interpretaciones/Resolución%20TSE%208753-E8-2025.md)
 - [Resolución TSE 7852-E8-2025](Consultas%20e%20interpretaciones/Resolución%20TSE%207852-E8-2025.md)
 - [Resolución TSE 5027-E8-2010](Consultas%20e%20interpretaciones/Resolución%20TSE%205027-E8-2010.md)
-- [Resolución TSE 4724-M-2022](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%204724-M-2022.md)
 
 ## Contabilidad, tesorería y patrimonio (2)
 
