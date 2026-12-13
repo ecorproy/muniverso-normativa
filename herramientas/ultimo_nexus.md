@@ -1,34 +1,42 @@
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 8-2016.md
-- Jurisprudencia constitucional (Sala Constitucional)/Reajuste de precios/Sala Constitucional 23953-2022.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 313-2002.md
-- Jurisprudencia de casación (Sala Primera)/Reajuste de precios/Sala Primera de la Corte 313-2002.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 8218-2024.md
-- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 547-2007.md
-- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 547-2007.md
-- Jurisprudencia judicial (NexusPJ)/Reajuste de precios/Sala Segunda de la Corte 314-1996.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección X 111-2009.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección II 273-2013.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 35643-2026.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 9471-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 284-2021.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 1334-2021.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 5847-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 22502-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 25-2022.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 21228-2026.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 3408-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 87-2023.md
-(pausa de 2 minutos: search: sin conexión (timed out))
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 17448-2025.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 24211-2021.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 16783-2021.md
-- Jurisprudencia de casación (Sala Primera)/Municipalidad de Escazú/Sala Primera de la Corte 2863-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 33975-2024.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 12328-2021.md
-- Jurisprudencia constitucional (Sala Constitucional)/Municipalidad de Escazú/Sala Constitucional 18440-2020.md
-(pausa de 2 minutos: document: sin conexión (timed out))
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 61-2020.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 159-2008.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección II 3-2008.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 505-2014.md
-(pausa de 2 minutos: document: sin conexión (timed out))
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 348-2015.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 31-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 2813-2023.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 513-2008.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 366-2007.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección I 227-2006.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección II 342-2005.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 307-2013.md
+- Jurisprudencia constitucional (Sala Constitucional)/Veto municipal/Sala Constitucional 10622-2013.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 215-2015.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 5827-2024.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección I 193-2005.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 583-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 78-2015.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 4503-2025.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 305-2012.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 169-2017.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 330-2013.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección II 398-2007.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 118-2016.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 218-2015.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 2039-2026.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 273-2014.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 167-2014.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 186-2025.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 5444-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 9144-2025.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 4424-2023.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 349-2014.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 347-2014.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 141-2016.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 4454-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 163-2015.md
+
+Sentencias nuevas: 33
+Fin: document: sin conexión ([Errno 111] Connection refused)

@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-679460"
 descargado: "2026-12-07"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Licencias comerciales y desarrollo económico; Servicios municipales; Legalidad, reglamentos y procedimiento; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Licencias comerciales y desarrollo económico; Servicios municipales; Legalidad, reglamentos y procedimiento"
 
 ---
 # Resolución N.° 304-2016 — Tribunal Contencioso Administrativo Sección III

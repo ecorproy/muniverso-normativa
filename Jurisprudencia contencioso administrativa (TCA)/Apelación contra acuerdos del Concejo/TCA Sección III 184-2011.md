@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-518727"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Gestión ambiental; Legalidad, reglamentos y procedimiento"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Gestión ambiental; Legalidad, reglamentos y procedimiento; Ordenamiento territorial y urbanismo"
 ---
 # Resolución N.° 184-2011 — Tribunal Contencioso Administrativo Sección III
 
