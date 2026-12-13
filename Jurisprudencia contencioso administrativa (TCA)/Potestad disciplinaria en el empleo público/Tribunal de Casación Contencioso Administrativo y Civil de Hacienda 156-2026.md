@@ -15,6 +15,8 @@ descriptores: "Hechos probados no deben incluir inferencias de la valoración ni
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1425818"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+fondo: "Catastro, valoración y bienes inmuebles; Empleo público municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Resolución N.° 156-A-TC-2026 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

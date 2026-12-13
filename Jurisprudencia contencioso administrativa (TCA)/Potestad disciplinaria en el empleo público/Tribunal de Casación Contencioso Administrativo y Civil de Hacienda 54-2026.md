@@ -15,6 +15,8 @@ descriptores: "Cómputo del mes para el acto final disciplinario (art. 211 LOPJ)
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1388527"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Resolución N.° 54-2026 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

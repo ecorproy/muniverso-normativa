@@ -15,6 +15,8 @@ descriptores: "Admisibilidad de la casación (arts. 139 y 140.c CPCA): resolucio
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-769675"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+fondo: "Catastro, valoración y bienes inmuebles; Legalidad, reglamentos y procedimiento"
+
 ---
 # Resolución N.° 71-A-TC-2015 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

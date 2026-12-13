@@ -15,6 +15,8 @@ descriptores: "Incongruencia: el juez no puede recalificar la falta con una norm
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1271253"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+fondo: "Control interno, probidad y transparencia"
+
 ---
 # Resolución N.° 184-F-TC-2024 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

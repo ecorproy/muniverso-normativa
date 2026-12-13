@@ -15,6 +15,8 @@ descriptores: "Suspensión sin goce de salario en el IMAS (TAD-08-2012) anulada 
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-769983"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+fondo: "Legalidad, reglamentos y procedimiento"
+
 ---
 # Resolución N.° 95-F-TC-2015 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

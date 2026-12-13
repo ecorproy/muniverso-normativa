@@ -16,6 +16,8 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1351706"
 enlace_verificacion: "Confirmado por descarte: el otro enlace del mismo par corresponde a 195-2026"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+fondo: "Control interno, probidad y transparencia; Empleo público municipal; Legalidad, reglamentos y procedimiento"
+
 ---
 # Resolución N.° 175-F-TC-2025 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

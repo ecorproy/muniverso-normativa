@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-617769"
 descargado: "2026-12-05"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Servicios municipales; Concejo Municipal; Organización administrativa; Legalidad, reglamentos y procedimiento"
+fondo: "Veto y recursos contra acuerdos; Servicios municipales; Concejo Municipal; Organización administrativa"
 
 ---
 # Resolución N.° 202-2011 — Tribunal Contencioso Administrativo Sección III

@@ -15,6 +15,8 @@ descriptores: "Prescripción del art. 414 CT por notificación tardía del trasl
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1295837"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+fondo: "Gestión ambiental; Empleo público municipal; Legalidad, reglamentos y procedimiento; Código de Trabajo"
+
 ---
 # Resolución N.° 55-2025 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

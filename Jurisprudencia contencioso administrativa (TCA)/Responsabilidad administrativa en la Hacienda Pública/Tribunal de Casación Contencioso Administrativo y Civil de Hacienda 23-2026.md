@@ -15,6 +15,8 @@ descriptores: "Desvío de fondos de FODESAF con destino específico (arts. 18 y 
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1372782"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+fondo: "Presupuesto municipal; Control interno, probidad y transparencia; Catastro, valoración y bienes inmuebles; Contabilidad, tesorería y patrimonio"
+
 ---
 # Resolución N.° 23-F-TC-2026 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

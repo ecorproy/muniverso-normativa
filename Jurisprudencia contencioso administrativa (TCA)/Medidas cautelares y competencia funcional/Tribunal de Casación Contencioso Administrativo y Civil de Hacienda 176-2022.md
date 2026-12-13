@@ -15,6 +15,8 @@ descriptores: "La apelación contra el auto que resuelve una medida cautelar (ar
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1141738"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+fondo: "Concejo Municipal"
+
 ---
 # Resolución N.° 176-A-TC-2022 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

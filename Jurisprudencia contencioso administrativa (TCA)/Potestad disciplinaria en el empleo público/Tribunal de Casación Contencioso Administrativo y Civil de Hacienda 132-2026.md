@@ -15,6 +15,8 @@ descriptores: "Reglamento autónomo de servicio, LGAP y CT; plazos de la potesta
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1424922"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+fondo: "Legalidad, reglamentos y procedimiento; Código de Trabajo; Empleo público municipal; Control interno, probidad y transparencia"
+
 ---
 # Resolución N.° 132-2026 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 
