@@ -13,7 +13,7 @@ resultado: "Sin lugar"
 parte_publica: "Estado (Poder Judicial)"
 descriptores: "Congruencia disciplinaria referida al núcleo fáctico: calificar la conducta como negligente no introduce hechos nuevos; el art. 199 LGAP rige la responsabilidad patrimonial y no la disciplinaria; plazo del art. 261 LGAP en la fase recursiva es ordenatorio y cabe silencio negativo; ejecución de la sanción en un año (art. 415 CT); independencia judicial y retraso"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1439082"
-enlace_verificacion: "Asignado por orden numérico del par aportado; NexusPJ no respondió para confirmarlo"
+enlace_verificacion: "Confirmado: el enlace fue aportado junto con el texto de esta sentencia"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
 ---

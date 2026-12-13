@@ -13,7 +13,7 @@ resultado: "Sin lugar"
 parte_publica: "Estado (Poder Judicial)"
 descriptores: "Contenido mínimo del traslado de cargos: primacía del cuadro fáctico; no exige predeterminar la sanción ni calificar la falta; citar en el acto final otras normas (LGCI, Ley 8422) no lo invalida si los hechos son los intimados; para sancionar otros hechos hay que ampliar el traslado; probidad y proporcionalidad del despido"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1351706"
-enlace_verificacion: "Asignado por orden numérico del par aportado; NexusPJ no respondió para confirmarlo"
+enlace_verificacion: "Confirmado por descarte: el otro enlace del mismo par corresponde a 195-2026"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
 ---
