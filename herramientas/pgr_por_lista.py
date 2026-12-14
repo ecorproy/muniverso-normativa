@@ -21,7 +21,20 @@ from pgr_por_norma import PGR, RAIZ, texto, tiempo, ya_en_biblioteca  # noqa: E4
 PEDIDO = os.path.join(RAIZ, "herramientas", "pedido_pgr_lista.json")
 ESTADO = os.path.join(RAIZ, "herramientas", "pgr_lista_estado.json")
 INFORME = os.path.join(RAIZ, "herramientas", "ultimo_pgr_lista.md")
-CABECERA = re.compile(r"Dictamen\s*:\s*(\d+)\s*-\s*del\s*(\d\d/\d\d/\d{4})")
+CABECERA = re.compile(r"(Dictamen|Opini[oó]n\s+Jur[ií]dica)\s*:\s*(\d+)\s*-\s*del\s*(\d\d/\d\d/\d{4})")
+TIPOS = {"C": ("Dictamen", "Dictamen de la Procuraduría General de la República"),
+         "OJ": ("Opinión jurídica", "Opinión jurídica de la Procuraduría General de la República")}
+
+
+def en_biblioteca():
+    """Dictámenes (C-) y opiniones jurídicas (OJ-) que ya están en la biblioteca, con cualquiera de los dos nombres de archivo."""
+    vistos = set()
+    for _, _, archivos in os.walk(PGR):
+        for f in archivos:
+            m = re.match(r"(?:Dictamen|Opinión jurídica) ((?:C|OJ)-\d+-\d{4})\.md$", f)
+            if m:
+                vistos.add(m.group(1))
+    return vistos
 
 
 def ficha(pg):
@@ -43,7 +56,7 @@ def ficha(pg):
 def main():
     pedido = json.load(open(PEDIDO, encoding="utf-8"))
     estado = json.load(open(ESTADO, encoding="utf-8")) if os.path.exists(ESTADO) else {"bajados": {}, "fallas": {}}
-    presentes = ya_en_biblioteca()
+    presentes = ya_en_biblioteca() | en_biblioteca()
     from playwright.sync_api import sync_playwright
     with sync_playwright() as pw:
         nav = pw.chromium.launch()
@@ -60,9 +73,10 @@ def main():
                 if len(c) < 500:
                     raise RuntimeError("texto vacío")
                 m = CABECERA.search(c)
-                if not m or f"C-{m.group(1).zfill(3)}-{m.group(2)[-4:]}" != num:
+                pref = "OJ" if m and m.group(1).lower().startswith("opini") else "C"
+                if not m or f"{pref}-{m.group(2).zfill(3)}-{m.group(3)[-4:]}" != num:
                     raise RuntimeError(f"la ficha {i} no corresponde a {num} ({m.group(0) if m else 'sin cabecera'})")
-                fecha = m.group(2)
+                fecha = m.group(3)
                 meta = ficha(pg)
                 time.sleep(3)
             except Exception as ex:
@@ -78,12 +92,12 @@ def main():
                 continue
             cuerpo = re.sub(r"\n{3,}", "\n\n", re.sub(r"[ \t ]+\n", "\n", c))
             q = lambda s: str(s or "").replace('"', "'")
-            fm = ["---", f'numero: "{num}"', 'tipo: "Dictamen de la Procuraduría General de la República"', f'fecha: "{fecha}"',
+            fm = ["---", f'numero: "{num}"', f'tipo: "{TIPOS[pref][1]}"', f'fecha: "{fecha}"',
                   f'consultante: "{q(meta["consultante"])}"', f'institucion: "{q(meta["institucion"])}"', f'materia: "{q(d["materia"])}"',
                   f'temas: "{q(d.get("temas", ""))}"', f'enlace: "{url}"', f'descargado: "{date.today().isoformat()}"', "---", ""]
             carpeta = os.path.join(PGR, d["carpeta"])
             os.makedirs(carpeta, exist_ok=True)
-            open(os.path.join(carpeta, f"Dictamen {num}.md"), "w", encoding="utf-8").write("\n".join(fm) + f"# Dictamen {num}\n\n" + cuerpo + "\n")
+            open(os.path.join(carpeta, f"{TIPOS[pref][0]} {num}.md"), "w", encoding="utf-8").write("\n".join(fm) + f"# {TIPOS[pref][0]} {num}\n\n" + cuerpo + "\n")
             estado["bajados"][i] = num
             estado["fallas"].pop(i, None)
             presentes.add(num)

@@ -246,3 +246,15 @@ Votos que Edward Cortés García aportó desde NexusPJ mientras se escribían lo
 | Voto | Fecha | Expediente | Contra | Resultado |
 |---|---|---|---|---|
 | [2026-035744](Sentencia%202026-035744.md) | 17-09-2026 | 26-028987-0007-CO | Municipalidad de Puerto Jiménez | Sin lugar el amparo por la demora del Concejo en aprobar la decisión inicial de pavimentación de una calle; nota a las autoridades recurridas (considerando III) y nota del magistrado Salazar Alvarado |
+
+## Tasa de seguridad y policía municipal (14 de diciembre de 2026)
+
+Línea sobre el financiamiento de la seguridad municipal con tasas, bajadas de NexusPJ. Quedan fuera dos votos de la misma línea (6509-2020 y 14130-2020) porque NexusPJ los publica sin anonimizar, y el 39859-2026, que el Poder Judicial marca como protegido. En el 10134-1999 se omitió el nombre de un accionante privado que el original dejó sin anonimizar.
+
+| Voto | Fecha | Expediente | Asunto | Resultado |
+|---|---|---|---|---|
+| [1999-010134](Sentencia%201999-010134.md) | 23-12-1999 | 99-005657-0007-CO | acciones acumuladas contra el art. 74 del Código Municipal y los acuerdos del Concejo de San José que crearon y financiaron con tasa la policía municipal | Parcialmente con lugar: se anula la tasa de policía municipal (frase del art. 74 CM y acuerdos de San José); sin lugar en cuanto a la creación de la policía municipal |
+| [2000-004716](Sentencia%202000-004716.md) | 09-06-2000 | 99-005562-0007-CO | recurso de amparo contra la Municipalidad de San José por el cobro de la tasa de policía municipal | Con lugar: el alcalde debe abstenerse de cobrar la tasa por el servicio de policía y las sumas adeudadas; condena en costas, daños y perjuicios |
+| [2001-001049](Sentencia%202001-001049.md) | 06-02-2001 | 99-007900-0007-CO | acción contra la creación y el financiamiento de la policía municipal de San José | Estése a lo resuelto en el voto 10134-99 sobre el financiamiento; rechazo por el fondo en lo demás |
+| [2005-004705](Sentencia%202005-004705.md) | 27-04-2005 | 05-004407-0007-CO | acción contra la creación y el funcionamiento de la policía municipal | Rechazo por el fondo |
+| [2022-012491](Sentencia%202022-012491.md) | 31-05-2022 | 22-011508-0007-CO | recurso de amparo contra la Municipalidad de Alajuelita por el cobro de la tasa de seguridad y vigilancia | Rechazo de plano (legalidad ordinaria) |
