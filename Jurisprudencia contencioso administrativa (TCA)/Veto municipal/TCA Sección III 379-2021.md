@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1050655"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Alcaldía; Desarrollo social, cultura y deporte; Concejo Municipal"
+fondo: "Veto y recursos contra acuerdos; Alcaldía; Desarrollo social, cultura y deporte; Concejo Municipal; Contabilidad, tesorería y patrimonio"
 ---
 # Resolución N.° 379-2021 — Tribunal Contencioso Administrativo Sección III
 

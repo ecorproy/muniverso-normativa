@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-615122"
 descargado: "2026-12-08"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Servicios municipales; Alcaldía; Concejo Municipal"
+fondo: "Veto y recursos contra acuerdos; Servicios municipales; Concejo Municipal; Alcaldía"
 
 ---
 # Resolución N.° 69-2014 — Tribunal Contencioso Administrativo Sección III
