@@ -74,7 +74,7 @@ function intentos(): Intento[] {
 }
 
 // ---------- Recuperación y pasajes ----------
-const sinTilde = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const sinTilde = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 const VACIAS = new Set("para como cual cuales cuando donde esta este esto esos esas sobre entre desde hasta segun puede pueden debe deben tiene tienen hace hacer sera seria sino pero porque tambien municipal municipalidad articulo".split(" "));
 function claves(q: string) { return [...new Set(sinTilde(q).split(/[^a-z0-9]+/).filter((w) => w.length >= 4 && !VACIAS.has(w)).map((w) => w.slice(0, 7)))]; }
 function ventanas(texto: string): string[] {
@@ -107,6 +107,60 @@ async function leerGithub(ruta: string): Promise<string> {
   const t = await r.text(); return t.replace(/^---\n[\s\S]*?\n---\n/, "");
 }
 
+// ---------- Expansión de la pregunta y vector de significado ----------
+const SIS_EXPANSION = `Ayudas a buscar en un acervo de leyes, dictámenes de la Procuraduría y sentencias de Costa Rica.
+Dada una pregunta, devuelve SOLO un objeto JSON {"frases": [...]} con 6 a 10 expresiones de 2 a 6 palabras, escritas como aparecerían en el texto de las normas, dictámenes o sentencias que la responden:
+- nombres completos en vez de siglas (LGAP → Ley General de la Administración Pública; CM → Código Municipal; CPCA → Código Procesal Contencioso-Administrativo; TCA → Tribunal Contencioso Administrativo; PGR → Procuraduría General de la República);
+- "artículo N de <ley>" cuando la pregunta nombra un artículo;
+- conceptos técnicos, figuras e instituciones del tema y sus sinónimos (por ejemplo: jerarca impropio, nulidad absoluta evidente y manifiesta, agotamiento de la vía administrativa).
+No inventes números de votos, dictámenes ni artículos que la pregunta no mencione.`;
+async function expandir(pregunta: string): Promise<string[]> {
+  const rapidos = intentos().filter((i) => /^(groq|cerebras)/.test(i.nombre)).concat(intentos().filter((i) => /flash-lite/.test(i.nombre)));
+  for (const it of rapidos.slice(0, 4)) {
+    const r = await it.llamar(SIS_EXPANSION, pregunta, 9_000).catch(() => null);
+    const m = r?.match(/\{[\s\S]*\}/); if (!m) continue;
+    try {
+      const fr = (JSON.parse(m[0]).frases ?? []).map((x: unknown) => String(x).trim()).filter((x: string) => x.length >= 4 && x.length <= 90);
+      // Fuera las frases con números que la pregunta no trae (artículos o leyes supuestos por el modelo).
+      const nums = new Set(pregunta.match(/\d+/g) ?? []);
+      const limpias = fr.filter((x: string) => (x.match(/\d+/g) ?? []).every((n) => nums.has(n)));
+      if (limpias.length) return limpias.slice(0, 10);
+    } catch { /* siguiente */ }
+  }
+  return [];
+}
+async function vectorDe(pregunta: string): Promise<number[] | null> {
+  for (const k of lista("HUGGINGFACE_KEYS", "HUGGINGFACE", "HF_TOKEN", "HUGGINGFACE_API_KEY", "HF_KEYS").slice(0, 2)) {
+    const r = await conPlazo("https://router.huggingface.co/hf-inference/models/intfloat/multilingual-e5-small/pipeline/feature-extraction", { method: "POST",
+      headers: { "Content-Type": "application/json", Authorization: `Bearer ${k}` }, body: JSON.stringify({ inputs: "query: " + pregunta }) }, 8_000);
+    if (!r.ok) { console.error("vector", r.status, (await r.text()).slice(0, 160)); continue; }
+    let v: any = await r.json();
+    while (Array.isArray(v) && Array.isArray(v[0]) && v.length === 1) v = v[0];
+    if (Array.isArray(v) && Array.isArray(v[0])) { const n = v.length; v = v[0].map((_: number, j: number) => v.reduce((s: number, f: number[]) => s + f[j], 0) / n); }
+    if (!Array.isArray(v) || v.length !== 384) continue;
+    const norma = Math.sqrt(v.reduce((s: number, x: number) => s + x * x, 0)) || 1;
+    return v.map((x: number) => x / norma);
+  }
+  return null;
+}
+
+const SIS_ORDEN = `Eres un abogado costarricense que filtra resultados de búsqueda. Recibes una PREGUNTA y CANDIDATOS numerados (título y un pasaje).
+Elige los candidatos cuyo pasaje sirve para responder la pregunta: los que resuelven el punto, lo interpretan o lo contradicen. Descarta los que solo comparten palabras.
+Devuelve SOLO JSON {"orden": [números]} del más útil al menos útil, con un máximo de 10. Si ninguno sirve, {"orden": []}.`;
+async function reordenar(pregunta: string, cands: { titulo: string; fuente: string; fecha: string; pasaje: string }[]): Promise<number[] | null> {
+  const msj = "PREGUNTA:\n" + pregunta + "\n\nCANDIDATOS:\n" + cands.map((c, i) => `[${i + 1}] ${c.titulo}${c.fecha ? ", " + c.fecha : ""} · ${c.fuente}\n${c.pasaje}`).join("\n\n");
+  const rapidos = intentos().filter((i) => /^(groq|cerebras)/.test(i.nombre)).concat(intentos().filter((i) => /flash-lite/.test(i.nombre)));
+  for (const it of rapidos.slice(0, 3)) {
+    const r = await it.llamar(SIS_ORDEN, msj, 25_000).catch(() => null);
+    const m = r?.match(/\{[\s\S]*\}/); if (!m) continue;
+    try {
+      const o = (JSON.parse(m[0]).orden ?? []).map(Number).filter((n: number) => Number.isInteger(n) && n >= 1 && n <= cands.length);
+      return [...new Set(o as number[])].map((n) => n - 1);
+    } catch { /* siguiente */ }
+  }
+  return null;
+}
+
 const SISTEMA = `Eres el cerebro jurídico de Muniverso, asistente de derecho municipal y de empleo público de Costa Rica.
 Reglas obligatorias:
 1. Responde solo con lo que dicen las FUENTES que se te entregan. No uses memoria para normas, votos, dictámenes, fechas ni números. Si las fuentes no bastan, dilo expresamente y señala qué faltaría buscar.
@@ -125,7 +179,8 @@ Deno.serve(async (req) => {
   if (crudo.length > 20_000) return json({ error: "Consulta demasiado larga" }, 413);
   const h = (n: string) => (req.headers.get(n) ?? "").trim();
   const prueba = h("x-prueba");
-  if (!(cfg.token_prueba_cerebro && prueba && igual(prueba, cfg.token_prueba_cerebro))) {
+  const esPrueba = !!(cfg.token_prueba_cerebro && prueba && igual(prueba, cfg.token_prueba_cerebro));
+  if (!esPrueba) {
     if (!cfg.token_app) return json({ error: "Servicio no disponible" }, 503);
     const hora = h("x-hora"), nonce = h("x-nonce"), sello = h("x-sello").toLowerCase(), firma = h("x-firma-app").toLowerCase(), disp = h("x-dispositivo").slice(0, 80);
     if (!/^\d{13}$/.test(hora) || !/^[0-9a-f]{32}$/.test(nonce) || !/^[0-9a-f]{64}$/.test(sello) || !/^[0-9a-f]{24}$/.test(disp)) return json({ error: "Acceso no autorizado" }, 401);
@@ -141,21 +196,37 @@ Deno.serve(async (req) => {
   let b: any; try { b = JSON.parse(new TextDecoder().decode(crudo)); } catch { return json({ error: "Cuerpo inválido" }, 400); }
   const pregunta = String(b?.pregunta ?? "").trim().slice(0, 1500);
   if (pregunta.length < 8) return json({ error: "Escriba la pregunta completa." }, 400);
-  const cuantos = Math.min(Math.max(Number(b?.fuentes) || 6, 2), 8);
-  const vector = Array.isArray(b?.vector) && b.vector.length === 384 ? JSON.stringify(b.vector.map(Number)) : null;
+  const cuantos = Math.min(Math.max(Number(b?.fuentes) || 8, 2), 10);
+  const deCliente = Array.isArray(b?.vector) && b.vector.length === 384 ? b.vector.map(Number) : null;
 
-  // 1) Buscar
-  const { data: hall, error } = await admin.rpc("cerebro_buscar_v2", { consulta: pregunta, consulta_emb: vector, cuantos: 12, solo_fuente: b?.fuente ?? null });
+  // 1) Buscar: la pregunta se expande a frases jurídicas y se le saca el vector de significado, en paralelo.
+  const [frases, vec] = await Promise.all([expandir(pregunta), deCliente ? Promise.resolve(deCliente) : vectorDe(pregunta)]);
+  const { data: hall, error } = await admin.rpc("cerebro_buscar_v3", { consulta: pregunta, frases, consulta_emb: vec ? JSON.stringify(vec) : null, cuantos: 36, solo_fuente: b?.fuente ?? null });
   if (error) return json({ error: "Búsqueda: " + error.message }, 500);
   let docs = (hall ?? []) as any[];
   if (docs.length === 0) return json({ respuesta: "No encontré documentos del acervo sobre esa pregunta. Pruebe con otras palabras o con el número de la norma, el voto o el dictamen.", fuentes: [], verificacion: { citas: [], fuentes_inexistentes: [] } });
-  // Leyes y reglamentos muy generales no deben desplazar a la jurisprudencia: se toman hasta 2.
-  const leyes = docs.filter((d) => /^(Leyes|Reglamentos)/.test(d.fuente)).slice(0, 2);
-  docs = [...docs.filter((d) => !/^(Leyes|Reglamentos)/.test(d.fuente)).slice(0, cuantos - leyes.length), ...leyes].slice(0, cuantos);
+  // 2) Leer los candidatos y que un modelo rápido elija los que de verdad responden (no solo comparten palabras).
+  const ks = [...new Set([...claves(pregunta), ...claves(frases.join(" "))])];
+  const todos = await Promise.all(docs.map((d) => leerGithub(d.ruta)));
+  const muestra = docs.map((d, i) => {
+    const t = todos[i] || "";
+    const fr = d.frag_ini != null && t ? t.slice(d.frag_ini, d.frag_fin).trim().slice(0, 450) : "";
+    return { titulo: d.titulo, fuente: d.fuente, fecha: d.fecha ?? "", pasaje: ((fr ? fr + " […] " : "") + pasajes(t || d.extracto || "", ks, 650)).slice(0, 900) };
+  });
+  const orden = await reordenar(pregunta, muestra);
+  let elegidos: number[];
+  if (orden && orden.length) elegidos = [...orden, ...docs.map((_, i) => i).filter((i) => !orden.includes(i))].slice(0, cuantos);
+  else {
+    // Sin reordenador: la fusión, con a lo sumo 2 leyes o reglamentos generales.
+    const idx = docs.map((_, i) => i), ley = (i: number) => /^(Leyes|Reglamentos)/.test(docs[i].fuente);
+    elegidos = [...idx.filter((i) => !ley(i)).slice(0, cuantos - 2), ...idx.filter(ley).slice(0, 2)].slice(0, cuantos);
+  }
+  if (b?.solo_buscar && esPrueba) return json({ frases, vector: vec ? "si" : "no", reordenado: !!orden,
+    hallados: elegidos.map((i) => docs[i].titulo), conjunto: docs.map((d) => d.titulo) });
+  const textos = elegidos.map((i) => todos[i]);
+  docs = elegidos.map((i) => docs[i]);
 
-  // 2) y 3) Leer y elegir pasajes
-  const ks = claves(pregunta);
-  const textos = await Promise.all(docs.map((d) => leerGithub(d.ruta)));
+  // 3) Elegir pasajes
   const fuentes = docs.map((d, i) => ({ n: i + 1, titulo: d.titulo, numero: d.numero, fecha: d.fecha, fuente: d.fuente, serie: d.serie, enlace: d.enlace || null,
     texto_completo: "https://github.com/ecorproy/muniverso-normativa/blob/main/" + d.ruta.split("/").map(encodeURIComponent).join("/"),
     pasaje: (() => {
