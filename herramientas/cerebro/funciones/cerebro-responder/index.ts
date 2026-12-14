@@ -231,7 +231,7 @@ Deno.serve(async (req) => {
     const idx = docs.map((_, i) => i), ley = (i: number) => /^(Leyes|Reglamentos)/.test(docs[i].fuente);
     elegidos = [...idx.filter((i) => !ley(i)).slice(0, cuantos - 2), ...idx.filter(ley).slice(0, 2)].slice(0, cuantos);
   }
-  if (b?.solo_buscar && esPrueba) return json({ frases, vector: vec ? "si" : "no", reordenado: !!orden,
+  if (b?.solo_buscar && esPrueba) return json({ frases, vector: vec ? "si" : "no", reordenado: !!orden, ...(b?.con_vector ? { vec } : {}),
     hallados: elegidos.map((i) => docs[i].titulo), conjunto: docs.map((d) => d.titulo) });
   const textos = elegidos.map((i) => todos[i]);
   docs = elegidos.map((i) => docs[i]);
