@@ -249,17 +249,23 @@ Deno.serve(async (req) => {
     const fr = t ? mejores.map((f, k) => pasajes(t.slice(f.ini, f.fin), ks, k === 0 ? 400 : 250)).filter(Boolean).join(" […] ") : "";
     return { titulo: d.titulo, fuente: d.fuente, fecha: d.fecha ?? "", pasaje: (fr || pasajes(t || d.extracto || "", ks, 650)).slice(0, 680) };
   });
-  const orden = await reordenar(pregunta, muestra.slice(0, 24));
+  const modo = esPrueba && typeof b?.modo === "string" ? b.modo : "mezcla";
+  const orden = modo === "busqueda" ? null : await reordenar(pregunta, muestra.slice(0, 24));
   let elegidos: number[];
   // Red de seguridad: lo que el filtro elige primero, más los 2 mejores de la búsqueda si el filtro los dejó fuera.
   // Solo lo que el filtro eligió (más los 2 primeros de la búsqueda como red de seguridad); no se rellena con lo que descartó.
-  if (orden && orden.length >= 2) elegidos = [...new Set([...orden.slice(0, cuantos - 2), 0, 1, ...orden.slice(cuantos - 2)])].filter((i) => i < docs.length).slice(0, cuantos);
+  if (orden && orden.length >= 2 && modo === "mezcla") {
+    // Por turnos: lo que eligió el filtro y lo mejor de la búsqueda; ninguno de los dos decide solo.
+    const busq = docs.map((_, i) => i); const m: number[] = [];
+    for (let k = 0; m.length < cuantos && k < docs.length; k++) for (const i of [orden[k], busq[k]]) if (i != null && !m.includes(i) && m.length < cuantos) m.push(i);
+    elegidos = m;
+  } else if (orden && orden.length >= 2) elegidos = [...new Set([...orden.slice(0, cuantos - 2), 0, 1, ...orden.slice(cuantos - 2)])].filter((i) => i < docs.length).slice(0, cuantos);
   else {
     // Sin reordenador: la fusión, con a lo sumo 2 leyes o reglamentos generales.
     const idx = docs.map((_, i) => i), ley = (i: number) => /^(Leyes|Reglamentos)/.test(docs[i].fuente);
     elegidos = [...idx.filter((i) => !ley(i)).slice(0, cuantos - 2), ...idx.filter(ley).slice(0, 2)].slice(0, cuantos);
   }
-  if (b?.solo_buscar && esPrueba) return json({ frases, consultas: exp.consultas, vector: vec ? "si" : "no", reordenado: !!orden, ...(b?.con_vector ? { vec } : {}),
+  if (b?.solo_buscar && esPrueba) return json({ modo, frases, consultas: exp.consultas, vector: vec ? "si" : "no", reordenado: !!orden, ...(b?.con_vector ? { vec } : {}),
     hallados: elegidos.map((i) => docs[i].titulo), conjunto: docs.map((d) => d.titulo) });
   const textos = elegidos.map((i) => todos[i]);
   docs = elegidos.map((i) => docs[i]);
