@@ -189,7 +189,24 @@ Reglas obligatorias:
 const normT = (s: string) => sinTilde(s).replace(/[«»“”"'`´]/g, "").replace(/\s+/g, " ").trim();
 const palabrasDe = (s: string) => new Set(sinTilde(s).split(/[^a-z0-9ñ]+/).filter((w) => w.length >= 4));
 function oraciones(t: string) { return t.split(/(?<=[.;:])\s+|\n+/).map((x) => x.trim()).filter((x) => x.length > 25); }
+function ventanaParecida(cita: string, texto: string): string | null {
+  // Para citas largas (varias oraciones): la porción del texto, del mismo largo en palabras, que comparte ≥ 85 % de sus palabras.
+  const qs = sinTilde(cita).split(/[^a-z0-9ñ]+/).filter((w) => w.length >= 3); if (qs.length < 8) return null;
+  const toks: { w: string; i: number; f: number }[] = [];
+  for (const m of texto.matchAll(/[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9]+/g)) { const w = sinTilde(m[0]); if (w.length >= 3) toks.push({ w, i: m.index!, f: m.index! + m[0].length }); }
+  const q = new Map<string, number>(); for (const w of qs) q.set(w, (q.get(w) ?? 0) + 1);
+  let mejor = 0, ini = -1; const L = qs.length;
+  for (let k = 0; k + L <= toks.length; k++) {
+    const c = new Map(q); let n = 0;
+    for (let j = k; j < k + L; j++) { const v = c.get(toks[j].w); if (v) { n++; c.set(toks[j].w, v - 1); } }
+    // A igual coincidencia, gana la ventana que empieza y termina con las mismas palabras que la cita.
+    const r = n / L + (toks[k].w === qs[0] ? 0.002 : 0) + (toks[k + L - 1].w === qs[L - 1] ? 0.002 : 0);
+    if (r > mejor) { mejor = r; ini = k; }
+  }
+  return mejor >= 0.85 && ini >= 0 ? texto.slice(toks[ini].i, toks[ini + L - 1].f) : null;
+}
 function parecida(cita: string, texto: string): string | null {
+  if (cita.length > 220) return ventanaParecida(cita, texto);
   // La oración del texto que más se parece a una cita mal copiada (≥ 70 % de sus palabras), para reponer el texto exacto.
   const p = palabrasDe(cita); if (p.size < 4) return null;
   let mejor: string | null = null, max = 0;
@@ -214,7 +231,7 @@ async function revisar(texto: string, fuentes: { pasaje: string }[], textos: str
       const donde = refs.length ? refs : fuentes.map((_, i) => i);
       const exacta = donde.map((i) => parecida(m[1], crudo(i))).find(Boolean);
       if (exacta) { lineas[li] = lineas[li].replace(m[1], exacta.replace(/["“”«»]/g, "").replace(/\s+/g, " ").trim()); corregidas++; }
-      else { lineas[li] = lineas[li].split(/(?<=[.;])\s+/).filter((o) => !o.includes(m[1])).join(" "); quitadas++; }
+      else { lineas[li] = lineas[li].replace(m[0], "[cita omitida: no coincide con el texto de la fuente]"); quitadas++; }
     }
   }
   texto = lineas.join("\n");
