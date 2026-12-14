@@ -39,6 +39,13 @@ export function servir() { Deno.serve(async (req) => {
   const p = req.headers.get("x-prueba") ?? "";
   if (!data?.valor || !igual(p, data.valor)) return json({ error: "Acceso no autorizado" }, 401);
   const cuerpo = await req.json();
+  if (cuerpo.tabla === "ingestar") {
+    // Documentos nuevos o cambiados del acervo: metadatos, extracto e índice de palabras (sin vectores).
+    const filas = cuerpo.items;
+    if (!Array.isArray(filas) || filas.length === 0 || filas.length > 40) return json({ error: "items: de 1 a 40" }, 400);
+    const r = await admin.rpc("cerebro_ingestar", { filas });
+    return r.error ? json({ error: r.error.message }, 500) : json({ escritos: r.data });
+  }
   if (cuerpo.tabla === "subtemas") {
     // Subtemas de las líneas jurisprudenciales: [{archivo, n, titulo, texto, rutas}] (hasta 50).
     const ss = cuerpo.items;
