@@ -1,8 +1,8 @@
-# Dictámenes de la PGR por lista · 2026-12-02
+# Dictámenes de la PGR por lista · 2026-12-14
 
 Origen: Listas anuales de dictámenes de la PGR 2014-2026 (https://www.pgr.go.cr/servicios/pronunciamientos/), filtradas por relación con el régimen municipal; 2019 revisada a mano, los demás años clasificados por descriptores
 
-Pedidos: 455. Bajados: 451. Ya estaban: 1. Pendientes: 3.
+Pedidos: 461. Bajados: 457. Ya estaban: 2. Pendientes: 2.
 
 ## Fallas
 
