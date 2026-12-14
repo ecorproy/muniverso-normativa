@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-613050"
 descargado: "2026-12-08"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Alcaldía; Concejo Municipal; Empleo público municipal; Control interno, probidad y transparencia"
+fondo: "Veto y recursos contra acuerdos; Alcaldía; Empleo público municipal; Concejo Municipal; Control interno, probidad y transparencia"
 
 ---
 # Resolución N.° 491-2013 — Tribunal Contencioso Administrativo Sección III
