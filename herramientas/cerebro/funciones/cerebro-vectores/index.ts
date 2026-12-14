@@ -34,7 +34,7 @@ export async function vectoresGemma(textos: string[]): Promise<number[][]> {
   throw new Error("Cloudflare: " + ultimo);
 }
 
-if (import.meta.main) Deno.serve(async (req) => {
+export function servir() { Deno.serve(async (req) => {
   const { data } = await admin.from("muniverso_config").select("valor").eq("clave", "token_prueba_cerebro").maybeSingle();
   const p = req.headers.get("x-prueba") ?? "";
   if (!data?.valor || !igual(p, data.valor)) return json({ error: "Acceso no autorizado" }, 401);
@@ -48,4 +48,4 @@ if (import.meta.main) Deno.serve(async (req) => {
     if (r.error) return json({ error: r.error.message }, 500);
     return json({ escritos: r.data });
   } catch (e) { return json({ error: String(e) }, 502); }
-});
+}); }
