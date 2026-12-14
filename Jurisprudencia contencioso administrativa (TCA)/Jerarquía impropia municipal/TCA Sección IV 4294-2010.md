@@ -16,7 +16,7 @@ descriptores: "Tarifa por servicio público, Contratación administrativa, Autor
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-535486"
 descargado: "2026-12-10"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Gestión ambiental; Legalidad, reglamentos y procedimiento; Concejo Municipal"
+fondo: "Veto y recursos contra acuerdos; Gestión ambiental; Legalidad, reglamentos y procedimiento"
 
 ---
 # Resolución N.° 4294-2010 — Tribunal Contencioso Administrativo Sección IV

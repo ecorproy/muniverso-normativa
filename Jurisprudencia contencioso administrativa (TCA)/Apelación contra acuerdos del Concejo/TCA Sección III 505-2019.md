@@ -16,7 +16,7 @@ descriptores: "Mercado municipal"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-944708"
 descargado: "2026-12-08"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Servicios municipales; Concejo Municipal; Catastro, valoración y bienes inmuebles; Gestión ambiental"
+fondo: "Veto y recursos contra acuerdos; Servicios municipales; Concejo Municipal; Gestión ambiental; Catastro, valoración y bienes inmuebles"
 
 ---
 # Resolución N.° 505-2019 — Tribunal Contencioso Administrativo Sección III
