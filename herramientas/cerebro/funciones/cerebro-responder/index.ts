@@ -196,7 +196,9 @@ Deno.serve(async (req) => {
 
   // 1) Buscar: la pregunta se expande a frases jurídicas y se le saca el vector de significado, en paralelo.
   const [frases, vec] = await Promise.all([expandir(pregunta), deCliente ? Promise.resolve(deCliente) : vectorDe(pregunta)]);
-  const { data: hall, error } = await admin.rpc("cerebro_buscar_v4", { consulta: pregunta, frases, consulta_emb: vec ? JSON.stringify(vec) : null, cuantos: 36, solo_fuente: b?.fuente ?? null });
+  const { data: hall, error } = await admin.rpc("cerebro_buscar_v5", { consulta: pregunta, frases, consulta_emb: vec ? JSON.stringify(vec) : null, cuantos: 36, solo_fuente: b?.fuente ?? null,
+    // Pesos medidos con el banco de preguntas (herramientas/cerebro/banco.json): palabras 1, documento entero 0, fragmentos 1, 1.000 fragmentos.
+    pt: 1, ps: 0, pf: 1, nfrag: 1000 });
   if (error) return json({ error: "Búsqueda: " + error.message }, 500);
   let docs = (hall ?? []) as any[];
   if (docs.length === 0) return json({ respuesta: "No encontré documentos del acervo sobre esa pregunta. Pruebe con otras palabras o con el número de la norma, el voto o el dictamen.", fuentes: [], verificacion: { citas: [], fuentes_inexistentes: [] } });
