@@ -12,7 +12,7 @@ let ac = 0, prec = 0, n = 0, pool = 0;
 for (const [k, q] of Q.slice(ini, fin)) {
   const [f, s] = k.split(':'); const rel = new Set(L[A[f]][s].docs);
   const r = await fetch('https://tuvztydhamkictiiqzkd.supabase.co/functions/v1/cerebro-responder', { method: 'POST',
-    headers: { 'content-type': 'application/json', 'x-prueba': T }, body: JSON.stringify({ pregunta: q, solo_buscar: true }) });
+    headers: { 'content-type': 'application/json', 'x-prueba': T }, body: JSON.stringify({ pregunta: q, solo_buscar: true, modo: process.env.MODO }) });
   const d = await r.json(); if (d.error) { console.log(k, 'ERROR', d.error); continue; }
   const el = (d.hallados || []).filter((t) => !/norma base/.test(t)); const h = el.filter((t) => rel.has(num(t))).length;
   const hp = (d.conjunto || []).slice(0, 24).filter((t) => rel.has(num(t))).length;
