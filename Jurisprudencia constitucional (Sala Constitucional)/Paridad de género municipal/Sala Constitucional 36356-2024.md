@@ -14,7 +14,7 @@ descriptores: "INFORMACIÓN, MUNICIPALIDAD"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1267295"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Paridad y participación política; Concejo Municipal; Desarrollo social, cultura y deporte; Control interno, probidad y transparencia; Alcaldía"
+fondo: "Paridad y participación política; Concejo Municipal; Desarrollo social, cultura y deporte; Control interno, probidad y transparencia; Gestión ambiental"
 
 ---
 # Resolución N.° 36356-2024 — Sala Constitucional

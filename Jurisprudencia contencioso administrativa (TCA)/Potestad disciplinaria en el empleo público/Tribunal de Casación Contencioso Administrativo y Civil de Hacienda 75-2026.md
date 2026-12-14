@@ -15,7 +15,7 @@ descriptores: "Se confirma la nulidad del despido: la Administración fue omisa 
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1388543"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
-fondo: "Legalidad, reglamentos y procedimiento; Catastro, valoración y bienes inmuebles; Empleo público municipal"
+fondo: "Legalidad, reglamentos y procedimiento; Empleo público municipal; Catastro, valoración y bienes inmuebles"
 
 ---
 # Resolución N.° 75-F-TC-2026 — Tribunal de Casación de lo Contencioso Administrativo y Civil de Hacienda
