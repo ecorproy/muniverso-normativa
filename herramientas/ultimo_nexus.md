@@ -1,3 +1,2 @@
-
-Sentencias nuevas: 0
-Fin: search: respondió 404
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 428-2017.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 35-2011.md
