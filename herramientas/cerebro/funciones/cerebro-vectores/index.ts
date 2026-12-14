@@ -1,5 +1,5 @@
 // Muniverso · cerebro: vectores de EmbeddingGemma 2 (Cloudflare Workers AI, 256 dimensiones) para documentos y fragmentos.
-// Solo con la cabecera x-prueba (muniverso_config.token_prueba_cerebro). Cuerpo: {"items": [{"ruta", "orden"?, "titulo", "texto"}]}.
+// Solo con la cabecera x-prueba (muniverso_config.token_prueba_cerebro). Cuerpo: {"items": [{"ruta", "orden"?, "ini"?, "fin"?, "titulo", "texto"}]}; con ini y fin crea el fragmento.
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import { createClient } from "npm:@supabase/supabase-js@2";
 const admin = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!, { auth: { persistSession: false } });
@@ -43,7 +43,7 @@ export function servir() { Deno.serve(async (req) => {
   const textos = items.map((x: any) => `title: ${String(x.titulo || "none").slice(0, 200)} | text: ${String(x.texto).slice(0, 6000)}`);
   try {
     const vs = await vectoresGemma(textos);
-    const lote = items.map((x: any, i: number) => ({ ruta: x.ruta, orden: x.orden ?? null, e: JSON.stringify(vs[i].map((v) => +v.toFixed(5))) }));
+    const lote = items.map((x: any, i: number) => ({ ruta: x.ruta, orden: x.orden ?? null, ini: x.ini ?? null, fin: x.fin ?? null, e: JSON.stringify(vs[i].map((v) => +v.toFixed(5))) }));
     const r = await admin.rpc("cerebro_poner_emb2", { lote });
     if (r.error) return json({ error: r.error.message }, 500);
     return json({ escritos: r.data });
