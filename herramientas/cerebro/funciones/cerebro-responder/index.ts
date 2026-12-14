@@ -67,7 +67,7 @@ function intentos(): Intento[] {
   } }); };
   for (const k of lista("GROQ_KEYS", "GROQ_API_KEY", "GROQ")) oa("groq", "https://api.groq.com/openai/v1", k, ["openai/gpt-oss-120b"]);
   for (const k of lista("CEREBRAS_KEYS", "CEREBRAS_API_KEY", "CEREBRAS")) oa("cerebras", "https://api.cerebras.ai/v1", k, ["gpt-oss-120b", "llama-3.3-70b"]);
-  for (const d of clavesCloudflare()) oa("cloudflare", d.base, d.token, ["@cf/openai/gpt-oss-120b", "@cf/meta/llama-3.3-70b-instruct-fp8-fast"]);
+  // Cloudflare queda solo para los vectores (EmbeddingGemma): sus modelos de texto gastan las 10.000 neuronas diarias en minutos.
   for (const k of lista("MISTRAL_KEYS", "MISTRAL_API_KEY", "MISTRAL")) oa("mistral", "https://api.mistral.ai/v1", k, ["mistral-small-latest"]);
   for (const k of lista("OPENROUTER_KEYS", "OPENROUTER_API_KEY", "OPENROUTER")) oa("openrouter", "https://openrouter.ai/api/v1", k, ["meta-llama/llama-3.3-70b-instruct:free", "openai/gpt-oss-120b:free"]);
   for (const k of lista("HUGGINGFACE_KEYS", "HUGGINGFACE", "HF_TOKEN", "HUGGINGFACE_API_KEY", "HF_KEYS")) oa("huggingface", "https://router.huggingface.co/v1", k, ["openai/gpt-oss-120b"]);
@@ -128,7 +128,7 @@ async function expandir(pregunta: string): Promise<{ frases: string[]; consultas
 }
 async function expandirConModelo(pregunta: string): Promise<{ frases: string[]; consultas: string[] }> {
   const t = intentos();
-  const rapidos = [...t.filter((i) => /^(groq|cerebras)/.test(i.nombre)), ...t.filter((i) => /^cloudflare:@cf\/meta\/llama-3.3/.test(i.nombre)), ...t.filter((i) => /flash-lite/.test(i.nombre))];
+  const rapidos = [...t.filter((i) => /^(groq|cerebras)/.test(i.nombre)), ...t.filter((i) => /flash-lite/.test(i.nombre))];
   for (const it of rapidos.slice(0, 6)) {
     const r = await it.llamar(SIS_EXPANSION, pregunta, 9_000, 0).catch(() => null);
     const m = r?.match(/\{[\s\S]*\}/); if (!m) continue;
@@ -158,10 +158,9 @@ async function reordenar(pregunta: string, cands: { titulo: string; fuente: stri
   // Elegir bien es lo que más pesa en la respuesta: primero el modelo que mejor razona, sin azar.
   const todosI = intentos();
   // Groq tiene tope de 8.000 tokens por minuto: el mensaje se mantiene por debajo (24 candidatos de ~650 caracteres).
-  // Cupos gratuitos: Gemini Flash (diario), Groq (8.000 tokens por minuto, ~1 filtro por minuto), Cloudflare (10.000 neuronas
-  // diarias, ~40 filtros), Flash Lite y OpenRouter. Se prueba en ese orden y el primero que responda decide.
+  // Cupos gratuitos: Gemini Flash (diario), Groq (8.000 tokens por minuto, ~1 filtro por minuto), Flash Lite y OpenRouter. Se prueba en ese orden y el primero que responda decide.
   const jueces = [...todosI.filter((i) => i.nombre === "gemini:gemini-flash-latest"), ...todosI.filter((i) => /gpt-oss-120b/.test(i.nombre) && /^(groq|cerebras)/.test(i.nombre)),
-    ...todosI.filter((i) => /^cloudflare:@cf\/openai\/gpt-oss-120b/.test(i.nombre)), ...todosI.filter((i) => /flash-lite/.test(i.nombre)), ...todosI.filter((i) => /^openrouter/.test(i.nombre))];
+    ...todosI.filter((i) => /flash-lite/.test(i.nombre)), ...todosI.filter((i) => /^openrouter/.test(i.nombre))];
   for (const it of jueces.slice(0, 8)) {
     const r = await it.llamar(SIS_ORDEN, msj, 30_000, 0).catch(() => null);
     const m = r?.match(/\{[\s\S]*\}/); if (!m) continue;
@@ -239,7 +238,7 @@ async function revisar(texto: string, fuentes: { pasaje: string }[], textos: str
     }).join("\n").slice(0, 1100);
     const msj = lote.map((a, k) => `[${k + 1}] AFIRMACIÓN: ${a.texto}\nEXTRACTO:\n${ext(a)}`).join("\n\n");
     const t = intentos();
-    const revisores = [...t.filter((i) => /gpt-oss-120b/.test(i.nombre) && /^(groq|cerebras)/.test(i.nombre)), ...t.filter((i) => /^cloudflare:@cf\/openai\/gpt-oss-120b/.test(i.nombre)), ...t.filter((i) => /flash-lite/.test(i.nombre))];
+    const revisores = [...t.filter((i) => /gpt-oss-120b/.test(i.nombre) && /^(groq|cerebras)/.test(i.nombre)), ...t.filter((i) => /flash-lite/.test(i.nombre))];
     for (const it of revisores) {
       const resta = LIMITE - (Date.now() - t0); if (resta < 8_000) break;
       const r = await it.llamar(SIS_REVISOR, msj, Math.min(resta - 3_000, 25_000), 0).catch(() => null);
@@ -314,6 +313,22 @@ Deno.serve(async (req) => {
   }));
   // La práctica interna de una municipalidad concreta no se usa como fuente (Muniverso sirve a cualquier municipalidad).
   let docs = [...puntos.values()].sort((a, b) => b.p - a.p).map((x) => x.d).filter((d) => !/^Práctica administrativa/.test(d.fuente));
+  // Líneas jurisprudenciales de la obra: los 2 subtemas más cercanos a la pregunta aportan sus resoluciones más pertinentes
+  // (las de fragmento más cercano) al principio de los candidatos. Es una ruta curada, no una fuente: la respuesta cita los documentos.
+  if (vec) {
+    const { data: subs } = await admin.rpc("cerebro_subtemas_cercanos", { consulta_emb: JSON.stringify(vec), cuantos: 2 });
+    const rutasL = [...new Set(((subs ?? []) as any[]).flatMap((x) => (x.rutas ?? []).slice(0, 80)))];
+    if (rutasL.length) {
+      const { data: cerca } = await admin.rpc("cerebro_pasajes", { rutas: rutasL, consulta_emb: JSON.stringify(vec), por_doc: 1 });
+      const mejores = ((cerca ?? []) as any[]).sort((a, b) => a.dist - b.dist).slice(0, 8).map((x) => x.ruta);
+      if (mejores.length) {
+        const { data: filas } = await admin.from("cerebro_docs").select("ruta, fuente, serie, titulo, numero, fecha, materia, municipalidad, estado, enlace, extracto").in("ruta", mejores);
+        const porRuta = new Map(((filas ?? []) as any[]).map((d) => [d.ruta, d]));
+        const linea = mejores.map((r) => porRuta.get(r)).filter(Boolean);
+        docs = [...linea, ...docs.filter((d) => !mejores.includes(d.ruta))];
+      }
+    }
+  }
   // Variedad: los 24 candidatos que lee el filtro se toman por turnos de cada familia de fuente (tribunales, Sala
   // Constitucional, Procuraduría, normas y criterios), para que una familia con muchos documentos parecidos no tape a las demás.
   {
