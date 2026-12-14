@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-605043"
 descargado: "2026-12-06"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Empleo público (Ley Marco y Ley de Salarios); Alcaldía; Código de Trabajo"
+fondo: "Veto y recursos contra acuerdos; Empleo público (Ley Marco y Ley de Salarios); Código de Trabajo; Alcaldía"
 
 ---
 # Resolución N.° 355-2012 — Tribunal Contencioso Administrativo Sección III

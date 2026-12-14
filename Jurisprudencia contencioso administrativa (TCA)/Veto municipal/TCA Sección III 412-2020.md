@@ -16,7 +16,7 @@ descriptores: "Recurso jerárquico impropio, Veto de acuerdo municipal"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-982254"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Organización administrativa; Concejo Municipal; Presupuesto municipal; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Organización administrativa; Presupuesto municipal; Concejo Municipal; Alcaldía"
 ---
 # Resolución N.° 412-2020 — Tribunal Contencioso Administrativo Sección III
 

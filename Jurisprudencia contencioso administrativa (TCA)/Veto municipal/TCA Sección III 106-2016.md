@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-661484"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Presupuesto municipal; Desarrollo social, cultura y deporte; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Presupuesto municipal; Concejo Municipal; Desarrollo social, cultura y deporte; Alcaldía"
 
 ---
 # Resolución N.° 106-2016 — Tribunal Contencioso Administrativo Sección III

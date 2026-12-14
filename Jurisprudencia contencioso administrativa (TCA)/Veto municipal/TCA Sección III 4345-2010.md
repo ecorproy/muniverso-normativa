@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-506383"
 descargado: "2026-12-08"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Alcaldía; Empleo público municipal; Concejo Municipal"
+fondo: "Veto y recursos contra acuerdos; Empleo público municipal; Alcaldía; Concejo Municipal"
 
 ---
 # Resolución N.° 4345-2010 — Tribunal Contencioso Administrativo Sección III

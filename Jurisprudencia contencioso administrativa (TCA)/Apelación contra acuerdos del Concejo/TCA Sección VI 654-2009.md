@@ -16,7 +16,7 @@ descriptores: "Proceso contencioso administrativo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-440217"
 descargado: "2026-12-07"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Alcaldía; Empleo público municipal"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Empleo público municipal; Alcaldía"
 
 ---
 # Resolución N.° 654-2009 — Tribunal Contencioso Administrativo Sección VI

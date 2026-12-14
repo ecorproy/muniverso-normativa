@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-708230"
 descargado: "2026-12-07"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento; Gobierno digital y gestión documental; Alcaldía; Empleo público municipal"
+fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento; Gobierno digital y gestión documental; Empleo público municipal; Alcaldía"
 
 ---
 # Resolución N.° 167-2017 — Tribunal Contencioso Administrativo Sección III
