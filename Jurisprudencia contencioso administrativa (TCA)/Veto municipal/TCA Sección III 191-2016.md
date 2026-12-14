@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-666091"
 descargado: "2026-12-14"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Control interno, probidad y transparencia; Concejo Municipal"
+fondo: "Veto y recursos contra acuerdos; Control interno, probidad y transparencia; Concejo Municipal; Organización administrativa"
 
 ---
 # Resolución N.° 191-2016 — Tribunal Contencioso Administrativo Sección III
