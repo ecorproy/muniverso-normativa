@@ -118,8 +118,18 @@ Dada una pregunta, devuelve SOLO un objeto JSON {"frases": [...], "consultas": [
 - conceptos técnicos, figuras e instituciones del tema y sus sinónimos (por ejemplo: jerarca impropio, nulidad absoluta evidente y manifiesta, agotamiento de la vía administrativa).
 No inventes números de votos, dictámenes ni artículos que la pregunta no mencione.`;
 async function expandir(pregunta: string): Promise<{ frases: string[]; consultas: string[] }> {
-  const rapidos = intentos().filter((i) => /^(groq|cerebras)/.test(i.nombre)).concat(intentos().filter((i) => /flash-lite/.test(i.nombre)));
-  for (const it of rapidos.slice(0, 4)) {
+  // La misma pregunta se expande siempre igual: se guarda la primera expansión (estabilidad y ahorro de cupo).
+  const clave = sinTilde(pregunta).replace(/[^a-z0-9ñ ]+/g, " ").replace(/\s+/g, " ").trim();
+  const { data: previa } = await admin.from("cerebro_expansiones").select("frases, consultas").eq("clave", clave).maybeSingle();
+  if (previa?.frases?.length) return { frases: previa.frases, consultas: previa.consultas ?? [] };
+  const r = await expandirConModelo(pregunta);
+  if (r.frases.length) await admin.from("cerebro_expansiones").upsert({ clave, frases: r.frases, consultas: r.consultas });
+  return r;
+}
+async function expandirConModelo(pregunta: string): Promise<{ frases: string[]; consultas: string[] }> {
+  const t = intentos();
+  const rapidos = [...t.filter((i) => /^(groq|cerebras)/.test(i.nombre)), ...t.filter((i) => /^cloudflare:@cf\/meta\/llama-3.3/.test(i.nombre)), ...t.filter((i) => /flash-lite/.test(i.nombre))];
+  for (const it of rapidos.slice(0, 6)) {
     const r = await it.llamar(SIS_EXPANSION, pregunta, 9_000, 0).catch(() => null);
     const m = r?.match(/\{[\s\S]*\}/); if (!m) continue;
     try {
