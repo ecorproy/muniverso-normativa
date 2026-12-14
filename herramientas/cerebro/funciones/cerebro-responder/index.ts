@@ -69,7 +69,7 @@ function intentos(): Intento[] {
   for (const k of lista("CEREBRAS_KEYS", "CEREBRAS_API_KEY", "CEREBRAS")) oa("cerebras", "https://api.cerebras.ai/v1", k, ["gpt-oss-120b", "llama-3.3-70b"]);
   for (const d of clavesCloudflare()) oa("cloudflare", d.base, d.token, ["@cf/openai/gpt-oss-120b", "@cf/meta/llama-3.3-70b-instruct-fp8-fast"]);
   for (const k of lista("MISTRAL_KEYS", "MISTRAL_API_KEY", "MISTRAL")) oa("mistral", "https://api.mistral.ai/v1", k, ["mistral-small-latest"]);
-  for (const k of lista("OPENROUTER_KEYS", "OPENROUTER_API_KEY", "OPENROUTER")) oa("openrouter", "https://openrouter.ai/api/v1", k, ["openai/gpt-oss-120b:free", "meta-llama/llama-3.3-70b-instruct:free"]);
+  for (const k of lista("OPENROUTER_KEYS", "OPENROUTER_API_KEY", "OPENROUTER")) oa("openrouter", "https://openrouter.ai/api/v1", k, ["meta-llama/llama-3.3-70b-instruct:free", "openai/gpt-oss-120b:free"]);
   for (const k of lista("HUGGINGFACE_KEYS", "HUGGINGFACE", "HF_TOKEN", "HUGGINGFACE_API_KEY", "HF_KEYS")) oa("huggingface", "https://router.huggingface.co/v1", k, ["openai/gpt-oss-120b"]);
   return out;
 }
@@ -148,8 +148,11 @@ async function reordenar(pregunta: string, cands: { titulo: string; fuente: stri
   // Elegir bien es lo que más pesa en la respuesta: primero el modelo que mejor razona, sin azar.
   const todosI = intentos();
   // Groq tiene tope de 8.000 tokens por minuto: el mensaje se mantiene por debajo (24 candidatos de ~650 caracteres).
-  const jueces = [...todosI.filter((i) => i.nombre === "gemini:gemini-flash-latest"), ...todosI.filter((i) => /gpt-oss-120b/.test(i.nombre) && /^(groq|cerebras)/.test(i.nombre)), ...todosI.filter((i) => /flash-lite/.test(i.nombre)), ...todosI.filter((i) => /^openrouter/.test(i.nombre))];
-  for (const it of jueces.slice(0, 4)) {
+  // Cupos gratuitos: Gemini Flash (diario), Groq (8.000 tokens por minuto, ~1 filtro por minuto), Cloudflare (10.000 neuronas
+  // diarias, ~40 filtros), Flash Lite y OpenRouter. Se prueba en ese orden y el primero que responda decide.
+  const jueces = [...todosI.filter((i) => i.nombre === "gemini:gemini-flash-latest"), ...todosI.filter((i) => /gpt-oss-120b/.test(i.nombre) && /^(groq|cerebras)/.test(i.nombre)),
+    ...todosI.filter((i) => /^cloudflare:@cf\/openai\/gpt-oss-120b/.test(i.nombre)), ...todosI.filter((i) => /flash-lite/.test(i.nombre)), ...todosI.filter((i) => /^openrouter/.test(i.nombre))];
+  for (const it of jueces.slice(0, 8)) {
     const r = await it.llamar(SIS_ORDEN, msj, 30_000, 0).catch(() => null);
     const m = r?.match(/\{[\s\S]*\}/); if (!m) continue;
     try {
