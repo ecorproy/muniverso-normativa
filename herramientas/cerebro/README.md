@@ -25,3 +25,17 @@ POST https://tuvztydhamkictiiqzkd.supabase.co/functions/v1/cerebro-buscar
 1. `python3 prep.py` → `docs.jsonl` (metadatos y texto para el vector).
 2. `node emb.mjs` → `emb.jsonl` (reanuda si se corta).
 3. Desplegar de nuevo `cerebro-ingesta-temporal` con un token nuevo en `.token` (nunca en el repositorio), y correr `python3 ingest.py docs` y `python3 ingest.py vectores`. Al terminar, volver a desactivarla.
+
+## Capa 2: responder con citas verificadas
+
+Función `cerebro-responder` (código en `funciones/cerebro-responder/`):
+
+1. Busca en `cerebro_docs`. Las preguntas largas se buscan con cualquiera de sus términos, y se premia a los documentos que los tienen todos.
+2. Lee en GitHub el texto completo de los mejores documentos (hasta 8; como máximo 2 leyes o reglamentos, para que no desplacen a la jurisprudencia).
+3. Elige los párrafos que contienen los términos de la pregunta.
+4. Pide la respuesta a los servicios de IA gratuitos configurados en el proyecto (Gemini, Groq, Cerebras, Cloudflare, Mistral, OpenRouter, Hugging Face), con reglas fijas: solo las fuentes, cita [F#], comillas solo para texto exacto, «Sala Constitucional», y fundamento, argumentación y conclusión.
+5. Verifica cada cita entre comillas contra el texto de las fuentes y avisa de cualquier [F#] que no exista.
+
+Entrada: `{ "pregunta": "...", "fuente": "...", "fuentes": 6, "vector": [384] }`. Salida: `respuesta`, `fuentes` (con enlace oficial y texto completo) y `verificacion`.
+
+Seguridad: el mismo sello HMAC y los mismos cupos de `muniverso-ia`, o la cabecera `x-prueba` con `muniverso_config.token_prueba_cerebro`. Prueba local: `python3 preguntar.py "pregunta"`; con vector: `python3 preguntar.py "pregunta" '{"vector": '$(node vec.mjs "pregunta")'}'`.

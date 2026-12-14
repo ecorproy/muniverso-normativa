@@ -2,3 +2,5 @@
 *.jsonl
 hecho_*.txt
 node_modules/
+.token_prueba
+ultima.json
