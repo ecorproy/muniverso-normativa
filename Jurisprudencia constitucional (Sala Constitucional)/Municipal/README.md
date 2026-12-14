@@ -249,7 +249,7 @@ Votos que Edward Cortés García aportó desde NexusPJ mientras se escribían lo
 
 ## Tasa de seguridad y policía municipal (14 de diciembre de 2026)
 
-Línea sobre el financiamiento de la seguridad municipal con tasas, bajadas de NexusPJ. Quedan fuera dos votos de la misma línea (6509-2020 y 14130-2020) porque NexusPJ los publica sin anonimizar, y el 39859-2026, que el Poder Judicial marca como protegido. En el 10134-1999 se omitió el nombre de un accionante privado que el original dejó sin anonimizar.
+Línea sobre el financiamiento de la seguridad municipal con tasas, bajadas de NexusPJ tal como las publica el Poder Judicial (algunas sin anonimizar y el 39859-2026 con datos protegidos por el propio Poder Judicial).
 
 | Voto | Fecha | Expediente | Asunto | Resultado |
 |---|---|---|---|---|
@@ -257,4 +257,7 @@ Línea sobre el financiamiento de la seguridad municipal con tasas, bajadas de N
 | [2000-004716](Sentencia%202000-004716.md) | 09-06-2000 | 99-005562-0007-CO | recurso de amparo contra la Municipalidad de San José por el cobro de la tasa de policía municipal | Con lugar: el alcalde debe abstenerse de cobrar la tasa por el servicio de policía y las sumas adeudadas; condena en costas, daños y perjuicios |
 | [2001-001049](Sentencia%202001-001049.md) | 06-02-2001 | 99-007900-0007-CO | acción contra la creación y el financiamiento de la policía municipal de San José | Estése a lo resuelto en el voto 10134-99 sobre el financiamiento; rechazo por el fondo en lo demás |
 | [2005-004705](Sentencia%202005-004705.md) | 27-04-2005 | 05-004407-0007-CO | acción contra la creación y el funcionamiento de la policía municipal | Rechazo por el fondo |
+| [2020-006509](Sentencia%202020-006509.md) | 31-03-2020 | 18-019064-0007-CO | gestión posterior por incumplimiento del voto 2019-001725 contra la Municipalidad de Alajuelita | Se reitera al alcalde el cumplimiento inmediato del voto 2019-001725, con advertencia del art. 71 LJC |
+| [2020-014130](Sentencia%202020-014130.md) | 28-07-2020 | 18-019064-0007-CO | segunda gestión posterior por incumplimiento del voto 2019-001725 contra la Municipalidad de Alajuelita | Se reitera al alcalde el cumplimiento inmediato del voto 2019-001725, con advertencia del art. 71 LJC |
 | [2022-012491](Sentencia%202022-012491.md) | 31-05-2022 | 22-011508-0007-CO | recurso de amparo contra la Municipalidad de Alajuelita por el cobro de la tasa de seguridad y vigilancia | Rechazo de plano (legalidad ordinaria) |
+| [2026-039859](Sentencia%202026-039859.md) | 15-10-2026 | 26-034368-0007-CO | recurso de amparo contra la Municipalidad de Upala por el modelo de cobro del servicio de vigilancia y seguridad comunitaria | Rechazo de plano |
