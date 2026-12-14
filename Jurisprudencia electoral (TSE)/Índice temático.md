@@ -17,7 +17,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Contratación pública | 15 |
 | Ordenamiento territorial y urbanismo | 13 |
 | Gestión ambiental | 12 |
-| Planificación y participación ciudadana | 8 |
+| Planificación y participación ciudadana | 9 |
 | Organización administrativa | 7 |
 | Presupuesto municipal | 5 |
 | Violencia política | 5 |
@@ -1238,10 +1238,11 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 1402-M-2003](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201402-M-2003.md)
 - [Resolución TSE 0211-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200211-M-2001.md)
 
-## Planificación y participación ciudadana (8)
+## Planificación y participación ciudadana (9)
 
 - [Resolución TSE 790-E1-2012](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%20790-E1-2012.md)
 - [Resolución TSE 7871-E1-2011](Alcaldías/Resolución%20TSE%207871-E1-2011.md)
+- [Resolución TSE 5430-E1-2025](Violencia%20política/Resolución%20TSE%205430-E1-2025.md)
 - [Resolución TSE 4814-E1-2025](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%204814-E1-2025.md)
 - [Resolución TSE 4613-E1-2026](Recursos%20de%20amparo%20electoral/Regidurías/Resolución%20TSE%204613-E1-2026.md)
 - [Resolución TSE 2794-E-2004](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%202794-E-2004.md)

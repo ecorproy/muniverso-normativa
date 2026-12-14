@@ -17,7 +17,7 @@ temas: "Violencia política"
 enlace: "https://www.tse.go.cr/juris/electorales/5430-E1-2025.html"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Violencia política; Concejo Municipal; Amparo electoral y derechos políticos; Presupuesto municipal"
+fondo: "Violencia política; Concejo Municipal; Amparo electoral y derechos políticos; Presupuesto municipal; Planificación y participación ciudadana"
 
 ---
 # Resolución N.° 5430-E1-2025 del Tribunal Supremo de Elecciones
