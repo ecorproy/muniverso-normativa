@@ -16,7 +16,7 @@ descriptores: "Proceso ordinario contencioso administrativo, Contrato de servici
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1032070"
 descargado: "2026-12-07"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Contratación pública; Autonomía y régimen municipal"
+fondo: "Veto y recursos contra acuerdos; Contratación pública"
 
 ---
 # Resolución N.° 59-2021 — Tribunal Contencioso Administrativo Sección VI

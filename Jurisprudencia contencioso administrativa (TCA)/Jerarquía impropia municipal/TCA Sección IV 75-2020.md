@@ -16,7 +16,7 @@ descriptores: "Proceso contencioso administrativo, Régimen del Servicio Civil"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-987379"
 descargado: "2026-12-11"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Código de Trabajo; Legalidad, reglamentos y procedimiento; Empleo público municipal; Catastro, valoración y bienes inmuebles"
+fondo: "Veto y recursos contra acuerdos; Código de Trabajo; Empleo público municipal; Legalidad, reglamentos y procedimiento; Catastro, valoración y bienes inmuebles"
 
 ---
 # Resolución N.° 75-2020 — Tribunal Contencioso Administrativo Sección IV
