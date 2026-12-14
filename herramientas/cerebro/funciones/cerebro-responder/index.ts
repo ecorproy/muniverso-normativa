@@ -249,7 +249,7 @@ Deno.serve(async (req) => {
     const fr = t ? mejores.map((f, k) => pasajes(t.slice(f.ini, f.fin), ks, k === 0 ? 400 : 250)).filter(Boolean).join(" […] ") : "";
     return { titulo: d.titulo, fuente: d.fuente, fecha: d.fecha ?? "", pasaje: (fr || pasajes(t || d.extracto || "", ks, 650)).slice(0, 680) };
   });
-  const modo = esPrueba && typeof b?.modo === "string" ? b.modo : "mezcla";
+  const modo = esPrueba && typeof b?.modo === "string" ? b.modo : "filtro";
   const orden = modo === "busqueda" ? null : await reordenar(pregunta, muestra.slice(0, 24));
   let elegidos: number[];
   // Red de seguridad: lo que el filtro elige primero, más los 2 mejores de la búsqueda si el filtro los dejó fuera.
