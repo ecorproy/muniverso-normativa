@@ -110,25 +110,29 @@ async function leerGithub(ruta: string): Promise<string> {
 
 // ---------- Expansión de la pregunta y vector de significado ----------
 const SIS_EXPANSION = `Ayudas a buscar en un acervo de leyes, dictámenes de la Procuraduría y sentencias de Costa Rica.
-Dada una pregunta, devuelve SOLO un objeto JSON {"frases": [...]} con 6 a 10 expresiones de 2 a 6 palabras, escritas como aparecerían en el texto de las normas, dictámenes o sentencias que la responden:
+Dada una pregunta, devuelve SOLO un objeto JSON {"frases": [...], "consultas": [...]}.
+"consultas": 2 o 3 reformulaciones de la pregunta, cada una desde un ángulo jurídico distinto (por ejemplo: qué tipo de acto es y si es impugnable, qué norma rige el recurso, qué órgano conoce), escritas como frases que podrían aparecer en una sentencia o dictamen.
+"frases": 6 a 10 expresiones de 2 a 6 palabras, escritas como aparecerían en el texto de las normas, dictámenes o sentencias que la responden:
 - nombres completos en vez de siglas (LGAP → Ley General de la Administración Pública; CM → Código Municipal; CPCA → Código Procesal Contencioso-Administrativo; TCA → Tribunal Contencioso Administrativo; PGR → Procuraduría General de la República);
 - "artículo N de <ley>" cuando la pregunta nombra un artículo;
 - conceptos técnicos, figuras e instituciones del tema y sus sinónimos (por ejemplo: jerarca impropio, nulidad absoluta evidente y manifiesta, agotamiento de la vía administrativa).
 No inventes números de votos, dictámenes ni artículos que la pregunta no mencione.`;
-async function expandir(pregunta: string): Promise<string[]> {
+async function expandir(pregunta: string): Promise<{ frases: string[]; consultas: string[] }> {
   const rapidos = intentos().filter((i) => /^(groq|cerebras)/.test(i.nombre)).concat(intentos().filter((i) => /flash-lite/.test(i.nombre)));
   for (const it of rapidos.slice(0, 4)) {
     const r = await it.llamar(SIS_EXPANSION, pregunta, 9_000, 0).catch(() => null);
     const m = r?.match(/\{[\s\S]*\}/); if (!m) continue;
     try {
-      const fr = (JSON.parse(m[0]).frases ?? []).map((x: unknown) => String(x).trim()).filter((x: string) => x.length >= 4 && x.length <= 90);
+      const j = JSON.parse(m[0]);
+      const fr = (j.frases ?? []).map((x: unknown) => String(x).trim()).filter((x: string) => x.length >= 4 && x.length <= 90);
+      const cs = (j.consultas ?? []).map((x: unknown) => String(x).trim()).filter((x: string) => x.length >= 12 && x.length <= 300).slice(0, 3);
       // Fuera las frases con números que la pregunta no trae (artículos o leyes supuestos por el modelo).
       const nums = new Set(pregunta.match(/\d+/g) ?? []);
       const limpias = fr.filter((x: string) => (x.match(/\d+/g) ?? []).every((n) => nums.has(n)));
-      if (limpias.length) return limpias.slice(0, 10);
+      if (limpias.length) return { frases: limpias.slice(0, 10), consultas: cs };
     } catch { /* siguiente */ }
   }
-  return [];
+  return { frases: [], consultas: [] };
 }
 async function vectorDe(pregunta: string): Promise<number[] | null> {
   // Mismo modelo que indexó el acervo (EmbeddingGemma 2, 256 dimensiones), con el prefijo de consulta.
@@ -195,12 +199,22 @@ Deno.serve(async (req) => {
   const deCliente = Array.isArray(b?.vector) && b.vector.length === 256 ? b.vector.map(Number) : null;
 
   // 1) Buscar: la pregunta se expande a frases jurídicas y se le saca el vector de significado, en paralelo.
-  const [frases, vec] = await Promise.all([expandir(pregunta), deCliente ? Promise.resolve(deCliente) : vectorDe(pregunta)]);
-  const { data: hall, error } = await admin.rpc("cerebro_buscar_v5", { consulta: pregunta, frases, consulta_emb: vec ? JSON.stringify(vec) : null, cuantos: 60, solo_fuente: b?.fuente ?? null,
+  const [exp, vec] = await Promise.all([expandir(pregunta), deCliente ? Promise.resolve(deCliente) : vectorDe(pregunta)]);
+  const frases = exp.frases;
+  // Búsqueda principal y, en paralelo, una por cada reformulación (vector propio); se funden por puesto (RRF).
+  const vecsExtra: number[][] = exp.consultas.length ? await vectoresGemma(exp.consultas.map((c) => "task: search result | query: " + c)).catch(() => []) : [];
+  const buscar = (v: number[] | null, n: number) => admin.rpc("cerebro_buscar_v5", { consulta: pregunta, frases, consulta_emb: v ? JSON.stringify(v) : null, cuantos: n, solo_fuente: b?.fuente ?? null,
     // Pesos medidos con el banco de preguntas (herramientas/cerebro/banco.json): palabras 1, documento entero 0, fragmentos 1, 1.000 fragmentos.
     pt: 1, ps: 0, pf: 1, nfrag: 1000 });
+  const res = await Promise.all([buscar(vec, 60), ...vecsExtra.map((v) => buscar(v, 40))]);
+  const error = res[0].error;
   if (error) return json({ error: "Búsqueda: " + error.message }, 500);
-  let docs = (hall ?? []) as any[];
+  const puntos = new Map<string, { d: any; p: number }>();
+  res.forEach((r, k) => ((r.data ?? []) as any[]).forEach((d, i) => {
+    const e = puntos.get(d.ruta); const p = (k === 0 ? 1.2 : 1) / (30 + i);
+    if (e) e.p += p; else puntos.set(d.ruta, { d, p });
+  }));
+  let docs = [...puntos.values()].sort((a, b) => b.p - a.p).map((x) => x.d);
   // Variedad: los 24 candidatos que lee el filtro se toman por turnos de cada familia de fuente (tribunales, Sala
   // Constitucional, Procuraduría, normas y criterios), para que una familia con muchos documentos parecidos no tape a las demás.
   {
@@ -243,7 +257,7 @@ Deno.serve(async (req) => {
     const idx = docs.map((_, i) => i), ley = (i: number) => /^(Leyes|Reglamentos)/.test(docs[i].fuente);
     elegidos = [...idx.filter((i) => !ley(i)).slice(0, cuantos - 2), ...idx.filter(ley).slice(0, 2)].slice(0, cuantos);
   }
-  if (b?.solo_buscar && esPrueba) return json({ frases, vector: vec ? "si" : "no", reordenado: !!orden, ...(b?.con_vector ? { vec } : {}),
+  if (b?.solo_buscar && esPrueba) return json({ frases, consultas: exp.consultas, vector: vec ? "si" : "no", reordenado: !!orden, ...(b?.con_vector ? { vec } : {}),
     hallados: elegidos.map((i) => docs[i].titulo), conjunto: docs.map((d) => d.titulo) });
   const textos = elegidos.map((i) => todos[i]);
   docs = elegidos.map((i) => docs[i]);
