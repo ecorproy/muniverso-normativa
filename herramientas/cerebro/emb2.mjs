@@ -9,7 +9,7 @@ const items = [];
 const sinPref = (s) => s.replace(/^passage:\s*/, '');
 for (const l of fs.readFileSync('docs.jsonl', 'utf8').split('\n')) { if (!l) continue; const d = JSON.parse(l);
   const k = 'D|' + d.ruta; if (!hecho.has(k)) items.push({ k, ruta: d.ruta, titulo: d.titulo, texto: sinPref(d.emb_txt) }); }
-for (const f of ['frag_tca.jsonl', 'frag_sc.jsonl', 'frag_pgr.jsonl'].filter((x) => fs.existsSync(x))) for (const l of fs.readFileSync(f, 'utf8').split('\n')) { if (!l) continue; const d = JSON.parse(l);
+for (const f of ['frag_tca.jsonl', 'frag_sc.jsonl', 'frag_pgr.jsonl', 'frag_resto.jsonl'].filter((x) => fs.existsSync(x))) for (const l of fs.readFileSync(f, 'utf8').split('\n')) { if (!l) continue; const d = JSON.parse(l);
   const k = 'F|' + d.ruta + '|' + d.o; if (hecho.has(k)) continue;
   const t = sinPref(d.t); const i = t.indexOf(' | ');
   items.push({ k, ruta: d.ruta, orden: d.o, ini: d.i, fin: d.f, titulo: i > 0 ? t.slice(0, i) : 'none', texto: i > 0 ? t.slice(i + 3) : t }); }

@@ -148,8 +148,8 @@ async function reordenar(pregunta: string, cands: { titulo: string; fuente: stri
   // Elegir bien es lo que más pesa en la respuesta: primero el modelo que mejor razona, sin azar.
   const todosI = intentos();
   // Groq tiene tope de 8.000 tokens por minuto: el mensaje se mantiene por debajo (24 candidatos de ~650 caracteres).
-  const jueces = [...todosI.filter((i) => /gpt-oss-120b/.test(i.nombre) && /^(groq|cerebras)/.test(i.nombre)), ...todosI.filter((i) => /flash-lite/.test(i.nombre)), ...todosI.filter((i) => /^openrouter/.test(i.nombre))];
-  for (const it of jueces.slice(0, 3)) {
+  const jueces = [...todosI.filter((i) => i.nombre === "gemini:gemini-flash-latest"), ...todosI.filter((i) => /gpt-oss-120b/.test(i.nombre) && /^(groq|cerebras)/.test(i.nombre)), ...todosI.filter((i) => /flash-lite/.test(i.nombre)), ...todosI.filter((i) => /^openrouter/.test(i.nombre))];
+  for (const it of jueces.slice(0, 4)) {
     const r = await it.llamar(SIS_ORDEN, msj, 30_000, 0).catch(() => null);
     const m = r?.match(/\{[\s\S]*\}/); if (!m) continue;
     try {
@@ -168,7 +168,8 @@ Reglas obligatorias:
 4. Terminología costarricense: "Sala Constitucional" (nunca "Sala IV"), "recurso de amparo", "acto administrativo", "empleo público", "jerarca impropio".
 5. Los pasajes son extractos: lee todas las fuentes antes de concluir que algo no consta. Si dos fuentes dicen cosas distintas, señálalo y no lo resuelvas por tu cuenta. Advierte si una fuente es antigua o si su vigencia no consta.
 6. Antes de concluir, examina cada fuente por separado. Si una fuente resuelve el punto de manera distinta a otra (por ejemplo, una admite lo que otra declara inadmisible), tu respuesta debe decirlo y explicar de qué depende la diferencia (objeto, hechos, norma o época).
-7. Formato: respuesta directa en una o dos frases; luego Fundamento, Argumentación y Conclusión, breves; al final, "Qué aporta cada fuente", una línea por fuente con [F#] y lo que aporta, o "no aporta al punto". Español, sin relleno, sin descargos sobre ser una IA.`;
+7. Método para impugnar o defender actos municipales (cuando la pregunta trate de recursos, nulidades, vetos, apelaciones o jerarquía impropia): (a) di qué conducta es (acto concreto, acuerdo, reglamento o disposición general, acto de trámite, omisión) y qué órgano la dictó; (b) aplica primero la NORMA BASE si está entre las fuentes (Código Municipal arts. 162 a 172, en especial las exclusiones del art. 163; Ley General de la Administración Pública arts. 173 a 175), citando su texto; (c) después la jurisprudencia y los dictámenes. Si una fuente resuelve un caso análogo (misma norma, mismo tipo de acto), aplícala y di que es por analogía. Antes de concluir que las fuentes no bastan, comprueba si la norma base resuelve el punto.
+8. Formato: respuesta directa en una o dos frases; luego Fundamento, Argumentación y Conclusión, breves; al final, "Qué aporta cada fuente", una línea por fuente con [F#] y lo que aporta, o "no aporta al punto". Español, sin relleno, sin descargos sobre ser una IA.`;
 
 Deno.serve(async (req) => {
   const t0 = Date.now();
@@ -263,10 +264,28 @@ Deno.serve(async (req) => {
   const textos = elegidos.map((i) => todos[i]);
   docs = elegidos.map((i) => docs[i]);
 
+  // Norma base del método Muniverso: en preguntas de impugnación municipal, el texto vigente de los artículos que rigen la vía.
+  const base: { ruta: string; titulo: string; desde: number; hasta: number }[] = [];
+  if (/recurs|apela|revocatoria|impugn|nulidad|veto|revisi[oó]n|jerarca impropio|agotamiento/i.test(pregunta)) {
+    base.push({ ruta: "Leyes y decretos nacionales/Municipal/Ley 7794.md.md", titulo: "Código Municipal (Ley 7794), arts. 162 a 172", desde: 162, hasta: 172 });
+    if (/nulidad|175|173|lesividad/i.test(pregunta)) base.push({ ruta: "Leyes y decretos nacionales/Administrativo/Ley 6227.md", titulo: "Ley General de la Administración Pública (Ley 6227), arts. 173 a 175", desde: 173, hasta: 175 });
+  }
+  const bases = await Promise.all(base.map(async (x) => {
+    const t = await leerGithub(x.ruta); if (!t) return null;
+    const partes = t.split(/(?=\*\*Art[ií]culo \d+)/);
+    const txt = partes.filter((p) => { const m = p.match(/^\*\*Art[ií]culo (\d+)/); return m && +m[1] >= x.desde && +m[1] <= x.hasta; })
+      .map((p) => p.trim().slice(0, 2200)).join("\n\n").slice(0, 9000);
+    if (!txt) return null;
+    const { data } = await admin.from("cerebro_docs").select("titulo, numero, fecha, fuente, serie, enlace, ruta").eq("ruta", x.ruta).maybeSingle();
+    return { d: { ...(data ?? { fuente: "Leyes y decretos nacionales", ruta: x.ruta }), titulo: x.titulo + " (norma base, texto vigente del acervo)" }, t: txt };
+  }));
+  for (const bz of bases) if (bz && !docs.some((d) => d.ruta === bz.d.ruta)) { docs.push({ ...bz.d, base: bz.t }); textos.push(bz.t); }
+
   // 3) Elegir pasajes
   const fuentes = docs.map((d, i) => ({ n: i + 1, titulo: d.titulo, numero: d.numero, fecha: d.fecha, fuente: d.fuente, serie: d.serie, enlace: d.enlace || null,
     texto_completo: "https://github.com/ecorproy/muniverso-normativa/blob/main/" + d.ruta.split("/").map(encodeURIComponent).join("/"),
     pasaje: (() => {
+      if (d.base) return d.base;
       const max = docs.length > 6 ? 5200 : 6500, t = textos[i] || "";
       const fr = t ? trozos(d, t, Math.round(max * 0.7)) : "";
       const resto = pasajes(t || d.extracto || "", ks, max - fr.length);
