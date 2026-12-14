@@ -5,6 +5,7 @@
 // Seguridad: mismo sello HMAC y cupos que muniverso-ia; o cabecera x-prueba con muniverso_config.token_prueba_cerebro.
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import { createClient } from "npm:@supabase/supabase-js@2";
+import { vectoresGemma } from "../cerebro-vectores/index.ts";
 
 const admin = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!, { auth: { persistSession: false } });
 const json = (o: unknown, status = 200) => new Response(JSON.stringify(o), { status, headers: { "Content-Type": "application/json" } });
@@ -130,18 +131,9 @@ async function expandir(pregunta: string): Promise<string[]> {
   return [];
 }
 async function vectorDe(pregunta: string): Promise<number[] | null> {
-  for (const k of lista("HUGGINGFACE_KEYS", "HUGGINGFACE", "HF_TOKEN", "HUGGINGFACE_API_KEY", "HF_KEYS").slice(0, 2)) {
-    const r = await conPlazo("https://router.huggingface.co/hf-inference/models/intfloat/multilingual-e5-small/pipeline/feature-extraction", { method: "POST",
-      headers: { "Content-Type": "application/json", Authorization: `Bearer ${k}` }, body: JSON.stringify({ inputs: "query: " + pregunta }) }, 8_000);
-    if (!r.ok) { console.error("vector", r.status, (await r.text()).slice(0, 160)); continue; }
-    let v: any = await r.json();
-    while (Array.isArray(v) && Array.isArray(v[0]) && v.length === 1) v = v[0];
-    if (Array.isArray(v) && Array.isArray(v[0])) { const n = v.length; v = v[0].map((_: number, j: number) => v.reduce((s: number, f: number[]) => s + f[j], 0) / n); }
-    if (!Array.isArray(v) || v.length !== 384) continue;
-    const norma = Math.sqrt(v.reduce((s: number, x: number) => s + x * x, 0)) || 1;
-    return v.map((x: number) => x / norma);
-  }
-  return null;
+  // Mismo modelo que indexó el acervo (EmbeddingGemma 2, 256 dimensiones), con el prefijo de consulta.
+  try { return (await vectoresGemma(["task: search result | query: " + pregunta]))[0]; }
+  catch (e) { console.error("vector", String(e).slice(0, 160)); return null; }
 }
 
 const SIS_ORDEN = `Eres un abogado costarricense que filtra resultados de búsqueda. Recibes una PREGUNTA y CANDIDATOS numerados (título y un pasaje).
@@ -197,11 +189,11 @@ Deno.serve(async (req) => {
   const pregunta = String(b?.pregunta ?? "").trim().slice(0, 1500);
   if (pregunta.length < 8) return json({ error: "Escriba la pregunta completa." }, 400);
   const cuantos = Math.min(Math.max(Number(b?.fuentes) || 8, 2), 10);
-  const deCliente = Array.isArray(b?.vector) && b.vector.length === 384 ? b.vector.map(Number) : null;
+  const deCliente = Array.isArray(b?.vector) && b.vector.length === 256 ? b.vector.map(Number) : null;
 
   // 1) Buscar: la pregunta se expande a frases jurídicas y se le saca el vector de significado, en paralelo.
   const [frases, vec] = await Promise.all([expandir(pregunta), deCliente ? Promise.resolve(deCliente) : vectorDe(pregunta)]);
-  const { data: hall, error } = await admin.rpc("cerebro_buscar_v3", { consulta: pregunta, frases, consulta_emb: vec ? JSON.stringify(vec) : null, cuantos: 36, solo_fuente: b?.fuente ?? null });
+  const { data: hall, error } = await admin.rpc("cerebro_buscar_v4", { consulta: pregunta, frases, consulta_emb: vec ? JSON.stringify(vec) : null, cuantos: 36, solo_fuente: b?.fuente ?? null });
   if (error) return json({ error: "Búsqueda: " + error.message }, 500);
   let docs = (hall ?? []) as any[];
   if (docs.length === 0) return json({ respuesta: "No encontré documentos del acervo sobre esa pregunta. Pruebe con otras palabras o con el número de la norma, el voto o el dictamen.", fuentes: [], verificacion: { citas: [], fuentes_inexistentes: [] } });
