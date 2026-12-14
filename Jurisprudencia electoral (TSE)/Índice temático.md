@@ -7,7 +7,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 |---|---|
 | Credenciales y cargos de elección popular | 363 |
 | Concejo Municipal | 236 |
-| Alcaldía | 140 |
+| Alcaldía | 139 |
 | Control interno, probidad y transparencia | 103 |
 | Partidos y procesos internos | 89 |
 | Paridad y participación política | 82 |
@@ -635,7 +635,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0006-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200006-M-2001.md)
 - [Resolución TSE 0001-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200001-M-2001.md)
 
-## Alcaldía (140)
+## Alcaldía (139)
 
 - [Resolución TSE 9746-E1-2026](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%209746-E1-2026.md)
 - [Resolución TSE 9049-E1-2019](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%209049-E1-2019.md)
@@ -748,7 +748,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 10289-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010289-E3-2023.md)
 - [Resolución TSE 10272-E3-2023](Recursos%20de%20apelación%20electoral/Resolución%20TSE%2010272-E3-2023.md)
 - [Resolución TSE 10271-E3-2023](Recursos%20de%20apelación%20electoral/Resolución%20TSE%2010271-E3-2023.md)
-- [Resolución TSE 10019-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010019-E3-2023.md)
 - [Resolución TSE 0931-M-2019](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200931-M-2019.md)
 - [Resolución TSE 0854-M-SE-2018](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200854-M-SE-2018.md)
 - [Resolución TSE 0835-E1-2020](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%200835-E1-2020.md)
