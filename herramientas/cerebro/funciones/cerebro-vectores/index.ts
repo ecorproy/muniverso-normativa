@@ -38,7 +38,18 @@ export function servir() { Deno.serve(async (req) => {
   const { data } = await admin.from("muniverso_config").select("valor").eq("clave", "token_prueba_cerebro").maybeSingle();
   const p = req.headers.get("x-prueba") ?? "";
   if (!data?.valor || !igual(p, data.valor)) return json({ error: "Acceso no autorizado" }, 401);
-  const { items } = await req.json();
+  const cuerpo = await req.json();
+  if (cuerpo.tabla === "subtemas") {
+    // Subtemas de las líneas jurisprudenciales: [{archivo, n, titulo, texto, rutas}] (hasta 50).
+    const ss = cuerpo.items;
+    if (!Array.isArray(ss) || ss.length === 0 || ss.length > 50) return json({ error: "items: de 1 a 50" }, 400);
+    try {
+      const vs = await vectoresGemma(ss.map((x: any) => `title: ${String(x.titulo).slice(0, 200)} | text: ${String(x.texto).slice(0, 6000)}`));
+      const r = await admin.rpc("cerebro_poner_subtemas", { lote: ss.map((x: any, i: number) => ({ ...x, e: JSON.stringify(vs[i].map((v) => +v.toFixed(5))) })) });
+      return r.error ? json({ error: r.error.message }, 500) : json({ escritos: r.data });
+    } catch (e) { return json({ error: String(e) }, 502); }
+  }
+  const { items } = cuerpo;
   if (!Array.isArray(items) || items.length === 0 || items.length > 100) return json({ error: "items: de 1 a 100" }, 400);
   const textos = items.map((x: any) => `title: ${String(x.titulo || "none").slice(0, 200)} | text: ${String(x.texto).slice(0, 6000)}`);
   try {

@@ -151,7 +151,7 @@ async function vectorDe(pregunta: string): Promise<number[] | null> {
 }
 
 const SIS_ORDEN = `Eres un abogado costarricense que filtra resultados de búsqueda. Recibes una PREGUNTA y CANDIDATOS numerados (título y un pasaje).
-Elige los candidatos cuyo pasaje sirve para responder la pregunta: los que resuelven el punto, lo interpretan o lo contradicen. Pon primero los que aplican la misma norma al mismo objeto de la pregunta (por ejemplo, el mismo artículo frente al mismo tipo de acto), aunque resuelvan en sentidos distintos: si hay criterios opuestos, incluye ambos. Descarta los que solo comparten palabras o tratan otra figura.
+Elige los candidatos cuyo pasaje sirve para responder la pregunta: los que resuelven el punto, lo interpretan o lo contradicen. Pon primero los que aplican la misma norma al mismo objeto de la pregunta (por ejemplo, el mismo artículo frente al mismo tipo de acto), aunque resuelvan en sentidos distintos: si hay criterios opuestos, incluye ambos. Descarta los que solo comparten palabras o tratan otra figura. Ámbito: si la pregunta es de régimen municipal (recursos contra acuerdos o actos municipales, veto, jerarquía impropia, empleo público municipal), prefiere el Tribunal Contencioso Administrativo como jerarca impropio, la Sala Constitucional, la Procuraduría y las normas municipales; descarta sentencias de otra materia (civil, laboral común, familia, penal, migración) salvo que traten el mismo punto municipal.
 Devuelve SOLO JSON {"orden": [números]} del más útil al menos útil, con un máximo de 10. Si ninguno sirve, {"orden": []}.`;
 async function reordenar(pregunta: string, cands: { titulo: string; fuente: string; fecha: string; pasaje: string }[]): Promise<number[] | null> {
   const msj = "PREGUNTA:\n" + pregunta + "\n\nCANDIDATOS:\n" + cands.map((c, i) => `[${i + 1}] ${c.titulo}${c.fecha ? ", " + c.fecha : ""} · ${c.fuente}\n${c.pasaje}`).join("\n\n");
@@ -182,7 +182,9 @@ Reglas obligatorias:
 5. Los pasajes son extractos: lee todas las fuentes antes de concluir que algo no consta. Si dos fuentes dicen cosas distintas, señálalo y no lo resuelvas por tu cuenta. Advierte si una fuente es antigua o si su vigencia no consta.
 6. Antes de concluir, examina cada fuente por separado. Si una fuente resuelve el punto de manera distinta a otra (por ejemplo, una admite lo que otra declara inadmisible), tu respuesta debe decirlo y explicar de qué depende la diferencia (objeto, hechos, norma o época).
 7. Método para impugnar o defender actos municipales (cuando la pregunta trate de recursos, nulidades, vetos, apelaciones o jerarquía impropia): (a) di qué conducta es (acto concreto, acuerdo, reglamento o disposición general, acto de trámite, omisión) y qué órgano la dictó; (b) aplica primero la NORMA BASE si está entre las fuentes (Código Municipal arts. 162 a 172, en especial las exclusiones del art. 163; Ley General de la Administración Pública arts. 173 a 175), citando su texto; (c) después la jurisprudencia y los dictámenes. Si una fuente resuelve un caso análogo (misma norma, mismo tipo de acto), aplícala y di que es por analogía. Antes de concluir que las fuentes no bastan, comprueba si la norma base resuelve el punto.
-8. Formato: respuesta directa en una o dos frases; luego Fundamento, Argumentación y Conclusión, breves; al final, "Qué aporta cada fuente", una línea por fuente con [F#] y lo que aporta, o "no aporta al punto". Español, sin relleno, sin descargos sobre ser una IA.`;
+8. Ámbito: no traslades plazos ni reglas procesales de otra materia (civil, laboral común, familia, penal) al trámite municipal, salvo que una fuente municipal remita expresamente a ellas; si la única fuente sobre el punto es de otra materia, dilo así.
+9. Numeración del Código Municipal: la Ley 9542 (vigente desde el 23 de abril de 2018) corrió los artículos; en fuentes anteriores a esa fecha, el artículo 61 o posterior corresponde hoy al número que resulta de sumarle 9 (por ejemplo, el antiguo art. 160 es el actual 169). Cuando cites un artículo así desde una fuente anterior, indica el número actual.
+10. Formato: respuesta directa en una o dos frases; luego Fundamento, Argumentación y Conclusión, breves; al final, "Qué aporta cada fuente", una línea por fuente con [F#] y lo que aporta, o "no aporta al punto". Español, sin relleno, sin descargos sobre ser una IA.`;
 
 // ---------- Revisión de la respuesta ----------
 const normT = (s: string) => sinTilde(s).replace(/[«»“”"'`´]/g, "").replace(/\s+/g, " ").trim();
@@ -301,15 +303,17 @@ Deno.serve(async (req) => {
   const buscar = (v: number[] | null, n: number) => admin.rpc("cerebro_buscar_v5", { consulta: pregunta, frases, consulta_emb: v ? JSON.stringify(v) : null, cuantos: n, solo_fuente: b?.fuente ?? null,
     // Pesos medidos con el banco de preguntas (herramientas/cerebro/banco.json): palabras 1, documento entero 0, fragmentos 1, 1.000 fragmentos.
     pt: 1, ps: 0, pf: 1, nfrag: 1000 });
-  const res = await Promise.all([buscar(vec, 60), ...vecsExtra.map((v) => buscar(v, 40))]);
+  // La búsqueda principal se reintenta una vez si la base tarda; las de las reformulaciones, si fallan, se omiten.
+  const res = await Promise.all([buscar(vec, 60).then((r) => (r.error ? buscar(vec, 60) : r)), ...vecsExtra.map((v) => buscar(v, 40))]);
   const error = res[0].error;
   if (error) return json({ error: "Búsqueda: " + error.message }, 500);
   const puntos = new Map<string, { d: any; p: number }>();
-  res.forEach((r, k) => ((r.data ?? []) as any[]).forEach((d, i) => {
+  res.forEach((r, k) => ((r.error ? [] : r.data ?? []) as any[]).forEach((d, i) => {
     const e = puntos.get(d.ruta); const p = (k === 0 ? 1.2 : 1) / (30 + i);
     if (e) e.p += p; else puntos.set(d.ruta, { d, p });
   }));
-  let docs = [...puntos.values()].sort((a, b) => b.p - a.p).map((x) => x.d);
+  // La práctica interna de una municipalidad concreta no se usa como fuente (Muniverso sirve a cualquier municipalidad).
+  let docs = [...puntos.values()].sort((a, b) => b.p - a.p).map((x) => x.d).filter((d) => !/^Práctica administrativa/.test(d.fuente));
   // Variedad: los 24 candidatos que lee el filtro se toman por turnos de cada familia de fuente (tribunales, Sala
   // Constitucional, Procuraduría, normas y criterios), para que una familia con muchos documentos parecidos no tape a las demás.
   {
