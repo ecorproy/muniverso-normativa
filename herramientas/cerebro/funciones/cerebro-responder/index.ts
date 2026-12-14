@@ -243,9 +243,10 @@ Deno.serve(async (req) => {
   };
   const muestra = docs.map((d, i) => {
     const t = todos[i] || "";
-    const mejor = [...(cercanos.get(d.ruta) ?? [])].sort((a, b) => a.dist - b.dist)[0];
-    const fr = mejor && t ? t.slice(mejor.ini, mejor.fin).trim().slice(0, 700) : "";
-    return { titulo: d.titulo, fuente: d.fuente, fecha: d.fecha ?? "", pasaje: (fr ? fr.slice(0, 520) + " […] " + pasajes(t || d.extracto || "", ks, 200) : pasajes(t || d.extracto || "", ks, 650)).slice(0, 680) };
+    // Muestra para el filtro: dentro de los 2 fragmentos más cercanos, las oraciones con más palabras de la pregunta.
+    const mejores = [...(cercanos.get(d.ruta) ?? [])].sort((a, b) => a.dist - b.dist).slice(0, 2);
+    const fr = t ? mejores.map((f, k) => pasajes(t.slice(f.ini, f.fin), ks, k === 0 ? 400 : 250)).filter(Boolean).join(" […] ") : "";
+    return { titulo: d.titulo, fuente: d.fuente, fecha: d.fecha ?? "", pasaje: (fr || pasajes(t || d.extracto || "", ks, 650)).slice(0, 680) };
   });
   const orden = await reordenar(pregunta, muestra.slice(0, 24));
   let elegidos: number[];
