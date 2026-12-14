@@ -196,11 +196,20 @@ Deno.serve(async (req) => {
 
   // 1) Buscar: la pregunta se expande a frases jurídicas y se le saca el vector de significado, en paralelo.
   const [frases, vec] = await Promise.all([expandir(pregunta), deCliente ? Promise.resolve(deCliente) : vectorDe(pregunta)]);
-  const { data: hall, error } = await admin.rpc("cerebro_buscar_v5", { consulta: pregunta, frases, consulta_emb: vec ? JSON.stringify(vec) : null, cuantos: 36, solo_fuente: b?.fuente ?? null,
+  const { data: hall, error } = await admin.rpc("cerebro_buscar_v5", { consulta: pregunta, frases, consulta_emb: vec ? JSON.stringify(vec) : null, cuantos: 60, solo_fuente: b?.fuente ?? null,
     // Pesos medidos con el banco de preguntas (herramientas/cerebro/banco.json): palabras 1, documento entero 0, fragmentos 1, 1.000 fragmentos.
     pt: 1, ps: 0, pf: 1, nfrag: 1000 });
   if (error) return json({ error: "Búsqueda: " + error.message }, 500);
   let docs = (hall ?? []) as any[];
+  // Variedad: los 24 candidatos que lee el filtro se toman por turnos de cada familia de fuente (tribunales, Sala
+  // Constitucional, Procuraduría, normas y criterios), para que una familia con muchos documentos parecidos no tape a las demás.
+  {
+    const familia = (f: string) => /PGR|Procuradur/.test(f) ? "pgr" : /constitucional/i.test(f) ? "sc" : /^Jurisprudencia/.test(f) ? "trib" : "norma";
+    const colas = new Map<string, any[]>(); for (const d of docs) { const k = familia(d.fuente); colas.set(k, [...(colas.get(k) ?? []), d]); }
+    const turnos = ["trib", "pgr", "sc", "trib", "pgr", "norma"]; const mezcla: any[] = [];
+    for (let i = 0; mezcla.length < docs.length && i < docs.length * 6; i++) { const c = colas.get(turnos[i % turnos.length]); if (c?.length) mezcla.push(c.shift()); }
+    docs = [...mezcla, ...[...colas.values()].flat()].slice(0, 36);
+  }
   if (docs.length === 0) return json({ respuesta: "No encontré documentos del acervo sobre esa pregunta. Pruebe con otras palabras o con el número de la norma, el voto o el dictamen.", fuentes: [], verificacion: { citas: [], fuentes_inexistentes: [] } });
   // 2) Leer los candidatos y que un modelo rápido elija los que de verdad responden (no solo comparten palabras).
   const ks = [...new Set([...claves(pregunta), ...claves(frases.join(" "))])];
@@ -227,7 +236,8 @@ Deno.serve(async (req) => {
   const orden = await reordenar(pregunta, muestra.slice(0, 24));
   let elegidos: number[];
   // Red de seguridad: lo que el filtro elige primero, más los 2 mejores de la búsqueda si el filtro los dejó fuera.
-  if (orden && orden.length) elegidos = [...new Set([...orden.slice(0, cuantos - 2), 0, 1, ...orden.slice(cuantos - 2), ...docs.map((_, i) => i)])].filter((i) => i < docs.length).slice(0, cuantos);
+  // Solo lo que el filtro eligió (más los 2 primeros de la búsqueda como red de seguridad); no se rellena con lo que descartó.
+  if (orden && orden.length >= 2) elegidos = [...new Set([...orden.slice(0, cuantos - 2), 0, 1, ...orden.slice(cuantos - 2)])].filter((i) => i < docs.length).slice(0, cuantos);
   else {
     // Sin reordenador: la fusión, con a lo sumo 2 leyes o reglamentos generales.
     const idx = docs.map((_, i) => i), ley = (i: number) => /^(Leyes|Reglamentos)/.test(docs[i].fuente);
