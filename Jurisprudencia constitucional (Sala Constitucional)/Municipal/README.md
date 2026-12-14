@@ -261,3 +261,16 @@ Línea sobre el financiamiento de la seguridad municipal con tasas, bajadas de N
 | [2020-014130](Sentencia%202020-014130.md) | 28-07-2020 | 18-019064-0007-CO | segunda gestión posterior por incumplimiento del voto 2019-001725 contra la Municipalidad de Alajuelita | Se reitera al alcalde el cumplimiento inmediato del voto 2019-001725, con advertencia del art. 71 LJC |
 | [2022-012491](Sentencia%202022-012491.md) | 31-05-2022 | 22-011508-0007-CO | recurso de amparo contra la Municipalidad de Alajuelita por el cobro de la tasa de seguridad y vigilancia | Rechazo de plano (legalidad ordinaria) |
 | [2026-039859](Sentencia%202026-039859.md) | 15-10-2026 | 26-034368-0007-CO | recurso de amparo contra la Municipalidad de Upala por el modelo de cobro del servicio de vigilancia y seguridad comunitaria | Rechazo de plano |
+
+## Parque de Las Bellotas, Alajuelita (14 de diciembre de 2026)
+
+Expediente 18-019064-0007-CO y sus derivados, bajados de NexusPJ tal como los publica el Poder Judicial. Las gestiones posteriores 2020-006509 y 2020-014130, en que el alcalde explicó que no se cobra tasa de parques porque en 2019 se abrió la tasa de seguridad, están en la sección anterior.
+
+| Voto | Fecha | Expediente | Asunto | Resultado |
+|---|---|---|---|---|
+| [2019-001725](Sentencia%202019-001725.md) | 01-02-2019 | 18-019064-0007-CO | recurso de amparo contra la Municipalidad de Alajuelita por el abandono del parque de la Urbanización Las Bellotas (La Aurora de Alajuelita) | Con lugar: seis meses para mejorar el parque y mantenimiento regular, con advertencia del art. 71 LJC |
+| [2019-017153](Sentencia%202019-017153.md) | 10-09-2019 | 18-019064-0007-CO | gestión posterior en el amparo del parque de la Urbanización Las Bellotas (La Aurora de Alajuelita) | Se amplía por seis meses el plazo para ejecutar el voto 2019-001725 |
+| [2020-017642](Sentencia%202020-017642.md) | 18-09-2020 | 18-019064-0007-CO | aclaración y adición en el amparo del parque de la Urbanización Las Bellotas (La Aurora de Alajuelita) | No ha lugar a la gestión |
+| [2020-018842](Sentencia%202020-018842.md) | 02-10-2020 | 18-019064-0007-CO | gestión posterior en el amparo del parque de la Urbanización Las Bellotas (La Aurora de Alajuelita) | Estése a lo resuelto en el voto 2020-017642 |
+| [2020-024321](Sentencia%202020-024321.md) | 18-12-2020 | 20-021592-0007-CO | recurso de amparo del mismo recurrente contra la Sala Constitucional y la Defensoría de los Habitantes (lateral) | Rechazo de plano |
+| [2021-024291](Sentencia%202021-024291.md) | 29-10-2021 | 21-019913-0007-CO | recurso de amparo contra el alcalde de Alajuelita por el parque de la Urbanización Las Bellotas (La Aurora de Alajuelita) y una petición sin respuesta | Con lugar: cinco días para responder la petición y dos meses para mejorar el parque |
