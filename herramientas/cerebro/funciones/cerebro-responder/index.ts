@@ -199,11 +199,25 @@ Deno.serve(async (req) => {
   if (docs.length === 0) return json({ respuesta: "No encontré documentos del acervo sobre esa pregunta. Pruebe con otras palabras o con el número de la norma, el voto o el dictamen.", fuentes: [], verificacion: { citas: [], fuentes_inexistentes: [] } });
   // 2) Leer los candidatos y que un modelo rápido elija los que de verdad responden (no solo comparten palabras).
   const ks = [...new Set([...claves(pregunta), ...claves(frases.join(" "))])];
-  const todos = await Promise.all(docs.map((d) => leerGithub(d.ruta)));
+  // Los fragmentos más cercanos a la pregunta dentro de cada candidato (por significado, no por palabras).
+  const cercanos = new Map<string, { ini: number; fin: number; dist: number }[]>();
+  const [todos] = await Promise.all([Promise.all(docs.map((d) => leerGithub(d.ruta))), (async () => {
+    if (!vec) return;
+    const { data } = await admin.rpc("cerebro_pasajes", { rutas: docs.map((d) => d.ruta), consulta_emb: JSON.stringify(vec), por_doc: 4 });
+    for (const f of (data ?? []) as any[]) { const l = cercanos.get(f.ruta) ?? []; l.push(f); cercanos.set(f.ruta, l); }
+  })()]);
+  const trozos = (d: any, t: string, max: number) => {
+    // Los fragmentos más cercanos, en el orden del documento, hasta max caracteres.
+    const l = [...(cercanos.get(d.ruta) ?? [])].sort((a, b) => a.dist - b.dist);
+    const tomar: { ini: number; fin: number }[] = []; let tam = 0;
+    for (const f of l) { const n = f.fin - f.ini; if (tam + n > max && tomar.length) continue; tomar.push(f); tam += n; }
+    return tomar.sort((a, b) => a.ini - b.ini).map((f) => t.slice(f.ini, f.fin).trim()).filter(Boolean).join("\n[…]\n").slice(0, max);
+  };
   const muestra = docs.map((d, i) => {
     const t = todos[i] || "";
-    const fr = d.frag_ini != null && t ? t.slice(d.frag_ini, d.frag_fin).trim().slice(0, 450) : "";
-    return { titulo: d.titulo, fuente: d.fuente, fecha: d.fecha ?? "", pasaje: ((fr ? fr + " […] " : "") + pasajes(t || d.extracto || "", ks, 650)).slice(0, 900) };
+    const mejor = [...(cercanos.get(d.ruta) ?? [])].sort((a, b) => a.dist - b.dist)[0];
+    const fr = mejor && t ? t.slice(mejor.ini, mejor.fin).trim().slice(0, 700) : "";
+    return { titulo: d.titulo, fuente: d.fuente, fecha: d.fecha ?? "", pasaje: (fr ? fr + " […] " + pasajes(t || d.extracto || "", ks, 300) : pasajes(t || d.extracto || "", ks, 900)).slice(0, 1000) };
   });
   const orden = await reordenar(pregunta, muestra);
   let elegidos: number[];
@@ -223,9 +237,9 @@ Deno.serve(async (req) => {
     texto_completo: "https://github.com/ecorproy/muniverso-normativa/blob/main/" + d.ruta.split("/").map(encodeURIComponent).join("/"),
     pasaje: (() => {
       const max = docs.length > 6 ? 5200 : 6500, t = textos[i] || "";
-      const fr = d.frag_ini != null && t ? t.slice(d.frag_ini, d.frag_fin).trim().slice(0, 2200) : "";
+      const fr = t ? trozos(d, t, Math.round(max * 0.7)) : "";
       const resto = pasajes(t || d.extracto || "", ks, max - fr.length);
-      return fr ? fr + (resto && !resto.includes(fr.slice(0, 80)) ? "\n[…]\n" + resto : "") : resto;
+      return fr ? fr + (resto && !fr.includes(resto.slice(0, 80)) ? "\n[…]\n" + resto : "") : resto;
     })() }));
   const hoy = new Date().toISOString().slice(0, 10);
   const mensaje = "FECHA DE HOY: " + hoy + "\n\nPREGUNTA:\n" + pregunta + "\n\nFUENTES:\n" + fuentes.map((f) =>
