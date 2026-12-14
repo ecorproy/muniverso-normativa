@@ -65,7 +65,7 @@ function intentos(): Intento[] {
     if (!r.ok) { console.error(nombre, m, r.status, (await r.text()).slice(0, 200)); return null; }
     const j = await r.json(); return j?.choices?.[0]?.message?.content || j?.result?.response || null;
   } }); };
-  for (const k of lista("GROQ_KEYS", "GROQ_API_KEY", "GROQ")) oa("groq", "https://api.groq.com/openai/v1", k, ["openai/gpt-oss-120b", "llama-3.3-70b-versatile"]);
+  for (const k of lista("GROQ_KEYS", "GROQ_API_KEY", "GROQ")) oa("groq", "https://api.groq.com/openai/v1", k, ["openai/gpt-oss-120b"]);
   for (const k of lista("CEREBRAS_KEYS", "CEREBRAS_API_KEY", "CEREBRAS")) oa("cerebras", "https://api.cerebras.ai/v1", k, ["gpt-oss-120b", "llama-3.3-70b"]);
   for (const d of clavesCloudflare()) oa("cloudflare", d.base, d.token, ["@cf/openai/gpt-oss-120b", "@cf/meta/llama-3.3-70b-instruct-fp8-fast"]);
   for (const k of lista("MISTRAL_KEYS", "MISTRAL_API_KEY", "MISTRAL")) oa("mistral", "https://api.mistral.ai/v1", k, ["mistral-small-latest"]);
@@ -143,7 +143,8 @@ async function reordenar(pregunta: string, cands: { titulo: string; fuente: stri
   const msj = "PREGUNTA:\n" + pregunta + "\n\nCANDIDATOS:\n" + cands.map((c, i) => `[${i + 1}] ${c.titulo}${c.fecha ? ", " + c.fecha : ""} · ${c.fuente}\n${c.pasaje}`).join("\n\n");
   // Elegir bien es lo que más pesa en la respuesta: primero el modelo que mejor razona, sin azar.
   const todosI = intentos();
-  const jueces = [...todosI.filter((i) => i.nombre === "gemini:gemini-flash-latest"), ...todosI.filter((i) => /^(groq|cerebras)/.test(i.nombre))];
+  // Groq tiene tope de 8.000 tokens por minuto: el mensaje se mantiene por debajo (24 candidatos de ~650 caracteres).
+  const jueces = [...todosI.filter((i) => /gpt-oss-120b/.test(i.nombre) && /^(groq|cerebras)/.test(i.nombre)), ...todosI.filter((i) => /flash-lite/.test(i.nombre)), ...todosI.filter((i) => /^openrouter/.test(i.nombre))];
   for (const it of jueces.slice(0, 3)) {
     const r = await it.llamar(SIS_ORDEN, msj, 30_000, 0).catch(() => null);
     const m = r?.match(/\{[\s\S]*\}/); if (!m) continue;
@@ -219,11 +220,12 @@ Deno.serve(async (req) => {
     const t = todos[i] || "";
     const mejor = [...(cercanos.get(d.ruta) ?? [])].sort((a, b) => a.dist - b.dist)[0];
     const fr = mejor && t ? t.slice(mejor.ini, mejor.fin).trim().slice(0, 700) : "";
-    return { titulo: d.titulo, fuente: d.fuente, fecha: d.fecha ?? "", pasaje: (fr ? fr + " […] " + pasajes(t || d.extracto || "", ks, 300) : pasajes(t || d.extracto || "", ks, 900)).slice(0, 1000) };
+    return { titulo: d.titulo, fuente: d.fuente, fecha: d.fecha ?? "", pasaje: (fr ? fr.slice(0, 520) + " […] " + pasajes(t || d.extracto || "", ks, 200) : pasajes(t || d.extracto || "", ks, 650)).slice(0, 680) };
   });
-  const orden = await reordenar(pregunta, muestra);
+  const orden = await reordenar(pregunta, muestra.slice(0, 24));
   let elegidos: number[];
-  if (orden && orden.length) elegidos = [...orden, ...docs.map((_, i) => i).filter((i) => !orden.includes(i))].slice(0, cuantos);
+  // Red de seguridad: lo que el filtro elige primero, más los 2 mejores de la búsqueda si el filtro los dejó fuera.
+  if (orden && orden.length) elegidos = [...new Set([...orden.slice(0, cuantos - 2), 0, 1, ...orden.slice(cuantos - 2), ...docs.map((_, i) => i)])].filter((i) => i < docs.length).slice(0, cuantos);
   else {
     // Sin reordenador: la fusión, con a lo sumo 2 leyes o reglamentos generales.
     const idx = docs.map((_, i) => i), ley = (i: number) => /^(Leyes|Reglamentos)/.test(docs[i].fuente);
