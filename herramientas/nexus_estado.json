@@ -3413,10 +3413,10 @@
   "\"veto\" AND alcaldía": 21,
   "\"veto\" AND \"acuerdo municipal\"": 21,
   "\"Municipalidad de Escazú\"": 61,
-  "\"Municipalidad del Cantón de Escazú\"": 14,
-  "\"Concejo Municipal de Escazú\"": 49,
-  "\"Alcaldía de Escazú\"": 20,
-  "\"Alcalde de Escazú\"": 33,
+  "\"Municipalidad del Cantón de Escazú\"": 15,
+  "\"Concejo Municipal de Escazú\"": 50,
+  "\"Alcaldía de Escazú\"": 21,
+  "\"Alcalde de Escazú\"": 34,
   "\"reajuste de precios\"": 41,
   "\"reajustes de precios\"": 41,
   "\"reajuste de precio\"": 41,
@@ -3424,7 +3424,7 @@
   "\"fórmula de reajuste\"": 41,
   "\"equilibrio económico\" AND reajuste": 41,
   "\"equilibrio financiero\" AND reajuste": 41,
-  "\"índices de precios\" AND contrato AND reajuste": 29,
+  "\"índices de precios\" AND contrato AND reajuste": 30,
   "\"veto\" AND \"concejo municipal\"": 21,
   "\"recurso de apelación\" AND \"acuerdo municipal\"": 13
  }
