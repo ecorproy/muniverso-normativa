@@ -39,3 +39,16 @@ Función `cerebro-responder` (código en `funciones/cerebro-responder/`):
 Entrada: `{ "pregunta": "...", "fuente": "...", "fuentes": 6, "vector": [384] }`. Salida: `respuesta`, `fuentes` (con enlace oficial y texto completo) y `verificacion`.
 
 Seguridad: el mismo sello HMAC y los mismos cupos de `muniverso-ia`, o la cabecera `x-prueba` con `muniverso_config.token_prueba_cerebro`. Prueba local: `python3 preguntar.py "pregunta"`; con vector: `python3 preguntar.py "pregunta" '{"vector": '$(node vec.mjs "pregunta")'}'`.
+
+## Índice por fragmentos (versión 2)
+
+Tabla `cerebro_frag`: cada documento se parte en fragmentos de unos 2.000 caracteres, cortados por párrafos y considerandos. Cada fragmento guarda su posición (`ini`, `fin`) en el texto sin encabezado y un vector `halfvec(384)`. El texto no se guarda: se lee en GitHub.
+
+- **Búsqueda:** `cerebro_buscar_v2` suma una tercera lista, el mejor pasaje de cada documento. Toma los fragmentos más cercanos de todo el índice más el mejor fragmento de cada candidato que encontraron las otras dos vías, y devuelve `frag_ini` y `frag_fin`. `cerebro-responder` pone ese pasaje primero.
+- **Series cargadas:** TCA (20.071 fragmentos) y Sala Constitucional (26.654).
+- **Para agregar una serie:**
+  1. `python3 frag.py "<fuente>" frag_x.jsonl`
+  2. `node embf.mjs frag_x.jsonl embf_x.jsonl` (reanuda si se corta)
+  3. Activar `cerebro-ingesta-temporal` con un token nuevo y correr `python3 ingest_frag.py embf_x.jsonl`.
+  4. Desactivar de nuevo la función.
+- **Espacio:** cada fragmento ocupa unos 2 KB con su índice. La PGR completa (unos 45.000 fragmentos) sumaría unos 90 MB.

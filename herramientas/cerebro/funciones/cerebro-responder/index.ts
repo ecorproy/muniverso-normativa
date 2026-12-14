@@ -1,5 +1,5 @@
 // Muniverso · cerebro, capa 2: responde con base en el acervo y verifica sus citas.
-// 1) Busca en cerebro_docs (palabras + significado). 2) Lee en GitHub el texto completo de los mejores documentos.
+// 1) Busca en cerebro_docs y cerebro_frag (palabras + significado del documento + fragmento más cercano). 2) Lee en GitHub el texto completo de los mejores documentos.
 // 3) Elige los pasajes pertinentes. 4) Pide la respuesta a los servicios de IA gratuitos ya configurados en el proyecto.
 // 5) Verifica que cada cita textual exista en las fuentes y que cada [F#] remita a una fuente enviada.
 // Seguridad: mismo sello HMAC y cupos que muniverso-ia; o cabecera x-prueba con muniverso_config.token_prueba_cerebro.
@@ -77,15 +77,29 @@ function intentos(): Intento[] {
 const sinTilde = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 const VACIAS = new Set("para como cual cuales cuando donde esta este esto esos esas sobre entre desde hasta segun puede pueden debe deben tiene tienen hace hacer sera seria sino pero porque tambien municipal municipalidad articulo".split(" "));
 function claves(q: string) { return [...new Set(sinTilde(q).split(/[^a-z0-9]+/).filter((w) => w.length >= 4 && !VACIAS.has(w)).map((w) => w.slice(0, 7)))]; }
+function ventanas(texto: string): string[] {
+  // Párrafos; los muy largos (sentencias convertidas de PDF) se parten en ventanas de ~1.200 caracteres por oraciones.
+  const out: string[] = [];
+  for (const p of texto.split(/\n\s*\n/).map((x) => x.trim()).filter((x) => x.length > 40)) {
+    if (p.length <= 1500) { out.push(p); continue; }
+    let acc = "";
+    for (const o of p.split(/(?<=[.;:])\s+/)) {
+      if (acc.length + o.length > 1200 && acc.length > 300) { out.push(acc.trim()); acc = ""; }
+      acc += o + " ";
+    }
+    if (acc.trim().length > 40) out.push(acc.trim());
+  }
+  return out;
+}
 function pasajes(texto: string, ks: string[], max = 5200): string {
-  const pars = texto.split(/\n\s*\n/).map((p) => p.trim()).filter((p) => p.length > 40);
+  const pars = ventanas(texto).map((p) => (p.length > 1600 ? p.slice(0, 1600) + "…" : p));
   if (pars.length === 0) return texto.slice(0, max);
-  const pts = pars.map((p, i) => { const s = sinTilde(p); let n = 0; for (const k of ks) { const c = s.split(k).length - 1; n += Math.min(c, 4) * (k.length >= 6 ? 2 : 1); } return { i, n, p }; });
-  const elegidos = pts.filter((x) => x.n > 0).sort((a, b) => b.n - a.n);
+  const pts = pars.map((p, i) => { const s = sinTilde(p); let n = 0, distintos = 0; for (const k of ks) { const c = s.split(k).length - 1; if (c) distintos++; n += Math.min(c, 3) * (k.length >= 6 ? 2 : 1); } return { i, n: n + distintos * 3, p }; });
+  const elegidos = pts.filter((x) => x.n > 3).sort((a, b) => b.n - a.n);
   const tomar: number[] = []; let tam = 0;
-  for (const x of elegidos) { const p = x.p.length > 1800 ? x.p.slice(0, 1800) + "…" : x.p; if (tam + p.length > max) continue; tomar.push(x.i); tam += p.length; if (tam > max * 0.9) break; }
+  for (const x of elegidos) { if (tam + x.p.length > max) continue; tomar.push(x.i); tam += x.p.length; if (tam > max * 0.92) break; }
   if (tomar.length === 0) return pars.slice(0, 3).join("\n\n").slice(0, max);
-  return tomar.sort((a, b) => a - b).map((i) => (pars[i].length > 1800 ? pars[i].slice(0, 1800) + "…" : pars[i])).join("\n[…]\n");
+  return tomar.sort((a, b) => a - b).map((i) => pars[i]).join("\n[…]\n");
 }
 async function leerGithub(ruta: string): Promise<string> {
   const url = "https://raw.githubusercontent.com/ecorproy/muniverso-normativa/main/" + ruta.split("/").map(encodeURIComponent).join("/");
@@ -99,7 +113,7 @@ Reglas obligatorias:
 2. Cada afirmación jurídica lleva su fuente entre corchetes: [F1], [F2]… Solo puedes citar fuentes que existan en la lista.
 3. Las citas textuales van entre comillas "…" y deben copiar exactamente palabras de la fuente; luego, entre paréntesis, la fuente: ("…" (F2)). Si no puedes copiar exacto, parafrasea sin comillas.
 4. Terminología costarricense: "Sala Constitucional" (nunca "Sala IV"), "recurso de amparo", "acto administrativo", "empleo público", "jerarca impropio".
-5. Si dos fuentes dicen cosas distintas, señálalo y no lo resuelvas por tu cuenta. Advierte si una fuente es antigua o si su vigencia no consta.
+5. Los pasajes son extractos: lee todas las fuentes antes de concluir que algo no consta. Si dos fuentes dicen cosas distintas, señálalo y no lo resuelvas por tu cuenta. Advierte si una fuente es antigua o si su vigencia no consta.
 6. Formato: respuesta directa en una o dos frases; luego Fundamento, Argumentación y Conclusión, breves. Español, sin relleno, sin descargos sobre ser una IA.`;
 
 Deno.serve(async (req) => {
@@ -130,7 +144,7 @@ Deno.serve(async (req) => {
   const vector = Array.isArray(b?.vector) && b.vector.length === 384 ? JSON.stringify(b.vector.map(Number)) : null;
 
   // 1) Buscar
-  const { data: hall, error } = await admin.rpc("cerebro_buscar", { consulta: pregunta, consulta_emb: vector, cuantos: 12, solo_fuente: b?.fuente ?? null });
+  const { data: hall, error } = await admin.rpc("cerebro_buscar_v2", { consulta: pregunta, consulta_emb: vector, cuantos: 12, solo_fuente: b?.fuente ?? null });
   if (error) return json({ error: "Búsqueda: " + error.message }, 500);
   let docs = (hall ?? []) as any[];
   if (docs.length === 0) return json({ respuesta: "No encontré documentos del acervo sobre esa pregunta. Pruebe con otras palabras o con el número de la norma, el voto o el dictamen.", fuentes: [], verificacion: { citas: [], fuentes_inexistentes: [] } });
@@ -143,8 +157,14 @@ Deno.serve(async (req) => {
   const textos = await Promise.all(docs.map((d) => leerGithub(d.ruta)));
   const fuentes = docs.map((d, i) => ({ n: i + 1, titulo: d.titulo, numero: d.numero, fecha: d.fecha, fuente: d.fuente, serie: d.serie, enlace: d.enlace || null,
     texto_completo: "https://github.com/ecorproy/muniverso-normativa/blob/main/" + d.ruta.split("/").map(encodeURIComponent).join("/"),
-    pasaje: pasajes(textos[i] || d.extracto || "", ks, docs.length > 6 ? 4200 : 5200) }));
-  const mensaje = "PREGUNTA:\n" + pregunta + "\n\nFUENTES:\n" + fuentes.map((f) =>
+    pasaje: (() => {
+      const max = docs.length > 6 ? 5200 : 6500, t = textos[i] || "";
+      const fr = d.frag_ini != null && t ? t.slice(d.frag_ini, d.frag_fin).trim().slice(0, 2200) : "";
+      const resto = pasajes(t || d.extracto || "", ks, max - fr.length);
+      return fr ? fr + (resto && !resto.includes(fr.slice(0, 80)) ? "\n[…]\n" + resto : "") : resto;
+    })() }));
+  const hoy = new Date().toISOString().slice(0, 10);
+  const mensaje = "FECHA DE HOY: " + hoy + "\n\nPREGUNTA:\n" + pregunta + "\n\nFUENTES:\n" + fuentes.map((f) =>
     `[F${f.n}] ${f.titulo}${f.numero && !f.titulo.includes(f.numero) ? " (" + f.numero + ")" : ""}${f.fecha ? ", " + f.fecha : ""} · ${f.fuente}${f.serie ? " / " + f.serie : ""}\n${f.pasaje}`).join("\n\n----\n\n");
 
   // 4) Responder
