@@ -47,21 +47,21 @@ function clavesCloudflare(): { base: string; token: string }[] {
   }
   return out;
 }
-type Intento = { nombre: string; llamar: (sis: string, msj: string, plazo: number) => Promise<string | null>; };
+type Intento = { nombre: string; llamar: (sis: string, msj: string, plazo: number, temp?: number) => Promise<string | null>; };
 function intentos(): Intento[] {
   const out: Intento[] = [];
   for (const k of lista("GEMINI_KEYS", "GEMINI_API_KEY", "GEMINI")) for (const m of [leerEnv("GEMINI_MODELO"), "gemini-flash-latest", "gemini-flash-lite-latest"].filter(Boolean)) {
-    out.push({ nombre: "gemini:" + m, llamar: async (sis, msj, plazo) => {
+    out.push({ nombre: "gemini:" + m, llamar: async (sis, msj, plazo, temp = 0.2) => {
       const r = await conPlazo(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, { method: "POST",
         headers: { "Content-Type": "application/json", "x-goog-api-key": k },
-        body: JSON.stringify({ systemInstruction: { parts: [{ text: sis }] }, generationConfig: { maxOutputTokens: 8000, temperature: 0.2, thinkingConfig: { thinkingBudget: 2048 } }, contents: [{ role: "user", parts: [{ text: msj }] }] }) }, plazo);
+        body: JSON.stringify({ systemInstruction: { parts: [{ text: sis }] }, generationConfig: { maxOutputTokens: 8000, temperature: temp, thinkingConfig: { thinkingBudget: 2048 } }, contents: [{ role: "user", parts: [{ text: msj }] }] }) }, plazo);
       if (!r.ok) { console.error("gemini", m, r.status, (await r.text()).slice(0, 200)); return null; }
       const j = await r.json(); return (j?.candidates?.[0]?.content?.parts ?? []).filter((p: any) => !p.thought).map((p: any) => p.text ?? "").join("") || null;
     } });
   }
-  const oa = (nombre: string, base: string, token: string, modelos: string[]) => { for (const m of modelos) out.push({ nombre: `${nombre}:${m}`, llamar: async (sis, msj, plazo) => {
+  const oa = (nombre: string, base: string, token: string, modelos: string[]) => { for (const m of modelos) out.push({ nombre: `${nombre}:${m}`, llamar: async (sis, msj, plazo, temp = 0.2) => {
     const r = await conPlazo(`${base}/chat/completions`, { method: "POST", headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
-      body: JSON.stringify({ model: m, max_tokens: 6000, temperature: 0.2, messages: [{ role: "system", content: sis }, { role: "user", content: msj }] }) }, plazo);
+      body: JSON.stringify({ model: m, max_tokens: 6000, temperature: temp, messages: [{ role: "system", content: sis }, { role: "user", content: msj }] }) }, plazo);
     if (!r.ok) { console.error(nombre, m, r.status, (await r.text()).slice(0, 200)); return null; }
     const j = await r.json(); return j?.choices?.[0]?.message?.content || j?.result?.response || null;
   } }); };
@@ -118,7 +118,7 @@ No inventes números de votos, dictámenes ni artículos que la pregunta no menc
 async function expandir(pregunta: string): Promise<string[]> {
   const rapidos = intentos().filter((i) => /^(groq|cerebras)/.test(i.nombre)).concat(intentos().filter((i) => /flash-lite/.test(i.nombre)));
   for (const it of rapidos.slice(0, 4)) {
-    const r = await it.llamar(SIS_EXPANSION, pregunta, 9_000).catch(() => null);
+    const r = await it.llamar(SIS_EXPANSION, pregunta, 9_000, 0).catch(() => null);
     const m = r?.match(/\{[\s\S]*\}/); if (!m) continue;
     try {
       const fr = (JSON.parse(m[0]).frases ?? []).map((x: unknown) => String(x).trim()).filter((x: string) => x.length >= 4 && x.length <= 90);
@@ -137,13 +137,15 @@ async function vectorDe(pregunta: string): Promise<number[] | null> {
 }
 
 const SIS_ORDEN = `Eres un abogado costarricense que filtra resultados de búsqueda. Recibes una PREGUNTA y CANDIDATOS numerados (título y un pasaje).
-Elige los candidatos cuyo pasaje sirve para responder la pregunta: los que resuelven el punto, lo interpretan o lo contradicen. Descarta los que solo comparten palabras.
+Elige los candidatos cuyo pasaje sirve para responder la pregunta: los que resuelven el punto, lo interpretan o lo contradicen. Pon primero los que aplican la misma norma al mismo objeto de la pregunta (por ejemplo, el mismo artículo frente al mismo tipo de acto), aunque resuelvan en sentidos distintos: si hay criterios opuestos, incluye ambos. Descarta los que solo comparten palabras o tratan otra figura.
 Devuelve SOLO JSON {"orden": [números]} del más útil al menos útil, con un máximo de 10. Si ninguno sirve, {"orden": []}.`;
 async function reordenar(pregunta: string, cands: { titulo: string; fuente: string; fecha: string; pasaje: string }[]): Promise<number[] | null> {
   const msj = "PREGUNTA:\n" + pregunta + "\n\nCANDIDATOS:\n" + cands.map((c, i) => `[${i + 1}] ${c.titulo}${c.fecha ? ", " + c.fecha : ""} · ${c.fuente}\n${c.pasaje}`).join("\n\n");
-  const rapidos = intentos().filter((i) => /^(groq|cerebras)/.test(i.nombre)).concat(intentos().filter((i) => /flash-lite/.test(i.nombre)));
-  for (const it of rapidos.slice(0, 3)) {
-    const r = await it.llamar(SIS_ORDEN, msj, 25_000).catch(() => null);
+  // Elegir bien es lo que más pesa en la respuesta: primero el modelo que mejor razona, sin azar.
+  const todosI = intentos();
+  const jueces = [...todosI.filter((i) => i.nombre === "gemini:gemini-flash-latest"), ...todosI.filter((i) => /^(groq|cerebras)/.test(i.nombre))];
+  for (const it of jueces.slice(0, 3)) {
+    const r = await it.llamar(SIS_ORDEN, msj, 30_000, 0).catch(() => null);
     const m = r?.match(/\{[\s\S]*\}/); if (!m) continue;
     try {
       const o = (JSON.parse(m[0]).orden ?? []).map(Number).filter((n: number) => Number.isInteger(n) && n >= 1 && n <= cands.length);
