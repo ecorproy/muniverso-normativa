@@ -9,7 +9,7 @@ import { vectoresGemma } from "../cerebro-vectores/index.ts";
 
 const admin = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!, { auth: { persistSession: false } });
 const json = (o: unknown, status = 200) => new Response(JSON.stringify(o), { status, headers: { "Content-Type": "application/json" } });
-const LIMITE = 140_000;
+const LIMITE = 145_000; // el plan gratuito corta cada llamada a los 150 s
 
 // ---------- Configuración y seguridad ----------
 let cacheCfg: { t: number; v: Record<string, string> } | null = null;
@@ -184,6 +184,87 @@ Reglas obligatorias:
 7. Método para impugnar o defender actos municipales (cuando la pregunta trate de recursos, nulidades, vetos, apelaciones o jerarquía impropia): (a) di qué conducta es (acto concreto, acuerdo, reglamento o disposición general, acto de trámite, omisión) y qué órgano la dictó; (b) aplica primero la NORMA BASE si está entre las fuentes (Código Municipal arts. 162 a 172, en especial las exclusiones del art. 163; Ley General de la Administración Pública arts. 173 a 175), citando su texto; (c) después la jurisprudencia y los dictámenes. Si una fuente resuelve un caso análogo (misma norma, mismo tipo de acto), aplícala y di que es por analogía. Antes de concluir que las fuentes no bastan, comprueba si la norma base resuelve el punto.
 8. Formato: respuesta directa en una o dos frases; luego Fundamento, Argumentación y Conclusión, breves; al final, "Qué aporta cada fuente", una línea por fuente con [F#] y lo que aporta, o "no aporta al punto". Español, sin relleno, sin descargos sobre ser una IA.`;
 
+// ---------- Revisión de la respuesta ----------
+const normT = (s: string) => sinTilde(s).replace(/[«»“”"'`´]/g, "").replace(/\s+/g, " ").trim();
+const palabrasDe = (s: string) => new Set(sinTilde(s).split(/[^a-z0-9ñ]+/).filter((w) => w.length >= 4));
+function oraciones(t: string) { return t.split(/(?<=[.;:])\s+|\n+/).map((x) => x.trim()).filter((x) => x.length > 25); }
+function parecida(cita: string, texto: string): string | null {
+  // La oración del texto que más se parece a una cita mal copiada (≥ 70 % de sus palabras), para reponer el texto exacto.
+  const p = palabrasDe(cita); if (p.size < 4) return null;
+  let mejor: string | null = null, max = 0;
+  for (const o of oraciones(texto)) { const q = palabrasDe(o); let n = 0; for (const w of p) if (q.has(w)) n++; const r = n / p.size; if (r > max && o.length < cita.length * 2.2 + 60) { max = r; mejor = o; } }
+  return max >= 0.7 ? mejor : null;
+}
+const SIS_REVISOR = `Eres un revisor jurídico estricto. Recibes AFIRMACIONES numeradas, cada una con el EXTRACTO de la fuente que cita.
+Para cada afirmación decide si el extracto la sostiene: "si" (lo dice o se sigue directamente), "parcial" (lo dice en parte o con matices que la afirmación omite) o "no" (no lo dice, dice otra cosa o la fuente no trata ese punto).
+Las afirmaciones de que una fuente "no aporta" o "no trata" un punto son "si" salvo que el extracto lo trate.
+Devuelve SOLO JSON {"juicio": [{"n": número, "v": "si"|"parcial"|"no"}]}.`;
+async function revisar(texto: string, fuentes: { pasaje: string }[], textos: string[], t0: number) {
+  const corpus = fuentes.map((f, i) => normT(textos[i] || f.pasaje));
+  const crudo = (i: number) => textos[i] || fuentes[i].pasaje;
+  let corregidas = 0, quitadas = 0;
+  // a) Citas entre comillas: si no están tal cual, se repone el texto exacto de la oración parecida; si no hay, se quita la oración.
+  const lineas = texto.split("\n");
+  for (let li = 0; li < lineas.length; li++) {
+    for (const m of [...lineas[li].matchAll(/["“«]([^"”»\n]{18,600})["”»]/g)]) {
+      const trozos = m[1].split(/\[?…\]?|\.\.\.|\(\.\.\.\)/).map(normT).filter((x) => x.length > 12);
+      if (trozos.length && corpus.some((t) => trozos.every((x) => t.includes(x)))) continue;
+      const refs = [...lineas[li].matchAll(/F(\d{1,2})/g)].map((x) => Number(x[1]) - 1).filter((n) => n >= 0 && n < fuentes.length);
+      const donde = refs.length ? refs : fuentes.map((_, i) => i);
+      const exacta = donde.map((i) => parecida(m[1], crudo(i))).find(Boolean);
+      if (exacta) { lineas[li] = lineas[li].replace(m[1], exacta.replace(/["“”«»]/g, "").replace(/\s+/g, " ").trim()); corregidas++; }
+      else { lineas[li] = lineas[li].split(/(?<=[.;])\s+/).filter((o) => !o.includes(m[1])).join(" "); quitadas++; }
+    }
+  }
+  texto = lineas.join("\n");
+  // b) [F#] que no existen: se quitan.
+  const total = fuentes.length;
+  const inexistentes = [...new Set([...texto.matchAll(/\bF(\d{1,2})\b/g)].map((m) => Number(m[1])).filter((n) => n < 1 || n > total).map((n) => `F${n}`))];
+  for (const f of inexistentes) texto = texto.replace(new RegExp(`\\[?${f}\\]?,?\\s?`, "g"), "");
+  // c) Cada oración con [F#]: otro modelo la contrasta con el extracto de esa fuente.
+  const afirm: { texto: string; refs: number[] }[] = [];
+  for (const o of texto.split(/(?<=[.;:])\s+|\n+/)) {
+    const refs = [...new Set([...o.matchAll(/F(\d{1,2})/g)].map((x) => Number(x[1]) - 1).filter((n) => n >= 0 && n < total))];
+    if (refs.length && o.replace(/\[[^\]]*\]/g, "").trim().length > 30) afirm.push({ texto: o.trim(), refs });
+  }
+  const lote = afirm.slice(0, 22);
+  let juicio: { n: number; v: string }[] = [];
+  if (lote.length && LIMITE - (Date.now() - t0) > 12_000) {
+    const ext = (a: { texto: string; refs: number[] }) => a.refs.map((i) => {
+      const p = palabrasDe(a.texto);
+      const os = oraciones(crudo(i)).map((o) => { const q = palabrasDe(o); let n = 0; for (const w of p) if (q.has(w)) n++; return { o, n }; });
+      return `(F${i + 1}) ` + os.sort((x, y) => y.n - x.n).slice(0, 3).map((x) => x.o.slice(0, 380)).join(" … ");
+    }).join("\n").slice(0, 1100);
+    const msj = lote.map((a, k) => `[${k + 1}] AFIRMACIÓN: ${a.texto}\nEXTRACTO:\n${ext(a)}`).join("\n\n");
+    const t = intentos();
+    const revisores = [...t.filter((i) => /gpt-oss-120b/.test(i.nombre) && /^(groq|cerebras)/.test(i.nombre)), ...t.filter((i) => /^cloudflare:@cf\/openai\/gpt-oss-120b/.test(i.nombre)), ...t.filter((i) => /flash-lite/.test(i.nombre))];
+    for (const it of revisores) {
+      const resta = LIMITE - (Date.now() - t0); if (resta < 8_000) break;
+      const r = await it.llamar(SIS_REVISOR, msj, Math.min(resta - 3_000, 25_000), 0).catch(() => null);
+      const m = r?.match(/\{[\s\S]*\}/); if (!m) continue;
+      try { juicio = (JSON.parse(m[0]).juicio ?? []).filter((x: any) => Number.isInteger(x.n) && /^(si|parcial|no)$/.test(x.v)); if (juicio.length) break; } catch { /* siguiente */ }
+    }
+  }
+  let sinRespaldo = 0, parciales = 0;
+  for (const j of juicio) {
+    const a = lote[j.n - 1]; if (!a) continue;
+    if (j.v === "no") { texto = texto.replace(a.texto, "").replace(/[ \t]{2,}/g, " "); sinRespaldo++; }
+    else if (j.v === "parcial") { texto = texto.replace(a.texto, a.texto + " *(respaldo parcial: revise la fuente)*"); parciales++; }
+  }
+  const revisadas = juicio.length, pendientes = afirm.length - revisadas;
+  texto = texto.replace(/\n{3,}/g, "\n\n").trim();
+  if (sinRespaldo) texto += `\n\n*Revisión: se quitaron ${sinRespaldo} afirmación(es) que sus fuentes no sostenían.*`;
+  if (pendientes > 0) texto += `\n\n*Revisión: ${pendientes} afirmación(es) no se alcanzaron a contrastar con su fuente; verifíquelas.*`;
+  // Recuento final de citas sobre el texto ya corregido.
+  const citas = [...texto.matchAll(/["“«]([^"”»\n]{18,600})["”»]/g)].map((m) => {
+    const trozos = m[1].split(/\[?…\]?|\.\.\.|\(\.\.\.\)/).map(normT).filter((x) => x.length > 12);
+    const donde = trozos.length ? corpus.findIndex((t) => trozos.every((x) => t.includes(x))) : -1;
+    return { cita: m[1].slice(0, 200), verificada: donde >= 0, fuente: donde >= 0 ? `F${donde + 1}` : null };
+  });
+  return { texto, juicio, verificacion: { citas, citas_no_encontradas: citas.filter((c) => !c.verificada).length, fuentes_inexistentes: inexistentes,
+    citas_corregidas: corregidas, citas_quitadas: quitadas, afirmaciones: afirm.length, afirmaciones_revisadas: revisadas, sin_respaldo_quitadas: sinRespaldo, respaldo_parcial: parciales } };
+}
+
 Deno.serve(async (req) => {
   const t0 = Date.now();
   if (req.method !== "POST") return json({ error: "Método no permitido" }, 405);
@@ -319,24 +400,17 @@ Deno.serve(async (req) => {
   let primero = true;
   for (const it of intentos()) {
     const resta = LIMITE - (Date.now() - t0); if (resta < 10_000) break;
-    respuesta = await it.llamar(SISTEMA, mensaje, Math.min(resta, primero ? 95_000 : 45_000)); primero = false;
+    respuesta = await it.llamar(SISTEMA, mensaje, Math.min(resta - 20_000, primero ? 85_000 : 40_000)); primero = false;
     if (respuesta && respuesta.trim().length > 40) { usado = it.nombre; break; }
   }
   if (!respuesta) return json({ error: "Los servicios de IA están ocupados. Intente en unos minutos.", fuentes: fuentes.map(({ pasaje, ...f }) => f) }, 503);
 
-  // 5) Verificar citas y referencias
-  const norm = (s: string) => sinTilde(s).replace(/[«»“”"'`´]/g, "").replace(/\s+/g, " ").trim();
-  const corpus = fuentes.map((f, i) => norm(textos[i] || f.pasaje));
-  const citas = [...respuesta.matchAll(/["“«]([^"”»\n]{18,600})["”»]/g)].map((m) => {
-    const trozos = m[1].split(/\[?…\]?|\.\.\.|\(\.\.\.\)/).map(norm).filter((x) => x.length > 12);
-    const donde = trozos.length ? corpus.findIndex((t) => trozos.every((x) => t.includes(x))) : -1;
-    return { cita: m[1].slice(0, 200), verificada: donde >= 0, fuente: donde >= 0 ? `F${donde + 1}` : null };
-  });
-  const refs = [...new Set([...respuesta.matchAll(/\bF(\d{1,2})\b/g)].map((m) => Number(m[1])))];
-  const inexistentes = refs.filter((n) => n < 1 || n > fuentes.length).map((n) => `F${n}`);
+  // 5) Revisar la respuesta antes de entregarla: citas exactas, [F#] existentes y cada afirmación sostenida por su fuente.
+  const rev = await revisar(respuesta, fuentes, textos, t0);
   return json({
-    respuesta, proveedor: usado, segundos: Math.round((Date.now() - t0) / 1000),
+    respuesta: rev.texto, proveedor: usado, segundos: Math.round((Date.now() - t0) / 1000),
     fuentes: fuentes.map(({ pasaje, ...f }) => f),
-    verificacion: { citas, citas_no_encontradas: citas.filter((c) => !c.verificada).length, fuentes_inexistentes: inexistentes },
+    verificacion: rev.verificacion,
+    ...(esPrueba && b?.con_pasajes ? { pasajes: fuentes.map((f) => f.pasaje), original: respuesta, juicio: rev.juicio } : {}),
   });
 });
