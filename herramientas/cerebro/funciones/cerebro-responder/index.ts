@@ -53,7 +53,7 @@ function intentos(): Intento[] {
     out.push({ nombre: "gemini:" + m, llamar: async (sis, msj, plazo) => {
       const r = await conPlazo(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, { method: "POST",
         headers: { "Content-Type": "application/json", "x-goog-api-key": k },
-        body: JSON.stringify({ systemInstruction: { parts: [{ text: sis }] }, generationConfig: { maxOutputTokens: 6000, temperature: 0.2 }, contents: [{ role: "user", parts: [{ text: msj }] }] }) }, plazo);
+        body: JSON.stringify({ systemInstruction: { parts: [{ text: sis }] }, generationConfig: { maxOutputTokens: 8000, temperature: 0.2, thinkingConfig: { thinkingBudget: 2048 } }, contents: [{ role: "user", parts: [{ text: msj }] }] }) }, plazo);
       if (!r.ok) { console.error("gemini", m, r.status, (await r.text()).slice(0, 200)); return null; }
       const j = await r.json(); return (j?.candidates?.[0]?.content?.parts ?? []).filter((p: any) => !p.thought).map((p: any) => p.text ?? "").join("") || null;
     } });
@@ -114,7 +114,8 @@ Reglas obligatorias:
 3. Las citas textuales van entre comillas "…" y deben copiar exactamente palabras de la fuente; luego, entre paréntesis, la fuente: ("…" (F2)). Si no puedes copiar exacto, parafrasea sin comillas.
 4. Terminología costarricense: "Sala Constitucional" (nunca "Sala IV"), "recurso de amparo", "acto administrativo", "empleo público", "jerarca impropio".
 5. Los pasajes son extractos: lee todas las fuentes antes de concluir que algo no consta. Si dos fuentes dicen cosas distintas, señálalo y no lo resuelvas por tu cuenta. Advierte si una fuente es antigua o si su vigencia no consta.
-6. Formato: respuesta directa en una o dos frases; luego Fundamento, Argumentación y Conclusión, breves. Español, sin relleno, sin descargos sobre ser una IA.`;
+6. Antes de concluir, examina cada fuente por separado. Si una fuente resuelve el punto de manera distinta a otra (por ejemplo, una admite lo que otra declara inadmisible), tu respuesta debe decirlo y explicar de qué depende la diferencia (objeto, hechos, norma o época).
+7. Formato: respuesta directa en una o dos frases; luego Fundamento, Argumentación y Conclusión, breves; al final, "Qué aporta cada fuente", una línea por fuente con [F#] y lo que aporta, o "no aporta al punto". Español, sin relleno, sin descargos sobre ser una IA.`;
 
 Deno.serve(async (req) => {
   const t0 = Date.now();
@@ -169,9 +170,10 @@ Deno.serve(async (req) => {
 
   // 4) Responder
   let respuesta: string | null = null, usado = "";
+  let primero = true;
   for (const it of intentos()) {
     const resta = LIMITE - (Date.now() - t0); if (resta < 10_000) break;
-    respuesta = await it.llamar(SISTEMA, mensaje, Math.min(resta, 60_000));
+    respuesta = await it.llamar(SISTEMA, mensaje, Math.min(resta, primero ? 95_000 : 45_000)); primero = false;
     if (respuesta && respuesta.trim().length > 40) { usado = it.nombre; break; }
   }
   if (!respuesta) return json({ error: "Los servicios de IA están ocupados. Intente en unos minutos.", fuentes: fuentes.map(({ pasaje, ...f }) => f) }, 503);
