@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-852324"
 descargado: "2026-12-08"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Alcaldía; Concejo Municipal"
 
 ---
 # Resolución N.° 267-2018 — Tribunal Contencioso Administrativo Sección III
