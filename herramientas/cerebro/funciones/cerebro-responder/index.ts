@@ -337,12 +337,14 @@ Deno.serve(async (req) => {
     const rutasL = [...new Set(((subs ?? []) as any[]).flatMap((x) => (x.rutas ?? []).slice(0, 80)))];
     if (rutasL.length) {
       const { data: cerca } = await admin.rpc("cerebro_pasajes", { rutas: rutasL, consulta_emb: JSON.stringify(vec), por_doc: 1 });
-      const mejores = ((cerca ?? []) as any[]).sort((a, b) => a.dist - b.dist).slice(0, 8).map((x) => x.ruta);
+      const mejores = ((cerca ?? []) as any[]).sort((a, b) => a.dist - b.dist).slice(0, 4).map((x) => x.ruta);
       if (mejores.length) {
         const { data: filas } = await admin.from("cerebro_docs").select("ruta, fuente, serie, titulo, numero, fecha, materia, municipalidad, estado, enlace, extracto").in("ruta", mejores);
         const porRuta = new Map(((filas ?? []) as any[]).map((d) => [d.ruta, d]));
         const linea = mejores.map((r) => porRuta.get(r)).filter(Boolean);
-        docs = [...linea, ...docs.filter((d) => !mejores.includes(d.ruta))];
+        // Medido (banco2): ponerlas al frente desplazaba lo mejor de la búsqueda; entran después de los 8 primeros.
+        const resto = docs.filter((d) => !mejores.includes(d.ruta));
+        docs = esPrueba && b?.sin_lineas ? docs : [...resto.slice(0, 8), ...linea, ...resto.slice(8)];
       }
     }
   }
