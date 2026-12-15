@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-730930"
 descargado: "2026-12-07"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Empleo público municipal; Código de Trabajo; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Empleo público municipal; Código de Trabajo; Credenciales y cargos de elección popular"
 
 ---
 # Resolución N.° 441-2017 — Tribunal Contencioso Administrativo Sección III
