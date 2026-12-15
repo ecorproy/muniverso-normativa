@@ -16,7 +16,7 @@ descriptores: "Acto administrativo, Apelación de acuerdo municipal, Apelación 
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-730970"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Gestión ambiental; Concejo Municipal; Ordenamiento territorial y urbanismo"
+fondo: "Veto y recursos contra acuerdos; Gestión ambiental; Ordenamiento territorial y urbanismo; Concejo Municipal"
 
 ---
 # Resolución N.° 489-2017 — Tribunal Contencioso Administrativo Sección III

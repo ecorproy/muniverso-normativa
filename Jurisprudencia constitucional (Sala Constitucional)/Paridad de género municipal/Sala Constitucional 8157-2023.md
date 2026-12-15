@@ -14,7 +14,7 @@ descriptores: "ACCIÓN DE INCONSTITUCIONALIDAD, MUNICIPALIDAD., Alternancia en e
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1188521"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Paridad y participación política; Alcaldía; Autonomía y régimen municipal; Amparo electoral y derechos políticos; Credenciales y cargos de elección popular"
+fondo: "Paridad y participación política; Alcaldía; Autonomía y régimen municipal; Credenciales y cargos de elección popular; Amparo electoral y derechos políticos"
 
 ---
 # Resolución N.° 8157-2023 — Sala Constitucional
