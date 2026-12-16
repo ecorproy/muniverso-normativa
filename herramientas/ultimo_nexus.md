@@ -1,3 +1,43 @@
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 470-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 317-2012.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 316-2003.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 45-2018.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 270-2009.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra acuerdos del Concejo/Sala Constitucional 6506-1998.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 278-2023.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra acuerdos del Concejo/Sala Constitucional 625-1993.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra acuerdos del Concejo/Sala Constitucional 928-2005.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos del alcalde/TCA Sección I 368-2009.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 111-2017.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 456-2016.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 17-2014.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 33-2021.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 95-2023.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 4160-2010.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 382-2015.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección I 292-2005.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 264-2022.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 114-2020.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra acuerdos del Concejo/Sala Constitucional 13373-2006.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 502-2017.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 678-2008.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 57-2009.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 336-2007.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección II 365-2005.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección I 14-2006.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 894-2002.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección I 355-2009.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra acuerdos del Concejo/Sala Constitucional 14755-2004.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 632-2018.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 367-2013.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 1141-2008.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 391-2005.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 121-2005.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 553-2014.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 295-2014.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 274-2013.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra acuerdos del Concejo/Sala Constitucional 2520-2007.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra acuerdos del Concejo/Sala Constitucional 5117-1998.md
 
-Sentencias nuevas: 0
-Fin: search: respondió 404
+Sentencias nuevas: 40
+Fin: límite de la tanda
