@@ -8,7 +8,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Credenciales y cargos de elección popular | 363 |
 | Concejo Municipal | 235 |
 | Alcaldía | 137 |
-| Control interno, probidad y transparencia | 103 |
+| Control interno, probidad y transparencia | 104 |
 | Partidos y procesos internos | 89 |
 | Paridad y participación política | 82 |
 | Amparo electoral y derechos políticos | 47 |
@@ -774,7 +774,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0025-E1-2009](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%200025-E1-2009.md)
 - [Resolución TSE 0006-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200006-M-2001.md)
 
-## Control interno, probidad y transparencia (103)
+## Control interno, probidad y transparencia (104)
 
 - [Resolución TSE 8370-M-2018](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%208370-M-2018.md)
 - [Resolución TSE 8197-M-2015](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%208197-M-2015.md)
@@ -812,6 +812,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 3394-M-SE-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203394-M-SE-2026.md)
 - [Resolución TSE 3393-M-2007](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203393-M-2007.md)
 - [Resolución TSE 3388-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203388-M-2008.md)
+- [Resolución TSE 3206-M-2006](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%203206-M-2006.md)
 - [Resolución TSE 2932-M-2004](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202932-M-2004.md)
 - [Resolución TSE 2910-E-2004](Alcaldías/Resolución%20TSE%202910-E-2004.md)
 - [Resolución TSE 2696-M-2006](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%202696-M-2006.md)
