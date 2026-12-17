@@ -16,7 +16,7 @@ descriptores: "Apelación de acuerdo municipal"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-420153"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Alcaldía; Concejo Municipal"
 ---
 # Resolución N.° 734-2008 — Tribunal Contencioso Administrativo Sección III
 

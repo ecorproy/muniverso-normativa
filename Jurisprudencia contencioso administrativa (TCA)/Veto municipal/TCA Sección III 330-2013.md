@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-586153"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Alcaldía; Concejo Municipal"
 
 ---
 # Resolución N.° 330-2013 — Tribunal Contencioso Administrativo Sección III
