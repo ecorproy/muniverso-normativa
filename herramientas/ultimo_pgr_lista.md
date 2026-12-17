@@ -1,8 +1,8 @@
-# Dictámenes de la PGR por lista · 2026-12-14
+# Dictámenes de la PGR por lista · 2026-12-17
 
-Origen: Listas anuales de dictámenes de la PGR 2014-2026 (https://www.pgr.go.cr/servicios/pronunciamientos/), filtradas por relación con el régimen municipal; 2019 revisada a mano, los demás años clasificados por descriptores
+Origen: Listas anuales de dictámenes de la PGR 2014-2026 (https://www.pgr.go.cr/servicios/pronunciamientos/), filtradas por relación con el régimen municipal; 2019 revisada a mano, los demás años clasificados por descriptores; 17-12-2026: línea sobre integración de órganos colegiados citada en PGR C-066-2026 (comités cantonales de deportes), ids verificados en SINALEVI
 
-Pedidos: 461. Bajados: 457. Ya estaban: 2. Pendientes: 2.
+Pedidos: 475. Bajados: 470. Ya estaban: 3. Pendientes: 2.
 
 ## Fallas
 

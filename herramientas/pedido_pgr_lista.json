@@ -1,5 +1,5 @@
 {
- "origen": "Listas anuales de dictámenes de la PGR 2014-2026 (https://www.pgr.go.cr/servicios/pronunciamientos/), filtradas por relación con el régimen municipal; 2019 revisada a mano, los demás años clasificados por descriptores",
+ "origen": "Listas anuales de dictámenes de la PGR 2014-2026 (https://www.pgr.go.cr/servicios/pronunciamientos/), filtradas por relación con el régimen municipal; 2019 revisada a mano, los demás años clasificados por descriptores; 17-12-2026: línea sobre integración de órganos colegiados citada en PGR C-066-2026 (comités cantonales de deportes), ids verificados en SINALEVI",
  "dictamenes": [
   {
    "id": "20979",
@@ -3227,6 +3227,104 @@
    "carpeta": "18 Seguridad y gestión del riesgo",
    "materia": "Seguridad y gestión del riesgo",
    "temas": "Proyecto de ley 24.529 (reforma de la Ley 5482, la Ley 7410 y el Código Municipal para el fortalecimiento de la seguridad pública)"
+  },
+  {
+   "id": "1933",
+   "numero": "C-136-1988",
+   "carpeta": "04 Organización administrativa",
+   "materia": "Organización administrativa",
+   "temas": "Integración de órganos colegiados; cuórum estructural; Integración del órgano colegiado con el número de miembros previsto en la ley como requisito para ejercer la competencia"
+  },
+  {
+   "id": "4189",
+   "numero": "C-195-1990",
+   "carpeta": "04 Organización administrativa",
+   "materia": "Organización administrativa",
+   "temas": "Integración de órganos colegiados; cuórum estructural; Posibilidad de sesionar: primero la integración del órgano; órgano no integrado no ejerce competencia y sus actos no son válidos"
+  },
+  {
+   "id": "7799",
+   "numero": "C-015-1997",
+   "carpeta": "04 Organización administrativa",
+   "materia": "Organización administrativa",
+   "temas": "Integración de órganos colegiados; cuórum estructural; No hay integración correcta en vacancia ni si el nombramiento de un miembro es inválido"
+  },
+  {
+   "id": "2103",
+   "numero": "C-025-1997",
+   "carpeta": "04 Organización administrativa",
+   "materia": "Organización administrativa",
+   "temas": "Integración de órganos colegiados; cuórum estructural; El colegio solo existe si están investidos todos sus miembros; falta de uno sin suplente: inexistencia del colegio"
+  },
+  {
+   "id": "6517",
+   "numero": "C-055-1997",
+   "carpeta": "04 Organización administrativa",
+   "materia": "Organización administrativa",
+   "temas": "Integración de órganos colegiados; cuórum estructural; Falta de nombramiento de un miembro de la Junta Directiva del Banco Central: acuerdos absolutamente nulos por vicio en el sujeto"
+  },
+  {
+   "id": "8047",
+   "numero": "C-185-1999",
+   "carpeta": "04 Organización administrativa",
+   "materia": "Organización administrativa",
+   "temas": "Integración de órganos colegiados; cuórum estructural; Integración plena como presupuesto del funcionamiento válido del órgano colegiado"
+  },
+  {
+   "id": "10522",
+   "numero": "OJ-081-2001",
+   "carpeta": "04 Organización administrativa",
+   "materia": "Organización administrativa",
+   "temas": "Integración de órganos colegiados; cuórum estructural; Integración plena como presupuesto del funcionamiento válido del órgano colegiado"
+  },
+  {
+   "id": "10428",
+   "numero": "C-138-2001",
+   "carpeta": "04 Organización administrativa",
+   "materia": "Organización administrativa",
+   "temas": "Integración de órganos colegiados; cuórum estructural; Cuórum estructural presupone un colegio constituido con la investidura de todos sus miembros"
+  },
+  {
+   "id": "13241",
+   "numero": "C-224-2005",
+   "carpeta": "04 Organización administrativa",
+   "materia": "Organización administrativa",
+   "temas": "Integración de órganos colegiados; cuórum estructural; Junta Directiva de la ARESEP no puede actuar si no está integrada; impedimento legítimo como eximente de responsabilidad"
+  },
+  {
+   "id": "14249",
+   "numero": "C-349-2006",
+   "carpeta": "04 Organización administrativa",
+   "materia": "Organización administrativa",
+   "temas": "Integración de órganos colegiados; cuórum estructural; Ausencia de integración completa sin suplencia legal: vicio en la constitución del órgano"
+  },
+  {
+   "id": "16684",
+   "numero": "C-100-2011",
+   "carpeta": "04 Organización administrativa",
+   "materia": "Organización administrativa",
+   "temas": "Integración de órganos colegiados; cuórum estructural; Ausencia de integración completa sin suplencia legal: vicio en la constitución del órgano"
+  },
+  {
+   "id": "17693",
+   "numero": "C-094-2013",
+   "carpeta": "04 Organización administrativa",
+   "materia": "Organización administrativa",
+   "temas": "Integración de órganos colegiados; cuórum estructural; Debida integración como primer requisito del sujeto para la validez del acto colegiado"
+  },
+  {
+   "id": "18289",
+   "numero": "C-261-2014",
+   "carpeta": "04 Organización administrativa",
+   "materia": "Organización administrativa",
+   "temas": "Integración de órganos colegiados; cuórum estructural; Acuerdos adoptados sin debida integración carecen de validez; conversión del acto (art. 189 LGAP)"
+  },
+  {
+   "id": "24573",
+   "numero": "OJ-096-2024",
+   "carpeta": "04 Organización administrativa",
+   "materia": "Organización administrativa",
+   "temas": "Integración de órganos colegiados; cuórum estructural; JUDESUR: competencias sustantivas no se ejercen si el órgano no está debidamente conformado"
   }
  ],
  "corrida": 2
