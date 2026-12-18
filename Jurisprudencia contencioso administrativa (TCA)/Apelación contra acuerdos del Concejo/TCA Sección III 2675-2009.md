@@ -16,7 +16,7 @@ descriptores: "Mercado municipal, Municipalidad de Cartago, Recurso de apelació
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-459661"
 descargado: "2026-12-17"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Alcaldía; Servicios municipales"
+fondo: "Veto y recursos contra acuerdos; Servicios municipales; Alcaldía"
 
 ---
 # Resolución N.° 2675-2009 — Tribunal Contencioso Administrativo Sección III

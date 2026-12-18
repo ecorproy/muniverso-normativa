@@ -16,7 +16,7 @@ descriptores: "Acto administrativo municipal, Acto administrativo, Régimen impu
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-443339"
 descargado: "2026-12-15"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo; Legalidad, reglamentos y procedimiento; Concejo Municipal; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo; Legalidad, reglamentos y procedimiento; Concejo Municipal; Tributación municipal"
 
 ---
 # Resolución N.° 138-2009 — Tribunal Contencioso Administrativo Sección II
