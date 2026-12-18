@@ -16,7 +16,7 @@ descriptores: "Recurso jerárquico impropio, Alcalde municipal, Licitación abre
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-955488"
 descargado: "2026-12-15"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Contratación pública; Alcaldía; Legalidad, reglamentos y procedimiento; Infraestructura vial y obra pública"
+fondo: "Veto y recursos contra acuerdos; Contratación pública; Legalidad, reglamentos y procedimiento; Alcaldía; Infraestructura vial y obra pública"
 
 ---
 # Resolución N.° 625-2019 — Tribunal Contencioso Administrativo Sección III

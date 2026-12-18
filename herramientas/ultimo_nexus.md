@@ -1,47 +1,44 @@
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 38-2015.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 4668-2004.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 6729-2016.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 5997-2006.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 2072-2002.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos del alcalde/TCA Sección III 99-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 168-2014.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 197-2015.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 11803-2007.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 260-2012.md
-(pausa de 2 minutos: document: sin conexión (timed out))
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 219-2014.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 319-2012.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 377-2012.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 375-2011.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 2588-2002.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 101-2015.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 11644-2000.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 2055-2006.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 92-2014.md
-(pausa de 2 minutos: document: sin conexión (timed out))
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 14-2015.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 205-2014.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 10621-2005.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 629-2004.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 5608-2000.md
-(pausa de 2 minutos: document: sin conexión (timed out))
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 120-2015.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 400-2014.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 2894-2010.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 18540-2007.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 2947-2001.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 2447-2001.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 5351-2000.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 13475-2005.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 2075-2003.md
-(pausa de 2 minutos: document: sin conexión (timed out))
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 193-2014.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 263-2000.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos del alcalde/Sala Segunda de la Corte 885-2010.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 9992-2006.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 310-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 441-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 202-2014.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 139-2014.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 462-2011.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 430-2011.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 435-2013.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 290-2012.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 185-2014.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 515-2013.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 10882-2002.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 363-2014.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos del alcalde/TCA Sección III 356-2014.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 10777-2002.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 268-2002.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 8485-2001.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 220-2008.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 264-2015.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 6070-2000.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 187-2013.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 297-2014.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos del alcalde/Sala Segunda de la Corte 560-2013.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos del alcalde/Sala Segunda de la Corte 313-2013.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos del alcalde/Sala Segunda de la Corte 297-2013.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos del alcalde/Sala Segunda de la Corte 149-2013.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos del alcalde/Sala Segunda de la Corte 144-2013.md
+- Jurisprudencia de casación (Sala Primera)/Apelación contra actos del alcalde/Sala Primera de la Corte 1043-2025.md
+- Jurisprudencia de casación (Sala Primera)/Apelación contra actos del alcalde/Sala Primera de la Corte 1044-2025.md
+- Jurisprudencia de casación (Sala Primera)/Apelación contra actos del alcalde/Sala Primera de la Corte 1884-2025.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos del alcalde/Sala Segunda de la Corte 107-2013.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos del alcalde/Sala Segunda de la Corte 99-2013.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 2232-2026.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos del alcalde/Sala Segunda de la Corte 1136-2013.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos del alcalde/Tribunal de Trabajo Sección IV 583-2006.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 243-2017.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 7906-2005.md
+- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 22335-2020.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 560-2018.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos del alcalde/TCA Sección III 551-2020.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 9007-2025.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 383-2013.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 424-2012.md
+- Jurisprudencia judicial (NexusPJ)/Apelación contra actos del alcalde/Tribunal de Apelación Civil y Trabajo Puntarenas Sede Puntarenas Materia Laboral 15-2023.md
 
 Sentencias nuevas: 40
 Fin: límite de la tanda
