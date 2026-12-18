@@ -16,7 +16,7 @@
   "tipo": "Ley",
   "numero": "74",
   "solo_vigentes": true,
-  "ultimo": "sin coincidencia única en SINALEVI: Reglamento 74 Reforma Reglamento para la rendición de caucionaes de los fu; Resolución 74 Se establece en 7,97% anual la tasa de interés tanto a cargo; Reglamento municipal 74 Reglamento de fiscalización, regulación y comercialización d; Reglamento municipal 74 Reglamento de caja chica Comité Cantonal de Deportes y Recre; Reglamento municipal 74 Reglamento de cajas chicas; Reglamento municipal 74 Reglamento para el procedimiento de decomisos de mercadería "
+  "ultimo": "sin coincidencia única en SINALEVI: Resolución 74 Actualiza el precio máximo al consumidor del Calzado Escolar; Reglamento 74 Reforma Reglamento para la rendición de caucionaes de los fu; Resolución 74 Se establece en 7,97% anual la tasa de interés tanto a cargo; Reglamento municipal 74 Reglamento de fiscalización, regulación y comercialización d; Reglamento municipal 74 Reglamento de caja chica Comité Cantonal de Deportes y Recre; Reglamento municipal 74 Reglamento de cajas chicas"
  },
  {
   "tipo": "Ley",
@@ -67,29 +67,5 @@
   "solo_vigentes": true,
   "prioridad": "Seguridad Municipal 360°",
   "ultimo": "texto vacío"
- },
- {
-  "tipo": "Ley",
-  "numero": "176",
-  "carpeta": "Tributario",
-  "nombre_contiene": "Timbre Forense",
-  "solo_vigentes": false,
-  "prioridad": "expediente 25.950 (Dirección Nacional de Notariado y timbres)"
- },
- {
-  "tipo": "Ley",
-  "numero": "8795",
-  "carpeta": "Civil",
-  "nombre_contiene": "Notarial",
-  "solo_vigentes": false,
-  "prioridad": "expediente 25.950 (Dirección Nacional de Notariado y timbres)"
- },
- {
-  "tipo": "Ley",
-  "numero": "7097",
-  "carpeta": "Administrativo",
-  "nombre_contiene": "Presupuesto",
-  "solo_vigentes": false,
-  "prioridad": "expediente 25.950 (Dirección Nacional de Notariado y timbres)"
  }
 ]
