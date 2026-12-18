@@ -1,44 +1,21 @@
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 139-2014.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 462-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 430-2011.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 15036-2009.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 2768-2004.md
 (pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 435-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 290-2012.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 185-2014.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 515-2013.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 10882-2002.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 363-2014.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos del alcalde/TCA Sección III 356-2014.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 10777-2002.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 268-2002.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 8485-2001.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 220-2008.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 264-2015.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 6070-2000.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 187-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 297-2014.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos del alcalde/Sala Segunda de la Corte 560-2013.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos del alcalde/Sala Segunda de la Corte 313-2013.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos del alcalde/Sala Segunda de la Corte 297-2013.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos del alcalde/Sala Segunda de la Corte 149-2013.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos del alcalde/Sala Segunda de la Corte 144-2013.md
-- Jurisprudencia de casación (Sala Primera)/Apelación contra actos del alcalde/Sala Primera de la Corte 1043-2025.md
-- Jurisprudencia de casación (Sala Primera)/Apelación contra actos del alcalde/Sala Primera de la Corte 1044-2025.md
-- Jurisprudencia de casación (Sala Primera)/Apelación contra actos del alcalde/Sala Primera de la Corte 1884-2025.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos del alcalde/Sala Segunda de la Corte 107-2013.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos del alcalde/Sala Segunda de la Corte 99-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 2232-2026.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos del alcalde/Sala Segunda de la Corte 1136-2013.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos del alcalde/Tribunal de Trabajo Sección IV 583-2006.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 243-2017.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 7906-2005.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 22335-2020.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 560-2018.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos del alcalde/TCA Sección III 551-2020.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 9007-2025.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 383-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 424-2012.md
-- Jurisprudencia judicial (NexusPJ)/Apelación contra actos del alcalde/Tribunal de Apelación Civil y Trabajo Puntarenas Sede Puntarenas Materia Laboral 15-2023.md
-
-Sentencias nuevas: 40
-Fin: límite de la tanda
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 5888-2013.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 25753-2022.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 10801-2023.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 22784-2024.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 92240-2022.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 14944-2011.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 7657-1999.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 259-1999.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 319-2003.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 258-1999.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 5614-2018.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 5668-1995.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 4637-1999.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 7607-2001.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
