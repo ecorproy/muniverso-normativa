@@ -14,27 +14,27 @@ Quedaron fuera de esta carpeta, para revisión manual, los criterios sobre proce
 
 `numero`, `nombre`, `tipo`, `fecha`, `anio`, `asunto`, `destinatario` (cargo), `materia`, `leyes_citadas`, `pgr_citada`, `votos_citados`, `municipalidad`, `ente_emisor`, `anonimizado`, `incorporado`, `fuente`. La materia, las citas y la fecha se extraen del texto de forma automática.
 
-## Contenido (261 documentos)
+## Contenido (327 documentos)
 
 - 2024: 92
 - 2025: 91
-- 2026: 78
+- 2026: 144
 
 ### Por materia
 
-- Empleo público: 93
-- Concejo Municipal y procedimiento: 78
-- Reglamentos municipales: 50
-- Bienes y dominio público: 31
+- Empleo público: 109
+- Concejo Municipal y procedimiento: 100
+- Reglamentos municipales: 56
+- Bienes y dominio público: 42
+- Convenios: 41
+- Tributos municipales: 39
+- Contratación pública: 35
 - General: 30
-- Contratación pública: 29
-- Convenios: 27
-- Tributos municipales: 25
-- Urbanismo y construcción: 23
-- Procesos judiciales: 15
-- Comité de Deportes: 12
-- Subvenciones y transferencias: 12
-- Ambiente y residuos: 9
+- Urbanismo y construcción: 29
+- Ambiente y residuos: 19
+- Subvenciones y transferencias: 19
+- Procesos judiciales: 18
+- Comité de Deportes: 13
+- Seguridad ciudadana: 7
 - Consulta legislativa: 6
-- Información pública y datos personales: 2
-- Seguridad ciudadana: 1
+- Información pública y datos personales: 5
