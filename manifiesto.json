@@ -1,0 +1,94 @@
+{
+ "version": "2026-12-18",
+ "dims": 256,
+ "archivos": {
+  "docs.tsv": {
+   "bytes": 1437170,
+   "sha256": "6002db238a51f63622ce7e74e601a4b5e6e42c3767bffa7d331c39547d54516d",
+   "partes": [
+    {
+     "nombre": "docs.tsv.00.gz",
+     "bytes": 143927
+    }
+   ]
+  },
+  "docvec.bin": {
+   "bytes": 3182080,
+   "sha256": "8e0da466ad5caad6669b14ea4a4462edefd221d146ee5323e4bee46445d5accc",
+   "partes": [
+    {
+     "nombre": "docvec.bin.00.gz",
+     "bytes": 2526109
+    }
+   ]
+  },
+  "fragdoc.bin": {
+   "bytes": 548488,
+   "sha256": "bce00aca6ce20b9628079386947a300f200a6cf5a621a8c36b0e1d46956b6be0",
+   "partes": [
+    {
+     "nombre": "fragdoc.bin.00.gz",
+     "bytes": 33421
+    }
+   ]
+  },
+  "fragoff.bin": {
+   "bytes": 548492,
+   "sha256": "a691e0a338630cfcf55b2f09dc0e34d5a6bb197e7d96e3aa64574b5f9f9046c4",
+   "partes": [
+    {
+     "nombre": "fragoff.bin.00.gz",
+     "bytes": 460386
+    }
+   ]
+  },
+  "fragtxt.bin": {
+   "bytes": 174202127,
+   "sha256": "2d57941c9e229149273d777a7f73df5e289a4d802d3cede74eac404ecb91f10e",
+   "partes": [
+    {
+     "nombre": "fragtxt.bin.00.gz",
+     "bytes": 11714567
+    },
+    {
+     "nombre": "fragtxt.bin.01.gz",
+     "bytes": 11531906
+    },
+    {
+     "nombre": "fragtxt.bin.02.gz",
+     "bytes": 12112384
+    },
+    {
+     "nombre": "fragtxt.bin.03.gz",
+     "bytes": 11230637
+    },
+    {
+     "nombre": "fragtxt.bin.04.gz",
+     "bytes": 1871996
+    }
+   ]
+  },
+  "fragvec.bin": {
+   "bytes": 35103232,
+   "sha256": "582ac2cf0b90b4e5e5b208c3ad3d12ac8a0ab010278130f0154b7653d057dc50",
+   "partes": [
+    {
+     "nombre": "fragvec.bin.00.gz",
+     "bytes": 28045316
+    }
+   ]
+  },
+  "lineas.json": {
+   "bytes": 712415,
+   "sha256": "45999c05c9144b0a09f2f2a7d6f22f055614a173dff51629435b64fb734fab97",
+   "partes": [
+    {
+     "nombre": "lineas.json.00.gz",
+     "bytes": 157346
+    }
+   ]
+  }
+ },
+ "frags": 137122,
+ "docs": 12430
+}
