@@ -1,123 +1,83 @@
 [
  {
   "tipo": "Ley",
-  "numero": "10352",
-  "carpeta": "Servicios públicos",
-  "nombre_contiene": "Cirujanos",
-  "prioridad": "expediente 25.950 (colegios profesionales)"
- },
- {
-  "tipo": "Ley",
   "numero": "10191",
   "carpeta": "Servicios públicos",
   "nombre_contiene": "Optometr",
-  "prioridad": "expediente 25.950 (colegios profesionales)"
- },
- {
-  "tipo": "Ley",
-  "numero": "10184",
-  "carpeta": "Servicios públicos",
-  "nombre_contiene": "Movimiento Humano",
-  "prioridad": "expediente 25.950 (colegios profesionales)"
+  "prioridad": "expediente 25.950 (colegios profesionales)",
+  "ultimo": "sin coincidencia única en SINALEVI: "
  },
  {
   "tipo": "Ley",
   "numero": "9614",
   "carpeta": "Servicios públicos",
   "nombre_contiene": "Ciencias Pol",
-  "prioridad": "expediente 25.950 (colegios profesionales)"
- },
- {
-  "tipo": "Ley",
-  "numero": "8989",
-  "carpeta": "Servicios públicos",
-  "nombre_contiene": "Terapeutas",
-  "prioridad": "expediente 25.950 (colegios profesionales)"
+  "prioridad": "expediente 25.950 (colegios profesionales)",
+  "ultimo": "sin coincidencia única en SINALEVI: "
  },
  {
   "tipo": "Ley",
   "numero": "8974",
   "carpeta": "Servicios públicos",
   "nombre_contiene": "Sociolog",
-  "prioridad": "expediente 25.950 (colegios profesionales)"
+  "prioridad": "expediente 25.950 (colegios profesionales)",
+  "ultimo": "sin coincidencia única en SINALEVI: "
  },
  {
   "tipo": "Ley",
   "numero": "8863",
   "carpeta": "Servicios públicos",
   "nombre_contiene": "Orientaci",
-  "prioridad": "expediente 25.950 (colegios profesionales)"
+  "prioridad": "expediente 25.950 (colegios profesionales)",
+  "ultimo": "sin coincidencia única en SINALEVI: "
  },
  {
   "tipo": "Ley",
   "numero": "8831",
   "carpeta": "Servicios públicos",
   "nombre_contiene": "Criminolog",
-  "prioridad": "expediente 25.950 (colegios profesionales)"
+  "prioridad": "expediente 25.950 (colegios profesionales)",
+  "ultimo": "sin coincidencia única en SINALEVI: "
  },
  {
   "tipo": "Ley",
   "numero": "8412",
   "carpeta": "Servicios públicos",
   "nombre_contiene": "Quimic",
-  "prioridad": "expediente 25.950 (colegios profesionales)"
+  "prioridad": "expediente 25.950 (colegios profesionales)",
+  "ultimo": "sin coincidencia única en SINALEVI: "
  },
  {
   "tipo": "Ley",
   "numero": "7912",
   "carpeta": "Servicios públicos",
   "nombre_contiene": "Quiropr",
-  "prioridad": "expediente 25.950 (colegios profesionales)"
- },
- {
-  "tipo": "Ley",
-  "numero": "689",
-  "carpeta": "Servicios públicos",
-  "nombre_contiene": "Timbre M",
-  "prioridad": "expediente 25.950 (colegios profesionales)"
+  "prioridad": "expediente 25.950 (colegios profesionales)",
+  "ultimo": "sin coincidencia única en SINALEVI: "
  },
  {
   "tipo": "Ley",
   "numero": "6663",
   "carpeta": "Servicios públicos",
   "nombre_contiene": "Contadores P",
-  "prioridad": "expediente 25.950 (colegios profesionales)"
- },
- {
-  "tipo": "Ley",
-  "numero": "6614",
-  "carpeta": "Servicios públicos",
-  "nombre_contiene": "Contador Privado",
-  "prioridad": "expediente 25.950 (colegios profesionales)"
- },
- {
-  "tipo": "Ley",
-  "numero": "5527",
-  "carpeta": "Servicios públicos",
-  "nombre_contiene": "Periodistas",
-  "prioridad": "expediente 25.950 (colegios profesionales)"
- },
- {
-  "tipo": "Ley",
-  "numero": "5361",
-  "carpeta": "Servicios públicos",
-  "nombre_contiene": "Colegio Federado",
   "prioridad": "expediente 25.950 (colegios profesionales)",
-  "aceptar_reforma": true
+  "ultimo": "sin coincidencia única en SINALEVI: "
  },
  {
   "tipo": "Ley",
   "numero": "5230",
   "carpeta": "Servicios públicos",
   "nombre_contiene": "Geolog",
-  "prioridad": "expediente 25.950 (colegios profesionales)"
+  "prioridad": "expediente 25.950 (colegios profesionales)",
+  "ultimo": "sin coincidencia única en SINALEVI: "
  },
  {
   "tipo": "Ley",
   "numero": "4294",
   "carpeta": "Servicios públicos",
   "nombre_contiene": "Topograf",
-  "prioridad": "expediente 25.950 (colegios profesionales)"
+  "prioridad": "expediente 25.950 (colegios profesionales)",
+  "ultimo": "sin coincidencia única en SINALEVI: "
  },
  {
   "tipo": "Ley",
@@ -125,7 +85,8 @@
   "carpeta": "Servicios públicos",
   "nombre_contiene": "Timbre Odont",
   "prioridad": "expediente 25.950 (colegios profesionales)",
-  "aceptar_reforma": true
+  "aceptar_reforma": true,
+  "ultimo": "sin coincidencia única en SINALEVI: "
  },
  {
   "tipo": "Ley",
@@ -138,7 +99,7 @@
   "tipo": "Ley",
   "numero": "43",
   "solo_vigentes": true,
-  "ultimo": "sin coincidencia única en SINALEVI: Reglamento municipal 43 Reglamento para el uso de dispositivos móviles institucional; Reglamento municipal 43-A Reglamento del Centro de Monitoreo Electrónico de la Municip; Circular 43 Reubicación y modificación de la competencia territorial del; Resolución 43 Procedimiento y requisitos técnicos para la emisión de dictá; Resolución 43 Modifiaciones a las resoluciones generales que implementan l; Resolución 43 Determinación de la tasa de rentabilidad para reglas de cálc"
+  "ultimo": "sin coincidencia única en SINALEVI: Resolución 43 Lineamientos para la implementación del Buzón Hacendario com; Reglamento municipal 43 Reglamento para el uso de dispositivos móviles institucional; Reglamento municipal 43-A Reglamento del Centro de Monitoreo Electrónico de la Municip; Circular 43 Reubicación y modificación de la competencia territorial del; Resolución 43 Procedimiento y requisitos técnicos para la emisión de dictá; Resolución 43 Modifiaciones a las resoluciones generales que implementan l"
  },
  {
   "tipo": "Ley",

@@ -1,7 +1,25 @@
-# Descarga de normas pedidas · 2026-12-11
+# Descarga de normas pedidas · 2026-12-18
 
+- Ley 10352: descargada · Leyes y decretos nacionales/Servicios públicos/Ley 10352.md · Ley Orgánica del Colegio de Cirujanos Dentistas de Costa Rica · versión 1 de 1 (última)
+- Ley 10191: PENDIENTE · sin coincidencia única en SINALEVI: 
+- Ley 10184: descargada · Leyes y decretos nacionales/Servicios públicos/Ley 10184.md · Ley Orgánica del Colegio de Profesionales en Ciencias de Movimiento Humano de Costa Rica · versión 1 de 1 (última)
+- Ley 9614: PENDIENTE · sin coincidencia única en SINALEVI: 
+- Ley 8989: descargada · Leyes y decretos nacionales/Servicios públicos/Ley 8989.md · Ley del Colegio de Terapeutas · versión 1 de 1 (última)
+- Ley 8974: PENDIENTE · sin coincidencia única en SINALEVI: 
+- Ley 8863: PENDIENTE · sin coincidencia única en SINALEVI: 
+- Ley 8831: PENDIENTE · sin coincidencia única en SINALEVI: 
+- Ley 8412: PENDIENTE · sin coincidencia única en SINALEVI: 
+- Ley 7912: PENDIENTE · sin coincidencia única en SINALEVI: 
+- Ley 689: descargada · Leyes y decretos nacionales/Servicios públicos/Ley 689.md · Ley de Creación del Timbre Médico · versión 2 de 2 (última)
+- Ley 6663: PENDIENTE · sin coincidencia única en SINALEVI: 
+- Ley 6614: descargada · Leyes y decretos nacionales/Servicios públicos/Ley 6614.md · Creación Timbre del Contador Privado · versión 2 de 2 (última)
+- Ley 5527: descargada · Leyes y decretos nacionales/Servicios públicos/Ley 5527.md · Ley del Timbre del Colegio de Periodistas · versión 2 de 2 (última)
+- Ley 5361: descargada · Leyes y decretos nacionales/Servicios públicos/Ley 5361.md · Reforma Ley Colegio Federado Ingenieros y Arquitectos · versión 3 de 3 (última)
+- Ley 5230: PENDIENTE · sin coincidencia única en SINALEVI: 
+- Ley 4294: PENDIENTE · sin coincidencia única en SINALEVI: 
+- Ley 3752: PENDIENTE · sin coincidencia única en SINALEVI: 
 - Ley 8151: PENDIENTE · sin coincidencia única en SINALEVI: Reglamento 8151 Reforma Reglamento para la Contratación de Servicios Profesi; Reglamento 8151 Reglamento del Programa del Régimen no Contributivo de Pensi; Decreto Ejecutivo 8151 Reforma Lista Mercancías Gravadas con Impuesto Selectivo de 
-- Ley 43: PENDIENTE · sin coincidencia única en SINALEVI: Reglamento municipal 43 Reglamento para el uso de dispositivos móviles institucional; Reglamento municipal 43-A Reglamento del Centro de Monitoreo Electrónico de la Municip; Circular 43 Reubicación y modificación de la competencia territorial del; Resolución 43 Procedimiento y requisitos técnicos para la emisión de dictá; Resolución 43 Modifiaciones a las resoluciones generales que implementan l; Resolución 43 Determinación de la tasa de rentabilidad para reglas de cálc
+- Ley 43: PENDIENTE · sin coincidencia única en SINALEVI: Resolución 43 Lineamientos para la implementación del Buzón Hacendario com; Reglamento municipal 43 Reglamento para el uso de dispositivos móviles institucional; Reglamento municipal 43-A Reglamento del Centro de Monitoreo Electrónico de la Municip; Circular 43 Reubicación y modificación de la competencia territorial del; Resolución 43 Procedimiento y requisitos técnicos para la emisión de dictá; Resolución 43 Modifiaciones a las resoluciones generales que implementan l
 - Ley 74: PENDIENTE · sin coincidencia única en SINALEVI: Reglamento 74 Reforma Reglamento para la rendición de caucionaes de los fu; Resolución 74 Se establece en 7,97% anual la tasa de interés tanto a cargo; Reglamento municipal 74 Reglamento de fiscalización, regulación y comercialización d; Reglamento municipal 74 Reglamento de caja chica Comité Cantonal de Deportes y Recre; Reglamento municipal 74 Reglamento de cajas chicas; Reglamento municipal 74 Reglamento para el procedimiento de decomisos de mercadería 
 - Ley 761: PENDIENTE · sin coincidencia única en SINALEVI: Reglamento 761 Reglamento de la Comisión de Sostenibilidad de Popular SAFI; Resolución 761 Eliminación de la aplicación de las herramientas complementa; Resolución 761 ARESEP: Aprueba Tarifas de Agua Localidad de Golfito; Ley 761 Ley de Estructura Orgánica del Ministerio de Educación Públi; Ley 761 Asigna pensión a particulares por discapacidad
 - Ley 9999: PENDIENTE · sin coincidencia única en SINALEVI: Ley 9999 Aprueba Ley para prevenir la revictimización y garantizar lo; Ley 9999-A Ley para prevenir la revictimización y garantizar los derech; Decreto Ejecutivo 9999 Otorga Incentivos Casos Especiales Empresas Bananeras; Ley 9999 Norma Temporal
