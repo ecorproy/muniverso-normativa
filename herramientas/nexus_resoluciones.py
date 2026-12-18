@@ -24,7 +24,9 @@ TEMAS = {
     # incorporación, reserva de ley). Pedido de Edward Cortés García, 18-12-2026. Solo Sala Constitucional.
     "Colegios profesionales": ['"tarifas mínimas" AND colegio', '"aranceles" AND "colegios profesionales"', '"honorarios mínimos" AND colegio',
                                '"colegiatura obligatoria"', '"examen de incorporación"', '"timbre" AND "colegio profesional"',
-                               '"profesiones liberales" AND "reserva de ley"', '"Ley Orgánica del Colegio de Cirujanos Dentistas" AND tarifas'],
+                               '"profesiones liberales" AND "reserva de ley"', '"Ley Orgánica del Colegio de Cirujanos Dentistas" AND tarifas',
+     '"2022029474"', '"29474-2022"', '"2022-029474"', '"1995005561"', '"5561-95"', '"2005001819"', '"1819-2005"', '"1819-05"',
+     '"arancel" AND "honorarios" AND "libre competencia"', '"tarifa mínima" AND "colegio profesional"', '"colegios profesionales" AND "corporaciones"'],
     # Reajuste de precios en contratación pública (pedido de la jefatura de la Asesoría Jurídica de Escazú, 9-12-2026, para un
     # módulo de cálculo de reajustes). Va primero por urgencia.
     "Reajuste de precios": ['"reajuste de precios"', '"reajustes de precios"', '"reajuste de precio"', '"revisión de precios" AND contrato',
