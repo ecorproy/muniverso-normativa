@@ -20,6 +20,11 @@ AGENTE = "Muniverso/1.0 (normativa municipal de Costa Rica; github.com/ecorproy/
 
 # Tema → consultas (sintaxis del buscador de Nexus). El orden importa: una sentencia queda en el primer tema que la halla.
 TEMAS = {
+    # Colegios profesionales: votos que cita el análisis del proyecto de ley 25.950 (tarifas mínimas, timbres, exámenes de
+    # incorporación, reserva de ley). Pedido de Edward Cortés García, 18-12-2026. Solo Sala Constitucional.
+    "Colegios profesionales": ['"tarifas mínimas" AND colegio', '"aranceles" AND "colegios profesionales"', '"honorarios mínimos" AND colegio',
+                               '"colegiatura obligatoria"', '"examen de incorporación"', '"timbre" AND "colegio profesional"',
+                               '"profesiones liberales" AND "reserva de ley"', '"Ley Orgánica del Colegio de Cirujanos Dentistas" AND tarifas'],
     # Reajuste de precios en contratación pública (pedido de la jefatura de la Asesoría Jurídica de Escazú, 9-12-2026, para un
     # módulo de cálculo de reajustes). Va primero por urgencia.
     "Reajuste de precios": ['"reajuste de precios"', '"reajustes de precios"', '"reajuste de precio"', '"revisión de precios" AND contrato',
@@ -48,6 +53,7 @@ TEMAS = {
 
 # Filtros por tema: año mínimo, despachos admitidos (por fragmento del nombre) y páginas por consulta.
 FILTROS = {
+    "Colegios profesionales": {"desde": 1990, "paginas": 4, "despachos": ["Sala Constitucional"]},
     "Reajuste de precios": {"desde": 1990, "paginas": 40,
                             "despachos": ["Sala Primera", "Contencioso", "Sala Constitucional", "Tribunal de Apelación", "Sala Segunda", "Civil de Hacienda"]},
     "Municipalidad de Escazú": {"desde": 2020, "paginas": 60, "municipalidad": "Escazú",

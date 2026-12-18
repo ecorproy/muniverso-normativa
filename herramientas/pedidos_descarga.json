@@ -1,6 +1,134 @@
 [
  {
   "tipo": "Ley",
+  "numero": "10352",
+  "carpeta": "Servicios públicos",
+  "nombre_contiene": "Cirujanos",
+  "prioridad": "expediente 25.950 (colegios profesionales)"
+ },
+ {
+  "tipo": "Ley",
+  "numero": "10191",
+  "carpeta": "Servicios públicos",
+  "nombre_contiene": "Optometr",
+  "prioridad": "expediente 25.950 (colegios profesionales)"
+ },
+ {
+  "tipo": "Ley",
+  "numero": "10184",
+  "carpeta": "Servicios públicos",
+  "nombre_contiene": "Movimiento Humano",
+  "prioridad": "expediente 25.950 (colegios profesionales)"
+ },
+ {
+  "tipo": "Ley",
+  "numero": "9614",
+  "carpeta": "Servicios públicos",
+  "nombre_contiene": "Ciencias Pol",
+  "prioridad": "expediente 25.950 (colegios profesionales)"
+ },
+ {
+  "tipo": "Ley",
+  "numero": "8989",
+  "carpeta": "Servicios públicos",
+  "nombre_contiene": "Terapeutas",
+  "prioridad": "expediente 25.950 (colegios profesionales)"
+ },
+ {
+  "tipo": "Ley",
+  "numero": "8974",
+  "carpeta": "Servicios públicos",
+  "nombre_contiene": "Sociolog",
+  "prioridad": "expediente 25.950 (colegios profesionales)"
+ },
+ {
+  "tipo": "Ley",
+  "numero": "8863",
+  "carpeta": "Servicios públicos",
+  "nombre_contiene": "Orientaci",
+  "prioridad": "expediente 25.950 (colegios profesionales)"
+ },
+ {
+  "tipo": "Ley",
+  "numero": "8831",
+  "carpeta": "Servicios públicos",
+  "nombre_contiene": "Criminolog",
+  "prioridad": "expediente 25.950 (colegios profesionales)"
+ },
+ {
+  "tipo": "Ley",
+  "numero": "8412",
+  "carpeta": "Servicios públicos",
+  "nombre_contiene": "Quimic",
+  "prioridad": "expediente 25.950 (colegios profesionales)"
+ },
+ {
+  "tipo": "Ley",
+  "numero": "7912",
+  "carpeta": "Servicios públicos",
+  "nombre_contiene": "Quiropr",
+  "prioridad": "expediente 25.950 (colegios profesionales)"
+ },
+ {
+  "tipo": "Ley",
+  "numero": "689",
+  "carpeta": "Servicios públicos",
+  "nombre_contiene": "Timbre M",
+  "prioridad": "expediente 25.950 (colegios profesionales)"
+ },
+ {
+  "tipo": "Ley",
+  "numero": "6663",
+  "carpeta": "Servicios públicos",
+  "nombre_contiene": "Contadores P",
+  "prioridad": "expediente 25.950 (colegios profesionales)"
+ },
+ {
+  "tipo": "Ley",
+  "numero": "6614",
+  "carpeta": "Servicios públicos",
+  "nombre_contiene": "Contador Privado",
+  "prioridad": "expediente 25.950 (colegios profesionales)"
+ },
+ {
+  "tipo": "Ley",
+  "numero": "5527",
+  "carpeta": "Servicios públicos",
+  "nombre_contiene": "Periodistas",
+  "prioridad": "expediente 25.950 (colegios profesionales)"
+ },
+ {
+  "tipo": "Ley",
+  "numero": "5361",
+  "carpeta": "Servicios públicos",
+  "nombre_contiene": "Colegio Federado",
+  "prioridad": "expediente 25.950 (colegios profesionales)",
+  "aceptar_reforma": true
+ },
+ {
+  "tipo": "Ley",
+  "numero": "5230",
+  "carpeta": "Servicios públicos",
+  "nombre_contiene": "Geolog",
+  "prioridad": "expediente 25.950 (colegios profesionales)"
+ },
+ {
+  "tipo": "Ley",
+  "numero": "4294",
+  "carpeta": "Servicios públicos",
+  "nombre_contiene": "Topograf",
+  "prioridad": "expediente 25.950 (colegios profesionales)"
+ },
+ {
+  "tipo": "Ley",
+  "numero": "3752",
+  "carpeta": "Servicios públicos",
+  "nombre_contiene": "Timbre Odont",
+  "prioridad": "expediente 25.950 (colegios profesionales)",
+  "aceptar_reforma": true
+ },
+ {
+  "tipo": "Ley",
   "numero": "8151",
   "solo_vigentes": true,
   "prioridad": "consolidar reforma (10982 u 8823)",
