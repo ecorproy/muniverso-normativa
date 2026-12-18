@@ -67,5 +67,29 @@
   "solo_vigentes": true,
   "prioridad": "Seguridad Municipal 360°",
   "ultimo": "texto vacío"
+ },
+ {
+  "tipo": "Ley",
+  "numero": "176",
+  "carpeta": "Tributario",
+  "nombre_contiene": "Timbre Forense",
+  "solo_vigentes": false,
+  "prioridad": "expediente 25.950 (Dirección Nacional de Notariado y timbres)"
+ },
+ {
+  "tipo": "Ley",
+  "numero": "8795",
+  "carpeta": "Civil",
+  "nombre_contiene": "Notarial",
+  "solo_vigentes": false,
+  "prioridad": "expediente 25.950 (Dirección Nacional de Notariado y timbres)"
+ },
+ {
+  "tipo": "Ley",
+  "numero": "7097",
+  "carpeta": "Administrativo",
+  "nombre_contiene": "Presupuesto",
+  "solo_vigentes": false,
+  "prioridad": "expediente 25.950 (Dirección Nacional de Notariado y timbres)"
  }
 ]
