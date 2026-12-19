@@ -8,6 +8,7 @@ on:
   schedule:
     - cron: "43 * * * *"
   push:
+    branches: [main]   # solo main: el paso «Guardar cambios» rebasa sobre main y empuja a la rama actual, lo que solo cuadra en main
     paths:
       - herramientas/nexus_resoluciones.py
   workflow_dispatch: {}
@@ -37,7 +38,7 @@ jobs:
         if: always()
         run: python herramientas/tesauro.py --solo TCA,SC
       - name: Guardar cambios
-        if: always()
+        if: always() && github.ref == 'refs/heads/main'   # el commit+rebase+push de este paso solo cuadra en main
         run: |
           git config user.name "Muniverso (sentencias NexusPJ)"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
