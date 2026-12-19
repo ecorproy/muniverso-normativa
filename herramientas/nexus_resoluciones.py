@@ -51,6 +51,34 @@ TEMAS = {
                                            '"jerárquico impropio" AND alcaldía'],
     "Jerarquía impropia municipal": ['"jerarca impropio municipal"', '"jerarquía impropia municipal"', '"jerarca impropio" AND municipal',
                                      '"jerarca impropio" AND municipalidad', '"jerarquía impropia" AND municipalidad', '"jerárquico impropio" AND municipal'],
+    # ——— Temas del Examen de Excelencia del Colegio de Abogados, para los «Mapas del Derecho» de Lexcelencia (pedido de
+    # Edward Cortés García, 19-12-2026). Van al final: las prioridades municipales de arriba corren primero cada tanda.
+    # El despacho de cada materia se fija en FILTROS; las sentencias de Sala Tercera y Sala Segunda caen en «Jurisprudencia judicial (NexusPJ)».
+    "Penal - concurso ideal": ['"concurso ideal"', '"concurso ideal" AND "una sola acción"', '"unidad de acción" AND "varios delitos"'],
+    "Penal - concurso material": ['"concurso material" AND penas', '"concurso real" AND delitos'],
+    "Penal - ne bis in idem": ['"ne bis in idem"', '"non bis in idem"', '"doble persecución"'],
+    "Penal - prescripción de la acción": ['"prescripción de la acción penal"', '"prescripción" AND "acción penal" AND plazo'],
+    "Penal - prisión preventiva": ['"prisión preventiva" AND "peligro de fuga"', '"prisión preventiva" AND proporcionalidad', '"prisión preventiva" AND "peligro procesal"'],
+    "Penal - error de tipo": ['"error de tipo"', '"error de prohibición"'],
+    "Penal - dolo eventual": ['"dolo eventual"', '"dolo eventual" AND homicidio'],
+    "Penal - comunicabilidad de circunstancias": ['"comunicabilidad de las circunstancias"', '"comunicabilidad" AND partícipe'],
+    "Penal - suspensión del proceso a prueba": ['"suspensión del proceso a prueba"'],
+    "Penal - desistimiento de la querella": ['"desistimiento" AND querella', '"desistimiento tácito" AND querella'],
+    "Laboral - convención colectiva": ['"convención colectiva" AND "sector público"', '"convención colectiva" AND nulidad', '"convención colectiva" AND "fondos públicos"'],
+    "Laboral - huelga": ['"huelga" AND "servicios esenciales"', '"huelga" AND legalidad AND trabajo'],
+    "Laboral - abandono de trabajo": ['"abandono de trabajo"', '"abandono del trabajo" AND despido'],
+    "Laboral - irrenunciabilidad": ['"irrenunciabilidad" AND "derechos laborales"', '"principio de irrenunciabilidad"'],
+    "Familia - unión de hecho": ['"unión de hecho" AND reconocimiento', '"unión de hecho" AND requisitos', '"unión de hecho" AND patrimonio'],
+    "Familia - violencia doméstica": ['"violencia doméstica" AND "medidas de protección"', '"Ley contra la Violencia Doméstica"'],
+    "Familia - pensión alimentaria": ['"pensión alimentaria" AND "capacidad económica"', '"obligación alimentaria" AND cónyuge', '"pensión alimentaria" AND "mínimo vital"'],
+    "Civil - accesión": ['"accesión" AND "buena fe"', '"accesión industrial"', '"accesión" AND edificación AND "terreno ajeno"'],
+    "Civil - medianería": ['"medianería"', '"pared medianera"'],
+    "Civil - prescripción (renuncia)": ['"renuncia" AND "prescripción" AND civil', '"prescripción negativa" AND renuncia'],
+    "Civil - posesión de mala fe": ['"poseedor de mala fe"', '"posesión de mala fe" AND frutos'],
+    "Comercial - letra de cambio": ['"letra de cambio" AND requisitos', '"letra de cambio" AND aval', '"título valor" AND "letra de cambio"'],
+    "Comercial - actos de comercio": ['"actos de comercio"', '"acto de comercio" AND mercantil'],
+    "Procesal Civil - proceso monitorio": ['"proceso monitorio"', '"monitorio dinerario"', '"proceso monitorio" AND oposición'],
+    "Procesal Civil - recurso de hecho": ['"recurso de hecho" AND civil', '"apelación denegada" AND civil'],
 }
 
 # Filtros por tema: año mínimo, despachos admitidos (por fragmento del nombre) y páginas por consulta.
@@ -60,6 +88,19 @@ FILTROS = {
                             "despachos": ["Sala Primera", "Contencioso", "Sala Constitucional", "Tribunal de Apelación", "Sala Segunda", "Civil de Hacienda"]},
     "Municipalidad de Escazú": {"desde": 2020, "paginas": 60, "municipalidad": "Escazú",
                                 "despachos": ["Sala Constitucional", "Contencioso", "Sala Primera", "Sala Segunda", "Trabajo"]},
+    # Examen de Excelencia: despacho de casación de cada materia. Penal → Sala Tercera y Apelación de Sentencia Penal;
+    # Laboral y Familia → Sala Segunda; Civil, Comercial y Procesal Civil → Sala Primera. Desde 2000, pocas páginas por consulta.
+    **{t: {"desde": 2000, "paginas": 3, "despachos": ["Sala Tercera", "Apelación de Sentencia Penal", "Tribunal de Apelación"]}
+       for t in ("Penal - concurso ideal", "Penal - concurso material", "Penal - ne bis in idem", "Penal - prescripción de la acción",
+                 "Penal - prisión preventiva", "Penal - error de tipo", "Penal - dolo eventual", "Penal - comunicabilidad de circunstancias",
+                 "Penal - suspensión del proceso a prueba", "Penal - desistimiento de la querella")},
+    **{t: {"desde": 2000, "paginas": 3, "despachos": ["Sala Segunda", "Trabajo", "Familia"]}
+       for t in ("Laboral - convención colectiva", "Laboral - huelga", "Laboral - abandono de trabajo", "Laboral - irrenunciabilidad",
+                 "Familia - unión de hecho", "Familia - violencia doméstica", "Familia - pensión alimentaria")},
+    **{t: {"desde": 2000, "paginas": 3, "despachos": ["Sala Primera", "Civil", "Comercial"]}
+       for t in ("Civil - accesión", "Civil - medianería", "Civil - prescripción (renuncia)", "Civil - posesión de mala fe",
+                 "Comercial - letra de cambio", "Comercial - actos de comercio",
+                 "Procesal Civil - proceso monitorio", "Procesal Civil - recurso de hecho")},
 }
 
 
