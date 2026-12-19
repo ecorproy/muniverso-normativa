@@ -1,43 +1,21 @@
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 24218-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 15834-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 17911-2022.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 27298-2021.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 14888-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 12559-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 12305-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 12302-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 12289-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 12286-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 12270-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 12268-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 12112-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 12110-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 12099-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 12063-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 8672-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 4416-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 15846-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 8444-2017.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 14606-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 10549-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 18938-2018.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 3669-2017.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 9759-2004.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 11400-2010.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 18405-2016.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 968-2001.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 9814-2005.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 2243-1997.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 92234-2022.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 218-2007.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 20018-2024.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 3571-2015.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 20243-2010.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 30872-2024.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 9810-2024.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 20396-2020.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 12874-2009.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 34551-2024.md
-
-Sentencias nuevas: 40
-Fin: límite de la tanda
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 1568-2008.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 5425-2002.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 4889-2002.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 12578-2010.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 22255-2024.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 16695-2022.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 39100-2026.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 16550-2016.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 110-1998.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 21670-2024.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 11830-2022.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 18349-2009.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 3796-2018.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 5038-2022.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 11732-2011.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 14081-2017.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 10027-2013.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
