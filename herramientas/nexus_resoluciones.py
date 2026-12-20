@@ -90,14 +90,14 @@ FILTROS = {
                                 "despachos": ["Sala Constitucional", "Contencioso", "Sala Primera", "Sala Segunda", "Trabajo"]},
     # Examen de Excelencia: despacho de casación de cada materia. Penal → Sala Tercera y Apelación de Sentencia Penal;
     # Laboral y Familia → Sala Segunda; Civil, Comercial y Procesal Civil → Sala Primera. Desde 2000, pocas páginas por consulta.
-    **{t: {"desde": 2000, "paginas": 3, "despachos": ["Sala Tercera", "Apelación de Sentencia Penal", "Tribunal de Apelación"]}
+    **{t: {"desde": 2000, "paginas": 1, "despachos": ["Sala Tercera", "Apelación de Sentencia Penal", "Tribunal de Apelación"]}
        for t in ("Penal - concurso ideal", "Penal - concurso material", "Penal - ne bis in idem", "Penal - prescripción de la acción",
                  "Penal - prisión preventiva", "Penal - error de tipo", "Penal - dolo eventual", "Penal - comunicabilidad de circunstancias",
                  "Penal - suspensión del proceso a prueba", "Penal - desistimiento de la querella")},
-    **{t: {"desde": 2000, "paginas": 3, "despachos": ["Sala Segunda", "Trabajo", "Familia"]}
+    **{t: {"desde": 2000, "paginas": 1, "despachos": ["Sala Segunda", "Trabajo", "Familia"]}
        for t in ("Laboral - convención colectiva", "Laboral - huelga", "Laboral - abandono de trabajo", "Laboral - irrenunciabilidad",
                  "Familia - unión de hecho", "Familia - violencia doméstica", "Familia - pensión alimentaria")},
-    **{t: {"desde": 2000, "paginas": 3, "despachos": ["Sala Primera", "Civil", "Comercial"]}
+    **{t: {"desde": 2000, "paginas": 1, "despachos": ["Sala Primera", "Civil", "Comercial"]}
        for t in ("Civil - accesión", "Civil - medianería", "Civil - prescripción (renuncia)", "Civil - posesión de mala fe",
                  "Comercial - letra de cambio", "Comercial - actos de comercio",
                  "Procesal Civil - proceso monitorio", "Procesal Civil - recurso de hecho")},
