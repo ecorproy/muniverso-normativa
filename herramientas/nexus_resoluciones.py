@@ -251,11 +251,18 @@ def main():
     ap.add_argument("--paginas", type=int, default=20)
     a = ap.parse_args()
     fin = time.time() + float(os.environ.get("MINUTOS", "60")) * 60
-    estado = json.loads(ESTADO.read_text()) if ESTADO.exists() else {"hechos": [], "paginas": {}}
+    # Estado propio opcional (ESTADO_ARCHIVO) y subconjunto opcional de temas (SOLO_TEMAS, por prefijo), para una segunda
+    # cola (p. ej. los temas del examen) que no compita con la municipal. Sin esas variables, el comportamiento es el de siempre.
+    estado_path = pathlib.Path(os.environ["ESTADO_ARCHIVO"]) if os.environ.get("ESTADO_ARCHIVO") else ESTADO
+    if not estado_path.is_absolute():
+        estado_path = RAIZ / estado_path
+    estado = json.loads(estado_path.read_text()) if estado_path.exists() else {"hechos": [], "paginas": {}}
     hechos = set(estado["hechos"])
+    solo_pref = [s.strip() for s in os.environ.get("SOLO_TEMAS", "").split(",") if s.strip()]
+    temas_iter = [(t, c) for t, c in TEMAS.items() if not solo_pref or any(t.startswith(p) for p in solo_pref)]
     nuevas, motivo = [], "terminó"
     try:
-        for tema, consultas in TEMAS.items():
+        for tema, consultas in temas_iter:
             for consulta in consultas:
                 pagina = estado["paginas"].get(consulta, 1)
                 tope = FILTROS.get(tema, {}).get("paginas", a.paginas)
@@ -299,7 +306,7 @@ def main():
         motivo = str(e)
     finally:
         estado["hechos"] = sorted(hechos)
-        ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=1))
+        estado_path.write_text(json.dumps(estado, ensure_ascii=False, indent=1))
     if nuevas:
         A.catalogo_tca()
     print(f"\nSentencias nuevas: {len(nuevas)}")

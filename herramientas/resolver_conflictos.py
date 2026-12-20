@@ -24,7 +24,7 @@ def version(etapa, ruta):
 
 catalogos = False
 for ruta in [l for l in git("diff", "--name-only", "-z", "--diff-filter=U").split("\0") if l]:
-    if ruta.endswith("nexus_estado.json"):
+    if ruta.endswith("nexus_estado.json") or ruta.endswith("nexus_estado_examen.json"):
         a = json.loads(version(2, ruta) or "{}"); b = json.loads(version(3, ruta) or "{}")
         paginas = dict(a.get("paginas", {}))
         for k, v in b.get("paginas", {}).items():
