@@ -4324,7 +4324,7 @@
   "\"veto\" AND alcaldía": 21,
   "\"veto\" AND \"acuerdo municipal\"": 21,
   "\"Municipalidad de Escazú\"": 61,
-  "\"Municipalidad del Cantón de Escazú\"": 35,
+  "\"Municipalidad del Cantón de Escazú\"": 36,
   "\"Concejo Municipal de Escazú\"": 61,
   "\"Alcaldía de Escazú\"": 39,
   "\"Alcalde de Escazú\"": 52,
@@ -4359,7 +4359,7 @@
   "\"1819-2005\"": 5,
   "\"1819-05\"": 5,
   "\"arancel\" AND \"honorarios\" AND \"libre competencia\"": 5,
-  "\"tarifa mínima\" AND \"colegio profesional\"": 4,
+  "\"tarifa mínima\" AND \"colegio profesional\"": 5,
   "\"colegios profesionales\" AND \"corporaciones\"": 5
  }
 }
