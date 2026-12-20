@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-747972"
 descargado: "2026-12-14"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Alcaldía; Ordenamiento territorial y urbanismo"
+fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo; Alcaldía"
 
 ---
 # Resolución N.° 200-2018 — Tribunal Contencioso Administrativo Sección III
