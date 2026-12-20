@@ -1,0 +1,51 @@
+name: Sentencias de NexusPJ — Examen de Excelencia
+
+# Baja de NexusPJ las sentencias de los temas del Examen de Excelencia (Penal, Laboral, Familia, Civil, Comercial y
+# Procesal Civil) para los Mapas del Derecho de Lexcelencia. Usa el mismo script (herramientas/nexus_resoluciones.py) con
+# SOLO_TEMAS y un estado propio (herramientas/nexus_estado_examen.json), para no competir con la cola municipal. Misma API
+# pública, un pedido cada 8 s, solo sentencias completas no protegidas; si el sitio deja de responder, se detiene sin evadir.
+# Comparte el grupo de concurrencia con el otro workflow: corren uno a la vez, para no duplicar la carga sobre el sitio.
+on:
+  schedule:
+    - cron: "13 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: normativa-nexus
+  cancel-in-progress: false
+
+jobs:
+  examen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install ftfy==6.3.1
+      - name: Descarga desde nexuspj.poder-judicial.go.cr (temas del examen)
+        env:
+          MINUTOS: "25"
+          SOLO_TEMAS: "Penal,Laboral,Familia,Civil,Comercial,Procesal"
+          ESTADO_ARCHIVO: herramientas/nexus_estado_examen.json
+        run: python herramientas/nexus_resoluciones.py --max 40 --pausa 8 | tee herramientas/ultimo_nexus_examen.md
+      - name: Guardar cambios
+        if: always() && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "Muniverso (sentencias NexusPJ — examen)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A "Jurisprudencia judicial (NexusPJ)" "Jurisprudencia de casación (Sala Primera)" herramientas/nexus_estado_examen.json herramientas/ultimo_nexus_examen.md
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -q -m "Sentencias de NexusPJ (examen) por tema" -m "$(tail -n 2 herramientas/ultimo_nexus_examen.md)"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main
+            if ! git rebase -q origin/main; then
+              python herramientas/resolver_conflictos.py && GIT_EDITOR=true git rebase --continue || { git rebase --abort || true; sleep $((i * 20)); continue; }
+            fi
+            git push && exit 0
+            echo "push falló, reintento $i"; sleep $((i * 20))
+          done; exit 1
