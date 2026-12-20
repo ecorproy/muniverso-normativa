@@ -5,7 +5,7 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 1827 · actualizado 2026-12-20
+Total: 1851 · actualizado 2026-12-20
 
 ### Veto municipal (453)
 
@@ -465,7 +465,7 @@ Total: 1827 · actualizado 2026-12-20
 | [TCA Sección III 6732-1997](Veto%20municipal/TCA%20Sección%20III%206732-1997.md) | 1997-07-04 | Montes de Oca | Con lugar (se acoge) | 970001610015CA |
 | [TCA Sección III 5550-1996](Veto%20municipal/TCA%20Sección%20III%205550-1996.md) | 1996-07-04 | Cartago | Con lugar (se acoge) | 950008320161CA |
 
-### Apelación contra acuerdos del Concejo (499)
+### Apelación contra acuerdos del Concejo (523)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
@@ -615,9 +615,33 @@ Total: 1827 · actualizado 2026-12-20
 | [TCA Sección III 279-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20279-2019.md) | 2019-05-28 | San Rafael | Inadmisible | 180056061027CA |
 | [TCA Sección III 274-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20274-2019.md) | 2019-05-28 | Coto Brus | Con lugar (se acoge) | 180018551027CA |
 | [TCA Sección III 249-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20249-2019.md) | 2019-05-16 | Santa Cruz | Otro | 190002911027CA |
+| [TCA Sección III 251-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20251-2019.md) | 2019-05-16 | San José | Otro | 180113501027CA |
 | [TCA Sección III 242-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20242-2019.md) | 2019-05-08 | Montes de Oro | Inadmisible | 180056031027CA |
 | [TCA Sección III 243-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20243-2019.md) | 2019-05-08 | Heredia | Inadmisible | 180067501027CA |
+| [TCA 185-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20185-2019.md) | 2019-03-29 | San José | Otro | 190017261027CA |
+| [TCA Sección III 188-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20188-2019.md) | 2019-03-29 | San José | Otro | 190017431027CA |
+| [TCA Sección III 154-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20154-2019.md) | 2019-03-26 | San José | Otro | 180086951027CA |
+| [TCA Sección III 155-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20155-2019.md) | 2019-03-26 | San José | Otro | 180115101027CA |
+| [TCA 150-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20150-2019.md) | 2019-03-25 | San José | Otro | 180115071027CA |
+| [TCA Sección III 152-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20152-2019.md) | 2019-03-25 | San José | Otro | 180115011027CA |
+| [TCA Sección III 147-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20147-2019.md) | 2019-03-25 | San José | Otro | 190009421027CA |
+| [TCA 151-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20151-2019.md) | 2019-03-25 | San José | Otro | 180115021027CA |
+| [TCA 153-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20153-2019.md) | 2019-03-25 | San José | Otro | 180115351027CA |
+| [TCA 149-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20149-2019.md) | 2019-03-25 | San José | Otro | 180115361027CA |
+| [TCA 134-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20134-2019.md) | 2019-03-11 | San José | Otro | 180081821027CA |
+| [TCA Sección III 131-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20131-2019.md) | 2019-03-11 | San José | Otro | 180085921027CA |
+| [TCA 132-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20132-2019.md) | 2019-03-11 | San José | Otro | 180085941027CA |
+| [TCA 133-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20133-2019.md) | 2019-03-11 | San José | Otro | 180081301027CA |
+| [TCA 135-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20135-2019.md) | 2019-03-11 | San José | Otro | 180083691027CA |
 | [TCA Sección III 106-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20106-2019.md) | 2019-02-26 |  | Mal elevado | 180108011027CA |
+| [TCA Sección III 99-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2099-2019.md) | 2019-02-22 | San José | Otro | 180081281027CA |
+| [TCA 100-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20100-2019.md) | 2019-02-22 | San José | Otro | 180085781027CA |
+| [TCA 102-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20102-2019.md) | 2019-02-22 | San José | Otro | 180085751027CA |
+| [TCA Sección III 98-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2098-2019.md) | 2019-02-22 | San José | Otro | 180086971027CA |
+| [TCA 103-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20103-2019.md) | 2019-02-22 | San José | Otro | 180081311027CA |
+| [TCA 101-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20101-2019.md) | 2019-02-22 | San José | Otro | 180085891027CA |
+| [TCA Sección III 97-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2097-2019.md) | 2019-02-22 | San José | Otro | 180074281027CA |
+| [TCA Sección III 90-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2090-2019.md) | 2019-02-20 | San José | Otro | 180087151027CA |
 | [TCA Sección III 89-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2089-2019.md) | 2019-02-19 | Zarcero | Inadmisible | 180060411027CA |
 | [TCA Sección III 63-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2063-2019.md) | 2019-01-30 | Palmares | Con lugar (se acoge) | 180055961027CA |
 | [TCA Sección III 45-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2045-2019.md) | 2019-01-30 | Santa Ana | Sin lugar (se rechaza o confirma) | 170087281027CA |

@@ -1,12 +1,43 @@
-(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
-(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 531-1996.md
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 15199-2018.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 1697-2022.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 5209-2004.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 4696-2011.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 1294-2001.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 1295-2001.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 1293-2001.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 6473-1999.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 9197-2006.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 7046-2004.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 2448-2006.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 753-2000.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 19719-2020.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 10595-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 4144-1997.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 3886-2007.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 2130-2019.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 16328-2020.md
+- Jurisprudencia constitucional (Sala Constitucional)/Colegios profesionales/Sala Constitucional 7806-2012.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 251-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 188-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 185-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 155-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 154-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 153-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 152-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 151-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 150-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 149-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 147-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 135-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 134-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 133-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 132-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 131-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 103-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 102-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 101-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 100-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 99-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 98-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 97-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 90-2019.md
 
-Sentencias nuevas: 4
-Fin: document: no devolvió datos (posible verificación del sitio)
+Sentencias nuevas: 40
+Fin: límite de la tanda

@@ -16,7 +16,7 @@ descriptores: "Régimen laboral municipal, Derechos del empleado municipal, Muni
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-589962"
 descargado: "2026-12-08"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Empleo público (Ley Marco y Ley de Salarios); Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Empleo público (Ley Marco y Ley de Salarios)"
 
 ---
 # Resolución N.° 132-2013 — Tribunal Contencioso Administrativo Sección VI

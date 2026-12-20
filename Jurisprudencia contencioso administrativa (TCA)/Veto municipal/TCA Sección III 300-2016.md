@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-679458"
 descargado: "2026-12-08"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Alcaldía; Gestión ambiental; Concejo Municipal"
+fondo: "Veto y recursos contra acuerdos; Gestión ambiental; Alcaldía; Concejo Municipal"
 
 ---
 # Resolución N.° 300-2016 — Tribunal Contencioso Administrativo Sección III
