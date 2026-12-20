@@ -261,6 +261,7 @@ def main():
     solo_pref = [s.strip() for s in os.environ.get("SOLO_TEMAS", "").split(",") if s.strip()]
     temas_iter = [(t, c) for t, c in TEMAS.items() if not solo_pref or any(t.startswith(p) for p in solo_pref)]
     nuevas, motivo = [], "terminó"
+    fallos = 0   # fallos de red seguidos: si el sitio rechaza varias consultas al hilo, se corta con cortesía
     try:
         for tema, consultas in temas_iter:
             for consulta in consultas:
@@ -269,7 +270,18 @@ def main():
                 while pagina <= tope:
                     if len(nuevas) >= a.max or time.time() > fin:
                         raise Detener("límite de la tanda")
-                    r = pedir("search", {"q": consulta, "nq": "", "advanced": False, "facets": "", "size": 50, "page": pagina, "exp": ""})
+                    try:
+                        r = pedir("search", {"q": consulta, "nq": "", "advanced": False, "facets": "", "size": 50, "page": pagina, "exp": ""})
+                    except Detener as e:
+                        if "límite de la tanda" in str(e):
+                            raise
+                        # fallo de red o muro en esta consulta: se salta a la siguiente sin abortar la tanda
+                        print(f"(salto «{consulta}» por: {e})")
+                        fallos += 1
+                        if fallos >= 8:
+                            raise Detener(f"el sitio no responde tras varios intentos: {e}")
+                        break
+                    fallos = 0
                     time.sleep(a.pausa)
                     hits = r.get("hits") or []
                     ids = []
@@ -281,15 +293,20 @@ def main():
                         for i in (h.get("idDocument"), h.get("numeroDocumentoPadre")):
                             if i and str(i).startswith("sen-") and i not in hechos and i not in ids:
                                 ids.append(i)
+                    corte = False   # fallo de red bajando un documento: corta la consulta sin marcar visto ese id
                     for i in ids:
                         if len(nuevas) >= a.max or time.time() > fin:
                             raise Detener("límite de la tanda")
                         try:
                             doc = pedir("document", {"id": i}).get("hits") or {}
                         except Detener as e:
-                            if "respondió 404" not in str(e):
+                            if "límite de la tanda" in str(e):
                                 raise
-                            doc = {}   # el documento ya no existe en Nexus: se salta, no detiene la tanda
+                            if "respondió 404" in str(e):
+                                doc = {}   # el documento ya no existe en Nexus: se marca visto y se salta
+                            else:
+                                corte = True   # fallo de red: se corta la consulta, el id queda para la próxima tanda
+                                break
                         time.sleep(a.pausa)
                         hechos.add(i)
                         if str(doc.get("esProtegida", "0")) == "1" or not doc.get("html") or not admitido(tema, doc):
@@ -298,6 +315,12 @@ def main():
                         if ruta:
                             nuevas.append(str(ruta))
                             print(f"- {ruta}")
+                    if corte:
+                        print(f"(salto «{consulta}» por fallo de red bajando documento)")
+                        fallos += 1
+                        if fallos >= 8:
+                            raise Detener("el sitio no responde tras varios intentos")
+                        break   # pasa a la siguiente consulta; esta página no se marca avanzada, se reintenta luego
                     estado["paginas"][consulta] = pagina + 1
                     if len(hits) < 50:
                         break
