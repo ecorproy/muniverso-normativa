@@ -16,7 +16,7 @@ descriptores: "Municipalidad, Carreteras y caminos públicos, Licencia para acti
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1042767"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Gestión ambiental; Ordenamiento territorial y urbanismo; Licencias comerciales y desarrollo económico; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Gestión ambiental; Ordenamiento territorial y urbanismo; Licencias comerciales y desarrollo económico; Legalidad, reglamentos y procedimiento"
 
 ---
 # Resolución N.° 284-2021 — Tribunal Contencioso Administrativo Sección III
