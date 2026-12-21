@@ -6,7 +6,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Tema | Documentos |
 |---|---|
 | Credenciales y cargos de elección popular | 363 |
-| Concejo Municipal | 235 |
+| Concejo Municipal | 236 |
 | Alcaldía | 135 |
 | Control interno, probidad y transparencia | 104 |
 | Partidos y procesos internos | 89 |
@@ -396,7 +396,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0006-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200006-M-2001.md)
 - [Resolución TSE 0001-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200001-M-2001.md)
 
-## Concejo Municipal (235)
+## Concejo Municipal (236)
 
 - [Resolución TSE 9789-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%209789-M-2026.md)
 - [Resolución TSE 9188-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%209188-M-2026.md)
@@ -417,6 +417,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 8222-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%208222-M-2026.md)
 - [Resolución TSE 8147-M-2011](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%208147-M-2011.md)
 - [Resolución TSE 7992-M-2011](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%207992-M-2011.md)
+- [Resolución TSE 7939-E1-2026](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%207939-E1-2026.md)
 - [Resolución TSE 7929-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%207929-M-2026.md)
 - [Resolución TSE 7924-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%207924-M-2026.md)
 - [Resolución TSE 790-E1-2012](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%20790-E1-2012.md)
