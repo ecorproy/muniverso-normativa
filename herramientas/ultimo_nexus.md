@@ -1,45 +1,43 @@
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 8606-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 8553-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 8271-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 7995-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 7651-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 7624-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 7623-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 7622-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 7412-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 4437-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 4436-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 4181-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 4178-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 3620-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 3073-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 2854-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 250-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 324-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 17-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 30636-2018.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 128-2018.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 8782-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 1268-2010.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 2800-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 2574-2024.md
-(pausa de 2 minutos: document: sin conexión (timed out))
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 1925-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 1640-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 1630-2024.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 6871-2018.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 113-2014.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 330-2020.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 168-2021.md
-(pausa de 2 minutos: document: sin conexión (timed out))
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos del alcalde/TCA Sección III 486-2020.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos del alcalde/TCA Sección III 366-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 252-2019.md
-- Jurisprudencia de casación (Sala Primera)/Apelación contra actos del alcalde/Sala Primera de la Corte 1433-2013.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 4769-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 5805-2026.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 3837-2026.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 3359-2026.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 2356-2026.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 234-2016.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 627-2014.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 393-2013.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 391-2013.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 616-2018.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 2-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 39-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 622-2018.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 126-2015.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 117-2013.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 316-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 299-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 245-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 353-2018.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 314-2018.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 427-2015.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 236-2013.md
+- Jurisprudencia de casación (Sala Primera)/Apelación contra actos del alcalde/Sala Primera de la Corte 1036-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 298-2019.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 18-2015.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 5934-2026.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 5803-2026.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 5532-2026.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 5319-2026.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 264-2014.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 529-2013.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 395-2012.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 215-2012.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 2687-2010.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 256-2019.md
+- Jurisprudencia de casación (Sala Primera)/Apelación contra actos del alcalde/Sala Primera de la Corte 608-2023.md
+(salto «"jerarquía impropia" AND alcalde» por fallo de red bajando documento)
+(salto «"jerárquico impropio" AND alcaldía» por: search: no devolvió datos (posible verificación del sitio))
+(salto «"jerarca impropio municipal"» por: search: no devolvió datos (posible verificación del sitio))
+(salto «"jerarquía impropia municipal"» por: search: no devolvió datos (posible verificación del sitio))
+(salto «"jerarca impropio" AND municipal» por: search: no devolvió datos (posible verificación del sitio))
+(salto «"jerarca impropio" AND municipalidad» por: search: no devolvió datos (posible verificación del sitio))
+(salto «"jerarquía impropia" AND municipalidad» por: search: no devolvió datos (posible verificación del sitio))
+(salto «"jerárquico impropio" AND municipal» por: search: no devolvió datos (posible verificación del sitio))
 
-Sentencias nuevas: 40
-Fin: límite de la tanda
+Sentencias nuevas: 32
+Fin: el sitio no responde tras varios intentos: search: no devolvió datos (posible verificación del sitio)

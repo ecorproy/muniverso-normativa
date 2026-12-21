@@ -16,7 +16,7 @@ descriptores: "Régimen impugnativo en materia municipal, Concejo municipal, Vis
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-497769"
 descargado: "2026-12-18"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo; Catastro, valoración y bienes inmuebles; Infraestructura vial y obra pública; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo; Catastro, valoración y bienes inmuebles; Infraestructura vial y obra pública"
 
 ---
 # Resolución N.° 2894-2010 — Tribunal Contencioso Administrativo Sección III

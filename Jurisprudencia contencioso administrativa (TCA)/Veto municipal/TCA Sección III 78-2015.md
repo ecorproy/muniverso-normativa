@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-627151"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Alcaldía; Concejo Municipal; Gestión ambiental"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Alcaldía; Gestión ambiental"
 
 ---
 # Resolución N.° 78-2015 — Tribunal Contencioso Administrativo Sección III
