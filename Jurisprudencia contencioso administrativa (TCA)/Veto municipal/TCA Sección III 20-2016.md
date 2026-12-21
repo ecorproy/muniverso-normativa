@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-659034"
 descargado: "2026-12-08"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Alcaldía; Concejo Municipal; Autonomía y régimen municipal; Empleo público municipal"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Alcaldía; Autonomía y régimen municipal; Empleo público municipal"
 
 ---
 # Resolución N.° 20-2016 — Tribunal Contencioso Administrativo Sección III

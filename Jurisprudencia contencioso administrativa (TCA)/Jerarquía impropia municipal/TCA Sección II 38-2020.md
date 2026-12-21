@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-978853"
 descargado: "2026-12-11"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Contratación pública; Control interno, probidad y transparencia; Gestión ambiental; Concejo Municipal"
+fondo: "Veto y recursos contra acuerdos; Contratación pública; Control interno, probidad y transparencia; Concejo Municipal; Gestión ambiental"
 
 ---
 # Resolución N.° 38-2020 — Tribunal Contencioso Administrativo Sección II

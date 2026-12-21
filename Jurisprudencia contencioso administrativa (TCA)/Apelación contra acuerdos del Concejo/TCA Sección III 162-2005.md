@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-313635"
 descargado: "2026-12-05"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Gestión ambiental; Alcaldía; Ordenamiento territorial y urbanismo"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Gestión ambiental; Ordenamiento territorial y urbanismo; Alcaldía"
 
 ---
 # Resolución N.° 162-2005 — Tribunal Contencioso Administrativo Sección III

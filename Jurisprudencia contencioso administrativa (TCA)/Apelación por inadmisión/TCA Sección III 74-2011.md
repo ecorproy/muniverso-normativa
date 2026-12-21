@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-510558"
 descargado: "2026-12-05"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Alcaldía; Concejo Municipal"
 
 ---
 # Resolución N.° 74-2011 — Tribunal Contencioso Administrativo Sección III

@@ -16,7 +16,7 @@ descriptores: "Alcalde municipal, Persona trabajadora municipal, Municipalidad"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-930151"
 descargado: "2026-12-17"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Alcaldía; Empleo público municipal; Concejo Municipal"
+fondo: "Veto y recursos contra acuerdos; Alcaldía; Empleo público municipal; Concejo Municipal; Control interno, probidad y transparencia"
 
 ---
 # Resolución N.° 274-2019 — Tribunal Contencioso Administrativo Sección III
