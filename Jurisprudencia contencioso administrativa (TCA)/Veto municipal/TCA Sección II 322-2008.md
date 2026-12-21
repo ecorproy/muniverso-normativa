@@ -16,7 +16,7 @@ descriptores: "Veto de acuerdo municipal, Principio constitucional de legalidad"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-419647"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Desarrollo social, cultura y deporte; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Desarrollo social, cultura y deporte; Alcaldía; Concejo Municipal"
 ---
 # Resolución N.° 322-2008 — Tribunal Contencioso Administrativo Sección II
 

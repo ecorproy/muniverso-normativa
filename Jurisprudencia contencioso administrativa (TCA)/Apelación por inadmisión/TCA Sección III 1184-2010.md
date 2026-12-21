@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-485287"
 descargado: "2026-12-06"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo; Alcaldía; Concejo Municipal"
+fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo; Concejo Municipal; Alcaldía"
 
 ---
 # Resolución N.° 1184-2010 — Tribunal Contencioso Administrativo Sección III
