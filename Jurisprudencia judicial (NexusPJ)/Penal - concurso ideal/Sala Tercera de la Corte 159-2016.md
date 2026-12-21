@@ -10,9 +10,9 @@ clase: ""
 resultado: "De Fondo"
 redactor: "No indica redactor"
 materia: "Municipal (Penal - concurso ideal)"
-descriptores: "Acción como elemento de la teoría del delito"
-enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-778629"
-descargado: "2026-12-20"
+descriptores: "Difamación"
+enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-780343"
+descargado: "2026-12-21"
 fuente: "NexusPJ (Poder Judicial)"
 ---
 # Resolución N.° 159-2016 — Sala Tercera de la Corte
