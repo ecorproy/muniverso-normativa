@@ -41,6 +41,7 @@ jobs:
           git add -A "Jurisprudencia judicial (NexusPJ)" "Jurisprudencia de casación (Sala Primera)" herramientas/nexus_estado_examen.json herramientas/ultimo_nexus_examen.md
           if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
           git commit -q -m "Sentencias de NexusPJ (examen) por tema" -m "$(tail -n 2 herramientas/ultimo_nexus_examen.md)"
+          git stash -u -q || true   # lo que no se guarda no debe impedir el rebase (como en la cola municipal)
           for i in 1 2 3 4 5; do
             git fetch -q origin main
             if ! git rebase -q origin/main; then
