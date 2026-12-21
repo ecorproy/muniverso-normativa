@@ -1,0 +1,43 @@
+name: Documentos de la CGR
+
+# Buscador público de documentos de la Contraloría (exportación CSV) y PDF oficiales.
+# Reanudable: cada corrida sigue donde quedó la anterior (herramientas/cgr_estado.json).
+on:
+  schedule:
+    - cron: "23 6 * * *"
+  push:
+    paths:
+      - herramientas/cgr_documentos.py
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cgr-documentos
+  cancel-in-progress: false
+
+jobs:
+  cgr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar pdftotext
+        run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
+      - name: Descargar documentos de la CGR
+        env:
+          MINUTOS: "300"
+        run: python herramientas/cgr_documentos.py
+      - name: Guardar cambios
+        if: always()
+        run: |
+          git config user.name "Muniverso (documentos CGR)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A "Criterios de la Contraloría (CGR)" herramientas/cgr_estado.json herramientas/ultimo_cgr.md
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -q -m "Documentos de la CGR" -m "$(sed -n 5p herramientas/ultimo_cgr.md)"
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && exit 0; echo "push falló, reintento $i"; sleep $((i * 20)); done; exit 1
