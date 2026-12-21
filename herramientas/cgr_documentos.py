@@ -22,8 +22,8 @@ ESTADO = RAIZ / "herramientas" / "cgr_estado.json"
 REPORTE = RAIZ / "herramientas" / "ultimo_cgr.md"
 BUSCADOR = "https://cgrbuscador.cgr.go.cr/BuscadorWebCGR/"
 MINUTOS = float(os.environ.get("MINUTOS", "50"))
-MAXIMO = int(os.environ.get("MAXIMO", "100000"))
-PAUSA = 0.7
+MAXIMO = int(os.environ.get("MAXIMO", "800"))
+PAUSA = 2.0
 INICIO = time.time()
 AGENTE = "Mozilla/5.0 (compatible; Muniverso-acervo/1.0; +https://github.com/ecorproy/muniverso-normativa)"
 
@@ -69,11 +69,15 @@ class Bloqueo(Exception):
     pass
 
 
+class SinRespuesta(Exception):
+    pass
+
+
 def pedir(url, binario=False, intentos=3):
     for i in range(intentos):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": AGENTE})
-            with urllib.request.urlopen(req, timeout=120) as r:
+            with urllib.request.urlopen(req, timeout=90) as r:
                 datos = r.read()
             if not binario:
                 texto = datos.decode("utf-8", "replace")
@@ -141,13 +145,14 @@ def facetas_municipales():
 def alternativas(url):
     """El buscador da a veces http:// o rutas viejas; se prueban las equivalentes oficiales."""
     u = url.replace("http://", "https://")
-    out = [u]
+    out = []
     m = re.search(r"docs_cgr/(\d{4})/(?:SIGYD_D/)?(SIGYD_D_\d+)\.pdf", u) or re.search(r"/o/(\d{4})/(?:SIGYD_D/)?(SIGYD_D_\d+)\.pdf", u)
     if m:
         a, s = m.groups()
         out += [f"https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/{a}/SIGYD_D/{s}.pdf",
                 f"https://cgrfiles.cgr.go.cr/publico/docs_cgr/{a}/{s}.pdf",
                 f"https://cgrfiles.cgr.go.cr/publico/docs_cgr/{a}/SIGYD_D/{s}.pdf"]
+    out.append(u)
     return list(dict.fromkeys(out))
 
 
@@ -252,11 +257,18 @@ def guardar(fila, texto, corriente):
     return destino
 
 
+def guardar_estado(estado, hechos, sin_texto):
+    estado["hechos"] = sorted(hechos)
+    estado["sin_texto"] = sorted(sin_texto)
+    ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=0), encoding="utf-8")
+
+
 def main():
     estado = json.loads(ESTADO.read_text(encoding="utf-8")) if ESTADO.exists() else {"hechos": [], "sin_texto": [], "fallas": {}}
     hechos = set(estado["hechos"]) | ya_en_acervo()
     sin_texto = set(estado.get("sin_texto", []))
-    log, nuevos, bloqueo = [], [], None
+    log, nuevos, alto = [], [], None
+    fallas_seguidas = 0
     try:
         tareas = [(f"tipodocumento:{t}|", "criterio general", None) for t in GENERALES]
         munis = facetas_municipales()
@@ -265,11 +277,22 @@ def main():
         for faceta, corriente, inst in tareas:
             if time.time() - INICIO > MINUTOS * 60 or len(nuevos) >= MAXIMO:
                 break
-            filas, total = listar(faceta)
+            try:
+                filas, total = listar(faceta)
+            except Bloqueo:
+                raise
+            except Exception as e:
+                log.append(f"- {faceta.rstrip('|')}: no se pudo listar ({str(e)[:80]})")
+                fallas_seguidas += 1
+                if fallas_seguidas >= 3:
+                    raise SinRespuesta("el buscador de la CGR dejó de responder")
+                continue
+            fallas_seguidas = 0
             utiles = [f for f in filas if f["tipo"] in CARPETA and sigyd(f["url"]) not in hechos and sigyd(f["url"]) not in sin_texto]
             if corriente == "criterio general":
                 utiles = [f for f in utiles if f["tipo"] != "CRITERIOS SOBRE PROYECTOS DE LEY"]
             log.append(f"- {faceta.rstrip('|')}: {total} en el buscador, {len(utiles)} por bajar")
+            print(log[-1], flush=True)
             for f in utiles:
                 if time.time() - INICIO > MINUTOS * 60 or len(nuevos) >= MAXIMO:
                     break
@@ -277,10 +300,14 @@ def main():
                 try:
                     pdf = bajar_pdf(f)
                     texto = a_texto(pdf)
+                    fallas_seguidas = 0
                 except Bloqueo:
                     raise
                 except Exception as e:
                     estado["fallas"][sid] = str(e)[:200]
+                    fallas_seguidas += 1
+                    if fallas_seguidas >= 5:
+                        raise SinRespuesta("el repositorio de PDF de la CGR dejó de responder")
                     continue
                 if len(re.sub(r"\s", "", texto)) < 200:
                     sin_texto.add(sid)
@@ -288,18 +315,21 @@ def main():
                 destino = guardar(f, texto, corriente)
                 hechos.add(sid)
                 nuevos.append(str(destino.relative_to(RAIZ)))
+                if len(nuevos) % 25 == 0:
+                    guardar_estado(estado, hechos, sin_texto)
+                    print(f"  {len(nuevos)} bajados", flush=True)
                 time.sleep(PAUSA)
-    except Bloqueo as b:
-        bloqueo = str(b)
-    estado["hechos"] = sorted(hechos)
-    estado["sin_texto"] = sorted(sin_texto)
-    ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=0), encoding="utf-8")
+    except (Bloqueo, SinRespuesta) as b:
+        alto = str(b)
+    except Exception as e:
+        alto = f"error inesperado: {str(e)[:200]}"
+    guardar_estado(estado, hechos, sin_texto)
     hoy = dt.date.today().isoformat()
     cab = [f"# Documentos de la CGR · {hoy}", "",
            "Origen: Buscador de documentos de la CGR (https://cgrbuscador.cgr.go.cr/BuscadorWebCGR/buscar), exportación CSV.", "",
            f"Bajados nuevos: {len(nuevos)}. Total en el acervo (por SIGYD): {len(hechos)}. Sin texto (escaneados): {len(sin_texto)}. Fallas: {len(estado['fallas'])}."]
-    if bloqueo:
-        cab += ["", f"DETENIDO: {bloqueo}. No se insistió."]
+    if alto:
+        cab += ["", f"DETENIDO: {alto}. No se insistió; sigue en la próxima corrida."]
     REPORTE.write_text("\n".join(cab + ["", "## Búsquedas", ""] + log + ["", "## Nuevos", ""] + [f"- {n}" for n in nuevos[:500]]) + "\n", encoding="utf-8")
     print("\n".join(cab))
 
