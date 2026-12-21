@@ -1,0 +1,98 @@
+---
+numero: "2020-000264"
+nombre: "Tribunal Contencioso Administrativo Sección III, N.° 264-2020"
+ente_emisor: "Tribunal Contencioso Administrativo Sección III"
+tipo: "Sentencia"
+fecha: "2020-04-29"
+hora: "11:10"
+expediente: "180072691027CA"
+clase: "Recurso jerárquico impropio"
+redactor: "Francisco José Chaves Torres"
+materia: "Municipal (Jerarquía impropia municipal)"
+serie: "Jerarquía impropia municipal"
+resultado: "Con lugar (se acoge)"
+municipalidad: "Carrillo"
+descriptores: "Recurso jerárquico impropio, Exención de tributo municipal"
+enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-974808"
+descargado: "2026-12-21"
+fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos; Tributación municipal; Catastro, valoración y bienes inmuebles"
+
+---
+# Resolución N.° 264-2020 — Tribunal Contencioso Administrativo Sección III
+
+Tribunal Contencioso Administrativo, Secci ó n Tercera
+
+II Circuito Judicial de San Jos é , Edificio Anexo A
+
+_______________________________________________________________________
+
+EXPEDIENTE: 18-007269-1027-CA
+
+PROCESO: APELACI Ó N EN JERARQU Í A
+
+RECURRENTE:INSTITUTO NACIONAL DE VIVIENDA Y URBANISMO
+
+RECURRIDA: MUNICIPALIDAD DE CARRILLO
+
+N ° 264 -2020
+
+TRIBUNAL CONTENCIOSO ADMINISTRATIVO Y CIVIL DE HACIENDA, SECCI Ó N TERCERA. SEGUNDO CIRCUITO JUDICIAL DE SAN JOS É , ANEXO A. GOICOECHEA , a las once horas diez minutos del veintinueve de abril del a ñ o dos mil veinte.-
+
+Conoce este Tribunal, como jerarca impropio del recurso de apelaci ó n interpuesto por el Instituto Nacional de Vivienda y Urbanismo , con c é dula jur í dica 4-000-042134, representado por Marco Vinicio Hidalgo Z úñ iga, portador de la c é dula de identidad 1-751-850 , contra la resoluci ó n N ° MC-ALC-1609-2017 de fecha 14 de noviembre del 2017, suscrita por la A lcald í a M unicipal de Carrillo .-
+
+Redacta el juez Chaves Torres ; y,
+
+CONSIDERANDO:
+
+I.- Admisibilidad del recurso de apelaci ó n en control no jer á rquico de legalidad. E n atenci ó n al oficio MC-ALC-135-2019 (folio8) del 5 de febrero del 2019 de la Alcald í a de Carrillo y la resoluci ó n N ° 17-2019 del 22 de enero del 2019 suscrita por el juez tramitador de esta causa. Se debe aclarar que en la estructura impugnaticia dispuesta en los numerales 165, 166, 170 y 171 del C ó digo Municipal no existe un supuesto de hecho por el cual el inferior pueda declarar el rechazo del recurso de apelaci ó n sin elevarlo al superior, toda vez, que la competencia para revisar su admisibilidad le est á reservada al Ó rgano que debe conocer la impugnaci ó n por el fondo, lo que se encuentra acorde tambi é n con los ordinales 347, 349 y 351 de la Ley General de la Administraci ó n P ú blica N ° 6227. En esta l í nea, le correspond e al Concejo Municipal o a la Alcald í a, seg ú n quien dict ó el acto apelado, elevar el recurso a este Tribunal. En caso de omisi ó n por un plazo superior a los ocho d í as, el impulso procesal le corresponde a la parte interesada, present á ndose ante este Contralor no jer á rquico de legalidad a solicitar que sea conocido y resuelto el recurso de apelaci ó n planteado contra la resoluci ó n del jerarca municipal respectivo; en suma es por gesti ó n de parte -mediante el uso del recurso "per saltum" dispuesto en los numerales 165 y 171 del C ó digo Municipal- que el asunto deba llegar a esta segunda instancia. El tr á mite anterior, no obsta para que la parte recurrente presente ú nicamente el recurso de apelaci ó n ante este Tribunal -renunciando al recurso ordinario de revocatoria de conformidad con el 347 inciso 2) de la LGAP-, por supuesto que exclusivamente contra las resoluciones del Alcalde o del Concejo Municipal en los t é rminos del 173 de la Constituci ó n Pol í tica, el 189 y siguientes del C ó digo Procesal Contencioso Administrativo y la ú ltima reforma al 171 del C ó digo Municipal introducida por la Ley N ° 8773 del 1 de setiembre del 2009. Este recurso se ha denominado coloquialmente, como "apelaci ó n directa" para su identificaci ó n informal , pero se encuentra acorde con el modelo impugnaticio contenido en el C ó digo Procesal Contencioso Administrativo art í culo 133 inciso 1), que resulta de aplicaci ó n supletoria en esta materia; ya que no existe norma alguna dentro del C ó digo Municipal, que obligue al interesado a plantear su apelaci ó n ante el inferior, como otrora lo dispon í a el Cap í tulo III C ó digo Procesal Civil -ley N ° 7130- de 1989. V é ase que el 190 inciso 2) del CPCA establece ú nicamente la obligaci ó n del Ayuntamiento en el env í o del expediente al Tribunal, con lo que queda reservada la admisibilidad del recurso al Tribunal y este otorga audiencia a las dem á s partes interesadas del procedimiento en apego al numeral 192 del mismo C ó digo, por lo que mal se har í a en no admitir la existencia de esta facultad del apelante en su presentaci ó n directa del recurso. Por lo expuesto, é sta C á mara como responsable de generar seguridad y certeza jur í dica en la presente materia, se debe indicar a la autoridad municipal involucrada que el criterio expuesto en la resoluci ó n 17-2019 suscrita por el juez tramitador de esta causa, no es compartido, por lo que seguir á n siendo conocidos los recursos de apelaci ó n sin resoluci ó n de audiencia previa por parte del Ayuntamiento, tal y como se ha venido realizando durante los ú ltimos a ñ os.-
+
+II.- Antecedentes. De importancia para la resoluci ó n de este asunto -utilizando una numeraci ó n de foliatura del expediente digital generado en el Escritorio Virtual como un ú nico documento y en orden ascendente-, se tiene como debidamente acreditado lo siguiente : 1) Que el 31 de agosto del 2017, con el oficio DAF-164-2017 el Instituto Nacional de Vivienda y Urbanismo solicita la exoneraci ó n del pago de los impuestos "territoriales" de las propiedades con folio real 5-116144-000, 5-116134-000, 5-116137-000 y 5-116115-000. (Ver folio 16). 2) Que el 18 de octubre del 2017, el Departamento de Catastro y Bienes Inmuebles con el oficio DCBI-INT-073-2017 rechaza la solicitud de exoneraci ó n descrita en el hecho anterior. (Ver folio 30). 3) Inconforme con lo resuelto, la sociedad plante ó los recursos ordinarios, reiterando el Departamento de Catastro y Bienes Inmuebles su posici ó n y, por ello, rechazando el recurso horizontal en resoluci ó n MC-DCBI-RES-1118-2017 del 24 de noviembre de 2017 decide elevar la apelaci ó n ante la Alcald í a Municipal. (Ver folios 34 y 38) . 4) Que el 25 de mayo del 2018, el Alcalde de Carrillo, decide rechazar el recurso de apelaci ó n, al considerar que "...los impuestos y sus exoneraciones, solo pueden ser creadas y/o exoneradas por una ley que lo permita. AS í mismo, el art í culo 6 del mismo cuerpo legal establece la analog í a no puede ser utilizada para crearse tributos ni exoneraciones (...)En concordancia con lo anterior, el art í culo 63 del C ó digo de Normas y Procedimientos Tributarios misma norma que fue reformada por el art í culo 50 de la Ley Reguladora de Exoneraciones vigentes, derogatorias y excepciones N ° 7293 de 31 de marzo de 1992, establece que Aunque haya disposici ó n expresa de la ley tributaria, la exenci ó n no se extiende a los tributos establecidos posteriormente a su creaci ó n". Dicha disposici ó n implica que aunque exista una ley vigente que exonere sobre alg ú n impuesto, dicha exoneraci ó n debe haber nacido por ley posterior a la norma que le dio vida al tributo, lo anterior, debe ser dicha forma en acatamiento al Principio de Reserva de Ley o en materia tributaria, Principio de Legalidad Tributaria (...) el INVU plantea que se le exonere del pago de un impuesto, utilizando como fundamento en una norma que exonera un impuesto que a ú n no hab í a nacido a la vida jur í dica. Lo anterior, contraviene el Principio de Reserva de Ley o Principio de Legalidad TRibutaria. Motivo por el cual no lleva raz ó n el INVU en sus alegatos, en este sentido, si bien es cierto que el INVU forma parte de la Administraci ó n descentralizada y que el art í culo 2 de la ley 7293 mantenerse las exoneraciones a estas instituciones, ello no implica la desatenci ó n de los principios y normas del Derecho Tributario...". (Ver folio 47). 5) Que el 26 de junio del 2018, la representaci ó n del Instituto, presenta sus recursos de revocatoria con apelaci ó n en subsidio contra la resoluci ó n antes descrita, siendo rechazada la impugnaci ó n horizontal, se ha decidido elevar la apelaci ó n ante este Tribunal. (Ver folios 53 y 58).
+
+II . - Objeto del recurso. El Instituto apelante alega que la Ley N ° 7509 en su numeral 4 inciso a) establece que los bienes inmuebles no afectos a dicho impuesto son los del Estado, las Municipalidades, las Instituciones Aut ó nomas y Semiaut ó nomas que por ley especial, gocen de exenci ó n. A lo cual agrega, que la Ley Org á nica del INVU N ° 1788 del 24 de octubre de 1954 en su ordinal 38 establece que se concede al Instituto la exoneraci ó n de toda clase de impuestos y tasas, nacionales y municipales o en favor de cualquier otra entidad estatal.
+
+III. Sobre el fondo. De un estudio pormenorizado del recurso de apelaci ó n y el acto administrativo impugnado, es claro para esta C á mara que la presente controversia gravita en el pilar de la exoneraci ó n subjetiva que alega el Instituto apelante a su favor sobre el impuesto de bienes inmuebles contenido en la Ley N ° 7509. Ante ello, adquiere relevancia la recientemente l í nea jurisprudencial de la Sala Primera de la Corte Suprema de Justicia, sobre la no sujeci ó n y exoneraci ó n de é ste impuesto de bienes inmuebles, con relaci ó n a la s Instituciones P ú blicas del Estado, al resolver en forma reiterada lo siguiente: "...Para la mayor í a de esta Sala, el sub j ú dice apunta no al examen del r é gimen de exenciones, como err ó neamente lo analiza el Tribunal, sino a la tem á tica de la no sujeci ó n tributaria, la cual parte de la inexistencia del v í nculo obligacional tributario. En raz ó n de ello, el ICE no puede ser considerado sujeto pasivo de la obligaci ó n tributaria como con evidente error analiza el Tribunal. En efecto, la Ley del Impuesto Territorial derogada mediante Ley del Impuesto sobre Bienes Inmuebles, dispon í a: ” Art í culo 4. No sujeciones. No estar á n afectos a este impuesto, los inmuebles propiedad de: ( … ) El Instituto Costarricense de Electricidad ( … ) ” . La Ley del Impuesto sobre Bienes Inmuebles, numeral 4, estipula: “ Art í culo 4. Inmuebles no afectos al impuesto. No est á n afectos a este impuesto: a) Los inmuebles del Estado, las municipalidades, las instituciones aut ó nomas y semiaut ó nomas que, por ley especial, gocen de exenci ó n ” . En consecuencia, no cabe siquiera asumir que, respecto al ICE, se produzca el hecho generador del Impuesto sobre Bienes Inmuebles, cuando en sus numerales 1 y 2 de la Ley del Impuesto sobre Bienes Inmuebles impone a favor de los ayuntamientos un impuesto sobre los terrenos, instalaciones o construcciones fijas o permanentes existentes all í , porque el hecho generador, seg ú n el precepto 31 del CNPT, constituye el presupuesto legal que tipifica el tributo y origina la obligaci ó n. En esta virtud, tampoco es dable considerar que entre el Fisco y ese instituto medie un v í nculo tributario con obligaci ó n a cargo de é ste de pagar el referido tributo. Es as í , por cuanto el numeral 11 ib í dem, entabla esa relaci ó n a partir de la verificaci ó n del hecho generador que, como se analiz ó , no puede existir en la especie, en tanto el legislador dispuso una no sujeci ó n tributaria para el ICE. Por paridad de raz ó n, el ICE est á excluido como sujeto pasivo del tributo, a tenor del numeral 15 del referido cuerpo normativo. Si la Ley del Impuesto sobre Bienes Inmuebles, conforme qued ó citado en la Ley del Impuesto Territorial, mantuvo la no sujeci ó n tributaria, tampoco aplica para el ICE la calidad de contribuyente, la cual est á contemplada en el numeral 17 ib í d del CNPT como la persona respecto a la cual se verifica el hecho generador de la obligaci ó n tributaria. Por consiguiente, no tiene a su cargo la imposici ó n contenida en el art í culo 18 siguiente, cuando estatuye: “ Obligaciones. Los contribuyentes est á n obligados al pago de los tributos y al cumplimiento de los deberes formales establecidos por el presente C ó digo o por normas especiales ” (...) Por lo expuesto, el Tribunal ha interpretado y aplicado err ó neamente los preceptos jur í dicos con los cuales ha estimado que entre el Fisco y el ICE media una relaci ó n tributaria, con cargo a este ú ltimo como sujeto pasivo, de asumir el pago del Impuesto sobre Bienes Inmuebles, al verificarse, a su juicio, el hecho generador contenido en los numerales 1 y 2 de la Ley atinente a este tributo. Seg ú n se indic ó , el art í culo 4 de esta normativa, no est á obligado a cancelarlo, y de este modo, deber á anularse la resoluci ó n 472-2012 de las 14 horas con 15 minutos del 08 de noviembre de 2012, emitido por la Secci ó n Tercera del Tribunal Contencioso Administrativo, as í como las resoluciones: UCAEJ-1816-2011 del 27 de setiembre de 2011 del Departamento de Cobro de la Municipalidad de Cartago, que rechaza la oposici ó n al requerimiento de pago; UCAEJ-1853-2012 del 6 de febrero de 2012 del Departamento de Cobro de la Municipalidad de Cartago, la cual deniega la revocatoria contra la resoluci ó n del punto anterior y admite la apelaci ó n para ante el Alcalde; resoluci ó n de las 10 horas 30 minutos del 19 de abril de 2012, donde la Alcald í a rechaz ó la apelaci ó n contra la resoluci ó n del punto anterior; as í como todos los avisos y pronunciamientos de cobro del Impuesto sobre Bienes Inmuebles, emitidos por el municipio demandado en contra del ICE. Asimismo, se ordenar á la eliminaci ó n inmediata del correspondiente cobro en todos los sistemas manuales e inform á ticos de la Municipalidad accionada en contra del actor, para evitar futuros cobros por ese concepto...". (Voto N ° 476-F-S1-2019 dictado por la Sala I a las 11:45 horas del 30 de mayo del 2019, en igual sentido se pueden consultar los votos N ° 475-2019, 1849-2019 y N ° 816-2018). V é ase que la Sala I, reconoce en el art í culo 4 de la Ley 7509, una especie de no sujeci ó n "subjetiva" al impuesto de bienes inmuebles; con lo cual esta C á mara no coincide plenamente, sin embargo siendo su jurisprudencia parte de la s fuentes del Derecho aplicable al caso concreto -7 de la LGAP y 185 CPCA-, se respetan sus alcances. En esta l í nea, lleva raz ó n el Instituto apelante en afirmar que no se encuentra obligado en cancelar dicho tributo de bienes sobre aquellos inmuebles inscritos a su nombre, lo anterior a la luz del inciso a) del art í culo 4 de la Ley de Impuesto sobre Bienes inmuebles en relaci ó n con el art í culo 38 de la Ley Org á nica del Instituto Nacional de Vivienda y Urbanismo N ° 1788, que textualmente dicen:
+
+" Art í culo 4.- Inmuebles no afectos al impuesto. No est á n afectos a este impuesto:
+
+a) Los inmuebles del Estado, las municipalidades, las instituciones aut ó nomas y semiaut ó nomas que, por ley especial, gocen de exenci ó n..."
+
+" Art í culo 38.- Se conceden al Instituto los siguientes beneficios:
+
+a) Exoneraci ó n de toda clase de impuestos y tasas, nacionales, (y municipales)* o en favor de cualquier otra entidad estatal, incluyendo tambi é n los aduanales, selectivos de consumo, sobre las ventas y estabilizaci ó n econ ó mica, referentes a la adquisici ó n de materiales de construcci ó n necesarios para vivienda de inter é s social, que requiera para obras que contrate o ejecute directamente.
+
+(As í reformado por el art í culo 134 de la ley No. 6995 de 22 de julio de 1985).
+
+(Ver art í culo 16 de la ley No.7088 de 30 de noviembre de 1987).
+
+*(La frase entre par é ntesis fue anulada por Resoluci ó n de la Sala Constitucional No. 6970-00 de las 14:52 horas del 9 de agosto de 2000, adicionada por sentencia No. 10558-00 de las 14:52 horas de 29/11/2000).
+
+En suma, para el caso del Instituto Nacional de Vivienda y Urbanismo, existe en su ley org á nica una exoneraci ó n general de todos los impuestos nacionales, dentro de los cuales debemos incluir el tributo de bienes inmuebles, tal y como lo ha reconocido la Sala Constitucional en varias oportunidades: "...A.- Sobre la jurisprudencia relacionada con el impuesto sobre bienes inmuebles. Uno de los aspectos que debe dirimir esta Sala est á resuelto en la jurisprudencia de la Sala, al haberse determinado la naturaleza del impuesto, es decir, si es un gravamen municipal o nacional. Lo anterior tiene consecuencias para el enfoque de los reclamos planteados por la Municipalidad de Escaz ú . Los precedentes de esta Sala han reiterado que se trata de un impuesto nacional con destino municipal , y que, si bien se reconoce la iniciativa tributaria a las municipalidades, no es posible entender exclusividad en esta materia que limite la libertad de configuraci ó n cuando la iniciativa la ejerza el legislador. En este sentido, el Estado puede mediante impuestos nacionales dotar de recursos extraordinarios a las Municipalidades del pa í s con el importante objetivo de financiarlas. (...) Se trata de normativa creada por legislaci ó n com ú n, no por la iniciativa municipal, sino por una decisi ó n del Estado central y, en este sentido, no se le permitir í a a las municipalidades eliminar o modificar dicho tributo...".(Voto N ° 2011-003075 de las 14:58 horas del 9 de marzo del 2011). Lo que en contraste con la interpretaci ó n de la Sala Primera con respecto al inciso a) del numeral 4 de la Ley N ° 7504, se impone declarar con lugar el recurso de apelaci ó n presentado por el Instituto Nacional de Vivienda y Urbanismo , contra la resoluci ó n N ° MC-ALC-1609-2017 de fecha 14 de noviembre del 2017, suscrita por la A lcald í a M unicipal de Carrillo .
+
+I V .- De la devoluci ó n del expediente. Al haberse sustanciado esta sede en forma electr ó nica, queda a disposici ó n de las partes obtener una copia integral que contiene tanto el expediente administrativo remitido por la Corporaci ó n Municipal as í como la totalidad de las piezas que conforman la presente alzada, para lo cual deber á aportar el dispositivo electr ó nico de almacenamiento (llave maya o disco compacto). Asimismo, en caso que hubiere ingresado documentaci ó n f í sica o electr ó nica (planos, fotograf í as, informes, etc.) que permanezca a ú n en custodia el Despacho, podr á retirarla quien la aport ó en un plazo de 30 d í as h á biles, de conformidad con lo dispuesto en el art í culo 12 del Reglamento sobre Expediente Electr ó nico ante el Poder Judicial, aprobado por la Corte Plena en sesi ó n n. ° 27-11 del 22 de agosto del 2011, art í culo XXVI y publicado en el Bolet í n Judicial n. ° 19 del 26 de enero del 2012, as í como en el acuerdo aprobado por el Consejo Superior del Poder Judicial, en la sesi ó n n. ° 43-12 celebrada el 3 de mayo del 2012, art í culo LXXXI.
+
+POR TANTO
+
+Se declara con lugar el recurso de apelaci ó n presentado por el Instituto Nacional de Vivienda y Urbanismo , y se anula la resoluci ó n N ° MC-ALC-1609-2017 de fecha 14 de noviembre del 2017, suscrita por la A lcald í a M unicipal de Carrillo.-
+
+Francisco Jos é Chaves Torres
+
+Jorge Leiva Poveda Rodolfo Marenco Ort í z
+
+EXPEDIENTE: 18-007269-1027-CA
+
+PROCESO: APELACI Ó N EN JERARQU Í A
+
+RECURRENTE:INSTITUTO NACIONAL DE VIVIENDA Y URBANISMO
+
+RECURRIDA: MUNICIPALIDAD DE CARRILLO
+
+- Código Verificador -
+*DOSTLZF0JMG61*
+DOSTLZF0JMG61
+
+Documento firmado por:
+
+FRANCISCO CHAVES TORRES, JUEZ/A DECISOR/A
+JORGE LEIVA POVEDA, JUEZ/A DECISOR/A
+ELEUTERIO RODOLFO MARENCO ORTIZ, JUEZ/A DECISOR/A

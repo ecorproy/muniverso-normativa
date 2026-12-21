@@ -16,7 +16,7 @@ descriptores: "Acto administrativo de despido, Sanción administrativa disciplin
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1153579"
 descargado: "2026-12-07"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Seguridad y gestión del riesgo; Empleo público municipal; Legalidad, reglamentos y procedimiento; Control interno, probidad y transparencia"
+fondo: "Veto y recursos contra acuerdos; Seguridad y gestión del riesgo; Empleo público municipal; Control interno, probidad y transparencia; Legalidad, reglamentos y procedimiento"
 
 ---
 # Resolución N.° 20-2023 — Tribunal Contencioso Administrativo Sección VII

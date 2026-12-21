@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1163092"
 descargado: "2026-12-07"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Catastro, valoración y bienes inmuebles; Legalidad, reglamentos y procedimiento; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Catastro, valoración y bienes inmuebles; Legalidad, reglamentos y procedimiento; Alcaldía; Empleo público municipal"
 
 ---
 # Resolución N.° 47-2023 — Tribunal Contencioso Administrativo Sección I
