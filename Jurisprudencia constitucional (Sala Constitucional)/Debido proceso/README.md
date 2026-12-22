@@ -5,4 +5,4 @@ Texto íntegro de sentencias que definen el contenido del debido proceso. Fuente
 | Voto | Fecha y hora | Expediente | Asunto | Resultado |
 |---|---|---|---|---|
 | [1992-001739](Sentencia%201992-001739.md) | 1992-07-01, 11:45 | 90-001587-0007-CO | Elementos del debido proceso; su exigencia en procedimientos sancionadores (considerando III) | Evacuada |
-| [2026-029022](Sentencia%202026-029022.md) | 2026-07-30, 09:25 | 26-023486-0007-CO | Denuncia ante SENASA sin resolver. Con lugar |
+| [2026-029022](Sentencia%202026-029022.md) | 2026-07-30, 09:25 | 26-023486-0007-CO | Denuncia ante SENASA sin resolver | Con lugar |

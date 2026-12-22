@@ -280,3 +280,8 @@ Expediente 18-019064-0007-CO y sus derivados, bajados de NexusPJ tal como los pu
 | Voto | Fecha | Expediente | Contra | Resultado |
 |---|---|---|---|---|
 | [2026-047813](Sentencia%202026-047813.md) | 2026-12-10 | 26-037893-0007-CO | la Municipalidad de Siquirres (recolección de residuos ordinarios en Pueblo Civil y El Carmen) | Con lugar |
+| [2026-008732](Sentencia%202026-008732.md) | 2026-03-11 | 26-005222-0007-CO | la Contraloría General de la República (improbación de anualidades retroactivas en el presupuesto de la Municipalidad de Limón) | Rechazado de plano |
+| [2026-003395](Sentencia%202026-003395.md) | 2026-01-30 | 23-027898-0007-CO | la Municipalidad de Talamanca y otros (gestión posterior sobre el plan regulador costero de Cahuita y la consulta al pueblo tribal afrodescendiente) | Sin aclaración ni adición; plazo ampliado seis meses; un voto salvado |
+| [2026-047746](Sentencia%202026-047746.md) | 2026-12-10 | 26-030898-0007-CO | MINAE, SINAC, SETENA, AyA y la Municipalidad de Santa Cruz (Parque Nacional Marino Las Baulas y Playa Grande) | Parcialmente con lugar |
+| [2026-047788](Sentencia%202026-047788.md) | 2026-12-10 | 26-036840-0007-CO | la Municipalidad de Pococí (aceras accesibles, drenajes y calles en barrio Los Lagos de Cariari) | Con lugar: dieciocho meses; un voto salvado sobre la ejecución |
+| [2026-047740](Sentencia%202026-047740.md) | 2026-12-10 | 26-030449-0007-CO | el Concejo Municipal de Distrito de Paquera (persona denunciante sin participación en el procedimiento disciplinario) | Parcialmente con lugar: retrotrae al auto inicial |

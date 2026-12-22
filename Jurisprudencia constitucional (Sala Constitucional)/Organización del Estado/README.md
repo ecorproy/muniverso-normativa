@@ -12,3 +12,6 @@ Texto íntegro de sentencias sobre los Poderes del Estado, el procedimiento legi
 | [2006-013708](Sentencia%202006-013708.md) | 2006-09-13, 17:37 | 06-010387-0007-CO | División de poderes e independencia del juez | Con lugar, para efectos indemnizatorios |
 | [2011-001361](Sentencia%202011-001361.md) | 2011-02-04, 09:41 | 06-007779-0007-CO | Proporcionalidad en la integración de comisiones legislativas | Parcialmente con lugar |
 | [2019-018932](Sentencia%202019-018932.md) | 2019-10-02, 12:50 | 18-010546-0007-CO | Publicidad parlamentaria: votaciones secretas y Comisión de Honores | Parcialmente con lugar |
+| [2026-046984](Sentencia%202026-046984.md) | 2026-12-03, 09:30 | 26-040573-0007-CO | Solicitud de naturalización sin resolver por el Tribunal Supremo de Elecciones; plazo razonable (art. 41) | Con lugar |
+| [2026-016796](Sentencia%202026-016796.md) | 2026-05-13, 09:20 | 26-009962-0007-CO | Acción por omisión contra el régimen de unidades de desarrollo; admisibilidad | Rechazada de plano; dos magistrados dan razones diferentes |
+| [2026-033758](Sentencia%202026-033758.md) | 2026-09-02, 09:30 | 26-030304-0007-CO | Cuándo se puede revisar la jurisprudencia del Tribunal Supremo de Elecciones; propaganda política y religión (art. 28) | Rechazada de plano; dos magistrados consignan nota y dos dan razones distintas |
