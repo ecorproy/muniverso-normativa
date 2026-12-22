@@ -1,0 +1,7 @@
+# Sentencias de la Sala Constitucional sobre debido proceso
+
+Texto íntegro de sentencias que definen el contenido del debido proceso. Fuente: NexusPJ (Poder Judicial).
+
+| Voto | Fecha y hora | Expediente | Asunto | Resultado |
+|---|---|---|---|---|
+| [1992-001739](Sentencia%201992-001739.md) | 1992-07-01, 11:45 | 90-001587-0007-CO | Elementos del debido proceso; su exigencia en procedimientos sancionadores (considerando III) | Evacuada |
