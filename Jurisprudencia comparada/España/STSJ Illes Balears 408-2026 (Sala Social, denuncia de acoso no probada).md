@@ -961,7 +961,7 @@ acoso formulada por la trabajadora y se reconoce expresamente el derecho a formu
 tales características. No obstante, se admite que la causa del despido fue la denuncia, pero por haberse
 producido a sabiendas de que los hechos denunciados no eran ciertos y no como represalia.
 
-Elartículo 96.1 LRJS se dispone lo siguiente:
+El artículo 96.1 LRJS se dispone lo siguiente:
 
 En aquellos procesos en que de las alegaciones de la parte actora se deduzca la existencia de indicios
 fundados de discriminación por razón de sexo, orientación o identidad sexual, origen racial o étnico,
