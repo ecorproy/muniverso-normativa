@@ -1,17 +1,1 @@
-(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
-(salto «"Municipalidad del Cantón de Escazú"» por: search: sin conexión ([Errno 111] Connection refused))
-(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
-(salto «"Alcaldía de Escazú"» por: search: sin conexión ([Errno 111] Connection refused))
-(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
-(salto «"Alcalde de Escazú"» por: search: sin conexión ([Errno 111] Connection refused))
-(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
-(salto «"jerárquico impropio" AND alcaldía» por: search: sin conexión ([Errno 111] Connection refused))
-(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
-(salto «"jerarca impropio municipal"» por: search: sin conexión ([Errno 111] Connection refused))
-(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
-(salto «"jerarquía impropia municipal"» por: search: sin conexión ([Errno 111] Connection refused))
-(salto «"jerarca impropio" AND municipal» por: search: sin conexión ([Errno 111] Connection refused))
-(salto «"jerarca impropio" AND municipalidad» por: search: sin conexión ([Errno 111] Connection refused))
-
-Sentencias nuevas: 0
-Fin: el sitio no responde tras varios intentos: search: sin conexión ([Errno 111] Connection refused)
+(salto «"Alcaldía de Escazú"» por: search: respondió 404)
