@@ -1,43 +1,17 @@
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 267-2017.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 357-2017.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA 641-2018.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 167-2023.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 386-2020.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 363-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 1425-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 264-2020.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 461-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 432-2015.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 3410-2023.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 3161-2023.md
-- Jurisprudencia de casación (Sala Primera)/Apelación contra actos del alcalde/Sala Primera de la Corte 175-2015.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 1011-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 94-2018.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 431-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 502-2016.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 6828-2025.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 466-2020.md
-- Jurisprudencia de casación (Sala Primera)/Apelación contra actos del alcalde/Sala Primera de la Corte 173-2015.md
-- Jurisprudencia de casación (Sala Primera)/Apelación contra actos del alcalde/Sala Primera de la Corte 613-2013.md
-- Jurisprudencia de casación (Sala Primera)/Apelación contra actos del alcalde/Sala Primera de la Corte 233-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA 3305-2023.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 318-2020.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 503-2017.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 365-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 203-2020.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 84-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 69-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA 630-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 124-2018.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 550-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 156-2017.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos del alcalde/TCA Sección III 3718-2010.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección III 479-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Apelación contra actos del alcalde/Sala Constitucional 489-2015.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 2794-2010.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 165-2018.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 94-2017.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 455-2016.md
+(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
+(salto «"Municipalidad del Cantón de Escazú"» por: search: sin conexión ([Errno 111] Connection refused))
+(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
+(salto «"Alcaldía de Escazú"» por: search: sin conexión ([Errno 111] Connection refused))
+(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
+(salto «"Alcalde de Escazú"» por: search: sin conexión ([Errno 111] Connection refused))
+(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
+(salto «"jerárquico impropio" AND alcaldía» por: search: sin conexión ([Errno 111] Connection refused))
+(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
+(salto «"jerarca impropio municipal"» por: search: sin conexión ([Errno 111] Connection refused))
+(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
+(salto «"jerarquía impropia municipal"» por: search: sin conexión ([Errno 111] Connection refused))
+(salto «"jerarca impropio" AND municipal» por: search: sin conexión ([Errno 111] Connection refused))
+(salto «"jerarca impropio" AND municipalidad» por: search: sin conexión ([Errno 111] Connection refused))
 
-Sentencias nuevas: 40
-Fin: límite de la tanda
+Sentencias nuevas: 0
+Fin: el sitio no responde tras varios intentos: search: sin conexión ([Errno 111] Connection refused)
