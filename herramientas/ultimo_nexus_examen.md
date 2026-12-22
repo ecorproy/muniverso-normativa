@@ -1,14 +1,11 @@
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia judicial (NexusPJ)/Penal - concurso material/Sala Tercera de la Corte 603-2000.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia judicial (NexusPJ)/Penal - concurso material/Sala Tercera de la Corte 83-2001.md
-- Jurisprudencia judicial (NexusPJ)/Penal - ne bis in idem/Sala Tercera de la Corte 1116-2005.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia judicial (NexusPJ)/Penal - ne bis in idem/Sala Tercera de la Corte 1375-2004.md
-- Jurisprudencia judicial (NexusPJ)/Penal - ne bis in idem/Sala Tercera de la Corte 1381-2019.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia judicial (NexusPJ)/Penal - ne bis in idem/Sala Tercera de la Corte 1375-2004.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia judicial (NexusPJ)/Penal - ne bis in idem/Sala Tercera de la Corte 1375-2004.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia judicial (NexusPJ)/Penal - ne bis in idem/Sala Tercera de la Corte 1275-2004.md
+(salto «"non bis in idem"» por: search: no devolvió datos (posible verificación del sitio))
+(salto «"doble persecución"» por: search: no devolvió datos (posible verificación del sitio))
+(salto «"prescripción de la acción penal"» por: search: no devolvió datos (posible verificación del sitio))
+(salto «"prescripción" AND "acción penal" AND plazo» por: search: no devolvió datos (posible verificación del sitio))
+(salto «"prisión preventiva" AND "peligro de fuga"» por: search: no devolvió datos (posible verificación del sitio))
+(salto «"prisión preventiva" AND proporcionalidad» por: search: no devolvió datos (posible verificación del sitio))
+(salto «"prisión preventiva" AND "peligro procesal"» por: search: no devolvió datos (posible verificación del sitio))
+(salto «"error de tipo"» por: search: no devolvió datos (posible verificación del sitio))
+
+Sentencias nuevas: 0
+Fin: el sitio no responde tras varios intentos: search: no devolvió datos (posible verificación del sitio)

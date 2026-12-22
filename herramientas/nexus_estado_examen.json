@@ -196,6 +196,7 @@
   "sen-1-0034-941825",
   "sen-1-0034-955448",
   "sen-1-0034-961178",
+  "sen-1-0034-961275",
   "sen-1-0034-971359",
   "sen-1-0034-977589",
   "sen-1-0034-986833",
@@ -206,6 +207,7 @@
   "\"concurso ideal\" AND \"una sola acción\"": 2,
   "\"unidad de acción\" AND \"varios delitos\"": 2,
   "\"concurso material\" AND penas": 2,
-  "\"concurso real\" AND delitos": 2
+  "\"concurso real\" AND delitos": 2,
+  "\"ne bis in idem\"": 2
  }
 }
