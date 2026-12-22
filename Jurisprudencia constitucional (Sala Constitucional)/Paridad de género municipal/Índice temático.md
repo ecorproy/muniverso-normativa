@@ -6,7 +6,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Tema | Documentos |
 |---|---|
 | Paridad y participación política | 69 |
-| Concejo Municipal | 28 |
+| Concejo Municipal | 29 |
 | Empleo público municipal | 21 |
 | Desarrollo social, cultura y deporte | 16 |
 | Alcaldía | 7 |
@@ -100,7 +100,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Sala Constitucional 10798-2023](Sala%20Constitucional%2010798-2023.md)
 - [Sala Constitucional 10086-2022](Sala%20Constitucional%2010086-2022.md)
 
-## Concejo Municipal (28)
+## Concejo Municipal (29)
 
 - [Sala Constitucional 9658-2021](Sala%20Constitucional%209658-2021.md)
 - [Sala Constitucional 92029-2020](Sala%20Constitucional%2092029-2020.md)
@@ -124,6 +124,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Sala Constitucional 19373-2014](Sala%20Constitucional%2019373-2014.md)
 - [Sala Constitucional 19165-2025](Sala%20Constitucional%2019165-2025.md)
 - [Sala Constitucional 18367-2016](Sala%20Constitucional%2018367-2016.md)
+- [Sala Constitucional 16947-2022](Sala%20Constitucional%2016947-2022.md)
 - [Sala Constitucional 15949-2021](Sala%20Constitucional%2015949-2021.md)
 - [Sala Constitucional 15369-2025](Sala%20Constitucional%2015369-2025.md)
 - [Sala Constitucional 14932-2024](Sala%20Constitucional%2014932-2024.md)

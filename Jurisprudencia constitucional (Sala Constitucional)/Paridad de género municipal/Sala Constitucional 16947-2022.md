@@ -14,7 +14,7 @@ descriptores: "ACCIÓN DE INCONSTITUCIONALIDAD, MUNICIPALIDAD., 075- Asunto prev
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1130493"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Paridad y participación política; Alcaldía; Credenciales y cargos de elección popular; Autonomía y régimen municipal"
+fondo: "Paridad y participación política; Alcaldía; Credenciales y cargos de elección popular; Autonomía y régimen municipal; Concejo Municipal"
 
 ---
 # Resolución N.° 16947-2022 — Sala Constitucional

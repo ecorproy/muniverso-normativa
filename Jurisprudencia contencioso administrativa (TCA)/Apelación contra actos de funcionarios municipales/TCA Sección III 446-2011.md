@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-528042"
 descargado: "2026-12-06"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Alcaldía; Legalidad, reglamentos y procedimiento"
+fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento; Alcaldía"
 
 ---
 # Resolución N.° 446-2011 — Tribunal Contencioso Administrativo Sección III

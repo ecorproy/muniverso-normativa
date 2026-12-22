@@ -16,7 +16,7 @@ descriptores: "Tasa municipal, Tributos municipales, Principio de legalidad en m
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-603469"
 descargado: "2026-12-08"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Catastro, valoración y bienes inmuebles; Legalidad, reglamentos y procedimiento; Tributación municipal; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Catastro, valoración y bienes inmuebles; Legalidad, reglamentos y procedimiento; Tributación municipal; Infraestructura vial y obra pública"
 
 ---
 # Resolución N.° 163-2012 — Tribunal Contencioso Administrativo Sección III

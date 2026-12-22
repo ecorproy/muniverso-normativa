@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-978901"
 descargado: "2026-12-15"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Empleo público municipal; Legalidad, reglamentos y procedimiento"
+fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento; Empleo público municipal"
 
 ---
 # Resolución N.° 308-2020 — Tribunal Contencioso Administrativo Sección III
