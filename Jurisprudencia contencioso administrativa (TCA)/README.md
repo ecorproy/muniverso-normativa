@@ -5,7 +5,7 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 2067 · actualizado 2026-12-23
+Total: 2068 · actualizado 2026-12-23
 
 ### Veto municipal (454)
 
@@ -1093,10 +1093,11 @@ Total: 2067 · actualizado 2026-12-23
 | [TCA Sección I 241-2009](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20I%20241-2009.md) | 2009-05-28 | Tibás | Inadmisible | 070003050161CA |
 | [TCA Sección III 133-2007](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20133-2007.md) | 2007-03-23 | San Carlos | Con lugar (se acoge) | 070000500161CA |
 
-### Apelación contra actos de funcionarios municipales (137)
+### Apelación contra actos de funcionarios municipales (138)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
+| [TCA 2180-2026](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%202180-2026.md) | 2026-04-08 | Garabito | Inadmisible | 26-000186-1027-CA |
 | [TCA 8366-2025](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%208366-2025.md) | 2025-08-19 | San Pablo | Otro | 220038791027CA |
 | [TCA 6572-2025](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%206572-2025.md) | 2025-07-03 |  | Otro | 230020951027CA |
 | [TCA 5751-2025](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%205751-2025.md) | 2025-06-11 |  | Otro | 230020931027CA |
