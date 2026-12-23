@@ -12,7 +12,7 @@ serie: "Laterales"
 resultado: "Con lugar los recursos del Estado y el CONAVI; acoge la falta de derecho, sin especial condena en costas"
 parte_publica: "Estado y CONAVI"
 descriptores: "responsabilidad patrimonial; infraestructura vial; nexo causal; valoración de la prueba pericial; artículo 16 LGAP; reglas unívocas de la ciencia y la técnica; criterio técnico; juicios de probabilidad; costas (art. 193.b CPCA)"
-enlace: ""
+enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-1227843"
 descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García; datos de particulares omitidos"
 ---

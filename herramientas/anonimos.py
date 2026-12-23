@@ -25,6 +25,16 @@ licitacion mayor operador cuido desarrollo infantil palmares resolucion recurso 
 notario licenciado licenciada magistrado magistrada redacta resultando considerando exp res por tanto junta directiva banco caja seguro social
 direccion ingenieria transito oficina area seccion sesion acuerdo articulo consorcio la el los las del rutas ruta grupo corporacion inversiones
 asociacion fundacion camara comision nacional regional tribunales anexo zona barrio distrito canton provincia finca partido""".split())
+# Nombres de pila corrientes: sirven para hallar a las personas mencionadas en el cuerpo (testigos, peritos, representantes).
+DE_PILA = set("""adrian alberto alejandra alejandro alexander alfonso alfredo allan alonso alvaro ana andrea andres angel antonio ariel armando arturo
+beatriz bernardo carlos carmen carolina cecilia cesar christian claudia cristian cristina damaris daniel daniela david diana diego edgar eduardo edwin
+elena elizabeth emilio enrique erick ernesto esteban eugenia fabian fabio federico felipe felix fernando flor francisco freddy gabriel gabriela
+geovanni gerardo german gilbert gilberto giovanni gloria gonzalo grettel guillermo gustavo hector henry hernan hugo humberto ignacio irene isabel ivan
+jaime javier jeffrey jesus jimmy joaquin johnny jorge jose juan julia julian julio karen karla katherine kattia laura leonardo leonel lidia ligia lilliam
+luis luisa luz manuel marco marcela marcos margarita maria mariana mariela marina mario marlene marta martha martin mauricio mauren max melvin mercedes
+miguel minor monica nelson nidia norma olga olman omar oscar pablo patricia paula pedro rafael ramiro ramon randall raul rebeca ricardo roberto rodolfo
+rodrigo roger rolando ronald rosa roxana roy ruben ruth sandra santiago sergio silvia sofia sonia susana teresa tomas vera veronica victor victoria virginia
+walter warner william wilberth xinia yolanda zaida""".split())
 CALIDAD = r"(?:mayor|casad[oa]|solter[oa]|divorciad[oa]|viud[oa]|c[eé]dula|portador|abogad[oa]|vecin[oa]|empresari[oa]|ingenier[oa]|administrador|carn[eé]|de\s+calidades)"
 
 
@@ -55,6 +65,12 @@ def personas(t, solo_formulas=False):
                 rf"(?i:notario p[uú]blico|ingenier[oa]|perit[oa]|testigo)\s+({NOMBRE})",
                 rf"({NOMBRE})\s*,\s*{CALIDAD}\b"):
         hallados += [m.group(1) for m in re.finditer(pat, t)]
+    if not solo_formulas:
+        fin = t.rfind("POR TANTO")
+        for m in re.finditer(NOMBRE, t[:fin] if fin > 0 else t):
+            antes = plano(t[max(0, m.start() - 30):m.start()])
+            if plano(m.group(0)).split()[0] in DE_PILA and not re.search(r"(magistrad[oa]|juez|jueza|jueces|redacta)\W*$", antes):
+                hallados.append(m.group(0))
     lista = []
     for h in hallados:
         h = re.sub(r"\s+", " ", h).strip()
@@ -88,10 +104,11 @@ def anonimizar(t, solo_formulas=False):
         ws = n.split()
         for w in {ws[-2], ws[-1]} if len(ws) > 2 else {ws[-1]}:
             t = re.sub(rf"(?i)\b(se[ñn]ora?|don|do[ñn]a)\s+{flexible(w)}\b", rf"\1 [Nombre{i}]", t)
-    num = r"(?:\w+cient[oa]s|quinient[oa]s|cero|un[oa]?|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|dieci\w+|once|doce|trece|catorce|quince|veint\w*|treinta|cuarenta|cincuenta|sesenta|setenta|ochenta|noventa|cien(?:to)?|mil|y|raya|gui[oó]n)\b"
+    num = r"(?:\w+cient[oa]s|quinient[oa]s|cero|un[oa]?(?!\\s+vez)|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|dieci\w+|once|doce|trece|catorce|quince|veint\w*|treinta|cuarenta|cincuenta|sesenta|setenta|ochenta|noventa|cien(?:to)?|mil|y|raya|gui[oó]n)\b"
     t = re.sub(rf"(?i)(c[eé]dula(?:\s+de\s+(?:identidad|residencia))?(?:\s+(?:jur[ií]dica))?(?:\s+n[uú]mero|\s+n[°º.]*)?)[\s:]+(?:\d[\d\s-]{{6,}}\d|{num}(?:[\s-]+{num}){{2,}})", r"\1 [Cédula]", t)
     t = re.sub(rf"(?i)(matr[ií]cula(?:\s+de\s+folio\s+real)?(?:\s+n[uú]mero)?)[\s:]+(?:\d[\d.-]{{3,}}|{num}(?:[\s-]+{num}){{2,}})", r"\1 [Matrícula]", t)
     t = re.sub(r"\b\d{2}-\d{6}-\d{4}-(?:FA|VD|PA|NA)\b", "[Expediente]", t)
+    t = re.sub(r"(?i)\b(placas?(?:\s+n[uú]mero)?)\s+[A-Z]{0,4}[\s-]?\d{2,6}\b", r"\1 [Placa]", t)
     return t, ps
 
 
@@ -140,7 +157,7 @@ def de_nexus(p):
         time.sleep(8)
         n, a = str(doc.get("numeroDocumento") or "").strip(), N.anno_de(doc)
         print(f"  {i}: número {n or '?'}, año {doc.get('anno') or a or '?'}, protegida {doc.get('esProtegida')}, {len(doc.get('html') or '')} caracteres", flush=True)
-        if not doc.get("html") or str(doc.get("esProtegida", "0")) == "1" or not n.isdigit() or (int(n), int(doc.get("anno") or a or 0)) != (p["numero"], p["anno"]):
+        if not doc.get("html") or (str(doc.get("esProtegida", "0")) == "1" and not p.get("incluir_protegida")) or not n.isdigit() or (int(n), int(doc.get("anno") or a or 0)) != (p["numero"], p["anno"]):
             continue
         h = re.sub(r"(?i)</?(?:span|font|b|i|u|em|strong|a|sup|sub|small|big|o:p|st1:\w+)(?:\s[^>]*)?/?>", "", doc["html"])
         t, ps = anonimizar(N.texto_de(h))

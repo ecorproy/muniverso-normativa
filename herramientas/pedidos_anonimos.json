@@ -2,10 +2,6 @@
  {
   "origen": "nexus",
   "id": "sen-1-0004-767511",
-  "consultas": [
-   "\"001427-F-S1-2012\"",
-   "\"01427-2012\""
-  ],
   "numero": 1427,
   "anno": 2012,
   "despacho": "Sala Primera",
@@ -16,6 +12,7 @@
    "resultado": "",
    "parte_publica": "Consejo de Transporte Público y Autoridad Reguladora de los Servicios Públicos",
    "descriptores": "Sine actione agit inoponible (considerando XII); sujeción de la Administración al bloque de legalidad (Constitución Política 11; LGAP 11 y 13; considerando IX); falta de motivación como causal de casación (CPCA 137.d; considerando III); omisión de formalidad sustancial y nulidad (LGAP 223; considerando XI)"
-  }
+  },
+  "incluir_protegida": true
  }
 ]
