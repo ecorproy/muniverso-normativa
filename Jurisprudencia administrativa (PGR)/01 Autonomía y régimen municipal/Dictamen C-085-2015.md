@@ -150,5 +150,3 @@ No obstante lo anterior, debe precisarse que el artículo 34 de la Ley General d
                                                                                 Procurador Adjunto
 
 JOA/jmd
-
-Ir al menú de pronunciamientos

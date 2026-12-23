@@ -236,5 +236,3 @@ Con fundamento en lo expuesto, esta Procuraduría arriba a las siguientes conclu
              Procurador
 
 JCMM/mmg
-
-Ir al menú de pronunciamientos

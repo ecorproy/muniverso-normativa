@@ -579,5 +579,3 @@ Conforme se expuso en el hecho décimo tercero del apartado de Antecedentes de e
 4.     La n° A 0078050 emitida el 1° de octubre del 2021, cuya vigencia se generó del 5 de octubre al 5 de diciembre del 2021 -folio 91 del exp. adm.-.
 
 5.     La n° A 0000742 suscrita el 3 de diciembre de 2021, cuya vigencia se generó del 6 de diciembre del 2021 al 6 de febrero del 2022 -folio 92 del exp. adm.-.
-
-Ir al menú de pronunciamientos

@@ -204,5 +204,3 @@ Procuraduría General de la República, Dictamen número C-192-2011 del 16 de ag
 
 [4]
 Procuraduría General de la República, Dictamen número C-092-2009 del 30 de marzo del 2009
-
-Ir al menú de pronunciamientos

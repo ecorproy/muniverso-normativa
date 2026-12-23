@@ -209,5 +209,3 @@ SSH/hsc
 
 [2]
 Ibid, página 56
-
-Ir al menú de pronunciamientos

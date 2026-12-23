@@ -196,5 +196,3 @@ Por ello, sostenemos que la interpretación más adecuada a lo dispuesto por la 
 
 [5]
  “En este caso, esta norma prevé un “techo” para el auxilio de cesantía de los trabajadores de la Junta de Protección Social de San José, que si bien este transitorio reconoce una indemnización superior a los mínimos legales, lo cierto es que no llega a ser irrazonable, si se toma en cuenta que está sujeta a un límite y que es relativamente proporcional a la antigüedad del funcionario en la institución, de modo que cuenta con ese derecho únicamente quien se ha desempeñado durante un largo período de tiempo. El beneficio se constituye así en un estímulo para la permanencia dentro de la institución, evitando la salida de funcionarios y funcionarios de experiencia en el manejo de los temas atinentes a las competencias de la Junta. De ese modo, considera la Sala que la norma impugnada no transgrede las reglas y principios constitucionales invocados por los actores.”  (Sala Constitucional, resolución número 14423-2006 de las dieciséis horas treinta y seis minutos del veintisiete de setiembre de dos mil seis)
-
-Ir al menú de pronunciamientos

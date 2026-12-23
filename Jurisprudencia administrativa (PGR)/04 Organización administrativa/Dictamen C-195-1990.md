@@ -58,5 +58,3 @@ De usted muy atentamente,
 Licda. Magda Inés Rojas Chaves                        Lic. Luis Diego Flores Zúñiga
 
 PROCURADORA ADMINISTRATIVA            ABOGADO
-
-Ir al menú de pronunciamientos

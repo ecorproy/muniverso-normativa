@@ -203,5 +203,3 @@ MMB/EVS/ybm
 
 [i]
 Ley contra la Corrupción y el Enriquecimiento Ilícito en la Función Pública.
-
-Ir al menú de pronunciamientos

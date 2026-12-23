@@ -220,5 +220,3 @@ d) Los servidores sujetos al régimen de prohibición con la condición de grado
 a) Los servidores que previo a la publicación de la Ley N° 9635 se encontraban sujetos a algún régimen de prohibición y mantengan la misma condición académica.
 
 b) Aquellos movimientos de personal a través de las figuras de ascenso, descenso, traslado, permuta o reubicación, sea en una misma institución o entre instituciones del Estado, siempre que el funcionario se hubiese encontrado sujeto a algún régimen de prohibición, previo a la publicación de la Ley N° 9635. Lo anterior, siempre que exista la continuidad laboral y no implique un cambio en razón del requisito académico.”  (El subrayado es nuestro).”
-
-Ir al menú de pronunciamientos

@@ -265,5 +265,3 @@ https://www.elfinancierocr.com/economia-y-politica/andrea-centeno-jerarca-de-jap
 [15]
         PACORI CARI. José María, “Los principios y fundamentos de la negociación colectiva en el sector público”, pág. 295. En
 https://www.spdtss.org.pe/wp-content/uploads/2021/10/Congreso-Nacional-VII-Full-293-315.pdf
-
-Ir al menú de pronunciamientos

@@ -202,5 +202,3 @@ Notas:
 2 En igual sentido, es posible ver además: la resolución número 2001-00369 de las diez hora diez minutos del once de julio del dos mil uno, la resolución 2000-00923 de las diez horas diez minutos del primero de noviembre del año dos mil, entre otras.  Asimismo, este Órgano Técnico Consultivo se ha pronunciado en un sentido similar en los dictámenes C-072-1999 del 13 de abril de 1999 y  C-273-2001 del 4 de octubre de 2001 y en la Opinión Jurídica número OJ-172-2005 del 31 de octubre del 2005.)
 
 3   Sobre este tema, es posible ver el dictamen C-001-91 del 2 de enero de 1991.
-
-Ir al menú de pronunciamientos

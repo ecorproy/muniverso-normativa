@@ -128,5 +128,3 @@ LGBH/sgg
 
 [6]
           Véase que recientemente la Sala Constitucional resolvió que en el Sector Público el tope máximo razonable de cesantía es de 12 años (sentencia n.° 8882-2018 de las 16:30 horas del 5 de junio del 2018); norma objetiva, abstracta, y por demás, no escrita (art. 13 de la Ley de la Jurisdicción Constitucional) que fue, de algún modo, positivizada en el Transitorio XXVII de la Ley de Fortalecimiento de las Finanzas Públicas –No 9635 de 3 de diciembre de 2018-, para el caso de Convenciones Colectivas vigentes. Pero contradictoriamente, en los demás casos en que, por instrumentos jurídicos diferentes a convenciones colectivas, se prevea un derecho de cesantía superior a los ocho años, se dispuso que los mismos quedan sin efecto a la luz de la norma imperativa, de contenido absoluto, prevista en el ordinal 39 de dicha Ley; manteniéndose en estos casos un tope insuperable de 8 años.
-
-Ir al menú de pronunciamientos

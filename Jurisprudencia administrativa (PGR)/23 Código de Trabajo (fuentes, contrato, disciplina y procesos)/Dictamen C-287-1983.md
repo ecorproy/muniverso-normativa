@@ -236,5 +236,3 @@ PROCURADOR ADJUNTO
 SSP/pavv.e
 
 cc: Archivo.
-
-Ir al menú de pronunciamientos

@@ -174,5 +174,3 @@ Presidenta Ejecutiva
 Instituto Costarricense de Acueductos y Alcantarillados
 
 Oficinas Centrales.
-
-Ir al menú de pronunciamientos

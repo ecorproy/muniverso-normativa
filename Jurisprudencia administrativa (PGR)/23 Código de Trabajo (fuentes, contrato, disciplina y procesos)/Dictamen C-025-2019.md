@@ -288,5 +288,3 @@ Procuradora Adjunta
 Área de la Función Pública
 
 YAV/sgg
-
-Ir al menú de pronunciamientos

@@ -157,5 +157,3 @@ LGBH
 
 [7]
              “(…) el reconocimiento de anualidades en el sector público aplica solo cuando se hayan cumplido todos los requisitos establecidos para ello en las normas que rigen la materia (…)” (Dictamen C-050-2020 de 14 de febrero de 2020).
-
-Ir al menú de pronunciamientos

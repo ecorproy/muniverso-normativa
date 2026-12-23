@@ -303,5 +303,3 @@ Las remuneraciones de los funcionarios que a la entrada en vigencia de la presen
      PROCURADOR
 
 JCMM/dsa
-
-Ir al menú de pronunciamientos

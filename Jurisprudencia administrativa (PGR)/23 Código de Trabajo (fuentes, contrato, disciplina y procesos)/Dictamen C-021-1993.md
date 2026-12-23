@@ -88,5 +88,3 @@ Lic. Juan José Soto Cervantes
 PROCURADOR ADJUNTO
 
 JJSS ESC. e
-
-Ir al menú de pronunciamientos

@@ -110,5 +110,3 @@ Yansi Arias Valverde                              
           Dirección de la Función Pública                          Dirección de la Función Pública
 
 YAV/XEG/hcm
-
-Ir al menú de pronunciamientos

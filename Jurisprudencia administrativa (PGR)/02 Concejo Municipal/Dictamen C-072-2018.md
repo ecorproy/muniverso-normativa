@@ -124,5 +124,3 @@ MSc. Maureen Medrano Brenes
 Procuradora Adjunta
 
 MMb/amc
-
-Ir al menú de pronunciamientos

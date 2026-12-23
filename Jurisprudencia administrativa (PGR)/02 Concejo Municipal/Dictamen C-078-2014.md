@@ -110,5 +110,3 @@ Procuraduría General de la República, Dictamen C-199-2009 del 20 de julio del 
 
 [2]
 Procuraduría General de la República, Dictamen C-144-2012 1 de junio del 2012.
-
-Ir al menú de pronunciamientos

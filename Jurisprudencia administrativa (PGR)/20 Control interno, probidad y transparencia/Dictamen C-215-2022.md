@@ -313,5 +313,3 @@ Actual artículo 686 del Código de Trabajo.
 
 [13]
 Actual artículo 686 del Código de Trabajo.
-
-Ir al menú de pronunciamientos

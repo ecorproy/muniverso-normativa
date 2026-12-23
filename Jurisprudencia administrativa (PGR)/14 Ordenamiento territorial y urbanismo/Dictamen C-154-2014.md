@@ -150,5 +150,3 @@ Procurador
 Cc : Señores, Junta Directiva
 
 Colegio Federado de Ingenieros y Arquitectos de Costa Rica
-
-Ir al menú de pronunciamientos

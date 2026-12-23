@@ -134,5 +134,3 @@ PROCURADOR TRIBUTARIO
 JLMS/bba
 
 Código N°7218-2019
-
-Ir al menú de pronunciamientos

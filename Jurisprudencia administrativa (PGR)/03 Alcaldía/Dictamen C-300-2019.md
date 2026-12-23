@@ -135,5 +135,3 @@ Se reconsideraron de oficio, y de manera parcial, los dictámenes Números C-4
 c) Cuando por alguna circunstancia justificada el trabajador no haya disfrutado de sus vacaciones, podrá convenir con el patrono el pago del exceso del mínimo de dos semanas de vacaciones por cada cincuenta semanas, siempre que no supere el equivalente a tres períodos acumulados. Esta compensación no podrá otorgarse, si el trabajador ha recibido este beneficio en los dos años anteriores.
 
 Sin perjuicio de lo establecido en los incisos anteriores, el patrono velará porque sus empleados gocen de las vacaciones a las cuales tengan derecho anualmente. En todo caso, se respetarán los derechos adquiridos en materia de vacaciones.” (El destacado no es del original)
-
-Ir al menú de pronunciamientos

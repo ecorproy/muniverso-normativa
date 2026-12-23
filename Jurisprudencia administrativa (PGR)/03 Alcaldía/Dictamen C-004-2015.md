@@ -58,5 +58,3 @@ Sin otro particular,
 Lic. Jonathan Bonilla Córdoba
 
 Procurador Notario
-
-Ir al menú de pronunciamientos

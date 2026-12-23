@@ -250,5 +250,3 @@ Berta Eugenia Marín González
 Procuradora
 
 GLORIATG
-
-Ir al menú de pronunciamientos

@@ -205,5 +205,3 @@ Dictámenes C-060-2019, de 5 de marzo de 2019; C-031-2020, de 30 de enero de 202
 
 [5]
 Las instituciones a las cuales se les improbó contenido presupuestario por estas razones, durante 2025, son: Instituto Tecnológico de Costa Rica, Municipalidad de Abangares, Municipalidad de Alajuela, Municipalidad de Alajuelita, Municipalidad de Belén, Municipalidad de Matina, Municipalidad de Santa Cruz y Universidad Nacional.
-
-Ir al menú de pronunciamientos

@@ -120,5 +120,3 @@ De Ud. muy atentamente:
 Dra. Magda Inés Rojas Chaves
 
 PROCURADORA ASESORA
-
-Ir al menú de pronunciamientos

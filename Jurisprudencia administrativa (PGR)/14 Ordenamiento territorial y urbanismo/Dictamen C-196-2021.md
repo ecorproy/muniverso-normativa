@@ -166,5 +166,3 @@ Con base en todo lo expuesto, la Procuraduría concluye que:
                                                                     Elizabeth León Rodríguez
 
                                                                      Procuradora
-
-Ir al menú de pronunciamientos

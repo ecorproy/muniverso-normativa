@@ -144,5 +144,3 @@ SPC/gcga
 
 [1]
 Transcripción literal de la consulta.
-
-Ir al menú de pronunciamientos

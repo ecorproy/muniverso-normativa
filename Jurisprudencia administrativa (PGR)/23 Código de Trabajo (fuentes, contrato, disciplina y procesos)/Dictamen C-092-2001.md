@@ -95,5 +95,3 @@ De usted, con toda consideración y estima,
 Guillermo Huezo Stancari
 
 PROCURADOR ADJUNTO
-
-Ir al menú de pronunciamientos

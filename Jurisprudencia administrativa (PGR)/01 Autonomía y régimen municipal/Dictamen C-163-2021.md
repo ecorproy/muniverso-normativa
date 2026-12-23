@@ -172,5 +172,3 @@ Conclusiones:
 
 [3]
 Sobre la improcedencia de analizar casos concretos se pueden consultar entre otros muchos, los dictámenes C-194-94, C-188-2002, C-147-94, OJ-085-2003, C-317-2004, C-307-2009, C-205-2010, C-128-2011 C-026-2015, C-042-2016, C-143-2017, C-023-2019, C-003-2020, C-086-2021 y C-135-2021. Además, en orden al tema de que no se trate de un asunto sobre el cual ya se emitió un acto administrativo o una decisión concreta, y que por tanto, no se pretenda directa o indirectamente, a través de nuestra función consultiva, la revisión de informes técnicos o de criterios legales que los sustentan, y mucho menos, que ejerzamos un control de legalidad de actuaciones concretas - salvo los casos excepcionales expresamente previstos en los ordinales 173 y 183 de la Ley General de la Administración Pública-, se remite al consultante, entre otros muchos, a los dictámenes C-277-2002, C-196-2003, C-241-2003, C-120-2004, C-315-2005, C-328-2005, C-418-2005, C-392-2006, C-177-2010, C-205-2010, C-128-2011, C-015-2021 y C-081-2021.
-
-Ir al menú de pronunciamientos

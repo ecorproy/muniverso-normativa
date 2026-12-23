@@ -144,5 +144,3 @@ Procurador Tributario
 JLMS/Kjm
 
 CódigoN°4950-2015
-
-Ir al menú de pronunciamientos

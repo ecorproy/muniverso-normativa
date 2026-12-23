@@ -234,5 +234,3 @@ En los mismo términos del dictamen C-205-2010, y con  base en la doctrina admi
                                                                   Jorge Andrés Oviedo Álvarez
 
                                                                       Procurador Adjunto
-
-Ir al menú de pronunciamientos

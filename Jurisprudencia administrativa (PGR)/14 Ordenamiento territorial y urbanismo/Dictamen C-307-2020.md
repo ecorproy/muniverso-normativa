@@ -240,5 +240,3 @@ j) Otros que establezca este Reglamento.”
                                                                        Procuradora
 
 PaolaRV
-
-Ir al menú de pronunciamientos

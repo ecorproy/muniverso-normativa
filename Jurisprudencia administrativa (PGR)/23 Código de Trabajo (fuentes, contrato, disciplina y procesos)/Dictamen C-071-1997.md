@@ -108,5 +108,3 @@ Lic. Ricardo Vargas Vásquez               Lic. Julio C. Mesén Mo
 PROCURADOR ASESOR                 ASISTENTE DE PROCURADOR
 
 RVV-jcmm.
-
-Ir al menú de pronunciamientos

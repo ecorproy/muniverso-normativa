@@ -59,11 +59,7 @@ numeral 181 bis del Código de Comercio, para así incorporar el reconocimiento 
 funcionalidad empresarial en las sociedades anónimas; observándose que en la práctica así
 sucede y que en el ordenamiento jurídico no se encuentra prohibido, en el sentido que los
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -113,11 +109,7 @@ ciento (5%) o diez por ciento (10%), respectivamente-; sin embargo, no se observ
 de estudios técnicos o análisis integrales que permitan estimar el impacto que la presente
 iniciativa podría tener en la Hacienda Pública, aunado debe valorarse la temporalidad a la que
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -172,6 +164,3 @@ G:
 Exp: CGR-PLEY-2021005516
 NI: 26155 (2021)
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

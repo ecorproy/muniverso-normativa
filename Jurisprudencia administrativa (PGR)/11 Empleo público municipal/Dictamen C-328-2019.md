@@ -74,5 +74,3 @@ Por lo tanto, resulta claro que el salario escolar constituye un componente sala
 Elizabeth León Rodríguez                           Sandra Paola Ross Varela
 
 Procuradora                                                 Abogada
-
-Ir al menú de pronunciamientos

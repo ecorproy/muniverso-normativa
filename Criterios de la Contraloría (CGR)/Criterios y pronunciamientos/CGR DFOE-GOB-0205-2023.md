@@ -59,11 +59,8 @@ mismo año, en el que conocieron la solicitud de un funcionario legislativo que
 presupuestariamente estuvo ubicado en la Auditoría Interna de la Asamblea Legislativa, sin
 embargo realizó labores en otras instancias administrativas y ahora se dispuso su
 reincorporación a dicha Unidad de Control.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -106,11 +103,7 @@ la resolución de circunstancias concretas propias del ámbito de decisión del
 sujeto consultante, o que atañen a la situación jurídica del gestionante.
 (…)."
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -156,11 +149,7 @@ función como la actividad “independiente, objetiva y asesora”, y una forma 
 ciudadanía que la actuación del Jerarca institucional y la del resto de la administración se
 ejecuta conforme al marco legal y técnico y a las prácticas sanas.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -202,11 +191,7 @@ independencia funcional y de criterio. Por lo que ante los movimientos de person
 de Auditoría Interna, debe contar como requisito de validez que el Jerarca de previo a su
 imposición requiera, obtenga y observe la autorización del Auditor Interno.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -250,11 +235,8 @@ mayo de 2002 (acta n.° 4), el Diputado Ramírez Ramírez indicó que: “Obviam
 tratando de definir algunas directrices para el control interno y me parece que aquí se establece
 la posibilidad de una discrepancia en determinado momento, en una regulación probable de tipo
 administrativo y la independencia funcional del auditor./ En este caso, como es impredecible el
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -299,11 +281,8 @@ actividades complementarias y no antagónicas, la primera como responsable del S
 Control Interno y la segunda para apoyar a la administración en los esfuerzos para el
 fortalecimiento del Sistema citado y en el aseguramiento razonable del logro de los objetivos y
 cometidos institucionales.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -352,11 +331,7 @@ principal sea el funcionamiento óptimo del Sistema de Control Interno para la
 consecución de los objetivos institucionales, dentro de los que se incluyen los aspectos
 de legalidad que recubren la relación de empleo público con el personal de la institución.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -397,6 +372,3 @@ G: 2023001584-1
 Exp: CGR-CO-2023002501
 NI: 7633 (2023)
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

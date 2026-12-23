@@ -196,5 +196,3 @@ Héctor Edo. García Villegas
 Procurador adjunto.
 
 HGV/gab
-
-Ir al menú de pronunciamientos

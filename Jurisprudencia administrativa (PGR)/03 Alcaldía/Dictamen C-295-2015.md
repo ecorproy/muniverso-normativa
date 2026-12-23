@@ -317,5 +317,3 @@ Guisell Jiménez Gómez
 Procuradora  Adjunta
 
 GJG.
-
-Ir al menú de pronunciamientos

@@ -144,5 +144,3 @@ Atentamente,
 Grettel Rodríguez Fernández.                     Karen Quirós Cascante                             Procuradora                                                  Asistente de Procuraduría
 
 GRF/kqc
-
-Ir al menú de pronunciamientos

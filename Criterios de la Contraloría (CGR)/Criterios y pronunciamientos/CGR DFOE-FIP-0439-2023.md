@@ -69,7 +69,7 @@ descargado: "2026-12-23"
 ‭T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr‬
 ‭http://www.cgr.go.cr/‬ ‭Apdo. 1179-1000, San José,‬‭Costa Rica‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0439‬
@@ -125,7 +125,7 @@ l‭a‬‭cual‬‭para‬‭que‬‭exista‬‭un‬‭protocolo‬‭de‬
 ‭él‬ ‭enmiendas‬ ‭esenciales‬ ‭al‬ ‭Convenio‬ ‭y‬ ‭c)‬ ‭Que‬ ‭el‬ ‭Estado‬ ‭de‬ ‭Costa‬ ‭Rica‬ ‭no‬ ‭asuma‬ ‭a‬ ‭través‬ ‭de‬ ‭él‬
 ‭nuevas obligaciones.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0439‬

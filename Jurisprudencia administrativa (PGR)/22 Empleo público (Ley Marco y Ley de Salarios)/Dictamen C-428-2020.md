@@ -172,5 +172,3 @@ cc:       Sra. Pilar Garrido Gonzalo
             Sr. Alfredo Hasbum Camacho
 
             Director General de Servicio Civil
-
-Ir al menú de pronunciamientos

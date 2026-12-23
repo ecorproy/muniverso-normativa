@@ -221,5 +221,3 @@ e) Asimetría: el proceso de descentralización tomará en cuenta las diferencia
 
 [15]
 Véase al respecto la Opinión Jurídica de la Procuraduría General de la República OJ-055-2011.
-
-Ir al menú de pronunciamientos

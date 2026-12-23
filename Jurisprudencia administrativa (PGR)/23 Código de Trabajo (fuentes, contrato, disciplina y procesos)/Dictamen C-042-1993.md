@@ -88,5 +88,3 @@ Lic. Ricardo Vargas Vásquez                  Lic. Guillermo Hu
 Procurador                                                    Asesor Profesional.
 
 Ghs.-p
-
-Ir al menú de pronunciamientos

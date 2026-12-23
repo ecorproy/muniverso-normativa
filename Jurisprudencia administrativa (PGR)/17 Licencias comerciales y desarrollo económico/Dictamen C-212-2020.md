@@ -113,5 +113,3 @@ PROCURADOR TRIBUTARIO
 JLMS/bba
 
 Código N°3314-2019
-
-Ir al menú de pronunciamientos

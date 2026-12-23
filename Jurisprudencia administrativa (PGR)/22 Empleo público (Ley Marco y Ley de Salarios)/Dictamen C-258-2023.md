@@ -324,5 +324,3 @@ IV.  CONCLUSIONES
 Procuradora adjunta
 
  IBS/pes
-
-Ir al menú de pronunciamientos

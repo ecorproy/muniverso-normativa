@@ -287,5 +287,3 @@ PAREJO ALFONSO, Luciano. Derecho Administrativo. Instituciones generales: Bases,
 
 [2]
 BOCANEGRA SIERRA, Raúl. Lecciones sobre el acto administrativo.  España: Thomson-Civitas, 3ª ed., 2006, p.50
-
-Ir al menú de pronunciamientos

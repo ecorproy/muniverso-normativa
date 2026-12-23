@@ -116,5 +116,3 @@ Por Administración descentralizada, se entenderá a todas las instituciones aut
 [5]
           Y como tal está comprendido en Listado de Instituciones Públicas, según su naturaleza jurídica, hecho por MIDEPLAN, actualizado a Noviembre de 2019.
 https://www.mideplan.go.cr/diseno-organizacional
-
-Ir al menú de pronunciamientos

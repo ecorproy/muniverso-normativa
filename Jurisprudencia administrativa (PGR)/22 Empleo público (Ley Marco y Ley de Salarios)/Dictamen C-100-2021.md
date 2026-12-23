@@ -278,5 +278,3 @@ Anualmente, la Dirección General de Servicio Civil dictará los lineamientos t�
 [5] La Ley de Salarios de la Administración Pública, reformada por la Ley de Fortalecimiento de las Finanzas Públicas dispone, en su artículo 26, que su ámbito de aplicación abarca a “La Administración descentralizada: autónomas y semiautónomas, empresas públicas del Estado y Municipalidades”.
 
 Asimismo, el “Reglamento del título III de la Ley Fortalecimiento de las Finanzas Públicas, Ley N° 9635 referente a Empleo Público”, emitido mediante el decreto n.° 41564- MIDEPLAN-H, del 11 de febrero del 2019 y sus reformas, en su artículo 3, señala que “Las disposiciones del Título III de la Ley N° 9635 (…) serán aplicables a los servidores públicos de la Administración central y descentralizada (…)”  y agrega que “Por Administración descentralizada, se entenderá a todas las instituciones autónomas y semiautónomas, empresas públicas del Estado, universidades públicas, municipalidades y la Caja Costarricense del Seguro Social.”
-
-Ir al menú de pronunciamientos

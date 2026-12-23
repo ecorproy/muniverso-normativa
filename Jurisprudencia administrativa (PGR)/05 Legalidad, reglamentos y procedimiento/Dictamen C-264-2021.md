@@ -412,5 +412,3 @@ La imágenes en blanco o ilegibles del expediente administrativo N° 1-2021, son
 
 [2]
 MS-CO-DARS-P-163-2021.
-
-Ir al menú de pronunciamientos

@@ -86,5 +86,3 @@ De conformidad con lo expuesto, es criterio de esta Procuraduría General de la 
                                                                                   Procurador Agrario
 
 VBC/hga
-
-Ir al menú de pronunciamientos

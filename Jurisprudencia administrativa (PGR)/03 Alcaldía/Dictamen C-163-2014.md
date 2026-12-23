@@ -335,5 +335,3 @@ Sala Constitucional de la Corte Suprema de Justicia voto número 2011-07528 de l
 
 [10]
 Procuraduría General de la República, Dictamen número C-163-2011 del 11 de julio del 2011.
-
-Ir al menú de pronunciamientos

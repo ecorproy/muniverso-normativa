@@ -120,5 +120,3 @@ Procuradora Adjunta                              �
 Área de la Función Pública                                               Área de la Función Pública
 
 Yav/cch/sgg
-
-Ir al menú de pronunciamientos

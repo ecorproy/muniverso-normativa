@@ -125,5 +125,3 @@ Atentos se suscriben;
 Jorge Andrés Oviedo Álvarez                                            Robert William Ramírez Solano
 
 Procurador Adjunto                                                                       Abogado
-
-Ir al menú de pronunciamientos

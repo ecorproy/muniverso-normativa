@@ -224,5 +224,3 @@ Procuraduría General de la República, Dictamen número C-062-2013 del 18 de ab
 
 [10]
 Procuraduría General de la República, Dictamen número C-178 -2013 del 02 de setiembre del 2013
-
-Ir al menú de pronunciamientos

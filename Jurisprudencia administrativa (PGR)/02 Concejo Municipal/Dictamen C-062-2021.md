@@ -110,5 +110,3 @@ Jorge Andrés Oviedo Álvarez
 JAOA/hsc
 
 (Código 8335-2020)
-
-Ir al menú de pronunciamientos

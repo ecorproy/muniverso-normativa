@@ -208,5 +208,3 @@ MIRCH/mvc
 Copia:  Licda. Marta Acosta Z.
 
 Subcontralora General de la República
-
-Ir al menú de pronunciamientos

@@ -537,5 +537,3 @@ Ver el art. 37 del Decreto Ejecutivo 35513-MEP, así como el perfil de la clase 
 
 [11]
 Se aclara que la fecha en que entró en vigencia la ley n° 7767 fue el 13 de mayo de 1998.
-
-Ir al menú de pronunciamientos

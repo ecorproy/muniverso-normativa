@@ -66,7 +66,7 @@ l‭a‬‭reducción‬‭del‬‭IVA,‬‭adición‬‭de‬‭un‬‭tran
 ‭T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr‬
 ‭http://www.cgr.go.cr/‬ ‭Apdo. 1179-1000, San José,‬‭Costa Rica‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0520‬

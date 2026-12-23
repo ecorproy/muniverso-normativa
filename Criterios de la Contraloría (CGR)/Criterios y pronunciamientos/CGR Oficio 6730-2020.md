@@ -42,11 +42,8 @@ Administración Pública N° 6227, artículos 342 al 355 que refieren a recursos
 revocatoria o reposición, apelación o recurso de revisión ante los traslados,
 desestimaciones y archivo de denuncias que efectúe la Auditoría Interna del
 Registro Nacional?
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 2
 
@@ -79,11 +76,7 @@ documentación omitiendo el nombre del denunciante en todo momento?
 I
 CONSIDERACIONES PRELIMINARES
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División Jurídica
+División Jurídica
 
 3
 El ejercicio de la potestad consultiva de la Contraloría General de la República se
@@ -115,11 +108,7 @@ consultivo, el cual no se ha establecido con la finalidad de sustituir a las
 Administraciones Públicas en la toma de las decisiones que les corresponden dentro del
 ámbito de sus competencias, amén de evitar el riesgo que genera la emisión de un
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División Jurídica
+División Jurídica
 
 4
 criterio vinculante sobre la base de supuestos fácticos y jurídicos que no se conocen a
@@ -150,11 +139,8 @@ consideraciones sobre lo que es propiamente objeto de esta consulta, mientras qu
 los demás temas que no corresponden al ámbito de competencias de la Contraloría
 General, simplemente se pone en conocimiento de la gestionante de normas, resoluciones
 judiciales y oficios que pueden resultar de utilidad para orientarse en la toma de decisiones.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 5
 En ese sentido, procedemos de seguido.
@@ -188,11 +174,8 @@ Unidas contra la Corrupción, a lo cual debe sumarse acciones en el ámbito inte
 
 A mayor abundamiento, se remite a los oficios n° 6444-2012 (DJ-0663-2012) del 28 de junio de 2012 y n°
 10896-2015 (CGR/DJ-1500) del 30 de julio del 2015.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 6
 representadas fundamentalmente por la emisión de la Ley contra la Corrupción y el
@@ -228,11 +211,7 @@ al particular régimen jurídico que caracteriza a ese instituto (…)”
 Se está entonces ante un mecanismo asociado con el principio democrático y que
 se enmarca en el derecho de petición, el cual ha sido delimitado y complementado con
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División Jurídica
+División Jurídica
 
 7
 normas especiales que le atribuyen, algunas particularidades dependiendo de la
@@ -267,11 +246,7 @@ En ese sentido y, entre muchas otras pueden verse, las resoluciones de la Sala C
 16:45 horas del 5 de enero de 1990 y n° 1739 de las 11:45 horas del 1 de julio de 1992.
 2
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División Jurídica
+División Jurídica
 
 8
 presuntos Hechos Irregulares”, propiamente en el punto 1. 12, sobre el resultado y
@@ -312,11 +287,7 @@ la instancia correspondiente la apertura de un procedimiento administrativos, un
 cualquier otro tipo de acción, procede la desestimación y archivo de la investigación; lo que debe quedar
 documentado mediante acto administrativo motivado, en el cual se expongan los elementos de hecho y
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División Jurídica
+División Jurídica
 
 9
 Siempre bajo esta inteligencia y a modo de ilustración, véase en todo caso que en
@@ -349,11 +320,7 @@ desarrolla lo correspondiente a los recursos ordinarios.
 derecho, así como las valoraciones realizadas que fundamentan la decisión.” (En ambos casos el subrayado no
 es del original).
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División Jurídica
+División Jurídica
 
 10
 Propiamente, en el artículo 343 de dicho acápite se establece que los recursos
@@ -384,11 +351,8 @@ recurso extraordinario, estableciendo, grosso modo, el único artículo de dicho
 alguna de las siguientes circunstancias: cuando se haya incurrido en manifiesto error de
 hecho, cuando aparezcan documentos de valor esencial para la resolución del asunto,
 cuando en el acto hayan influido esencialmente documentos o testimonios declarados
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 11
 falsos por sentencia judicial y cuando el acto se hubiera dictado como consecuencia de
@@ -429,11 +393,7 @@ General de la Administración Pública establece que: “Artículo 346. 1. Los r
 interponerse dentro del término de tres días tratándose del acto final y de veinticuatro horas en los demás
 casos.. [...]”
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División Jurídica
+División Jurídica
 
 12
 lo ya expuesto, el tema del régimen de impugnación o recursivo está clara y
@@ -469,11 +429,8 @@ SOBRE LA NATURALEZA DE LA JUNTA ADMINISTRATIVA DEL REGISTRO
 NACIONAL Y EL ÓRGANO COMPETENTE PARA RESOLVER UN RECURSO DE
 APELACIÓN EN CONTRA DE LA DESESTIMACIÓN, ARCHIVO O TRASLADO DE
 UNA DENUNCIA.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 13
 Procede ahora atender lo consultado en cuanto a cuál es el órgano que ostenta la
@@ -507,11 +464,7 @@ acuerdo con los términos y condiciones que se indican en la ley Nº 5695 del
 Modificada la denominación de esta ley por el artículo 1° inciso a) de la ley N° 8771 del 14 de setiembre de
 2009.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División Jurídica
+División Jurídica
 
 14
 
@@ -541,11 +494,7 @@ enero del 2006), el cual refiere a su Naturaleza Jurídica, indicando que esta: 
 órgano desconcentrado del Ministerio de Justicia, con personalidad jurídica instrumental,
 con patrimonio propio, capacidad jurídica normativa y autonomía financiera.”
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División Jurídica
+División Jurídica
 
 15
 De igual forma, cabe traer a colación que la Procuraduría General de la República
@@ -587,11 +536,7 @@ distinto del jerarca estará plenamente subordinado a éste y al superior jerár
 desconcentración operada por ley o por reglamento”.
 7
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División Jurídica
+División Jurídica
 
 16
 este se ve impedido de avocar competencias del inferior y de revisar o sustituir
@@ -628,11 +573,8 @@ independiente de ésta, en los términos de administración
 
 descentralizada, en tanto el titular de la Cartera integra con el Presidente de la
 República, el órgano constitucional "Poder Ejecutivo" que es su jerarca
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 17
 necesario. Salvo que el legislador opte por crear una verdadera institución
@@ -664,11 +606,7 @@ Administración Central, que tiene como función principal, dirigir el Registro
 Nacional, el cual es una dependencia del Ministerio de Justicia. El legislador le
 otorgó una serie de potestades, equivalentes a una “autonomía administrativa
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División Jurídica
+División Jurídica
 
 18
 casi plena”, pues comporta el otorgamiento de una personalidad jurídica, pero
@@ -696,11 +634,8 @@ artículo 101 de la Ley General de la Administración Pública, que establecen:
 “Artículo 83.1. Todo órgano distinto del jerarca estará plenamente
 subordinado a éste y al superior jerárquico inmediato, salvo desconcentración
 operada por ley o por reglamento.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 19
 (…)”
@@ -728,11 +663,8 @@ presumir la potestad de avocar la misma y a la inversa.
 restrictiva en contra de la competencia del órgano desconcentrado y las que
 crean la desconcentración máxima serán de aplicación extensiva en su
 favor".
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 20
 En cuanto a la distinción entre la desconcentración máxima y la mínima, la
@@ -772,11 +704,8 @@ Como nos lo explica el Dr. Jinesta, “la desconcentración mínima, debe tener 
 circulares del respectivo Ministro o Junta Directivas para una gestión administrativa
 coherente y técnicamente unitaria. Si a través de los órganos periféricos, se pretende
 evitar la concentración de los servicios en la zona central del país y acercarlos a todos los
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 21
 ciudadanos, deben tener la posibilidad de ejercer exclusivamente sus competencias en un
@@ -818,11 +747,8 @@ equivalente en el sector descentralizado) recupera todo su vigor jerárquico,
 pudiendo ejercer respecto del órgano desconcentrado todos los atributos
 propios de ese vínculo (artículo 102 de la Ley General de la Administración
 Pública), por ser este último una dependencia más del Ministerio o institución
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 22
 de que se trate. De igual manera, el accionar administrativo del órgano
@@ -853,11 +779,7 @@ cargo de un ministro, quien constituirá la máxima autoridad en la ejecución y
 las funciones que se establecen en la presente ley.”, siendo que, derivado de la potestad
 indicada en el artículo 105 inciso 1) de la LGAP, en cuanto a ordenar y dirigir la conducta
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División Jurídica
+División Jurídica
 
 23
 del inferior, se corrobora entonces la relación jerárquica existente entre el Ministro de
@@ -897,11 +819,7 @@ administrativa, y por tanto, siendo también el llamado a resolver el eventual r
 interponga contra al archivo o traslado de una denuncia.
 9
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División Jurídica
+División Jurídica
 
 24
 que esta última es la superior jerárquica de la Auditora Interna del Registro Nacional,
@@ -953,11 +871,7 @@ D. DE LA ABSTENCIÓN Y LA RECUSACIÓN.
 
 Ver en igual sentido: Contraloría General, oficio nº 11286 (DJ-1042) de 7 de agosto de 2018.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División Jurídica
+División Jurídica
 
 25
 El Título Segundo, Capítulo Único de la LGAP, artículos 230 al 238, regula lo
@@ -987,11 +901,7 @@ de la Administración Pública.”
 Siendo este el marco normativo que regula lo correspondiente a la abstención y
 recusación en materia administrativa, corresponderá, en cada caso concreto, determinar
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División Jurídica
+División Jurídica
 
 26
 si en aplicación al articulado anteriormente descrito, procedería alegar o aplicar alguna de
@@ -1025,11 +935,8 @@ se ponga en una posición de vulnerabilidad a quien denuncia actos de
 13
 
 Contraloría General, oficio nº 5297 (DJ-0601-2016) del 27 de abril de 2016.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 27
 corrupción, identificándolo desde su inicio, pues podrá ser objeto de represalias,
@@ -1067,11 +974,7 @@ A mayor abundamiento, pueden verse de esta Contraloría General el oficio n° 64
 28 de junio de 2012 y el dictamen C-076-2004 de 04 de marzo de 2004 de la Procuraduría General.
 14
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División Jurídica
+División Jurídica
 
 28
 trámite del procedimiento administrativo o luego de finalizado el mismo, se estaría
@@ -1106,11 +1009,8 @@ procedencia de lo denunciado. La segunda fase comprende el momento desde
 15
 
 Contraloría General, oficio n° 9194 (DI-CR-421) del 4 de agosto de 2005.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 29
 que empieza un procedimiento administrativo, por lo general a partir de una
@@ -1148,11 +1048,7 @@ la obligación de suministrarle a él datos generales sobre la tramitación brin
 a su denuncia, tales como los órganos responsables de su diligenciamiento, la
 fase procesal en la que se encuentra o el plazo prudencial para su conclusión.”
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División Jurídica
+División Jurídica
 
 30
 (Resoluciones 2005-03618 de las 14:47 horas del 05 de abril de 2005 y
@@ -1186,11 +1082,8 @@ derechos del servidor cuestionado, del denunciante de buena fe y la objetividad
 en el desarrollo de las averiguaciones pertinentes que en el procedimiento de
 investigación existan diversos momentos procesales con diferentes niveles de
 acceso a los expedientes. En este caso, la denuncia interpuesta contra el
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 31
 amparado no superó la investigación preliminar, que fue archivada, poniéndose
@@ -1240,11 +1133,8 @@ Internas guardarán confidencialidad respecto de los expedientes de
 investigación en trámite y de la identidad de quienes presenten denuncias
 ante sus oficinas, incluso cuando el propio denunciante divulgue su identidad
 o cuando la Auditoría Interna sepa que ésta es conocida por otras instancias.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 32
 La confidencialidad de la identidad del denunciante debe resguardarse aún
@@ -1275,11 +1165,7 @@ deben adoptar las medidas preventivas de resguardo que correspondan, a fin de
 asegurar que la identidad del denunciante no sea divulgada en ningún momento, so
 pena de incurrir en una violación a la normativa a la que se viene haciendo referencia.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División Jurídica
+División Jurídica
 
 33
 III
@@ -1307,11 +1193,7 @@ recurso de apelación en contra de dicho acto, como al que se le remite para su 
 deben adoptar las medidas preventivas de resguardo que correspondan, a fin de asegurar
 que la identidad del denunciante no sea divulgada en ningún momento.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División Jurídica
+División Jurídica
 
 34
 En los términos anteriores dejamos atendida su gestión, no sin antes recordarle la
@@ -1337,6 +1219,3 @@ RMFI/JMJS
 NI: 7986
 G:2020001614-1
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

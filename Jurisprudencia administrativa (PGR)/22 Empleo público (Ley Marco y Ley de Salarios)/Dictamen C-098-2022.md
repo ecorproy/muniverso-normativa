@@ -159,5 +159,3 @@ LGBH/ymd
 
 [9]
          “La retroactividad a que hace alusión el artículo 34 de la Constitución Política es la que pretende interferir con derechos adquiridos y situaciones jurídicas consolidadas nacidas con anterioridad a la promulgación de la ley, o sea, aquellas con características de validez y eficacia perfeccionadas bajo el imperio de otras regulaciones, de forma que sus efectos y consecuencias no pueden ser variadas por nuevas disposiciones, excepto si conllevan beneficio para los interesados” (Resolución No. 5941-97 de las 19:00 hrs. del 23 de setiembre de 1997, Sala Constitucional).
-
-Ir al menú de pronunciamientos

@@ -118,5 +118,3 @@ Dirección de la Función Pública
 C.c. Concejo municipal del Guarco.
 
 LGBH/ymd
-
-Ir al menú de pronunciamientos

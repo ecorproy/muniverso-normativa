@@ -272,5 +272,3 @@ Rafael Gutiérrez Rojas
 Director Ejecutivo
 
 Sistema Nacional de Áreas de Conservación
-
-Ir al menú de pronunciamientos

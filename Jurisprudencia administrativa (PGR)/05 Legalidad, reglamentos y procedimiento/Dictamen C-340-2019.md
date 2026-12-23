@@ -78,5 +78,3 @@ Tomando en cuenta el efecto vinculante que el artículo 2° de nuestra Ley Orgá
 Elizabeth León Rodríguez                           Sandra Paola Ross Varela
 
 Procuradora                                                 Abogada
-
-Ir al menú de pronunciamientos

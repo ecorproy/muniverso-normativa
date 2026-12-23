@@ -96,5 +96,3 @@ MSc. Maureen Medrano Brenes
       Procuradora Adjunta
 
 MMB/jlh
-
-Ir al menú de pronunciamientos

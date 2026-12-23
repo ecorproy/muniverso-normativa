@@ -68,7 +68,7 @@ Contraloría General de la República
 T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
 http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0597
@@ -119,7 +119,7 @@ con un concepto más integral y de mayor participación por parte de los actores
 
 Resolución R-DC-0197-2011 del 13 de diciembre de 2011, publicado en la Gaceta 244 del 20 de diciembre de 2011.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0597
@@ -166,7 +166,7 @@ Al respecto, se hace necesario realizar algunas aclaraciones sobre la potestad
 presupuestaria que posee el Órgano Contralor respecto a los entes públicos no estatales,
 la cual está establecida en el artículo 184 de la Constitución Política, cuyo ejercicio se
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0597
@@ -213,7 +213,7 @@ asociada al proyecto se alinea con los objetivos de la institución y con la pla
 estratégica. Además, el proyecto a desarrollar debe ser prioritario y contribuir al desarrollo
 rural integral definido para cada territorio.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0597
@@ -262,7 +262,7 @@ no dista del cumplimiento del resto de normativa legal y reglamentaria que ambas
 instituciones (CORFOGA e INDER) deben cumplir respecto a las transferencias de
 recursos girados de un sujeto público a otro.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0597

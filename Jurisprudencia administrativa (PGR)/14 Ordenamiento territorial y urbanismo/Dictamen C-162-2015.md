@@ -136,5 +136,3 @@ C: Concejo Municipal de Puntarenas
      Director, Registro Inmobiliario
 
 MCL/ORV
-
-Ir al menú de pronunciamientos

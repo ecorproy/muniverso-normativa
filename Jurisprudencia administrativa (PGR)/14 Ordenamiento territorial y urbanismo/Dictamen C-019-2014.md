@@ -140,5 +140,3 @@ Lic. Mauricio Castro Lizano                          �
          Procurador                                                                 Área Agraria y Ambiental
 
 MCL/SQC
-
-Ir al menú de pronunciamientos

@@ -165,5 +165,3 @@ LGBH/sgg
 
 [1]
             A modo de orientación, diremos que la relación que une al Alcalde con la Municipalidad es peculiar: se trata de un funcionario gobernante de elección popular y con nombramiento de período o a plazo determinado, sin subordinación jerárquica y con un régimen de remuneración especial establecido por ley.  Y dado ese carácter electivo y el plazo al que está sujeto implican necesariamente que sus competencias y funciones lo son con ocasión del cargo para el período electo respectivo, de manera tal que, aun en los casos de reelección, con la finalización del período correspondiente se produce jurídicamente una solución de continuidad del nombramiento, ergo, no es posible hablar de una continuidad en el desempeño del cargo (Dictamen C-115-2020, de 02 de abril de 2020). Y sobre el plazo de prescripción anual –art. 413 del Código de Trabajo vigente- para reclamar diferencias salariales en relación con el puesto de Alcalde municipal y el punto de partida para su cómputo, véase la resolución No. 184-2020 de las 14:05 hrs. del 27 de marzo de 2020, del Tribunal Contencioso Administrativo, Sección III.
-
-Ir al menú de pronunciamientos

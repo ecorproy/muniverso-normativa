@@ -107,5 +107,3 @@ LGBH/jmd
 
 [1]
           Norma, entre otras, anulada por inconstitucional por sentencia No. 2022-016287 del 13 de julio de 2022, de la Sala Constitucional.
-
-Ir al menú de pronunciamientos

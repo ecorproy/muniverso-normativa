@@ -178,5 +178,3 @@ Cordialmente;
 Julio César Mesén Montoya
 
 Procurador
-
-Ir al menú de pronunciamientos

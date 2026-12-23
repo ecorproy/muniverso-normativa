@@ -60,7 +60,7 @@ Contraloría General de la República
 T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
 http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de las Ciudades
 DFOE-CIU-0275
 
@@ -115,7 +115,7 @@ sustituya en la toma de decisiones en esferas que le son atinentes de manera exc
 Emitido mediante la resolución N.° R-DC-197-2011 del Despacho de la Contralora General de la República, dictada al
 ser las ocho horas del trece de diciembre de dos mil once.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de las Ciudades
 DFOE-CIU-0275
 
@@ -165,7 +165,7 @@ particulares y su eventual ejecución, en apego al principio de juridicidad deri
 artículo 11 de la Constitución Política y el artículo 11 de la Ley General de la
 Administración Pública n.° 6227.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de las Ciudades
 DFOE-CIU-0275
 
@@ -213,7 +213,7 @@ citada norma Legal como: “identificación y análisis de los riesgos que enfre
 institución, tanto de fuentes internas como externas relevantes para la consecución de los
 objetivos”.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de las Ciudades
 DFOE-CIU-0275
 
@@ -267,7 +267,7 @@ de la Administración Pública n.° 6227, que en principio procura el sometimien
 dentro de la dinámica de la jerarquía administrativa como una técnica de ordenación y
 distribución de las funciones y competencias, la cual “tiene como propósito racionalizar y
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de las Ciudades
 DFOE-CIU-0275
 
@@ -332,7 +332,7 @@ S.A., San José, 2006, p.487.
 
 5
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de las Ciudades
 DFOE-CIU-0275
 
@@ -387,7 +387,7 @@ Nacional de Concesiones según el artículo 6 de la Ley General de Concesión de
 Públicas con Servicios Públicos N° 7762, órgano adscrito al MOPT, así como el Consejo
 Técnico de Aviación Civil según el artículo 2 de la Ley General de Aviación Civil N°. 5150.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de las Ciudades
 DFOE-CIU-0275
 
@@ -434,7 +434,7 @@ se respete la independencia funcional y de criterio a favor de la función de au
 R-CO-9-2009.-Contraloría General de la República.-Despacho de la Contralora General.-San
 José, a las nueve horas del veintiséis de enero del dos mil nueve.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de las Ciudades
 DFOE-CIU-0275
 
@@ -488,7 +488,7 @@ competencia institucional, independencia funcional y de criterio. Asegurando raz
 logro de los objetivos y cometidos institucionales.Ver oficio 16110 (DFOE-GOB-0257) del 20 de
 octubre de 2021.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de las Ciudades
 DFOE-CIU-0275
 
@@ -546,7 +546,7 @@ recomendaciones. Si discrepa de tales recomendaciones, dentro del plazo indicado
 ordenar las soluciones alternas que motivadamente disponga; todo ello tendrá que comunicarlo
 debidamente a la auditoría interna y al titular subordinado correspondiente.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de las Ciudades
 DFOE-CIU-0275
 
@@ -596,7 +596,7 @@ que el Tribunal Administrativo de Transporte sí tiene personalidad jurídica in
 Ver dictamen C-002-2020 del 8 de enero de 2020.
 11
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de las Ciudades
 
 DFOE-CIU-0275
@@ -651,7 +651,7 @@ en las citadas Normas (1.10, 2.6, 3.4, 4.7, 5.10, 6.6).
 Ver dictamen 021 del 12 de febrero de 2024.
 Ver oficio 02790 (DFOE-IFR-0086) del 19 de febrero de 2015.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de las Ciudades
 
 DFOE-CIU-0275
@@ -705,7 +705,7 @@ uno (ente y órgano desconcentrado) conforme con la eventual independencia
 presupuestaria que puede presentarse a favor del órgano desconcentrado con la
 designación de personalidad jurídica instrumental.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de las Ciudades
 
 DFOE-CIU-0275

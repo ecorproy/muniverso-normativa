@@ -152,5 +152,3 @@ Manual de Especialidades. Servicio Civil de Costa Rica. En línea. Fecha de cons
 
 [3]
   Manual de Especialidades. Servicio Civil de Costa Rica. En línea. Fecha de consulta: 26 de abril del 2017. Disponible en: http://www.dgsc.go.cr/dgsc/clases/Manuales%20de%20Especialidades%20actualizado%20al%2026-04-2017/HISTORIA.pdf
-
-Ir al menú de pronunciamientos

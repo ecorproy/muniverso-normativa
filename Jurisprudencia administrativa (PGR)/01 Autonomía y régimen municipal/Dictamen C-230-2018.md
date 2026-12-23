@@ -248,5 +248,3 @@ Licdo. Juan Luis Montoya Segura                  Licda. Estefaní
 JLMS/EVO
 
 Código: 12001-2017
-
-Ir al menú de pronunciamientos

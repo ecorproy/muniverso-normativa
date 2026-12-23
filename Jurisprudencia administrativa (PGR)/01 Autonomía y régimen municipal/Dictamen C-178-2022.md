@@ -283,5 +283,3 @@ https://Dialnet-PrincipiosParaLaInterpretacionDeLaConstitucionEnLa-5084985.pdf
 
 [7]
 https://dpej.rae.es/lema/principio-de-conservaci%C3%B3n-de-la-norma
-
-Ir al menú de pronunciamientos

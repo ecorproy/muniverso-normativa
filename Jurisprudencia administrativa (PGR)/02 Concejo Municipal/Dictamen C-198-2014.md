@@ -123,5 +123,3 @@ f.     Tanto la Ley General de la Administración Pública como el Código M
                                                                                 Procurador Adjunto
 
 JOA/jmd
-
-Ir al menú de pronunciamientos

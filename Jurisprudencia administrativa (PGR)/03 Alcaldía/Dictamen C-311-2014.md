@@ -382,5 +382,3 @@ Cordialmente,
 Berta Marín González
 
 Procuradora Adjunta
-
-Ir al menú de pronunciamientos

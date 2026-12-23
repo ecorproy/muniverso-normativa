@@ -159,5 +159,3 @@ En efecto, esta Procuraduría analizó la aplicación de las directrices y polí
  Como se señaló, este dictamen fue reconsiderado en el pronunciamiento C-217-2005 del 13 de junio del 2005, en el cual se señaló:
 
 “En esa medida, es posible concluir que en el caso de ICAFE los recursos dispuestos por el artículo 108 de la Ley 2762 no configuran un ingreso de la Hacienda Pública transferido por medio de partida o asignación presupuestaria. Es por ello que la Procuraduría considera que dicha Entidad no está sujeta a la Ley de Administración Financiera y Presupuestos Públicos y, por ende, a lo dispuesto en su artículo 21….   Se sigue de lo expuesto que si los recursos del ICAFE no forman parte de la Hacienda Pública (tal como ha indicado el Órgano competente) no pueden ser regulados por la Ley de Administración Financiera y Presupuestos Públicos y, por ende, estar sujetos a la competencia de la Autoridad Presupuestaria. “
-
-Ir al menú de pronunciamientos

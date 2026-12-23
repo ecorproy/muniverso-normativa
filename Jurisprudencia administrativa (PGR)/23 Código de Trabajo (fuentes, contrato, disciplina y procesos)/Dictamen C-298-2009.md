@@ -193,5 +193,3 @@ LMGP/gvv
 
 [1]
 Al respecto pueden consultarse los dictámenes C-194-1994, C-145-1999, C-151-2002, C-188-2002, C-271-2002, C-277-2002, C-306-2002, C-006-2003, C-018-2003, C-041-2003, C-062-2003, C-068-2003, C-099-2003, C-147-2003, C-218-2003, C-378-2003, C-018-2004, C-021-2004, C-120-2004, C-222-2004, C-315-2004, C-361-2004, C-364-2004 y C-294-2005; así como las opiniones jurídicas O.J.-
-
-Ir al menú de pronunciamientos

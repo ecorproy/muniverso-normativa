@@ -106,5 +106,3 @@ Procuradora Adjunta                              �
 Código No. 16941-2013
 
 SSH- DRL/cna
-
-Ir al menú de pronunciamientos

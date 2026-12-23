@@ -92,5 +92,3 @@ Andrea Calderón Gassmann                            
 Procuradora                                                          Abogada de Procuraduría
 
 ACG/MAA/amv
-
-Ir al menú de pronunciamientos

@@ -328,5 +328,3 @@ Cabe indicar que esta posibilidad de finiquitar por mutuo acuerdo un determinado
                        Procurador
 
 JCMM/mmg
-
-Ir al menú de pronunciamientos

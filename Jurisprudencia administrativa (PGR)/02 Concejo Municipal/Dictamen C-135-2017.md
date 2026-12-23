@@ -174,5 +174,3 @@ Grettel Rodríguez Fernández
 Procuradora
 
 GRF/kpm
-
-Ir al menú de pronunciamientos

@@ -64,5 +64,3 @@ PROCURADORA ADJUNTA
 MIRCH/ile
 
 pcm
-
-Ir al menú de pronunciamientos

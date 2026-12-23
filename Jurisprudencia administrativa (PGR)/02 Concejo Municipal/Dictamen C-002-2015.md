@@ -175,5 +175,3 @@ Corresponde al Alcalde la responsabilidad de la publicación de los reglamentos 
                                                                                 Procurador Adjunto
 
 JOA/jmd
-
-Ir al menú de pronunciamientos

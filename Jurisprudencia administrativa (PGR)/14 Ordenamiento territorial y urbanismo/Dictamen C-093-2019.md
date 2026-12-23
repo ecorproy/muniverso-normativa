@@ -92,5 +92,3 @@ PROCURADOR TRIBUTARIO
 JLM/bba
 
 Código N°5086-2018
-
-Ir al menú de pronunciamientos

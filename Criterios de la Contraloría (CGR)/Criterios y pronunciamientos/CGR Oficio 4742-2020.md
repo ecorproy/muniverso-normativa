@@ -57,11 +57,8 @@ Control lnterno (…)
 
 2. El artículo 25 "lndependencia funcional y de criterio" de la Ley General de
 Control lnterno (…)
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 2
 
@@ -102,11 +99,8 @@ Auditoría lnterna en el Sector Público.
 
 En ese orden, considera que de existir normativa interna en una institución que
 establezca que el Plan Anual de Trabajo de la Auditoría lnterna y sus modificaciones deben
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 3
 
@@ -145,11 +139,8 @@ Lo anterior no impide, sin embargo, emitir un pronunciamiento general respecto a
 consultas vinculadas con el ámbito competencial de la Contraloría General (definido por el
 constituyente y perfilado por el legislador ordinario). Esto en el entendido, claro está, que se
 trata de consideraciones que se esbozan desde una perspectiva general, no respecto a una
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 4
 
@@ -199,11 +190,7 @@ dictar los planes y programas de su función fiscalizadora, así como las polít
 directrices que deberán observar los sujetos pasivos en el cumplimiento del control interno, por medio de los
 órganos correspondientes”.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División Jurídica
+División Jurídica
 
 5
 
@@ -243,11 +230,8 @@ parte de lo que concierne a la organización y funcionamiento de la Auditoría I
 3
 
 Publicadas en el Diario Oficial La Gaceta N.° 28 del 10 de febrero del 2010.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 6
 
@@ -288,11 +272,8 @@ superior de la Hacienda Pública.
 3. En caso de que las instituciones públicas deban modificar la normativa interna
 conforme a la norma 2.2.3 Comunicación del plan de trabajo anual y sus
 modificaciones de las Normas para el ejercicio de la auditoría en el Sector Público,
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 7
 
@@ -333,11 +314,8 @@ En cuanto a lo referido al plan anual de la auditoría, las Normas para el ejerc
 auditoría en el Sector Público, las cuales se reitera son de acatamiento obligatorio y las
 normas a lo interno de una institución relacionadas con este tema deben ajustarse a lo
 dispuesto en ellas, señalan que el plan anual de trabajo deberá ser planteado por el auditor
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 8
 
@@ -381,11 +359,8 @@ competencia para el cabal ejercicio de sus funciones de control y fiscalización
 Las disposiciones, normas, políticas y directrices que dicte la Contraloría General,
 dentro del ámbito de su competencia, son de acatamiento obligatorio y prevalecerán
 sobre cualesquiera otras disposiciones de los sujetos pasivos que se le opongan.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 9
 
@@ -440,11 +415,7 @@ Finalmente, le recordamos la importancia de registrarse y utilizar el Sistema de
 Potestad Consultiva, de manera que podamos brindarle un servicio más oportuno y eficiente
 en la atención de su gestión. El mismo lo encuentra en nuestro sitio web www.cgr.go.cr
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División Jurídica
+División Jurídica
 
 10
 
@@ -484,6 +455,3 @@ Ci: Archivo Central
 Ni: 5303
 G: 2020001377-1
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

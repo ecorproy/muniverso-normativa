@@ -124,5 +124,3 @@ Procurador Tributario                              
 JLMS/EVO/Kjm
 
 Código N° 7793-2016
-
-Ir al menú de pronunciamientos

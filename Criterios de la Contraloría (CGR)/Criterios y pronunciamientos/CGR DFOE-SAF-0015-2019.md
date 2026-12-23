@@ -57,7 +57,7 @@ gasto de viaje dentro del país, plazo distribuido de la siguiente forma:
 
 Notificado por correo electrónico, a las 09:45 horas del 29 de noviembre de 2018, según consta en documento 171332018.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización del Sistema de Administración Financiera de la República
 DFOE-SAF-0015 (00209)
 
@@ -105,11 +105,8 @@ para tramitar y resolver la liquidación presentada, término que iniciará a
 partir del momento en que la liquidación cumpla con todos los requisitos
 establecidos en el artículo 9, sin perjuicio de las responsabilidades
 disciplinarias internas que ese incumplimiento pueda acarrear.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización del Sistema de Administración Financiera de la República
 DFOE-SAF-0015 (00209)
 
@@ -150,11 +147,7 @@ de Transporte para Funcionarios Públicos.
 Señala como medio para notificaciones el correo electrónico de la Directora
 Financiera Ana Cecilia Matamoros Jiménez: amatamoros@aya.go.cr.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización del Sistema de Administración Financiera de la República
 DFOE-SAF-0015 (00209)
 
@@ -201,11 +194,7 @@ Acreditada la facultad de la administración activa de autorregulación, entramo
 analizar si la disminución en el término para la presentación de la liquidación de viáticos
 previsto en el artículo 10 del Reglamento, contraría o excede dicho Reglamento.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización del Sistema de Administración Financiera de la República
 DFOE-SAF-0015 (00209)
 
@@ -246,11 +235,7 @@ la presentación de su liquidación, por ejemplo, la presentación de facturas, 
 adición o aclaración de su presentación de cuentas, de forma tal que la liquidación sea
 conforme al Reglamento y que la administración activa no tenga dudas.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización del Sistema de Administración Financiera de la República
 DFOE-SAF-0015 (00209)
 
@@ -283,6 +268,3 @@ NI: 30832 - 31733
 G: 2018003816 - 2
 P: 2019000282
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

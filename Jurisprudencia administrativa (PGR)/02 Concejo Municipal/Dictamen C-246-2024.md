@@ -64,5 +64,3 @@ Procuradora
 ELR/ysb
 
 Cód. 10639-2024
-
-Ir al menú de pronunciamientos

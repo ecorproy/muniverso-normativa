@@ -313,5 +313,3 @@ b) Aquellos movimientos de personal a través de las figuras de ascenso, descens
 
 [3]
 Por dicho dictamen se atendió una consulta en torno a la posibilidad de que el inciso d) del artículo 9, y el inciso b) del artículo 10 del citado Reglamento, hubieran excedido los alcances de la Ley No. 9635, al establecer que los porcentajes a los que se refiere el artículo 36 de la Ley de Salarios de la Administración Pública se deben aplicar en los casos en los cuales el servidor, pese a estar incorporado a un régimen de prohibición antes de la entrada en vigor de la citada ley, pase del grado académico de bachiller, al de licenciatura o superior (artículo 9, inciso d), o bien, cuando presente movimientos a través de las figuras de ascenso, descenso, traslado, permuta, o reubicación y ello implique un cambio en el requisito académico (artículo 10, inciso b).
-
-Ir al menú de pronunciamientos

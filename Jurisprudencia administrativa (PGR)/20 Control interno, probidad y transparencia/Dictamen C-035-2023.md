@@ -70,5 +70,3 @@ Debe tenerse en cuenta que en el plan de trabajo se definen, previamente, los te
 ELR/ysb
 
 Cód. 1698-2023
-
-Ir al menú de pronunciamientos

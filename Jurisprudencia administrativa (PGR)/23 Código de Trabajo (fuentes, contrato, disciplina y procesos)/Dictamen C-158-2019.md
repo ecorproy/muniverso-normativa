@@ -111,5 +111,3 @@ LGBH/sgg
 
 [7]
           Si bien en este dictamen se hace alusión al el Reglamento de Puestos de Empleados de Confianza Subalternos del Sector Público, Decreto Ejecutivo No. 29141-H, debemos advertir que el mismo fue derogado por el No. 39059 de 9 de marzo de 2015, vigente a la fecha y según el cual, tratándose de empleados de confianza subalternos, aplica plenamente la restricción contenida en la norma del artículo 586 inciso b) del Código de Trabajo, hoy el ordinal 686 del mismo cuerpo legal -art.1 incisos l), m) y n)-. Por lo que lo allí interpretado continúa teniendo vigencia.
-
-Ir al menú de pronunciamientos

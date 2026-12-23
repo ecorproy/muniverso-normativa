@@ -55,7 +55,7 @@ Contraloría General de la República
 T: (506) 2501-8000 C: contraloria.general@cgrcr.go.cr
 http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área para la Innovación y el Aprendizaje en la Fiscalización
 
 DFOE-IAF-0261
@@ -100,7 +100,7 @@ económico” para los miembros de una junta directiva, sin delimitar su natural
 No obstante, atendiendo lo señalado por la Dirección de Asuntos Jurídicos de la
 institución consultante y el marco normativo vigente, corresponde delimitar el
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área para la Innovación y el Aprendizaje en la Fiscalización
 
 DFOE-IAF-0261
@@ -143,7 +143,7 @@ en el ámbito de aplicación del Título III de la Ley n.° 9635, incluida la Ju
 Directiva del Inder, cuando participan en las sesiones o en el ejercicio de las
 funciones propias de su cargo.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área para la Innovación y el Aprendizaje en la Fiscalización
 
 DFOE-IAF-0261

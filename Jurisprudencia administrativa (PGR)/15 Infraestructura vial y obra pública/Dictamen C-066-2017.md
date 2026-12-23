@@ -130,5 +130,3 @@ Gloria Solano Martínez                            �
 Procuradora                                                           Abogada de Procuraduría
 
 GSM/ELR/cav
-
-Ir al menú de pronunciamientos

@@ -82,5 +82,3 @@ Suscribe de usted, con toda consideración y estima,
             Lic. Serafín Saravia Prado,
 
             PROCURADOR ADJUNTO
-
-Ir al menú de pronunciamientos

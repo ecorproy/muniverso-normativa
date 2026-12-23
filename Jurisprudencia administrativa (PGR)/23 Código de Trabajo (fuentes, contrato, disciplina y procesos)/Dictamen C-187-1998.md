@@ -209,5 +209,3 @@ De Ud. muy atentamente:
 Dr. Román Solís Zelaya
 
 Procurador General de la República
-
-Ir al menú de pronunciamientos

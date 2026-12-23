@@ -203,5 +203,3 @@ Valga aclarar que la Ley de Salarios de la Administración Pública, N° 2166 de
 7. Salario total: suma del salario base con los componentes e incentivos adicionales.”
 
 Además, en el supuesto de rebaja o disminución salarial, deberá seguirse aplicando la indemnización especial reglamentariamente prevista, a modo de regla general, por el ordinal 111 inciso d) del Reglamento del Estatuto de Servicio Civil, mientras se encuentre vigente, tal y como se reafirmó en el dictamen C-204-2020 del 01 de junio de 2020.
-
-Ir al menú de pronunciamientos

@@ -124,5 +124,3 @@ Atentamente,
 EAQ/ybm
 
 Código 19036-2013
-
-Ir al menú de pronunciamientos

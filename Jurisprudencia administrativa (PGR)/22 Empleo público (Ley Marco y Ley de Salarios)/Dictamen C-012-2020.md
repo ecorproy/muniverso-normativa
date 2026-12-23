@@ -147,5 +147,3 @@ PROCURADOR TRIBUTARIO
 JLM/bba
 
 Código N°12108-2018
-
-Ir al menú de pronunciamientos

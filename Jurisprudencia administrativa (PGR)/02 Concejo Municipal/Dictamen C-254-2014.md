@@ -82,5 +82,3 @@ Procurador
 EAQ/ybm
 
 Código 1436-2014
-
-Ir al menú de pronunciamientos

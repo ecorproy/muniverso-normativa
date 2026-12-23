@@ -254,5 +254,3 @@ Cordialmente,
                                                                        Procuradora A.
 
 BMG/gcga
-
-Ir al menú de pronunciamientos

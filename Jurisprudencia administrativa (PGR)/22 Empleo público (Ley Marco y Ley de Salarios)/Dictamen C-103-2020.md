@@ -405,5 +405,3 @@ b) Aquellos movimientos de personal a través de las figuras de ascenso, descens
 
 [14]
         Son aquellas que exhiben una voluntad del legislador de no admitir otra regulación de una materia determinada que la contenida en la ley aplicable. Este tipo de normas suelen llamarse de derecho necesario absoluto y son aquellas que no admiten el juego de la autonomía de la voluntad (ni individual ni colectiva). Este tipo de normas suponen una indisponibilidad que impide a los sujetos desvincularse de la norma (Dictamen C-176-2015, op. cit.).
-
-Ir al menú de pronunciamientos

@@ -364,5 +364,3 @@ Artículo 16.-
 
 [6]
   Ley de la Jurisdicción Constitucional, N° 7135 del 11 de octubre de 1989: “Artículo 13. La jurisprudencia y los precedentes de la jurisdicción constitucional son vinculantes erga omnes, salvo para sí misma.”
-
-Ir al menú de pronunciamientos

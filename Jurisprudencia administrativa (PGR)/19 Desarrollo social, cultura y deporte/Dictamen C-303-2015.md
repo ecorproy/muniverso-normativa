@@ -175,5 +175,3 @@ Procuraduría general de la República, Dictamen número C-047-2008 del 15 de fe
 
 [5]
 Procuraduría general de la República, Dictamen número C-137-2010 del 13 de julio del 2010
-
-Ir al menú de pronunciamientos

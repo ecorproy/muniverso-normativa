@@ -154,5 +154,3 @@ Actual 161 del Código Municipal, Ley 7794 de 30 de abril de 1998 y sus reformas
 
 [2]
 Actual 161 del Código Municipal, Ley 7794 de 30 de abril de 1998 y sus reformas.
-
-Ir al menú de pronunciamientos

@@ -146,5 +146,3 @@ Ahora bien, a pesar de tener rango constitucional, las disposiciones legales apl
                                                                                   Paula Azofeifa Chavarría
 
                                                                                   Procuradora.-
-
-Ir al menú de pronunciamientos

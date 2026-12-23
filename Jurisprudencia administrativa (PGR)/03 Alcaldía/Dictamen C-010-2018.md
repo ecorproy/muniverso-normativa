@@ -106,5 +106,3 @@ Procuraduría General de la República, Dictamen número C-214-2007 del 2 de Jul
 
 [2]
 Ibídem
-
-Ir al menú de pronunciamientos

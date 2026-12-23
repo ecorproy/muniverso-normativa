@@ -64,5 +64,3 @@ PROCURADOR TRIBUTARIO
 JLMS/bba
 
 Código N°4323-2021
-
-Ir al menú de pronunciamientos

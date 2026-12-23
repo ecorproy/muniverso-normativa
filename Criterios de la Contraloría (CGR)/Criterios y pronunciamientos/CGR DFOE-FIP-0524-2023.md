@@ -67,7 +67,7 @@ i‭ndirectamente‬‭al‬‭acceso‬‭de‬‭los‬‭materiales‬‭esco
 ‭T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr‬
 ‭http://www.cgr.go.cr/‬ ‭Apdo. 1179-1000, San José,‬‭Costa Rica‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0524‬
@@ -113,7 +113,7 @@ i‭ndirectamente‬‭al‬‭acceso‬‭de‬‭los‬‭materiales‬‭esco
 ‭administración‬‭tributaria,‬‭por‬‭lo‬‭que‬‭se‬‭sugiere‬‭realizar‬‭una‬‭valoración‬‭de‬‭costos,‬‭riesgos‬‭y‬
 ‭beneficios de la medida, dado que ya gozan de una tarifa mínima.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0524‬

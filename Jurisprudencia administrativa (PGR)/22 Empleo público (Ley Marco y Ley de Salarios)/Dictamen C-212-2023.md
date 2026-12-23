@@ -90,5 +90,3 @@ Código interno a nivel de los registros de la Procuraduría General de la Repú
 
 [2]
 Obsérvese que el criterio legal n° MP-AM-SJ-CRITERIO 2022-055, fue emitido a tan solo pocos días después de la comunicación del dictamen PGR-C-258-2022 del 22 de noviembre de 2022 a esa Municipalidad y se refiere expresamente que “reiteramos lo indicado en el criterio 050-2022”.
-
-Ir al menú de pronunciamientos

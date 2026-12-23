@@ -183,5 +183,3 @@ ALAR\ncv
 
 [1]
 Decreto n° 23669: “Normas para la Aplicación de la Dedicación Exclusiva para Instituciones y Empresas Públicas Cubiertas por el Ámbito de la Autoridad Presupuestaria” Consultado el día 09 de agosto del dos mil diecisiete. http://www.pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=20161&nValor3=65016&strTipM=TC
-
-Ir al menú de pronunciamientos

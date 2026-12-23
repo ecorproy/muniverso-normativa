@@ -60,11 +60,7 @@ valorar el Legislador. Lo anterior, aunado a las implicaciones presupuestarias q
 
 1 En ese sentido ver el Voto 2007-006611 de la Sala Constitucional de la Corte Suprema de Justicia.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0266
@@ -113,6 +109,3 @@ contribución a un debate nacional necesario; Memoria Anual 2009, Opiniones y Su
 Presupuestación en Costa Rica; Memoria 2006, Opiniones y Sugestiones, Artículo: Un reto decisivo: Reorganización del Estado y de la
 Administración Pública para el desarrollo de su capacidad institucional; Memoria Anual 2011, Reflexiones sobre el diseño institucional del
 Estado Costarricense.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

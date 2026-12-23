@@ -228,5 +228,3 @@ Igualmente, podrá aplicarse esta reglamentación a los obreros, trabajadores y 
 No será necesario el caso previo pendiente de resolución cuando por la naturaleza del asunto no exista lesión individual y directa, o se trate de la defensa de intereses difusos, o que atañen a la colectividad en su conjunto. Tampoco la necesitarán el Contralor General de la República, el Procurador General de la República, el Fiscal General de la República y el Defensor de los Habitantes.
 
 En los casos de los dos párrafos anteriores, interpuesta la acción se seguirán los trámites señalados en los artículos siguientes, en lo que fueren compatibles.”
-
-Ir al menú de pronunciamientos

@@ -56,11 +56,7 @@ de 2020 en comparación con su análogo de 2019, y a partir de los ejercicios su
 realice la verificación a partir del crecimiento del gasto corriente ejecutado respecto al gasto
 corriente ejecutado del período anterior, tal como lo establece el artículo 21 de la Ley N° 9635.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización del Sistema de Administración Financiera de la República
 
@@ -114,11 +110,7 @@ realizarán mediante un presupuesto extraordinario. Esta norma aplicará, por ú
 fiscal”.
 2
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización del Sistema de Administración Financiera de la República
 
@@ -156,6 +148,3 @@ ce: Despacho Contralor
 G: 2019000644-29
 P: 2019019268
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

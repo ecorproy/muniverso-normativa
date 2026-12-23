@@ -65,7 +65,7 @@ i‭ngeniería,‬ ‭arquitectura,‬ t‭opografía‬ ‭y‬ ‭construcció
 ‭T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr‬
 ‭http://www.cgr.go.cr/‬ ‭Apdo. 1179-1000, San José,‬‭Costa Rica‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0528‬
@@ -112,7 +112,7 @@ i‭mpuesto. Esta iniciativa estaría en dirección contraria a esa reforma.‬
 i‭ncluso‬‭el‬‭IMAE‬‭a‬‭septiembre‬‭presenta‬‭un‬‭cambio‬‭interanual‬‭en‬‭la‬‭construcción‬‭privada‬‭de‬
 ‭prácticamente el 60%.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0528‬

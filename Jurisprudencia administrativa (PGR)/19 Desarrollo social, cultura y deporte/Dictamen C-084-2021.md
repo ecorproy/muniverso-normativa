@@ -72,5 +72,3 @@ Procurador Adjunto
 JAOA/hsc
 
 Código 2005-2021
-
-Ir al menú de pronunciamientos

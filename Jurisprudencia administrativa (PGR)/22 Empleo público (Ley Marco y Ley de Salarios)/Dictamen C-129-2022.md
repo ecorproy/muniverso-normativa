@@ -385,5 +385,3 @@ Conclusión a la pregunta número 5: “Por lo expuesto, atendiendo la consulta 
 
 [17]
 “En Dictámenes N°109-2020 de 31 de marzo del 2020, N°132-2020 de 7 de abril de 2020 y N°153-2020 de 24 de abril de 2020”.
-
-Ir al menú de pronunciamientos

@@ -69,5 +69,3 @@ Atentamente,
 
 [1]
 En esa línea, véase el Dictamen No. C-119-2011 del 31 de mayo del 2011.
-
-Ir al menú de pronunciamientos

@@ -127,5 +127,3 @@ PROCURADORA
 
 [1]
 (...)", pues el beneficio de las vacaciones responde a una doble necesidad, tanto del trabajador como de su empleador: a) por una parte, es evidente el derecho del cual debe disfrutar toda persona, de tener un descanso que a nivel constitucional puede inclusive entenderse como derivado del derecho a la salud (artículo 21 de la Constitución), b) por la otra, las vacaciones del primero benefician también al segundo, ya que el descanso de aquél por un período, favorece su mayor eficiencia, al encontrarse, luego de ese lapso razonable de reposo, en mejores condiciones físicas y psíquicas para el desempeño de sus labores. Con base en ello, se concluye que las vacaciones tienen la ambivalencia de ser derecho y deber del trabajador, pudiendo incluso su empleador obligarlo a disfrutarlas en tiempo.” (véase Voto Constitucional Número 5969-93)
-
-Ir al menú de pronunciamientos

@@ -64,7 +64,7 @@ Contraloría General de la República
 T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
 http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de las Ciudades
 
 DFOE-CIU-0293
@@ -110,7 +110,7 @@ oportunidad.
 Resolución R-DC-197-2011, Reglamento sobre la Recepción y atención de consultas dirigidas a
 la Contraloría General de la República.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de las Ciudades
 
 DFOE-CIU-0293

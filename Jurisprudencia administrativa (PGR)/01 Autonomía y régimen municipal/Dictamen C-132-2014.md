@@ -100,5 +100,3 @@ Procurador Tributario                             �
 JLMS/EVO/kjm
 
 Código: 1036-2014
-
-Ir al menú de pronunciamientos

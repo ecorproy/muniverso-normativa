@@ -60,5 +60,3 @@ Atentamente,
                                                                     Procurador
 
 MCL/
-
-Ir al menú de pronunciamientos

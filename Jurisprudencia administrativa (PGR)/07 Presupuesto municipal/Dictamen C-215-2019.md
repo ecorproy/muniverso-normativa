@@ -252,5 +252,3 @@ Magda Inés Rojas Chaves
 Procuradora General Adjunta
 
 MIRCH/gt
-
-Ir al menú de pronunciamientos

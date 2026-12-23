@@ -172,5 +172,3 @@ cancelados desde la vigencia de la Ley n° 9047, sea el 8 de agosto de 2012 y ha
                                                                        Paula Azofeifa Chavarría
 
                                                                        Procuradora Adjunta.-
-
-Ir al menú de pronunciamientos

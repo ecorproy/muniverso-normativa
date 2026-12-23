@@ -150,5 +150,3 @@ Dra. Magda Inés Rojas Chaves
 Procuradora Asesora
 
 MIRCH/mvc
-
-Ir al menú de pronunciamientos

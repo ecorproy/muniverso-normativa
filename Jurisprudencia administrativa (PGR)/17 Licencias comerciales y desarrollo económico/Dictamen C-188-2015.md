@@ -110,5 +110,3 @@ Procurador Tributario
 JLMS/Kjm
 
 Código N° 3678-2014
-
-Ir al menú de pronunciamientos

@@ -59,11 +59,8 @@ Al oficio se incorpora criterio jurídico N.° JPS-AJ-529-2019 del 04 de julio d
 2019, suscrito por Marcela Sánchez Quesada, Asesora Jurídica de la JPS, en el cual
 concluye que (…) la Junta Directiva está facultada para solicitar el asesoramiento de la
 Auditoría Interna en temas concretos, sin que ello implique y/o signifique que ésta va a
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Sociales
 
 DFOE-SOC-0976
@@ -112,11 +109,7 @@ de Control Interno (LGCI), establecen un marco regulatorio en torno a las atribu
 que deben observar las auditorías internas, así como el vínculo relacional de éstas con
 los distintos órganos de la Administración Pública.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Sociales
 
 DFOE-SOC-0976
@@ -163,11 +156,8 @@ interno, de “analizar e implantar, de inmediato, las observaciones, recomendac
 junio, 2015; N.° 10782 (DJ-1484) del 28 de junio, 2015; N.° 18824 (DFOE-DL-1687) del 17 de diciembre,
 2015; N.° 2442 (DFOE-PG-0055) del 18 de febrero, 2016, Oficios N.° 12474 (DFOE.SOC-0940) del 26 de
 setiembre de 2016, entre otros.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Sociales
 
 DFOE-SOC-0976
@@ -214,11 +204,8 @@ la República.
 3Ibídem.
 4 Ver los oficios números N.° 03677 (DFOE-DL-0302) de 9 de marzo de 2018, N.° 08184 (DFOE-EC-0442)
 de 24 de junio de 2016 y 08766 (DFOE-IFR- 0238) de 19 de junio de 2015, emitidos por la CGR.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Sociales
 
 DFOE-SOC-0976
@@ -267,11 +254,7 @@ puede relacionarse con funciones propias de la administración
 6 Ver el oficio N.° 14475 (DAGJ-1560) de 4 de diciembre de 2007, emitido por la CGR.
 7 Ver el oficio N.° 10939 (DI-CR-425) de 2 de octubre de 2003, emitido por la CGR.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Sociales
 
 DFOE-SOC-0976
@@ -321,11 +304,8 @@ y prohibiciones que tanto la administración activa como la auditoría interna d
 acatar y atender, de conformidad con lo establecido
 Si bien el sistema de control interno tiene dos componentes orgánicos con
 funciones claramente diferenciadas: la administración activa y la auditoría interna, y
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Sociales
 
 DFOE-SOC-0976
@@ -371,6 +351,3 @@ G:
 
 2019002992-1
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

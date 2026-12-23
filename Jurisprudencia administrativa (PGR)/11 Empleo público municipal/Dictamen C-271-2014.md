@@ -124,5 +124,3 @@ Diccionario Hispanoamericano de Derecho, Grupo Latino Editores, Tomo I, página 
 
 [3]
 Sala Segunda de la Corte Suprema de Justicia, voto número 2012-1081 de las nueve horas y cincuenta minutos del veintinueve de noviembre de dos mil doce.
-
-Ir al menú de pronunciamientos

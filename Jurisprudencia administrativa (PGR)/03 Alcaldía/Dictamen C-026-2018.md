@@ -52,5 +52,3 @@ Julio César Mesén Montoya                          �
 Procurador                                                                                 Procuradora
 
 JCMM/AGJ/Kjm
-
-Ir al menú de pronunciamientos

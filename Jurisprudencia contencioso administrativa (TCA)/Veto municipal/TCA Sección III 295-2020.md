@@ -22,53 +22,53 @@ fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo"
 
 Tribunal Contencioso Administrativo
 
-II Circuito Judicial de San Jos é , Edificio Anexo A
+II Circuito Judicial de San José , Edificio Anexo A
 
 Central 2545-00-03 Fax 2545-0033
 
-Correo electr ó nico tproca-sgdoc@poder-judicial.go.cr
+Correo electrónico tproca-sgdoc@poder-judicial.go.cr
 
 _________________________________________________________________________________________________
 
 Expediente: 19-006859-1027-CA
 
-Asunto: Control no jer á rquico / Veto
+Asunto: Control no jerárquico / Veto
 
-Recurrente: V í ctor Luis Arias Richmond
+Recurrente: Víctor Luis Arias Richmond
 
 Recurrido: Municipalidad de El Guarco
 
 No. 295 -2020
 
-Tribunal Contencioso Administrativo. Secci ó n Tercera, Anexo A del II Circuito Judicial de San Jos é . Goicoechea, a las catorce horas veinticinco minutos del veintid ó s de mayo de dos mil veinte.-
+Tribunal Contencioso Administrativo. Sección Tercera, Anexo A del II Circuito Judicial de San José . Goicoechea, a las catorce horas veinticinco minutos del veintidós de mayo de dos mil veinte.-
 
-Conoce este Tribunal, como contralor no jer á rquico de legalidad, del veto interpuesto por el se ñ or V í ctor Luis Arias Richmond , en condici ó n de Alcalde Municipal de El Guarco contra el acuerdo 814, de la Sesi ó n Ordinaria n ú mero 243-2019, celebrada por el Concejo Municipal de El Guarco en fecha 09 de setiembre de 2019, en el cual, se acuerda un informe que recomend ó trasladar la solicitud de Certificaci ó n de Uso de Suelo al Departamento de Gesti ó n de Desarrollo Urbano, para lo que corresponda.
+Conoce este Tribunal, como contralor no jerárquico de legalidad, del veto interpuesto por el señor Víctor Luis Arias Richmond , en condición de Alcalde Municipal de El Guarco contra el acuerdo 814, de la Sesión Ordinaria número 243-2019, celebrada por el Concejo Municipal de El Guarco en fecha 09 de setiembre de 2019, en el cual, se acuerda un informe que recomendó trasladar la solicitud de Certificación de Uso de Suelo al Departamento de Gestión de Desarrollo Urbano, para lo que corresponda.
 
-Redacta el Juez Hern á ndez Vargas.
+Redacta el Juez Hernández Vargas.
 
 Considerando
 
-I.- Consideraci ó n preliminar respecto de la prescindencia de un elenco de hechos probados. En vista de las caracter í sticas del presente procedimiento se hace innecesaria la elaboraci ó n de un elenco de hechos probados, pues los ú nicos elementos f á cticos de relevancia para la resoluci ó n del presente tr á mite, ya est á n consignados en el encabezado de esta resoluci ó n.
+I.- Consideración preliminar respecto de la prescindencia de un elenco de hechos probados. En vista de las características del presente procedimiento se hace innecesaria la elaboración de un elenco de hechos probados, pues los únicos elementos fácticos de relevancia para la resolución del presente trámite, ya están consignados en el encabezado de esta resolución.
 
-II.- Sobre el plazo para interponer el veto. Este Tribunal ha sostenido reiteradamente que el plazo de cinco d í as se ñ alado en el art í culo 167 del C ó digo Municipal para la interposici ó n del veto por parte del Alcalde, debe ser contabilizado en d í as h á biles. Sobre este particular, v é ase que LEIVA POVEDA ha se ñ alado que: “ Para determinar si esta norma es aplicable al Recurso de Veto, y en consecuencia concluir que el plazo para la interposici ó n de la impugnaci ó n bajo an á lisis est á dado en d í as naturales, es necesario hacer dos precisiones. En primer t é rmino hay que partir de la naturaleza jur í dica del Recurso de Veto, el cual es una impugnaci ó n interna que provoca la interacci ó n de dos ó rganos de una misma corporaci ó n local. / En segundo lugar es a ú n m á s importante dimensionar adecuadamente el art í culo 256 de la LGAP, por cuanto esta norma es parte de su T í tulo Tercero del Libro Segundo denominado "Del procedimiento Administrativo", que seg ú n el texto expreso del art í culo 215 de esa misma ley, aplica en relaciones intersubjetivas, es decir entre personas f í sicas o jur í dicas, y no en relaciones interorg á nicas. En esta direcci ó n dicho art í culo se ñ ala: / “ Art í culo 215.- / 1. El tr á mite que regula esta ley, se aplicar á cuando el acto final haya de producir efectos en la esfera jur í dica de otras personas. / 2. El jerarca podr á regular discrecionalmente los procedimientos internos, pero deber á respetar esta ley ” . / Evidentemente, las vinculaciones interorg á nicas referidas supra, necesariamente est á n enmarcadas en los d í as laborables para las administraciones actuantes, situaci ó n que tiene como ú nico resultado directo el que el plazo para la interposici ó n del Recurso Interno de Veto sea de cinco d í as h á biles ” . ( Leiva Poveda, Jorge Enrique. Municipalidades tr á mites, procedimientos y recursos . Editorial Jur í dica Continental. Primera edici ó n, 2018. P á g. 59). A partir de lo expuesto, este Tribunal reitera que el plazo para la interposici ó n del veto es contabilizado en d í as h á biles, y por consiguiente, en el caso concreto, se tiene por debidamente interpuesto, de all í que en el siguiente apartado se proceder á con el an á lisis de admisibilidad correspondiente.
+II.- Sobre el plazo para interponer el veto. Este Tribunal ha sostenido reiteradamente que el plazo de cinco días señalado en el artículo 167 del Código Municipal para la interposición del veto por parte del Alcalde, debe ser contabilizado en días hábiles. Sobre este particular, véase que LEIVA POVEDA ha señalado que: “ Para determinar si esta norma es aplicable al Recurso de Veto, y en consecuencia concluir que el plazo para la interposición de la impugnación bajo análisis está dado en días naturales, es necesario hacer dos precisiones. En primer término hay que partir de la naturaleza jurídica del Recurso de Veto, el cual es una impugnación interna que provoca la interacción de dos órganos de una misma corporación local. / En segundo lugar es aún más importante dimensionar adecuadamente el artículo 256 de la LGAP, por cuanto esta norma es parte de su Título Tercero del Libro Segundo denominado "Del procedimiento Administrativo", que según el texto expreso del artículo 215 de esa misma ley, aplica en relaciones intersubjetivas, es decir entre personas físicas o jurídicas, y no en relaciones interorgánicas. En esta dirección dicho artículo señala: / “ Artículo 215.- / 1. El trámite que regula esta ley, se aplicar á cuando el acto final haya de producir efectos en la esfera jurídica de otras personas. / 2. El jerarca podr á regular discrecionalmente los procedimientos internos, pero deber á respetar esta ley ” . / Evidentemente, las vinculaciones interorgánicas referidas supra, necesariamente están enmarcadas en los días laborables para las administraciones actuantes, situación que tiene como único resultado directo el que el plazo para la interposición del Recurso Interno de Veto sea de cinco días hábiles ” . ( Leiva Poveda, Jorge Enrique. Municipalidades trámites, procedimientos y recursos . Editorial Jurídica Continental. Primera edición, 2018. Pág. 59). A partir de lo expuesto, este Tribunal reitera que el plazo para la interposición del veto es contabilizado en días hábiles, y por consiguiente, en el caso concreto, se tiene por debidamente interpuesto, de allí que en el siguiente apartado se proceder á con el análisis de admisibilidad correspondiente.
 
-III. Sobre el veto interpuesto. A efectos de abordar el tema de la admisibilidad de la presente gesti ó n, se debe precisar que, en el acto impugnado -el Acuerdo N ° 814, de la Sesi ó n Ordinaria n ú mero 243-2019, celebrada por el Concejo Municipal de El Guarco en fecha 09 de setiembre de 2019- el cuerpo edil acord ó : "aprobar el informe 11CPR2019 de la Comisi ó n del Plan Regulador ” , siendo que en este informe se dispuso que “ se traslade la solicitud de Certificaci ó n de Uso de Suelo al Departamento de Gesti ó n de Desarrollo Urbano, para lo que en derecho corresponda ” . Como se puede apreciar, se tiene que dicho acto administrativo es un acto de mero tr á mite, por cuanto, ú nicamente dispone el traslado del Certificado de Uso de suelo al Departamento de Gesti ó n de Desarrollo Urbano, de forma que dicha decisi ó n no ha producido ning ú n efecto jur í dico en s í misma, en el tanto no dispone otorgar o denegar el uso de suelo solicitado, sino que se limita a su remisi ó n a la administraci ó n municipal para que proceda seg ú n sus competencias. As í las cosas, de conformidad con lo dispuesto en el art í culo 169 inciso f) del C ó digo Municipal el veto formulado es inadmisible.
+III. Sobre el veto interpuesto. A efectos de abordar el tema de la admisibilidad de la presente gestión, se debe precisar que, en el acto impugnado -el Acuerdo N ° 814, de la Sesión Ordinaria número 243-2019, celebrada por el Concejo Municipal de El Guarco en fecha 09 de setiembre de 2019- el cuerpo edil acordó : "aprobar el informe 11CPR2019 de la Comisión del Plan Regulador ” , siendo que en este informe se dispuso que “ se traslade la solicitud de Certificación de Uso de Suelo al Departamento de Gestión de Desarrollo Urbano, para lo que en derecho corresponda ” . Como se puede apreciar, se tiene que dicho acto administrativo es un acto de mero trámite, por cuanto, ú nicamente dispone el traslado del Certificado de Uso de suelo al Departamento de Gestión de Desarrollo Urbano, de forma que dicha decisión no ha producido ningún efecto jurídico en s í misma, en el tanto no dispone otorgar o denegar el uso de suelo solicitado, sino que se limita a su remisión a la administración municipal para que proceda según sus competencias. Así las cosas, de conformidad con lo dispuesto en el artículo 169 inciso f) del Código Municipal el veto formulado es inadmisible.
 
-IV. Al haberse sustanciado esta sede en forma electr ó nica, queda a disposici ó n de las partes obtener una copia integral que contiene tanto el expediente administrativo remitido por la Corporaci ó n Municipal as í como la totalidad de las piezas que conforman la presente alzada, para lo cual deber á aportar el dispositivo electr ó nico de almacenamiento (llave maya o disco compacto). Asimismo, en caso que hubiere ingresado documentaci ó n f í sica o electr ó nica (planos, fotograf í as, informes, etc) que permanezca a ú n en custodia el Despacho, podr á retirarla quien la aport ó en un plazo de 30 d í as h á biles, de conformidad con lo dispuesto en el art í culo 12 del Reglamento sobre Expediente Electr ó nico ante el Poder Judicial, aprobado por la Corte Plena en sesi ó n n. ° 27-11 del 22 de agosto del 2011, art í culo XXVI y publicado en el Bolet í n Judicial n. ° 19 del 26 de enero del 2012, as í como en el acuerdo aprobado por el Consejo Superior del Poder Judicial, en la sesi ó n n. ° 43-12 celebrada el 3 de mayo del 2012, art í culo LXXXI.
+IV. Al haberse sustanciado esta sede en forma electrónica, queda a disposición de las partes obtener una copia integral que contiene tanto el expediente administrativo remitido por la Corporación Municipal así como la totalidad de las piezas que conforman la presente alzada, para lo cual deber á aportar el dispositivo electrónico de almacenamiento (llave maya o disco compacto). Asimismo, en caso que hubiere ingresado documentación física o electrónica (planos, fotografías, informes, etc) que permanezca aún en custodia el Despacho, podr á retirarla quien la aportó en un plazo de 30 días hábiles, de conformidad con lo dispuesto en el artículo 12 del Reglamento sobre Expediente Electrónico ante el Poder Judicial, aprobado por la Corte Plena en sesión n. ° 27-11 del 22 de agosto del 2011, artículo XXVI y publicado en el Boletín Judicial n. ° 19 del 26 de enero del 2012, así como en el acuerdo aprobado por el Consejo Superior del Poder Judicial, en la sesión n. ° 43-12 celebrada el 3 de mayo del 2012, artículo LXXXI.
 
 Por tanto
 
-Se rechaza por inadmisible el recurso de apelaci ó n interpuesto.
+Se rechaza por inadmisible el recurso de apelación interpuesto.
 
-Marco Antonio Hern á ndez Vargas
+Marco Antonio Hernández Vargas
 
 Juez
 
 Expediente: 19-006859-1027-CA
 
-Asunto: Control no jer á rquico / Veto
+Asunto: Control no jerárquico / Veto
 
-Recurrente: V í ctor Luis Arias Richmond
+Recurrente: Víctor Luis Arias Richmond
 
 Recurrido: Municipalidad de El Guarco
 
@@ -80,4 +80,4 @@ Documento firmado por:
 
 MARCO ANTONIO HERNÁNDEZ VARGAS, JUEZ/A TRAMITADOR/A
 
-P á g. 1 de 4 .
+Pág. 1 de 4 .

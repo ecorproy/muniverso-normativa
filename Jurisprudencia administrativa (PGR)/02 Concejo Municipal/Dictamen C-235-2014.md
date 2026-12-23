@@ -71,5 +71,3 @@ Xochilt López Vargas
 Procuradora
 
 XLV/gcc
-
-Ir al menú de pronunciamientos

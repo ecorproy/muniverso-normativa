@@ -252,5 +252,3 @@ Andrea Calderón Gassmann
 Procuradora
 
 ACG/scm
-
-Ir al menú de pronunciamientos

@@ -269,5 +269,3 @@ Omar Rivera Mesén
 Procurador del Área de Derecho Público
 
 ORM/kpm
-
-Ir al menú de pronunciamientos

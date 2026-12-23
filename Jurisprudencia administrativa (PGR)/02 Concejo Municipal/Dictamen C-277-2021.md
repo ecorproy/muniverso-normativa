@@ -254,5 +254,3 @@ LGBH/ymd
 
 [2]
              Que por la naturaleza de órgano desconcentrado con personalidad jurídica instrumental de las Juntas Administrativas de Cementerios, el Concejo municipal carece de las atribuciones necesarias para conocer y por tanto, tampoco revisar, sea de oficio o por recurso incoado por parte, los actos dictados por la Junta en aquellos asuntos relacionados directamente con las competencias desconcentradas, sea en materia de la administración de los cementerios o en aquellos asuntos relacionados con la contratación y nombramiento del personal de los cementerios.
-
-Ir al menú de pronunciamientos

@@ -176,5 +176,3 @@ Procurador
 JCMM/hsc
 
 C:             Marlon Andrés Navarro Álvarez, Ministro, Ministerio de Planificación Nacional y Política Económica.
-
-Ir al menú de pronunciamientos

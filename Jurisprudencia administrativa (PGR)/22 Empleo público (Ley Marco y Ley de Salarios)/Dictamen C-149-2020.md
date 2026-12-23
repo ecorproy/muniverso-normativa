@@ -117,5 +117,3 @@ http://www.pgrweb.go.cr/scij/
             (…)
 
             n) Continuidad laboral: Servicio público que se brinda de forma continua para el Estado, con independencia de la institución, órgano o empresa del Estado, indicada en el artículo 26 de la Ley de Salarios de la Administración Pública, N°2166 de 9 de octubre de 1957, para la que se preste el servicio. Se entenderá que existe un rompimiento de la continuidad laboral luego de transcurrido el plazo de un mes calendario de no prestar servicios para el Estado. (…)”
-
-Ir al menú de pronunciamientos

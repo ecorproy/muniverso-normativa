@@ -285,5 +285,3 @@ Lic. Julio Jurado Fernández
 Procurador Adjunto
 
 JJF/fmc
-
-Ir al menú de pronunciamientos

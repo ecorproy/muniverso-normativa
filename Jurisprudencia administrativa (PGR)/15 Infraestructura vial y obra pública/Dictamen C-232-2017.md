@@ -177,5 +177,3 @@ Con fundamento en lo expuesto se concluye:
                                                                                 Procurador
 
 JOA/gcga
-
-Ir al menú de pronunciamientos

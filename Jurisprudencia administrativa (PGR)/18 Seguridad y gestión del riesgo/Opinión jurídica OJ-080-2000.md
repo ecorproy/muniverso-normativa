@@ -696,4 +696,3 @@ Sin otro en particular, se despide de usted muy atentamente,
 
 Ana Lorena Brenes Esquivel
 Procuradora Administrativa
-Ir al menú de pronunciamientos

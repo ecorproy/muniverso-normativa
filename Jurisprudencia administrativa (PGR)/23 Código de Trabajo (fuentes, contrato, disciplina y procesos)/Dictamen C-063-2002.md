@@ -302,5 +302,3 @@ Este Organo Consultivo está inhibido de pronunciarse sobre casos concretos, so 
 Licda. Irene González Campos
 
 PROCURADORA
-
-Ir al menú de pronunciamientos

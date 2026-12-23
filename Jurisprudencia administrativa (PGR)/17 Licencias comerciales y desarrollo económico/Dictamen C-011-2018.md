@@ -100,5 +100,3 @@ Xochilt López Vargas
 Procuradora Adjunta
 
 XLV/gcc
-
-Ir al menú de pronunciamientos

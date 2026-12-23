@@ -218,4 +218,3 @@ Licda. Irene González Campos
 PROCURADORA ADJUNTA.
 
 IGC/rg
-Ir al menú de pronunciamientos

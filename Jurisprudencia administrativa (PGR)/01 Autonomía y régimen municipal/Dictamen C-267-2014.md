@@ -198,5 +198,3 @@ Andrea Calderón Gassmann                           �
 Procuradora                                                             Abogado de Procuraduría
 
 ACG/afv
-
-Ir al menú de pronunciamientos

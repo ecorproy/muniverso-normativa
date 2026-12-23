@@ -228,5 +228,3 @@ La parte dispositiva de la resolución 1692-1992 establece:
 Mediante resolución 3285-92 de las quince horas del treinta de octubre de mil novecientos noventa y dos, se aclaró la sentencia anterior, en el siguiente sentido:
 
 “a) En cuanto a los laudos sin plazo, con prórroga automática o prorrogados de hecho, las cláusulas que reconozcan derechos directamente en favor de los servidores o de sus organizaciones sociales, se mantendrán vigentes hasta el 31 de diciembre de 1993, por razones de equidad; las restantes cláusulas se tendrán por fenecidas a la fecha de publicación del fallo de la Sala; b) al vencer los laudos conforme a su plazo o según la regla del apartado anterior, se mantendrán los derechos adquiridos y las situaciones consolidadas al amparo de los laudos por los trabajadores protegidos actualmente por ellos. “
-
-Ir al menú de pronunciamientos

@@ -77,5 +77,3 @@ http://www.pgrweb.go.cr/scij/
 
 [4]
           A falta de una definición legal en nuestro medio, basándonos especialmente en la doctrina académica, por medio de nuestra jurisprudencia administrativa hemos efectuado algunas aproximaciones conceptuales, según las cuales, por “trabajador de confianza” se entiende aquel empleado que, por sus funciones y tareas (de dirección, inspección y fiscalización, además de las relacionadas a trabajos personales para el patrón) dentro de la organización, tiene una importante responsabilidad en el desarrollo de sus actividades y su correcto funcionamiento. Y por ende, por lo general, se encuentran en un nivel alto o de importancia en la cadena de mando por encima del resto de los trabajadores. (Dictámenes C-096-1999, de 20 de mayo de 1999; C-017-2003, de 27 de enero de 2003; C-153-2003, de 29 de mayo de 2003; C-288-2004, de 12 de octubre de 2004; C-294-2004, de 15 de octubre de 2004; C-040-2005, de 28 de enero de 2005; C-461-2006, de 14 de noviembre de 2006; C-085-2014, de 18 de marzo de 2014 y C-280-2018, de 9 de noviembre de 2018 , entre otros).
-
-Ir al menú de pronunciamientos

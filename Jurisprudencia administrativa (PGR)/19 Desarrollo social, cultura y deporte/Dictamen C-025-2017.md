@@ -123,5 +123,3 @@ Procuraduría General de la República, C- 276-2014 del 05 de setiembre del 2014
 
 [2]
 Procuraduría General de la República, Opinión Jurídica número 053 del 06 de setiembre del 2013.
-
-Ir al menú de pronunciamientos

@@ -536,5 +536,3 @@ Recordemos que conforme se ha dispuesto de forma reiterada en nuestra jurisprude
 
 [10]
 Compensación cuyo monto varía de conformidad con las reglas establecidas en el artículo 36 de la Ley de Salarios de la Administración Pública, en relación con los numerales 9 y 10 del Reglamento al Título III de la Ley de Fortalecimiento de las Finanzas Públicas vigente.
-
-Ir al menú de pronunciamientos

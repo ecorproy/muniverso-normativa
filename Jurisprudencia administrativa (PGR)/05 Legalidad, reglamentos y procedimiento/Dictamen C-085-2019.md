@@ -120,5 +120,3 @@ Elizabeth León Rodríguez
 Procuradora
 
             GSM/ELR/cav
-
-Ir al menú de pronunciamientos

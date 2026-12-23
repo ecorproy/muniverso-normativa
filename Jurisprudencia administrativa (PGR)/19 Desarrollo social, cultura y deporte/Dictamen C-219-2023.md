@@ -186,5 +186,3 @@ Silvia Patiño Cruz
 Procuradora
 
 SPC/cpb
-
-Ir al menú de pronunciamientos

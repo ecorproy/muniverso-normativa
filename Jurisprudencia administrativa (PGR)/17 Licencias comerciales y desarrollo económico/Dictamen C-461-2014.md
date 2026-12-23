@@ -112,5 +112,3 @@ Priscilla Piedra Campos
 Procuradora Adjunta
 
 PP/gcc
-
-Ir al menú de pronunciamientos

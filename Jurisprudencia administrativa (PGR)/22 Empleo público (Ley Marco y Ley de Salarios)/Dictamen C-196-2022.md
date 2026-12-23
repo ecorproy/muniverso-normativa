@@ -196,5 +196,3 @@ Silvia Patiño Cruz                               
 Procuradora                                                 Abogada de la Procuraduría
 
 SPC/AZL/cpb
-
-Ir al menú de pronunciamientos

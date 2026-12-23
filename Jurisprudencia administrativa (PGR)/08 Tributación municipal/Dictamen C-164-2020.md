@@ -82,5 +82,3 @@ PROCURADOR TRIBUTARIO
 JLMS/bba
 
 Código N°5660-2019
-
-Ir al menú de pronunciamientos

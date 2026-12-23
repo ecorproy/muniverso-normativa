@@ -240,5 +240,3 @@ Véanse al respecto los Pronunciamientos OJ-070-2000, de 30 de junio de 2000 y O
 [7]
 [16]
 Aun cuando las relaciones de empleo estén, en tesis de principio, consideradas fuera del alcance de la Ley de Contratación Administrativa (art.2), lo cierto es que el ordinal 3 de dicha Ley establece que “Cuando lo justifique la satisfacción del fin público, la Administración podrá utilizar, instrumentalmente, cualquier figura contractual que no se regule en el ordenamiento jurídico-administrativo”. Además, que “El régimen de nulidades de la Ley General de la Administración Pública se aplicará a la contratación administrativa.” (art. 3 Ibídem.). Véase entre otros, los dictámenes C-178-2001 de 25 de junio de 2001 y C-207-2010 de 11 de octubre de 2010.
-
-Ir al menú de pronunciamientos

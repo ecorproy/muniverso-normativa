@@ -146,5 +146,3 @@ Silvia Patiño Cruz                              �
 Procuradora Adjunta                                     Abogada de la Procuraduría
 
 C. Gerente General, Instituto Nacional de Vivienda y Urbanismo
-
-Ir al menú de pronunciamientos

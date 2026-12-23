@@ -202,5 +202,3 @@ Señor Carlos Humberto Montero Jiménez, Gerente FECOOPSE R.L.
 
 [2]
          Véase sentencia No. 2006-07145 de las 15:10 hrs. del 19 de mayo de 2006, Sala Constitucional.
-
-Ir al menú de pronunciamientos

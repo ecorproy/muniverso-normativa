@@ -156,5 +156,3 @@ LGBH/sgg
 
 [2]
           Según lo dispuesto en el artículo primero de la Ley de Creación del SENARA, No.6877 de 18 de julio de 1983 y sus reformas, y numeral segundo de su Reglamento General, Decreto Ejecutivo No.16277 del 24 de abril de 1985, es una institución autónoma del Estado, que cuenta con personalidad jurídica propia e independencia administrativa (dictamen C-248-98 de 18 de noviembre de 1998 y pronunciamiento OJ-138-2005 de 16 de setiembre de 2005).
-
-Ir al menú de pronunciamientos

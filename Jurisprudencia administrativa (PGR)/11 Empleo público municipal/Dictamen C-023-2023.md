@@ -63,5 +63,3 @@ YAV/EVC/hcm
 Para consultar el texto completo del dictamen PGR-C-022-2023 del 14 de febrero del 2023, se puede ingresar a nuestra página web:
 http://www.pgrweb.go.cr/scij/
 .
-
-Ir al menú de pronunciamientos

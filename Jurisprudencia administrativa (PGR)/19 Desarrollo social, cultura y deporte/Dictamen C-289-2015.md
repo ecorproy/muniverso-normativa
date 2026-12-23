@@ -106,5 +106,3 @@ Lic. Juan Luis Montoya Segura
 Procurador Tributario
 
 JLMS/Kjm
-
-Ir al menú de pronunciamientos

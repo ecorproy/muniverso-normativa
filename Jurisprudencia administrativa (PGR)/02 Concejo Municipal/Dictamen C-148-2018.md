@@ -351,5 +351,3 @@ Sentencia firme por cuanto no fue interpuesto recurso de casación contra esta.
 
 [5]
 Tramitadas en los expedientes N° 15-010211-1027-CA, 15-009842-1027-CA, 15-010543-1027-CA, 15-011414-1027-CA, 15-009844-1027-CA, 15-010005-1027-CA, 15-009845-1027-CA, 15-009846-1027-CA, 15-009847-1027-CA, 15-009848-1027-CA, 15-009849-1027-CA, 15-009850-1027-CA, 16-000174-1027-CA, 16-000611-1027-CA. 16-000879-1027-CA y 16-008183-1027-CA.
-
-Ir al menú de pronunciamientos

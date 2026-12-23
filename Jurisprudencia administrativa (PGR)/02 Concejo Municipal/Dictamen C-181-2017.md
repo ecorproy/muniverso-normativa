@@ -141,5 +141,3 @@ Con fundamento en lo expuesto se concluye que:
                                                                                 Área de Derecho Público
 
 JAOA/dms
-
-Ir al menú de pronunciamientos

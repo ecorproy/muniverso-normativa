@@ -50,11 +50,7 @@ Empresa desde la perspectiva de su función como parte fundamental del estándar
 pero considerando su rol y prohibiciones, y también complementariamente tiene valores que
 son propios de la función que no cobija al resto de colaboradores de la institución.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0154
@@ -99,11 +95,8 @@ Al efecto, el artículo 8 del Reglamento de referencia, establece requisitos de 
 cumplimiento para la presentación de las consultas dirigidas al Órgano Contralor, entre los que
 se citan -en lo de interés-, lo dispuesto en los incisos 1 y 2 de dicho ordinal, los cuales
 determinan lo siguiente:
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0154
@@ -144,11 +137,7 @@ entendido que se trata de consideraciones que se esbozan desde una perspectiva g
 de una situación específica e individualizada, y dirigida por demás a orientar la toma de
 decisiones del consultante.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0154
@@ -191,11 +180,7 @@ obligaciones que, en materia de control interno competen a diversos actores inst
 como parte de ello, indicó en el artículo 13, inciso a), que el jerarca y los titulares subordinados
 deben:
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0154
@@ -234,11 +219,7 @@ organización y que apliquen a dichos funcionarios, no debe afectar negativament
 de la Auditoría Interna, y sí propiciar el desarrollo de la actividad independiente, objetiva y
 asesora que la unidad lleve.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0154
@@ -279,11 +260,7 @@ asesora de la Auditoría Interna. Manteniendo una sana comunicación y coordinac
 la Administración y la Auditoría Interna, considerando la estructura y los aspectos
 organizacionales de la Institución.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0154
@@ -322,6 +299,3 @@ Exp: CGR-CO-2020001655
 G: 2020001173-1
 NI: 2563 (2020)
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

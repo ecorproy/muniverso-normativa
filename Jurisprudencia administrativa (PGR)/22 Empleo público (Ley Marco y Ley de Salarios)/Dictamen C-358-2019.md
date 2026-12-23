@@ -130,5 +130,3 @@ discrecionalidad y confidencialidad, ni el pago o reconocimiento por concepto de
                      Procurador
 
 JCMM/mmg
-
-Ir al menú de pronunciamientos

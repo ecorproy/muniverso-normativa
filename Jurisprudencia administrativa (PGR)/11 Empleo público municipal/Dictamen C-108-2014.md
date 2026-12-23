@@ -120,5 +120,3 @@ Grettel Rodríguez Fernández                         �
 Procuradora                                                          Abogada de Procuraduría
 
 GRF/bmg/scm
-
-Ir al menú de pronunciamientos

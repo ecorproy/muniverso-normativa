@@ -126,5 +126,3 @@ IV.- Conclusiones.-
                                                                        Paula Azofeifa Chavarría
 
                                                                        Procuradora Adjunta.-
-
-Ir al menú de pronunciamientos

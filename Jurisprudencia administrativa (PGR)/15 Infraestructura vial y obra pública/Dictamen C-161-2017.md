@@ -124,5 +124,3 @@ Con fundamento en las anteriores consideraciones, los caminos ubicados dentro de
                                                              Procurador Agrario
 
 VBC/hga
-
-Ir al menú de pronunciamientos

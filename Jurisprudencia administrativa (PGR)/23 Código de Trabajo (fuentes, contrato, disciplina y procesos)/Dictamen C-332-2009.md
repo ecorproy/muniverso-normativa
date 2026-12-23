@@ -365,5 +365,3 @@ GRF/Kjm
 
 [1]
 En igual sentido, se pueden ver entre otras las resoluciones número 6435-2000 de las diez horas con quince minutos del veintiuno de julio del dos mil, la 7730-2000 de las catorce horas y siete minutos del treinta de agosto del dos mil, 7261-2006 de las  catorce horas y cuarenta y cinco minutos del veintitrés de mayo del dos mil seis, 3001-2006 de las diez horas con treinta y cinco minutos del nueve de marzo de dos mil seis, 17437-2006 de las diecinueve horas treinta y cinco minutos del veintinueve de noviembre de dos mil seis, 7966-2006 de las dieciséis horas cincuenta y nueve minutos del treinta y uno de mayo de dos mil seis, 6729-2006 de las catorce horas cuarenta y cuatro minutos del diecisiete de mayo de dos mil seis, 17743-2006 de las catorce horas y treinta y tres minutos del once de diciembre del dos mil seis, 17439-2006 de las diecinueve horas treinta y siete minutos del veintinueve de noviembre de dos mil seis, todas de la Sala Constitucional.
-
-Ir al menú de pronunciamientos

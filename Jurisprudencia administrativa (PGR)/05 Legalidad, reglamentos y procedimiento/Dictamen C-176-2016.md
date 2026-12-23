@@ -86,5 +86,3 @@ De Usted, atentamente,
 Julio Jurado Fernández                                          Elizabeth León Rodríguez
 
          Procurador                                       Abogada de Procuraduría
-
-Ir al menú de pronunciamientos

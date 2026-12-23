@@ -106,5 +106,3 @@ GSM/ELR/cav
 
 [1]
 Para un estudio exhaustivo y detallado del procedimiento ordinario y sus requisitos formales, remitimos una copia digital del Manual de Procedimiento Administrativo elaborado por esta Procuraduría.
-
-Ir al menú de pronunciamientos

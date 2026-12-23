@@ -64,5 +64,3 @@ Procurador Adjunto
 Dirección de la Función Pública
 
 GBH/sar
-
-Ir al menú de pronunciamientos

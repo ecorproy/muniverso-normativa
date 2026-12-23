@@ -124,5 +124,3 @@ Procurador Tributario
 Código: 23235-2013
 
 JLMS/drl
-
-Ir al menú de pronunciamientos

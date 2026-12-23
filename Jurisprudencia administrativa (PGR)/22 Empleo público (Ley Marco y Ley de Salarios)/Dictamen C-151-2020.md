@@ -110,5 +110,3 @@ IV.- CONCLUSIÓN
             Julio César Mesén Montoya                                Mariela Villavicencio Suárez
 
             Procurador                                                  Abogada de Procuraduría
-
-Ir al menú de pronunciamientos

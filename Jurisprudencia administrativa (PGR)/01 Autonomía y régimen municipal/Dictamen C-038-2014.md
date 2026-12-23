@@ -162,5 +162,3 @@ Sandra Sánchez Hernández
 Procuradora Adjunta
 
 SSH/cna
-
-Ir al menú de pronunciamientos

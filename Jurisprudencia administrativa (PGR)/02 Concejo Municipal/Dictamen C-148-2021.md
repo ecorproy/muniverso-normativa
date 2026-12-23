@@ -88,5 +88,3 @@ Jorge Andrés Oviedo Álvarez
 JAOA/hsc
 
 Código 3885-2021
-
-Ir al menú de pronunciamientos

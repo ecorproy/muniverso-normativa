@@ -102,5 +102,3 @@ Procurador Tributario
 JLMS/Kjm
 
 Código N° 14920-2011
-
-Ir al menú de pronunciamientos

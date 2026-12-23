@@ -126,5 +126,3 @@ Tal y como se desprende de los presupuestos antes señalados, el proceso de revi
 ELR/ysb
 
 Cód. 11560-2024
-
-Ir al menú de pronunciamientos

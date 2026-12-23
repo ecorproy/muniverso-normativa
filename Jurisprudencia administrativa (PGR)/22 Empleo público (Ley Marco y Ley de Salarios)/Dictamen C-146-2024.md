@@ -114,5 +114,3 @@ Procuradora adjunta                              �
 Dirección de la Función Pública                                    Dirección de la Función Pública
 
 YAV/XEG/mmg
-
-Ir al menú de pronunciamientos

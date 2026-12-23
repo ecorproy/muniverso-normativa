@@ -390,5 +390,3 @@ Este Órgano Asesor, en su dictamen C-178-2019, del 21 de junio del 2019, se ref
 Julio César Mesén Montoya                   Mariela Villavicencio Suárez
 
                     Procurador                                   Abogada de Procuraduría
-
-Ir al menú de pronunciamientos

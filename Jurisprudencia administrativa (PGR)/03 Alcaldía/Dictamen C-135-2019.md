@@ -88,5 +88,3 @@ De usted, atentamente,
    Amanda Grosser Jiménez                                    Ángela Garro Contreras
 
               Procuradora                                             Abogada de Procuraduría
-
-Ir al menú de pronunciamientos

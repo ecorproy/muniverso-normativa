@@ -99,5 +99,3 @@ Con fundamento en lo expuesto, se concluye que es procedente que se haga llegar,
                                                                                 Procurador Adjunto
 
 JOA/jmd
-
-Ir al menú de pronunciamientos

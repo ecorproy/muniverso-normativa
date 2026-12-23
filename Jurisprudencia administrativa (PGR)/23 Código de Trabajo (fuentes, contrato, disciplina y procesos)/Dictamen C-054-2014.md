@@ -84,5 +84,3 @@ Julio César Mesén Montoya
 Procurador de Hacienda
 
 JCMM/Kjm
-
-Ir al menú de pronunciamientos

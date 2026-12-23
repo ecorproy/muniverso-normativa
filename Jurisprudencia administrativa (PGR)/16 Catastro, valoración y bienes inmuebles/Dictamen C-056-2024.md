@@ -112,5 +112,3 @@ Todo lo anterior, sin perjuicio de reiterar lo dicho en el dictamen C-007-2021 d
 ELR/cda/ysb
 
 Cód. 457-2024
-
-Ir al menú de pronunciamientos

@@ -122,5 +122,3 @@ Procurador Tributario
 Código: 14961-2012
 
 JLMS/drl/kjm
-
-Ir al menú de pronunciamientos

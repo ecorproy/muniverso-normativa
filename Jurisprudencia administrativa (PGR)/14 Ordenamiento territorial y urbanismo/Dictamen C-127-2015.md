@@ -73,5 +73,3 @@ Expediente No. 375-13-03-TAA
 
 [1]
 Del cual da fe la Notaria Lizbeth Becerril Cambronero en el testimonio de la escritura No. 141-28 inscrita al tomo 545, asiento 05145, dando origen a la finca No. 562652, entre otras.
-
-Ir al menú de pronunciamientos

@@ -194,5 +194,3 @@ Procuradora Adjunta                              �
 Código N° 14459-2013
 
 SSH- DRL/cna
-
-Ir al menú de pronunciamientos

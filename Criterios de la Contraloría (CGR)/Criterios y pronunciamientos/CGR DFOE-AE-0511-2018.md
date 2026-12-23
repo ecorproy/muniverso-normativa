@@ -64,11 +64,7 @@ para la atención de las emergencias. Asimismo, se menciona la Ley Nacional de E
 Prevención del Riesgo que contiene un marco jurídico actual, ágil y eficiente, y de una política
 de gestión del riesgo, ambos confieren a las Municipalidades una importante función por medio
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0511
@@ -115,11 +111,7 @@ Además, se cuenta con una Política Nacional y un Plan Nacional para la Gestió
 Riesgo 2016-2020, éste último es un instrumento de planificación estratégica que procura poner
 1 En ese sentido ver el Voto n.° 2007-006611 de la Sala Constitucional de la Corte Suprema de Justicia.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0511
@@ -167,11 +159,7 @@ manera que dicho mandato no podría ser desaplicado en virtud del principio de i
 singular de la norma consignado en el artículo 13 de la Ley General de la Administración
 Pública.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0511
@@ -222,11 +210,7 @@ de importantes instrumentos para la atención propiamente al momento de las emer
 oficializado y ajustado según lo planteado por la CNE y poco nivel de operatividad que propicia la forma en que se han conformado los comités,
 La Contraloría General pone en evidencia el gran reto para constituir los comités de forma que la articulación, coordinación y la toma de
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0511
@@ -263,6 +247,3 @@ consigna la necesidad de efectuar un replanteamiento y fortalecimiento de su org
 aplicable y vigente, y se emiten disposiciones a las municipalidades para formular e implementar en los planes anuales de trabajo acciones
 orientadas a fortalecer la gestión.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

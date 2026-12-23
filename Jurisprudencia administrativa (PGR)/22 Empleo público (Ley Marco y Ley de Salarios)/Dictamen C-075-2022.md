@@ -159,5 +159,3 @@ Flora Villalobos Astúa, Auditora Interna de CONAPE
 
 [8]
           “(…) bajo ningún supuesto se revalorizarán los incentivos ya reconocidos (refiriéndose a las anualidades).
-
-Ir al menú de pronunciamientos

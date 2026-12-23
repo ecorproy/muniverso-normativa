@@ -108,5 +108,3 @@ Posterior a la entrada en vigencia de la ley n.° 7871 de 21 de abril de 1999.
 
 [5]
 Que culminó con la aprobación de la Ley Nº 8773 de 1 de setiembre de 2009.
-
-Ir al menú de pronunciamientos

@@ -56,5 +56,3 @@ Procurador Adjunto
 Área de la Función Pública
 
 C.c. Lic. Luis Diego Ramírez González, Gerente de División, Asesoría Jurídica de la Contraloría General de la República.
-
-Ir al menú de pronunciamientos

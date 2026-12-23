@@ -412,5 +412,3 @@ Tómese en cuenta que a través del decreto ejecutivo n° 42286-MTSS-H-MIDEPLAN 
 
 [4]
 Número 43732-H-MTSS-MIDEPLAN.
-
-Ir al menú de pronunciamientos

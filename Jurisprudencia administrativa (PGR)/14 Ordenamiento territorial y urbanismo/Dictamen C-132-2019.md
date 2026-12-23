@@ -260,5 +260,3 @@ De usted, atentamente,
 José J. Barahona Vargas                                  Yamileth Monestel Vargas
 
 Procurador Asesor                                           Abogada de Procuraduría
-
-Ir al menú de pronunciamientos

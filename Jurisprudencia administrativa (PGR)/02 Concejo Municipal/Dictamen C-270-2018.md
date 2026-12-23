@@ -114,5 +114,3 @@ Elizabeth León Rodríguez
 Procuradora
 
 HELLENGA
-
-Ir al menú de pronunciamientos

@@ -76,5 +76,3 @@ Para ilustrar el cambio jurisprudencial aludido al que nos sometimos, sirva la s
 
 [2]
           Que siguiendo los decretos y acuerdos del Poder Ejecutivo aludidos, debiera darse en enero de cada año; esto en razón del uso que se le da al mismo de cara al inicio del curso lectivo en el mes de febrero; esto por aplicación prevalente del inciso 7 del artículo 25 del Convenio Centroamericano sobre Unificación Básica de la Educación -ratificado mediante la Ley No. 3726 del 16 de agosto de 1966-, por sobre el artículo 176 del Título II de la Carrera Docente del Estatuto de Servicio Civil (Sobre esto último, véase la resolución No. 11515-02 de las 08:52 hrs. del 6 de diciembre de 2002, de la Sala Constitucional).
-
-Ir al menú de pronunciamientos

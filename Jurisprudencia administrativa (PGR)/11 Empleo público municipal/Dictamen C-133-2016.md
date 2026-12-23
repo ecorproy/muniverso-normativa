@@ -218,5 +218,3 @@ Procuraduría General de la República, Dictamen C-022-2016 del 01 de febrero de
 
 [5]
 Procuraduría General de la República, Dictamen C-055-2009 de 20 de febrero del 2009.
-
-Ir al menú de pronunciamientos

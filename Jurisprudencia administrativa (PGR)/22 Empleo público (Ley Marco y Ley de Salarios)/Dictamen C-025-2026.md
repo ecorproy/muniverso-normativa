@@ -118,5 +118,3 @@ Las instituciones, órganos y entes excluidos de la rectoría de Empleo Público
 [3]
 
 https://surcosdigital.com/wp-content/uploads/2020/04/MIDEPLAN-DM-OF-0443-2020-Firma-digital.pdf
-
-Ir al menú de pronunciamientos

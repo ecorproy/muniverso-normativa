@@ -232,5 +232,3 @@ De usted con toda consideración, suscriben atentamente,
            Procuradora                                                        Abogada de Procuraduría
 
 ACG/lgg/scm
-
-Ir al menú de pronunciamientos

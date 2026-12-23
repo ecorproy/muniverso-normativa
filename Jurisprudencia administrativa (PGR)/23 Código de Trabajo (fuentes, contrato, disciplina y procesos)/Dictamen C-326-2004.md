@@ -93,5 +93,3 @@ Lic. German Luis Romero Calderón
 PROCURADOR DE RELACIONES DE SERVICIO.
 
 Vch
-
-Ir al menú de pronunciamientos

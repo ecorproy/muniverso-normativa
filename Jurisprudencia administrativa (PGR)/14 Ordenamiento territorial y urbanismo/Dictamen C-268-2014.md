@@ -81,5 +81,3 @@ Procuradora
 
 [1]
 Sentencias N° 2005-009765 del 26 de julio de 2005, Sentencia N° 2005-14293 del 19 de octubre de 2005; Sentencia N° 2006-011562 del 09 de agosto de 2006; N° 2006-013028 del 01 de setiembre de 2006; Nº 2007-017388 del 28 de noviembre de 2007 y N° 2008-011862 del 29 de julio de 2008.
-
-Ir al menú de pronunciamientos

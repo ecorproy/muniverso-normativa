@@ -214,5 +214,3 @@ Cordialmente,
 Irene Bolaños Salas
 
 Procuradora adjunta
-
-Ir al menú de pronunciamientos

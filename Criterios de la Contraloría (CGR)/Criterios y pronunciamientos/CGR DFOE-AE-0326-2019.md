@@ -62,11 +62,7 @@ proyecto de ley no se observa referencia a estudios que permitan valorar las imp
 términos de costos asociados a la propuesta. En este sentido, deben considerarse las
 regulaciones incorporadas en la reciente Ley de Fortalecimiento de las Finanzas Públicas n.°
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0326
@@ -115,11 +111,7 @@ de la SETENA siempre deben sujetarse a los principios fundamentales del servicio
 señala el artículo 4 de la Ley General de la Administración Pública, para asegurar su
 continuidad, eficiencia y adaptación a todo cambio legal o a la necesidad social que satisface.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0326
@@ -151,6 +143,3 @@ Ni:
 Expediente (G: 2019001525-9)
 16658
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

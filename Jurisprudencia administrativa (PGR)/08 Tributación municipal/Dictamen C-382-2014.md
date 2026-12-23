@@ -64,5 +64,3 @@ Procurador Tributario
 JLMS/Kjm
 
 Cod. 13044-2013
-
-Ir al menú de pronunciamientos

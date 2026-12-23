@@ -130,5 +130,3 @@ Adoleciendo la consulta planteada de problemas de admisibilidad, de conformidad 
 Lic. Víctor Bulgarelli Céspedes
 
 VBC/hga                                                                         Procurador Agrario
-
-Ir al menú de pronunciamientos

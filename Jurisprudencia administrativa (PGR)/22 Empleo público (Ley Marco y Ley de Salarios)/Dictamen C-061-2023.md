@@ -119,5 +119,3 @@ Ley General de Control Interno, del 31 de julio del 2002.
 
 [2]
 El artículo 27 inciso 3) al que se hacer alusión, es el dispuesto en la Ley No. 2166, Ley de Salarios de la Administración Pública, del 09 de octubre de 1957 y sus reformas, y no como se indica en la consulta de cita.
-
-Ir al menú de pronunciamientos

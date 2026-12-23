@@ -211,5 +211,3 @@ Con base en lo antes expuesto, este Órgano Consultivo concluye lo siguiente:
                                                                                 Procuradora
 
 BMG/gcga
-
-Ir al menú de pronunciamientos

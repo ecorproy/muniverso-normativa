@@ -90,5 +90,3 @@ Al ser identificable en esta ocasión la existencia de un caso concreto pendient
                                                                             Procurador
 
 JCMM/mmg
-
-Ir al menú de pronunciamientos

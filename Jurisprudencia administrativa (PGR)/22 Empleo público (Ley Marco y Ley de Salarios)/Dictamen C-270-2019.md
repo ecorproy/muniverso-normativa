@@ -148,5 +148,3 @@ Julio César Mesén Montoya
 Procurador
 
 JCMM/dsa
-
-Ir al menú de pronunciamientos

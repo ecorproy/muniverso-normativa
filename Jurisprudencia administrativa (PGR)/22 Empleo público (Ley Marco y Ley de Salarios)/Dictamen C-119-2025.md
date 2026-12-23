@@ -210,5 +210,3 @@ Las remuneraciones de los funcionarios que a la entrada en vigencia de la presen
 
 [5]
           Expresión o locución adverbial que significa interrupción, falta o pérdida de continuidad. Véase dictamen C-051-2020, de 14 de febrero de 2020 y artículo 1, inciso n) del Reglamento al Título III de la Ley de Fortalecimiento de las Finanzas Públicas, Decreto Ejecutivo No. 41564 de 11 de febrero del 2019,, reformado por el Decreto Ejecutivo No. 42163 de 20 de enero de 2020, según el cual: “Se entenderá que existe un rompimiento de la continuidad laboral luego de transcurrido el plazo de un mes calendario de no prestar servicios para el Estado.”
-
-Ir al menú de pronunciamientos

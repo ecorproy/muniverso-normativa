@@ -132,5 +132,3 @@ MSc. Maureen Medrano Brenes                          �
 Procuradora Adjunta                                                 Abogado de Procuraduría
 
 EMVS/MMB
-
-Ir al menú de pronunciamientos

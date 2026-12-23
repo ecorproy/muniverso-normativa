@@ -189,5 +189,3 @@ En términos generales, por interpretación se entiende el proceso de atribució
 
 [5]
           Las instituciones a las cuales se les improbó contenido presupuestario por estas razones, durante 2025, son: Instituto Tecnológico de Costa Rica, Municipalidad de Abangares, Municipalidad de Alajuela, Municipalidad de Alajuelita, Municipalidad de Belén, Municipalidad de Matina, Municipalidad de Santa Cruz y Universidad Nacional.
-
-Ir al menú de pronunciamientos

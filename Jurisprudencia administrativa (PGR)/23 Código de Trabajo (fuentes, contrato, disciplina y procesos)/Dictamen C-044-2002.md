@@ -78,5 +78,3 @@ Procurador de Relaciones de Servicio Sección II                �
 Vch
 
 C-044-2002 DANEA
-
-Ir al menú de pronunciamientos

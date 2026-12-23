@@ -339,5 +339,3 @@ Convención Colectiva consultada en la siguiente dirección electrónica: http:/
 
 [5]
 Denominado “Movilidad horizontal de funcionarios de la Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica a instituciones cubiertas por el ámbito de la Autoridad Presupuestaria”.
-
-Ir al menú de pronunciamientos

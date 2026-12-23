@@ -132,5 +132,3 @@ b.      Que la Municipalidad de Heredia, previos estudios técnicos, podrí
                                                                                 Procurador Adjunto
 
 JOA/jmd
-
-Ir al menú de pronunciamientos

@@ -57,7 +57,7 @@ Contraloría General de la República
 T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
 http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de las Ciudades
 
 DFOE-CIU-0234
@@ -112,7 +112,7 @@ respectiva.
 Emitido mediante la resolución N.° R-DC-197-2011 del Despacho de la Contralora General de la República, dictada al
 ser las ocho horas del trece de diciembre de dos mil once.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de las Ciudades
 
 DFOE-CIU-0234
@@ -166,7 +166,7 @@ que en primera instancia, se destinen esos recursos a gastos propios de sus
 proyectos (gasto de capital) y el saldo residual, sea el destinado a sufragar el gasto
 corriente”.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de las Ciudades
 
 DFOE-CIU-0234
@@ -216,7 +216,7 @@ como esporádica, por lo que la administración de esta circunstancia por parte 
 órgano regulador debe ser eficaz en el control razonable de esta fuente
 excepcional de financiamiento, según el principio de legalidad.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de las Ciudades
 
 DFOE-CIU-0234
@@ -266,7 +266,7 @@ dispuesto en los artículos 7, 8 y 63 de la Ley General de Telecomunicaciones, L
 N.° 8642, como fuente primaria de ingresos únicamente para cubrir los costos que
 bajo los objetivos legalmente definidos son permitidos.”
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de las Ciudades
 
 DFOE-CIU-0234
@@ -317,7 +317,7 @@ regulador no sólo mantenía superávit proveniente de esta fuente de financiami
 específica, sino que dichos recursos se incrementaban periódicamente, lo cual era
 contrario a los principios que rigen en esta materia. De tal forma, lo establecido por esta
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de las Ciudades
 
 DFOE-CIU-0234

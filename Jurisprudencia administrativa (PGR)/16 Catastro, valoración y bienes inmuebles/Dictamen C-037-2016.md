@@ -100,5 +100,3 @@ Procurador Tributario
 JLMS/Kjm
 
 Código N° 7716-2011
-
-Ir al menú de pronunciamientos

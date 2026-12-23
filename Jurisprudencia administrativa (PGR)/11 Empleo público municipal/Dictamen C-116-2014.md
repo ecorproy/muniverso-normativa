@@ -220,5 +220,3 @@ Se adjunta el expediente administrativo remitido.
                                                                                 Procurador Adjunto
 
 JOA/jmd
-
-Ir al menú de pronunciamientos

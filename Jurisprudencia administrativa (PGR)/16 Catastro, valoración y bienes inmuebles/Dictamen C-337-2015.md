@@ -180,5 +180,3 @@ Procurador Tributario
 JLMS/Kjm
 
 Código N° 8414-2014
-
-Ir al menú de pronunciamientos

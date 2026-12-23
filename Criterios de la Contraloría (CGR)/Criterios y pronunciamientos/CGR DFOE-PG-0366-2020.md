@@ -57,11 +57,8 @@ remitirse, por una parte, el presupuesto de ingresos provenientes de la
 transferencia a través del ente concedente y, por otra parte, el
 presupuesto de los demás ingresos remitirlo directamente la Fundación
 a la Contraloría?
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0366
@@ -109,11 +106,8 @@ consultas que ingresen para su atención conforme al artículo 29 de la Ley No.
 7428, deberán cumplir los siguientes requisitos:
 1. Tratarse de asuntos de competencia del órgano contralor.
 (…)."
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0366
@@ -160,11 +154,8 @@ que dispone el ordenamiento jurídico.
 
 ver el oficio n.° 03418 (DJ-0306-2016 del 9 de marzo de 2016, así como el oficio 12603 (DFOE-EC-0626) del 4 de
 setiembre de 2018.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0366
@@ -211,11 +202,8 @@ importantes sumas de dinero en la adquisición de los objetos que integran sus c
 
 Ver el oficio n.° 969 (DFOE-PG-0023) del 21 de enero de 2016, así como el 07322 (DCA-1351) del 28 de junio de
 2017.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0366
@@ -259,11 +247,8 @@ patrocine, dentro o fuera de los museos) al logro de los objetivos para los que 
 Bajo esa misma orientación, las “Normas Generales de Coordinación entre la Fundación
 de Museos del Banco Central de Costa Rica y el Banco Central de Costa Rica”; aprobadas por
 la Junta Directiva del BCCR en el artículo 9 del acta de la sesión 5447-2010 del 13 de enero de
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0366
@@ -309,11 +294,8 @@ explanada superior del edificio), estando a cargo de éstos.
 
 Luego modificadas en el artículo 4 del acta de la sesión 5456-2010 del 17 de marzo de 2010. Normas que fueron
 publicadas en La Gaceta n.° 112 del 10 de junio de 2010.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0366
@@ -362,11 +344,7 @@ Emitidas con resolución R-CO-5-2009 del 13 de enero de 2009, publicada en el Di
 Gaceta" Nº 25 del 5 de febrero de 2009.
 4
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0366
@@ -410,11 +388,7 @@ En torno a la aplicación y alcance de los principios en materia de contratació
 oficio 07322 (DCA-1351) del 28 de junio de 2017.
 7
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0366
@@ -462,11 +436,7 @@ doctrina jurídica en relación.
 9
 Dictamen C-017-96. Puede consultarse el dictamen C-032-96 y el C-022-99 de 28 de enero de 1999.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0366
@@ -517,11 +487,8 @@ Tales como la reforma al artículo 11 de la Constitución Política, la emisión
 Control Interno, la Ley de Contratación Administrativa, la Ley contra la corrupción y el enriquecimiento ilícito en la
 función pública, la Ley de Administración Financiera de la República y Presupuestos Públicos; así como el conjunto
 de normativa técnica que el Órgano Contralor ha emitido en relación, entre otros.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0366
@@ -565,11 +532,7 @@ administrados por la Fundación corresponderá al Banco Central, quien para ello
 las reglas que al efecto emita con posterioridad este Órgano Contralor en complemento a las ya
 emitidas en la materia.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0366
@@ -613,11 +576,8 @@ someterse a las regulaciones y exigencias emitidas por el Banco Central de Costa
 presente criterio, por una última vez la Contraloría General aprobará el presupuesto de
 la Fundación correspondiente al período 2021, en los mismos términos que se ha
 realizado anteriormente.Por consiguiente, a partir del período presupuestario 2022 y en
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0366
@@ -662,6 +622,3 @@ G:
 Exp: CGR-CO-2020002998
 NI: 10345, 16658 (2020)
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

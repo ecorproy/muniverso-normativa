@@ -128,5 +128,3 @@ Jorge Andrés Oviedo Álvarez                          
 JAOA/RWRS/hsc
 
 Código 9576-2020
-
-Ir al menú de pronunciamientos

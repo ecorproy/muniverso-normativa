@@ -115,5 +115,3 @@ LGBH/sgg
 
 [3]
 Mediante resolución N0. 1485-09 de las 10:55 hrs. del 31 de julio de 2009, el Tribunal Contencioso Administrativo, Sección Tercera, rechazó la pretensión del entonces Alcalde municipal de Pococí de vetar la aprobación y ratificación, por parte del Concejo Municipal, de la convención colectiva del Sindicato Unitario de los Trabajadores Municipales del Cantón de Pococí (SUTRAM), por exceder las competencias de la jerarquía impropia municipal. En sentido similar la resolución No. 279-2013 de las 14:25 hrs. del 9 de julio de 2013, del Tribunal Contencioso Administrativo y Civil de Hacienda, Sección Tercera.
-
-Ir al menú de pronunciamientos

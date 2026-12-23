@@ -176,5 +176,3 @@ En caso de recusación del Alcalde, y conforme el artículo 14 del Código Munic
                                                                                 Procurador Adjunto
 
 JOA/jmd
-
-Ir al menú de pronunciamientos

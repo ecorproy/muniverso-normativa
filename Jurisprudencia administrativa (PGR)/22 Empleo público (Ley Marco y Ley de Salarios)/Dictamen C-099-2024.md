@@ -106,5 +106,3 @@ LGBH/ymd
 
 [2]
          Según consta, opuso la excepción de falta de Derecho basada en la inexistencia del acuerdo y su no exigibilidad. E incluso, en el recurso de casación alegó que, si eventualmente la Administración reconoció esa bonificación, ello debe ser considerado como un error que no crea Derecho.
-
-Ir al menú de pronunciamientos

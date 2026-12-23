@@ -307,5 +307,3 @@ Sería entonces, conforme a tales normas legales, de claro carácter de derecho 
 
 [20]
         Arts. 42 y 43 introducidos a la Ley de Salarios de la Administración Pública, No. 2166, por la Ley de Fortalecimiento de las Finanzas Públicas, No. 9635.
-
-Ir al menú de pronunciamientos

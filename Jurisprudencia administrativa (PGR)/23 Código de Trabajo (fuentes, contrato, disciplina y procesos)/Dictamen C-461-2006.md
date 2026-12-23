@@ -154,5 +154,3 @@ Grettel Rodríguez Fernández
 Procuradora Adjunta
 
 GRF/Kjm
-
-Ir al menú de pronunciamientos

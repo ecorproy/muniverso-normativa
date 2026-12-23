@@ -62,5 +62,3 @@ Al respecto, tómese en cuenta que, la Procuraduría, al ser un órgano asesor, 
 ELR/ysb
 
 Cód. 8198-2024
-
-Ir al menú de pronunciamientos

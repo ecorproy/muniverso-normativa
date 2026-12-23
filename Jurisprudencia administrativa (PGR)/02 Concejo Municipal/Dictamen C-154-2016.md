@@ -116,5 +116,3 @@ Xochilt López Vargas
 Procuradora de Derecho Público
 
 Xlv/ohm
-
-Ir al menú de pronunciamientos

@@ -143,5 +143,3 @@ Procuraduría General de la República, Dictamen número C-099-2012 del 04 de ma
 
 [2]
   Ibídem
-
-Ir al menú de pronunciamientos

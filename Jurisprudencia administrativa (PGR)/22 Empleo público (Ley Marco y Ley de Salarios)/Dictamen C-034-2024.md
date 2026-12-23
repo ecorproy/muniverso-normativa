@@ -107,5 +107,3 @@ LGBH/ymd
 
 [1]
           Entendemos que se refiere al Informe de Auditoría sobre el Cumplimiento del Título III de la Ley No. 9635 en JAPDEVA. Informe No. DFOE-CIU-IAD-00002-2023 de 16 de agosto de 2023, elaborado por la División de Fiscalización Operativa y Evaluativa, Área de Fiscalización para el Desarrollo de las Ciudades, Auditoría de carácter especial, Contraloría General de la República.
-
-Ir al menú de pronunciamientos

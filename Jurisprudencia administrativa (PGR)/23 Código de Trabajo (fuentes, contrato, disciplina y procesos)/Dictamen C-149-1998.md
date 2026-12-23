@@ -166,5 +166,3 @@ Cordialmente,
 Lic. Omar Rivera Mesén
 
 ABOGADO DEL ESTADO
-
-Ir al menú de pronunciamientos

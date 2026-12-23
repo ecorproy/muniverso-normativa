@@ -101,5 +101,3 @@ Con fundamento en lo expuesto,  se concluye que la gestión de reconsideración
                                                                                 Procurador Adjunto
 
 JOA/jmd
-
-Ir al menú de pronunciamientos

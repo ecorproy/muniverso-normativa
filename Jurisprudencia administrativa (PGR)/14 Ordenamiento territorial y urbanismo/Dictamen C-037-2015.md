@@ -126,5 +126,3 @@ Sala Constitucional de la Corte Suprema de Justicia, voto número 2008-18869  d
 
 [3]
  Berlín Valenzuela, Francisco, Diccionario de Términos Parlamentarios, 1977.
-
-Ir al menú de pronunciamientos

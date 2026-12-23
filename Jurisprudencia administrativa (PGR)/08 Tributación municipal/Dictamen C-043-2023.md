@@ -130,5 +130,3 @@ Esteban Alvarado Quesada
 Procurador
 
 EAQ/spm
-
-Ir al menú de pronunciamientos

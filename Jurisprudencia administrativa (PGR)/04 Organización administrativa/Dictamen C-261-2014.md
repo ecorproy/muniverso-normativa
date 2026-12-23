@@ -438,5 +438,3 @@ Sandra Sánchez Hernández
 Procuradora
 
 SSH/hsc
-
-Ir al menú de pronunciamientos

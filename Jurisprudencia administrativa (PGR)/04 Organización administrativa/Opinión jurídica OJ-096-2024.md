@@ -418,5 +418,3 @@ Sandra Sánchez Hernández
 Procuradora
 
 SSH/nmm
-
-Ir al menú de pronunciamientos

@@ -164,5 +164,3 @@ SQC/hmu
 ([1])  Sobre la Zona Protectora Cerros de Escazú véase el informe de la Procuraduría ante la acción de inconstitucionalidad 05-009107-0007-CO, y la sentencia constitucional 14186-2008.
 
 ([2]) Su antecedente normativo se encuentra en la Ley Forestal No. 4465 de 25 de noviembre de 1969, artículos 83-87. Y, las leyes forestales 7032 de 5 de mayo de 1986 y 7174 de 28 de junio de 1990, reiteraron en sus numerales 68-70 dichas zonas de protección (dictamen C-042-99).
-
-Ir al menú de pronunciamientos

@@ -406,5 +406,3 @@ cc: Alfredo Hasbum Camacho Director General de Servicio Civil
       Román Macaya Hayes Presidente Ejecutivo de la CCSS.
 
       JCMM/dsa
-
-Ir al menú de pronunciamientos

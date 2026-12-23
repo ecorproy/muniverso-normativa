@@ -309,5 +309,3 @@ Berta Marín González
 Procuradora
 
 BMG/gcga
-
-Ir al menú de pronunciamientos

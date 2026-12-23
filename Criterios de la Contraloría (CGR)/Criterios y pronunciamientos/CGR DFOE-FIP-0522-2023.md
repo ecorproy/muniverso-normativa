@@ -66,7 +66,7 @@ descargado: "2026-12-23"
 ‭T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr‬
 ‭http://www.cgr.go.cr/‬ ‭Apdo. 1179-1000, San José,‬‭Costa Rica‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0522‬
@@ -152,7 +152,7 @@ l‭as‬
 ‭relacionado‬ ‭con‬ ‭su‬ ‭otorgamiento,‬ ‭distribución‬ ‭y‬ ‭buen‬ ‭uso,‬ ‭como‬ ‭el‬ ‭conjunto‬ ‭de‬‭recursos‬
 ‭públicos‬‭asignados‬‭en‬‭los‬‭presupuestos‬‭nacionales‬‭para‬‭atender‬‭las‬‭necesidades‬‭públicas‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0522‬
@@ -201,7 +201,7 @@ i‭nstancias‬‭gubernamentales‬‭o‬‭no‬‭gubernamentales,‬‭inc
 ‭que‬ l‭a‬ ‭suma‬ ‭se‬ ‭cobrará‬ ‭proporcionalmente‬ ‭entre‬ l‭os‬ ‭contribuyentes‬ ‭del‬‭distrito,‬‭según‬‭el‬
 ‭valor de la propiedad.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0522‬
@@ -236,7 +236,7 @@ i‭ncluyen‬ ‭un‬ ‭renglón‬ ‭asociado‬ ‭a‬ ‭esta‬ ‭acti
 
 ‭Sistema de Información sobre Planes y Presupuestos, de la CGR.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0522‬
@@ -295,7 +295,7 @@ l‭iquidados,‬‭disponiendo‬‭su‬‭devolución‬‭al‬‭cabo‬‭
 ‭Principio‬ ‭ya‬ ‭considerado‬ ‭en‬ ‭el‬ ‭Reglamento‬ ‭para‬ ‭Transferencias‬ ‭de‬ l‭a‬ ‭Administración‬‭Central‬‭a‬
 ‭Entidades Beneficiarias, Decreto 37485-H de 17 de diciembre del 2012, artículo 15.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0522‬
@@ -335,7 +335,7 @@ l‭iquidados,‬‭disponiendo‬‭su‬‭devolución‬‭al‬‭cabo‬‭
 ‭4‬
 ‭Ley 8131 de 18 de setiembre de 2001 y sus reformas.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0522‬
@@ -371,7 +371,7 @@ l‭iquidados,‬‭disponiendo‬‭su‬‭devolución‬‭al‬‭cabo‬‭
 ‭generales‬‭en‬‭relación‬‭con‬‭una‬‭inadecuada‬‭asignación‬‭de‬‭recursos‬‭que‬‭repercute‬‭negativamente‬‭en‬
 l‭a‬‭solución‬‭de‬‭los‬‭problemas,‬‭por‬‭cuanto‬‭se‬‭atienden‬‭asuntos‬‭de‬‭menor‬‭prioridad‬‭en‬‭detrimento‬‭de‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0522‬

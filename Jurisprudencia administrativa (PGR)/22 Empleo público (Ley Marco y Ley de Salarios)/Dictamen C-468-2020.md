@@ -277,5 +277,3 @@ Las remuneraciones de los funcionarios que a la entrada en vigencia de la presen
 
 [10]
            “Artículo 50- Sobre el monto del incentivo. A partir de la entrada en vigencia de esta ley, el incentivo por anualidad de los funcionarios públicos cubiertos por este título será un monto nominal fijo para cada escala salarial, monto que permanecerá invariable.”
-
-Ir al menú de pronunciamientos

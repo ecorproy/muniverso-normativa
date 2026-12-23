@@ -131,5 +131,3 @@ Jorge Andrés Oviedo Alvarez
 Procurador Adjunto
 
 JOA/jmd
-
-Ir al menú de pronunciamientos

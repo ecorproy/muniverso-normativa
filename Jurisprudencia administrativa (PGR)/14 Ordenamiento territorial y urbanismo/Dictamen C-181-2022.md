@@ -146,5 +146,3 @@ Jorge Andrés Oviedo Álvarez                          �
 JAOA/RWRS/bba
 
 Código 6605-2022
-
-Ir al menú de pronunciamientos

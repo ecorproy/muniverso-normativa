@@ -196,5 +196,3 @@ Licda. Luz Marina Gutiérrez Porras
 PROCURADOR ADJUNTA
 
 1gvv
-
-Ir al menú de pronunciamientos

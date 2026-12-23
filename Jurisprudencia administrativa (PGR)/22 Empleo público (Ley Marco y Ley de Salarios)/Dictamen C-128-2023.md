@@ -176,5 +176,3 @@ YAV/XEG/hcm
 
 [1]
 También, se pueden consultar la opinión jurídica OJ-108-2020 del 20 de julio del 2020, los dictámenes C-073-2021 del 12 de marzo del 2021, reiterado en el C-100-2021 del 13 de abril del 2021, C-082-2022 del 20 de abril del 2022.
-
-Ir al menú de pronunciamientos

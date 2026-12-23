@@ -184,5 +184,3 @@ Silvia Patiño Cruz                              �
 Procuradora Adjunta                                     Abogada de la Procuraduría
 
 C. Presidente Comisión Nacional de Emergencias.
-
-Ir al menú de pronunciamientos

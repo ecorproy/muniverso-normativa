@@ -103,5 +103,3 @@ Profesional 2.
 vch.
 
 pcm.
-
-Ir al menú de pronunciamientos

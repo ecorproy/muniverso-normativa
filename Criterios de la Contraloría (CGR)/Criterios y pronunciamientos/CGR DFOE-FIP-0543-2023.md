@@ -68,7 +68,7 @@ l‭a‬‭deuda,‬‭reafirma‬‭el‬‭compromiso‬‭del‬‭país‬�
 ‭T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr‬
 ‭http://www.cgr.go.cr/‬ ‭Apdo. 1179-1000, San José,‬‭Costa Rica‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 ‭DFOE-F‬I‭P-0543‬
 
@@ -110,7 +110,7 @@ l‭e‬ ‭asigna‬ ‭a‬ l‭a‬ ‭Tesorería‬ ‭Nacional‬ l‭a‬ 
 ‭encuentra‬ ‭dispersa,‬ ‭se‬ i‭ncluye‬ ‭un‬ ‭artículo‬ ‭para‬ l‭a‬ ‭derogación‬ ‭de‬ l‭a‬ ‭Ley‬ ‭N°‬ ‭8299‬ ‭“Ley‬ ‭de‬
 ‭Restructuración de la Deuda Pública”.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 ‭DFOE-F‬I‭P-0543‬
 
@@ -170,7 +170,7 @@ l‭os‬ ‭organismos‬ i‭nternacionales‬ ‭consideran‬ ‭una‬ ‭b
 ‭3‬
 ‭Publicada en el Alcance 280 de La Gaceta 244 del 22 de diciembre de 2022.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 ‭DFOE-F‬I‭P-0543‬
 
@@ -226,7 +226,7 @@ i‭mportancia‬ ‭de‬ ‭contar‬ ‭con‬ ‭normativa‬ ‭para‬‭l
 ‭beneficiosa‬‭para‬‭el‬‭fisco‬‭o‬‭implica‬‭un‬‭mejoramiento‬‭de‬‭las‬‭finanzas‬‭públicas.”‬‭En‬‭dicho‬‭estudio,‬‭se‬‭evidencia‬‭la‬
 ‭aplicación preponderante de un criterio de flujo de caja en la valoración de dicho posible beneficio.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 ‭DFOE-F‬I‭P-0543‬
 

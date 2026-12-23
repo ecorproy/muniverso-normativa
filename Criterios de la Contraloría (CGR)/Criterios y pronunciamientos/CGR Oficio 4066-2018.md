@@ -61,11 +61,7 @@ artículo 29 de su Ley Orgánica -n° 7428 del 7 de setiembre de 1994-, de confo
 el cual el órgano contralor atiende las consultas que al efecto le dirijan los órganos
 parlamentarios, los diputados de la República, los sujetos pasivos de su fiscalización y los
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División Jurídica
+División Jurídica
 
 2
 
@@ -116,11 +112,7 @@ públicas que les han sido encomendadas, evitando que su interacción con el ám
 privado ponga en riesgo la atención efectiva de la función pública en virtud del surgimiento
 de conflictos de intereses reales o potenciales.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División Jurídica
+División Jurídica
 
 3
 
@@ -173,11 +165,8 @@ sin lugar a dudas, repercute en la esfera patrimonial de los afectados por dicho
 
 Contraloría General, oficio nº 7176 (DAGJ-1680) del 20 de junio de 2005. En igual sentido, puede
 verse el oficio nº 10757 (DAGJ-2552) del 31 de agosto de 2005.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 4
 
@@ -231,11 +220,8 @@ Finalmente, el requisito profesional que consiste en la aptitud legal para poder
 ejercer una profesión calificable –según ya se indicó- como liberal, lo cual incluye desde
 luego la incorporación profesional cuando así corresponda según el caso y la respectiva
 condición de miembro activo. Esto último se destaca con especial énfasis, ya que al igual
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 5
 
@@ -302,11 +288,8 @@ En ese sentido, pueden verse de la Contraloría General los oficios n° 7137 (DJ
 de 2007 y nº 1605-2017 (DJ-0164) del 8 de febrero de 2017; de la Procuraduría General los
 dictámenes n° C-059-2016 del 1 de abril de 2016 y n° C-187-2012 del 30 de julio de 2012 y,
 finalmente, de la Sala Segunda la resolución n° 72 de las 10:20 horas del 27 de febrero de 2002 citando la n° 171 de las 14:30 horas del 3 de noviembre de 1989-.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 6
 
@@ -372,6 +355,3 @@ ABL/JMJ
 NI: 4066 (DJ-0314)
 G: 2018001165-1
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

@@ -62,5 +62,3 @@ Atentamente,
 Julio Jurado Fernández
 
 Procurador
-
-Ir al menú de pronunciamientos

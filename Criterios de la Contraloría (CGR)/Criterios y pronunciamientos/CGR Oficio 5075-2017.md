@@ -59,7 +59,7 @@ Contraloría General de la República
 T: (506) 25018000, F: (506) 25018100 C: contraloria.general@cgr.go.cr
 http://www.cgr.go.cr/ Apdo. 11791000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 2
 
@@ -100,7 +100,7 @@ Contraloría General de la República
 T: (506) 25018000, F: (506) 25018100 C: contraloria.general@cgr.go.cr
 http://www.cgr.go.cr/ Apdo. 11791000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 3
 

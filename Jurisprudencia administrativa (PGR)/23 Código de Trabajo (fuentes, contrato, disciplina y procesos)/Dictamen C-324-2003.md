@@ -472,5 +472,3 @@ Licda. María Gerarda Arias Méndez            Licda. María del Roc�
 Procuradora de Hacienda                               Abogada de Procuraduría
 
 Mam/dahs
-
-Ir al menú de pronunciamientos

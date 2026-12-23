@@ -91,5 +91,3 @@ LGBH/ymd
 
 [1]
              Sugerimos revisar el oficio No. 7786, DJ-0686 de 22 de mayo de 2020, de la División Jurídica de la Contraloría General de la República.
-
-Ir al menú de pronunciamientos

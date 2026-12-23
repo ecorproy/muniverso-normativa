@@ -118,5 +118,3 @@ Silvia Patiño Cruz
 Procuradora Adjunta
 
 SPC/gcga
-
-Ir al menú de pronunciamientos

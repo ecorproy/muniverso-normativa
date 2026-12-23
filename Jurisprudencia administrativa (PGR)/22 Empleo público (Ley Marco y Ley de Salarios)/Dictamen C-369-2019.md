@@ -124,5 +124,3 @@ C.    CONCLUSIÓN.
                                                                   Procurador Adjunto
 
 JAOA/dsa
-
-Ir al menú de pronunciamientos

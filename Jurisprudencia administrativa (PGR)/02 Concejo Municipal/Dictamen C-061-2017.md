@@ -154,5 +154,3 @@ Ibídem
 
 [3]
 Procuraduría General de la República, Dictamen C- 476-2014 del 19 de diciembre del 2014.
-
-Ir al menú de pronunciamientos

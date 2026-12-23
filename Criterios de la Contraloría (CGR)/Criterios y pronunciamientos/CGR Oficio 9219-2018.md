@@ -56,7 +56,7 @@ Contraloría General de la República
 T: (506) 2501-8000, F: (506) 2501-8100 C: cont raloria.general@cgr.go.cr
 ht t p://w ww.cgr.go.cr/ Apdo. 1179-1000, San José, Cost a Rica
 
-Div isión Jurídica
+Div isión Jurídica
 con el fin de que los mismos presten servicios principales o accesorios en la organización de
 la empresa contratante”.
 Con base en dicha definición, se desnaturaliza la relación contractual administrativa
@@ -99,7 +99,7 @@ Contraloría General de la República
 T: (506) 2501-8000, F: (506) 2501-8100 C: cont raloria.general@cgr.go.cr
 ht t p://w ww.cgr.go.cr/ Apdo. 1179-1000, San José, Cost a Rica
 
-Div isión Jurídica
+Div isión Jurídica
 responsabilidad al Estado, generando con ello la irresponsabilidad de las empresas, quienes
 incluyen dentro de sus ofertas económicas los costos de las prestaciones laborales de sus
 trabajadores y luego incumplen a sabiendas de que el Estado asumirá sus deudas.
@@ -143,7 +143,7 @@ Contraloría General de la República
 T: (506) 2501-8000, F: (506) 2501-8100 C: cont raloria.general@cgr.go.cr
 ht t p://w ww.cgr.go.cr/ Apdo. 1179-1000, San José, Cost a Rica
 
-Div isión Jurídica
+Div isión Jurídica
 beneficio del patrono. Este quedará obligado solidariamente por la gestión de aquél para los
 efectos legales que se deriven del presente Código, de sus Reglamentos y de las
 disposiciones de previsión social. Serán considerados como patronos de quienes trabajen -y
@@ -186,7 +186,7 @@ Contraloría General de la República
 T: (506) 2501-8000, F: (506) 2501-8100 C: cont raloria.general@cgr.go.cr
 ht t p://w ww.cgr.go.cr/ Apdo. 1179-1000, San José, Cost a Rica
 
-Div isión Jurídica
+Div isión Jurídica
 pago de la empresa que ofrece los servicios, y se debe proceder eventualmente a un pago
 de salarios y garantías de ley a los trabajadores.
 Dependiendo del grado de incumplimiento en que incurran los patronos, esta reforma

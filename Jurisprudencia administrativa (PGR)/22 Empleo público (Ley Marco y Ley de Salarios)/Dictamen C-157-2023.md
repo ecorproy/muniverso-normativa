@@ -184,5 +184,3 @@ Cordialmente,
                                                        Dirección de la Función Pública
 
 ALVAROFV/ LGC
-
-Ir al menú de pronunciamientos

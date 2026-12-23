@@ -116,5 +116,3 @@ La determinación de la ubicación de esa oficina en el organigrama instituciona
 Paula Azofeifa Chavarría
 
 Procuradora.-
-
-Ir al menú de pronunciamientos

@@ -118,5 +118,3 @@ Atentamente,
 EAQ/ybm
 
 Código 212-2014
-
-Ir al menú de pronunciamientos

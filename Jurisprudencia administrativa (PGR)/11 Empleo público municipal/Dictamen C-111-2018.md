@@ -93,5 +93,3 @@ GBH/sgg
 
 [3]
              En estos dictámenes se ha concluido que el otorgamiento de las vacaciones y los permisos al Contador y al Secretario del Concejo municipal, es una competencia propia del Alcalde sin perjuicio de la debida coordinación que debe existir entre éste y el concejo. Y en el caso del Auditor, se afirma que el órgano competente para otorgarle las vacaciones y permisos será el que defina el concejo municipal en las regulaciones de tipo administrativo que emita al efecto.
-
-Ir al menú de pronunciamientos

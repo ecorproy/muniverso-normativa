@@ -124,5 +124,3 @@ Cordialmente;
 Julio César Mesén Montoya
 
         Procurador del Área de Derecho Público
-
-Ir al menú de pronunciamientos

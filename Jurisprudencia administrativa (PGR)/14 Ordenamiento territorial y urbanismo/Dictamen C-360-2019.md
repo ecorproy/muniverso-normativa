@@ -112,5 +112,3 @@ III. Conclusiones.
 Elizabeth León Rodríguez                                      Sandra Paola Ross Varela
 
 Procuradora                                                            Abogada
-
-Ir al menú de pronunciamientos

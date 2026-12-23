@@ -132,5 +132,3 @@ Así las cosas, de la relación de los artículos 112 inciso 2), y 111 inciso 3)
                                                                                Procurador
 
 JCMM/mmg
-
-Ir al menú de pronunciamientos

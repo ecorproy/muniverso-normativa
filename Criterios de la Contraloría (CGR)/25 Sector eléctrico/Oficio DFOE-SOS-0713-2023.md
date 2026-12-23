@@ -61,7 +61,7 @@ sus agentes, las reformas, derogatorias y disposiciones transitorias.
                                                                                      Contraloría General de la República
                                                                    T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
                                                           http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                      División de Fiscalización Operativa y Evaluativa
+                                                      División de Fiscalización Operativa y Evaluativa
                                                         Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0713                               2                           22 de diciembre, 2023
@@ -111,7 +111,7 @@ recomienda la lectura del oficio citado para retomar lo señalado respecto estos
 demás aspectos referidos como los agentes del mercado, así como que el proyecto de ley
 no contempla o hace referencia a estudios previos que determinen su viabilidad técnica y
 económica, entre otros.
-                                                                        División de Fiscalización Operativa y Evaluativa
+                                                                        División de Fiscalización Operativa y Evaluativa
                                                                            Área de Fiscalización para el Desarrollo Sostenible
 
     DFOE-SOS-0713                                         3                                   22 de diciembre, 2023
@@ -164,7 +164,7 @@ administrativa y con los entes públicos no estatales, figuras que proliferaron 
 día, separaciones organizacionales que dificultan las potestades de dirección política del Poder Ejecutivo, planificación,
 coordinación y evaluación de resultados, debilitando la figura de la rectoría con respecto a sus órganos desconcentrados y
 por consiguiente no resulta tan eficiente la satisfacción de las necesidades sociales.
-                                                                         División de Fiscalización Operativa y Evaluativa
+                                                                         División de Fiscalización Operativa y Evaluativa
                                                                            Área de Fiscalización para el Desarrollo Sostenible
 
     DFOE-SOS-0713                                          4                                   22 de diciembre, 2023
@@ -217,7 +217,7 @@ la viabilidad y conveniencia de estas, es la creación de la Agencia Espacial Co
 embargo, actualmente se encuentra en la corriente legislativa, el proyecto de ley n.° 23.815 denominado “Ley para la
 derogatoria de la Agencia Espacial Costarricense” que busca su eliminación al no existir presupuesto para su operación ni
 lograr constituir su estructura organizacional.
-                                                       División de Fiscalización Operativa y Evaluativa
+                                                       División de Fiscalización Operativa y Evaluativa
                                                          Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0713                                5                           22 de diciembre, 2023
@@ -268,7 +268,7 @@ garantice el cumplimiento de sus objetivos particulares. Tampoco es claro en qu�
 planificación se toman decisiones finales o compromisos vinculantes, pues el artículo 9
 señala que el plan indicativo no tiene ese objetivo, sino brindar una base de políticas y
 orientaciones para una planificación más detallada y precisa, mientras que el artículo 13
-                                                                  División de Fiscalización Operativa y Evaluativa
+                                                                  División de Fiscalización Operativa y Evaluativa
                                                                      Área de Fiscalización para el Desarrollo Sostenible
 
     DFOE-SOS-0713                                     6                               22 de diciembre, 2023
@@ -322,7 +322,7 @@ línea con la derogación de la Ley N.° 7200 -eliminación de la etapa inicial 
 perspectiva de la Hacienda Pública”.
 4
   Oficio n.° DFOE-SOS-0093(4736) del 13 de abril de 2023.
-                                                        División de Fiscalización Operativa y Evaluativa
+                                                        División de Fiscalización Operativa y Evaluativa
                                                           Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0713                                 7                           22 de diciembre, 2023
@@ -373,7 +373,7 @@ generadores privados al SEN en sus distintas modalidades; o bien, que se asegure
 nuevo modelo de mercado eléctrico definido en la propuesta de ley contemple todos los
 aspectos necesarios para regular la participación de los agentes de naturaleza privada en
 el desarrollo del SEN, con el fin de optimizar la atención de la demanda bajo el principio
-                                                        División de Fiscalización Operativa y Evaluativa
+                                                        División de Fiscalización Operativa y Evaluativa
                                                           Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0713                                 8                           22 de diciembre, 2023
@@ -424,7 +424,7 @@ institución que garantice suplir la demanda eléctrica, considerando la generac
 suscritos antes de la entrada en vigencia de esta ley ya que es importante para la
 transición del modelo actual con lo propuesto según el transitorio VII. Al respecto, debe
 valorarse que se permita a los generadores privados renovar sus contratos de
-                                                        División de Fiscalización Operativa y Evaluativa
+                                                        División de Fiscalización Operativa y Evaluativa
                                                          Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0713                               9                            22 de diciembre, 2023
@@ -454,4 +454,3 @@ Ce: Despacho Contralor, CGR.
     Expediente
 NI: 24136-2023
 G: 2023001195-20
-

@@ -59,11 +59,7 @@ R-DC-00010-2023).
 
 Decreto Ejecutivo n.° 37485-H.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de la Gobernanza
 DFOE-GOB-0433
 
@@ -113,7 +109,7 @@ fondos y actividades públicos que son custodiados o administrados por
 
 El cual se estableció como fecha máxima el 31 de enero de cada año.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de la Gobernanza
 DFOE-GOB-0433
 
@@ -164,7 +160,7 @@ solamente el tema de la idoneidad.
 Publicado en la Gaceta n.° 244 del 20 de diciembre de 2011.
 4
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de la Gobernanza
 DFOE-GOB-0433
 
@@ -217,7 +213,7 @@ Artículo 3 inciso g); artículo 9 inciso j),Ley n.°3859; concordado con el Art
 Reglamento a la Ley n.°3859, Decreto ejecutivo n.°26935-G del 21 de mayo de 1998 y sus reformas.
 7
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de la Gobernanza
 DFOE-GOB-0433
 
@@ -270,7 +266,7 @@ Numeral 10.
 Dictamen n.° C-167-2017.
 10
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de la Gobernanza
 DFOE-GOB-0433
 
@@ -320,7 +316,7 @@ otorgados mediante transferencias del sector público a sujetos privados.
 Norma 4.5.3 de las Normas de control interno para el Sector Público (N-2-2009-CO-DFOE) y
 reformas Resoluciones N° R-CO-64-2005, N° R-CO-26-2007, N° R-CO-10-2007.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de la Gobernanza
 DFOE-GOB-0433
 
@@ -369,7 +365,7 @@ de cuentas del presupuesto del beneficio patrimonial.
 16
 17
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de la Gobernanza
 DFOE-GOB-0433
 
@@ -410,7 +406,7 @@ recursos tiene la potestad de establecer requisitos de información para la
 asignación económica, dicha potestad responde a las atribuciones que el
 ordenamiento legal le otorga.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de la Gobernanza
 DFOE-GOB-0433
 

@@ -65,5 +65,3 @@ María Fernanda Barquero Moya
 Abogada. Despacho Procurador General
 
 MFBM
-
-Ir al menú de pronunciamientos

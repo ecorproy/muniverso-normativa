@@ -98,5 +98,3 @@ A mayor abundamiento, esta Procuraduría en dictamen no. C-285-2018 supra indica
 Elizabeth León Rodríguez                            Sandra Paola Ross Varela
 
 Procuradora                                                 Abogada
-
-Ir al menú de pronunciamientos

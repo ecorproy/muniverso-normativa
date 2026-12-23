@@ -201,4 +201,3 @@ Luis Guillermo Bonilla Herrera
 PROCURADOR
 
 C.c: Dr. Eduardo Flores Montero, Presidente-Junta Directiva del Colegio de Médicos y Cirujanos.
-Ir al menú de pronunciamientos

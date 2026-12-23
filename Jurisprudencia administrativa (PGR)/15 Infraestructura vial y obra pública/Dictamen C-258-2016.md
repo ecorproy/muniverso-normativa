@@ -232,5 +232,3 @@ Jorge Oviedo Alvarez
 Procurador Adjunto.
 
 JOA
-
-Ir al menú de pronunciamientos

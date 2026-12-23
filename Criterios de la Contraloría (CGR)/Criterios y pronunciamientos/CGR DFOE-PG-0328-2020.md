@@ -58,11 +58,8 @@ I. CONSIDERACIONES PRELIMINARES
 El proyecto de ley tiene como objetivo central el traslado de la Agencia de Protección de Datos
 de las y los Habitantes (Prodhab) del Ministerio de Justicia y Paz a la Defensoría de las y los
 Habitantes de la República, manteniendo su naturaleza jurídica y competencias legales.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Servicios Públicos Generales
 
 DFOE-PG-0328
@@ -108,7 +105,7 @@ atraviesa el país y que -también- incide negativamente sobre el bienestar de l
 
 T:. (506) 2501 8000 F:. (506) 2501 8100 C: contraloria.general@cgrcr.go.cr S: http://www.cgr.go.cr Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Servicios Públicos Generales
 
 DFOE-PG-0328

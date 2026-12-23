@@ -54,11 +54,8 @@ trascendencia para lograr un acercamiento entre proveedurías a nivel nacional, 
 de aprovechar buenas prácticas, compartir normativa y hasta procurar ahorros en la
 ejecución del presupuesto para la adquisición de bienes y servicios, por lo que existe un
 interés de la Unidad a su cargo de poder concluir el proyecto iniciado.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización del Sistema de Administración Financiera de la República
 DFOE-SAF-0580
@@ -108,11 +105,8 @@ fundamentación para considerar imprescindible la participación de la estudiant
 1
 
 Oficio DFOE-SAF-0393 de 24 de octubre de 2011
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización del Sistema de Administración Financiera de la República
 DFOE-SAF-0580
@@ -160,6 +154,3 @@ kmm
 G: 2018000275-10
 P: 2018018454
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

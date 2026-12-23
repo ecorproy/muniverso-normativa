@@ -61,11 +61,7 @@ cuales van desde la total desafectación e inscripción como propiedad privada, 
 regulación especial para facilitar proyectos turísticos, infraestructura para el desarrollo
 humano y zonas de protección ambiental.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0325
@@ -116,11 +112,7 @@ titulación de la propiedad privada de la zona comprendida en los 150 metros a p
 la línea divisoria de la zona pública, así como el régimen de uso y aprovechamiento de
 las áreas comprendidas en los cincuenta metros de zona pública donde se otorgarán
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0325
@@ -176,11 +168,7 @@ tomados de Victor F. Bulgarelli Céspedes, en Evolución Histórica en la Protec
 nuestro País, Gestión Ambiental Municipal, Colegio de Abogados, 1995)
 2 Sala Constitucional, sentencias números. 2002-8321, 2004-8928, 2007-2063, 2008-16975.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0325
@@ -238,11 +226,7 @@ la administración, planificación, conservación y protección de los bienes, y
 están inhibidas para otorgar concesiones sobre los bosques o terrenos forestales de la zona marítimo terrestre
 que integran el Patrimonio Natural del Estado y no administran.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0325
@@ -299,11 +283,7 @@ territorios indígenas, anillo de contención del Gran Área Metropolitana, entr
 tiene como objetivo el mantenimiento de los procesos ecológicos esenciales y encuentra sustento tanto en el
 artículo 8 del Convenio de Diversidad Biológica como en el artículo 49 de la Ley de Biodiversidad.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0325
@@ -356,11 +336,7 @@ expediente n.° 21.008, en cuanto que:
 
 8834 (DFOE-AE-0270) 20 de junio, 2019
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0325
@@ -415,6 +391,3 @@ Ni: 15682
 
 8 Oficio n.° DAGJ-2032-2006).
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

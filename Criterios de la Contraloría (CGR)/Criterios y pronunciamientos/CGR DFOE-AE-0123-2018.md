@@ -61,11 +61,7 @@ Instituto de Desarrollo Agrario para la Titulación de Inmuebles de la Zona Fron
 
 1 En ese sentido ver el Voto n.° 2007-006611 de la Sala Constitucional de la Corte Suprema de Justicia.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0123
@@ -119,11 +115,7 @@ Nacional de Vida Silvestre al Corredor Fronterizo Norte a lo largo de la fronter
 Punta Castilla hasta Bahía Salinas, toda el área forma parte de un corredor biológico entre el Parque
 Nacional Tortuguero, los humedales Tamborcito y Maquenque y el Refugio de Vida Silvestre Caño Negro.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0123
@@ -170,11 +162,7 @@ conforme al plan general de manejo que elaborará el MINAE y que el INDER apoya 
 modelo de desarrollo sostenible. Además, que este instituto tendrá bajo su competencia el otorgar las
 concesiones únicamente a los ocupantes actuales.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0123
@@ -225,11 +213,7 @@ Procuraduría General de la República n.° C-321-2003 de 09 de octubre de 2003.
 
 denominada "Titulación de Tierras Ubicadas en Reservas Nacionales" del 29 de abril de 1996.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0123
@@ -277,11 +261,7 @@ de la Sala
 
 Constitucional de la Corte Suprema de Justicia, votos números 1999-2988, 2000-01105, 2003-12638, 2007-8098.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0123
@@ -330,11 +310,7 @@ propiedad y, por ende, resulta improcedente otorgar bonos de vivienda a los conc
 1994, estando vigente la Ley Forestal n.° 7174 de 28 de junio de 1990, la cual señala que éstas áreas silvestres se conceptualizan como
 bosques y terrenos cuyo uso principal es la conservación, incremento y manejo de la vida silvestre y ecosistemas que existan en ellos.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0123
@@ -374,6 +350,3 @@ Expediente (G:2018001433-2)
 
 Ni: 7253
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

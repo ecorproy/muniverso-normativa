@@ -131,5 +131,3 @@ YAV/sgg
 
 [1]
 Se aclara que el consultante hace referencia al artículo 144 del Código Municipal, actual 153, toda vez que su numeración fue corrida por el artículo 1° de la ley N° 9542 “Ley de Fortalecimiento de la Policía Municipal” del 23 de abril del 2018, que lo traspasó del antiguo artículo 144 al 153.
-
-Ir al menú de pronunciamientos

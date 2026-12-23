@@ -96,5 +96,3 @@ PROCURADOR TRIBUTARIO
             JLMS/bba
 
               Código N°3270-2019
-
-Ir al menú de pronunciamientos

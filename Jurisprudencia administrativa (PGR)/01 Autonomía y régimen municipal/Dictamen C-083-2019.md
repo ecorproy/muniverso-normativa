@@ -78,5 +78,3 @@ PROCURADOR DIRECTOR
 JLM/bba
 
 Código N°8976-2018
-
-Ir al menú de pronunciamientos

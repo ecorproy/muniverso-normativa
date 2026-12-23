@@ -74,5 +74,3 @@ LGBH/sgg
 
 [2]
             Véase que, conforme al artículo 13, inciso a) del Estatuto de Servicio Civil, al Director General del Servicio Civil le compete “Analizar, clasificar y valorar los puestos del Poder Ejecutivo comprendidos dentro de esta ley y asignarlos a la categoría de salario correspondiente a la escala de sueldos de la Ley de Salarios de la Administración Pública Nº 2166 de 9 de octubre de 1957.” De modo que, no le compete la valoración de los puestos excluidos.
-
-Ir al menú de pronunciamientos

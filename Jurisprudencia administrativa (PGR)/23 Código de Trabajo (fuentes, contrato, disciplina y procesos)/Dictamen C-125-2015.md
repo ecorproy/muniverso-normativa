@@ -309,5 +309,3 @@ De conformidad con lo expuesto, esta Procuraduría General de la República es d
                                                                               Procuradora
 
 BMG/gcga
-
-Ir al menú de pronunciamientos

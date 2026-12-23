@@ -14,7 +14,7 @@ DESAFÍOS DE LA TRANSICIÓN ENERGÉTICA DESDE
   LA PERSPECTIVA DE LA HACIENDA PÚBLICA
 
           DFOE-AE-OS-00001-2021
-Portada: Desafíos de la transición energética desde la
+Portada: Desafíos de la transición energética desde la
 perspectiva de la Hacienda Pública
                                             Se ilustra la transición energética que experimenta
                                             el país como parte de un mundo globalizado.
@@ -41,7 +41,7 @@ y amarillos.
 El diseño constituye, por tanto, un llamado a toda la nación, y en particular a la Administración
 Pública, a asumir con determinación los desafíos que plantea este proceso disruptivo; los
 cuales se detallan en este documento desde una perspectiva de Hacienda Pública.
-Desafíos de la transición energética desde
+Desafíos de la transición energética desde
 la perspectiva de la hacienda pública
 
    Existe la necesidad de transformar el sector
@@ -70,7 +70,7 @@ la perspectiva de la hacienda pública
 
                                  • Modificaciones parciales en el marco jurídico
                                  • Falta de oportunidad e la regulación
-         Esta transición energética plantea los siguientes desafíos desde la perspectiva de la Hacienda
+         Esta transición energética plantea los siguientes desafíos desde la perspectiva de la Hacienda
          Pública:
 
                                                     Efectuar la instrumentalización de la política pública con base
@@ -103,7 +103,7 @@ ventajas del país.   efectos sobre los                                         
                                                                                                                             altura y logre los
                                                                                                                             acuerdos políticos
                                                                                                                             necesarios.
-Contenido
+Contenido
 Resumen ejecutivo..................................................................................................... 7
 
 1    Introducción......................................................................................................... 9
@@ -135,7 +135,7 @@ Siglas..........................................................................
 Simbología................................................................................................................ 40
 
 Anexo: Colaboración de las partes interesadas..................................................... 40
-Resumen ejecutivo
+Resumen ejecutivo
 Costa Rica ha trazado a 2050 la meta de ser una economía con cero emisiones netas, en
 cumplimiento de convenios internacionales y distintos instrumentos de política pública. Esto
 implica abandonar el modelo de desarrollo basado en combustibles fósiles (transición energética),
@@ -183,7 +183,7 @@ las siguientes sugerencias de frente a la transición:
          indispensable crear una visión concertada que no se enfoque en reproducir las
          formas de prestación de servicios previas a la pandemia, sino en construir los servicios
          públicos del futuro, que minimicen los efectos del cambio sobre los más vulnerables.
-    •    Integrar a los diferentes actores del sector para potenciar el cambio, mediante
+    •    Integrar a los diferentes actores del sector para potenciar el cambio, mediante
          modelos de liderazgo basados en propósitos inspiradores y el establecimiento de
          redes de innovación y colaboración. En este sentido, las características disruptivas
          de la cuarta revolución industrial ameritan un cambio de paradigma que promueva
@@ -207,7 +207,7 @@ en el sector energético, así como de los principales desafíos que representa 
 energética desde la perspectiva de la Hacienda Pública; los cuales requieren de discusión y toma
 de decisiones en el Congreso y otros espacios públicos, con el fin de diseñar e implementar las
 acciones necesarias para afrontarlos, en beneficio de las actuales y futuras generaciones.
-1         Introducción
+1         Introducción
 
 El país se encuentra en un contexto de alto desequilibrio fiscal y alto nivel de endeudamiento;
 sumado a esto, la pandemia ocasionada por el COVID-19 plantea el desafío de trabajar en la
@@ -254,7 +254,7 @@ referencia al sector de la economía y el segundo para la planificación que efe
 Planificación del Subsector Energía (SEPSE).
 
                                                                                                                9
-2         Determinantes de la transición energética
+2         Determinantes de la transición energética
 
 La necesidad de efectuar un cambio en el sector energético para alcanzar los objetivos ambientales
 del país, se evidencia por medio de tres elementos denominados determinantes de la transición
@@ -308,7 +308,7 @@ resiliente al clima y con bajas emisiones de GEI4.
   Aprobado en Costa Rica mediante ley de la República n.° 9405, del 04 de octubre de 2016.
 
 10
-Por su parte, Costa Rica aprobó mediante ley de la República esos acuerdos internacionales y
+Por su parte, Costa Rica aprobó mediante ley de la República esos acuerdos internacionales y
 definió la meta de ser una economía con cero emisiones netas para 2050; decisión que se ve
 reflejada en diferentes instrumentos de política pública de Estado que propician la reducción de
 emisiones, algunos de los cuales se detallan en la Figura 1.
@@ -373,7 +373,7 @@ Pública en un contexto de variabilidad y cambio climático: desafíos para mejo
 los impactos futuros” n.° DFOE-AE-OS-00001-2017.
 
                                                                                                                             11
-Esto se observa de la información relativa a las emisiones totales del país para 2015, las cuales
+Esto se observa de la información relativa a las emisiones totales del país para 2015, las cuales
 alcanzan los 10.881,68 Gg6 de dióxido de carbono equivalente (CO2 eq.), y se distribuyen por
 fuente de acuerdo con lo indicado en la Tabla 1.
 
@@ -439,7 +439,7 @@ instrumentos de mercado a los que Costa Rica ha tenido acceso: el Mecanismo de D
 básico del mecanismo de acreditación conjunta de Japón.
 
 12
-                                                                Cuadro 1
+                                                                Cuadro 1
                                                              Matriz energética
 
   La matriz energética es la combinación de fuentes de energía primaria (disponibles en la naturaleza, como
@@ -460,7 +460,7 @@ Energía primaria*                                    Energía secundaria       
                                                                                                                  Fuente: Elaboración propia.
 
                                                                                                                                             13
-                                                                       12
+                                                                       12
 
                                                                   Figura 2
                                   Estructura del consumo final de energía secundaria12 por fuente en 2019
@@ -514,7 +514,7 @@ energía secundaria la electricidad y la gasolina.
    La dependencia energética se refiere a la necesidad del país de importar productos energéticos.
 
 14
-Es en parte por esta característica que, como ha señalado la CGR
+Es en parte por esta característica que, como ha señalado la CGR
 [13], [14], los desafíos que en la actualidad enfrenta el sector
                                                                                                             La capacidad
 eléctrico, implican mejorar la eficiencia en el uso de los recursos
@@ -574,7 +574,7 @@ hidroeléctricas, geotérmicas, eólicas, solares y de biomasa.
    No existen datos oficiales sobre el consumo de electricidad en el transporte.
 
                                                                                                                                    15
-                                                                     Figura 4
+                                                                     Figura 4
                                            Consumo final total de energía secundaria por sector en 2019
 
                                              Transporte                                                                                     Industria
@@ -656,7 +656,7 @@ Energía eléctrica                                                             
                                                                                                    Fuente: Elaboración propia con datos de la SEPSE [10].
 
 16
-El sector transporte es también el que más energía demanda en términos absolutos, alcanzando
+El sector transporte es también el que más energía demanda en términos absolutos, alcanzando
 el 62,13% de la energía total consumida en 2019, como se muestra en la Figura 5a. Así, de los
 113.456 TJ de energía proveniente de derivados del petróleo en ese año, el sector transporte
 utilizó 93.232 TJ; equivalente al 82,17%, como se puede ver en la Figura 5b.
@@ -723,7 +723,7 @@ nanotecnología, biotecnología, ciencia de los materiales, almacenamiento energ
 de pequeña escala.
 
                                                                                                                                                                       17
-A esas tecnologías de generación cada vez más competitivas, se agregan otras que comienzan a
+A esas tecnologías de generación cada vez más competitivas, se agregan otras que comienzan a
 entrar en esa categoría, como los sistemas de almacenamiento energético (baterías) y los vehículos
 eléctricos, cuya tendencia de mejora en costos y desempeño coloca a los mercados eléctricos a
 las puertas de una revolución incluso más profunda que la experimentada hasta el momento.
@@ -775,7 +775,7 @@ renovable por un cambio brusco en las condiciones meteorológicas. Se efectúa c
 consumidores reducen su potencia a solicitud del Operador del Sistema, a cambio de una retribución económica.
 
 18
-                                                  Cuadro 2
+                                                  Cuadro 2
                                            Central eléctrica virtual
 
 Central eléctrica virtual: Es una plataforma para virtualizar y balancear recursos de suministro energético
@@ -829,7 +829,7 @@ eléctricos
                                                                               Fuente: Elaboración propia con base en [19].
 
                                                                                                                       19
-Así, se puede optimizar el uso de la infraestructura energética y disminuir la necesidad de construir
+Así, se puede optimizar el uso de la infraestructura energética y disminuir la necesidad de construir
 nuevas centrales físicas “reales”, a la vez que se atienden una serie de servicios eléctricos, como
 por ejemplo: agregación de recursos de generación, respuesta de la demanda y servicios de
 regulación eléctrica (ver Figura 6).
@@ -887,7 +887,7 @@ restablecer la operación de una red eléctrica luego de un colapso total (arran
    Al 31 de enero de 2021, según el sitio web de la Dirección de Energía del MINAE (web.energia.go.cr).
 
 20
-Además, estas condiciones representan una coyuntura conveniente para la recuperación
+Además, estas condiciones representan una coyuntura conveniente para la recuperación
 económica requerida a raíz de la pandemia de COVID-19, la cual debe basarse en la inversión en
 nuevas tecnologías limpias que contribuyan simultáneamente con la atención de la crisis climática
 que experimenta el planeta [20].
@@ -943,7 +943,7 @@ calentamiento global) en un periodo de 20 años, comparable al del CO2 de la com
 fósiles debido a las inversiones efectuadas, con las emisiones de GEI que eso implica.
 
                                                                                                                21
-transición, y el marco tarifario como elemento económico fundamental durante este proceso de
+transición, y el marco tarifario como elemento económico fundamental durante este proceso de
 transformación.
 
 En primer lugar, el marco jurídico que regula al sector energético nacional ha tenido modificaciones
@@ -1002,7 +1002,7 @@ por la Ley n.o 7508, del 9 de mayo de 1995).
 privados en sus dos modalidades (BOO y BOT, Ley n.° 7200) y los productores-consumidores (generación distribuida).
 
 22
-Al no responder los cambios de cita a un ajuste transversal, que considerara el funcionamiento de
+Al no responder los cambios de cita a un ajuste transversal, que considerara el funcionamiento de
 todo el sistema en su conjunto, el ICE ha continuado a cargo de la planificación y la operación del
 sistema eléctrico común a todos los actores que producen y venden electricidad; de los cuales a
 la vez es parte. Como ha señalado la Contraloría General [14], esta condición compromete la
@@ -1063,7 +1063,7 @@ al respecto se emitió la directriz n.o 68-MINAE, la cual está vigente desde el
    Ley que regula a la Refinadora Costarricense de Petróleo (RECOPE) n.o 6588, del 30 de julio de 1981.
 
                                                                                                                   23
-mantener y desarrollar las instalaciones necesarias para cumplir con ese propósito. Luego, doce
+mantener y desarrollar las instalaciones necesarias para cumplir con ese propósito. Luego, doce
 años después se estableció el monopolio en favor del Estado costarricense, y administrado por
 RECOPE, para la importación, refinación y distribución al mayoreo de petróleo crudo, sus
 derivados, asfaltos y naftas40.
@@ -1123,7 +1123,7 @@ agosto de 1993.
 refinación y las emisiones fugitivas asociadas a ese proceso [28].
 
 24
-servicios, encareciendo el costo de estos y poniendo en riesgo la atención de las necesidades de
+servicios, encareciendo el costo de estos y poniendo en riesgo la atención de las necesidades de
 la sociedad.
 
 Lo anterior se agrava al considerar la falta de oportunidad en la
@@ -1177,7 +1177,7 @@ requerirán durante la transición energética.
 contribuir al logro de los objetivos del trabajo decente para todos, la inclusión social y la erradicación de la pobreza [33].
 
                                                                                                                        25
-3.1          Instrumentalización de la política pública con base en la ciencia y la técnica
+3.1          Instrumentalización de la política pública con base en la ciencia y la técnica
 
 Mediante diversos instrumentos normativos —como leyes, reglamentos y normativa regulatoria—
 adecuados a la realidad nacional; en particular, al implementar reformas profundas de tipo fiscal
@@ -1234,7 +1234,7 @@ Contralor ha señalado que al proponer incentivos en forma de exenciones fiscale
      Según lo indicado en la Directriz n.o 093-P, del 30 de octubre de 2017.
 
 26
-considerarse que éstas son parte de la problemática fiscal, por cuanto constituyen una carga para
+considerarse que éstas son parte de la problemática fiscal, por cuanto constituyen una carga para
 las finanzas estatales, en términos de costo fiscal, administrativo y de control, e inciden en la
 transparencia y la equidad del sistema tributario45.
 
@@ -1291,7 +1291,7 @@ baterías, los cuales pueden funcionar como respaldo para la generación solar f
 abonados desconectarse por completo de la red de distribución.
 
                                                                                                             27
-sin dejar de lado el contexto fiscal crítico que afronta el país. Además, es necesario establecer
+sin dejar de lado el contexto fiscal crítico que afronta el país. Además, es necesario establecer
 mecanismos de seguimiento efectivos que permitan determinar la permanencia de esas medidas
 en el tiempo, de forma que sean habilitadoras de la transición energética sin afectar las finanzas
 públicas y a la población más vulnerable.
@@ -1348,7 +1348,7 @@ proyecto de ley denominado “Ley para la promoción y regulación de recursos e
 fuentes renovables”, expediente n.° 22.009.
 
 28
-      Es indispensable adaptar                    A nivel tarifario y regulatorio, el proceso de transición
+      Es indispensable adaptar                    A nivel tarifario y regulatorio, el proceso de transición
                                                   energética demanda de la institucionalidad una respuesta
           oportunamente la
                                                   efectiva, ágil y oportuna, en el establecimiento de
@@ -1412,7 +1412,7 @@ adaptación del servicio a la necesidad social, la igualdad del trato a los dest
 la actuación administrativa célere.
 
                                                                                                                    29
-distribución. Asimismo, le corresponde coordinar y ejecutar el trasiego de energía a nivel regional,
+distribución. Asimismo, le corresponde coordinar y ejecutar el trasiego de energía a nivel regional,
 conforme a los criterios establecidos en el Reglamento del Mercado Eléctrico Regional de América
 Central (RMER)53; lo cual implica la posibilidad de obtener beneficios para el país, al vender
 excedentes de generación a los agentes regionales e importar energía eléctrica para sustituir la
@@ -1470,7 +1470,7 @@ de electricidad (Ley n.° 7200) y los productores-consumidores (generación dist
    Oficio n.° DM-0823-2018 del 28 de noviembre de 2018.
 
 30
-general del sistema de transporte requiere la atención de diferentes aspectos más allá del
+general del sistema de transporte requiere la atención de diferentes aspectos más allá del
 tecnológico, sí depende de un cambio en el tipo de energía que utilizan la mayoría de los vehículos
 hoy, por una menos contaminante [41]. La tecnología de transporte sin emisiones57 que
 actualmente muestra mayores niveles de maduración en cuanto a desempeño y mercado, es la
@@ -1528,7 +1528,7 @@ principalmente a hidroeléctricas a filo de agua y eólicas, aunque con crecimie
 últimos años.
 
                                                                                                                31
-las condiciones adecuadas para éstas, no sólo en eficiencia energética y suministro de energía
+las condiciones adecuadas para éstas, no sólo en eficiencia energética y suministro de energía
 renovable, sino también en infraestructura habilitadora clave como redes, estaciones de carga de
 vehículos eléctricos, almacenamiento, medidores inteligentes, entre otras [43].
 
@@ -1588,7 +1588,7 @@ Metropolitana”», expediente n.° 21.958.
 seguridad energética y al desarrollo de Costa Rica garantizando el abastecimiento de combustible, asfaltos y naftas”.
 
 32
-Además, en aras de procurar el uso eficiente de los recursos públicos, resulta fundamental que la
+Además, en aras de procurar el uso eficiente de los recursos públicos, resulta fundamental que la
 toma de decisiones de esa empresa esté fundamentada en un análisis constante, profundo y
 prospectivo de los cambios en el entorno, relativos al desarrollo de tecnologías y proyectos
 relacionados con el aprovechamiento de combustibles fósiles. Así, por ejemplo, es posible advertir
@@ -1640,7 +1640,7 @@ Asamblea Legislativa, a otros actores públicos y privados y a la población en 
      www.eib.org/en/press/all/2019-313-eu-bank-launches-ambitious-new-climate-strategy-and-energy-lending-policy
 
                                                                                                            33
-En primer lugar, es necesario crear conciencia social sobre la urgencia de virar hacia un modelo
+En primer lugar, es necesario crear conciencia social sobre la urgencia de virar hacia un modelo
 de desarrollo país más próspero y sostenible, promoviendo el entendimiento de las metas
 nacionales y el papel de la energía dentro de la transformación. Dado que las tendencias globales
 que modulan este fenómeno inciden en la sociedad costarricense, es imperioso tomar el control
@@ -1693,7 +1693,7 @@ y actuar de forma coordinada a nivel intersectorial.
      Decreto Ejecutivo n.° 37124-MINAET, del 19 de marzo de 2012.
 
 34
-Por su parte, con respecto al funcionamiento y optimización del sistema de suministro eléctrico,
+Por su parte, con respecto al funcionamiento y optimización del sistema de suministro eléctrico,
 es vital reforzar las acciones orientadas a contar con un operador que sea independiente,
 eliminando la subordinación del CENCE a la misma gerencia que maneja los negocios de
 generación, distribución y comercialización del ICE, para que pueda interactuar de forma objetiva
@@ -1750,7 +1750,7 @@ operativa. Por su parte, la dimensión funcional marca las pautas a seguir por p
 mediante el Decreto Ejecutivo n.° 39437-MINAE, del 12 de enero de 2016.
 
                                                                                                                35
-involucrados, con especial énfasis en los principios de colaboración, transparencia, legalidad y
+involucrados, con especial énfasis en los principios de colaboración, transparencia, legalidad y
 objetividad, bajo un modelo de liderazgo compartido.
 
 Así, la Contraloría General de la República pone a disposición este documento de opiniones y
@@ -1808,7 +1808,7 @@ Referencias
         energías renovables en el sector eléctrico, n.° DFOE-AE-IF-00008-2019. San José, Costa
 
 36
-       Rica: CGR, jul. 2019. Disponible en: https://bit.ly/2DcN8Uy.
+       Rica: CGR, jul. 2019. Disponible en: https://bit.ly/2DcN8Uy.
 
 [15]   Instituto Costarricense de Electricidad, Plan de Expansión de la Generación Eléctrica
        2018-2034. San José, Costa Rica: ICE, may. 2019.
@@ -1867,7 +1867,7 @@ Referencias
 [30]   Contraloría General de la República, Informe de la auditoría de carácter especial acerca
 
                                                                                              37
-       de la razonabilidad de la gestión del portafolio de proyectos de inversión de la Refinadora
+       de la razonabilidad de la gestión del portafolio de proyectos de inversión de la Refinadora
        Costarricense de Petróleo, S.A., n.° DFOE-AE-IF-00010-2020. San José, Costa Rica: CGR,
        dic. 2020. Disponible en: https://bit.ly/380frBw.
 
@@ -1921,7 +1921,7 @@ Referencias
        uncertainty. BID, 2020.
 
 38
-Glosario de términos
+Glosario de términos
 
 Energía       Toda forma de energía que se halla directamente en la naturaleza, antes de ser sometida
 primaria      a transformación alguna, por ejemplo la energía química contenida en el petróleo crudo
@@ -1968,7 +1968,7 @@ RMER          Reglamento del Mercado Eléctrico Regional
 SEPSE         Secretaría de Planificación del Subsector Energía
 
                                                                                                        39
-Simbología
+Simbología
 
 Gg       Gigagramo, unidad de medida de masa utilizada para las emisiones de GEI (1 gigagramo = 106
          kilogramos = 1000 toneladas)
@@ -2021,7 +2021,7 @@ Alejandro Muñoz Villalobos      Presidencia Ejecutiva, RECOPE
 Jairo Quirós Tortós             Laboratorio de Investigación en Potencia y Energía (EPERLab), Universidad de Costa Rica
 
 40
-                                    Asistentes al taller de trabajo
+                                    Asistentes al taller de trabajo
                           “Desafíos para una transición energética eficiente”
 
            Nombre                                                 Organización
@@ -2046,7 +2046,7 @@ Karen Chacón Araya                Programa Estado de la Nación
 Alejandro Muñoz Villalobos        Refinadora Costarricense de Petróleo (RECOPE)
 
                                                                                                          41
-Contraloría General de la República
+Contraloría General de la República
 
                        Sabana Sur, Mata Redonda
                       Apartado Postal 1179-1000
@@ -2057,4 +2057,3 @@ Alejandro Muñoz Villalobos        Refinadora Costarricense de Petróleo (RECOPE
 
         Elaborado en la Contraloría General de la República,
                todos los derechos reservados. Marzo 2021.
-

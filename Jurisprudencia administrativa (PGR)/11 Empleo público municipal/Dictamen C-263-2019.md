@@ -89,5 +89,3 @@ LGBH/sgg
 
 [3]
           “Artículo 51.-Los empleados de confianza, con más de un año de laborar en la Asamblea Legislativa, tendrán derecho a participar en los concursos internos que se efectúen para llenar las vacantes que dejen los empleados regulares; sus años de servicio, así como su experiencia, serán tomados en cuenta conforme con lo dispuesto en la presente ley.” (Así reformado por el artículo 2° de la ley N° 6776 del 26 de julio de 1982)
-
-Ir al menú de pronunciamientos

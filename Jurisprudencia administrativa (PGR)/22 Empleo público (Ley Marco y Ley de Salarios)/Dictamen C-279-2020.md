@@ -233,5 +233,3 @@ La jornada extraordinaria, sumada a la ordinaria, no podrá exceder de doce hora
 “Artículo 26- Aplicación. Las disposiciones del presente capítulo y de los siguientes se aplicarán a:
 
 1. La Administración central, entendida como el Poder Ejecutivo y sus dependencias, así como todos los órganos de desconcentración adscritos a los distintos ministerios, el Poder Legislativo, el Poder Judicial, el Tribunal Supremo de Elecciones, y las dependencias y los órganos auxiliares de estos…”
-
-Ir al menú de pronunciamientos

@@ -114,5 +114,3 @@ En estos términos dejamos evacuada su consulta.
                         Dirección de la Función Pública
 
 LGBH/ymd
-
-Ir al menú de pronunciamientos

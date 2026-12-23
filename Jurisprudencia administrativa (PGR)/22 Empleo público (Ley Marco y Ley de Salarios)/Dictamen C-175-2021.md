@@ -92,5 +92,3 @@ Conforme con lo indicado en este dictamen, se archiva la gestión. Para que ést
                                                                        Elizabeth León Rodríguez
 
                                                                        Procuradora
-
-Ir al menú de pronunciamientos

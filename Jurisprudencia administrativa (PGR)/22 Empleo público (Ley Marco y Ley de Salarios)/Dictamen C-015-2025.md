@@ -74,5 +74,3 @@ Cordialmente,
              Procurador                                                                  Abogada Asistente
 
 JCMM/FCV/hsc
-
-Ir al menú de pronunciamientos

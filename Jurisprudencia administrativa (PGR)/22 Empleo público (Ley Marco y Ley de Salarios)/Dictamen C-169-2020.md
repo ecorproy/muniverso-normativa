@@ -49,5 +49,3 @@ PROCURADOR TRIBUTARIO
 JLMS/bba
 
 Código
-
-Ir al menú de pronunciamientos

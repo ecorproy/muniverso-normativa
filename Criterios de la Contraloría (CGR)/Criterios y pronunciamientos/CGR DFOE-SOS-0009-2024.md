@@ -60,7 +60,7 @@ Contraloría General de la República
 T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
 http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0009
@@ -110,7 +110,7 @@ para todos los entes y órganos sujetos a esa ley la obligación de contar con u
 interna, salvo aquellos casos excepcionales en los cuales la Contraloría General de la
 República, por vía reglamentaria o disposición singular, les autorice lo contrario. Lo
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0009
@@ -157,7 +157,7 @@ Auditor Interno (así reformado mediante resolución R-DC-00102-2023).
 En complemento con aquella disposición, el artículo 28 de la LGCI, establece
 específicamente que la disminución de plazas por movilidad laboral u otros movimientos
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0009
@@ -207,7 +207,7 @@ na-11-2023.pdf
 2
 Ver antecedente DFOE-FIP-0109 del 1 de abril, 2022.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0009
@@ -252,7 +252,7 @@ recursos, mediante un estudio que considere al menos su ámbito de acción, los
 riesgos asociados a los elementos de su universo de auditoría, el ciclo de auditoría
 y el comportamiento histórico de los recursos institucionales y de la Auditoría
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0009
@@ -299,7 +299,7 @@ desarrollo efectivo y oportuno de la actividad y reiterar al jerarca los riesgos
 estaría asumiendo, así como la eventual responsabilidad en la que puede incurrir
 el jerarca, de conformidad con artículo 39 de la Ley General de Control Interno.”
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0009
@@ -347,7 +347,7 @@ descrita en este pronunciamiento.
 Finalmente, le recordamos la importancia de registrarse y utilizar el Sistema de la
 Potestad Consultiva, de manera que podamos brindarle un servicio más oportuno y
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0009

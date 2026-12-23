@@ -168,5 +168,3 @@ Señores Regidores
             Concejo Municipal de Heredia
 
 SQC/hmu
-
-Ir al menú de pronunciamientos

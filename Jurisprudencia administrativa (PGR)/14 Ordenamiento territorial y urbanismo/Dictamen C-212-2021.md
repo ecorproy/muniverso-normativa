@@ -76,5 +76,3 @@ Sin perjuicio de las disposiciones del Reglamento para el Control Nacional de Fr
                                                                        Elizabeth León Rodríguez
 
                                                                        Procuradora
-
-Ir al menú de pronunciamientos

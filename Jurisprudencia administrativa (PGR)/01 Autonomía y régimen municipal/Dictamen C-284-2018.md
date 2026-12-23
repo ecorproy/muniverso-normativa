@@ -100,5 +100,3 @@ LGBH/sgg
 
 [5]
              Se reconsideraron de oficio, y de manera parcial, los dictámenes Números C-466 de 21 de noviembre del 2006,  C-150-2007, de 21 de mayo de 2007, C-184-2007 de 11 de junio del 2007 y 169-2011, de 14 de julio del 2011; así, como cualquier otro dictamen, en donde se haya determinado la improcedencia del pago de las vacaciones no disfrutadas por alcaldes municipales al término de su especial relación con la respectiva municipalidad.
-
-Ir al menú de pronunciamientos

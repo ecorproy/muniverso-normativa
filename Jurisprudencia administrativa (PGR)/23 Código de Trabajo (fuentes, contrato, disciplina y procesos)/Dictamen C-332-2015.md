@@ -247,5 +247,3 @@ La Ley 2206 contemplaba en forma muy similar al actual artículo 586 el pago del
 
 [2]
 En el mismo sentido, es posible ver los pronunciamientos C-317-2006 del 09 de agosto del 2006, C-097-2006 del 07 de marzo de 2006, C-101-2005 del 7 de  marzo de 2005, C -278-2004 del 4 de octubre de 2004, C- 273-2001 del 4 de octubre de 2001, entre otros.
-
-Ir al menú de pronunciamientos

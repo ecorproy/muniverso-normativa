@@ -114,5 +114,3 @@ Lo saludan, atentamente,
 Lic. Ricardo Vargas Vásquez                          Licda. Laura Rodríguez Benavides
 
 PROCURADOR ASESOR                             Asistente de Procuraduría
-
-Ir al menú de pronunciamientos

@@ -132,5 +132,3 @@ Procurador Tributario                             �
 JLMS/EVO/Kjm
 
 Código: 147-2016
-
-Ir al menú de pronunciamientos

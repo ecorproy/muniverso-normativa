@@ -162,5 +162,3 @@ Procuraduría General de la República, Dictamen C-208-2008 del 17 de junio del 
 
 [5]
 Procuraduría General de la República, Dictamen C-180-2013 del 02 de setiembre del 2013
-
-Ir al menú de pronunciamientos

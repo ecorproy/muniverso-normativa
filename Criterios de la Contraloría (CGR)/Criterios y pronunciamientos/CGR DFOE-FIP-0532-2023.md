@@ -67,7 +67,7 @@ l‭ey 7558, Ley Orgánica del Banco Central, a tales efectos.‬
 ‭T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr‬
 ‭http://www.cgr.go.cr/‬ ‭Apdo. 1179-1000, San José,‬‭Costa Rica‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0532‬
@@ -121,7 +121,7 @@ l‭a política monetaria.‬
 ‭Anuales‬‭y‬‭otros‬‭informes‬‭dirigidos‬‭a‬‭la‬‭Asamblea‬‭Legislativa,‬‭así‬‭como‬‭en‬‭criterios‬‭sobre‬‭reformas‬‭a‬‭la‬
 ‭regla fiscal (por ejemplo,‬‭DFOE-FIP-0126(03538)‬‭de‬‭23/3/2023).‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0532‬

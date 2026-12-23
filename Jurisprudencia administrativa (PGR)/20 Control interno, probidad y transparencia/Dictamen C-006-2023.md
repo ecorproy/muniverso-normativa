@@ -66,5 +66,3 @@ De usted, atentamente,
 ELR/ysb
 
 Cód. 387-2023
-
-Ir al menú de pronunciamientos

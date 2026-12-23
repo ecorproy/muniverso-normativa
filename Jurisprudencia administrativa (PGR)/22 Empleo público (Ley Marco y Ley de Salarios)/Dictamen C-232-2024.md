@@ -142,5 +142,3 @@ YAV/mmg
 
 [1]
 Importa advertir que se aporta un criterio legal del año 2022, con citas de distinta normativa que al día de hoy perfectamente pudo haber variado en su contenido ante una eventual reforma, o peor aún haber sido derogada.
-
-Ir al menú de pronunciamientos

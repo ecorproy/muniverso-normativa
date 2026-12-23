@@ -82,5 +82,3 @@ Procurador Tributario
 JLMS/Kjm
 
 Cod.14886-2013
-
-Ir al menú de pronunciamientos

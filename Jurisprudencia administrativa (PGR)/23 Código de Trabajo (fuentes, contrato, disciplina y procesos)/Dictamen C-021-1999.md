@@ -74,5 +74,3 @@ Procurador de Relaciones de Servicio
 Seccion ii.
 
 Vch
-
-Ir al menú de pronunciamientos

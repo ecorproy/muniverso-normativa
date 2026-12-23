@@ -61,11 +61,8 @@ pueda brindar la municipalidad a través de la oficina de Gestión Social. 3- La
 no cuenta con autorización previa de la Contraloría General de la República, para disponer de
 los fondos públicos, en pagos de viáticos de transporte cuando no existe una asignación
 laboral que busca el cumplimiento del fin público. Tampoco cuenta con aprobación de las
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de las Finanzas Públicas
 
@@ -116,11 +113,7 @@ encuentra regulado en el artículo 29 de su Ley Orgánica (Ley N° 7428 del 7 de
 órganos parlamentarios, los diputados de la República, los sujetos pasivos y los sujetos
 privados no contemplados en el inciso b) del artículo 4 de la indicada ley.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de las Finanzas Públicas
 
@@ -168,11 +161,7 @@ regulaciones, que la esencia del pago de viáticos, es la ejecución de funcione
 del centro de trabajo, esto es, del lugar en el cual normalmente se desarrolla la relación
 laboral, y su pago obedece al desarrollo de actividades que ameritan la realización de una gira
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de las Finanzas Públicas
 
@@ -232,6 +221,3 @@ Ni:
 
 31003-2022
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

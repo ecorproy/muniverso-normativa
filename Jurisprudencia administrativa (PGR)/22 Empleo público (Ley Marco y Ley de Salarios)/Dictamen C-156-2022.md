@@ -124,5 +124,3 @@ Procurador Adjunto
 Dirección de la Función Pública
 
 LGBH/sgg
-
-Ir al menú de pronunciamientos

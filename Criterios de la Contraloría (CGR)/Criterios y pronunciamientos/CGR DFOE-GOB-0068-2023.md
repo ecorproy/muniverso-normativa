@@ -63,11 +63,7 @@ intergubernamentales o regionales, cuando los productos sean para uso
 exclusivo de alguna entidad del Estado que, por las limitaciones
 presupuestarias, principalmente, no pueden contratar directamente a la
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -112,11 +108,8 @@ autorizada para vender servicios de asesoramiento, consultoría, capacitación o
 actividad afín a sus competencias, sea dentro de su actividad ordinaria. Por lo que si bien, no
 pueden contratar directamente a la Imprenta Nacional, su alternativa es la cooperación de esos
 otros entes.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -160,11 +153,8 @@ Dicho proceder, obedece a la finalidad propia del proceso consultivo, que no pre
 sustituir a la Administración en la toma de decisiones respecto de las competencias que le han
 sido asignadas en el ordenamiento jurídico, a la vez que se trata de evitar el riesgo que genera
 la emisión de un criterio vinculante sobre la base de supuestos fácticos y jurídicos que no se
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -209,11 +199,7 @@ Institución tenga presente la competencia de la Procuraduría General en el an�
 normativa en específico de tal naturaleza, distinta a la potestad consultiva por la materia que
 posee la Contraloría General de la República.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -261,11 +247,8 @@ puede consultar los oficios emitidos n.° 11095 (DCA-2512) del 22 de octubre de 
 setiembre de 2015, también otros oficios emitidos en relación más recientes de interés pueden ser los n.° 6131
 (DCA-1573) del 6 de mayo de 2019, 8090-2019 (DCA-2085) del 10 de junio de 2019 y 20437-2019 (DCA-4840) del
 20 de diciembre de 2019.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -319,11 +302,8 @@ interadministrativos.
 
 Tal como en el pasado ya fue indicado a la Imprenta Nacional, mediante consulta atendida por oficio n.° 08059
 (DJ-0940-2011) del 29 de agosto de 2011.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -364,6 +344,3 @@ G: 2023000613-1
 Exp: CGR-CO-2023000695
 NI: 35482 (2022)
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

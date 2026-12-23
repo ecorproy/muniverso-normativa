@@ -281,5 +281,3 @@ GARCÍA PÉREZ, Rosa; El ejercicio en sociedad de profesiones liberales, José M
 
 [4]
 El artículo 17 fue modificado tácitamente por la Ley de Salarios de la Administración Pública, tal y como lo advirtió este Órgano Asesor en dictamen C-217-2010 del 3 de noviembre del 2010.
-
-Ir al menú de pronunciamientos

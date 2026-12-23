@@ -64,7 +64,7 @@ l‭os‬ ‭acreedores,‬ ‭de‬ ‭una‬ ‭parte‬ ‭del‬ ‭principa
 ‭T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr‬
 ‭http://www.cgr.go.cr/‬ ‭Apdo. 1179-1000, San José,‬‭Costa Rica‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0544‬
@@ -117,7 +117,7 @@ l‭a‬‭deuda‬‭y‬‭el‬‭gasto‬‭en‬‭intereses,‬‭mediante
 ‭Anuales‬‭y‬‭otros‬‭informes‬‭dirigidos‬‭a‬‭la‬‭Asamblea‬‭Legislativa,‬‭así‬‭como‬‭en‬‭criterios‬‭sobre‬‭reformas‬‭a‬‭la‬
 ‭regla fiscal (por ejemplo,‬‭DFOE-FIP-0126(03538)‬‭de 23/3/2023).‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0544‬
@@ -174,7 +174,7 @@ l‭a‬‭deuda‬‭y‬‭el‬‭gasto‬‭en‬‭intereses,‬‭mediante
 ‭Artículo‬ ‭12‬ ‭de‬ l‭a‬ l‭ey‬ ‭8131,‬ ‭Ley‬ ‭de‬ l‭a‬ ‭Administración‬ ‭Financiera‬ ‭de‬ l‭a‬ ‭República‬ ‭y‬‭de‬‭Presupuestos‬
 ‭Públicos.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0544‬

@@ -60,11 +60,7 @@ presupuestarias de Información y Publicidad y Propaganda, que no deben ser
 contemplados a la hora de calcular el 10% establecido en el artículo 19, inciso
 c, de la Ley Orgánica del SINART?
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0114
@@ -113,7 +109,7 @@ Ministerio de Hacienda).
 
 T:. (506) 2501 8000 F:. (506) 2501 8100 C: contraloria.general@cgr.go.cr S: http://www.cgr.go.cr Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0114
@@ -162,7 +158,7 @@ sujeto consultante, o que atañen a la situación jurídica del gestionante.
 
 T:. (506) 2501 8000 F:. (506) 2501 8100 C: contraloria.general@cgr.go.cr S: http://www.cgr.go.cr Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0114
@@ -210,7 +206,7 @@ concretos.
 
 T:. (506) 2501 8000 F:. (506) 2501 8100 C: contraloria.general@cgr.go.cr S: http://www.cgr.go.cr Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0114
@@ -260,7 +256,7 @@ normativa técnica básica de aplicación para todo el Sector Público.
 
 T:. (506) 2501 8000 F:. (506) 2501 8100 C: contraloria.general@cgr.go.cr S: http://www.cgr.go.cr Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0114
@@ -303,7 +299,7 @@ lapiceros."
 
 T:. (506) 2501 8000 F:. (506) 2501 8100 C: contraloria.general@cgr.go.cr S: http://www.cgr.go.cr Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0114
@@ -349,7 +345,7 @@ Sinart S.A. al indicarse expresamente sus fuentes.
 
 T:. (506) 2501 8000 F:. (506) 2501 8100 C: contraloria.general@cgr.go.cr S: http://www.cgr.go.cr Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0114
@@ -396,7 +392,7 @@ determine lo correspondiente al supuesto del caso en concreto.
 
 T:. (506) 2501 8000 F:. (506) 2501 8100 C: contraloria.general@cgr.go.cr S: http://www.cgr.go.cr Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0114

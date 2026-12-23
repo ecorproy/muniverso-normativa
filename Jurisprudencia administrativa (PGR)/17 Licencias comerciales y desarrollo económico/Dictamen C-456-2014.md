@@ -68,5 +68,3 @@ Atentamente;
 JLMS/Kjm
 
 Código 4205-2012
-
-Ir al menú de pronunciamientos

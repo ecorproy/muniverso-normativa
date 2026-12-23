@@ -176,5 +176,3 @@ Jorge Andrés Oviedo Álvarez                          �
 JAOA/RWRS
 
 Código 2980-2022
-
-Ir al menú de pronunciamientos

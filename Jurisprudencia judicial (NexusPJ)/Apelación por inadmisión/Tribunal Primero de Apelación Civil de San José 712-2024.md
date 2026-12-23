@@ -23,7 +23,7 @@ EXPEDIENTE:
 17-005628-1765-CJ
 
 PROCESO :
-APELACION POR INADMISION DENTRO DE PROCESO EJECUCI Ó N HIPOTECARIA
+APELACION POR INADMISION DENTRO DE PROCESO EJECUCIÓN HIPOTECARIA
 
 ACTOR :
 BANCO NACIONAL DE COSTA RICA
@@ -32,11 +32,11 @@ DEMANDADA :
 MARCELA MARIA DIAZ BOGANTES
 
 -N º 7 12 -4 C -
-TRIBUNAL PRIMERO DE APELACION CIVIL DE SAN JOSE .- A las diecis é is horas trece minutos ( 04 : 13 p .m.) del diecis é is de mayo de d os mil veint i cuatro .
-PROCESO EJECUCION HIPOTECARIA , establecid a ante e l Juzgado de Cobro del Segundo Circuito Judicial de San Jos é , expediente n ú mero 17 -0 05628 - 1765 -C J , por BANCO NACIONAL DE COSTA RICA, representad o por su apoderad a general Grethel Azofeifa Campos, quien confiri ó poder especial judicial al licenciado Jos é Alberto Herrera Lobo , contra VISTAS DEL MAR DE ORO SOCIEDAD ANONIMA, representada por su apoderada general í sima MARCELA MARIA DIAZ BOGANTES y contra est á en su car á cter personal. Intervienen adem á s, como interesada Shirley Geovanna Hern á ndez G ó mez, quien confiri ó poder especial judicial a la licenciada Ana Victoria Arguedas Delgado y como anotante Municipalidad de Escaz ú , representada por su alcalde Arnoldo Barahona Cortes, quien confiri ó poder especial judicial a la licenciada Katalina Cart í n Ulate.
-Vista la apelaci ó n por inadmisi ó n, y;
+TRIBUNAL PRIMERO DE APELACION CIVIL DE SAN JOSE .- A las dieciséis horas trece minutos ( 04 : 13 p .m.) del dieciséis de mayo de d os mil veint i cuatro .
+PROCESO EJECUCION HIPOTECARIA , establecid a ante e l Juzgado de Cobro del Segundo Circuito Judicial de San José , expediente número 17 -0 05628 - 1765 -C J , por BANCO NACIONAL DE COSTA RICA, representad o por su apoderad a general Grethel Azofeifa Campos, quien confirió poder especial judicial al licenciado José Alberto Herrera Lobo , contra VISTAS DEL MAR DE ORO SOCIEDAD ANONIMA, representada por su apoderada generalísima MARCELA MARIA DIAZ BOGANTES y contra está en su carácter personal. Intervienen además, como interesada Shirley Geovanna Hernández Gómez, quien confirió poder especial judicial a la licenciada Ana Victoria Arguedas Delgado y como anotante Municipalidad de Escazú , representada por su alcalde Arnoldo Barahona Cortes, quien confirió poder especial judicial a la licenciada Katalina Cartín Ulate.
+Vista la apelación por inadmisión, y;
 CONSIDERANDO
-La tercera interesada, formula en tiempo apelaci ó n por inadmisi ó n por el rechazo del recurso vertical formulado contra lo resuelto a las 08 horas 30 minutos del 06 de julio del 2023. En esa resoluci ó n el juez de instancia, entre otros extremos, ordena la puesta en posesi ó n de la finca subastada. La inadmisi ó n no cumple todos los requisitos previstos en el art í culo 68 del C ó digo Procesal Civil dado que el impugnante no explica con cita de los art í culos aplicables, por qu é el criterio del a-quo al denegar la apelaci ó n result ó errado. Es decir, omite indicar la fuente legal que estar í a dotando de alzada al citado pronunciamiento. A mayor abundamiento, aunque estuviera fundamentado, siempre se impondr í a su rechazo. En esta materia rige el principio de taxatividad recursiva, ú nicamente gozar á n de alzada las resoluciones a las que el legislador expresamente concedi ó ese remedio. De acuerdo con el art í culo 67.3 de cuerpo de normas citado, ley 9342, solo son apelables las resoluciones que ah í se enlistan. No se contempla como una opci ó n la resoluci ó n que ordena la puesta en posesi ó n, que es el caso de autos. La ú nica que tendr í a alzada es la aprobaci ó n del remate, y esto no esta cuestionado. En consecuencia, lo procedente es confirmar el auto desestimatorio.-
+La tercera interesada, formula en tiempo apelación por inadmisión por el rechazo del recurso vertical formulado contra lo resuelto a las 08 horas 30 minutos del 06 de julio del 2023. En esa resolución el juez de instancia, entre otros extremos, ordena la puesta en posesión de la finca subastada. La inadmisión no cumple todos los requisitos previstos en el artículo 68 del Código Procesal Civil dado que el impugnante no explica con cita de los artículos aplicables, por qué el criterio del a-quo al denegar la apelación resultó errado. Es decir, omite indicar la fuente legal que estaría dotando de alzada al citado pronunciamiento. A mayor abundamiento, aunque estuviera fundamentado, siempre se impondría su rechazo. En esta materia rige el principio de taxatividad recursiva, ú nicamente gozarán de alzada las resoluciones a las que el legislador expresamente concedió ese remedio. De acuerdo con el artículo 67.3 de cuerpo de normas citado, ley 9342, solo son apelables las resoluciones que ahí se enlistan. No se contempla como una opción la resolución que ordena la puesta en posesión, que es el caso de autos. La única que tendría alzada es la aprobación del remate, y esto no esta cuestionado. En consecuencia, lo procedente es confirmar el auto desestimatorio.-
 POR TANTO
 Se confirma el auto denegatorio de la alzada.
 
@@ -53,4 +53,4 @@ JUAN CARLOS MEOÑO NIMO - JUEZ/A DECISOR/A
 EDGAR ECHEGARAY RODRÍGUEZ - JUEZ/A DECISOR/A
 
 EXP: 17-005628-1765-CJ
-Barrio Gonz á lez Lahman, Calles 19 y 21, Avenidas 6 y 2, en el Piso 14, de la Torre Judicial, Primer Circuito Judicial de San Jos é Tel é fonos: 2212-0225 ó 2212-0226. Fax: 2295-3627. Correo electr ó nico: tpcivil@poder-judicial.go.cr
+Barrio González Lahman, Calles 19 y 21, Avenidas 6 y 2, en el Piso 14, de la Torre Judicial, Primer Circuito Judicial de San José Teléfonos: 2212-0225 ó 2212-0226. Fax: 2295-3627. Correo electrónico: tpcivil@poder-judicial.go.cr

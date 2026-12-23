@@ -213,5 +213,3 @@ En el mismo sentido, es posible ver los pronunciamientos C-317-2006 del 09 de ag
 
 [3]
 En el mismo sentido, es posible ver la resolución número 1696-92 de las quince horas treinta minutos del veintitrés de agosto de mil novecientos noventa y dos de la Sala Constitucional.
-
-Ir al menú de pronunciamientos

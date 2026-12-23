@@ -81,5 +81,3 @@ LGBH/ymd
 
 [2]
           ARROYO YANES, L.M. “La Carrera Administrativa de los funcionarios públicos”. Tirant lo Blanch, Valencia 1994. págs. 93 y ss.
-
-Ir al menú de pronunciamientos

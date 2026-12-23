@@ -66,7 +66,7 @@ i‭nestabilidad‬ ‭y‬ ‭volatilidad‬ ‭económicas,‬‭y‬‭otras�
 ‭T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr‬
 ‭http://www.cgr.go.cr/‬ ‭Apdo. 1179-1000, San José,‬‭Costa Rica‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0525‬
@@ -114,7 +114,7 @@ l‭ey 5582 cuya base de gravamen es el tonelaje de carga.‬
 ‭realizó‬‭en‬‭el‬‭caso‬ ‭del‬‭Impuesto‬‭sobre‬‭el‬‭Consumo‬‭de‬‭Cemento‬‭(ley‬‭6849,‬‭derogada‬‭por‬‭la‬
 ‭9829).‬‭Dicha‬‭inclusión‬‭en‬‭el‬‭Presupuesto‬‭de‬‭la‬‭República‬‭podría‬‭eventualmente‬‭coadyuvar‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0525‬

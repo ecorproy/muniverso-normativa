@@ -166,5 +166,3 @@ Alonso Arnesto Moya
 Procurador
 
 AAM/gildacc
-
-Ir al menú de pronunciamientos

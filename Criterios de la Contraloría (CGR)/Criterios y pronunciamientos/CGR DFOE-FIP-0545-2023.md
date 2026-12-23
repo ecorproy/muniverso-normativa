@@ -65,7 +65,7 @@ l‭egislativo n.° 23.847.‬
 ‭T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr‬
 ‭http://www.cgr.go.cr/‬ ‭Apdo. 1179-1000, San José,‬‭Costa Rica‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0545‬
@@ -113,7 +113,7 @@ i‭nstancias‬ ‭de‬ ‭gobernanza‬ ‭existentes‬ ‭para‬ l‭a‬ 
 ‭como‬ ‭verdes,‬ ‭depreciación‬ ‭acelerada,‬ ‭una‬ ‭reducción‬ ‭de‬ ‭dos‬ ‭puntos‬ ‭en‬ l‭a‬ ‭tarifa‬ ‭que‬
 ‭corresponda‬ ‭del‬ i‭mpuesto,‬ ‭y‬ ‭establece‬ ‭como‬ ‭condición‬ ‭que‬ ‭al‬ ‭menos‬ ‭el‬ ‭50%‬ ‭de‬ l‭os‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0545‬
@@ -158,7 +158,7 @@ i‭nfraestructura;‬ ‭sector‬ ‭comercio‬ ‭y‬ ‭servicios;‬ ‭s
 ‭de‬‭imagen,‬‭importar‬‭o‬‭generar‬‭productos‬‭con‬‭materiales‬‭no‬‭reparables,‬‭no‬‭reciclables,‬‭no‬
 ‭reutilizables,‬ ‭no‬ ‭valorizables,‬ ‭sin‬ ‭contar‬ ‭con‬ ‭un‬ ‭plan‬ ‭de‬ ‭manejo,‬ ‭así‬ ‭como‬ ‭el‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0545‬
@@ -209,7 +209,7 @@ l‭a‬ ‭ya‬ ‭compleja‬ ‭realidad‬‭del‬‭sector‬‭público,
 ‭Por‬ ‭ejemplo,‬ ‭en‬ ‭oficio‬ ‭14667‬ ‭(DFOE-SAF-0508)‬ ‭de‬ ‭1/10/2019,‬ ‭sobre‬ ‭el‬ ‭proyecto‬‭“Ley‬‭de‬‭Incentivos‬
 ‭para la Generación de Emprendimientos y Empleo”, expediente 21.520.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0545‬
@@ -266,7 +266,7 @@ l‭lamar‬ i‭ncrementalista,‬ ‭que‬ ‭en‬ ‭alguna‬ ‭forma‬ 
 ‭municipalidades‬‭y‬‭concejos‬‭municipales‬‭de‬‭distrito,‬‭sin‬‭contar‬‭orgánicos,‬‭un‬‭93%‬‭(386‬‭mil‬‭toneladas)‬‭se‬
 ‭depositaron en rellenos sanitarios o vertederos.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0545‬

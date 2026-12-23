@@ -176,5 +176,3 @@ Ley de Salarios de la Administración Pública N° 2166 del 09/10/1957
 Procurador
 
 JCMM/dsa
-
-Ir al menú de pronunciamientos

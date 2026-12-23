@@ -84,5 +84,3 @@ privadas no lucrativas tales como bodas y cumpleaños en la zona pública de la 
                                                                        Procuradora
 
 ELR/ysb
-
-Ir al menú de pronunciamientos

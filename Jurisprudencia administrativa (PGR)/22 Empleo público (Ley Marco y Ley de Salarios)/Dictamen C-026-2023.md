@@ -92,5 +92,3 @@ Atentamente,
                 Procurador                                                                 Abogada de Procuraduría
 
 JCMM/MVS/hsc
-
-Ir al menú de pronunciamientos

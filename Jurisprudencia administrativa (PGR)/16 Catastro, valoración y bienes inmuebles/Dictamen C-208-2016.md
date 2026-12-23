@@ -164,5 +164,3 @@ Esteban Alvarado Quesada
 Procurador
 
 EAQ/ohm
-
-Ir al menú de pronunciamientos

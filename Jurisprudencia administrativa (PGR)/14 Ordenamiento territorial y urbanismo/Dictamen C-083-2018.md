@@ -114,5 +114,3 @@ Se devuelve, adjunto a este pronunciamiento, el expediente enviado en su oportun
                                                            Procurador Agrario
 
 VBC/hga
-
-Ir al menú de pronunciamientos

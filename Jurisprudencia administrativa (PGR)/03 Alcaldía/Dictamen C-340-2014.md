@@ -292,5 +292,3 @@ En torno a la interrogante que se plantea, se reiteran las consideraciones verti
                                                                                 Procuradora Adjunta
 
 BMG/gcga
-
-Ir al menú de pronunciamientos

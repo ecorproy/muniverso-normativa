@@ -64,7 +64,7 @@ C: contraloria.general@cgr.go.cr
 http://www.cgr.go.cr/
 Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-001
@@ -113,7 +113,7 @@ C: contraloria.general@cgr.go.cr
 http://www.cgr.go.cr/
 Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-001
@@ -168,7 +168,7 @@ C: contraloria.general@cgr.go.cr
 http://www.cgr.go.cr/
 Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-001
@@ -225,7 +225,7 @@ C: contraloria.general@cgr.go.cr
 http://www.cgr.go.cr/
 Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-001
@@ -280,7 +280,7 @@ C: contraloria.general@cgr.go.cr
 http://www.cgr.go.cr/
 Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-001

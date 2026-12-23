@@ -102,5 +102,3 @@ Lic. Víctor Bulgarelli Céspedes
 Procurador Agrario
 
 VBC/hga
-
-Ir al menú de pronunciamientos

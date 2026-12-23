@@ -154,5 +154,3 @@ YAV/mmg
 
 [1]
 Con posterioridad a la entrada en vigencia de la Ley de Fortalecimiento de las Finanzas Públicas, n°. 9635 del 03 de diciembre del 2018.
-
-Ir al menú de pronunciamientos

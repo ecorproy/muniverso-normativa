@@ -61,11 +61,7 @@ biológicas, reservas naturales absolutas y monumentos nacionales.
 
 1 En ese sentido ver el Voto 2007-006611 de la Sala Constitucional de la Corte Suprema de Justicia.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0220
@@ -117,11 +113,7 @@ Reflexiones sobre el diseño institucional del Estado Costarricense.
 3
 Ver en este sentido oficios: 8138 (DJ-0933-2016) del 23 de junio de 2016 y 0610 (DFOE-EC-0382) del 9 de junio de 2017.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0220
@@ -163,11 +155,7 @@ General de la República, sin embargo el Reglamento sobre el Refrendo de las con
 Administración Pública, emitido mediante la resolución del Despacho Contralor n.° R-CO-44-2017 del
 11 de octubre de 2007, establece en su artículo 3 inciso 4, que requerirá refrendo contralor:
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0220
@@ -207,6 +195,3 @@ LMG/MSV/DMV/acz
 Ci: Expediente (G: 2017001339-3)
 Ni: 15490
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

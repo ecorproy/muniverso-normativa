@@ -249,5 +249,3 @@ Procuraduría General de la República, Dictamen número C-478-2014 del 19 de di
 
 [7]
 Cabanellas de Torres, Guillermo, Diccionario Jurídico Universitario, Tomo I, página 138
-
-Ir al menú de pronunciamientos

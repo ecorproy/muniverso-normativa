@@ -140,5 +140,3 @@ Grettel Rodríguez Fernández
 Procuradora del Área de Derecho Público.
 
 GRF/kpm
-
-Ir al menú de pronunciamientos

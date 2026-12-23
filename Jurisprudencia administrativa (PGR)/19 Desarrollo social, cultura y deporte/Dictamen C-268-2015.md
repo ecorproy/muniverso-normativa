@@ -147,5 +147,3 @@ Fundación Tomás Moro, Diccionario  Jurídico Espasa, pág. 202.
 
 [3]
 Procuraduría General de la República, Dictamen C-163-2007 del 23 de abril del 2007
-
-Ir al menú de pronunciamientos

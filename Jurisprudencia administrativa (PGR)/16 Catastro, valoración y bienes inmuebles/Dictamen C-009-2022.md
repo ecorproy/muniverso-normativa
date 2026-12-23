@@ -75,5 +75,3 @@ Lic. Juan Luis Montoya S.
 PROCURADOR TRIBUTARIO
 
 Código N°650-2021
-
-Ir al menú de pronunciamientos

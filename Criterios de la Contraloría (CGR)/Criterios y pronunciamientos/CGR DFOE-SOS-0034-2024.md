@@ -62,7 +62,7 @@ Contraloría General de la República
 T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
 http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0034
@@ -110,7 +110,7 @@ Además, reseña que el Órgano Contralor consignó en el oficio n.° DFOE-DL-03
 del 17 de abril de 2018, que la independencia funcional, en términos generales, se refiere
 a la posibilidad de cumplir los fines de la auditoría, sin que se den situaciones o
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0034
@@ -159,7 +159,7 @@ consultiva.
 De conformidad con el artículo 8 del citado Reglamento, la Contraloría General no
 tiene por norma referirse a casos y situaciones concretas que deben ser resueltas por la
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0034
@@ -210,7 +210,7 @@ gestión institucional apegada a altos estándares de conducta. Informe de Segui
 sobre el Establecimiento e Implementación de Mecanismos para la Prevención de la Corrupción. Informe nro.
 DFOE-LOC-SGP-00003-2023, del 26 de junio de 2023.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0034
@@ -258,7 +258,7 @@ competencias como componente orgánico del sistema control interno.
 
 Oficio n.° 4024 (DFOE-PG-0154) del 19 de marzo 2020.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0034
@@ -306,7 +306,7 @@ resto de la administración, se ejecuta conforme al marco legal y técnico y a l
 
 Resolución R-DC-00109-2021 de las 8:00 horas del veinticinco de noviembre de dos mil veintiuno.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0034
@@ -354,7 +354,7 @@ setiembre 2002.
 
 Resolución R-DC-102-2019 de las trece horas del catorce de octubre de dos mil diecinueve.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0034
@@ -403,7 +403,7 @@ los hechos, su impacto a la hacienda pública, el grado de probabilidad inicial 
 R-DC-102-2019. CONTRALORÍA GENERAL DE LA REPÚBLICA. DESPACHO CONTRALOR. San
 José, a las trece horas del catorce de octubre de dos mil diecinueve.-
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0034
@@ -452,7 +452,7 @@ acciones realizadas para sustentarlo.
 Voto n.° 8841-01 de las 9.30 horas del 31 de agosto de 2021, reiterado en el Voto N.° 10954-2014 de las
 9:05 horas de 04 de julio de 2014.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0034
@@ -502,7 +502,7 @@ presentadas ante la Contraloría General de la República. R-DC-83-2018.
 9
 Oficio 6665 (DFOE-SOS-0164) del 20 de abril de 2022.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0034
@@ -553,7 +553,7 @@ Informe de Auditoría de Carácter Especial Acerca del Cumplimiento del Marco No
 Ejercicio de la Auditoría Interna del Ministerio de Agricultura y Ganadería. Informe n.°
 DFOE-SOS-IF-00003-2021.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0034
@@ -602,7 +602,7 @@ a la Hacienda Pública.
 4. No es dable a la Administración Activa conformar órganos de investigación en los
 que designe algún miembro de la Auditoría Interna, pues ello comporta una
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0034

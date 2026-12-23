@@ -346,5 +346,3 @@ Cordialmente,
 Omar Rivera Mesén
 
 PROCURADOR ÁREA DE DERECHO PÚBLICO
-
-Ir al menú de pronunciamientos

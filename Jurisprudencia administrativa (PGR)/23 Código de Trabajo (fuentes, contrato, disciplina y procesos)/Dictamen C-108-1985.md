@@ -277,5 +277,3 @@ Cc: Dpto. Nacional de Pensiones
 Ministerio de Trabajo y Seguridad Social
 
 RVV-macr.
-
-Ir al menú de pronunciamientos

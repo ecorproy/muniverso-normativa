@@ -66,7 +66,7 @@ j‭erarcas,‬ ‭titulares‬ ‭subordinados,‬ f‭uncionarios‬ ‭de‬ 
 ‭T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr‬
 ‭http://www.cgr.go.cr/‬ ‭Apdo. 1179-1000, San José,‬‭Costa Rica‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Investigación para la Denuncia Ciudadana‬
 
 ‭DFOE-DEC-0291‬
@@ -119,7 +119,7 @@ i‭nciso b) del artículo 4 de dicha Ley.‬
 
 ‭Publicado en el diario oficial La Gaceta No. 244‬‭del 20 de diciembre de 2011.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Investigación para la Denuncia Ciudadana‬
 
 ‭DFOE-DEC-0291‬
@@ -167,7 +167,7 @@ i‭mparcialidad‬ ‭y‬ ‭el‬ ‭de‬ i‭ndependencia‬ ‭en‬ ‭el
 ‭relacionadas‬ ‭con‬ l‭a‬ ‭abstención‬ ‭y‬ l‭a‬ ‭recusación,‬ ‭residenciadas‬ ‭particularmente‬ ‭en‬ l‭os‬
 ‭artículos 230 y siguientes de la Ley General de la Administración Pública (Nro. 6227).‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Investigación para la Denuncia Ciudadana‬
 
 ‭DFOE-DEC-0291‬
@@ -219,7 +219,7 @@ i‭mpedimento,‬ ‭excusa‬ ‭o‬ ‭recusación,‬ ‭para‬ ‭asegura
 ‭https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-215002‬
 ‭Oficio Nro. 10465 (DAGJ-1334-2008) del 07 de octubre de 2008, parafraseado.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Investigación para la Denuncia Ciudadana‬
 
 ‭DFOE-DEC-0291‬

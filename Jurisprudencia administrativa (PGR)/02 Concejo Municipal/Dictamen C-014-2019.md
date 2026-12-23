@@ -58,5 +58,3 @@ De Usted, atentamente,
 Elizabeth León Rodríguez
 
 Procuradora
-
-Ir al menú de pronunciamientos

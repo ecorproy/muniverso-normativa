@@ -178,5 +178,3 @@ Yansi Arias Valverde
 Procuradora Adjunta
 
 YAV/sgg
-
-Ir al menú de pronunciamientos

@@ -63,7 +63,7 @@ Contraloría General de la República
 T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
 http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0090
@@ -111,7 +111,7 @@ competen.
 
 Del trece de diciembre del 2011, publicado en la Gaceta 244 del 20 de diciembre de 2011.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0090
@@ -160,7 +160,7 @@ productores de café, cuyo destino se fija exclusivamente a financiar los proyec
 aseguren la sostenibilidad del sector cafetalero y la atención de programas de
 responsabilidad social y fomento de buenas prácticas sociales dentro del sector.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0090
@@ -211,7 +211,7 @@ Contraloría General, oficio N° DFOE-PG-0492 (15830) del 13 de octubre del 2020
 Informe n.° DFOE-SAF-OS-02-2018
 3
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0090
@@ -258,7 +258,7 @@ con los principios constitucionales, y con fundamento en la presente Ley estará
 sujetos a la fiscalización facultativa de la Contraloría General de la República.
 Cuando se otorgue el beneficio de una transferencia de fondos del sector público
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0090
@@ -308,7 +308,7 @@ realicen actividad privada de interés público para ejecutar el proyecto. 5. El
 
 Publicada en el Alcance N.° 283 de la Gaceta N.° 242 del 19 de diciembre de 2019.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0090
@@ -358,7 +358,7 @@ Conclusiones
 FONASCAFÉ, estableciendo como fuente de financiamiento una contribución
 parafiscal aportada por los productores de café, cuyo destino se fija
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0090

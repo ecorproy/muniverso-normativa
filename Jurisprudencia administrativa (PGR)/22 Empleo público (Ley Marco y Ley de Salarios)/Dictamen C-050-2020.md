@@ -88,5 +88,3 @@ III.- CONCLUSIÓN
                         Procurador
 
 JCMM/mmg
-
-Ir al menú de pronunciamientos

@@ -142,5 +142,3 @@ Se hace referencia a los artículos 14 y 15 de la Ley 8422.
 
 [2]
 Documento al que también hace referencia el señor Auditor en su consulta.
-
-Ir al menú de pronunciamientos

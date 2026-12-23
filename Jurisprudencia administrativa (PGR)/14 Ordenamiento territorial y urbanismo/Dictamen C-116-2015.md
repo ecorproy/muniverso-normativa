@@ -98,5 +98,3 @@ Atentamente,
                     Lic. Mauricio Castro Lizano                            Lic. Omar Rojas Valverde
 
                              Procurador                                            Área Agraria Ambiental
-
-Ir al menú de pronunciamientos

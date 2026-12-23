@@ -86,5 +86,3 @@ Procurador Fiscal
 Jcmm/RSZ
 
 arch. BCCR.RE
-
-Ir al menú de pronunciamientos

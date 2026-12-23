@@ -70,5 +70,3 @@ De Usted, atentamente,
                                                                                   Procuradora
 
 GSM/gcga
-
-Ir al menú de pronunciamientos

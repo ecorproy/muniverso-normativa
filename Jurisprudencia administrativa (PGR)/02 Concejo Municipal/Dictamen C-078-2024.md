@@ -62,5 +62,3 @@ Procuradora
 ELR/lcm
 
 Cód. 3203-2024
-
-Ir al menú de pronunciamientos

@@ -278,5 +278,3 @@ Procurador Tributario
 JLMS/Kjm
 
 Código N° 4256-2016
-
-Ir al menú de pronunciamientos

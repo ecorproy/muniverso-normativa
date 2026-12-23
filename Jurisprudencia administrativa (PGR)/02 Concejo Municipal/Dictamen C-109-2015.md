@@ -98,5 +98,3 @@ Lic. Jonathan Bonilla Córdoba
 Procurador Notario del Estado
 
 JBC
-
-Ir al menú de pronunciamientos

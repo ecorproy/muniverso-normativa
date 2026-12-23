@@ -150,5 +150,3 @@ Lic. Juan Luis Montoya S.
 PROCURADOR DIRECTOR
 
 JLMS/bba
-
-Ir al menú de pronunciamientos

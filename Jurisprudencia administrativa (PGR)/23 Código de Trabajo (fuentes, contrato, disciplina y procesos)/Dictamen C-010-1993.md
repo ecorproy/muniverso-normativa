@@ -74,5 +74,3 @@ Licda. Ana Lorena Brenes Esquivel            Lic. Iván Vincenti Roja
 PROCURADORA ADJUNTA              ASISTENTE DE PROCURADOR
 
 ALB/IVR.e
-
-Ir al menú de pronunciamientos

@@ -48,7 +48,7 @@ depende orgánicamente del máximo jerarca, y las evaluaciones que se hagan a
 dicha instancia corresponden al Consejo Nacional de Áreas de Conservación
 (CONAC) como jerarca, y a la Contraloría General de la República.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización de Servicios Ambientales y de Energía
 
@@ -91,11 +91,8 @@ jurídico, y en consecuencia la conformación de un pronunciamiento errado en su
 conclusiones.
 Bajo esa lógica, los criterios que emite el Órgano Contralor se circunscriben
 al análisis y precisión de los distintos institutos, principios y reglas jurídicas,
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización de Servicios Ambientales y de Energía
 
@@ -138,11 +135,8 @@ que aleje a la organización del cumplimiento de sus objetivos.
 La Auditoría Interna no debe participar en el proceso de formulación ni
 ejecución de las autoevaluaciones del sistema de control interno, por cuanto la
 competente al efecto es la administración activa; y la participación de la auditoría
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización de Servicios Ambientales y de Energía
 
@@ -186,11 +180,8 @@ III.- Conclusión
 formulación ni el de ejecución de las autoevaluaciones del sistema de control
 interno institucional que corresponde a la administración activa, pues ello no está
 autorizado como parte de sus funciones por la normativa, y podría verse afectada
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización de Servicios Ambientales y de Energía
 
@@ -230,6 +221,3 @@ Ce: Expediente
 G: 2019002792
 Ni: 18737-2019
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

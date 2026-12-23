@@ -106,5 +106,3 @@ PROCURDOR TRIBUTARIO
 JLMS/bba
 
 Código N° 5729-2019
-
-Ir al menú de pronunciamientos

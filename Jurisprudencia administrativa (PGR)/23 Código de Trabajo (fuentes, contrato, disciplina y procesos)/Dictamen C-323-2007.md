@@ -316,5 +316,3 @@ Según Cabanellas, el Erario es definido como: “Fisco o tesoro nacional”.  
 
 [4]
 Extraído de http: //buscon.rae.es/draeI/.
-
-Ir al menú de pronunciamientos

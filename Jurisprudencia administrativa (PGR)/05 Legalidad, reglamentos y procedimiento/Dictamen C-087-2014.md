@@ -318,5 +318,3 @@ Cordialmente,
           Procuradora B                                                   Abogada de Procuraduría.
 
 GRF/bmg/scm
-
-Ir al menú de pronunciamientos

@@ -126,5 +126,3 @@ La omisión de actuar conforme a lo indicado, puede hacer incurrir a los funcion
 ELR/ysb
 
 Cód. 9525-2023
-
-Ir al menú de pronunciamientos

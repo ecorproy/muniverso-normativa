@@ -72,7 +72,7 @@ l‭a‬ l‭uz‬ ‭de‬ l‭as‬ ‭disposiciones‬ ‭reglamentarias,‬ 
 ‭T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr‬
 ‭http://www.cgr.go.cr/‬ ‭Apdo. 1179-1000, San José,‬‭Costa Rica‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área para la Innovación y el Aprendizaje en la Fiscalización‬
 
 ‭DFOE-IAF-0153‬
@@ -127,7 +127,7 @@ l‭a‬‭de‬‭los‬‭cantones‬‭que‬‭señala‬‭el‬‭artícul
 ‭transporte‬ ‭en‬ ‭que‬ i‭ncurra‬ ‭el‬ ‭funcionario,‬ ‭en‬ ‭razón‬ ‭de‬ l‭as‬ ‭giras‬ ‭que‬ l‭e‬ ‭sean‬
 ‭autorizadas.”‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área para la Innovación y el Aprendizaje en la Fiscalización‬
 
 ‭DFOE-IAF-0153‬
@@ -187,7 +187,7 @@ i‭nternamente‬‭situaciones‬‭excepcionales‬‭respecto‬‭a‬‭la
 ‭ameriten‬ ‭el‬ ‭desplazamiento‬ ‭transitorio‬ ‭del‬ ‭servidor‬ ‭fuera‬ ‭de‬ ‭su‬ ‭centro‬ ‭de‬ ‭trabajo‬
 ‭pactado con el patrono.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área para la Innovación y el Aprendizaje en la Fiscalización‬
 
 ‭DFOE-IAF-0153‬

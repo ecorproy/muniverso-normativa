@@ -907,5 +907,3 @@ universitaria.”
 “Artículo 11.- Son funciones de la Junta Universitaria: (ahora Consejo Universitario)
 
 c) Nombrar el Rector, al Auditor, a los directores de la Unidades Académicas y administrativas lo mismo que a cualquier otro funcionario de alta jerarquía que se especifique en el respectivo reglamento.
-
-Ir al menú de pronunciamientos

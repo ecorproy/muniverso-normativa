@@ -152,5 +152,3 @@ Queda en esta forma evacuada la consulta presentada.
 JMS/bba
 
 Código: 6957-2017
-
-Ir al menú de pronunciamientos

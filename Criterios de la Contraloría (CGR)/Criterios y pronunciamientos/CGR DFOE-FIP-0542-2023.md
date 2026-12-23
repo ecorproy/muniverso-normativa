@@ -65,7 +65,7 @@ l‭atinoamericanos.‬
 ‭T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr‬
 ‭http://www.cgr.go.cr/‬ ‭Apdo. 1179-1000, San José,‬‭Costa Rica‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 ‭DFOE-FIP-0542‬
 
@@ -110,7 +110,7 @@ l‭egislativa,‬‭además‬‭de‬‭contar‬‭en‬‭su‬‭texto‬�
 ‭acceso,‬‭sería‬‭el‬‭15%‬‭de‬‭la‬‭cartera‬‭total‬‭de‬‭CAF‬‭que‬‭ronda‬‭los‬‭US$31‬‭mil‬‭millones,‬‭es‬‭decir‬
 ‭cerca de US$4.650 millones como tope máximo de financiamiento para Costa Rica.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 ‭DFOE-FIP-0542‬
 
@@ -154,7 +154,7 @@ i‭nstitución‬ ‭y‬ ‭por‬ l‭o‬‭tanto‬‭no‬‭ser‬‭ajen
 ‭Inmunidades,‬‭Exenciones‬‭y‬‭Privilegios,‬‭debe‬‭asimilarse‬‭a‬‭lo‬‭dispuesto‬‭en‬‭instrumentos‬‭de‬
 ‭esta naturaleza, lo cual se sugiere consultar a las entidades correspondientes.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 ‭DFOE-FIP-0542‬
 

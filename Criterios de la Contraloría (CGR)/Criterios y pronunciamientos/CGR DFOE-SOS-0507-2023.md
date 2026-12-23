@@ -55,11 +55,7 @@ generan la nulidad de las recomendaciones emitidas por las auditorías internas 
 informes. Considera también que es posible aplicar la Ley General de la Administración
 Pública y ampliar el plazo hasta en una mitad más, siempre y cuando la parte interesada
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 DFOE-SOS-0507
 
@@ -106,7 +102,7 @@ Administración Pública respectiva en el ejercicio de sus competencias, de tal 
 lo que se emite corresponde a un criterio que no pretende abordar y mucho menos
 resolver un caso específico.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 DFOE-SOS-0507
 
@@ -155,7 +151,7 @@ En complemento de lo anterior, se estima necesario indicar la importancia de
 diferenciar entre un posible incumplimiento en el plazo de atención de la recomendación
 por parte del jerarca y el desacuerdo del jerarca con la misma. En el primero de los
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 DFOE-SOS-0507
 
@@ -202,7 +198,7 @@ supuesto, el jerarca puede señalar soluciones alternas, complementarias,
 accesorias y necesarias para atender los aspectos de mejora que la
 recomendaciones pretende generar.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 DFOE-SOS-0507
 

@@ -65,11 +65,7 @@ Por consiguiente, se plantea modificar el inciso d) del artículo 443 del Códig
 el sentido de autorizar a FANAL a efectuar alianzas estratégicas con LAICA, para que ésta
 última pueda distribuir, entregar y comercializar directamente alcohol para uso externo,
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0038
@@ -124,11 +120,7 @@ artículo 9 de la ley n.° 7818, pero debe hacerlo sin violentar el artículo 44
 Ello es posible siempre que esa comercialización se realice en el extranjero, o en el ámbito
 nacional, con la Fábrica Nacional de Licores”.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0038
@@ -185,11 +177,7 @@ estratégicas los acuerdos formales de colaboración entre empresas, o entre
 empresas y organizaciones de otra índole que reúnen tres características: a)
 Están relacionadas con su actividad productiva; b) Son tendentes a alterar el
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0038
@@ -246,11 +234,7 @@ transferencias generadas a favor de la Municipalidad de Grecia, asociaciones de 
 comunal, juntas de educación y juntas administrativas de las instituciones educativas del sector
 público, el Comité Cantonal de Deportes, el Hogar de Ancianos Jaffet Jiménez y la Escuela de
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0038
@@ -293,6 +277,3 @@ Expediente
 G: 2022000809-2
 NI: 348-2022
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

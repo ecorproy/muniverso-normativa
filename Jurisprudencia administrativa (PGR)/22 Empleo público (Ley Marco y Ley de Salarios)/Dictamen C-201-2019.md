@@ -148,5 +148,3 @@ Con fundamento en lo expuesto, se concluye que la Ley Nº 9635 “Fortalecimient
 Jorge Andrés Oviedo Álvarez                                              Robert William Ramírez Solano
 
 Procurador Adjunto                                                                Abogado Asistente
-
-Ir al menú de pronunciamientos

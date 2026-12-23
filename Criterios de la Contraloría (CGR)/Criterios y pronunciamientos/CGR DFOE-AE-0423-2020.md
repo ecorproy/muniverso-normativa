@@ -60,11 +60,7 @@ las exoneraciones, se indicó que éstas son parte de la problemática fiscal, p
 constituyen una carga para las finanzas estatales, en términos de costo fiscal, administrativo y
 de control, e inciden en la transparencia y la equidad del sistema tributario.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización de Servicio Ambientales y de Energía
 
@@ -108,6 +104,3 @@ Expediente
 G: 202000108-12
 NI: 33497-2020
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

@@ -136,5 +136,3 @@ Al respecto, se puede consultar los dictámenes C-181-2016 del 31 de agosto de 2
 
 [4]
 En cuanto a la forma en que se debe calcular el monto de la multa (quantum de la multa) y su cobro (fraccionamiento del pago) puede consultarse el dictamen C-181-2016 del 31 de agosto de 2016.
-
-Ir al menú de pronunciamientos

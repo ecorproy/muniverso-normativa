@@ -142,5 +142,3 @@ Dicho depósito será comunicado inmediatamente a la Oficina de Asuntos Gremiale
 
 [12]
         Tal y como se alude en la CIRCULAR N°. MTSS-DMT-CIR-8 -2019, de 16 de julio de 2019, emitida por esa cartera ministerial y dirigida al Departamento de Relaciones de Trabajo, que conoce este Despacho; como parte de los poderes de revisión, ordenación, instrucción y supervisión, propios de su condición de jerarca superior del respectivo Ministerio (arts. 28, 99, 100, 102,105, 107, 120, 123 y 124 de la LGAP).
-
-Ir al menú de pronunciamientos

@@ -432,5 +432,3 @@ MIRCH/mvc
 Copia:  Dr. Fernando Herrero Acosta
 
 Regulador General
-
-Ir al menú de pronunciamientos

@@ -66,7 +66,7 @@ j‭urídica,‬ ‭y‬ ‭costos‬ ‭adicionales‬ ‭por‬ l‭a‬ ‭pr
 ‭T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr‬
 ‭http://www.cgr.go.cr/‬ ‭Apdo. 1179-1000, San José,‬‭Costa Rica‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭2‬
@@ -112,7 +112,7 @@ i‭mponible.‬
 ‭Recientemente‬ ‭se‬ ‭presentaron‬ i‭niciativas‬ ‭para‬ ‭modificar‬ l‭a‬ ‭estructura‬ ‭del‬ i‭mpuesto‬ ‭o‬
 ‭alguno‬ ‭de‬ ‭sus‬ ‭elementos‬ ‭esenciales,‬ ‭específicamente‬ l‭a‬ ‭actualización‬ ‭del‬ ‭valor‬ ‭fiscal‬ ‭en‬ ‭el‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭3‬
@@ -168,7 +168,7 @@ i‭mponible,‬ ‭a‬ ‭diferencia‬ ‭de‬ l‭a‬ l‭egislación‬ �
 ‭genuino‬‭valor‬‭de‬‭mercado‬‭podrían‬‭ser‬‭relevantes,‬‭y‬‭eventuales‬‭consecuencias‬‭derivadas‬‭de‬‭ello,‬‭algo‬
 ‭que sería importante analizar junto con el aspecto puramente fiscal.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭4‬
@@ -232,7 +232,7 @@ l‭a‬ i‭nflación‬ ‭es‬ ‭positiva‬‭
 ‭acumulada‬‭de‬‭12‬‭meses‬‭es‬‭negativa,‬‭en‬‭-3,3%,‬‭lo‬‭que‬‭con‬‭la‬‭depreciación‬‭anticipa‬‭un‬‭efecto‬‭reductor‬
 ‭en el valor fiscal para el período 2024, así como en el impuesto a pagar.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭5‬

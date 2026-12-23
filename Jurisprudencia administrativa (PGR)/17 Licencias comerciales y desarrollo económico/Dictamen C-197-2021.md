@@ -90,5 +90,3 @@ Con toda consideración suscriben atentamente;
 JLMS/evo
 
 Código: 3696-2021
-
-Ir al menú de pronunciamientos

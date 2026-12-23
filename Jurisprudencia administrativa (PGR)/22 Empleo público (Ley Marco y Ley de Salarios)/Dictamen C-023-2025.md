@@ -286,5 +286,3 @@ Tomada de la página oficial del Banco Central de Costa Rica, en la siguiente di
 
 [10]
 El consultante refiere a los años 2019, 2020, 2021 y 2022.
-
-Ir al menú de pronunciamientos

@@ -60,11 +60,7 @@ Servicio Fitosanitario del Estado (SFE) en relación con las emergencias sanitar
 fitosanitarias, leyes N°8495 del 22 de noviembre de 2005 y N°7664 del 2 de mayo de 1997,
 respectivamente.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de las Finanzas Públicas
 
@@ -105,11 +101,7 @@ siempre y cuando se hubieren constituido con recursos propios de la actividad or
 ambos órganos, y el destino de hasta el 10% de los ingresos por venta de servicios que
 anteriormente se mencionó.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de las Finanzas Públicas
 
@@ -155,11 +147,7 @@ créditos o partidas presupuestados o autorizar créditos adicionales en situaci
 excepcionales, entendiéndose éstas últimas como el estado de necesidad y urgencia
 debidamente decretadas por el Poder Ejecutivo.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de las Finanzas Públicas
 
@@ -208,11 +196,8 @@ Recogidos en los oficios DFOE-FIP-0321(17468) de 10 de noviembre del 2021 y DFOE
 Oficio DFOE-SAF-0335(10836) de 16 de julio de 2020.
 3
 DFOE-DL-1437(11241) de 30 de julio del 2019.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de las Finanzas Públicas
 
@@ -250,6 +235,3 @@ Ce: Licda. Marta Acosta Zúñiga, Contralora General de la República
 NI: 237-2022
 G: 2022000258-3
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

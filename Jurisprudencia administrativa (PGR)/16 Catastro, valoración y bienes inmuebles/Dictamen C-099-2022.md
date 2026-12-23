@@ -70,5 +70,3 @@ Finalmente en cuanto a la tercera interrogante, si la empresa no solicitó el re
                                                                        Procuradora
 
 ELR/ysb
-
-Ir al menú de pronunciamientos

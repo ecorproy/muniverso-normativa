@@ -52,11 +52,8 @@ criterio en torno al punto en consulta, indicando en lo que interesa que:
 
 funcionarios municipales que en razón de sus cargos PERCIBEN, CUSTODIAN,
 fiscalizan y administran los tributos y demás ingresos municipales, se encuentran
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-2
+2
 
 bajo el impedimento obligatorio e irrenunciable de ejercer liberalmente la profesión
 fuera de la municipalidad, corno es el caso del Tesorero Municipal Christian Araya
@@ -94,11 +91,8 @@ de asuntos de competencia del órgano contralor. 2. Plantearse en
 términos generales, sin que se someta al órgano consultivo a la
 resolución de circunstancias concretas propias del ámbito de
 decisión del sujeto consultante, o que atañen a la situación jurídica
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-3
+3
 
 del gestionante (…).”
 
@@ -136,11 +130,8 @@ II.- Sobre la prohibición del ejercicio liberal de la profesión
 
 Sobre el tema de la prohibición, interesa formular algunas consideraciones
 generales que permiten tener un panorama más claro, en torno a la naturaleza de esta
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-4
+4
 
 figura y bajo qué condiciones corresponde su reconocimiento.
 
@@ -181,11 +172,8 @@ General, oficio n° 10455(DAGJ-1333) del 08 de octubre de 2008).
 Dado que la sujeción al régimen de prohibición consiste en una limitación a una
 libertad fundamental, no es posible extenderla o generalizarla a cargos que no están
 contemplados en la ley, pues se tiene que la prohibición –y su respectiva
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-5
+5
 
 compensación- corresponden a un régimen legal, de manera que quien ocupe un cargo
 público tendrá prohibición –sí y solo sí- cuando una norma legal así lo establezca de
@@ -230,11 +218,8 @@ público sujeto legalmente a prohibición.
 
 Entre muchos otros puede verse el oficio de la Contraloría General de la República, N° 7137 (DJ-294) del
 26 de julio de 2007).
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-6
+6
 
 Segundo el requisito académico, es decir que la persona debe poseer un grado
 académico que lo acredite como profesional en determinada área del conocimiento -lo
@@ -274,11 +259,8 @@ aplicación subjetivo de la prohibición, es decir, determinar cuáles son los s
 alcanzados por tal restricción, es un aspecto que compete y es responsabilidad
 exclusiva de cada Administración, ejercicio que implica tener por acreditado que los
 funcionarios respectivos cumplen con todos los aspectos antes desarrollados.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-7
+7
 
 Finalmente, le recordamos la importancia de registrarse y utilizar el Sistema de la
 Potestad Consultiva, de manera que podamos brindarle un servicio más oportuno y
@@ -313,6 +295,3 @@ GLMV/JMJ
 NI: 35401
 G: 2016004294
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

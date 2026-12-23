@@ -98,5 +98,3 @@ Procurador
 EAQ/ybm
 
 Código 18997-2013.
-
-Ir al menú de pronunciamientos

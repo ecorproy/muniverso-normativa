@@ -66,5 +66,3 @@ Asistente                                    
                                                          de Servicio Sección Segunda
 
 LGBH
-
-Ir al menú de pronunciamientos

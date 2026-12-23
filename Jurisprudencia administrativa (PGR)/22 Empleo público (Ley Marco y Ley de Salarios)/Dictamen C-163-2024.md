@@ -361,5 +361,3 @@ Sentencia No. 2023-002572 de las 10:55 hrs. del 29 de setiembre de 2023, de la S
 
 [22]
         MARIENHOFF (Miguel), Op.cit., pag.94). Gustavo Penagos ( El Acto Administrativo. Tomo I, 5 Edición, Ediciones Librería del Profesional; pág. 142 )
-
-Ir al menú de pronunciamientos

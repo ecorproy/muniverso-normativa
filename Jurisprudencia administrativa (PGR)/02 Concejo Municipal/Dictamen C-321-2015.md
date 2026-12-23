@@ -120,5 +120,3 @@ Atentamente,
 Msc. Maureen Medrano B.                                    Lic. Edgar Valverde Segura
 
 Procuradora Adjunta                                            Abogado de Procuraduría
-
-Ir al menú de pronunciamientos

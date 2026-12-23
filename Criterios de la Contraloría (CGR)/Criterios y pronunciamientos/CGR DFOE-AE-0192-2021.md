@@ -64,11 +64,7 @@ consideraciones y observaciones, mediante la emisión del presente criterio, a e
 sirva de insumo en el análisis y la toma de decisiones con respecto al proyecto en cuestión. No
 obstante, es oportuno indicar que no se abordarán asuntos técnicos o de otra naturaleza que
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0192
@@ -123,11 +119,7 @@ exprese las razones para realizar tal distinción. En relación con lo anterior,
 Ley Orgánica del Ambiente, n.° 7554 del 4 de octubre de 1995 y 70 del Decreto Ejecutivo n.°
 34433-MINAE del 11 de marzo de 2008, Reglamento a la Ley de Biodiversidad, estipulan en
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0192
@@ -181,11 +173,7 @@ Fortalecimiento a las Finanzas Públicas, n.° 9635 del 3 de diciembre de 2018, 
 aumentar la cobertura del impuesto, con la reducción de los sectores, servicios y artículos
 exentos o no sujetos a ese gravamen, a efecto de obtener mayores ingresos para el Estado.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0192
@@ -223,6 +211,3 @@ Expediente
 G: 2021002172-9
 NI: 24683-2021
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

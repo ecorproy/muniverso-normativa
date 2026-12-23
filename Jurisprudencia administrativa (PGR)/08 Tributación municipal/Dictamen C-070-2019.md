@@ -144,5 +144,3 @@ Licdo. Juan Luis Montoya Segura
 Procurador Tributario
 
 Código N°11415-2018
-
-Ir al menú de pronunciamientos

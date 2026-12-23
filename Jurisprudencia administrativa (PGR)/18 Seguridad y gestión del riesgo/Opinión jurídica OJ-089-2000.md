@@ -310,4 +310,3 @@ Atentamente,
 
 Licda. María Gerarda Arias Méndez                    Licda. Clara Villegas Ramírez
 Procuradora de Hacienda                                       Asistente de Procuradora
-Ir al menú de pronunciamientos

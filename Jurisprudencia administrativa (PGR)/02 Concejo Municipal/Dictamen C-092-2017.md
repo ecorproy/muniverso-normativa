@@ -79,5 +79,3 @@ LAR/jlh
 
 [1]
 Procuraduría General de la República, Dictamen número C-075-2015 del 10 de abril de 2015
-
-Ir al menú de pronunciamientos

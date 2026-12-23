@@ -200,5 +200,3 @@ Grettel Rodríguez Fernández                       Berta 
 Procuradora B                                           Abogada de Procuraduría
 
 GRF/bmg/scm
-
-Ir al menú de pronunciamientos

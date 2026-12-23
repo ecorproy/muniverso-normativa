@@ -110,5 +110,3 @@ Jorge Andrés Oviedo Álvarez                          �
 JAOA/RWRS/bba
 
 Código 5225-2022
-
-Ir al menú de pronunciamientos

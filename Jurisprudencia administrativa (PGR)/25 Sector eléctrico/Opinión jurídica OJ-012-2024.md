@@ -258,5 +258,3 @@ De usted, atentamente,
 ELR/lcm
 
 Cód. 11428-2022
-
-Ir al menú de pronunciamientos

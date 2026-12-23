@@ -118,5 +118,3 @@ Irene Bolaños Salas
 Procuradora adjunta
 
 IBS/pes
-
-Ir al menú de pronunciamientos

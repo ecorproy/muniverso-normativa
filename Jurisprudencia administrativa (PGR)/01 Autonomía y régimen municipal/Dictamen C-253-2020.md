@@ -110,5 +110,3 @@ Tampoco existe contradicción o derogación de lo indicado por el artículo 84 e
 Elizabeth León Rodríguez                   Angela M° Garro Contreras
 
 Procuradora                                          Abogada de Procuraduría
-
-Ir al menú de pronunciamientos

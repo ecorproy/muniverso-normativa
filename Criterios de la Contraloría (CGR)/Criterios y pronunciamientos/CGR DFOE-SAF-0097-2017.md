@@ -57,11 +57,8 @@ Dirección General de Presupuesto Nacional, denominación actual del
 1 Ver entre otros DFOE-SAF-557(14612) del 7 de noviembre de 2016, DFOE-SAF-0156(5862) del
 
 8 de junio de 2009, DFOE-SAF-0347(9340)-2008 del 8 de setiembre de 2008.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización del Sistema de Administración Financiera de la República
 DFOE-SAF-0097 (1481)
 
@@ -114,6 +111,3 @@ NI: 2481
 G: 2017000085-2
 P: 2017001938
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

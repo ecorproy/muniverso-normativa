@@ -115,5 +115,3 @@ LGBH/ymd
 
 [1]
           Excluidas expresamente del régimen estatutario (art. 5 inciso d) del Estatuto de Servicio Civil). Y por tanto, dicha relación se encuentra regida por el derecho laboral común.
-
-Ir al menú de pronunciamientos

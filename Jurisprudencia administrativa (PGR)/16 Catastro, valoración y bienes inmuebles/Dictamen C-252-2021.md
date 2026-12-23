@@ -124,5 +124,3 @@ PROCURADOR TRIBUTARIO
 JLMS/bba
 
 Código N°3145-2020
-
-Ir al menú de pronunciamientos

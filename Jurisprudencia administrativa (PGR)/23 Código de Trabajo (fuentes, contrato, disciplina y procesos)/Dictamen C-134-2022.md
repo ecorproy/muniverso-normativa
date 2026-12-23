@@ -160,5 +160,3 @@ Excluidas expresamente del régimen estatutario (art. 5 inciso d) del Estatuto d
 
 [2]
 Refiriéndose al pago por “servicios especiales”, el Clasificador por Objeto de Gasto del Sector Público expresamente alude que “Las anteriores erogaciones podrán clasificarse en esta subpartida manteniéndose una relación laboral hasta por un máximo de tres años”. Permitiéndose excepcionalmente la prolongación justificada de este tipo de contrataciones. (Véase Oficio No. 16145 de 7 de diciembre de 2016 –Oficio DFOE-EC-0907- de la División de Fiscalización Operativa y Evaluativa Área de Fiscalización de Servicios Económicos de la Contraloría General de la República.
-
-Ir al menú de pronunciamientos

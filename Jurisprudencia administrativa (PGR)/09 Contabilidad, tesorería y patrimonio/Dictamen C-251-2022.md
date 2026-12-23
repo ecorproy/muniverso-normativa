@@ -108,5 +108,3 @@ Según lo expuesto esta Procuraduría concluye:
                                Notario del Estado
 
 JBC/nav
-
-Ir al menú de pronunciamientos

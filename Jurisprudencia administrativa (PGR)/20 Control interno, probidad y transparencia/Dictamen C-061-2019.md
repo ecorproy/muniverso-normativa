@@ -120,5 +120,3 @@ Omar Rivera Mesén
 PROCURADOR ÁEREA DE DERECHO PÚBLICO
 
 ORM/kpm
-
-Ir al menú de pronunciamientos

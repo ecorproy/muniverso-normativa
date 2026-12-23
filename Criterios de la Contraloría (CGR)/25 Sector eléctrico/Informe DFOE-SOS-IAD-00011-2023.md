@@ -26,7 +26,7 @@ CUMPLIMIENTO DE LA NORMATIVA APLICABLE A LA
              Auditoría de Carácter Especial - Compromiso de informe directo
 
                                                                    F-GE-50 V7
-                                         CONTENIDO
+                                         CONTENIDO
 
 Resumen Ejecutivo                                                                                         3
 1. INTRODUCCIÓN                                                                                           5
@@ -57,7 +57,7 @@ Tabla 1 Precios no vigentes ni autorizados por ARESEP, aplicados a la compra de 
  a partir del 19 de enero de 2023                                                                       24
 
                                                    -2-
-Resumen Ejecutivo
+Resumen Ejecutivo
 ¿QUÉ EXAMINAMOS?
 La Contraloría General de la República realizó una auditoría de carácter especial acerca de las
 compras de electricidad a generadores privados con plantas existentes (con contrato renovado una o
@@ -99,7 +99,7 @@ los cinco generadores con contrato nuevo, tres obtuvieron de forma extemporánea
 elegibilidad antes de la firma del contrato y dos fueron contratados sin dicho requisito. Además, el
 
                                               -3-
-ICE no elaboró términos de referencia que establecieran criterios de selección para estas plantas, en
+ICE no elaboró términos de referencia que establecieran criterios de selección para estas plantas, en
 cuanto a precios, plazos, potencia a contratar, bloques de electricidad requeridos, fuente de energía
 y flexibilidad para la compra y el despacho de la electricidad por etapas horarias. Tampoco el ICE
 cuenta con documentación donde conste cómo se negociaron las condiciones pactadas en los
@@ -143,11 +143,11 @@ acciones que correspondan con el propósito de imponer posibles multas a las par
 al Intendente de Energía, modificar de oficio las tarifas para el sistema de generación de energía
 
                                                 -4-
-eléctrica que presta el ICE, por la compraventa de electricidad con precios no autorizados por la
+eléctrica que presta el ICE, por la compraventa de electricidad con precios no autorizados por la
 ARESEP, según lo regulado en la Ley n.° 7593.
 
                                             -5-
-               DIVISIÓN DE FISCALIZACIÓN OPERATIVA Y EVALUATIVA
+               DIVISIÓN DE FISCALIZACIÓN OPERATIVA Y EVALUATIVA
               ÁREA DE FISCALIZACIÓN PARA EL DESARROLLO SOSTENIBLE
 
       INFORME DE AUDITORÍA ACERCA DEL CUMPLIMIENTO DE LA NORMATIVA
@@ -189,7 +189,7 @@ ORIGEN DE LA AUDITORÍA
   Dictamen C-119-2021 del 6 de mayo de 2021.
 
                                                 -6-
-1.3. Por otra parte, en abril de 2022, la ARESEP publicó la resolución RE-0021-JD-2022 con
+1.3. Por otra parte, en abril de 2022, la ARESEP publicó la resolución RE-0021-JD-2022 con
      la nueva metodología de fijación de tarifas para generadores privados amparados al
      Capítulo I de la Ley n.o 7200 que hayan renovado y vayan a renovar contrato de
      compraventa de electricidad con el ICE. Esta metodología establece bandas tarifarias
@@ -230,7 +230,7 @@ ORIGEN DE LA AUDITORÍA
     El documento de la versión final está pendiente de publicación.
 
                                                      -7-
-OBJETIVO GENERAL
+OBJETIVO GENERAL
 1.8. La auditoría tiene como objetivo determinar si el ICE garantiza razonablemente que las
      compras de electricidad generada con plantas privadas existentes cumplen la normativa
      aplicable, con énfasis en los criterios de mínimo costo, cantidad y continuidad, para la
@@ -270,7 +270,7 @@ METODOLOGÍA APLICADA
       existentes. Además, se realizaron simulaciones del costo de compra por franjas horarias
 
                                              -8-
-     de la generación hidroeléctrica privada, tanto para las plantas existentes recientemente
+     de la generación hidroeléctrica privada, tanto para las plantas existentes recientemente
      contratadas como para aquellas que tienen un contrato de compra vigente.
 
 LIMITACIONES QUE AFECTARON LA EJECUCIÓN DE LA AUDITORÍA
@@ -309,7 +309,7 @@ COMUNICACIÓN PRELIMINAR DE LOS RESULTADOS DE LA AUDITORÍA
       Araya, Auditora Interna.
 
                                              -9-
-1.19. También, el 15 de noviembre de 2023, mediante reunión virtual, se comunicaron los
+1.19. También, el 15 de noviembre de 2023, mediante reunión virtual, se comunicaron los
       resultados de la auditoría a los siguientes funcionarios del ICE: Harold Cordero
       Villalobos, Gerente General, en representación de Marco Acuña Mora, Presidente
       Ejecutivo; Roberto Quirós Balma, Gerente de Electricidad; Julio Matamoros Alfaro,
@@ -350,7 +350,7 @@ kWh        Kilowatt hora
 GWh        Gigawatt hora
 
                                                  - 10 -
-USD         Dólares de los Estados Unidos de América
+USD         Dólares de los Estados Unidos de América
 
 2. RESULTADOS
 2.1. A continuación se presentan los resultados acerca del cumplimiento de la normativa y
@@ -389,7 +389,7 @@ el que se amortizó la inversión, según el modelo tarifario aplicable.
 6.373.000, para las plantas hidroeléctricas, y para planta eólica, USD 6.246.000.
 
                                                  - 11 -
-2.4. Así, en enero de 2023, el ICE firmó un contrato para la compra de electricidad a una
+2.4. Así, en enero de 2023, el ICE firmó un contrato para la compra de electricidad a una
      planta hidroeléctrica por 6,6 años, hasta noviembre de 2029. En febrero siguiente, firmó
      contratos a otras dos hidroeléctricas por 5 años, hasta abril de 2028, ambos
      prorrogables por 5 años adicionales, hasta abril de 2033. Después, en junio de este
@@ -440,7 +440,7 @@ generación.
    Oficio n.o 0510-0520-2023 del 1 de junio de 2023.
 
                                                  - 12 -
-2.9. Al respecto, el ICE únicamente remitió14 a la CGR hojas de cálculo sin análisis
+2.9. Al respecto, el ICE únicamente remitió14 a la CGR hojas de cálculo sin análisis
      concluyentes, referentes a la sustitución parcial de generación térmica e importaciones
      con dos de las plantas hidroeléctricas contratadas, y con base en las cantidades de
      energía propuestas por los generadores privados de forma posterior a la convocatoria
@@ -491,7 +491,7 @@ de la planta eólica de 19,8 MW.
 estrategia operativa óptima para el año 2023.
 
                                                  - 13 -
-         de recursos para atender la demanda de 2023 y un riesgo de déficit de energía nulo para
+         de recursos para atender la demanda de 2023 y un riesgo de déficit de energía nulo para
          dicho año.
 2.13. Aunque el ICE indicó a la CGR19 que de estos balances de energía se infiere la
       oportunidad de desplazar generación térmica e importaciones por medio de plantas
@@ -537,7 +537,7 @@ estrategia operativa óptima para el año 2023.
      Oficio n.o 0510-0520-2023 del 1 de junio de 2023.
 
                                                     - 14 -
-      electricidad a generadores privados con plantas existentes sin contrato vigente, en
+      electricidad a generadores privados con plantas existentes sin contrato vigente, en
       contra de las necesidades y los plazos establecidos mediante su planificación interna de
       corto y mediano plazo.
 2.19. De modo que, el actuar del ICE conlleva riesgos de que las contrataciones no se ajusten
@@ -585,7 +585,7 @@ privados con plantas existentes sin elegibilidad vigente
    Puntos f) y g) del oficio n.o 0510-0632-2023 del 22 de junio de 2023.
 
                                                     - 15 -
-      2023), éste estableció nuevas cláusulas y procedimientos. Además, según la cláusula
+      2023), éste estableció nuevas cláusulas y procedimientos. Además, según la cláusula
       contractual 9.1, su vigencia comenzó a regir el día hábil siguiente a la notificación del
       refrendo de la ARESEP, el cual se dio el 17 de abril de 2023, por lo que sí se dio
       interrupción contractual al tratarse de un nuevo contrato cuya vigencia inició a mediados
@@ -631,7 +631,7 @@ privados con plantas existentes sin elegibilidad vigente
 Ejecutivo n.° 37124-MINAET y sus reformas
 
                                                   - 16 -
-2.28. Es así como, el ICE suscribió acuerdos comerciales apartándose de lo establecido en la
+2.28. Es así como, el ICE suscribió acuerdos comerciales apartándose de lo establecido en la
       normativa vigente, en cuanto a la legalidad, la transparencia, el control interno y la
       trazabilidad de las actuaciones administrativas.
 
@@ -675,7 +675,7 @@ referencia ni trazabilidad acerca de las condiciones del contrato
      Oficios n.° 0510-0520-2023 y n.° 0510-0632-2023 del 1 y 22 de junio de 2023, respectivamente.
 
                                                    - 17 -
-     estableció un proceso de selección ni respetó las regulaciones y procedimientos
+     estableció un proceso de selección ni respetó las regulaciones y procedimientos
      vigentes. El proceso de contratación fue iniciado con la invitación a los generadores
      privados sin que contaran con la declaratoria de elegibilidad vigente ni términos de
      referencia.
@@ -725,7 +725,7 @@ fijación iniciaría el último día hábil de octubre de 2022.
    Oficio n.° 0610-196-2020 del 20 de noviembre de 2020.
 
                                              - 18 -
-     electricidad con respecto a los contratos anteriores, los potenciales ahorros operativos
+     electricidad con respecto a los contratos anteriores, los potenciales ahorros operativos
      para el SEN y la flexibilidad de despacho de los bloques de electricidad a adquirir de los
      generadores privados.
      No hay trazabilidad acerca de las condiciones contractuales
@@ -771,7 +771,7 @@ precio ofrecido por el ICE en el borrador del contrato corresponde a USD 0,04152
    De USD 0,06413 por kWh según la resolución vigente RE-0002-IE-2023.
 
                                              - 19 -
-      compras de “energía firme mensual”39 como para la electricidad adicional que necesite
+      compras de “energía firme mensual”39 como para la electricidad adicional que necesite
       adquirir el ICE para atender la demanda eléctrica.
 
 2.43. También, en el contrato firmado con otra planta hidroeléctrica el 21 de junio de 2023,
@@ -818,7 +818,7 @@ empresa generadora cada diciembre para su aplicación en el siguiente año.
    Oficios n.os 0510-0632-2023 y 0510-0724-2023 del 22 de junio y 12 de julio de 2023, respectivamente.
 
                                                  - 20 -
-      negociaciones de los precios de los contratos; tampoco fue documentado cómo se llegó
+      negociaciones de los precios de los contratos; tampoco fue documentado cómo se llegó
       a los valores indicados y por qué estos son los más convenientes para el SEN. Además,
       el ICE indicó a la CGR que los criterios de cita no aplican en la asignación de precios
       para las plantas eólicas existentes y que no estableció criterios similares para dichas
@@ -863,7 +863,7 @@ empresa generadora cada diciembre para su aplicación en el siguiente año.
 de las dos plantas hidroeléctricas de mayor potencia contratada.
 
                                                - 21 -
-         generadores privados. Sin embargo, no constan documentos ni evidencia de que el ICE
+         generadores privados. Sin embargo, no constan documentos ni evidencia de que el ICE
          haya efectuado análisis o estudios exhaustivos previos para evaluar la razonabilidad de
          estas cantidades, según las necesidades del SEN y las características de las plantas,
          ello antes de aceptarlas.
@@ -909,7 +909,7 @@ de las dos plantas hidroeléctricas de mayor potencia contratada.
      Proporcionado por el ICE en el Anexo 2 al oficio 0510-795-2023 del 26 de julio de 2023.
 
                                                     - 22 -
-2.59. Sin embargo, en los contratos con las dos plantas de mayor potencia contratada se dio
+2.59. Sin embargo, en los contratos con las dos plantas de mayor potencia contratada se dio
       una reducción injustificada en la cantidad de las horas permitidas, a 5 y 22 horas para
       las temporadas seca y lluviosa, respectivamente, sin que exista documentación acerca
       de los motivos de esta diferencia y cómo podría impactar potencialmente la capacidad
@@ -954,7 +954,7 @@ de las dos plantas hidroeléctricas de mayor potencia contratada.
 nuevo contrato para optimizar el despacho nacional”, con fecha de aprobación del 14 de abril de 2023.
 
                                                 - 23 -
-      Administración Pública, como parte activa de la fiscalización y el control sobre las
+      Administración Pública, como parte activa de la fiscalización y el control sobre las
       autoridades que poseen el poder público.
 2.65. Asimismo, las Normas de Control Interno para el Sector Público (NCI) 4.4.1 y 4.4.2,
       señalan que la Administración debe registrar y documentar, en un lapso adecuado y
@@ -1001,7 +1001,7 @@ nuevo contrato para optimizar el despacho nacional”, con fecha de aprobación 
 reformas.
 
                                               - 24 -
-         forma tal que, basado en dichos estudios, el ICE negociara los contratos de compra de
+         forma tal que, basado en dichos estudios, el ICE negociara los contratos de compra de
          electricidad buscando los mayores ahorros posibles. Esto, en consideración de que se
          trata de plantas de generación que pueden vender la electricidad a un menor precio,
          dado que corresponden a activos cuya inversión ya fue recuperada. La falta de análisis
@@ -1050,7 +1050,7 @@ desfavorables para el SEN
      Oficio 0810-613-2023 y sus anexos, del 4 de octubre de 2023.
 
                                                          - 25 -
-      existentes, respectivamente; pues de acuerdo con estas bandas tarifarias, los precios
+      existentes, respectivamente; pues de acuerdo con estas bandas tarifarias, los precios
       por la compra de energía eléctrica a generadores privados con plantas existentes deben
       ubicarse entre USD 0,04152 por kWh y USD 0,07167 por kWh para las plantas
       hidroeléctricas y entre USD 0,01022 por kWh y USD 0,06385 por kWh para las plantas
@@ -1098,7 +1098,7 @@ desfavorables para el SEN
    Firmados el 31 de enero y el 21 de junio de 2023.
 
                                                    - 26 -
-2.78. En cuanto al establecimiento de los precios dentro de las bandas tarifarias, en la
+2.78. En cuanto al establecimiento de los precios dentro de las bandas tarifarias, en la
       respuesta a la oposición presentada por el ICE a la metodología tarifaria de la resolución
       RE-0021-JD-2022, la ARESEP indicó51 que el ICE está llamado a la observancia de la
       banda tarifaria establecida y a acordar precios dentro de ella para cada generador
@@ -1144,7 +1144,7 @@ desfavorables para el SEN
 Oposición: Compañía Hidroeléctrica Doña Julia S.R.Ltda.
 
                                                - 27 -
-         compras. Al respecto, el inciso a) del artículo 38 de la Ley n.o 7593 regula que la
+         compras. Al respecto, el inciso a) del artículo 38 de la Ley n.o 7593 regula que la
          ARESEP sancionará con una multa de cinco a diez veces el valor del daño causado, a
          quien suministre un servicio público cobrando tarifas o precios distintos de los fijados,
          autorizados o establecidos por la Autoridad Reguladora.
@@ -1189,7 +1189,7 @@ Oposición: Compañía Hidroeléctrica Doña Julia S.R.Ltda.
      Oficio del Gerente de Electricidad n.o 0510-0120-2023 del 10 de febrero de 2023.
 
                                                     - 28 -
-      el otro se ubica cerca de ese promedio, mientras que el cuarto precio supera ligeramente
+      el otro se ubica cerca de ese promedio, mientras que el cuarto precio supera ligeramente
       la media aritmética de la banda, pero todos se ubican por encima de los dos precios
       propuestos inicialmente por el ICE para las temporadas seca y lluviosa. Además, para la
       planta que tiene precios diferenciados por temporada, el pago con el precio máximo se
@@ -1238,7 +1238,7 @@ ARESEP, de fecha 30 de octubre de 2023.
 abril de 2023.
 
                                                 - 29 -
-2.93. Entonces, a pesar de que el ICE ya firmó adendas con los nuevos precios para cuatro
+2.93. Entonces, a pesar de que el ICE ya firmó adendas con los nuevos precios para cuatro
       plantas, aún persiste la compra de electricidad con precios no autorizados a cinco
       plantas, pues una adenda aún no cuenta con el refrendo de la ARESEP, para dos
       plantas no hay adendas firmadas con el ICE y para las otras dos plantas ni siquiera hay
@@ -1279,7 +1279,7 @@ abril de 2023.
       el promedio de la banda tarifaria.
 
                                              - 30 -
-3. CONCLUSIÓN
+3. CONCLUSIÓN
 3.1. Una vez obtenidos los resultados con base en la recopilación de evidencia suficiente y
      apropiada, se concluye que las compras de electricidad a los generadores privados con
      plantas existentes no cumple razonablemente con la normativa aplicable, acerca de los
@@ -1319,7 +1319,7 @@ abril de 2023.
      la República, n.o 7428, y el artículo 12 inciso c) de la Ley General de Control Interno, y la
 
                                                - 31 -
-     trascendencia de los resultados contenidos en el presente informe, se emiten las
+     trascendencia de los resultados contenidos en el presente informe, se emiten las
      siguientes disposiciones, las cuales son de acatamiento obligatorio y deberán ser
      cumplidas dentro del plazo (o en el término) conferido para ello, por lo que su
      incumplimiento no justificado constituye causal de responsabilidad.
@@ -1361,7 +1361,7 @@ CARGO
      determinar los precios a negociar, los plazos, las cantidades a comprar por mes,
 
                                              - 32 -
-     temporada y año, y la flexibilidad en la compra y en el despacho de la electricidad, según
+     temporada y año, y la flexibilidad en la compra y en el despacho de la electricidad, según
      las necesidades del SEN y en atención al mínimo costo en la compra de electricidad.
      3. El cumplimiento del requisito y las formalidades acerca de la elegibilidad de los
      generadores privados, concesiones y otras regulaciones establecidas en la Ley n.o 7200 y
@@ -1404,7 +1404,7 @@ ELECTRICIDAD, O A QUIENES EN SU LUGAR OCUPEN LOS CARGOS
      la fecha inicial de la vigencia del refrendo del nuevo contrato o adenda al contrato vigente,
 
                                               - 33 -
-     por montos establecidos con base en la diferencia indicada en esta disposición. (Ver
+     por montos establecidos con base en la diferencia indicada en esta disposición. (Ver
      párrafos del 2.71. al 2.98.)
 4.8. Establecer, formalizar e implementar los criterios para la determinación de los precios
      transitorios por aplicar en las compras de electricidad efectuadas durante el periodo de la
@@ -1444,7 +1444,7 @@ OCUPE EL CARGO
       plantas existentes.
 
                                               - 34 -
-       Remitir a la Contraloría General una certificación, a más tardar el 1 de julio de 2024,
+       Remitir a la Contraloría General una certificación, a más tardar el 1 de julio de 2024,
        haciendo constar que modificó las tarifas para el sistema de generación de energía
        eléctrica que presta el ICE. (Ver párrafos del 2.71. al 2.98.).
 
@@ -1462,4 +1462,3 @@ mcmd
 G: 202300260-1
 
                                              - 35 -
-

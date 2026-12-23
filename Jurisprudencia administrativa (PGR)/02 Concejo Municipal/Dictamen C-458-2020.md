@@ -108,5 +108,3 @@ Atentamente,
 Silvia Patiño Cruz                                                          Yolanda Mora Madrigal
 
 Procuradora                                                                Abogada de la Procuraduría
-
-Ir al menú de pronunciamientos

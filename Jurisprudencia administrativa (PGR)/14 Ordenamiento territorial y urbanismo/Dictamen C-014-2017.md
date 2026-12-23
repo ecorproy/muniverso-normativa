@@ -114,5 +114,3 @@ Atentamente,
 Heilyn Sáenz Calderón
 
 Procuradora Adjunta
-
-Ir al menú de pronunciamientos

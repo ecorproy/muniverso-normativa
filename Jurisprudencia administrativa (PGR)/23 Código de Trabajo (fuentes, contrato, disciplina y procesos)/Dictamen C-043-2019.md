@@ -165,5 +165,3 @@ YAV/sgg
 
 [1]
 Véanse lo dispuesto en los artículos 140, inciso 8 de la Constitución Política, el 4 de la Ley General de la Administración Pública, y 155 del Código de Trabajo.
-
-Ir al menú de pronunciamientos

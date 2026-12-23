@@ -24,7 +24,7 @@ D
 
                     ‭DFOE-SOS-IAD-00002-2025‬
                           ‭12 de mayo de 2025‬
-                                                                        ‭Resumen Ejecutivo‬
+                                                                        ‭Resumen Ejecutivo‬
 
 ‭¿Qué auditamos?‬
 ‭ a‬ ‭gestión‬ ‭de‬ ‭los‬ ‭recursos‬ ‭de‬ ‭generación‬ ‭del‬ ‭servicio‬ ‭eléctrico‬ ‭por‬ ‭parte‬ ‭del‬‭Instituto‬‭Costarricense‬‭de‬
@@ -66,7 +66,7 @@ L
        ‭rebaja más significativa este año.‬
 
                                                                                                                                         ‭2‬
-                                                                                                                               ‭Contexto‬
+                                                                                                                               ‭Contexto‬
 
 ‭ Qué‬ ‭es‬ ‭la‬
 ¿                                            ‭gestión‬ ‭de‬ ‭¿Qué‬‭es‬‭el‬‭Costo‬‭Variable‬‭de‬
@@ -134,7 +134,7 @@ d
                                                                                         ‭resolución n.° RE-0106-JD-2023.‬
 
                                                                                                                                                                        ‭3‬
-                                                                                         ‭Conclusiones‬
+                                                                                         ‭Conclusiones‬
 
 ‭ a‬ ‭gestión‬ ‭y‬ ‭la‬ ‭regulación‬ ‭de‬ ‭los‬ ‭recursos‬ ‭de‬‭generación‬‭eléctrica‬‭en‬‭Costa‬‭Rica‬‭a‬‭cargo‬‭del‬‭ICE‬‭y‬
 L
@@ -183,7 +183,7 @@ P
       ‭público.‬
 
                                                                                                                                          ‭4‬
-                                                                                                                                         ‭Resultado 1‬
+                                                                                                                                         ‭Resultado 1‬
                                 ‭Decisiones estratégicas del ICE incrementaron el riesgo de‬
                                         ‭racionamiento eléctrico para las personas usuarias‬
 
@@ -242,7 +242,7 @@ P
            ‭la suficiencia de recursos de generación para atender la demanda eléctrica nacional en 2024-2025” del 27 de setiembre de 2023.‬
 
                                                                                                                                                                                                 ‭5‬
-                                                                                                                                              ‭Resultado 1‬
+                                                                                                                                              ‭Resultado 1‬
                                  ‭Decisiones estratégicas del ICE incrementaron el riesgo de‬
                                          ‭racionamiento eléctrico para las personas usuarias‬
 
@@ -278,7 +278,7 @@ P
         ‭Según consta en el estudio de ARESEP IN- 0120- IE- 2022 del 22 de septiembre de 2022, correspondiente al expediente tarifario ET- 076- 2022.‬
 
                                                                                                                                                                                                       ‭6‬
-                                                                                                                                                        ‭Resultado 1‬
+                                                                                                                                                        ‭Resultado 1‬
                                     ‭Decisiones estratégicas del ICE incrementaron el riesgo de‬
                                             ‭racionamiento eléctrico para las personas usuarias‬
 
@@ -341,7 +341,7 @@ P
                    ‭Oficio n.° 0510-1205-2023 del 30 de octubre de 2023. En el que también evalúa incorporar la unidad 8.‬
 
                                                                                                                                                                                                                        ‭7‬
-                                                              ‭Figura 1‬
+                                                              ‭Figura 1‬
 ‭Resumen de las decisiones estratégicas del ICE sobre el retiro de unidades térmicas y la exportación de energía, en un contexto en‬
                    ‭el que se preveían periodos secos y las cuencas presentaban niveles históricamente bajos‬
 
@@ -354,7 +354,7 @@ P
                ‭BO
 
                                                                                                                                        ‭8‬
-                                                                                                                                                         ‭Resultado 2‬
+                                                                                                                                                         ‭Resultado 2‬
                                              ‭Debilidades en la justificación y aplicación de la nueva‬
                                                ‭metodología de Costo Variable de Generación (CVG)‬
 
@@ -407,7 +407,7 @@ P
          ‭Confirmado por la ARESEP mediante oficio n.° OF-1217-IE-2024, del 10 de diciembre de 2024.‬
 
                                                                                                                                                                                                                          ‭9‬
-                                                                                                                                                  ‭Resultado 2‬
+                                                                                                                                                  ‭Resultado 2‬
                                             ‭Debilidades en la justificación y aplicación de la nueva‬
                                               ‭metodología de Costo Variable de Generación (CVG)‬
 
@@ -452,7 +452,7 @@ P
         ‭Resolución n.° RE-0090-IE-2024 del 12 de diciembre‬‭de 2024.‬
 
                                                                                                                                                                                                            ‭10‬
-                                                                                                                                     ‭Resultado 3‬
+                                                                                                                                     ‭Resultado 3‬
                                                                                            ‭Inoportuno reconocimiento de las‬
                                                                                                 ‭liquidaciones tarifarias del ICE‬
 
@@ -509,7 +509,7 @@ P
          ‭Resoluciones RE-0082-IE-2024 del 27 de noviembre de 2024 y RE-0090-IE-2024 del 12 de diciembre de 2024.‬
 
                                                                                                                                                                                           ‭11‬
-                                                                                                                                        ‭Resultado 3‬
+                                                                                                                                        ‭Resultado 3‬
                                                                                              ‭Inoportuno reconocimiento de las‬
                                                                                                   ‭liquidaciones tarifarias del ICE‬
 
@@ -532,7 +532,7 @@ P
          ‭2024.‬
 
                                                                                                                                                                                              ‭12‬
-                                                                                              ‭Disposiciones‬
+                                                                                              ‭Disposiciones‬
 
 ‭Responsables‬
    ‭●‬ ‭Verny Rojas Vásquez, Gerente de Electricidad del ICE, o a quien en su lugar ocupe el cargo.‬
@@ -572,7 +572,7 @@ P
 ‭párrafo 1.1).‬                                                                                      ‭procedimientos ajustados.‬
 
                                                                                                                                                             ‭13‬
-‭Responsables‬
+‭Responsables‬
  ‭●‬ D ‭ aniel Fernández Sánchez, Director General de Desarrollo de la Regulación de la ARESEP, o a‬
        ‭quien en su lugar ocupe el cargo‬
   ‭●‬ ‭Mario Mora Quirós, Intendente de Energía de la ARESEP, o a quien en su lugar ocupe el cargo.‬
@@ -618,7 +618,7 @@ P
       ‭para‬ ‭resolver‬ ‭lo‬ ‭encontrado.‬ ‭Lo‬ ‭anterior,‬ ‭de‬ ‭acuerdo‬ ‭con‬ ‭lo‬             ‭2026,‬ ‭una‬ ‭certificación‬ ‭en‬
 
                                                                                                                                              ‭14‬
-  ‭ stablecido‬‭en‬‭el‬‭transitorio‬‭único‬‭de‬‭la‬‭Ley‬‭n.°‬‭9573,‬‭artículo‬
+  ‭ stablecido‬‭en‬‭el‬‭transitorio‬‭único‬‭de‬‭la‬‭Ley‬‭n.°‬‭9573,‬‭artículo‬
   e                                                                                                 ‭ onde‬
                                                                                                     d              ‭se‬ ‭acredite‬  ‭la‬
   ‭6‬‭inciso‬‭a)‬‭y‬‭b)‬‭de‬‭la‬‭Ley‬‭n.°‬‭7593,‬‭así‬‭como‬‭la‬‭resolución‬‭n.°‬                   ‭implementación‬‭de‬‭las‬‭acciones‬
@@ -664,7 +664,7 @@ P
                                                                                                          ‭su implementación para 2027.‬
 
                                                                                                                                                         ‭15‬
-‭Responsables‬
+‭Responsables‬
  ‭●‬ ‭Miembros de Junta Directiva de ARESEP, o a quienes en su lugar ocupen el cargo‬
 
                                       ‭Disposiciones‬                                                      ‭Plazo‬
@@ -685,7 +685,7 @@ P
                                                                                                 ‭en el que conste lo resuelto.‬
 
                                                                                                                                          ‭16‬
-                                                     ‭Marco general de la auditoría‬
+                                                     ‭Marco general de la auditoría‬
 
 ‭Fundamentación‬
  ‭ a‬‭CGR‬‭realizó‬‭una‬‭auditoría‬‭de‬‭carácter‬‭especial,‬‭en‬‭el‬‭Instituto‬‭Costarricense‬‭de‬‭Electricidad‬‭(ICE)‬
@@ -735,7 +735,7 @@ P
   ‭Resoluciones RE-0100-JD-2019 y RE-0106-JD-2023.‬ ‭Metodología‬‭para el ajuste‬
 
                                                                                                                                       ‭17‬
-                                                       ‭Marco general de la auditoría‬
+                                                       ‭Marco general de la auditoría‬
 
   ‭ xtraordinario de tarifas del servicio de electricidad producto de variaciones en el‬
   e
@@ -772,4 +772,3 @@ P
 ‭disposiciones y de valorar las responsabilidades correspondientes en caso de incumplimiento.‬
 
                                                                                                                                            ‭18‬
-

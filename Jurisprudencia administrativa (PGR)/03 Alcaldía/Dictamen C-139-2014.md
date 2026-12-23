@@ -277,5 +277,3 @@ Sala Segunda de la Corte Suprema de Justicia voto número 220 de las nueve horas
 
 [9]
 Sala Constitucional de la Corte Suprema de Justicia voto número 2011-07528 de las quince horas y cincuenta y cuatro minutos del catorce de junio del dos mil once.
-
-Ir al menú de pronunciamientos

@@ -104,5 +104,3 @@ Lic. Víctor Bulgarelli Céspedes                  MSc. Silvia 
    Procurador Agrario                                     Área Agraria y Ambiental
 
 VBC/SQC/lfa
-
-Ir al menú de pronunciamientos

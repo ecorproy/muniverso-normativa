@@ -86,5 +86,3 @@ LAR/jlh
 
 [1]
 Procuraduría General de la República, Dictamen C-445-2014 del 03 de diciembre del 2014.
-
-Ir al menú de pronunciamientos

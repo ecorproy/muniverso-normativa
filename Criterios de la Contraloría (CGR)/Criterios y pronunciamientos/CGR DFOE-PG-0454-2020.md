@@ -60,11 +60,7 @@ funciones o competencias, desarrollar diversas instituciones o normar la realida
 estime oportuno y conveniente para una coyuntura histórica, social, económica o política
 determinada” (VSC-2008-18564).
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Servicios Públicos Generales
 
 DFOE-PG-0454
@@ -111,11 +107,7 @@ contempla un Capítulo VII “Reformas de Otras Leyes”, y específicamente el 
 proyecto reforma el artículo 39 de la Ley 7169 “Promoción Desarrollo Científico y Tecnológico y
 Creación del MICYT (Ministerio de Ciencia y Tecnología)” (26/6/1990); quedando como sigue:
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Servicios Públicos Generales
 
 DFOE-PG-0454
@@ -164,11 +156,7 @@ carácter facultativo (“podrá”). Asimismo, se aprecia el aumento considerab
 presupuestario de 100 millones de colones a 1.000 millones de colones y además una
 obligación de aumento anual conforme a la inflación pronosticada por el Banco Central.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Servicios Públicos Generales
 
 DFOE-PG-0454
@@ -222,11 +210,8 @@ ciudadanía.3 Además considerar que en el caso de Conicit; los recursos proveni
 Ver Oficio 13178 (DFOE-AE-0334) de 26 de agosto, 2020.
 Ver oficio Nro. 1890 (DFOE-PG-0068) de 7 de febrero del 2020.
 Oficio Nro. 10180 (DFOE-SOC-0719) de 3 de julio, 2020.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Servicios Públicos Generales
 
 DFOE-PG-0454
@@ -279,11 +264,7 @@ Nro. 19-011540-0007-CO, contra los artículos 5,6,11,14,17,19 y 26 del Título I
 2018 “Ley de Fortalecimiento de las Finanzas Públicas”.
 5
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Servicios Públicos Generales
 
 DFOE-PG-0454
@@ -331,11 +312,7 @@ ejecutar e implementar la estrategia nacional del Gobierno Digital, con la final
 estado eficiente y centrado en el ciudadano, impulsar la Sociedad de la Información y del
 Conocimiento y promover la inclusión por medio del buen uso de las Tecnologías de la
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Servicios Públicos Generales
 
 DFOE-PG-0454
@@ -381,6 +358,3 @@ Archivo
 2020001001-11
 25481 (2020)
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

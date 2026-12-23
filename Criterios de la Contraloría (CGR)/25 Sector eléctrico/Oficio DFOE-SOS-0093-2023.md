@@ -61,7 +61,7 @@ población, la competitividad y desarrollo sostenible de la economía del país,
                                                                                                Contraloría General de la República
                                                           T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                     http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                  División de Fiscalización Operativa y Evaluativa
+                                                  División de Fiscalización Operativa y Evaluativa
                                                      Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0093                                2                                               13 de abril, 2023
@@ -114,7 +114,7 @@ sistema.
                                                                                                Contraloría General de la República
                                                           T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                     http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                   División de Fiscalización Operativa y Evaluativa
+                                                   División de Fiscalización Operativa y Evaluativa
                                                       Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0093                                 3                                               13 de abril, 2023
@@ -165,7 +165,7 @@ que en la optimización de los componentes del SEN se contempla:
                                                                                                 Contraloría General de la República
                                                            T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                      http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                 División de Fiscalización Operativa y Evaluativa
+                                                 División de Fiscalización Operativa y Evaluativa
                                                    Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0093                               4                                              13 de abril, 2023
@@ -218,7 +218,7 @@ ley, cabe reseñar lo determinado por la Contraloría General en recientes estud
                                                                                              Contraloría General de la República
                                                         T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                   http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                            División de Fiscalización Operativa y Evaluativa
+                                                            División de Fiscalización Operativa y Evaluativa
                                                                Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0093                                        5                                                 13 de abril, 2023
@@ -276,7 +276,7 @@ distribuidoras del Grupo ICE y los abonados-productores.
                                                                                                          Contraloría General de la República
                                                                     T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                               http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                  División de Fiscalización Operativa y Evaluativa
+                                                  División de Fiscalización Operativa y Evaluativa
                                                      Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0093                                6                                               13 de abril, 2023
@@ -329,7 +329,7 @@ resaltados a continuación son del texto original):
                                                                                                Contraloría General de la República
                                                           T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                     http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                  División de Fiscalización Operativa y Evaluativa
+                                                  División de Fiscalización Operativa y Evaluativa
                                                     Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0093                               7                                               13 de abril, 2023
@@ -380,7 +380,7 @@ DFOE-SOS-0093                               7                                   
                                                                                               Contraloría General de la República
                                                          T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                    http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                  División de Fiscalización Operativa y Evaluativa
+                                                  División de Fiscalización Operativa y Evaluativa
                                                     Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0093                               8                                               13 de abril, 2023
@@ -432,7 +432,7 @@ DFOE-SOS-0093                               8                                   
                                                                                               Contraloría General de la República
                                                          T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                    http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                  División de Fiscalización Operativa y Evaluativa
+                                                  División de Fiscalización Operativa y Evaluativa
                                                     Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0093                               9                                               13 de abril, 2023
@@ -483,7 +483,7 @@ DFOE-SOS-0093                               9                                   
                                                                                               Contraloría General de la República
                                                          T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                    http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                 División de Fiscalización Operativa y Evaluativa
+                                                 División de Fiscalización Operativa y Evaluativa
                                                    Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0093                              10                                              13 de abril, 2023
@@ -536,7 +536,7 @@ DFOE-SOS-0093                              10                                   
                                                                                              Contraloría General de la República
                                                         T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                   http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                 División de Fiscalización Operativa y Evaluativa
+                                                 División de Fiscalización Operativa y Evaluativa
                                                    Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0093                              11                                              13 de abril, 2023
@@ -586,7 +586,7 @@ DFOE-SOS-0093                              11                                   
                                                                                              Contraloría General de la República
                                                         T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                   http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                  División de Fiscalización Operativa y Evaluativa
+                                                  División de Fiscalización Operativa y Evaluativa
                                                     Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0093                               12                                              13 de abril, 2023
@@ -639,7 +639,7 @@ DFOE-SOS-0093                               12                                  
                                                                                               Contraloría General de la República
                                                          T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                    http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                     División de Fiscalización Operativa y Evaluativa
+                                                     División de Fiscalización Operativa y Evaluativa
                                                        Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0093                                  13                                              13 de abril, 2023
@@ -693,7 +693,7 @@ de la actividad y evaluación de resultados.
                                                                                                  Contraloría General de la República
                                                             T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                       http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                       División de Fiscalización Operativa y Evaluativa
+                                                       División de Fiscalización Operativa y Evaluativa
                                                          Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0093                                   14                                               13 de abril, 2023
@@ -747,7 +747,7 @@ abastecimiento de energía del país, empleando los mecanismos de participación
                                                                                                    Contraloría General de la República
                                                               T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                         http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                              División de Fiscalización Operativa y Evaluativa
+                                                              División de Fiscalización Operativa y Evaluativa
                                                                  Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0093                                          15                                                 13 de abril, 2023
@@ -803,7 +803,7 @@ otorgado por la Ley.
                                                                                                             Contraloría General de la República
                                                                        T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                                  http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                   División de Fiscalización Operativa y Evaluativa
+                                                   División de Fiscalización Operativa y Evaluativa
                                                       Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0093                                 16                                              13 de abril, 2023
@@ -855,7 +855,7 @@ operación y mantenimiento del Sistema Eléctrico Nacional y aprovechando los re
                                                                                                 Contraloría General de la República
                                                            T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                      http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                  División de Fiscalización Operativa y Evaluativa
+                                                  División de Fiscalización Operativa y Evaluativa
                                                      Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0093                                17                                              13 de abril, 2023
@@ -907,7 +907,7 @@ señalado por la Contraloría General en el informe n.o DFOE-AE-IF-15-2016.
                                                                                                Contraloría General de la República
                                                           T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                     http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                         División de Fiscalización Operativa y Evaluativa
+                                                         División de Fiscalización Operativa y Evaluativa
                                                             Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0093                                      18                                               13 de abril, 2023
@@ -961,7 +961,7 @@ que generen si las no firmes no cuentan con el recurso, como sería la falta de 
                                                                                                       Contraloría General de la República
                                                                  T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                            http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                  División de Fiscalización Operativa y Evaluativa
+                                                  División de Fiscalización Operativa y Evaluativa
                                                      Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0093                                19                                              13 de abril, 2023
@@ -1014,7 +1014,7 @@ a esta Ley”
                                                                                                Contraloría General de la República
                                                           T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                     http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                  División de Fiscalización Operativa y Evaluativa
+                                                  División de Fiscalización Operativa y Evaluativa
                                                     Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0093                               20                                              13 de abril, 2023
@@ -1066,7 +1066,7 @@ fecha final para su cumplimiento.
                                                                                               Contraloría General de la República
                                                          T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                    http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                  División de Fiscalización Operativa y Evaluativa
+                                                  División de Fiscalización Operativa y Evaluativa
                                                      Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0093                                21                                              13 de abril, 2023
@@ -1118,7 +1118,7 @@ informáticos necesarios para la óptima operación del Sistema Eléctrico Nacio
                                                                                                Contraloría General de la República
                                                           T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                     http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                           División de Fiscalización Operativa y Evaluativa
+                                                           División de Fiscalización Operativa y Evaluativa
                                                              Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0093                                       22                                                13 de abril, 2023
@@ -1171,7 +1171,7 @@ de la generación y compra de energía eléctrica a privados, n.° DFOE-AE-IF-00
                                                                                                         Contraloría General de la República
                                                                    T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                              http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                                División de Fiscalización Operativa y Evaluativa
+                                                                División de Fiscalización Operativa y Evaluativa
                                                                    Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0093                                           23                                                        13 de abril, 2023
@@ -1218,4 +1218,3 @@ NI: 33685-2022
                                                                                                               Contraloría General de la República
                                                                          T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                                    http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-

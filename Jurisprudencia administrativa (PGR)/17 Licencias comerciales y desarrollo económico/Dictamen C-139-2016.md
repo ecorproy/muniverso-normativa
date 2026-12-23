@@ -118,5 +118,3 @@ Atentamente,
                                                                                   Procurador
 
 EAQ/ybm
-
-Ir al menú de pronunciamientos

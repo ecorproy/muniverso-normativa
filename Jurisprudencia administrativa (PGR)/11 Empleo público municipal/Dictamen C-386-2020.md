@@ -171,5 +171,3 @@ Con fundamento en lo expuesto, esta Procuraduría rinde el dictamen favorable re
                 Procurador
 
 JCMM/mmg
-
-Ir al menú de pronunciamientos

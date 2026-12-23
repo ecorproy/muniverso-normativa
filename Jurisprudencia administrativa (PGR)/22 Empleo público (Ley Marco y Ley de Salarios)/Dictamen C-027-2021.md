@@ -164,5 +164,3 @@ Con fundamento en lo expuesto, este órgano asesor arriba a las siguientes concl
                                                                              Procurador
 
 JCMM/mmg
-
-Ir al menú de pronunciamientos

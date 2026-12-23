@@ -60,7 +60,7 @@ Contraloría General de la República
 T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
 http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0037
@@ -112,7 +112,7 @@ presupuestaria1, es claro que corresponde al SENARA efectuar las consignaciones
 
 Art. 5 inciso a Ley 8131.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0037
@@ -161,7 +161,7 @@ Contraloría General de la República, Oficio N° DFOE-PG-0492 (15830) del 13 de
 haciendo referencia al Informe n.° DFOE-SAF-OS-02-2018
 3
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0037
@@ -207,7 +207,7 @@ Presupuesto Nacional de la República, ya que si al terminar el ejercicio presup
 
 Contraloría General de la República, Oficio N° DFOE-ST-0055-2011 (3075) del 1 de abril de 2011.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0037
@@ -253,7 +253,7 @@ Recordemos que fue el propio legislador el que se encargó de conceptualizar
 ambos tipos de superávit en el artículo 2 de la Ley de Eficiencia en la Administración de
 los Recursos Públicos, Ley N° 9371, al disponer en lo que interesa:
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0037
@@ -304,7 +304,7 @@ presupuestario del Sector Público.
 
 Procuraduría General de la República, Dictamen C-292-2019 del 8 de octubre, 2019.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0037

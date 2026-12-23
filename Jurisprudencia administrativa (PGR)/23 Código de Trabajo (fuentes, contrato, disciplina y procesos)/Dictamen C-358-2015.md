@@ -307,5 +307,3 @@ Procuraduría General de la República, dictamen C-024-2010 del 01 de febrero de
 
 [8]
 Procuraduría General de la República, dictamen C-022-2013 del 25 de febrero del 2013
-
-Ir al menú de pronunciamientos

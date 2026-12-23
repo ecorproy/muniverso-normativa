@@ -113,5 +113,3 @@ Procuradora Adjunta
 PPC/drl/gcc
 
 Código: 15749-2014
-
-Ir al menú de pronunciamientos

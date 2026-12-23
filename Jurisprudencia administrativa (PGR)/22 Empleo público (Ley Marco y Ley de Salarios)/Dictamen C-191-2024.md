@@ -60,5 +60,3 @@ En virtud de ese análisis, se han desarrollado tres requisitos mínimos de admi
 ELR/ysb
 
 Cód. 7767-2024
-
-Ir al menú de pronunciamientos

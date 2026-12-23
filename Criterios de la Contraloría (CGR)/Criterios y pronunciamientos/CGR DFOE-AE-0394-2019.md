@@ -52,11 +52,8 @@ En el artículo 8 de la norma reglamentaria de cita, se establecen los
 requisitos que debe cumplir la consulta, los cuales se cumplen en el presente
 caso. Así, se emite el respectivo dictamen, el cual reviste carácter vinculante
 conforme con el artículo 7 del precitado reglamento.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0394
@@ -101,11 +98,8 @@ Además, el artículo 2 de la citada ley n.° 8847 establece como finalidad
 última del Fondo “…obtener y conservar beneficios sociales, económicos y
 laborales en favor de los trabajadores de la Refinadora Costarricense de Petróleo
 S. A., del Fondo y sus respectivas familias.”
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0394
@@ -152,11 +146,8 @@ de los trabajadores, valga decir, no son públicos”.
 Aunado a la anterior sentencia constitucional, según se desprende del
 Sistema Integrado de Información sobre Planes y Presupuestos (SIPP) que a
 nivel presupuestario los recursos de la transferencia en discusión son
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0394
@@ -202,11 +193,8 @@ Asimismo, son sujetos componentes de la Hacienda Pública, el Estado y los
 demás entes u órganos públicos, estatales o no, y las empresas públicas, así
 como los sujetos de derecho privado, en cuanto administren o custodien fondos
 públicos por cualquier título.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0394
@@ -254,11 +242,7 @@ la violación cometida. También facultará a la Contraloría General de la
 República para ordenar que se imponga la sanción.” (la negrita no es del
 original)
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0394
@@ -305,11 +289,8 @@ dentro de las cuales el inciso a) señala:
 “a) Realizar auditorías o estudios especiales semestralmente, en relación
 con los fondos públicos sujetos a su competencia institucional, incluidos
 fideicomisos, fondos especiales y otros de naturaleza similar. Asimismo,
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0394
@@ -354,11 +335,7 @@ ende, responden a intereses del ámbito privado y particular de dichos
 trabajadores, por lo tanto la Contraloría General de la República, no está facultada
 para fiscalizar su uso.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0394
@@ -396,6 +373,3 @@ Expediente
 2019000572-4
 12128
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

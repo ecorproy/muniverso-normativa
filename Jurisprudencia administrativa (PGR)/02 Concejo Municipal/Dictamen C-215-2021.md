@@ -62,5 +62,3 @@ En cuanto al primer requisito apuntado, hemos indicado que la consulta que se di
 Elizabeth León Rodríguez
 
 Procuradora
-
-Ir al menú de pronunciamientos

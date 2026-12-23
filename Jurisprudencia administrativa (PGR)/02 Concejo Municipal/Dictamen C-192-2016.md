@@ -274,5 +274,3 @@ Berta Marín González
 Procuradora A
 
 BMG/amc
-
-Ir al menú de pronunciamientos

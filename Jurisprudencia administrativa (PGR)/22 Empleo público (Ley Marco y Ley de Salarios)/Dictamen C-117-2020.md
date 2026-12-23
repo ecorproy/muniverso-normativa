@@ -130,5 +130,3 @@ Con fundamento en lo expuesto, ésta Procuraduría arriba a las siguientes concl
 Julio César Mesén Montoya                                     Mariela Villavicencio Suárez
 
             Procurador                                                           Abogada de Procuraduría
-
-Ir al menú de pronunciamientos

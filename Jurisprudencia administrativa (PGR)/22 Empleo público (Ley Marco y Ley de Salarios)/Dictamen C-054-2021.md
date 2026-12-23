@@ -451,5 +451,3 @@ Artículo 27.- No podrán ser despedidos ni trasladados a puestos de clase difer
 
 [7]
 Véase entre otros criterios N° OJ-107-2016 del 8 de setiembre del 2016, dictamen N° C-013-93 de fecha 21 de enero de 1993, dictamen N° C- 194-2016 de fecha 19 de setiembre de 2016 y dictamen N° C-278-2010 de fecha 23 de diciembre 2010.
-
-Ir al menú de pronunciamientos

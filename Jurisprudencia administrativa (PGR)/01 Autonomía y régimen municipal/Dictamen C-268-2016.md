@@ -355,5 +355,3 @@ Procuradora
  “ARTÍCULO 19.- Las fincas inscritas por medio de esta ley quedarán afectadas por las siguientes reservas, sin que haya necesidad de indicarlas en la resolución:
 
 a) Si el fundo es enclavado o tiene frente a caminos públicos, con ancho inferior a veinte metros, estará afecto a las reservas que indica la Ley General de Caminos Públicos. …”. (El destacado es nuestro).
-
-Ir al menú de pronunciamientos

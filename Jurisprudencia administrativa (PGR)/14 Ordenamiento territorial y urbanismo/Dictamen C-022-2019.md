@@ -118,5 +118,3 @@ C.    CONCLUSION
 Jorge Andrés Oviedo Álvarez                                                 Robert William Ramírez Solano
 
     Procurador Adjunto                                                                      Abogado Asistente
-
-Ir al menú de pronunciamientos

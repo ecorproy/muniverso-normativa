@@ -102,5 +102,3 @@ Atentamente,
                             Procurador                                  Abogada de Procuraduría
 
 AAM/EVO/hsc
-
-Ir al menú de pronunciamientos

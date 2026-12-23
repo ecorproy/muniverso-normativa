@@ -78,5 +78,3 @@ Julio Jurado Fernández
 Procurador
 
 JJF/ hhc
-
-Ir al menú de pronunciamientos

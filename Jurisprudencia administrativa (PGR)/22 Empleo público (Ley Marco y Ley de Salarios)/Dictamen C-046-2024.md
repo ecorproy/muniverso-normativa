@@ -60,5 +60,3 @@ Por último, en vista de que el criterio legal que debe acompañar la consulta d
 ELR/ysb
 
 Cód. 1935-2024
-
-Ir al menú de pronunciamientos

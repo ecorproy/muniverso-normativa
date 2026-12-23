@@ -100,5 +100,3 @@ LGBH/sgg
 
 [2]
           Dichos oficios nos fueron suministrados por el mismo Auditor, mediante oficio AI-OF-162-2019, de 4 de setiembre de 2019, erróneamente relacionados con la consulta AI-OF-074-2019, que inadmitimos recientemente por dictamen C-142-2020, op. cit. Y de los cuales guardamos copia en nuestros registros documentales.
-
-Ir al menú de pronunciamientos

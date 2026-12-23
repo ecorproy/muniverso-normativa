@@ -66,7 +66,7 @@ l‭os‬‭artículos‬‭9,‬‭13,‬‭14,‬‭17,‬‭18,‬‭27,‬�
 ‭T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr‬
 ‭http://www.cgr.go.cr/‬‭Apdo. 1179-1000, San José,‬‭Costa Rica‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0548‬
@@ -111,7 +111,7 @@ i‭nformación‬ ‭de‬ ‭diversos‬ t‭ipos‬ ‭por‬ ‭parte‬ ‭
 ‭procedimiento‬‭y‬‭los‬‭requisitos‬‭de‬‭selección,‬‭el‬‭responsable‬‭del‬‭nombramiento,‬‭la‬‭duración‬
 ‭del mandato y política de rotación y los estándares.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0548‬
@@ -169,7 +169,7 @@ l‭a‬‭Junta‬‭Directiva‬‭de‬‭ese‬‭banco,‬‭quien‬‭se�
 ‭(‭‬OECD,2018, p.30‬‭).‬
 ‭Expediente 20-012035-0007-CO.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0548‬
@@ -240,7 +240,7 @@ l‭o‬ ‭que‬ ‭deben‬ ‭revelarse‬ ‭estas‬ ‭actividades‬ ‭
 ‭el‬ ‭de‬ l‭os‬ i‭ngresos‬ ‭probables.‬ ‭La‬ ‭Administración‬ ‭Pública,‬ ‭en‬ ‭sentido‬ ‭amplio,‬ ‭observará‬ l‭as‬ ‭reglas‬
 ‭anteriores para dictar sus presupuestos”.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0548‬
@@ -295,7 +295,7 @@ i‭mportante‬‭que‬‭de‬‭acuerdo‬‭a‬‭las‬‭funciones‬‭
 ‭Principio‬ ‭2‬ ‭de‬ ‭COSO‬ ‭-‬ ‭Comité‬‭de‬‭Organizaciones‬‭Patrocinadoras‬‭de‬‭la‬‭Comisión‬‭Treadway‬‭(por‬‭sus‬
 ‭siglas en inglés: Committee of Sponsoring Organizations of the Tradeway Commission)‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0548‬
@@ -353,7 +353,7 @@ i‭ndica‬‭que,‬‭los‬‭miembros‬‭externos‬‭e‬‭internos‬
 ‭International Monetary Fund‬‭(2020)‬
 ‭(‬‭KPMG,2017‬‭) y (‬‭KPMG,2021‬‭) y (‬‭KPMG, 2023‬‭).‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0548‬
@@ -403,7 +403,7 @@ l‭egal y técnico; y podría potenciar la materialización de algunos riesgos 
 ‭tramitadora‬ ‭de‬ ‭requerimientos‬ ‭documentales‬ ‭o‬ ‭similares,‬ ‭ya‬ ‭que‬ ‭el‬ ‭ejercicio‬ ‭de‬ ‭esa‬
 ‭actividad‬‭no‬‭genera‬‭ningún‬‭valor‬‭agregado,‬‭al‬‭no‬‭existir‬‭un‬‭análisis‬‭por‬‭parte‬‭de‬‭la‬‭auditoría‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0548‬
@@ -454,7 +454,7 @@ i‭ncerteza sobre las mejoras pretendidas.‬
 ‭cambiario,‬ i‭ncluyendo‬ l‭os‬ ‭montos‬ ‭de‬ l‭as‬ ‭compras‬ ‭y‬ ‭ventas‬ ‭de‬ ‭divisas,‬ ‭así‬ ‭como‬ l‭a‬
 ‭publicación de un informe sobre la evolución de la economía en el semestre anterior.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0548‬

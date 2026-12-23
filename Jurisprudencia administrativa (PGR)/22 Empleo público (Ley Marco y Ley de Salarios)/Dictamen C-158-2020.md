@@ -196,5 +196,3 @@ Julio César Mesén Montoya                          �
             Procurador                                                             Abogada de Procuraduría
 
 JCMM/mvs/mmg
-
-Ir al menú de pronunciamientos

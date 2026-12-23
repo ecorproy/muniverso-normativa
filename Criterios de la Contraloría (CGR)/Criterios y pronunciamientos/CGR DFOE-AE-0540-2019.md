@@ -65,6 +65,3 @@ Ce: Despacho Contralor
 Expediente (G 2019001525-24)
 Ni: 31811
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

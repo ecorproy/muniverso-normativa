@@ -213,5 +213,3 @@ LGBH/ymd
 
 [3]
           Ya ésta Procuraduría, en su dictamen C-277-2019, del 20 de setiembre del 2019 (reiterado, en lo que aquí interesa, en el C-322-2019 del 5 de noviembre del 2019 y en el C-032-2020 del 31 de enero del 2020) analizó la forma en que debe aplicarse la figura de la dedicación exclusiva en el sector público, según lo dispuesto en los artículos 28 y siguientes de la Ley de Salarios de la Administración Pública, reformada por la Ley de Fortalecimiento de las Finanzas Públicas.
-
-Ir al menú de pronunciamientos

@@ -185,5 +185,3 @@ C.C.: Departamento de Relaciones de Trabajo,
 Ministerio de Trabajo y Seguridad Social
 
 Autoridad Presupuestaria
-
-Ir al menú de pronunciamientos

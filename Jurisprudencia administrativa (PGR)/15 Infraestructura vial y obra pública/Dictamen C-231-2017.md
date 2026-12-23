@@ -256,5 +256,3 @@ Atento se suscribe;
                                                                        Procurador Adjunto.
 
 JOA/gcga
-
-Ir al menú de pronunciamientos

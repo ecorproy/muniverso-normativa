@@ -253,5 +253,3 @@ Al respecto, consideramos necesario citar los siguientes conceptos relevantes, l
 “Descenso: “… el paso de un servidor regular de un puesto a otro de nivel salarial inferior”. (Art. 3, t) del RESC)
 
 “Traslado: “… el paso de un servidor regular de un puesto a otro del mismo nivel salarial”. (Art. 3, u) del RESC)
-
-Ir al menú de pronunciamientos

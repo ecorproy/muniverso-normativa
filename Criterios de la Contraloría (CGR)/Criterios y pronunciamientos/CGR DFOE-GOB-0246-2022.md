@@ -60,11 +60,7 @@ Por oficio n.° AL-CPAS-0297-2021 de fecha 9 de setiembre de 2021, se solicitó 
 RECONOCIMIENTO DE LA TRIPLE FUNCIONALIDAD EMPRESARIAL EN SOCIEDADES
 ANÓNIMAS”. Siendo en su momento emitido en relación el oficio n.° 14970 (DFOE-GOB-0237)
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -110,11 +106,7 @@ afectación fiscal por la disminución que implica en el impuesto a pagar; es im
 señores Legisladores puedan considerar el ponderar la posición o criterio de la Dirección
 General de Tributación en relación, siendo materia de su competencia.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -158,6 +150,3 @@ G:
 Exp: CGR-PLEY-2022003243
 NI: 11785 (2022)
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

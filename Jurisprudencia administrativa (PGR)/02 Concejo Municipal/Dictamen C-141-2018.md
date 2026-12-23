@@ -122,5 +122,3 @@ Con fundamento en lo expuesto, esta Procuraduría arriba a las siguientes conclu
                                                                      Procurador de Hacienda
 
 JCMM/amc
-
-Ir al menú de pronunciamientos

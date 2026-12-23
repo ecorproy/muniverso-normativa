@@ -112,5 +112,3 @@ Cabanellas (GUILLERMO) “Contrato de Trabajo”, Vol. III, Bibliográfica Ameba
 
 [3]
 En el mismo sentido, véase entre otros, los dictámenes C-194-83, C-124-85, C-236-85, C-182-2005, C-307-2006).
-
-Ir al menú de pronunciamientos

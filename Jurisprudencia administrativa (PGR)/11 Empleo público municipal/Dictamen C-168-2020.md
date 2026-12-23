@@ -122,5 +122,3 @@ Jorge Andrés Oviedo Álvarez
 Procurador Adjunto
 
 JAOA/rrs/dsa
-
-Ir al menú de pronunciamientos

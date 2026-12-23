@@ -62,11 +62,8 @@ Impuesto al Valor Agregado, mediante la inclusión de un párrafo en el que se e
 
 Pareciera referirse al tratamiento como prestación de servicios que dispone la norma, a la
 transmisión de los derechos de llave, según artículo 2 numeral 2 b) de la ley 6826 y sus reformas.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de las Finanzas Públicas
 
@@ -117,11 +114,8 @@ desde el inicio de operaciones.
 Si bien la exoneración se introdujo mediante moción durante el trámite legislativo, originalmente el
 proyecto de ley otorgaba una tarifa reducida del 5%, con la redacción que posteriormente se aprobó
 en carácter de exoneración.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de las Finanzas Públicas
 
@@ -174,6 +168,3 @@ La exoneración actualmente alcanza a las micro y pequeñas empresas, según art
 A partir del 1° de enero de 2022, el salario base mencionado se fijó en la suma de ¢462.200,00.
 http://www.pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_norma_observaciones.aspx?param1=NRO&nVal
 or1=&nValor2=5027&nValor3=96389&strTipM=O
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

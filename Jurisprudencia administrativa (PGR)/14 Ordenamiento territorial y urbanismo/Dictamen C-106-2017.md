@@ -112,5 +112,3 @@ De Usted, atentamente,
                 Procuradora                                           Abogada de Procuraduría
 
             GSM/ELR/cav
-
-Ir al menú de pronunciamientos

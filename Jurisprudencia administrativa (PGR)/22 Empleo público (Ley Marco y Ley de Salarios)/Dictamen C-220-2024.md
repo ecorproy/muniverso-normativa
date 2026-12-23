@@ -240,5 +240,3 @@ Refiriéndose al pago por “servicios especiales”, el Clasificador por Objeto
 
 [12]
 Valga precisar que según lo regula el artículo 127 del Código Municipal: “ (…) Para los efectos de este artículo, son funcionarios interinos los nombrados para cubrir las ausencias temporales de los funcionarios permanentes, contratados por la partida de suplencias o por contratos para cubrir necesidades temporales de plazo fijo u obra determinada y amparada a las partidas de sueldos por servicios especiales o jornales ocasionales. (…)”. (El subrayado es suplido)
-
-Ir al menú de pronunciamientos

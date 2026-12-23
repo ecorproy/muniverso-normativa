@@ -30,7 +30,7 @@ Autoridad Reguladora de los Servicios Públicos
                                                                        el 3 de marzo de 2026 en visita de campo.
 
                                                                                                                   1
-                                                       Resumen Ejecutivo
+                                                       Resumen Ejecutivo
 ¿Qué auditamos?
   agestióndelInstitutoCostarricensedeElectricidad(ICE)paraplanificar,ejecutarproyectosyasegurar
  L
@@ -70,7 +70,7 @@ desempeño del servicio eléctrico.
 inmediatas.
 
                                                                                                                              2
-                                                                                                        Contexto
+                                                                                                        Contexto
        Qué papel juega la
       ¿                                       s olicitudesdeconexiónylosestudiostécnicos
                                                delsistema,conelfindeidentificarlasnuevas
@@ -147,7 +147,7 @@ inmediatas.
         de Nicoya.                                                                    la Ley n.° 8345.
 
                                                                                                                                                           3
-              Conclusión CGR
+              Conclusión CGR
 
   a gestión para planificar, ejecutar proyectos y asegurar la
  L
@@ -201,7 +201,7 @@ aspectos técnicos, metodológicos y tarifarios.
 competitividad y la descarbonización del país.
 
                                                                                         4
-                                                                                             Resultado 1
+                                                                                             Resultado 1
                                Retrasos en los proyectos de transmisión afectan el
                                           desarrollo del Sistema Eléctrico Nacional
 
@@ -251,7 +251,7 @@ competitividad y la descarbonización del país.
                    plazo de 507 días y se incrementara el costo de los equipos principales importados.
 
                                                                                                                                             5
-                                                                                             Resultado 1
+                                                                                             Resultado 1
                               Retrasos en los proyectos de transmisión afectan el
                                          desarrollo del Sistema Eléctrico Nacional
           Figura 2
@@ -283,7 +283,7 @@ competitividad y la descarbonización del país.
                 contrataciones, inspecciones y trabajos adicionales durante la ejecución.
 
                                                                                                                                           6
-                                                                                       Resultado 1
+                                                                                       Resultado 1
                               Retrasos en los proyectos de transmisión afectan el
                                          desarrollo del Sistema Eléctrico Nacional
  1.8. Además, enelproyectoRefuerzodeTransmisiónyDistribuciónLaCruzEtapa1,sibien
@@ -332,7 +332,7 @@ competitividad y la descarbonización del país.
              de inversión. En este sentido, una reorganización de la Gerencia de Electricidad
 
                                                                                                                                   7
-                                                                                         Resultado 1
+                                                                                         Resultado 1
                                 Retrasos en los proyectos de transmisión afectan el
                                            desarrollo del Sistema Eléctrico Nacional
           implementada en 20214, requirió precisionesposterioressobreladistribucióndefuncionesy
@@ -381,7 +381,7 @@ competitividad y la descarbonización del país.
       Aprobada por el Consejo Directivo en la Sesión 6438 del 19 de marzo de 2021.
 
                                                                                                                                     8
-                                                                                                                  Resultado 2
+                                                                                                                  Resultado 2
                                   Dificultades para establecer nuevas conexiones a la red
                                                                    de transmisión eléctrica
 
@@ -442,7 +442,7 @@ competitividad y la descarbonización del país.
                      05/06/2026.
 
                                                                                                                                                                         9
-                                                                                           Resultado 2
+                                                                                           Resultado 2
                              Dificultades para establecer nuevas conexiones a la red
                                                               de transmisión eléctrica
            jecución de obras de infraestructura y, en el caso de la conexión en alta tensión, la
@@ -496,7 +496,7 @@ competitividad y la descarbonización del país.
         a Supuestos Macroeconómicos y Tecnológicos”.
 
                                                                                                                                      10
-                                                                                               Resultado 2
+                                                                                               Resultado 2
                             Dificultades para establecer nuevas conexiones a la red
                                                              de transmisión eléctrica
          atos,ladigitalización,lainteligenciaartificialyunaelectrificaciónmásaceleradadeltransporte
@@ -544,7 +544,7 @@ competitividad y la descarbonización del país.
               reglamento técnico AR-RT-POASEN reduce los plazos de atención.
 
                                                                                                                                              11
-                                                                                                Resultado 3
+                                                                                                Resultado 3
                              Rezago en la implementación del modelo de servicios
                                                                        auxiliares
 
@@ -596,7 +596,7 @@ competitividad y la descarbonización del país.
             Resolución RE-0240-RG-2026 del 29 de julio de 2026.
 
                                                                                                                                               12
-                                                                                          Resultado 3
+                                                                                          Resultado 3
                         Rezago en la implementación del modelo de servicios
                                                                   auxiliares
 3.4. La Intendencia de Energía de la ARESEP formalizó la apertura del expediente ET-086-2026
@@ -643,7 +643,7 @@ competitividad y la descarbonización del país.
           ineficiencias.
 
                                                                                                                                        13
-                                                   Disposiciones
+                                                   Disposiciones
 
 Responsables
          ● A
@@ -700,7 +700,7 @@ Responsables
    1.16).
 
                                                                                                                                          14
-                                                 Disposiciones
+                                                 Disposiciones
 
                                   Disposiciones                                                     Plazo
 
@@ -746,7 +746,7 @@ Nacional.
 1.16).
 
                                                                                                                                     15
-                                               Disposiciones
+                                               Disposiciones
 
          ● A
               l señor Kenneth Lobo Méndez, en su calidad de Director de Planificación y Sostenibilidad
@@ -788,7 +788,7 @@ párrafos 2.1 al 2.11).                                                         
                                                                                                mecanismos.
 
                                                                                                                                  16
-                                               Disposiciones
+                                               Disposiciones
 
                                      Disposiciones                                                    Plazo
 
@@ -832,7 +832,7 @@ a 2.11).
                                                                                                  disposiciones metodológicas.
 
                                                                                                                                  17
-                                               Disposiciones
+                                               Disposiciones
    ● A
         l señor Julio Matamoros Alfaro, en su calidad de Jefe de la DivisiónOperaciónyControldel
        Sistema Eléctrico delICE,alseñorMarioMoraQuirós,ensucalidaddeIntendentedeEnergía
@@ -887,7 +887,7 @@ su asignación proporcional entre quienes lo usan.                              
 del reglamento técnico AR-RT-SASEN. (Ver párrafos 3.1 al 3.9).
 
                                                                                                                                           18
-                                                              arco general de
+                                                              arco general de
                                                              M
                                                              la auditoría
  Fundamentación
@@ -937,7 +937,7 @@ Ley de Adquisiciones, Expropiaciones y Servidumbres del ICE, n.° 6313          
 Ley General de Control Interno, n.° 8292                                                                 13, 14 y 15
 
                                                                                                                                   19
-                                                               arco general de
+                                                               arco general de
                                                               M
                                                               la auditoría
 
@@ -992,7 +992,7 @@ Norma INTE/ISO 21502:2020 Gestión de proyectos, programas y portafolios
        Agustín Murillo Fallas, Jefe de la División Transmisión; Jaime González Mora, Coordinador
 
                                                                                                                                     20
-                                                             arco general de
+                                                             arco general de
                                                             M
                                                             la auditoría
  estióndeDesempeñoOperativo;DiegoCamposGarcía,CoordinadordeConstrucción;Sofía
@@ -1032,4 +1032,3 @@ laLeyOrgánicadelaContraloríaGeneraldelaRepúblican.°7428,yelartículo12inciso
        correspondientes en caso de incumplimiento.
 
                                                                                                                                  21
-

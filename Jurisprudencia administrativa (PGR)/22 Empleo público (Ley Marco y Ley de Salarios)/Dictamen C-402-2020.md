@@ -138,5 +138,3 @@ Alonso Arnesto Moya
 Procurador
 
 AAM/hsc
-
-Ir al menú de pronunciamientos

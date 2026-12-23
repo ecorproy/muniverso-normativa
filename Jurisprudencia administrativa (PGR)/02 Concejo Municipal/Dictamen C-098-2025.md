@@ -184,5 +184,3 @@ Procurador Adjunto
 Dirección de la Función Pública
 
 LGBH/ymd
-
-Ir al menú de pronunciamientos

@@ -147,5 +147,3 @@ LAR/jlh
 
 [2]
 Procuraduría General de la República, Dictamen número C-260-2013 del 22 de noviembre de 2013
-
-Ir al menú de pronunciamientos

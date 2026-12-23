@@ -221,5 +221,3 @@ Convenio que según se indica en el criterio jurídico no tiene ratificación po
 
 [3]
 Sentencia que fue citada en el criterio jurídico n° ASJU-087-22, del 07 de marzo del 2022, suscrito por el Licenciado José Pablo Rodríguez Rojas y que sirvió de fundamento a lo ahí concluido.
-
-Ir al menú de pronunciamientos

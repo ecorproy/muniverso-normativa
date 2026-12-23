@@ -100,5 +100,3 @@ Con base en lo ya expuesto, la Municipalidad se encuentra facultada para requeri
 Elizabeth León Rodríguez                            Sandra Paola Ross Varela
 
 Procuradora                                                 Abogada
-
-Ir al menú de pronunciamientos

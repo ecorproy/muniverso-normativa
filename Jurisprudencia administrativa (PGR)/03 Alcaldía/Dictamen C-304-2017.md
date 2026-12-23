@@ -265,5 +265,3 @@ Ver Voto N° 5445-99 de las 14:30 horas del 14 de julio de 1999 y N° 13577-2007
 
 [iii]
 Al respecto puede consultarse los dictámenes C-048-2004, C- 253-2009, C-028-2010  y C- 321-2011, entre otros.
-
-Ir al menú de pronunciamientos

@@ -58,5 +58,3 @@ En virtud de la trascendencia que para una institución puede tener un dictamen 
 Elizabeth León Rodríguez
 
 Procuradora
-
-Ir al menú de pronunciamientos

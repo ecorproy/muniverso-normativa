@@ -124,5 +124,3 @@ LGBH/sgg
 
 [4]
           Véase al respecto la sentencia No. 89-2014-I de las 11:30 hrs, del 8 de diciembre de 2014, del Tribunal Procesal Contencioso Administrativo, Sección Cuarta.
-
-Ir al menú de pronunciamientos

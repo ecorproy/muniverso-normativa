@@ -139,5 +139,3 @@ Al respecto pueden consultarse los dictámenes C-194-1994, C-145-1999, C-151-200
 
 [2]
 Al respecto, véase Dictamen # 461 de 14 de noviembre del 2006 y sentencia de la Sala Segunda de la Corte Suprema de Justicia, # 368-2006 de las 14:10 horas de 23 de mayo del 2006.
-
-Ir al menú de pronunciamientos

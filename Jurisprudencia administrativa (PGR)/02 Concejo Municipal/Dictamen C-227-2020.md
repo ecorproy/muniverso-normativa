@@ -108,5 +108,3 @@ Jorge Andrés Oviedo Álvarez                          
 Procurador Adjunto                                                           Abogado Asistente
 
 JAOA/RWRS/jce
-
-Ir al menú de pronunciamientos

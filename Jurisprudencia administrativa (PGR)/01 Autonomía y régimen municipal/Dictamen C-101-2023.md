@@ -226,5 +226,3 @@ Procuradora                                   
 SPC/AZL/cpb
 
 C: Presidente Ejecutivo del AyA.
-
-Ir al menú de pronunciamientos

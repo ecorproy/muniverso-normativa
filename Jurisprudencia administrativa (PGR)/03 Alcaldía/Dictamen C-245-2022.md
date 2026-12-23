@@ -148,5 +148,3 @@ AAM/hsc
 
 [1]
 Ver CALVO ORTEGA, Rafael; CALVO VÉRGEZ, Juan. Curso de Derecho Financiero. Navarra: Aranzadi, 23.ª ed., 2019, p.170.
-
-Ir al menú de pronunciamientos

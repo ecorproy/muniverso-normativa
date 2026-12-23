@@ -78,5 +78,3 @@ MSc. Luis Guillermo Bonilla Herrera
 PROCURADOR
 
 LGBH/gvv
-
-Ir al menú de pronunciamientos

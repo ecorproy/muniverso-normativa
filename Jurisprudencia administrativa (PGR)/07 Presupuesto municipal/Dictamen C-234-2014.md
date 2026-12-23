@@ -110,5 +110,3 @@ Atentamente,
 Dra. Magda Inés Rojas Chaves
 
 PROCURADORA GENERAL ADJUNTA
-
-Ir al menú de pronunciamientos

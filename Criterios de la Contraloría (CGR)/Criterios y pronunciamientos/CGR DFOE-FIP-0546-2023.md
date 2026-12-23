@@ -69,7 +69,7 @@ descargado: "2026-12-23"
 ‭T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr‬
 ‭http://www.cgr.go.cr/‬ ‭Apdo. 1179-1000, San José,‬‭Costa Rica‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 ‭__________________________________________________________________________________________________‬
 
@@ -139,7 +139,7 @@ i‭nstitucional.‬
 ‭Administración‬‭Activa,‬‭como‬‭por‬‭ejemplo‬‭revisar‬‭si‬‭las‬‭firmas‬‭digitales‬‭son‬‭válidas‬‭así‬‭como‬
 l‭a‬ ‭plantilla‬ ‭a‬ ‭utilizar‬ ‭para‬ l‭as‬ ‭actas.‬ ‭Esto,‬‭debido‬‭a‬‭que‬‭sí‬‭se‬‭revisan‬‭aspectos‬‭de‬‭forma,‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 ‭__________________________________________________________________________________________________‬
 
@@ -192,7 +192,7 @@ i‭nquietud planteada en la consulta por usted remitida.‬
 ‭Ley‬ ‭General‬ ‭de‬ ‭Control‬ I‭nterno,‬ ‭N.°‬ ‭8292,‬ ‭establece‬ ‭que‬ ‭corresponde‬‭al‬‭Auditor‬‭Interno‬
 ‭“Autorizar‬ ‭mediante‬ ‭razón‬ ‭de‬ ‭apertura,‬ l‭os‬ l‭ibros‬ ‭de‬ ‭contabilidad‬ ‭y‬ ‭de‬ ‭actas‬ ‭que‬ ‭deben‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 ‭__________________________________________________________________________________________________‬
 
@@ -242,7 +242,7 @@ i‭nstitución,‬ ‭sin‬ ‭embargo‬ t‭al‬ ‭y‬ ‭como‬ ‭se�
 ‭18‬ ‭de‬ ‭octubre‬ ‭de‬ ‭2012,‬ i‭nicialmente,‬ l‭a‬ ‭normativa‬ ‭que‬ ‭regulaba‬ ‭el‬ ‭ejercicio‬ ‭de‬ ‭dicha‬
 ‭competencia,‬‭sea‬‭el‬‭“Manual‬‭sobre‬‭Normas‬‭Técnicas‬‭que‬‭deben‬‭observar‬‭las‬‭unidades‬‭de‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 ‭__________________________________________________________________________________________________‬
 
@@ -298,7 +298,7 @@ i‭nstitucional,‬ ‭así‬ ‭como‬ ‭que‬ ‭esa‬ i‭nformación�
 ‭Emitidas mediante Resolución N.° 9, de las 9 horas‬‭del 26 de enero de 2009. Publicadas en La Gaceta N.° 26 del 6 de‬
 ‭febrero de 2009.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 ‭__________________________________________________________________________________________________‬
 
@@ -344,7 +344,7 @@ l‭a competencia no implique una afectación al plan de trabajo de la Auditorí
 
 ‭Oficio DJ-0179-2019 (2002), del 13 de febrero de‬‭2019.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 ‭__________________________________________________________________________________________________‬
 

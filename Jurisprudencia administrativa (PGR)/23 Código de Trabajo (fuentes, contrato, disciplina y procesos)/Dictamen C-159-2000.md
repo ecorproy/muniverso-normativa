@@ -150,5 +150,3 @@ Licda. Luz Marina Gutiérrez Porras              Licda. Milena Alvar
 Procuradora II a.i.                                          Abogada de Procuraduría
 
 LGP/MAM/gvv
-
-Ir al menú de pronunciamientos

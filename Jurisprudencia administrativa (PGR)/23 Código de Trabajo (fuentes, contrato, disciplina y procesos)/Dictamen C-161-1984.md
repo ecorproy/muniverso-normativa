@@ -76,5 +76,3 @@ De Ud. muy atentamente,
 Licda. Magda Inés Rojas Chaves
 
 PROCURADURIA ADJUNTA
-
-Ir al menú de pronunciamientos

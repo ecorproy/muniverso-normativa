@@ -287,5 +287,3 @@ De usted con toda consideración, suscribe atentamente,
 Andrea Calderón Gassmann
 
 Procuradora
-
-Ir al menú de pronunciamientos

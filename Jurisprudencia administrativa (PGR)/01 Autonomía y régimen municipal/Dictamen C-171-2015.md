@@ -89,5 +89,3 @@ Con fundamento en lo expuesto, la consulta no es admisible.
                                                                                 Jorge Andrés Oviedo Alvarez
 
                                                                                 Procurador Adjunto
-
-Ir al menú de pronunciamientos

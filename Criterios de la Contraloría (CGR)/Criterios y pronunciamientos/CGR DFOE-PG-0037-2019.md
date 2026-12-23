@@ -59,11 +59,8 @@ Diario, Mayor e Inventarios y Balances?
 4. De ser positiva la respuesta a la pregunta anterior -es decir que los
 registros y reportes puedan reemplazar los referidos libros contables- se
 podría dar por cumplida la competencia encomendada a las Auditorías
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0037
@@ -114,11 +111,7 @@ Ley n.° 8454, hacen referencia a que las instituciones utilicen medios electró
 lograr dicha equivalencia se deben considerar elementos como: inalterabilidad, integridad y la
 preservación de la información, además del acceso a consulta.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0037
@@ -165,11 +158,7 @@ Hacienda Pública. Asimismo, debe plantearse en términos generales, sin que se 
 Órgano Consultivo a la resolución de circunstancias concretas propias del ámbito de decisión
 del sujeto consultante, o que atañen a la situación jurídica del gestionante.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0037
@@ -214,11 +203,7 @@ modo de referencia los oficios 11081 (DFOE-ST-0074) del 18 de octubre de 2012, 4
 (DFOE-ST-0049) del 17 de julio de 2015; los cuales pueden ser revisados en relación a lo que
 de seguido se procederá a señalar.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0037
@@ -269,11 +254,7 @@ pertinentes, es un asunto de exclusiva responsabilidad de la administración act
 Auditorías Internas, conforme con las competencias que les corresponden a ambas partes,
 según lo previsto en el ordenamiento jurídico y técnico que rige la materia.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0037
@@ -322,11 +303,7 @@ sistema de control interno, así como tomar las medidas correspondientes para qu
 sean extendidos, modificados y cambiados, cuando resulte necesario y de modo que no afecte
 el sistema de control interno.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0037
@@ -373,11 +350,7 @@ se comprueba entre otros, que el libro realmente se haya utilizado para lo que f
 se encuentre completo; completándose el ciclo y dándose seguridad razonable a los usuarios
 en cuanto a que el libro es el original y que su contenido es el oficial.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0037
@@ -424,11 +397,7 @@ General de Control Interno, lo contenido en la normativa emitida por Contralorí
 como aquellas disposiciones que se encuentren en la normativa interna que haya emitido cada
 administración.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0037
@@ -478,6 +447,3 @@ G: 2018003868-1
 Exp: CGR-CO-2018007647
 NI: 30993 (2018)
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

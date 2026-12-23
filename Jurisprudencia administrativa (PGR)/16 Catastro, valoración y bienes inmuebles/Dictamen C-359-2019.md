@@ -112,5 +112,3 @@ Licdo. Juan Luis Montoya Segura                        �
 JLM/evo
 
 Código:9962-2018
-
-Ir al menú de pronunciamientos

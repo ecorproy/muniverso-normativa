@@ -128,5 +128,3 @@ Procuradora adjunta
 Dirección de la Función Pública
 
 YAV/hcm
-
-Ir al menú de pronunciamientos

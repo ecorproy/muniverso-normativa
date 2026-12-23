@@ -88,5 +88,3 @@ Las regulaciones que dicten las municipalidades relativas a la instalación de i
                         Procurador Agrario                                        Abogada de Procuraduría
 
 VBC/NAP/hga
-
-Ir al menú de pronunciamientos

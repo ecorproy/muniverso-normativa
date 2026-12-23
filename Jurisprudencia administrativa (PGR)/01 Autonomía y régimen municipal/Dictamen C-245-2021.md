@@ -89,5 +89,3 @@ Con toda consideración suscribe atentamente;
 JLMS/bba
 
 Código N°6427-2020
-
-Ir al menú de pronunciamientos

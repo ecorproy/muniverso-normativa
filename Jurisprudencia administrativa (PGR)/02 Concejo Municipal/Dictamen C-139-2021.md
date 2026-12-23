@@ -104,5 +104,3 @@ Atentamente,
 Silvia Patiño Cruz
 
 Procuradora
-
-Ir al menú de pronunciamientos

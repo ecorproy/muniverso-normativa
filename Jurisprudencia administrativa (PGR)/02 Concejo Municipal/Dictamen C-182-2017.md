@@ -124,5 +124,3 @@ Que culminó con la aprobación de la Ley Nº 8773 de 1 de setiembre de 2009.
 
 [6]
 Valga acotar, conforme lo hemos señalado de forma reiterada en diferentes dictámenes (C-114-2005 del 18 de marzo del 2005, C-047-2008 del 15 de febrero del 2008, C-248-2010 del 6 de diciembre del 2010, C-137-2010 de fecha 13 de julio del 2010, C-303-2015 del 11 de noviembre del 2015 y C-220-2015 del 13 de agosto del 2015, entre otros), los funcionarios contratados por el Comité Cantonal de Deportes (salvo los miembros de la Junta Directiva del Comité) son funcionarios municipales, sujetos al régimen estatutario creado al efecto. Bajo esta inteligencia, les resulta de aplicación lo dispuesto en el Código Municipal a efectos de regular las relaciones de empleo del personal municipal.
-
-Ir al menú de pronunciamientos

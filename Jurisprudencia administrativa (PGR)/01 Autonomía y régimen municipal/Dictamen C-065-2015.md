@@ -162,5 +162,3 @@ En relación con el párrafo que precede, es claro que si el recargo de funcione
                                                                        Procuradora
 
 BMG/gcga
-
-Ir al menú de pronunciamientos

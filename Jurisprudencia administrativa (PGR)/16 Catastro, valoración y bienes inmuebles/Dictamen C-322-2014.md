@@ -148,5 +148,3 @@ Procurador Tributario
 JLMS/Kjm
 
 Código N° 21445-2012
-
-Ir al menú de pronunciamientos

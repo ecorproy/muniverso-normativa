@@ -103,5 +103,3 @@ GBH/ymd
 
 [1]
           Véase que los ordinales 1 del Estatuto Autónomo de Servicio de la Defensoría de los Habitantes y 18 del propio Reglamento de Carrera Profesional de esa institución, por la autonomía, independencia y en especial por la auto integración del Derecho Administrativo respecto de otras ramas del derecho (art. 9.1 LGAP), en lo no previsto de forma especial, remiten de forma expresa a las regulaciones y prácticas administrativas establecidas para la Carrera Profesional en el Sector Público; más concretamente las existentes en el ámbito del Estatuto de Servicio Civil.
-
-Ir al menú de pronunciamientos

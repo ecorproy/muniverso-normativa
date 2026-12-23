@@ -56,11 +56,7 @@ contado a partir del momento de la vacante. El plazo podrá prorrogarse por
 otros tres meses, por razones debidamente acreditadas en el expediente que
 se confeccione al efecto.´/ (…)"
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0306
@@ -106,7 +102,7 @@ ingresadas como parte del ejercicio de la competencia consultiva.
 
 T:. (506) 2501 8000 F:. (506) 2501 8100 C: contraloria.general@cgr.go.cr S: http://www.cgr.go.cr Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0306
@@ -153,7 +149,7 @@ consultante en la toma de sus decisiones.
 
 T:. (506) 2501 8000 F:. (506) 2501 8100 C: contraloria.general@cgr.go.cr S: http://www.cgr.go.cr Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0306
@@ -197,7 +193,7 @@ jurídico y técnico aplicable.
 
 T:. (506) 2501 8000 F:. (506) 2501 8100 C: contraloria.general@cgr.go.cr S: http://www.cgr.go.cr Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0306
@@ -238,7 +234,7 @@ la institución.”
 
 T:. (506) 2501 8000 F:. (506) 2501 8100 C: contraloria.general@cgr.go.cr S: http://www.cgr.go.cr Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0306
@@ -281,7 +277,7 @@ Control Interno institucional.
 
 T:. (506) 2501 8000 F:. (506) 2501 8100 C: contraloria.general@cgr.go.cr S: http://www.cgr.go.cr Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0306
@@ -321,7 +317,7 @@ estimen pertinentes.
 
 T:. (506) 2501 8000 F:. (506) 2501 8100 C: contraloria.general@cgr.go.cr S: http://www.cgr.go.cr Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0306
@@ -370,7 +366,7 @@ con el jerarca institucional.
 
 T:. (506) 2501 8000 F:. (506) 2501 8100 C: contraloria.general@cgr.go.cr S: http://www.cgr.go.cr Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-0306

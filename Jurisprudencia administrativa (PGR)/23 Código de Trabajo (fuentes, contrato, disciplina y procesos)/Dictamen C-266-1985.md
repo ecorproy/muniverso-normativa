@@ -163,5 +163,3 @@ De Ud. y los señores Miembros de Junta Directiva muy atentamente.
 Licda. Mercedes Solórzano Sáenz.
 
 Procuradora Administrativa
-
-Ir al menú de pronunciamientos

@@ -74,5 +74,3 @@ Sin otro particular,
  Área de la Función Pública
 
  LGBH/vhv
-
-Ir al menú de pronunciamientos

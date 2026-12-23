@@ -130,5 +130,3 @@ Procuradora
 HELLENGA
 
 C:
-
-Ir al menú de pronunciamientos

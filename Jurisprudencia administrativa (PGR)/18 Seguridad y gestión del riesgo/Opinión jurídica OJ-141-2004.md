@@ -262,4 +262,3 @@ MIRCH/mvc
 
 Copia: Ing. Johnny Araya Monge
 Alcalde de San José
-Ir al menú de pronunciamientos

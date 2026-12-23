@@ -176,5 +176,3 @@ Jorge Andrés Oviedo Álvarez
 Procurador Adjunto.
 
 JAOA/hsc
-
-Ir al menú de pronunciamientos

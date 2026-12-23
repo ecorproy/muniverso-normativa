@@ -228,5 +228,3 @@ LGBH/ymd
 
 [9]
           Según lo regulado en el artículo 27.3 de la Ley de Salarios de la Administración Pública se entenderá por evaluación del desempeño el: “conjunto de normas, técnicas, métodos, protocolos y procedimientos armonizados, justos, transparentes, imparciales y libres de arbitrariedad que sistemáticamente se orientan a evaluar bajo parámetros objetivos acordes con las funciones, las responsabilidades y los perfiles del puesto.”
-
-Ir al menú de pronunciamientos

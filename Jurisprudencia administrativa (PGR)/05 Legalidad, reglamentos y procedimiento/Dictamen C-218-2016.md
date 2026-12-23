@@ -212,5 +212,3 @@ Atento se suscribe;
           Jorge Oviedo Alvarez
 
           Procurador Adjunto.
-
-Ir al menú de pronunciamientos

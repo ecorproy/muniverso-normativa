@@ -54,5 +54,3 @@ Dicho lo anterior, y en lo que es objeto de consulta, le indico que si se puede 
 Gloria Solano Martínez
 
 Procuradora
-
-Ir al menú de pronunciamientos

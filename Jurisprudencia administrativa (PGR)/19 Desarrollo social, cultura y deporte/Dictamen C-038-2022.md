@@ -254,5 +254,3 @@ Donde "ley" debe entenderse en su sentido genérico, como referido a las normas 
 
 [9]
 Donde "ley" debe entenderse en su sentido genérico, como referido a las normas jurídicas en general (ver la resolución Nª 473-94 de las 13:03 horas del 21 de enero de 1994 de la Sala Constitucional).
-
-Ir al menú de pronunciamientos

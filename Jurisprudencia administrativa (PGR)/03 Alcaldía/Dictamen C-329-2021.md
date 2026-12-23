@@ -66,5 +66,3 @@ En virtud de lo expuesto, la consulta resulta inadmisible, y, en consecuencia, n
                                                                        Procuradora
 
 ELR/gas
-
-Ir al menú de pronunciamientos

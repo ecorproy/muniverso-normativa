@@ -66,5 +66,3 @@ Jorge Oviedo Álvarez
 Procurador Adjunto
 
 JAOA/bma
-
-Ir al menú de pronunciamientos

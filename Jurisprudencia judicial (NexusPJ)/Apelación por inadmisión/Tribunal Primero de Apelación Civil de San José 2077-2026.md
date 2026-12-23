@@ -23,7 +23,7 @@ EXPEDIENTE:
 19-000340-1765-CJ
 
 PROCESO :
-APELACI Ó N POR INADMISI Ó N DENTRO DE EJECUCI Ó N HIPOTECARIA
+APELACIÓN POR INADMISIÓN DENTRO DE EJECUCIÓN HIPOTECARIA
 
 ACTOR/A :
 BANCO NACIONAL DE COSTA RICA
@@ -33,14 +33,14 @@ PAUL ANDRES PORTUGUEZ AGUILAR
 
 SENTENCIA N ° 2026002077
 
-TRIBUNAL PRIMERO DE APELACI Ó N CIVIL DE SAN JOS É , SECCI Ó N PRIMERA. A las catorce horas diez minutos (02:10 p.m.) del doce de noviembre del dos mil veintis é is.
-PROCESO DE EJECUCI Ó N HIPOTECARIA, establecido ante el Juzgado Especializado de Cobro del Segundo Circuito Judicial de San Jos é , expediente n ú mero 19-000340-1765-CJ, por BANCO NACIONAL DE COSTA RICA, representado por su apoderado general Eduardo Alvarado Calvo, quien confiri ó poder especial judicial a la licenciada Katherinne Jaen Lara, contra PAUL ANDR É S PORTUGUEZ AGUILAR, quien confiri ó poder especial judicial a la licenciada Marisela Dur á n Salazar y , contra REAL AYARCO AZUL CUATRO SOCIEDAD AN Ó NIMA, representada por su liquidadora Yeissa Marsella Azofeifa. Interviene adem á s, como acreedora Municipalidad de Curridabat, representada por su alcalde Errol Solano Bola ñ os.
-Vista la apelaci ó n por inadmisi ó n, y;
+TRIBUNAL PRIMERO DE APELACIÓN CIVIL DE SAN JOSÉ , SECCIÓN PRIMERA. A las catorce horas diez minutos (02:10 p.m.) del doce de noviembre del dos mil veintiséis.
+PROCESO DE EJECUCIÓN HIPOTECARIA, establecido ante el Juzgado Especializado de Cobro del Segundo Circuito Judicial de San José , expediente número 19-000340-1765-CJ, por BANCO NACIONAL DE COSTA RICA, representado por su apoderado general Eduardo Alvarado Calvo, quien confirió poder especial judicial a la licenciada Katherinne Jaen Lara, contra PAUL ANDRÉS PORTUGUEZ AGUILAR, quien confirió poder especial judicial a la licenciada Marisela Durán Salazar y , contra REAL AYARCO AZUL CUATRO SOCIEDAD ANÓNIMA, representada por su liquidadora Yeissa Marsella Azofeifa. Interviene además, como acreedora Municipalidad de Curridabat, representada por su alcalde Errol Solano Bolaños.
+Vista la apelación por inadmisión, y;
 CONSIDERANDO
-I. El demandado, se ñ or Paul Andr é s Portuguez Aguilar, formula apelaci ó n por inadmisi ó n. La resoluci ó n cuya apelaci ó n se acusa mal denegada de 07 horas 45 minutos del 12 de junio del 2026 , es la que, entre otros extremos, se ñ ala hora y fecha para la subasta, siendo ese el extremo protestado. Al pronunciarse sobre la apelaci ó n presentada el Juzgado -cfr auto denegatorio del recurso de apelaci ó n de derecho- rechaza esa defensa por carecer de ese recurso.
-II. De conformidad con lo dispuesto en el numeral 67.3.26 del C ó digo Procesal Civil la resoluci ó n que ordene o deniegue la solicitud de remate es apelable, no obstante, en este caso, deber á denegarse ese recurso, porque el se ñ alamiento cuestionado y cuya alzada se acusa ilegalmente denegada es una reiteraci ó n de lo ordenado en la resoluci ó n que curso la demanda de 14 horas 24 minutos del 30 de setiembre del 2019 -que se ñ al ó por primera vez hora y fecha para la subasta-, de ah í que no pueda concederse alzada. En en esa ocasi ó n dicha parte impugn ó lo ordenado -escrito agregado al expediente del 15 de abril del 2020- y debi ó en esa oportunidad externar todos los motivos de inconformidad contra el se ñ alamiento para la subasta se ñ alada. En consecuencia y por las razones indicadas en este pronunciamiento se confirma el auto denegatorio de la apelaci ó n.
+I. El demandado, señor Paul Andrés Portuguez Aguilar, formula apelación por inadmisión. La resolución cuya apelación se acusa mal denegada de 07 horas 45 minutos del 12 de junio del 2026 , es la que, entre otros extremos, señala hora y fecha para la subasta, siendo ese el extremo protestado. Al pronunciarse sobre la apelación presentada el Juzgado -cfr auto denegatorio del recurso de apelación de derecho- rechaza esa defensa por carecer de ese recurso.
+II. De conformidad con lo dispuesto en el numeral 67.3.26 del Código Procesal Civil la resolución que ordene o deniegue la solicitud de remate es apelable, no obstante, en este caso, deber á denegarse ese recurso, porque el señalamiento cuestionado y cuya alzada se acusa ilegalmente denegada es una reiteración de lo ordenado en la resolución que curso la demanda de 14 horas 24 minutos del 30 de setiembre del 2019 -que señaló por primera vez hora y fecha para la subasta-, de ahí que no pueda concederse alzada. En en esa ocasión dicha parte impugnó lo ordenado -escrito agregado al expediente del 15 de abril del 2020- y debió en esa oportunidad externar todos los motivos de inconformidad contra el señalamiento para la subasta señalada. En consecuencia y por las razones indicadas en este pronunciamiento se confirma el auto denegatorio de la apelación.
 POR TANT O
-Se confirma la denegatoria de la apelaci ó n.
+Se confirma la denegatoria de la apelación.
 
 
 PD13ZGV8JWC61
@@ -55,4 +55,4 @@ JUAN CARLOS MEOÑO NIMO - JUEZ/A DECISOR/A
 EDGAR ECHEGARAY RODRÍGUEZ - JUEZ/A DECISOR/A
 
 EXP: 19-000340-1765-CJ
-Barrio Gonz á lez Lahman, Calles 19 y 21, Avenidas 6 y 2, en el Piso 14, de la Torre Judicial, Primer Circuito Judicial de San Jos é Tel é fonos: 2212-0225 ó 2212-0226. Fax: 2295-3627. Correo electr ó nico: tpcivil@poder-judicial.go.cr
+Barrio González Lahman, Calles 19 y 21, Avenidas 6 y 2, en el Piso 14, de la Torre Judicial, Primer Circuito Judicial de San José Teléfonos: 2212-0225 ó 2212-0226. Fax: 2295-3627. Correo electrónico: tpcivil@poder-judicial.go.cr

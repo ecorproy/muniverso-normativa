@@ -138,5 +138,3 @@ Se aclara que en atención a la fecha de la firma digital del consultante se ext
 
 [2]
 “2) Basarse en la categoría más baja de salarios globales dentro de las Clases anchas cubiertas por los alcances del Título I del Estatuto de Servicio Civil definida por el MIDEPLAN según la Ley Marco de Empleo Público”.
-
-Ir al menú de pronunciamientos

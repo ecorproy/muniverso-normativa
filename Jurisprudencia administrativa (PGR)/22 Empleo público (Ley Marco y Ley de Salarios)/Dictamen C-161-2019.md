@@ -217,5 +217,3 @@ En el caso en que se decida renegociar la convención, esta deberá adaptarse en
 
 [17]
         En esa sentencia, el Tribunal Constitucional advirtió: “Conviene señalar, que las Convenciones Colectivas de Trabajo tienen una vigencia y pueden ser revisadas en cualquier momento mediante los procedimientos debidamente establecidos y no por la desaplicación abrupta efectuada por un ente administrativo que no es competente para ello. Aún cuando una Convención Colectiva, negociada en el sector público, pueda estar incurriendo en vicios que determinen su invalidez, ello obedecería a una ilegalidad que debe ser determinada en cada caso concreto, y que podría, eventualmente, generar la improcedencia de las cláusulas ahí contempladas; pero ello deberá ser declarado en la vía de legalidad correspondiente, o constitucional, y no mediante un acto administrativo que indirectamente fuerza la desaplicación y el incumplimiento de las obligaciones negociadas (…)”.
-
-Ir al menú de pronunciamientos

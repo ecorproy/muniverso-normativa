@@ -86,5 +86,3 @@ Julio Jurado Fernández
 Procurador Adjunto.
 
 JJF/hhc
-
-Ir al menú de pronunciamientos

@@ -320,5 +320,3 @@ Sandra Sánchez Hernández
 Procuradora
 
 SSH/ACM/cna
-
-Ir al menú de pronunciamientos

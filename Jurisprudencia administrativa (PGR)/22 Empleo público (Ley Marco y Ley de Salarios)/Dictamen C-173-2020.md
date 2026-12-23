@@ -208,5 +208,3 @@ El procedimiento descrito en el párrafo anterior es el mismo que debe utilizars
                                      Procurador
 
 JCMM/mmg
-
-Ir al menú de pronunciamientos

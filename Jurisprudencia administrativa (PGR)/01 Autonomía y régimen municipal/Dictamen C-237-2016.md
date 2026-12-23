@@ -102,5 +102,3 @@ Atentamente,
                                                                                   Paula Azofeifa Chavarría
 
                                                Procuradora.-
-
-Ir al menú de pronunciamientos

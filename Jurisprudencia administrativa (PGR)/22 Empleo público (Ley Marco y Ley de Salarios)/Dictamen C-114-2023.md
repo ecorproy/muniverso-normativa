@@ -142,5 +142,3 @@ Procurador
 JCMM/hsc
 
 C:             Sra. Laura Fernández Delgado, Ministra, Ministerio de Planificación Nacional y Política Económica
-
-Ir al menú de pronunciamientos

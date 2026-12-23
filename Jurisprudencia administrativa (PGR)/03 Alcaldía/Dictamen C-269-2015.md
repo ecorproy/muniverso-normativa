@@ -72,5 +72,3 @@ Procuradora
 
 [1]
  Procuraduría General de la República,  Dictamen número 056-2012  del 6 de marzo del 2012.
-
-Ir al menú de pronunciamientos

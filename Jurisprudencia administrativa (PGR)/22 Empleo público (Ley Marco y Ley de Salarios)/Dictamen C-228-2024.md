@@ -292,5 +292,3 @@ En cuanto a la posibilidad de instaurar el sistema de salario único como forma 
 
 [16]
             A criterio de la Sala Segunda, tratándose del salario único o de mercado, las únicas diferencias aceptables para no quebrantar el principio de igualdad salarial, son aquellas generadas con el paso del tiempo a través de los incrementos generados por costo de vida o bien aquellas otras que, en atención a condiciones o circunstancias particulares objetivas y razonables, justifiquen un trato diferente (Entre otras, las sentencias Nos. 2022-002834 de las 09:35 hrs. del 12 de octubre de 2022 y 2022-003224 de las 12:35 hrs. del 25 de noviembre de 2022).
-
-Ir al menú de pronunciamientos

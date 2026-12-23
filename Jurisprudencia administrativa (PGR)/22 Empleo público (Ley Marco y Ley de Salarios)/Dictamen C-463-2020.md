@@ -70,5 +70,3 @@ Con fundamento en lo expuesto, es criterio de esta Procuraduría que la Municipa
   Procurador
 
 JCMM/mmg
-
-Ir al menú de pronunciamientos

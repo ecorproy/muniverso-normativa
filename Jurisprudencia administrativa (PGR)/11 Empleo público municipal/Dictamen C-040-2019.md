@@ -108,5 +108,3 @@ LGBH/sgg
 
 [2]
           En el caso del sobresueldo convencionalmente establecido que se alude en esta consulta, deberá estarse a lo dispuesto imperativa y sobrevenidamente por la Ley de Fortalecimiento de las Finanzas Públicas, No. 9635 de 3 de diciembre de 2018, publicada en el Alcance 202 a La Gaceta No. 225 de 4 de diciembre de 2018; en especial los arts. 26, 54, 55, 56 y Transitorio XXV.
-
-Ir al menú de pronunciamientos

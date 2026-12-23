@@ -147,5 +147,3 @@ e.    Que corresponde al Alcalde municipal la competencia para designar al pe
                                                                                 Procurador Adjunto
 
 JOA/jmd
-
-Ir al menú de pronunciamientos

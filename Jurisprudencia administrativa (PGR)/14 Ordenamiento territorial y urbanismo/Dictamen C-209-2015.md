@@ -131,5 +131,3 @@ http://dialnet.unirioja.es/servlet/articulo?codigo=2496482
 
 [3]
           En la resolución Nº 2014005798 de las 16:33 hrs. del 30 de abril de 2014, el Tribunal Constitucional sostuvo que la existencia de diversos regímenes vacacionales para diferentes grupos poblacionales no implica un tratamiento discriminatorio ni mucho menos resulta inconstitucional.
-
-Ir al menú de pronunciamientos

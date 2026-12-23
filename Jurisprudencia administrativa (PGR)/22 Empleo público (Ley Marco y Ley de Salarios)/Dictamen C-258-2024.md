@@ -64,5 +64,3 @@ Procuradora Adjunta
 Dirección de la Función Pública
 
 YAV/mmg
-
-Ir al menú de pronunciamientos

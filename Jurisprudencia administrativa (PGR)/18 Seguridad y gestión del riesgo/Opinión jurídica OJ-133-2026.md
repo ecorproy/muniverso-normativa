@@ -245,5 +245,3 @@ Dictamen N.º 245 del 27 de octubre del 2017 emitido por la Procuraduría Genera
 
 [21]
 Dictamen N.º 314 del 14 de diciembre del 2011 emitido por la Procuraduría General de la República.
-
-Ir al menú de pronunciamientos

@@ -84,5 +84,3 @@ Atentamente,
                                                                        M. Sc. Susana Fallas Cubero
 
                                                                        Procuradora
-
-Ir al menú de pronunciamientos

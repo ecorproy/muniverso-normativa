@@ -211,5 +211,3 @@ Cabanellas Guillermo, Diccionario de Derecho usual, pág. 399.
 
 [6]
 Procuraduría General de la República, Dictamen C-282-2009 del 13 de octubre del 2009.
-
-Ir al menú de pronunciamientos

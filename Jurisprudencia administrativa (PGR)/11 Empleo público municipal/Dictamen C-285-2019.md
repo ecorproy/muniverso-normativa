@@ -76,5 +76,3 @@ Lo anteriormente transcrito, resulta suficiente para concluir en este aparte, qu
                                                                        Elizabeth León Rodríguez
 
                                                                        Procuradora
-
-Ir al menú de pronunciamientos

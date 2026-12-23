@@ -197,5 +197,3 @@ ACG/bma
 
 [1]
              En orden a la determinación de las tarifas que se estimen convenientes, adecuándolas al costo real de los materiales de impresión y edición de las publicaciones, valga mencionar nuestro dictamen N° C-170-2009 del 15 de junio del 2009, en el cual abordamos el tema de la gratuidad de un pequeño periódico infantil, en cuyo caso explicamos que ello respondía justificada y razonablemente a la ausencia de costos propios de otras publicaciones oficiales que distribuye la Imprenta, o bien, de otro tipo de trabajos comerciales (costo cero), por lo que no se configuraba un acto de donación.
-
-Ir al menú de pronunciamientos

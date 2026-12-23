@@ -54,11 +54,8 @@ liquidez y que su administración estará sujeta al control de esta Contraloría
 Vale destacar, que este criterio se emite dentro del plazo de prórroga solicitado por la Contraloría
 General, mediante correo electrónico enviado a la dirección dab@asamblea.go.cr el día 3 de
 marzo de 2022.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 2
 
@@ -104,11 +101,8 @@ para la discusión”.
 Al respecto, puede consultarse una reflexión realizada por el Órgano Contralor disponible en el
 siguiente enlace: Fideicomisos públicos: prioridades en el marco de unas finanzas integradas para
 la mejora de los servicios públicos.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 3
 
@@ -161,11 +155,8 @@ https://sites.google.com/cgr.go.cr/covid-19/reflexionescgr/Fideicomisos-Publicos
 Al respecto, puede verse el informe de esta Contraloría General n° DFOE-FIP-OS-00001-2021
 denominado: Urgente retorno a la sostenibilidad: desafíos del endeudamiento en contextos de
 vulnerabilidad fiscal.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División Jurídica
+División Jurídica
 
 4
 
@@ -228,6 +219,3 @@ Ci: Despacho Contralor.
 Normas Técnicas sobre Presupuesto Público, N-1-2012-DC-DFOE, resolución n° R-DC-24-2012
 de las 9:00 horas del 26 de marzo de 2012, publicada en el Alcance n° 39 a La Gaceta n° 64 del 29
 de marzo de 2012.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

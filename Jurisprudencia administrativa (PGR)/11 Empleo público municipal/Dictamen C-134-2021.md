@@ -94,5 +94,3 @@ Procurador Adjunto                               
 JAOA/RWRS/hsc
 
     Código 1305-2021
-
-Ir al menú de pronunciamientos

@@ -163,5 +163,3 @@ La prohibición del inciso 4) de este artículo se extiende solamente a los serv
 (Así reformado el párrafo anterior por el artículo 3° del título III de la Ley de Fortalecimiento de las Finanzas Públicas, N° 9635 del 3 de diciembre de 2018, que adicionó el numeral 57 aparte m) a la Ley de Salarios de la Administración Publica, N° 2166 del 9 de octubre de 1957)
 
 La violación de las incompatibilidades y prohibiciones anteriores por parte de los servidores mencionados en este artículo, constituirá una falta grave del servidor y dará lugar a su destitución por justa causa. (Así reformado por el artículo único de la ley No.7741 de 19 de diciembre de 1997)”
-
-Ir al menú de pronunciamientos

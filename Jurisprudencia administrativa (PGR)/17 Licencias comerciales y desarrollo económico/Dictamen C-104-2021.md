@@ -94,5 +94,3 @@ Lic. Juan Luis Montoya S.
 PROCURADOR TRIBUTARIO
 
 JLMS/bba
-
-Ir al menú de pronunciamientos

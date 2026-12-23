@@ -74,5 +74,3 @@ La posibilidad de seguir aplicando, bajo ciertos requisitos, una ley que ha sido
                     Procurador
 
 JCMM/mmg
-
-Ir al menú de pronunciamientos

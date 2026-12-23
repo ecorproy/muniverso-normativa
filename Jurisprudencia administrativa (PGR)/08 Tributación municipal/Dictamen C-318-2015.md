@@ -72,5 +72,3 @@ Procurador Tributario
 JLMS/Kjm
 
 Código N° 7174-2014
-
-Ir al menú de pronunciamientos

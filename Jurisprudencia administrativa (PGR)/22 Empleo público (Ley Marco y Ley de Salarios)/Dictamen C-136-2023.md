@@ -72,5 +72,3 @@ Cc:           Ministra de la Presidencia
 IVVR/ELR/ysb
 
 Cód. 6317-2023
-
-Ir al menú de pronunciamientos

@@ -168,5 +168,3 @@ Cordialmente.
           Dirección de la Función Pública                          Dirección de la Función Pública
 
 YAV/EVC/gcc
-
-Ir al menú de pronunciamientos

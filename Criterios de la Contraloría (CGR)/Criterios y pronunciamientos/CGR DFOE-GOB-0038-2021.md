@@ -58,11 +58,8 @@ Seguridad Pública, al Ministerio de Gobernación y Policía, cuando actúen de 
 independiente o como parte del Poder Ejecutivo, siempre y cuando dichas solicitudes se
 encuentren estrictamente relacionadas con la atención de la emergencia para evitar el contagio
 masivo del COVID-19. Teniéndose en cuenta lo regulado por la Ley de Creación de la Junta
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -108,11 +105,7 @@ la resolución de circunstancias concretas propias del ámbito de decisión del
 sujeto consultante, o que atañen a la situación jurídica del gestionante.
 (…)."
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -158,11 +151,8 @@ para garantizar no solo un buen uso de los recursos públicos, los controles int
 rendición de cuentas satisfactorias, entre otros; sino además, la sostenibilidad de la misma
 institución, todo en aras de la satisfacción de las necesidades presentes como futuras, pero
 sobre todo la continuidad del servicio.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -206,11 +196,8 @@ referencia, señala remitiendo a los artículos 46 (sobre transferencia de recur
 y 47 (sobre contribuciones de instituciones) de la Ley n.° 8488; que existe una autorización
 para: “dar aportes, donaciones, transferencias al Fondo Nacional de Emergencias, así como
 prestar la ayuda y colaboración necesarias a la Comisión Nacional de Prevención de Riesgos y
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -251,11 +238,7 @@ Por lo que son considerados recursos que la Institución genera como servicio ec
 del Estado, estando organizada como órgano público que realiza una función mixta por su giro
 comercial y por tener financiamiento propio, además de los recursos del Presupuesto Nacional.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -299,11 +282,7 @@ careciendo desde el punto de vista de la regulación mínima de la actuación ad
 Ley General de la Administración Pública, n.° 6227, sobre la aplicación del principio de
 legalidad. (C-94-2010).
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -359,11 +338,7 @@ públicos, los controles internos estrictos y la sostenibilidad de la misma inst
 asegurando la satisfacción de las necesidades presentes como futuras, pero sobre
 todo la continuidad del servicio.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -404,6 +379,3 @@ G: 2021001822-1
 Exp: CGR-CO-2021002921
 NI: 11474 (2021)
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

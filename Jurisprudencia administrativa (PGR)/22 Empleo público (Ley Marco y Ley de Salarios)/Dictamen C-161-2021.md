@@ -146,5 +146,3 @@ Seguidamente nos referiremos a los aspectos sobre los cuales versa la consulta q
                     Procurador
 
 JCMM/mmg
-
-Ir al menú de pronunciamientos

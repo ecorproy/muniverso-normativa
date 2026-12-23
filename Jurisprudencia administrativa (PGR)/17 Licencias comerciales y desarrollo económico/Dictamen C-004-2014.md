@@ -618,5 +618,3 @@ Ssh/cna
 
 [1]
 (Bermejo Vera, (José). Derecho Administrativo, Parte Especial, cuarta edición, Editorial Civitas 1999, Madrid, España), p 55
-
-Ir al menú de pronunciamientos

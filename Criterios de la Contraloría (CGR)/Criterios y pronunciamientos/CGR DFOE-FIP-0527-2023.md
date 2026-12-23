@@ -63,7 +63,7 @@ l‭os libros de contabilidad y sus anexos en lo concerniente a los impuestos a 
 ‭T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr‬
 ‭http://www.cgr.go.cr/‬ ‭Apdo. 1179-1000, San José,‬‭Costa Rica‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0527‬
@@ -110,7 +110,7 @@ i‭nfracciones‬‭y‬‭sanciones‬‭administrativas.‬‭En‬‭cuanto�
 ‭como‬ ‭el‬ ‭centro‬ ‭de‬ ‭atención‬ ‭de‬ l‭a‬ ‭gestión‬ ‭de‬ l‭as‬ ‭administraciones‬ ‭tributarias‬ ‭y‬ ‭del‬
 ‭diseño‬ ‭del‬ ‭sistema‬ t‭ributario‬ ‭en‬ ‭general,‬ l‭o‬ ‭cual‬ ‭supone‬ ‭profundizar‬ ‭en‬ ‭materia‬ ‭de‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0527‬
@@ -151,7 +151,7 @@ i‭nnecesaria,‬‭dado‬‭que‬‭contribuiría‬‭inconvenientemente‬
 ‭Tributario,‬ ‭por‬ l‭o‬ ‭que‬ ‭se‬ ‭recomienda‬ ‭que‬ l‭as‬ ‭funciones‬ ‭de‬ ‭administración‬ ‭tributaria‬ ‭se‬
 ‭asignen al Ministerio de Hacienda.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Fiscalización para el Desarrollo de las Finanzas Públicas‬
 
 ‭DFOE-FIP-0527‬

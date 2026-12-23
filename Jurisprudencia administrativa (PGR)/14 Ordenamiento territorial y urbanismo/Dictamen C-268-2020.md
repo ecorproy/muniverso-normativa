@@ -118,5 +118,3 @@ Por ende, los municipios que administran zona marítimo terrestre pueden otorgar
                                                                        Elizabeth León Rodríguez
 
                                                                        Procuradora
-
-Ir al menú de pronunciamientos

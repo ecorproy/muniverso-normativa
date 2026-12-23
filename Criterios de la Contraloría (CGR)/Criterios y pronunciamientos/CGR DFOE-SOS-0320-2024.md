@@ -63,7 +63,7 @@ Contraloría General de la República
 T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
 http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0320
@@ -114,7 +114,7 @@ naturaleza pública del servicio que prestan, no deslegitima la naturaleza de la
 Del 13 de diciembre del 2011, publicado en la Gaceta 244 del 20 de diciembre de 2011.
 Procuraduría General de la República, dictamen n° 131 del 15 de junio del 2022
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0320
@@ -162,7 +162,7 @@ razones y con las mismas características, también podrán crearse juntas
 administradoras regionales que involucren a varias municipalidades(...)” (Lo
 resaltado no corresponde al original).
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0320
@@ -211,7 +211,7 @@ naturaleza de creación de las ASADAS, estas son conformadas para la efectiva ge
 Ver en el mismo sentido la resolución de la Contraloría General de la República n° R-DCA-01083-2020 del
 13 de octubre del 2020.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0320
@@ -261,7 +261,7 @@ Alcantarillados Comunales
 5
 Ibid
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0320
@@ -308,7 +308,7 @@ reciben las ASADAS del Instituto Costarricense de Acueductos y Alcantarillados e
 la propia de la Administración activa, en todo lo que a ésta atañe de acuerdo con
 las atribuciones legales de ese Instituto y los términos de la delegación realizada
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0320
@@ -359,7 +359,7 @@ Decreto Ejecutivo n° 32529. Reglamento de las Asociaciones Administradoras de S
 Alcantarillados Comunales
 7
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0320
@@ -410,7 +410,7 @@ jurídica pública. Nos encontramos frente a un sujeto privado que maneja fondos
 Resolución n° R-DC-00010-2023. Normas para el control de fondos y actividades públicas que son
 custodiados o administrados por sujetos privados.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0320

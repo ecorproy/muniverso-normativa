@@ -84,5 +84,3 @@ Dr. Román Solís Zelaya
 Procurador Fiscal
 
 ISN
-
-Ir al menú de pronunciamientos

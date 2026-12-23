@@ -76,5 +76,3 @@ Jorge Andrés Oviedo Álvarez
 JOA/bba
 
 Código 3641-2022
-
-Ir al menú de pronunciamientos

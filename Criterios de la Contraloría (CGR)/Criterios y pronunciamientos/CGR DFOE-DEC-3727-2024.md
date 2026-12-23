@@ -68,7 +68,7 @@ descargado: "2026-12-23"
 ‭T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr‬
 ‭http://www.cgr.go.cr/‬ ‭Apdo. 1179-1000, San José,‬‭Costa Rica‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Investigación para la Denuncia Ciudadana‬
 
 ‭DFOE-DEC-3727‬
@@ -123,7 +123,7 @@ i‭nstrumento‬ ‭preventivo‬ ‭en‬ l‭a‬ l‭ucha‬ ‭contra‬ l�
 ‭Ley No. 7428 del 4 de setiembre de 1994‬
 ‭Resolución N° R-DC-197-2011, Diario Oficial‬‭La‬‭Gaceta‬‭No. 244 del 20 de diciembre de 2011.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Investigación para la Denuncia Ciudadana‬
 
 ‭DFOE-DEC-3727‬
@@ -167,7 +167,7 @@ l‭as‬ ‭cosas,‬ l‭a‬ ‭Ley‬‭No.8422‬‭y‬‭su‬‭reglamen
 i‭mplementarse‬ ‭medidas‬ ‭que‬ ‭puede‬ ‭ser‬ i‭ncorporadas‬ ‭dentro‬ ‭de‬ l‭as‬ ‭prácticas‬
 ‭administrativas.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área de Investigación para la Denuncia Ciudadana‬
 
 ‭DFOE-DEC-3727‬

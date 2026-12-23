@@ -92,5 +92,3 @@ LGBH/ymd
 [1]
              Nuestros dictámenes y pronunciamientos pueden ser consultados en nuestra página web:
 http://www.pgrweb.go.cr/scij/
-
-Ir al menú de pronunciamientos

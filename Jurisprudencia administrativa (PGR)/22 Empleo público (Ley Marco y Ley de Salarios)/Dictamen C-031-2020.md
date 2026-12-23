@@ -207,5 +207,3 @@ http://www.pgrweb.go.cr/scij/
 
 [15]
         Norma especial que resulta acorde a la norma mínima de periodicidad prevista por el ordinal 168 del Código de Trabajo, según la cual: “Las partes fijarán el plazo para el pago del salario, pero dicho plazo nunca podrá ser mayor de una quincena para los trabajadores manuales, ni de un mes para los trabajadores intelectuales y los servidores domésticos”
-
-Ir al menú de pronunciamientos

@@ -57,11 +57,7 @@ COVID-19, y a su vez, la contención de la actual emergencia sanitaria, lo cual 
 decrecimiento en las atenciones y hospitalizaciones. Así, poco a poco se podrá volver a una
 situación de mayor normalidad en todos los sectores del país.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización del Sistema de Administración Financiera de la República
 
@@ -110,11 +106,7 @@ endeudamiento adicional, dada la situación fiscal es pertinente que el destino 
 
 La ley N°9926 presenta un déficit primario igual a 3,5% del PIB y un déficit financiero de 9,4%.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización del Sistema de Administración Financiera de la República
 
@@ -155,6 +147,3 @@ P: 2021000534
 2
 
 Véase, de este órgano contralor, el oficio N°DCA-4744 (19972) de 16 de diciembre de 2020.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

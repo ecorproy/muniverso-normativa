@@ -52,11 +52,7 @@ tipo de pesquerías por barcos provenientes de Asia, en busca del calamar gigant
 afán de contribuir al desarrollo socioeconómico de las comunidades pesqueras, se presenta
 el proyecto de ley para promover la pesquería de calamar.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0257
@@ -99,11 +95,7 @@ puede: a) Crear, modificar o suprimir tributos; definir el hecho generador de la
 tributaria; establecer las tarifas de los tributos y sus bases de cálculo; e indicar el sujeto
 pasivo;...”
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0257
@@ -151,11 +143,7 @@ otros no se está obligado a su pago. Y ello aún cuando se esté en el
 La reserva de ley impide al legislador autorizar a otro órgano para que
 establezca los elementos estructurales del tributo. En ese sentido, es una
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0257
@@ -203,11 +191,7 @@ promoción de la pesca del calamar, y con ello el incentivo para fomentar su
 comercialización, lo recomendable es introducir los artículos que se consideren necesarios
 vía reforma a la ley especial ya existente en la materia, sea ésta la Ley de Pesca y
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 
 DFOE-SOS-0257
@@ -262,6 +246,3 @@ Expediente
 2021002172-17
 28889-2021
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

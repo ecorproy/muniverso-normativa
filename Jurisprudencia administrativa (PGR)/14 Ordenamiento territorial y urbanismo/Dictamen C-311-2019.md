@@ -166,5 +166,3 @@ De manera que, así como ese reglamento debe sujetarse a lo dispuesto en los art
 Elizabeth León Rodríguez                                       Sandra Paola Ross Varela
 
 Procuradora                                                            Abogada
-
-Ir al menú de pronunciamientos

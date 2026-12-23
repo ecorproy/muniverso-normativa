@@ -252,5 +252,3 @@ Cabanellas de Torres Guillermo, Compendio de Derecho Laboral, pag. 524.
 
 9
 Sala Segunda Corte Suprema de Justicia, resolución n.° 235-1999 de las 10:20 horas del 18 de agosto de 1999.
-
-Ir al menú de pronunciamientos

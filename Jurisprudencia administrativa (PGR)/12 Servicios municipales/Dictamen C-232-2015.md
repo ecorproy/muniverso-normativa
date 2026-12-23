@@ -116,5 +116,3 @@ Dra. Magda Inés Rojas Chaves
 PROCURADORA GENERAL ADJUNTA
 
 MIRCH/gap
-
-Ir al menú de pronunciamientos

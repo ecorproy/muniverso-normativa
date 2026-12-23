@@ -106,5 +106,3 @@ III. CONCLUSION
                                                                   Jorge Andrés Oviedo Alvarez
 
                                                                   Procurador Adjunto
-
-Ir al menú de pronunciamientos

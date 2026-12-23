@@ -60,5 +60,3 @@ De usted, atentamente,
 ELR/lcm
 
 Cód. 759-2023
-
-Ir al menú de pronunciamientos

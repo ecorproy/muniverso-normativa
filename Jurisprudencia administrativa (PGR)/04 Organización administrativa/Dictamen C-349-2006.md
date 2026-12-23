@@ -135,5 +135,3 @@ MSc. Julio Mesén Montoya                            
 Procurador de Hacienda                                   Abogada de Procuraduría
 
 jcmm/ibs/dahs
-
-Ir al menú de pronunciamientos

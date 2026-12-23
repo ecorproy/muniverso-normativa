@@ -169,5 +169,3 @@ De usted, con toda consideración,
 Lic. Fernando Castillo Víquez
 
 Procurador Constitucional
-
-Ir al menú de pronunciamientos

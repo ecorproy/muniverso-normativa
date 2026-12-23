@@ -117,5 +117,3 @@ Cordialmente,
                                                                      Procuradora adjunta
 
 BMG/gcga
-
-Ir al menú de pronunciamientos

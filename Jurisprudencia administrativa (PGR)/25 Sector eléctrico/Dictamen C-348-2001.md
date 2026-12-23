@@ -243,5 +243,3 @@ PROCURADORA ASESORA
 Copia: Ing. Guillermo Constenla Umaña, Diputado
 
 MIRCH/mvc
-
-Ir al menú de pronunciamientos

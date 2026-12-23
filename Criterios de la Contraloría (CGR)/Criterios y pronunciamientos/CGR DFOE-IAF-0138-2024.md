@@ -72,7 +72,7 @@ l‭os representantes del Concejo Municipal, se indica lo siguiente:‬
 ‭T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr‬
 ‭http://www.cgr.go.cr/‬ ‭Apdo. 1179-1000, San José, Costa Rica‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área para la Innovación y el Aprendizaje en la Fiscalización‬
 
 ‭DFOE-IAF-0138‬
@@ -126,7 +126,7 @@ l‭a República (R-DC-197-2011).‬
 ‭componentes‬ ‭de‬ l‭a‬ ‭Hacienda‬ ‭Pública‬ ‭y‬ ‭en‬ ‭general‬ ‭con‬ ‭el‬ ‭ordenamiento‬ ‭de‬ ‭control‬ ‭y‬
 ‭fiscalización‬‭superior‬‭de‬‭la‬‭Hacienda‬‭Pública;‬‭así‬‭como‬‭que‬‭la‬‭consulta‬‭haya‬‭sido‬‭planteada‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área para la Innovación y el Aprendizaje en la Fiscalización‬
 
 ‭DFOE-IAF-0138‬
@@ -184,7 +184,7 @@ l‭as decisiones que considere más ajustadas a derecho.‬
 ‭Resolución‬ ‭n.°‬ ‭R-DC-111-2011‬‭del‬‭Despacho‬‭Contralor,‬‭emitida‬‭a‬‭las‬‭ocho‬‭horas‬‭del‬‭siete‬‭de‬‭julio‬‭de‬
 ‭dos mil once.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área para la Innovación y el Aprendizaje en la Fiscalización‬
 
 ‭DFOE-IAF-0138‬
@@ -246,7 +246,7 @@ l‭os aspectos propiamente regulados en esa norma.‬
 ‭En‬‭ese‬‭sentido,‬‭léase‬‭el‬‭oficio‬‭n.°‬‭DFOE-SAF-0583‬‭(17436)‬‭del‬‭01‬‭de‬‭diciembre‬‭de‬‭2015‬‭emitido‬‭por‬‭la‬
 ‭CGR‬‭.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área para la Innovación y el Aprendizaje en la Fiscalización‬
 
 ‭DFOE-IAF-0138‬
@@ -299,7 +299,7 @@ i‭ndispensable‬ ‭para‬ ‭su‬ ‭reconocimiento,‬ ‭y‬ ‭que‬ 
 ‭que‬‭conforman,‬‭con‬‭el‬‭fin‬‭de‬‭ejercer‬‭las‬‭tareas‬‭atinentes‬‭a‬‭ese‬‭cargo,‬‭siempre‬‭y‬
 ‭cuando vivan lejos de la zona en donde se ubica la sede del mismo.‬
 
-‭División de Fiscalización Operativa y Evaluativa‬
+‭División de Fiscalización Operativa y Evaluativa‬
 ‭Área para la Innovación y el Aprendizaje en la Fiscalización‬
 
 ‭DFOE-IAF-0138‬

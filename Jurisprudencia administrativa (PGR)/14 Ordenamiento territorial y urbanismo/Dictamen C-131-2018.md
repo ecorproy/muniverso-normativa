@@ -91,5 +91,3 @@ Se considerará contrario al interés público todo acto, disposición, acuerdo 
                                                                        Procurador Agrario
 
 VBC/hga
-
-Ir al menú de pronunciamientos

@@ -64,5 +64,3 @@ Asimismo, hemos indicado que la consulta que se dirige a la Procuraduría debe p
 Elizabeth León Rodríguez
 
 Procuradora
-
-Ir al menú de pronunciamientos

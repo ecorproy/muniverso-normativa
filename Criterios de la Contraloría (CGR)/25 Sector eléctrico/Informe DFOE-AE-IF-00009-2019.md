@@ -20,7 +20,7 @@ ARESEP PARA LA CONCESIÓN DE LA GENERACIÓN Y
    COMPRA DE ENERGÍA ELÉCTRICA A PRIVADOS
 
                                            2019
-                                            CONTENIDO
+                                            CONTENIDO
 Resumen Ejecutivo                                                                                                          4
 
 Introducción                                                                                                               6
@@ -72,7 +72,7 @@ Disposiciones                                                                   
                                                                                                         Contraloría General de la República
                                                                    T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                              http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-    A JAVIER VARELA RODRÍGUEZ EN SU CALIDAD DE ADMINISTRADOR DE CONTRATOS DE GENERACIÓN
+    A JAVIER VARELA RODRÍGUEZ EN SU CALIDAD DE ADMINISTRADOR DE CONTRATOS DE GENERACIÓN
     PRIVADA DEL INSTITUTO COSTARRICENSE DE ELECTRICIDAD, O A QUIEN EN SU LUGAR OCUPE EL
     CARGO                                                                               26
 
@@ -101,7 +101,7 @@ ANEXO VALOR ESTIMADO DE CONTRATOS DE COMPRA DE ENERGÍA ELÉCTRICA A GENERADORES
                                                                                                                   Contraloría General de la República
                                                                              T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                                        http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-Resumen Ejecutivo
+Resumen Ejecutivo
 ¿QUÉ EXAMINAMOS?
 La auditoría tuvo como propósito determinar la razonabilidad del proceso y criterios aplicados por el
 Instituto Costarricense de Electricidad (ICE) y la Autoridad Reguladora de los Servicios Públicos
@@ -149,7 +149,7 @@ por la ARESEP entre el 2015 y 2019. Así, para los contratos renovados, en la ta
                                                                                                      Contraloría General de la República
                                                                 T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                           http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-sobreestimó el costo de explotación al dividirlo entre el factor de antigüedad, pese a que esa operación
+sobreestimó el costo de explotación al dividirlo entre el factor de antigüedad, pese a que esa operación
 había sido suprimida de la fórmula tarifaria. También, para dichos contratos en el 2018 y 2019, la
 ARESEP incluyó información de plantas eólicas (costos de explotación, factor de antigüedad, factor de
 planta y costos de inversión) para calcular la tarifa, sin embargo, la metodología establece que el
@@ -198,7 +198,7 @@ estructural de las obras civiles y operación satisfactoria de los equipos de la
                                                                                                    Contraloría General de la República
                                                               T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                         http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                            INFORME N.° DFOE-AE-IF-00009-2019
+                                                            INFORME N.° DFOE-AE-IF-00009-2019
 
                   DIVISIÓN DE FISCALIZACIÓN OPERATIVA Y EVALUATIVA
                 ÁREA DE FISCALIZACIÓN DE SERVICIOS AMBIENTALES Y DE
@@ -244,7 +244,7 @@ estructural de las obras civiles y operación satisfactoria de los equipos de la
                                                                                                               Contraloría General de la República
                                                                          T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                                    http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-        OBJETIVO
+        OBJETIVO
 
 1.5.    Esta auditoría tiene como objetivo determinar la razonabilidad del proceso y criterios aplicados por
         el ICE y la ARESEP para concesionar la generación y compra de energía eléctrica a privados, en
@@ -295,7 +295,7 @@ estructural de las obras civiles y operación satisfactoria de los equipos de la
                                                                                                          Contraloría General de la República
                                                                     T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                               http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-        and Operate, por sus siglas en inglés). En estos casos, el privado construye, es dueño, opera la
+        and Operate, por sus siglas en inglés). En estos casos, el privado construye, es dueño, opera la
         planta y vende la energía eléctrica al ICE.
 1.12.   La segunda modalidad, se refiere a la compra energía bajo régimen de competencia de acuerdo al
         capítulo II de la Ley n.° 7200, conocidos como contratos BOT (Build, Operate and Transfer, por
@@ -343,7 +343,7 @@ estructural de las obras civiles y operación satisfactoria de los equipos de la
                                                                                                                Contraloría General de la República
                                                                           T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                                     http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-        COMUNICACIÓN PRELIMINAR DE LOS RESULTADOS DE LA AUDITORÍA
+        COMUNICACIÓN PRELIMINAR DE LOS RESULTADOS DE LA AUDITORÍA
 
 1.18.   En reunión del 10 de junio de 2019 en las oficinas del ICE, se presentaron los resultados de la
         auditoría a los siguientes funcionarios: Irene Cañas Díaz, Presidente Ejecutiva, Oky Segura
@@ -389,7 +389,7 @@ estructural de las obras civiles y operación satisfactoria de los equipos de la
                                                                                                          Contraloría General de la República
                                                                     T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                               http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-       Debilidades en las metodologías definidas por la ARESEP para la fijación tarifaria
+       Debilidades en las metodologías definidas por la ARESEP para la fijación tarifaria
 2.3.   Del análisis de las variables definidas por la ARESEP en las metodologías para la fijación de
        tarifas de compra de energía eléctrica a generadores privados bajo la modalidad de BOO, acerca
        del cumplimiento del marco legal y técnico que rige la materia, se determinaron las debilidades de
@@ -444,7 +444,7 @@ estructural de las obras civiles y operación satisfactoria de los equipos de la
                                                                                                                       Contraloría General de la República
                                                                                  T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                                            http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-        posibilidad de actualizar la información relativa al factor de antigüedad a la fecha en que son
+        posibilidad de actualizar la información relativa al factor de antigüedad a la fecha en que son
         actualizadas con la información más reciente las demás variables de la fórmula, para que la tarifa
         se adapte mejor a las condiciones existentes.
 2.10.   Por otra parte, en cuanto al cálculo del factor de planta individual (Fpi) de cada planta de la
@@ -499,7 +499,7 @@ estructural de las obras civiles y operación satisfactoria de los equipos de la
                                                                                                                    Contraloría General de la República
                                                                               T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                                         http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-2.15.   Es así como, las debilidades antes mencionadas se atribuyen a que la ARESEP no ha
+2.15.   Es así como, las debilidades antes mencionadas se atribuyen a que la ARESEP no ha
         desarrollado una metodología tarifaria para generadores privados con plantas eólicas que
         renuevan los contratos de compra venta de energía eléctrica con el ICE, para que la tarifa sea
         congruente con los costos de explotación, inversión, expectativas de venta y vida útil de dichas
@@ -539,7 +539,7 @@ estructural de las obras civiles y operación satisfactoria de los equipos de la
                                                                                                           Contraloría General de la República
                                                                      T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                                http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                Cuadro n.° 1
+                                                Cuadro n.° 1
              Efecto estimado por la CGR en tarifas con ajuste de factor de antigüedad a octubre,
                capacidad contratada y tiempo de operación real de las plantas (US¢ por KWh)
 
@@ -589,7 +589,7 @@ estructural de las obras civiles y operación satisfactoria de los equipos de la
                                                                                                                     Contraloría General de la República
                                                                                T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                                          http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                 Cuadro n.° 2
+                                                 Cuadro n.° 2
              Variación porcentual absoluta en las principales variables de las fórmulas de fijación
                           tarifaria propuestas y corregidas luego de las audiencias
                                               Periodo 2015-2019
@@ -635,7 +635,7 @@ estructural de las obras civiles y operación satisfactoria de los equipos de la
                                                                                                              Contraloría General de la República
                                                                         T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                                   http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-        todas las variables17; sin embargo, en estas fijaciones tarifarias se usó la menor para una variable
+        todas las variables17; sin embargo, en estas fijaciones tarifarias se usó la menor para una variable
         y para el resto series históricas de periodos mayores.
 2.26.   Segundo, la tarifa fijada en el 2017 para los contratos renovados, resolución n.° RIE-110-2017, se
         estableció con base en una fórmula que generó un crecimiento exponencial de los costos de
@@ -685,7 +685,7 @@ estructural de las obras civiles y operación satisfactoria de los equipos de la
                                                                                                                Contraloría General de la República
                                                                           T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                                     http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-        fueron incluidas para el cálculo de las variables de las expectativas de venta. Lo anterior, no es
+        fueron incluidas para el cálculo de las variables de las expectativas de venta. Lo anterior, no es
         acorde con lo establecido en el artículo iv Expectativas de venta (E) de la Metodología de eólicos
         nuevos, en cuanto a que corresponde considerar las plantas nacionales de generadores privados.
 2.33.   Las situaciones descritas son incongruentes con los artículos 15 y 16 de la Ley n.° 6227, los
@@ -721,7 +721,7 @@ estructural de las obras civiles y operación satisfactoria de los equipos de la
                                                                                                             Contraloría General de la República
                                                                        T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                                  http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                                  Figura n.° 1
+                                                  Figura n.° 1
             Estimación del efecto en las tarifas de las desaplicaciones de las metodologías para
              compra de energía eléctrica a privados en los contratos BOO, periodo 2015 a 2019
                                        (tarifas en centavos de dólar)
@@ -743,7 +743,7 @@ estructural de las obras civiles y operación satisfactoria de los equipos de la
                                                                                                              Contraloría General de la República
                                                                         T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                                   http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-        FALTA EVIDENCIA DOCUMENTAL QUE FUNDAMENTE LA DECISIÓN DE INICIO O RENOVACIÓN DE CONTRATOS DE COMPRA
+        FALTA EVIDENCIA DOCUMENTAL QUE FUNDAMENTE LA DECISIÓN DE INICIO O RENOVACIÓN DE CONTRATOS DE COMPRA
         DE ENERGÍA A GENERADORES PRIVADOS
 
 2.37.   Se determinó que el ICE no acredita el fundamento que respalda la decisión de contratar por
@@ -793,7 +793,7 @@ estructural de las obras civiles y operación satisfactoria de los equipos de la
                                                                                                             Contraloría General de la República
                                                                        T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                                  http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-2.42.   También, la Dirección de Planificación y Desarrollo Eléctrico manifestó que las decisiones de
+2.42.   También, la Dirección de Planificación y Desarrollo Eléctrico manifestó que las decisiones de
         renovación de contratos BOO, se fundamenta en las necesidades de nueva generación que se
         valoraron en los planes de expansión de la generación vigentes en cada momento, la cual
         considera deseable cubrir con plantas ya construidas, amortizadas en su mayor parte, que no
@@ -843,7 +843,7 @@ estructural de las obras civiles y operación satisfactoria de los equipos de la
                                                                                                             Contraloría General de la República
                                                                        T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                                  http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-2.47.   Por consiguiente, la conveniencia y determinación de promover estas contrataciones, debe darse
+2.47.   Por consiguiente, la conveniencia y determinación de promover estas contrataciones, debe darse
         de forma razonada y fundamentada, de conformidad con lo dispuesto en el artículo 133 de la Ley
         General de Administración Pública, el cual dispone que el motivo debe ser legítimo, y congruente
         con el fundamento y los hechos por los cuales se adoptó la decisión.
@@ -891,7 +891,7 @@ estructural de las obras civiles y operación satisfactoria de los equipos de la
                                                                                                            Contraloría General de la República
                                                                       T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                                 http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-        surge la obligación el ICE de verificar el buen estado de la planta durante el período de operación
+        surge la obligación el ICE de verificar el buen estado de la planta durante el período de operación
         comercial.
 2.54.   El ICE cuenta con siete contratos BOT en la fase de operación comercial, con un valor contractual
         estimado en conjunto de USD 736,00 millones. Estos contratos corresponden a las plantas
@@ -931,7 +931,7 @@ estructural de las obras civiles y operación satisfactoria de los equipos de la
                                                                                                          Contraloría General de la República
                                                                     T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                               http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-        NG-05-PR-87-004, emitido por el Negocio de Generación el 18 de octubre de 2016 para atender
+        NG-05-PR-87-004, emitido por el Negocio de Generación el 18 de octubre de 2016 para atender
         los compromisos establecidos en los contratos de compra de energía a privados26.
 2.59.   Así, el artículo 1 del procedimiento n.° NG-05-PR-87-004 antes citado, indica que su propósito es
         generar una guía para la supervisión y revisión de la planta durante la fase de ejecución del
@@ -979,7 +979,7 @@ estructural de las obras civiles y operación satisfactoria de los equipos de la
                                                                                                           Contraloría General de la República
                                                                      T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                                http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-        pruebas de funcionamiento que debe practicar el generador privado, ni los parámetros para
+        pruebas de funcionamiento que debe practicar el generador privado, ni los parámetros para
         determinar su cumplimiento, lo cual tampoco se consigna en los modelos de contrato para la
         modalidad BOT.
 2.66.   Lo indicado pone en riesgo las actividades relativas a la inspección que el ICE y el generador
@@ -1022,7 +1022,7 @@ estructural de las obras civiles y operación satisfactoria de los equipos de la
                                                                                                            Contraloría General de la República
                                                                       T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                                 http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-3. Conclusiones
+3. Conclusiones
 3.1.   El proceso de concesión y compra de energía a privados surge en 1990 con la emisión de la Ley
        n.° 7200, como otra opción para atender la demanda de energía eléctrica del país. Al respecto, el
        Estado debe garantizar que las decisiones de recurrir a dicha opción corresponden a las más
@@ -1065,7 +1065,7 @@ estructural de las obras civiles y operación satisfactoria de los equipos de la
                                                                                                        Contraloría General de la República
                                                                   T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                             http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-4.3.   La Contraloría General se reserva la posibilidad de verificar, por los medios que considere
+4.3.   La Contraloría General se reserva la posibilidad de verificar, por los medios que considere
        pertinentes, la efectiva implementación de las disposiciones emitidas, así como de valorar el
        establecimiento de las responsabilidades que correspondan, en caso de incumplimiento no
        justificado de estas.
@@ -1115,7 +1115,7 @@ estructural de las obras civiles y operación satisfactoria de los equipos de la
                                                                                                        Contraloría General de la República
                                                                   T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                             http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-4.8.    Resolver acerca de la propuesta de acciones para resarcir los montos pagados de más por el ICE
+4.8.    Resolver acerca de la propuesta de acciones para resarcir los montos pagados de más por el ICE
         a los generadores privados con contratos renovados, en los años 2017, 2018 y 2019, que le
         remita el Regulador General. Remitir a la Contraloría General una certificación de lo resuelto a
         más tardar 2 meses después del recibo de la propuesta por parte del Regulador General (ver
@@ -1165,7 +1165,7 @@ estructural de las obras civiles y operación satisfactoria de los equipos de la
                                                                                                           Contraloría General de la República
                                                                      T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                                http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-        A MARCO ACUÑA MORA EN SU CALIDAD DE DIRECTOR CORPORATIVO DE
+        A MARCO ACUÑA MORA EN SU CALIDAD DE DIRECTOR CORPORATIVO DE
         ELECTRICIDAD DEL INSTITUTO COSTARRICENSE DE ELECTRICIDAD, O A QUIEN EN SU
         LUGAR OCUPE EL CARGO
 
@@ -1218,7 +1218,7 @@ estructural de las obras civiles y operación satisfactoria de los equipos de la
                                                                                                             Contraloría General de la República
                                                                        T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                                  http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-                                        Anexo
+                                        Anexo
 
  Valor estimado de contratos de compra de energía eléctrica a generadores privados
             Nombre de la Planta                   Modalidad de          Valor estimado en
@@ -1272,7 +1272,7 @@ Planta Tapezco                                       BOO                        
                                                                                            Contraloría General de la República
                                                       T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                 http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-Plantas Eólicas Tilarán (PESRL)                        BOO                           28.933.000
+Plantas Eólicas Tilarán (PESRL)                        BOO                           28.933.000
 
 Plantas Hidroeléctricas Poas I & II                    BOO                            3.209.000
 
@@ -1316,4 +1316,3 @@ adendum; y correo electrónico del ICE del 2 de marzo de 2019.
                                                                                              Contraloría General de la República
                                                         T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
                                                                   http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-

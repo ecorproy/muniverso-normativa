@@ -133,5 +133,3 @@ Ibídem.
 
 [3]
 Ver Diccionario panhispánico del español jurídico en https://dpej.rae.es
-
-Ir al menú de pronunciamientos

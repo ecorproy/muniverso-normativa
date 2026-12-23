@@ -274,5 +274,3 @@ Sandra Sánchez Hernández
 Procuradora Adjunta
 
 SSH
-
-Ir al menú de pronunciamientos

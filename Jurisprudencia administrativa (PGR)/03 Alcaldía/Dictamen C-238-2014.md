@@ -137,5 +137,3 @@ Con fundamento en lo expuesto se concluye que, en principio, un Concejo Municipa
                                                                                 Procurador Adjunto
 
 JOA/jmd
-
-Ir al menú de pronunciamientos

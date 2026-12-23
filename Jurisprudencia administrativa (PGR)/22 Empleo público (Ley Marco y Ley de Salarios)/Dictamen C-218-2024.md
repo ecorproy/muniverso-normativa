@@ -157,5 +157,3 @@ LGBH/ymd
 
 [1]
          No puede ignorarse que, con la Ley Marco de Empleo Público, actualmente coexisten, de forma provisional, dos sistemas de remuneración diferenciados, a saber: la de salario único o global y la de salario base más pluses o compuesto; este último deberá cancelarse temporalmente durante la fase de transición al salario global, según las reglas normativamente previstas -Transitorio XI de la LMEP y art. 36 de su Reglamento, Decreto Ejecutivo No. 43952-PLAN-. Y en él, el salario bruto del trabajador se determina mediante la fijación de una remuneración principal o básica, sobre la cual se calcula y suman diversos complementos salariales porcentuales, como la dedicación exclusiva, entre otros (Dictamen C-182-2007 de 11 de junio de 2007).
-
-Ir al menú de pronunciamientos

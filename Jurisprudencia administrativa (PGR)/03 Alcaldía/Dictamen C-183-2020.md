@@ -90,5 +90,3 @@ LGBH/sgg
 
 [6]
          “Los dictámenes de la Procuraduría General de la República al ser calificados, por la ley, como “jurisprudencia administrativa” y al indicar que son “de acatamiento obligatorio”, se les atribuye una eficacia general y normativa, en cuanto la intención inequívoca, al emplear tales conceptos jurídicos, es conferirles la condición de fuente del ordenamiento jurídico administrativo y, por consiguiente, un carácter normativo” (Resolución No. 14016-2009 de las 14:34 hrs. del 1 de setiembre de 2009, Sala Constitucional. En sentido similar, la resolución No. 000453-F-S1-2013 de las 14:10 hrs. del 10 de abril de 2013, Sala Primera)
-
-Ir al menú de pronunciamientos

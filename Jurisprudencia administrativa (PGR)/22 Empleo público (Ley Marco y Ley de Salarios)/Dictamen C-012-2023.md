@@ -105,5 +105,3 @@ LGBH/ymd
 
 [1]
           Una condición que no puede ser subrogada por los diputados individualmente, cuya calidad de diputado es incompatible con la de autoridad administrativa (Pronunciamientos OJ-001-2008 de 8 de enero de 2008 y OJ-054-2013 de 09 de setiembre de 2013, entre otros).
-
-Ir al menú de pronunciamientos

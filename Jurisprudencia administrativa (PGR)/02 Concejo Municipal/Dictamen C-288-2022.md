@@ -143,5 +143,3 @@ Atentamente,
                        Procurador                                         Abogada de Procuraduría
 
 AAM/AGC/hsc
-
-Ir al menú de pronunciamientos

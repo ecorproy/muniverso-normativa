@@ -182,5 +182,3 @@ II.    CONCLUSIÓN
              Procuradora                                                  Abogado de Procuraduría
 
 ACG/afv/scm
-
-Ir al menú de pronunciamientos

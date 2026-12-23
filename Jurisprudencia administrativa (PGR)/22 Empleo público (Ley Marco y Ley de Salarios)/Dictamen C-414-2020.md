@@ -171,5 +171,3 @@ Procurador Adjunto
 Área de la Función Pública
 
 LGBH/sgg
-
-Ir al menú de pronunciamientos

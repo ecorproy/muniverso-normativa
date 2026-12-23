@@ -189,5 +189,3 @@ Procuraduría General de la República, Dictamen número C-177-2010 del 17 de ag
 
 [6]
 Procuraduría General de la República, Dictamen número C-283-2009 del 13 de octubre del 2009.
-
-Ir al menú de pronunciamientos

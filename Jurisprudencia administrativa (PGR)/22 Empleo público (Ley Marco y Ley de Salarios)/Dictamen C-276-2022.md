@@ -152,5 +152,3 @@ La creación de incentivos o compensaciones, o pluses salariales solo podrá rea
 
 [8]
           Véase al respecto JINESTA LOBO, Ernesto. “Derecho Procesal Constitucional” Primera Edición , San José, CR, Edit. Guayacán, 2014. Págs. 281 y ss.
-
-Ir al menú de pronunciamientos

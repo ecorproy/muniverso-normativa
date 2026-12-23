@@ -136,5 +136,3 @@ Ricardo Jiménez Bonilla
 Procurador
 
 RJB/Kjm
-
-Ir al menú de pronunciamientos

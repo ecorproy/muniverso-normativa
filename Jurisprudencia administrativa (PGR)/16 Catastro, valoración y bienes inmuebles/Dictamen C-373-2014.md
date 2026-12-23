@@ -112,5 +112,3 @@ Atentamente;
 JLMS/Kjm
 
 Código N° 14032-2013
-
-Ir al menú de pronunciamientos

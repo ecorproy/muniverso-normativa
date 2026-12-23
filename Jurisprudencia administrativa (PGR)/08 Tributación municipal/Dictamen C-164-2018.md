@@ -84,5 +84,3 @@ Esteban Alvarado Quesada
 Procurador
 
 EAQ/gcc
-
-Ir al menú de pronunciamientos

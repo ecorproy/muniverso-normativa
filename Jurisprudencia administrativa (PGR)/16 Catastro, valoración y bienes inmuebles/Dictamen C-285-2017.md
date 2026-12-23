@@ -242,5 +242,3 @@ Dra. Magda Inés Rojas Chaves
 PROCURADORA GENERAL ADJUNTA
 
 C.:  Lic. Luis Jiménez Sancho, Director General del Registro Nacional
-
-Ir al menú de pronunciamientos

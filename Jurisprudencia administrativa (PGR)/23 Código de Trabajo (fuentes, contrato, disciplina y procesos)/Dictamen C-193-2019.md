@@ -136,5 +136,3 @@ http://www.pgrweb.go.cr/scij/
 
 [4]
           Sobre este último aspecto pueden consultarse los dictámenes C-078-2007, de 15 de marzo de 2007 y C-121-2015, de 27 de mayo de 2015.
-
-Ir al menú de pronunciamientos

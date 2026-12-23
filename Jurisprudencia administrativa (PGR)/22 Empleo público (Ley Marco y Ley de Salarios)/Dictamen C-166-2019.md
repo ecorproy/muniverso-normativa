@@ -208,5 +208,3 @@ JCMM/hsc
 C:            Sra. Rocío Aguilar Montoya, Ministra, Ministerio de Hacienda.
 
             Sra. Pilar Garrido Gonzalo, Ministra, Ministerio de Planificación Nacional y Política Económica.
-
-Ir al menú de pronunciamientos

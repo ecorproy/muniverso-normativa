@@ -60,5 +60,3 @@ El Concejo de Distrito de Puerto Jiménez y la Municipalidad de Golfito, en caso
 ELR/ysb
 
 Cód. 2329-2024
-
-Ir al menú de pronunciamientos

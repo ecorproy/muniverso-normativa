@@ -61,7 +61,7 @@ para promover la incorporación de esas energías en la matriz energética, señ
 que ARESEP fija los precios y tarifas para suministro de hidrocarburos con
 biocombustibles.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0007
@@ -110,11 +110,7 @@ emisiones de CO2 que el petróleo y el carbón, cabe indicar que está compuesto
 principalmente por metano (CH4), un GEI más efectivo para atrapar el calor en la
 atmósfera que el CO2; por lo que su uso puede contribuir más al calentamiento global
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0007
@@ -176,11 +172,7 @@ administraciones contratantes; sin olvidar las garantías de los oferentes que p
 4
 5
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0007
@@ -227,11 +219,7 @@ la Auditoría Interna, como componente fundamental de dicho sistema, de proporci
 seguridad al ente u órgano, al validar y mejorar sus operaciones 3 por medio de la
 ejecución de auditorías previamente programadas.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Ambientales y de Energía
 
 DFOE-AE-0007
@@ -284,6 +272,3 @@ NI:
 
 36180
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

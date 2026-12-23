@@ -23,7 +23,7 @@ EXPEDIENTE:
 24-001597-1764-CJ
 
 PROCESO :
-APELACION POR INADMISION DENTRO DE PROCESO EJECUCI Ó N HIPOTECARIA
+APELACION POR INADMISION DENTRO DE PROCESO EJECUCIÓN HIPOTECARIA
 
 ACTORA :
 MUNICIPALIDAD DE MORAVIA
@@ -33,13 +33,13 @@ CLINTON GOULDBOURNE REID
 
 SENTENCIA N ° 2026001092
 
-TRIBUNAL PRIMERO DE APELACION CIVIL DE SAN JOSE. SECCION PRIMERA.- A las diecis é is horas diecis é is minutos (04:16 p.m.) del once de junio de dos mil veintis é is.
-PROCESO EJECUCION HIPOTECARIA , establecida ante el Juzgado de Cobro del Segundo Circuito Judicial de San Jos é , expediente n ú mero 24-001597-1764-CJ, por MUNICIPALIDAD DE MORAVIA, representada por su alcalde Diego L ó pez L ó pez, quien confiri ó poder especial judicial a la licenciada Ana Katalina Cartin Ulate, contra CLINTON GOULDBOURNE REID, quien confiri ó poder especial judicial al licenciado Vladimir Mora Hern á ndez. Interviene, adem á s como acreedor de primer grado Banco de Costa Rica, representado por su apoderado general judicial licenciado Gustavo Corrales M é ndez, quien confiri ó poder especial judicial al licenciado Sergio Leiva Urcuyo .
-Vista la apelaci ó n por inadmisi ó n, y;
+TRIBUNAL PRIMERO DE APELACION CIVIL DE SAN JOSE. SECCION PRIMERA.- A las dieciséis horas dieciséis minutos (04:16 p.m.) del once de junio de dos mil veintiséis.
+PROCESO EJECUCION HIPOTECARIA , establecida ante el Juzgado de Cobro del Segundo Circuito Judicial de San José , expediente número 24-001597-1764-CJ, por MUNICIPALIDAD DE MORAVIA, representada por su alcalde Diego López López, quien confirió poder especial judicial a la licenciada Ana Katalina Cartin Ulate, contra CLINTON GOULDBOURNE REID, quien confirió poder especial judicial al licenciado Vladimir Mora Hernández. Interviene, además como acreedor de primer grado Banco de Costa Rica, representado por su apoderado general judicial licenciado Gustavo Corrales Méndez, quien confirió poder especial judicial al licenciado Sergio Leiva Urcuyo .
+Vista la apelación por inadmisión, y;
 CONSIDERANDO
-El acreedor en p rimer g rado, formula apelaci ó n por inadmisi ó n. La resoluci ó n cuya apelaci ó n se acusa mal denegada de 22 horas del 10 de setiembre del 2025 , que aprueba liquidaci ó n de intereses en la suma de ¢ 4.549.557,34, costas personales en ¢ 454.955,73, gastos indispensables en la suma de ¢ 1.880, 00 y rechaza por prematura solicitud de decretar saldo en descubierto. Al pronunciarse sobre la apelaci ó n presentada el Juzgado -cfr auto denegatorio del recurso de apelaci ó n de derecho- lo rechaza por falta de fundamentaci ó n. De conformidad con lo dispuesto en el numeral 67.3.24 del C ó digo Procesal Civil lo protestado si goza de recurso de apelaci ó n. La alzada se present ó dentro del plazo de ley y esta fundamentada. En consecuencia, se revoca el auto denegatorio y se admite la apelaci ó n ú nicamente en cuanto a los extremos de intereses y costas personales por el monto de ¢ 3.764.869, 00 . Se emplaza a las partes para que acudan a este Tribunal, dentro del quinto d í a a hacer valer los derechos que les correspondan. Art í culo 68.3 ib í dem.
+El acreedor en p rimer g rado, formula apelación por inadmisión. La resolución cuya apelación se acusa mal denegada de 22 horas del 10 de setiembre del 2025 , que aprueba liquidación de intereses en la suma de ¢ 4.549.557,34, costas personales en ¢ 454.955,73, gastos indispensables en la suma de ¢ 1.880, 00 y rechaza por prematura solicitud de decretar saldo en descubierto. Al pronunciarse sobre la apelación presentada el Juzgado -cfr auto denegatorio del recurso de apelación de derecho- lo rechaza por falta de fundamentación. De conformidad con lo dispuesto en el numeral 67.3.24 del Código Procesal Civil lo protestado si goza de recurso de apelación. La alzada se presentó dentro del plazo de ley y esta fundamentada. En consecuencia, se revoca el auto denegatorio y se admite la apelación únicamente en cuanto a los extremos de intereses y costas personales por el monto de ¢ 3.764.869, 00 . Se emplaza a las partes para que acudan a este Tribunal, dentro del quinto día a hacer valer los derechos que les correspondan. Artículo 68.3 ibídem.
 POR TANTO
-Se acoge el recurso de apelaci ó n por inadmisi ó n . Se revoca el auto denegatorio . En su lugar, se admite la apelaci ó n ú nicamente en cuanto a los extremos de intereses y costas personales. Se previene a las partes comparecer ante este ó rgano jurisdiccional dentro del quinto d í a a hacer valer sus derechos.
+Se acoge el recurso de apelación por inadmisión . Se revoca el auto denegatorio . En su lugar, se admite la apelación únicamente en cuanto a los extremos de intereses y costas personales. Se previene a las partes comparecer ante este órgano jurisdiccional dentro del quinto día a hacer valer sus derechos.
 
 
 EWI47XAKRXME61
@@ -54,4 +54,4 @@ POBPFQDC3EG61
 EDGAR ECHEGARAY RODRÍGUEZ - JUEZ/A DECISOR/A
 
 EXP: 24-001597-1764-CJ
-Barrio Gonz á lez Lahman, Calles 19 y 21, Avenidas 6 y 2, en el Piso 14, de la Torre Judicial, Primer Circuito Judicial de San Jos é Tel é fonos: 2212-0225 ó 2212-0226. Fax: 2295-3627. Correo electr ó nico: tpcivil@poder-judicial.go.cr
+Barrio González Lahman, Calles 19 y 21, Avenidas 6 y 2, en el Piso 14, de la Torre Judicial, Primer Circuito Judicial de San José Teléfonos: 2212-0225 ó 2212-0226. Fax: 2295-3627. Correo electrónico: tpcivil@poder-judicial.go.cr

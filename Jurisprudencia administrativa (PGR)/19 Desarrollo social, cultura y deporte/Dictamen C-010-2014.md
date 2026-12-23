@@ -210,5 +210,3 @@ Procuraduría General de la República dictamen número C-047-2008 del 15 de feb
 Procuraduría General de la República, Opinión Jurídica
 OJ-072-2006
 del 30 de mayo del 2006.
-
-Ir al menú de pronunciamientos

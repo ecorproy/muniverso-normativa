@@ -58,5 +58,3 @@ Así las cosas, la consulta que se nos plantea no cumple los requisitos de admis
 Elizabeth León Rodríguez
 
 Procuradora
-
-Ir al menú de pronunciamientos

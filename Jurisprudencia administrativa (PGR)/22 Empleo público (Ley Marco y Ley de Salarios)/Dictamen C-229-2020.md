@@ -146,5 +146,3 @@ LGBH/sgg
 
 [5]
           Aunque originariamente se omitió señalarlo, dicha resolución es la No. 2007-000676 de las diez horas treinta minutos del catorce de septiembre del dos mil siete, de la Sala Segunda. Y cabe destacar que dicho criterio mantiene vigencia, pues en la sentencia No. 2010-000885 de las 09:00 hrs. del 18 de junio de 2010, si bien la Sala Segunda la desaplica para el caso concreto, reitera su validez al expresar: “(…) no quedó acreditado que el actor ocupara un puesto regular dentro de la municipalidad, de manera que pudiera sacar provecho de la antigüedad disfrutada cuando fungió como alcalde o ejecutivo municipal.”
-
-Ir al menú de pronunciamientos

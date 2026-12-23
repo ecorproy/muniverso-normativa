@@ -268,5 +268,3 @@ El artículo 15 de la Ley N° 8422 fue reformado por el artículo 3° del títu
 
 [2]
 Regulada en el artículo 15 de la Ley 8422.
-
-Ir al menú de pronunciamientos

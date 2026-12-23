@@ -63,7 +63,7 @@ llamadas atendidas en el Sistema 9-1-1, el estado socioeconómico y de seguridad
 presiona la cantidad de incidentes de emergencia que se atienden; todo lo cual se considera
 afecta el entorno en que opera el Sistema de Emergencias 9-1-1.
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización de Servicios Públicos Generales
 
 DFOE-PG-003

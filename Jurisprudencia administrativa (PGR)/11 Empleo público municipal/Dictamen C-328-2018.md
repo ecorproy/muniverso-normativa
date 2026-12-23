@@ -96,5 +96,3 @@ Con fundamento en todo lo expuesto, esta Procuraduría concluye que, para el cas
        Procuradora
 
 HELLENGA
-
-Ir al menú de pronunciamientos

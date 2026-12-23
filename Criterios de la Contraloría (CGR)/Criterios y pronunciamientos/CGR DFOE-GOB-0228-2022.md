@@ -62,11 +62,8 @@ Ley. Complementándose al efecto, con lo regulado en el “Reglamento sobre la r
 atención de consultas dirigidas a la Contraloría General de la República” (resolución
 R-DC-197-2011), el cual establece las condiciones que rigen el trámite y la atención de las
 consultas ingresadas como parte del ejercicio de la competencia consultiva.
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -112,11 +109,7 @@ de consideraciones que se esbozan desde una perspectiva general, y no de una sit
 específica e individualizada, y dirigida por demás a orientar la toma de decisiones del
 consultante.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -168,11 +161,7 @@ y resultados obtenidos; lo cual será comunicado al Órgano Contralor, para efec
 correspondiente aprobación o veto. Finalizando éste con el posterior nombramiento -siendo el
 caso consultado- del Subauditor Interno.
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -223,11 +212,8 @@ CONCLUSIONES
 1. El nombramiento de los Subauditores Internos de todos los entes y los órganos de la
 Administración Pública, así como los nombramientos interinos de éstos que se generan en
 el momento de quedar la plaza vacante; encuentran su fundamento en el artículo 31 de la
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
-División de Fiscalización Operativa y Evaluativa
+División de Fiscalización Operativa y Evaluativa
 
 Área de Fiscalización para el Desarrollo de la Gobernanza
 
@@ -284,6 +270,3 @@ G: 2022001761-1
 Exp: CGR-CO-2022002643
 NI: 8503(2022)
 
-Contraloría General de la República
-T: (506) 2501-8000, F: (506) 2501-8100 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

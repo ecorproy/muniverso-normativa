@@ -250,5 +250,3 @@ Berta Marín González
 Procuradora Adjunta
 
 BMG/amc
-
-Ir al menú de pronunciamientos

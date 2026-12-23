@@ -191,5 +191,3 @@ Jorge Oviedo Álvarez
 Procurador Adjunto
 
 JOA/gcga
-
-Ir al menú de pronunciamientos

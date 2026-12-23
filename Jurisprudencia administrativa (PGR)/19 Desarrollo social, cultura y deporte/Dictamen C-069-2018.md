@@ -242,5 +242,3 @@ Con base en lo expuesto, este Órgano Asesor concluye lo siguiente:
                                                                                 Procuradora Adjunta
 
 ALAR
-
-Ir al menú de pronunciamientos

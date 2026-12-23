@@ -162,5 +162,3 @@ Cordialmente,
                                         Dirección de la Función Pública
 
 AFV/yq
-
-Ir al menú de pronunciamientos

@@ -138,5 +138,3 @@ Yansi Arias Valverde                              
 Yav/evc/sgg
 
 C.C: Junta Directiva de JUDESUR.
-
-Ir al menú de pronunciamientos
