@@ -117,7 +117,7 @@ Total: 2073 · actualizado 2026-12-23
 | [TCA Sección III 17-2021](Veto%20municipal/TCA%20Sección%20III%2017-2021.md) | 2021-01-28 | Palmares | Inadmisible | 190030821027CA |
 | [TCA Sección III 4-2021](Veto%20municipal/TCA%20Sección%20III%204-2021.md) | 2021-01-27 | La Cruz | Sin lugar (se rechaza o confirma) | 200022861027CA |
 | [TCA Sección III 666-2020](Veto%20municipal/TCA%20Sección%20III%20666-2020.md) | 2020-11-25 | Nicoya | Sin lugar (se rechaza o confirma) | 190077221027CA |
-| [TCA Sección III 574-2020](Veto%20municipal/TCA%20Sección%20III%20574-2020.md) | 2020-09-29 | Moravia | Sin lugar (se rechaza o confirma) | 190027401027CA |
+| [TCA Sección III 574-2020](Municipal/Sentencia%20TCA%20III%202020-000574.md) | 2020-09-29 | Moravia | Sin lugar (se rechaza o confirma) | 190027401027CA |
 | [TCA Sección III 392-2020](Veto%20municipal/TCA%20Sección%20III%20392-2020.md) | 2020-06-30 | Cartago | Sin lugar (se rechaza o confirma) | 190034701027CA |
 | [TCA Sección III 412-2020](Veto%20municipal/TCA%20Sección%20III%20412-2020.md) | 2020-06-30 | Moravia | Con lugar (se acoge) | 190062061027CA |
 | [TCA Sección III 368-2020](Veto%20municipal/TCA%20Sección%20III%20368-2020.md) | 2020-06-26 | Moravia | Inadmisible | 190062071027CA |
@@ -186,7 +186,7 @@ Total: 2073 · actualizado 2026-12-23
 | [TCA Sección III 366-2016](Veto%20municipal/TCA%20Sección%20III%20366-2016.md) | 2016-08-24 | Flores | Inadmisible | 160051931027CA |
 | [TCA Sección III 339-2016](Veto%20municipal/TCA%20Sección%20III%20339-2016.md) | 2016-07-28 | Escazú | Sin lugar (se rechaza o confirma) | 150088421027CA |
 | [TCA Sección III 346-2016](Veto%20municipal/TCA%20Sección%20III%20346-2016.md) | 2016-07-28 | Puntarenas | Sin lugar (se rechaza o confirma) | 160002211027CA |
-| [TCA Sección III 334-2016](Veto%20municipal/TCA%20Sección%20III%20334-2016.md) | 2016-07-21 | Escazú | Sin lugar (se rechaza o confirma) | 160021821027CA |
+| [TCA Sección III 334-2016](Municipal/Sentencia%20TCA%20III%202016-000334.md) | 2016-07-21 | Escazú | Sin lugar (se rechaza o confirma) | 160021821027CA |
 | [TCA Sección III 324-2016](Veto%20municipal/TCA%20Sección%20III%20324-2016.md) | 2016-07-18 | Atenas | Con lugar (se acoge) | 150113981027CA |
 | [TCA Sección III 320-2016](Veto%20municipal/TCA%20Sección%20III%20320-2016.md) | 2016-07-15 | Moravia | Sin lugar (se rechaza o confirma) | 160048601027CA |
 | [TCA Sección III 300-2016](Veto%20municipal/TCA%20Sección%20III%20300-2016.md) | 2016-06-30 | Atenas | Sin lugar (se rechaza o confirma) | 160001231027CA |
@@ -512,7 +512,7 @@ Total: 2073 · actualizado 2026-12-23
 | [TCA 5325-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%205325-2023.md) | 2023-11-10 |  | Improcedente | 230062141027CA |
 | [TCA 5118-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%205118-2023.md) | 2023-11-02 |  | Inadmisible | 230060231027CA |
 | [TCA 5007-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%205007-2023.md) | 2023-10-31 |  | Inadmisible | 230054721027CA |
-| [TCA 3972-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%203972-2023.md) | 2023-10-29 | Curridabat | Con lugar (se acoge) | 230046121027CA |
+| [TCA 3972-2023](Municipal/Sentencia%20TCA%20JI%202023-003972.md) | 2023-10-29 | Curridabat | Con lugar (se acoge) | 230046121027CA |
 | [TCA 4593-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%204593-2023.md) | 2023-10-22 | Garabito | Con lugar (se acoge) | 230016681027CA |
 | [TCA 4535-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%204535-2023.md) | 2023-10-20 |  | Inadmisible | 220042011027CA |
 | [TCA 4139-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%204139-2023.md) | 2023-10-05 | Atenas | Mal elevado | 230001331027CA |
@@ -625,7 +625,7 @@ Total: 2073 · actualizado 2026-12-23
 | [TCA Sección III 274-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20274-2019.md) | 2019-05-28 | Coto Brus | Con lugar (se acoge) | 180018551027CA |
 | [TCA Sección III 279-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20279-2019.md) | 2019-05-28 | San Rafael | Inadmisible | 180056061027CA |
 | [TCA Sección III 249-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20249-2019.md) | 2019-05-16 | Santa Cruz | Otro | 190002911027CA |
-| [TCA Sección III 243-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20243-2019.md) | 2019-05-08 | Heredia | Inadmisible | 180067501027CA |
+| [TCA Sección III 243-2019](Municipal/Sentencia%20TCA%20III%202019-000243.md) | 2019-05-08 | Heredia | Inadmisible | 180067501027CA |
 | [TCA Sección III 242-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20242-2019.md) | 2019-05-08 | Montes de Oro | Inadmisible | 180056031027CA |
 | [TCA Sección III 147-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20147-2019.md) | 2019-03-25 | San José | Otro | 190009421027CA |
 | [TCA Sección III 106-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20106-2019.md) | 2019-02-26 |  | Mal elevado | 180108011027CA |
@@ -743,7 +743,7 @@ Total: 2073 · actualizado 2026-12-23
 | [TCA Sección III 165-2014](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20165-2014.md) | 2014-03-31 | Pococí | Inadmisible | 130065761027CA |
 | [TCA Sección III 139-2014](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20139-2014.md) | 2014-03-27 | Parrita | Inadmisible | 140018231027CA |
 | [TCA Sección III 142-2014](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20142-2014.md) | 2014-03-27 | Goicoechea | Inadmisible | 120043961027CA |
-| [TCA Sección III 108-2014](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20108-2014.md) | 2014-03-12 | Siquirres | Otro | 120003421027CA |
+| [TCA Sección III 108-2014](Municipal/Sentencia%20TCA%20III%202014-000108.md) | 2014-03-12 | Siquirres | Otro | 120003421027CA |
 | [TCA Sección III 123-2014](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20123-2014.md) | 2014-03-12 | Parrita | Sin lugar (se rechaza o confirma) | 120017381027CA |
 | [TCA Sección III 79-2014](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2079-2014.md) | 2014-02-26 | Montes de Oca | Sin lugar (se rechaza o confirma) | 130024171027CA |
 | [TCA Sección III 92-2014](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2092-2014.md) | 2014-02-26 | Tibás | Inadmisible | 130082541027CA |
@@ -800,7 +800,7 @@ Total: 2073 · actualizado 2026-12-23
 | [TCA Sección III 434-2011](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20434-2011.md) | 2011-11-11 | San José | Inadmisible | 110051801027CA |
 | [TCA Sección III 435-2011](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20435-2011.md) | 2011-11-11 | San José | Inadmisible | 110056471027CA |
 | [TCA Sección III 411-2011](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20411-2011.md) | 2011-10-31 |  | Sin lugar (se rechaza o confirma) | 110018551027CA |
-| [TCA Sección III 436-2011](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20436-2011.md) | 2011-10-18 | Flores | Con lugar (se acoge) | 110064511027CA |
+| [TCA Sección III 436-2011](Municipal/Sentencia%20TCA%20III%202011-000436.md) | 2011-10-18 | Flores | Con lugar (se acoge) | 110064511027CA |
 | [TCA Sección III 366-2011](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20366-2011.md) | 2011-09-30 | Nicoya | Con lugar (se acoge) | 100028141027CA |
 | [TCA Sección III 373-2011](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20373-2011.md) | 2011-09-30 | Liberia | Sin lugar (se rechaza o confirma) | 100040871027CA |
 | [TCA Sección III 368-2011](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20368-2011.md) | 2011-09-30 | Naranjo | Otro | 100000111027CA |
@@ -822,7 +822,7 @@ Total: 2073 · actualizado 2026-12-23
 | [TCA Sección III 187-2011](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20187-2011.md) | 2011-05-26 | Garabito | Mal elevado | 110003851027CA |
 | [TCA Sección III 158-2011](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20158-2011.md) | 2011-05-12 | Liberia | Inadmisible | 100045451027CA |
 | [TCA Sección III 151-2011](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20151-2011.md) | 2011-05-12 | Santa Cruz | Otro | 100008841027CA |
-| [TCA Sección III 123-2011](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20123-2011.md) | 2011-04-15 | Santa Bárbara | Con lugar (se acoge) | 100005241027CA |
+| [TCA Sección III 123-2011](Municipal/Sentencia%20TCA%20III%202011-000123.md) | 2011-04-15 | Santa Bárbara | Con lugar (se acoge) | 100005241027CA |
 | [TCA Sección III 92-2011](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2092-2011.md) | 2011-03-31 | Escazú | Mal elevado | 090018371027CA |
 | [TCA Sección III 98-2011](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2098-2011.md) | 2011-03-31 | Barva | Mal elevado | 110011671027CA |
 | [TCA Sección III 72-2011](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2072-2011.md) | 2011-03-18 | Santa Ana | Con lugar (se acoge) | 090010331027CA |
@@ -1349,7 +1349,7 @@ Total: 2073 · actualizado 2026-12-23
 | [TCA Sección III 501-2013](Apelación%20por%20inadmisión/TCA%20Sección%20III%20501-2013.md) | 2013-11-26 | San Pablo | Sin lugar (se rechaza o confirma) | 130069231027CA |
 | [TCA Sección III 305-2013](Apelación%20por%20inadmisión/TCA%20Sección%20III%20305-2013.md) | 2013-07-24 | Belén | Sin lugar (se rechaza o confirma) | 130043801027CA |
 | [TCA Sección III 257-2013](Apelación%20por%20inadmisión/TCA%20Sección%20III%20257-2013.md) | 2013-06-27 | Escazú | Inadmisible | 120068701027CA |
-| [TCA Sección III 528-2012](Apelación%20por%20inadmisión/TCA%20Sección%20III%20528-2012.md) | 2012-12-06 | Tibás | Sin lugar (se rechaza o confirma) | 110050461027CA |
+| [TCA Sección III 528-2012](Municipal/Sentencia%20TCA%20III%202012-000528.md) | 2012-12-06 | Tibás | Sin lugar (se rechaza o confirma) | 110050461027CA |
 | [TCA Sección III 355-2012](Apelación%20por%20inadmisión/TCA%20Sección%20III%20355-2012.md) | 2012-09-07 | Vázquez de Coronado | Mal elevado | 120030991027CA |
 | [TCA Sección III 328-2012](Apelación%20por%20inadmisión/TCA%20Sección%20III%20328-2012.md) | 2012-08-23 | La Unión | Sin lugar (se rechaza o confirma) | 120001641027CA |
 | [TCA Sección III 271-2012](Apelación%20por%20inadmisión/TCA%20Sección%20III%20271-2012.md) | 2012-06-29 | San Rafael | Con lugar (se acoge) | 120026651027CA |
@@ -1802,7 +1802,7 @@ Total: 2073 · actualizado 2026-12-23
 | [TCA Sección III 129-2021](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20129-2021.md) | 2021-03-25 | San Carlos | Inadmisible | 200023671027CA |
 | [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 24-2021](Jerarquía%20impropia%20municipal/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2024-2021.md) | 2021-01-20 | Escazú | Otro | 200037421027CA |
 | [TCA Sección III 677-2020](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20677-2020.md) | 2020-11-25 | Upala | Otro | 200019931027CA |
-| [TCA 131-2020](Jerarquía%20impropia%20municipal/TCA%20131-2020.md) | 2020-11-25 | Limón | Con lugar (se acoge) | 180081411027CA |
+| [TCA 131-2020](Jerarqu%C3%ADa%20impropia%20municipal/TCA%20Secci%C3%B3n%20IV%20131-2020.md) | 2020-11-25 | Limón | Con lugar (se acoge) | 180081411027CA |
 | [TCA Sección III 672-2020](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20672-2020.md) | 2020-11-25 | Heredia | Inadmisible | 200007851027CA |
 | [TCA Sección III 664-2020](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20664-2020.md) | 2020-11-25 | Flores | Inadmisible | 190067991027CA |
 | [TCA Sección IV 131-2020](Jerarquía%20impropia%20municipal/TCA%20Sección%20IV%20131-2020.md) | 2020-11-25 | Limón | Con lugar (se acoge) | 180081411027CA |

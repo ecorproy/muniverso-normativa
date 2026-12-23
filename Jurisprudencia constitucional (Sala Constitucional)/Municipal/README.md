@@ -118,7 +118,7 @@ Votos que la capa conoce solo porque otro voto los transcribe o los cita, o porq
 | [1993-002153](Citadas%20en%20otros%20votos/Sentencia%201993-002153.md) | 1993-05-21 | 92-000186-0007-CO | Municipalidad de Nicoya y la Sociedad Munikoncha S |  |
 | [1993-003705](Citadas%20en%20otros%20votos/Sentencia%201993-003705.md) | 1993-07-30 | 92-001754-0007-CO | Ministerio de Salud y la Municipalidad de Santa Ana | Con lugar |
 | [1993-005305](Citadas%20en%20otros%20votos/Sentencia%201993-005305.md) | 1993-10-22 | 93-001387-0007-CO | Instituto Nacional de Vivienda y Urbanismo, el Servicio Nacional de Aguas Subterráneas Rie |  |
-| [1993-006706](Citadas%20en%20otros%20votos/Sentencia%201993-006706.md) | 1993-12-21 | 89-000219-0007-CO |  | Con lugar parcialmente |
+| [1993-006706](../Apelaci%C3%B3n%20contra%20acuerdos%20del%20Concejo/Sala%20Constitucional%206706-1993.md) | 1993-12-21 | 89-000219-0007-CO |  | Con lugar parcialmente |
 | [1994-003494](Citadas%20en%20otros%20votos/Sentencia%201994-003494.md) | 1994-07-12 | 93-004974-0007-CO | Municipalidad de Carrillo de Guanacaste | Sin lugar |
 | [1994-006624](Citadas%20en%20otros%20votos/Sentencia%201994-006624.md) | 1994-11-11 | 94-005162-0007-CO |  | Sin lugar |
 | [1994-007418](Citadas%20en%20otros%20votos/Sentencia%201994-007418.md) | 1994-12-16 | 94-001247-0007-CO | Instituto Costarricense de Electricidad, el Ministerio de Recursos Naturales, Energía y Mi |  |

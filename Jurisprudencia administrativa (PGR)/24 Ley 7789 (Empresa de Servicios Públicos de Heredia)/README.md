@@ -23,18 +23,18 @@ Total: 29 (22 dictámenes y 7 opiniones jurídicas). Descargados el 24 de noviem
 | [OJ-121-2005](<Opinión jurídica OJ-121-2005.md>) | 09/08/2005 | art. 6; art. 7 |  |
 | [OJ-092-2009](<Opinión jurídica OJ-092-2009.md>) | 01/10/2009 | art. 15 |  |
 | [C-046-2010](<Dictamen C-046-2010.md>) | 19/03/2010 | art. 5; art. 6 |  |
-| [C-045-2012](<Dictamen C-045-2012.md>) | 20/02/2012 | art. 6; art. 7; art. 15 |  |
+| [C-045-2012](<../18 Seguridad y gestión del riesgo/Dictamen C-045-2012.md>) | 20/02/2012 | art. 6; art. 7; art. 15 |  |
 | [C-304-2013](<Dictamen C-304-2013.md>) | 16/12/2013 | art. 1; art. 3; art. 4 |  |
-| [C-317-2014](<Dictamen C-317-2014.md>) | 03/10/2014 | art. 5; art. 9 |  |
+| [C-317-2014](<../14 Ordenamiento territorial y urbanismo/Dictamen C-317-2014.md>) | 03/10/2014 | art. 5; art. 9 |  |
 | [C-130-2017](<Dictamen C-130-2017.md>) | 12/06/2017 | Toda la Norma |  |
 | [OJ-016-2018](<Opinión jurídica OJ-016-2018.md>) | 25/01/2018 | art. 8 |  |
-| [C-236-2018](<Dictamen C-236-2018.md>) | 19/09/2018 | Toda la Norma |  |
+| [C-236-2018](<../08 Tributación municipal/Dictamen C-236-2018.md>) | 19/09/2018 | Toda la Norma |  |
 | [C-294-2018](<Dictamen C-294-2018.md>) | 22/11/2018 | Toda la Norma |  |
 | [OJ-030-2019](<Opinión jurídica OJ-030-2019.md>) | 29/04/2019 | art. 1; art. 8; art. 10; art. 15 |  |
-| [C-158-2020](<Dictamen C-158-2020.md>) | 30/04/2020 | art. 1; art. 3; art. 5 |  |
+| [C-158-2020](<../22 Empleo público (Ley Marco y Ley de Salarios)/Dictamen C-158-2020.md>) | 30/04/2020 | art. 1; art. 3; art. 5 |  |
 | [C-350-2020](<Dictamen C-350-2020.md>) | 02/09/2020 | art. 1; art. 7; art. 20 |  |
 | [C-310-2021](<Dictamen C-310-2021.md>) | 18/11/2021 | art. 16; art. 20 |  |
-| [C-210-2023](<Dictamen C-210-2023.md>) | 14/11/2023 | art. 1; art. 3; art. 5; art. 6; art. 7; art. 8; art. 15; art. 16 |  |
+| [C-210-2023](<../13 Gestión ambiental/Dictamen C-210-2023.md>) | 14/11/2023 | art. 1; art. 3; art. 5; art. 6; art. 7; art. 8; art. 15; art. 16 |  |
 
 ## Jurisprudencia administrativa de Hacienda
 
