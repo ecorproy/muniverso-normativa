@@ -5,7 +5,7 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 2069 · actualizado 2026-12-23
+Total: 2070 · actualizado 2026-12-23
 
 ### Veto municipal (454)
 
@@ -466,7 +466,7 @@ Total: 2069 · actualizado 2026-12-23
 | [TCA Sección III 6732-1997](Veto%20municipal/TCA%20Sección%20III%206732-1997.md) | 1997-07-04 | Montes de Oca | Con lugar (se acoge) | 970001610015CA |
 | [TCA Sección III 5550-1996](Veto%20municipal/TCA%20Sección%20III%205550-1996.md) | 1996-07-04 | Cartago | Con lugar (se acoge) | 950008320161CA |
 
-### Apelación contra acuerdos del Concejo (564)
+### Apelación contra acuerdos del Concejo (565)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
@@ -485,6 +485,7 @@ Total: 2069 · actualizado 2026-12-23
 | [TCA 2232-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%202232-2026.md) | 2026-04-09 |  | Inadmisible | 250032441027CA |
 | [TCA 1983-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%201983-2026.md) | 2026-03-26 |  | Rechazo de plano | 250043591027CA |
 | [TCA 1834-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%201834-2026.md) | 2026-03-22 | San Ramón | Sin lugar (se confirma el acuerdo) | 26-000459-1027-CA |
+| [TCA 1659-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%201659-2026.md) | 2026-03-16 | Osa | Sin lugar (se rechaza la medida cautelar) | 26-001026-1027-CA |
 | [TCA 519-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20519-2026.md) | 2026-01-26 | Mora | Otro | 250084701027CA |
 | [TCA 459-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20459-2026.md) | 2026-01-22 | Barva | Otro | 250079391027CA |
 | [TCA 419-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20419-2026.md) | 2026-01-21 | Santa Ana | Inadmisible | 230017921027CA |
