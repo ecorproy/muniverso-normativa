@@ -15,6 +15,7 @@ descriptores: "Apelación del art. 159 del Código Municipal: la conoce el juzga
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1430427"
 descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+anonimizacion: "En esta copia se omitieron los números de identificación de personas físicas"
 ---
 # Resolución N.° 1450-2026 — Tribunal de Apelación de Trabajo de San José
 
@@ -46,7 +47,7 @@ RESOLUCIÓN Nº  N° 2026001450
 
  TRIBUNAL DE APELACIÓN DE TRABAJO DEL I CIRCUITO JUDICIAL DE SAN JOSÉ.- A las  nueve horas cinco minutos del veintidós de setiembre de dos mil veintiséis.-
 
- Proceso seguido contra [Nombre 001], mayor de edad, portador de la cédula de identidad número [Valor 001], por la MUNICIPALIDAD DE MORA, representada por su Alcaldesa Municipal a.i., la señora Ariuna Cabal Lombodorzh, portadora de la cédula de identidad número 01-1400-0046.
+ Proceso seguido contra [Nombre 001], mayor de edad, portador de la cédula de identidad número [Valor 001], por la MUNICIPALIDAD DE MORA, representada por su Alcaldesa Municipal a.i., la señora Ariuna Cabal Lombodorzh, portadora de la cédula de identidad número [identificación omitida].
 
 Redacta el juez Calderón Chacón y;
 
