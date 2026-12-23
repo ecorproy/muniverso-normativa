@@ -1,12 +1,5 @@
 [
  {
-  "tipo": "Decreto Ejecutivo",
-  "numero": "37985",
-  "carpeta": "Penal",
-  "solo_vigentes": true,
-  "prioridad": "Reglamento a la Ley de Armas y Explosivos, con la adición del Decreto 46021"
- },
- {
   "tipo": "Ley",
   "numero": "8151",
   "solo_vigentes": true,
