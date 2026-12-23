@@ -466,28 +466,21 @@ Total: 2073 · actualizado 2026-12-23
 | [TCA Sección III 6732-1997](Veto%20municipal/TCA%20Sección%20III%206732-1997.md) | 1997-07-04 | Montes de Oca | Con lugar (se acoge) | 970001610015CA |
 | [TCA Sección III 5550-1996](Veto%20municipal/TCA%20Sección%20III%205550-1996.md) | 1996-07-04 | Cartago | Con lugar (se acoge) | 950008320161CA |
 
-### Apelación contra acuerdos del Concejo (565)
+### Apelación contra acuerdos del Concejo (519)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
 | [TCA 8919-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%208919-2026.md) | 2026-12-08 | Coto Brus | Inadmisible por improcedente; medida cautelar sin lugar | 26-006549-1027-CA |
 | [TCA 5804-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%205804-2026.md) | 2026-08-21 | Mora | Archivo | 260029631027CA |
-| [TCA 5532-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%205532-2026.md) | 2026-08-12 | Nicoya | Otro | 260038821027CA |
-| [TCA 5319-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%205319-2026.md) | 2026-08-05 | Carrillo | Otro | 260023591027CA |
 | [TCA 4406-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%204406-2026.md) | 2026-07-03 |  | Sin lugar (se rechaza o confirma) | 220055711027CA |
-| [TCA 3837-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%203837-2026.md) | 2026-06-11 | Corredores | Otro | 260030191027CA |
 | [TCA 3494-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%203494-2026.md) | 2026-05-29 | Limón | Rechazo de plano | 260023291027CA |
 | [TCA 3418-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%203418-2026.md) | 2026-05-27 | Limón | Inadmisible | 26-002329-1027-CA |
-| [TCA 3359-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%203359-2026.md) | 2026-05-26 | Garabito | Otro | 260023261027CA |
 | [TCA 2371-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%202371-2026.md) | 2026-04-17 | Nicoya | Sin lugar (se rechaza la medida cautelar) | 26-001297-1027-CA |
-| [TCA 2356-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%202356-2026.md) | 2026-04-16 |  | Otro | 250085081027CA |
 | [TCA 2286-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%202286-2026.md) | 2026-04-14 | Moravia | Rechazo de plano | 25-007194-1027-CA |
 | [TCA 2232-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%202232-2026.md) | 2026-04-09 |  | Inadmisible | 250032441027CA |
 | [TCA 1983-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%201983-2026.md) | 2026-03-26 |  | Rechazo de plano | 250043591027CA |
 | [TCA 1834-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%201834-2026.md) | 2026-03-22 | San Ramón | Sin lugar (se confirma el acuerdo) | 26-000459-1027-CA |
 | [TCA 1659-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%201659-2026.md) | 2026-03-16 | Osa | Sin lugar (se rechaza la medida cautelar) | 26-001026-1027-CA |
-| [TCA 519-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20519-2026.md) | 2026-01-26 | Mora | Otro | 250084701027CA |
-| [TCA 459-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20459-2026.md) | 2026-01-22 | Barva | Otro | 250079391027CA |
 | [TCA 410-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20410-2026.md) | 2026-01-20 |  | Otro | 250081961027CA |
 | [TCA 11371-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%2011371-2025.md) | 2025-12-17 | San Ramón | Sin lugar (se rechaza la medida cautelar) | 25-007835-1027-CA |
 | [TCA 11323-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%2011323-2025.md) | 2025-12-15 | Grecia | Con lugar (se acoge) | 240080181027CA |
@@ -497,12 +490,10 @@ Total: 2073 · actualizado 2026-12-23
 | [TCA 6839-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%206839-2025.md) | 2025-07-09 | Grecia | Sin lugar (se rechaza o confirma) | 250029691027CA |
 | [TCA 6454-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%206454-2025.md) | 2025-06-30 | Goicoechea | Sin lugar (se rechaza o confirma) | 220045761027CA |
 | [TCA 6324-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%206324-2025.md) | 2025-06-26 |  | Rechazo de plano | 240068301027CA |
-| [TCA 5068-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%205068-2025.md) | 2025-05-28 |  | Otro | 250032191027CA |
 | [TCA 4085-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%204085-2025.md) | 2025-04-30 | Oreamuno | Rechazo de plano | 250000291027CA |
 | [TCA 9590-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%209590-2024.md) | 2024-12-17 | Curridabat | Sin lugar (se rechaza o confirma) | 240020701027CA |
 | [TCA 8291-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%208291-2024.md) | 2024-11-14 |  | Sin lugar (se rechaza o confirma) | 220055621027CA |
 | [TCA 5892-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%205892-2024.md) | 2024-09-06 | Mora | Inadmisible | 230062621027CA |
-| [TCA 5058-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%205058-2024.md) | 2024-08-07 |  | Otro | 240043011027CA |
 | [TCA 4938-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%204938-2024.md) | 2024-08-01 |  | Otro | 240044781027CA |
 | [TCA 4419-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%204419-2024.md) | 2024-07-09 | Santo Domingo | Sin lugar (se rechaza o confirma) | 220069511027CA |
 | [TCA 3069-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%203069-2024.md) | 2024-05-10 | Upala | Inadmisible | 230059411027CA |
@@ -559,7 +550,6 @@ Total: 2073 · actualizado 2026-12-23
 | [TCA Sección III 192-2022](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20192-2022.md) | 2022-04-28 | Buenos Aires | Sin lugar (se rechaza o confirma) | 210010291027CA |
 | [TCA Sección III 198-2022](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20198-2022.md) | 2022-04-28 | Goicoechea | Con lugar (se acoge) | 200032571027CA |
 | [TCA Sección III 180-2022](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20180-2022.md) | 2022-04-28 | Santa Cruz | Con lugar (se acoge) | 220011651027CA |
-| [TCA Sección III 160-2022](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20160-2022.md) | 2022-04-18 | San Ramón | Otro | 220021271027CA |
 | [TCA Sección III 144-2022](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20144-2022.md) | 2022-03-30 | Cóbano | Con lugar (se acoge) | 200047911027CA |
 | [TCA Sección III 56-2022](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2056-2022.md) | 2022-02-24 | Alajuela | Con lugar (se acoge) | 200014951027CA |
 | [TCA Sección II 11-2022](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20II%2011-2022.md) | 2022-02-24 | Escazú | Inadmisible | 200010621027CA |
@@ -629,52 +619,17 @@ Total: 2073 · actualizado 2026-12-23
 | [TCA Sección III 403-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20403-2019.md) | 2019-07-31 | Escazú | Inadmisible | 170013781027CA |
 | [TCA Sección III 386-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20386-2019.md) | 2019-07-31 | Garabito | Inadmisible | 170085161027CA |
 | [TCA Sección III 367-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20367-2019.md) | 2019-07-26 | Escazú | Inadmisible | 190044291027CA |
-| [TCA Sección III 363-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20363-2019.md) | 2019-07-23 | San José | Otro | 190048361027CA |
 | [TCA Sección III 360-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20360-2019.md) | 2019-07-15 | Santa Ana | Inadmisible | 180043261027CA |
-| [TCA Sección III 317-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20317-2019.md) | 2019-06-26 | San José | Otro | 190042201027CA |
-| [TCA Sección III 316-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20316-2019.md) | 2019-06-24 | Curridabat | Otro | 190039011027CA |
-| [TCA Sección III 314-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20314-2019.md) | 2019-06-24 | San José | Otro | 190036471027CA |
 | [TCA Sección III 311-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20311-2019.md) | 2019-06-20 | Curridabat | Inadmisible | 180086901027CA |
 | [TCA Sección III 310-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20310-2019.md) | 2019-06-19 | Curridabat | Inadmisible | 180074611027CA |
-| [TCA 304-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20304-2019.md) | 2019-06-07 | Mora | Otro | 190023491027CA |
-| [TCA 299-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20299-2019.md) | 2019-05-30 | Heredia | Otro | 180110371027CA |
-| [TCA 298-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20298-2019.md) | 2019-05-29 | Garabito | Otro | 180108031027CA |
 | [TCA Sección III 274-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20274-2019.md) | 2019-05-28 | Coto Brus | Con lugar (se acoge) | 180018551027CA |
 | [TCA Sección III 279-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20279-2019.md) | 2019-05-28 | San Rafael | Inadmisible | 180056061027CA |
-| [TCA Sección III 254-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20254-2019.md) | 2019-05-22 | Heredia | Otro | 180113961027CA |
 | [TCA Sección III 249-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20249-2019.md) | 2019-05-16 | Santa Cruz | Otro | 190002911027CA |
-| [TCA Sección III 251-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20251-2019.md) | 2019-05-16 | San José | Otro | 180113501027CA |
-| [TCA Sección III 252-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20252-2019.md) | 2019-05-16 | Escazú | Otro | 180079841027CA |
 | [TCA Sección III 243-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20243-2019.md) | 2019-05-08 | Heredia | Inadmisible | 180067501027CA |
 | [TCA Sección III 242-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20242-2019.md) | 2019-05-08 | Montes de Oro | Inadmisible | 180056031027CA |
-| [TCA 185-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20185-2019.md) | 2019-03-29 | San José | Otro | 190017261027CA |
-| [TCA Sección III 188-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20188-2019.md) | 2019-03-29 | San José | Otro | 190017431027CA |
-| [TCA Sección III 155-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20155-2019.md) | 2019-03-26 | San José | Otro | 180115101027CA |
-| [TCA Sección III 154-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20154-2019.md) | 2019-03-26 | San José | Otro | 180086951027CA |
-| [TCA 153-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20153-2019.md) | 2019-03-25 | San José | Otro | 180115351027CA |
-| [TCA 151-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20151-2019.md) | 2019-03-25 | San José | Otro | 180115021027CA |
 | [TCA Sección III 147-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20147-2019.md) | 2019-03-25 | San José | Otro | 190009421027CA |
-| [TCA 149-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20149-2019.md) | 2019-03-25 | San José | Otro | 180115361027CA |
-| [TCA 150-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20150-2019.md) | 2019-03-25 | San José | Otro | 180115071027CA |
-| [TCA Sección III 152-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20152-2019.md) | 2019-03-25 | San José | Otro | 180115011027CA |
-| [TCA 134-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20134-2019.md) | 2019-03-11 | San José | Otro | 180081821027CA |
-| [TCA Sección III 131-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20131-2019.md) | 2019-03-11 | San José | Otro | 180085921027CA |
-| [TCA 133-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20133-2019.md) | 2019-03-11 | San José | Otro | 180081301027CA |
-| [TCA 135-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20135-2019.md) | 2019-03-11 | San José | Otro | 180083691027CA |
-| [TCA 132-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20132-2019.md) | 2019-03-11 | San José | Otro | 180085941027CA |
 | [TCA Sección III 106-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20106-2019.md) | 2019-02-26 |  | Mal elevado | 180108011027CA |
-| [TCA 102-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20102-2019.md) | 2019-02-22 | San José | Otro | 180085751027CA |
-| [TCA 101-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20101-2019.md) | 2019-02-22 | San José | Otro | 180085891027CA |
-| [TCA 103-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20103-2019.md) | 2019-02-22 | San José | Otro | 180081311027CA |
-| [TCA Sección III 97-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2097-2019.md) | 2019-02-22 | San José | Otro | 180074281027CA |
-| [TCA Sección III 99-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2099-2019.md) | 2019-02-22 | San José | Otro | 180081281027CA |
-| [TCA Sección III 98-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2098-2019.md) | 2019-02-22 | San José | Otro | 180086971027CA |
-| [TCA 100-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20100-2019.md) | 2019-02-22 | San José | Otro | 180085781027CA |
-| [TCA Sección III 90-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2090-2019.md) | 2019-02-20 | San José | Otro | 180087151027CA |
 | [TCA Sección III 89-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2089-2019.md) | 2019-02-19 | Zarcero | Inadmisible | 180060411027CA |
-| [TCA Sección III 84-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2084-2019.md) | 2019-02-18 | San José | Otro | 180085821027CA |
-| [TCA Sección III 77-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2077-2019.md) | 2019-02-15 | San José | Otro | 180087161027CA |
-| [TCA Sección III 69-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2069-2019.md) | 2019-01-31 | San José | Otro | 180080131027CA |
 | [TCA Sección III 34-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2034-2019.md) | 2019-01-30 | Nicoya | Mal elevado | 180086531027CA |
 | [TCA Sección III 56-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2056-2019.md) | 2019-01-30 | Puntarenas | Inadmisible | 180048371027CA |
 | [TCA Sección III 63-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2063-2019.md) | 2019-01-30 | Palmares | Con lugar (se acoge) | 180055961027CA |
@@ -700,7 +655,6 @@ Total: 2073 · actualizado 2026-12-23
 | [TCA Sección III 193-2018](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20193-2018.md) | 2018-04-30 | Belén | Inadmisible | 160068991027CA |
 | [TCA Sección III 185-2018](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20185-2018.md) | 2018-04-30 | Montes de Oro | Con lugar (se acoge) | 170015121027CA |
 | [TCA Sección III 154-2018](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20154-2018.md) | 2018-04-12 | Siquirres | Inadmisible | 170063121027CA |
-| [TCA Sección III 148-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20148-2019.md) | 2018-03-25 | San José | Otro | 190002541027CA |
 | [TCA Sección III 129-2018](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20129-2018.md) | 2018-03-22 | Pérez Zeledón | Mal elevado | 170044801027CA |
 | [TCA Sección III 124-2018](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20124-2018.md) | 2018-03-16 | Desamparados | Sin lugar (se rechaza o confirma) | 170016091027CA |
 | [TCA Sección III 117-2018](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20117-2018.md) | 2018-03-16 | Puntarenas | Inadmisible | 170028611027CA |
@@ -1036,7 +990,7 @@ Total: 2073 · actualizado 2026-12-23
 | [TCA Sección III 4518-1995](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%204518-1995.md) | 1995-10-27 | Montes de Oca | Con lugar (se acoge) | 940006570161CA |
 | [TCA Sección III 4449-1995](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%204449-1995.md) | 1995-10-09 |  | Otro | 940015090161CA |
 
-### Apelación contra actos del alcalde (56)
+### Apelación contra actos del alcalde (102)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
@@ -1045,15 +999,25 @@ Total: 2073 · actualizado 2026-12-23
 | [TCA 5805-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%205805-2026.md) | 2026-08-21 | Monteverde | Incompetencia por materia laboral; remisión al Juzgado Contravencional de Monteverde | 260040871027CA |
 | [TCA 5803-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%205803-2026.md) | 2026-08-21 | Alajuela | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del I Circuito Judicial de Alajuela | 260044551027CA |
 | [TCA 5767-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%205767-2026.md) | 2026-08-20 | Alajuela | Inadmisible | 24-001979-1027-CA |
+| [TCA 5532-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%205532-2026.md) | 2026-08-12 | Nicoya | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Segundo Circuito Judicial de Guanacaste | 260038821027CA |
+| [TCA 5319-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%205319-2026.md) | 2026-08-05 | Carrillo | Incompetencia por materia laboral; remisión al Juzgado de Trabajo de Santa Cruz | 260023591027CA |
+| [TCA 3837-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%203837-2026.md) | 2026-06-11 | Corredores | Incompetencia por materia laboral; remisión al Juzgado Civil y de Trabajo del Segundo Circuito Judicial de la Zona Sur | 260030191027CA |
+| [TCA 3359-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%203359-2026.md) | 2026-05-26 | Garabito | Incompetencia por materia laboral; remisión al Juzgado de Trabajo de Puntarenas | 260023261027CA |
 | [TCA 2314-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%202314-2026.md) | 2026-04-16 | San José | Inadmisible | 26-001577-1027-CA |
+| [TCA 2356-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%202356-2026.md) | 2026-04-16 | Escazú | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 250085081027CA |
 | [TCA 1674-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%201674-2026.md) | 2026-03-16 | Hojancha | Se anulan las dos resoluciones de la Alcaldía y se ordena resolver todos los agravios | 20-003885-1027-CA |
+| [TCA 519-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%20519-2026.md) | 2026-01-26 | Mora | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 250084701027CA |
+| [TCA 459-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%20459-2026.md) | 2026-01-22 | Barva | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de Heredia | 250079391027CA |
 | [TCA 342-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%20342-2026.md) | 2026-01-16 | La Cruz | Inadmisible | 25-007585-1027-CA |
+| [TCA 5068-2025](Apelación%20contra%20actos%20del%20alcalde/TCA%205068-2025.md) | 2025-05-28 | Escazú | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 250032191027CA |
 | [TCA 4820-2025](Apelación%20contra%20actos%20del%20alcalde/TCA%204820-2025.md) | 2025-05-22 | Los Chiles | Mal elevado | 220007481027CA |
 | [TCA 7996-2024](Apelación%20contra%20actos%20del%20alcalde/TCA%207996-2024.md) | 2024-11-07 | Santa Cruz | Rechazo de plano | 240043951027CA |
+| [TCA 5058-2024](Apelación%20contra%20actos%20del%20alcalde/TCA%205058-2024.md) | 2024-08-07 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 240043011027CA |
 | [TCA 1423-2024](Apelación%20contra%20actos%20del%20alcalde/TCA%201423-2024.md) | 2024-03-07 | San Rafael | Otro | 220016001027CA |
 | [TCA 96-2023](Apelación%20contra%20actos%20del%20alcalde/TCA%2096-2023.md) | 2023-03-09 | San Pablo | Inadmisible | 210058711027CA |
 | [TCA Sección III 287-2022](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20287-2022.md) | 2022-06-30 | Flores | Inadmisible | 210010511027CA |
 | [TCA Sección III 281-2022](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20281-2022.md) | 2022-06-30 | Alajuela | Sin lugar (se rechaza o confirma) | 200020811027CA |
+| [TCA Sección III 160-2022](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20160-2022.md) | 2022-04-18 | San Ramón | Incompetencia por materia laboral; remisión al Juzgado Civil y de Trabajo del Tercer Circuito Judicial de Alajuela | 220021271027CA |
 | [TCA Sección III 189-2021](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20189-2021.md) | 2021-04-29 | Tibás | Inadmisible | 200006611027CA |
 | [TCA Sección III 638-2020](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20638-2020.md) | 2020-11-23 | Cartago | Sin lugar (se rechaza o confirma) | 180105861027CA |
 | [TCA Sección III 551-2020](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20551-2020.md) | 2020-09-28 | Alajuela | Con lugar (se acoge) | 190029621027CA |
@@ -1062,8 +1026,44 @@ Total: 2073 · actualizado 2026-12-23
 | [TCA Sección III 594-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20594-2019.md) | 2019-11-21 | Desamparados | Inadmisible | 190029021027CA |
 | [TCA Sección III 480-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20480-2019.md) | 2019-09-25 | Santa Ana | Sin lugar (se rechaza o confirma) | 180019871027CA |
 | [TCA Sección III 366-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20366-2019.md) | 2019-07-26 | Montes de Oca | Inadmisible | 180079831027CA |
+| [TCA Sección III 363-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20363-2019.md) | 2019-07-23 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 190048361027CA |
 | [TCA Sección III 319-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20319-2019.md) | 2019-06-26 | Santa Bárbara | Otro | 190035361027CA |
+| [TCA Sección III 317-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20317-2019.md) | 2019-06-26 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 190042201027CA |
+| [TCA Sección III 316-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20316-2019.md) | 2019-06-24 | Curridabat | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Segundo Circuito Judicial de San José | 190039011027CA |
+| [TCA Sección III 314-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20314-2019.md) | 2019-06-24 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 190036471027CA |
+| [TCA 304-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20304-2019.md) | 2019-06-07 | Mora | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 190023491027CA |
+| [TCA 299-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20299-2019.md) | 2019-05-30 | Heredia | Incompetencia por materia laboral; remisión al Juzgado de Trabajo de Heredia | 180110371027CA |
+| [TCA 298-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20298-2019.md) | 2019-05-29 | Garabito | Incompetencia por materia laboral; remisión al Juzgado de Trabajo de Puntarenas | 180108031027CA |
+| [TCA Sección III 254-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20254-2019.md) | 2019-05-22 | Heredia | Incompetencia por materia laboral; remisión al Juzgado de Trabajo de Heredia | 180113961027CA |
+| [TCA Sección III 251-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20251-2019.md) | 2019-05-16 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180113501027CA |
+| [TCA Sección III 252-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20252-2019.md) | 2019-05-16 | Escazú | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Segundo Circuito Judicial de San José | 180079841027CA |
+| [TCA 185-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20185-2019.md) | 2019-03-29 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 190017261027CA |
+| [TCA Sección III 188-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20188-2019.md) | 2019-03-29 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 190017431027CA |
+| [TCA Sección III 155-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20155-2019.md) | 2019-03-26 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180115101027CA |
+| [TCA Sección III 154-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20154-2019.md) | 2019-03-26 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180086951027CA |
+| [TCA 153-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20153-2019.md) | 2019-03-25 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180115351027CA |
+| [TCA 151-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20151-2019.md) | 2019-03-25 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180115021027CA |
+| [TCA 149-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20149-2019.md) | 2019-03-25 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180115361027CA |
+| [TCA 150-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20150-2019.md) | 2019-03-25 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180115071027CA |
+| [TCA Sección III 152-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20152-2019.md) | 2019-03-25 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180115011027CA |
+| [TCA Sección III 148-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20148-2019.md) | 2019-03-25 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 190002541027CA |
+| [TCA 134-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20134-2019.md) | 2019-03-11 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180081821027CA |
+| [TCA Sección III 131-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20131-2019.md) | 2019-03-11 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180085921027CA |
+| [TCA 133-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20133-2019.md) | 2019-03-11 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180081301027CA |
+| [TCA 135-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20135-2019.md) | 2019-03-11 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180083691027CA |
+| [TCA 132-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20132-2019.md) | 2019-03-11 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180085941027CA |
 | [TCA Sección III 128-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%20128-2019.md) | 2019-02-27 | Santa Ana | Sin lugar (se rechaza o confirma) | 180019861027CA |
+| [TCA 102-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20102-2019.md) | 2019-02-22 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180085751027CA |
+| [TCA 101-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20101-2019.md) | 2019-02-22 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180085891027CA |
+| [TCA 103-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20103-2019.md) | 2019-02-22 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180081311027CA |
+| [TCA Sección III 97-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%2097-2019.md) | 2019-02-22 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180074281027CA |
+| [TCA Sección III 99-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%2099-2019.md) | 2019-02-22 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180081281027CA |
+| [TCA Sección III 98-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%2098-2019.md) | 2019-02-22 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180086971027CA |
+| [TCA 100-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20100-2019.md) | 2019-02-22 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180085781027CA |
+| [TCA Sección III 90-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%2090-2019.md) | 2019-02-20 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180087151027CA |
+| [TCA Sección III 84-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%2084-2019.md) | 2019-02-18 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180085821027CA |
+| [TCA Sección III 77-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%2077-2019.md) | 2019-02-15 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180087161027CA |
+| [TCA Sección III 69-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%2069-2019.md) | 2019-01-31 | San José | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 180080131027CA |
 | [TCA Sección III 37-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%2037-2019.md) | 2019-01-30 | Osa | Inadmisible | 170090611027CA |
 | [TCA Sección III 10-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%2010-2019.md) | 2019-01-18 | Alajuela | Con lugar (se acoge) | 180103661027CA |
 | [TCA Sección III 5-2019](Apelación%20contra%20actos%20del%20alcalde/TCA%20Sección%20III%205-2019.md) | 2019-01-08 | Santa Ana | Inadmisible | 180055361027CA |
