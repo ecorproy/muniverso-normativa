@@ -1,25 +1,6 @@
 [
  {
   "origen": "nexus",
-  "consultas": [
-   "\"000488-F-S1-2022\"",
-   "\"00488-2022\"",
-   "\"venta de cosa común\" AND \"sine actione agit\""
-  ],
-  "numero": 488,
-  "anno": 2022,
-  "despacho": "Sala Primera",
-  "carpeta": "Jurisprudencia de casación (Sala Primera)/Laterales",
-  "ficha": {
-   "materia": "Incongruencia por extra petita; división de la cosa común; la expresión genérica sine actione agit no es excepción",
-   "serie": "Laterales",
-   "resultado": "Con lugar el recurso por razones procesales; se anula la sentencia y se falla por el fondo",
-   "parte_publica": "Ninguna (proceso civil entre particulares)",
-   "descriptores": "Incongruencia (CPC 61.2); venta en subasta de cosa indivisible (Código Civil 272 y 273); sine actione agit inoponible, con cita del voto 1427-F-S1-2012; costas al vencido"
-  }
- },
- {
-  "origen": "nexus",
   "id": "sen-1-0004-767511",
   "consultas": [
    "\"001427-F-S1-2012\"",
@@ -35,28 +16,6 @@
    "resultado": "",
    "parte_publica": "Consejo de Transporte Público y Autoridad Reguladora de los Servicios Públicos",
    "descriptores": "Sine actione agit inoponible (considerando XII); sujeción de la Administración al bloque de legalidad (Constitución Política 11; LGAP 11 y 13; considerando IX); falta de motivación como causal de casación (CPCA 137.d; considerando III); omisión de formalidad sustancial y nulidad (LGAP 223; considerando XI)"
-  }
- },
- {
-  "origen": "pdf",
-  "enlaces": [
-   "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2024/SIGYD_D/SIGYD_D_2024011182.pdf",
-   "https://cgrfiles.cgr.go.cr/publico/docs_cgr/2024/SIGYD_D/SIGYD_D_2024011182.pdf"
-  ],
-  "debe_decir": "2023LY-000001-0002500001",
-  "carpeta": "Criterios de la Contraloría (CGR)/Contratación pública",
-  "archivo": "Resolución R-DCP-SICOP-00770-2024.md",
-  "titulo": "Resolución R-DCP-SICOP-00770-2024 de la Contraloría General de la República",
-  "resumen": "Recurso de apelación contra la declaratoria de desierta de la licitación mayor para operar el CECUDI de la Municipalidad de Palmares. Resultado: sin lugar por falta de fundamentación.",
-  "ficha": {
-   "numero": "R-DCP-SICOP-00770-2024",
-   "tipo": "Resolución de la División de Contratación Pública (recurso de apelación)",
-   "fecha": "31/05/2024",
-   "hora": "15:54",
-   "emisor": "Contraloría General de la República, División de Contratación Pública",
-   "institucion": "Municipalidad de Palmares",
-   "materia": "Contratación pública (Recursos)",
-   "temas": "Declaratoria de desierta por interés público con oferta elegible (Ley 9986, artículo 51; Reglamento, artículo 139); decisión del Concejo Municipal de asumir la prestación directa del CECUDI; carga de desvirtuar cada motivo (Ley 9986, artículo 88); resultado: Sin lugar"
   }
  }
 ]
