@@ -10,9 +10,9 @@ clase: ""
 resultado: "De Fondo"
 redactor: "Alfonso Chaves Ramírez"
 materia: "Municipal (Penal - prescripción de la acción)"
-descriptores: "Prescripción de la acción penal"
-enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-778601"
-descargado: "2026-12-22"
+descriptores: ""
+enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-777577"
+descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial)"
 ---
 # Resolución N.° 538-2007 — Sala Tercera de la Corte

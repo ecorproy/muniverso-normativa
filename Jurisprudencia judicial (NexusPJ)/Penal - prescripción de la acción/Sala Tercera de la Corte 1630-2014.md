@@ -10,9 +10,9 @@ clase: ""
 resultado: "De Fondo"
 redactor: "Jesús Ramírez Quirós"
 materia: "Municipal (Penal - prescripción de la acción)"
-descriptores: ""
-enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-779214"
-descargado: "2026-12-22"
+descriptores: "Conversión de la acción pública en privada"
+enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-778288"
+descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial)"
 ---
 # Resolución N.° 1630-2014 — Sala Tercera de la Corte
