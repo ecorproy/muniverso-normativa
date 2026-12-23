@@ -2,13 +2,13 @@
 
 Índice de búsqueda del acervo en Supabase. No guarda el texto completo: guarda metadatos, un extracto, el índice de palabras y los vectores. El texto se lee en GitHub con la ruta.
 
-## Estado (22 de diciembre de 2026)
+## Estado (23 de diciembre de 2026)
 
-- **`cerebro_docs`** (16.220 documentos): metadatos, índice de palabras en español (`tsv`) y vector `emb2` (EmbeddingGemma 2, 256 dimensiones).
-- **`cerebro_frag`** (167.522 pasajes): posición y vector. El índice `cerebro_frag_emb128` elige candidatos con las primeras 128 dimensiones y `cerebro_buscar_v5` los ordena con las 256.
-- **`cerebro_terminos`**: en cuántos documentos aparece cada palabra. Se refresca los domingos con `cerebro_refrescar_terminos()`.
+- **`cerebro_docs`** (17.128 documentos): metadatos, índice de palabras en español (`tsv`) y vector `emb2` (EmbeddingGemma 2, 256 dimensiones).
+- **`cerebro_frag`** (174.139 pasajes): posición y vector. El índice `cerebro_frag_ivf128` (IVFFlat, 400 listas, 50 sondas; 49 MB) elige candidatos con las primeras 128 dimensiones y `cerebro_buscar_v5` los ordena con las 256.
+- **`cerebro_terminos`**: en cuántos documentos aparece cada palabra, solo si está en 2 o más; las demás las cuenta `cerebro_buscar_v5` en el momento. Se refresca los domingos con `cerebro_refrescar_terminos()`.
 - **Memoria:** la tarea `cerebro-en-memoria` (pg_cron, cada 20 minutos) mantiene cargados el índice y los pasajes. En frío una búsqueda tardaba cerca de 1 segundo; en caliente, 0,2.
-- **Espacio:** el plan gratuito da 500 MB. Los reglamentos municipales no tienen pasajes: serían 79.450 y unos 95 MB.
+- **Espacio:** 395 MB de los 500 del plan gratuito. Los reglamentos municipales no tienen pasajes.
 
 ## Consultar
 
@@ -26,6 +26,8 @@ La función calcula el vector de la consulta. Cada resultado trae `enlace` (fuen
 1. Sacar la lista de rutas indexadas (`select ruta from cerebro_docs`) y correr `python3 actualizar.py rutas.txt carpeta`.
 2. Cargar `nuevos_docs.jsonl` y `nuevos_emb.jsonl` por `cerebro-vectores` (cabecera `x-prueba`), o activando por un rato `cerebro-ingesta-temporal` con una clave nueva: en el código va solo su huella SHA-256 y una hora de vencimiento. Desactivarla al terminar.
 3. Correr `select cerebro_refrescar_terminos()`.
+4. Si una ficha cambió de carpeta, actualizar su `ruta` en `cerebro_docs` y en `cerebro_subtemas.rutas`: `actualizar.py` no detecta las rutas viejas.
+5. Tras cargas grandes (más de un 20 % de pasajes nuevos), reconstruir `cerebro_frag_ivf128` con `maintenance_work_mem` de 64 MB.
 
 ## Capa 2: responder con citas verificadas
 
