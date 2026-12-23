@@ -16,7 +16,7 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-767511"
 descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial); nombres de particulares sustituidos"
 ---
-# Resolución N.° 1427-2012 — Sala Primera de la Corte
+# Resolución N.° 1427-F-S1-2012 — Sala Primera de la Corte
 
 *080015191027CA*
 
