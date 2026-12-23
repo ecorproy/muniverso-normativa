@@ -28,7 +28,10 @@ TEMAS = {
         '"2013003472"', '"2013-003472"', '"2026023502"', '"2026-023502"',
         '"2024026872"', '"2024-026872"', '"2022019110"', '"2022-019110"',
         '"2001008239"', '"2001-008239"', '"2004009992"', '"2004-009992"',
-        '"1995000031"', '"0031-95"', '"000393-F-S1-2024"', '"00393-2024"'],
+        '"1995000031"', '"0031-95"', '"000393-F-S1-2024"', '"00393-2024"',
+        '"14193-08"', '"14193-2008"', '"derecho a la paz" AND uranio', '"derecho a la paz" AND armas', '"16492-07"', '"16492-2007"',
+        '"Reglamento a la Ley de Armas y Explosivos"', '"11155-07"', '"11155-2007"', '"interdicción de la arbitrariedad" AND "potestad reglamentaria"',
+        '"23502-2026"', '"quemas agrícolas"', '"26872-2024"', '"8239-01"', '"8239-2001"', '"9992-04"', '"9992-2004"'],
     "Potestad disciplinaria en el empleo público": ['"2001-00192"', '"00192 - 2001"', '"2000-00391"', '"00391 - 2000"',
         '"1994004059"', '"4059-94"'],
     # Colegios profesionales: votos que cita el análisis del proyecto de ley 25.950 (tarifas mínimas, timbres, exámenes de
