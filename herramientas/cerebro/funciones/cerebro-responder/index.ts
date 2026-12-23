@@ -317,8 +317,9 @@ Deno.serve(async (req) => {
   // Búsqueda principal y, en paralelo, una por cada reformulación (vector propio); se funden por puesto (RRF).
   const vecsExtra: number[][] = exp.consultas.length ? await vectoresGemma(exp.consultas.map((c) => "task: search result | query: " + c)).catch(() => []) : [];
   const buscar = (v: number[] | null, n: number) => admin.rpc("cerebro_buscar_v5", { consulta: pregunta, frases, consulta_emb: v ? JSON.stringify(v) : null, cuantos: n, solo_fuente: b?.fuente ?? null,
-    // Pesos medidos con el banco de preguntas (herramientas/cerebro/banco.json): palabras 1, documento entero 0, fragmentos 1, 1.000 fragmentos.
-    pt: 1, ps: 0, pf: 1, nfrag: 1000 });
+    // Pesos medidos con el banco de preguntas (herramientas/cerebro/banco.json): palabras 1, documento entero 0, fragmentos 1,6 y 1.000 fragmentos.
+    // Con 1,6 (22-12-2026, banco3.json) el documento correcto entra en los 24 candidatos en 30 de 34 preguntas; con 1, en 26.
+    pt: 1, ps: 0, pf: 1.6, nfrag: 1000 });
   // La búsqueda principal se reintenta una vez si la base tarda; las de las reformulaciones, si fallan, se omiten.
   const res = await Promise.all([buscar(vec, 60).then((r) => (r.error ? buscar(vec, 60) : r)), ...vecsExtra.map((v) => buscar(v, 40))]);
   const error = res[0].error;
