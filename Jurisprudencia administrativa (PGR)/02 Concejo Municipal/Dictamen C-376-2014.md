@@ -1,7 +1,7 @@
 ---
 numero: "C-376-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/11/2014"
+fecha: "2014-11-04"
 consultante: "León Céspedes Emilce"
 institucion: "Municipalidad de Guácimo"
 materia: "Concejo Municipal"

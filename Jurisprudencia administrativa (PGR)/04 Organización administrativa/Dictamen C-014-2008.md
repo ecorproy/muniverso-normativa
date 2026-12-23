@@ -1,7 +1,7 @@
 ---
 numero: "C-014-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/01/2008"
+fecha: "2008-01-18"
 consultante: "Silvia Navarro Romanini"
 institucion: "Corte Suprema de Justicia"
 materia: "Organización administrativa"

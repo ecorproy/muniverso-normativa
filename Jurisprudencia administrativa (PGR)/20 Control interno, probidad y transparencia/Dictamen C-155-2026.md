@@ -1,7 +1,7 @@
 ---
 numero: "C-155-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/09/2026"
+fecha: "2026-09-18"
 consultante: "Arias Jiménez Allan"
 institucion: "Corporación Arrocera Nacional"
 materia: "Control interno, probidad y transparencia"

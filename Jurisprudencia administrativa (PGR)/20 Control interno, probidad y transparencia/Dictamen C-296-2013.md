@@ -1,7 +1,7 @@
 ---
 numero: "C-296-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/12/2013"
+fecha: "2013-12-12"
 consultante: "Rólger Vega Salas"
 institucion: "Municipalidad de San Ramón"
 materia: "Control interno, probidad y transparencia"

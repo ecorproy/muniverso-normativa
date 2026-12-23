@@ -1,7 +1,7 @@
 ---
 numero: "C-184-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/07/2015"
+fecha: "2015-07-21"
 consultante: "Dalia Pérez Ruiz"
 institucion: "Municipalidad de Zarcero"
 materia: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-161-1984"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/05/1984"
+fecha: "1984-05-03"
 consultante: "Saeed Mekbel"
 institucion: "Caja Costarricense de Seguro Social"
 materia: "Código de Trabajo"

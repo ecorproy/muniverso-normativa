@@ -1,7 +1,7 @@
 ---
 numero: "C-130-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/05/2021"
+fecha: "2021-05-14"
 consultante: "Arias Agüero Róger"
 institucion: "Instituto Nacional de Seguros"
 materia: "Empleo público municipal"

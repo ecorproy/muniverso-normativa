@@ -1,7 +1,7 @@
 ---
 numero: "C-082-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/04/2022"
+fecha: "2022-04-20"
 consultante: "Cañas Díaz Irene"
 institucion: "Instituto Costarricense de Electricidad"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

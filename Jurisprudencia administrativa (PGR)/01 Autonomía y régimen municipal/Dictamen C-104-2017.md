@@ -1,7 +1,7 @@
 ---
 numero: "C-104-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/05/2017"
+fecha: "2017-05-25"
 consultante: "Sres. Susan Campos Ortega y Eduardo Guillén Gardela"
 institucion: "Municipalidad de Desamparados"
 materia: "Autonomía y régimen municipal"

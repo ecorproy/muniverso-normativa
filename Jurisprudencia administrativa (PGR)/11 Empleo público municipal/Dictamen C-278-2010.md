@@ -1,7 +1,7 @@
 ---
 numero: "C-278-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/12/2010"
+fecha: "2010-12-23"
 consultante: "Alejandro Soto Zúñiga"
 institucion: "Instituto Costarricense de Electricidad"
 materia: "Empleo público municipal"

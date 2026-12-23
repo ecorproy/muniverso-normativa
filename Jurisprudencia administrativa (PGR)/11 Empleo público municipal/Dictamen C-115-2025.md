@@ -1,7 +1,7 @@
 ---
 numero: "C-115-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/06/2025"
+fecha: "2025-06-09"
 consultante: "Zeledón Leiva Efraím"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Empleo público municipal"

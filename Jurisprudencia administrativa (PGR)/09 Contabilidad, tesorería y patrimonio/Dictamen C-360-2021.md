@@ -1,7 +1,7 @@
 ---
 numero: "C-360-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/12/2021"
+fecha: "2021-12-14"
 consultante: "Directora del Museo de Arte Costarricense"
 institucion: "Museo de Arte Costarricense"
 materia: "Bienes públicos y permiso de uso"

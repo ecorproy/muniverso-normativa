@@ -1,7 +1,7 @@
 ---
 numero: "C-064-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/02/2020"
+fecha: "2020-02-26"
 consultante: "Córdoba Soro Alfredo"
 institucion: "Municipalidad de San Carlos"
 materia: "Legalidad, reglamentos y procedimiento"

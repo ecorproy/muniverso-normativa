@@ -1,7 +1,7 @@
 ---
 numero: "C-270-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/12/2022"
+fecha: "2022-12-07"
 consultante: "Fernández Díaz Marley"
 institucion: "Asamblea Legislativa"
 materia: "Empleo público municipal"

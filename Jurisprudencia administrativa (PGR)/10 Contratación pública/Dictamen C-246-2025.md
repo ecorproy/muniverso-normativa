@@ -1,7 +1,7 @@
 ---
 numero: "C-246-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/12/2025"
+fecha: "2025-12-17"
 consultante: "Ugalde Camacho Ericka"
 institucion: "Asamblea Legislativa"
 materia: "Contratación pública"

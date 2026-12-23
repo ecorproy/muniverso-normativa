@@ -1,7 +1,7 @@
 ---
 numero: "C-101-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/05/2024"
+fecha: "2024-05-29"
 consultante: "González Castro Ana Lucía"
 institucion: "Municipalidad de Montes de Oca"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "Resolución R-DCP-SICOP-02004-2024"
 tipo: "Resolución de la Contraloría General de la República (recurso de apelación)"
-fecha: "09/12/2024"
+fecha: "2024-12-09"
 emisor: "División de Contratación Pública"
 consultante: "Apelante (empresa oferente)"
 institucion: "Instituto Costarricense de Acueductos y Alcantarillados"

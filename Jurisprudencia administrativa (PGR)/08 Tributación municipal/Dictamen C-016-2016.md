@@ -1,7 +1,7 @@
 ---
 numero: "C-016-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/01/2016"
+fecha: "2016-01-22"
 consultante: "Laura Gabriela Obando Villegas"
 institucion: "Instituto de Fomento y Asesoría Municipal"
 materia: "Tributación municipal"

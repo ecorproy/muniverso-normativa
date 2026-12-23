@@ -1,7 +1,7 @@
 ---
 numero: "C-286-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/10/2021"
+fecha: "2021-10-05"
 consultante: "Durán Salvatierra Sylvie"
 institucion: "Ministerio de Cultura y Juventud"
 materia: "Ordenamiento territorial y urbanismo"

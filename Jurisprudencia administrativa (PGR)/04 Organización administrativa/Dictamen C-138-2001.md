@@ -1,7 +1,7 @@
 ---
 numero: "C-138-2001"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/05/2001"
+fecha: "2001-05-18"
 consultante: "Marta Eugenia Solano Zapata"
 institucion: "Editorial Costa Rica"
 materia: "Organización administrativa"

@@ -1,7 +1,7 @@
 ---
 numero: "C-130-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/06/2017"
+fecha: "2017-06-12"
 materia: "Empresa de Servicios Públicos de Heredia (Ley 7789)"
 norma: "Ley 7789, Transformación de la Empresa de Servicios Públicos de Heredia ESPH"
 articulos_ley_7789: "Toda la Norma"

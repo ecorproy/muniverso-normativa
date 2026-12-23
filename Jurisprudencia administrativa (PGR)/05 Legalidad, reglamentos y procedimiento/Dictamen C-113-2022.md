@@ -1,7 +1,7 @@
 ---
 numero: "C-113-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/05/2022"
+fecha: "2022-05-23"
 consultante: "Brizuela Villalobos Erika"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Legalidad, reglamentos y procedimiento"

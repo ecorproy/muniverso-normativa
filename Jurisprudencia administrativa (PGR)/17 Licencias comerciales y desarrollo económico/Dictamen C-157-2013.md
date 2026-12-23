@@ -1,7 +1,7 @@
 ---
 numero: "C-157-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/08/2013"
+fecha: "2013-08-19"
 consultante: "Auditor de Montes de Oro"
 institucion: "Municipalidad de Montes de Oro"
 materia: "Actividad económica municipal y patentes"

@@ -1,7 +1,7 @@
 ---
 numero: "C-380-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/12/2019"
+fecha: "2019-12-20"
 consultante: "Ureña Vega Róger"
 institucion: "Dirección Nacional de Notariado"
 materia: "Presupuesto municipal"

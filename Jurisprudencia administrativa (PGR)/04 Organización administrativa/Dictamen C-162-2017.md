@@ -1,7 +1,7 @@
 ---
 numero: "C-162-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/07/2017"
+fecha: "2017-07-13"
 consultante: "Edgar Hernández Matamoros"
 institucion: "Municipalidad de Corredores"
 materia: "Organización administrativa"

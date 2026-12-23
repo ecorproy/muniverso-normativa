@@ -1,7 +1,7 @@
 ---
 numero: "C-091-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/04/2022"
+fecha: "2022-04-29"
 consultante: "Crawford Stewart Jeanneth"
 institucion: "Municipalidad de Guácimo"
 materia: "Concejo Municipal"

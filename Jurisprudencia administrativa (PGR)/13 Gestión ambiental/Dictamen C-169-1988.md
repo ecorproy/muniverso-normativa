@@ -1,7 +1,7 @@
 ---
 numero: "C-169-1988"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/09/1988"
+fecha: "1988-09-12"
 consultante: "Vargas Brenes Ronald"
 institucion: "Ministerio de Recursos Naturales Energía y Minas"
 materia: "Gestión ambiental"

@@ -1,7 +1,7 @@
 ---
 numero: "C-254-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/09/2019"
+fecha: "2019-09-04"
 consultante: "Calero Álvarez Marvin"
 institucion: "Instituto Costarricense de Puertos del Pacífico"
 materia: "Código de Trabajo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-092-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/05/2010"
+fecha: "2010-05-04"
 consultante: "Damaris Espinoza Guzmán"
 institucion: "Municipalidad de Pérez Zeledón"
 materia: "Infraestructura vial y obra pública"

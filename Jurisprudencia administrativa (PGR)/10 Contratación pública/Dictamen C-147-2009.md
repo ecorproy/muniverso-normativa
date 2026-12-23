@@ -1,7 +1,7 @@
 ---
 numero: "C-147-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/05/2009"
+fecha: "2009-05-26"
 consultante: "Alvaro Coghi Gómez"
 institucion: "Correos de Costa Rica S. A."
 materia: "Contratación pública"

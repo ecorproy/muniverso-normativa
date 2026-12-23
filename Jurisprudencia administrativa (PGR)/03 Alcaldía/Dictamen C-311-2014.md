@@ -1,7 +1,7 @@
 ---
 numero: "C-311-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/09/2014"
+fecha: "2014-09-29"
 consultante: "Jiménez Cruz Álvaro"
 institucion: "Municipalidad de Montes de Oro"
 materia: "Alcaldía"

@@ -1,7 +1,7 @@
 ---
 numero: "C-372-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/10/2014"
+fecha: "2014-10-31"
 consultante: "Barrantes Castro Luis Antonio"
 institucion: "Federación Occidental de Municipalidades de Alajuela"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-093-2001"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/03/2001"
+fecha: "2001-03-28"
 consultante: "Marcelo Prieto Jiménez"
 institucion: "Municipalidad de Alajuela"
 materia: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-081-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/03/2020"
+fecha: "2020-03-05"
 consultante: "Alvarez Ramírez Ericka"
 institucion: "Consejo Nacional de Personas con Discapacidad"
 materia: "Organización administrativa"

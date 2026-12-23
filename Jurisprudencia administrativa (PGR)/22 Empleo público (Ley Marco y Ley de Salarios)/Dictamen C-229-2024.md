@@ -1,7 +1,7 @@
 ---
 numero: "C-229-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/10/2024"
+fecha: "2024-10-07"
 consultante: "Soto Leitón Douglas"
 institucion: "Banco de Costa Rica"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

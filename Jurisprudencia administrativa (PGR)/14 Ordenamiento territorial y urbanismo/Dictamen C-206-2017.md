@@ -1,7 +1,7 @@
 ---
 numero: "C-206-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/09/2017"
+fecha: "2017-09-12"
 consultante: "Sra. Gabriela Vargas Aguilar"
 institucion: "Municipalidad de Santo Domingo de Heredia"
 materia: "Ordenamiento territorial y urbanismo"

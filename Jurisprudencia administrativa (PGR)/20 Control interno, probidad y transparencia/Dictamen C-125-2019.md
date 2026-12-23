@@ -1,7 +1,7 @@
 ---
 numero: "C-125-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/05/2019"
+fecha: "2019-05-10"
 consultante: "Araya Rodríguez Armando"
 institucion: "Municipalidad de Moravia"
 materia: "Control interno, probidad y transparencia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-097-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/05/2023"
+fecha: "2023-05-09"
 consultante: "Espinoza Vindas Karen"
 institucion: "Instituto Costarricense de Acueductos y Alcantarillados"
 materia: "Control interno, probidad y transparencia"

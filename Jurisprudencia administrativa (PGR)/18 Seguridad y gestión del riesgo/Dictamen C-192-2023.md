@@ -1,7 +1,7 @@
 ---
 numero: "C-192-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/10/2023"
+fecha: "2023-10-19"
 consultante: "Villalobos Arias Franz Ubeth"
 institucion: "Colegio de Profesionales en Criminología de Costa Rica"
 materia: "Seguridad y gestión del riesgo"

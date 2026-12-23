@@ -1,7 +1,7 @@
 ---
 numero: "C-189-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/09/2016"
+fecha: "2016-09-12"
 consultante: "Camacho Monge Natalia"
 institucion: "Consejo Nacional de Política Pública de la Persona Joven"
 materia: "Presupuesto municipal"

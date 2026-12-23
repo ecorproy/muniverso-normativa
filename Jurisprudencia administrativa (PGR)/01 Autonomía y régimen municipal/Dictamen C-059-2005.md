@@ -1,7 +1,7 @@
 ---
 numero: "C-059-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/02/2005"
+fecha: "2005-02-11"
 consultante: "Walter Cruz Alvarez"
 institucion: "Unión de Municipalidades de Guanacaste y Upala"
 materia: "Autonomía y régimen municipal"

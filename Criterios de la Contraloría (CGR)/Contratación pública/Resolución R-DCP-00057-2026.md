@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-00057-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de apelación)"
-fecha: "19/11/2026"
+fecha: "2026-11-19"
 hora: "08:21"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Instituto de Fomento y Asesoría Municipal"

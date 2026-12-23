@@ -1,7 +1,7 @@
 ---
 numero: "C-204-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/07/2021"
+fecha: "2021-07-14"
 consultante: "Madriz Arguedas Wilber"
 institucion: "Municipalidad de Puntarenas"
 materia: "Control interno, probidad y transparencia"

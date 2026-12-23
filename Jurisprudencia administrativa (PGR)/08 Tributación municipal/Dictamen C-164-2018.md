@@ -1,7 +1,7 @@
 ---
 numero: "C-164-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/07/2018"
+fecha: "2018-07-18"
 consultante: "José Manuel Ulate Avendaño"
 institucion: "Municipalidad de Heredia"
 materia: "Tributación municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-020-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/01/2007"
+fecha: "2007-01-29"
 consultante: "Guadalupe Ortiz Mora"
 institucion: "Tribunal Registral Administrativo"
 materia: "Código de Trabajo"

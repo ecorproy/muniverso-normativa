@@ -1,7 +1,7 @@
 ---
 numero: "C-056-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/02/2002"
+fecha: "2002-02-25"
 consultante: "Eliécer Feinzaig Mintz"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Infraestructura vial y obra pública"

@@ -1,7 +1,7 @@
 ---
 numero: "R-DCA-00568-2022"
 tipo: "Resolución de la División de Contratación Administrativa (recurso de apelación)"
-fecha: "04/07/2022"
+fecha: "2022-07-04"
 hora: "08:27"
 emisor: "División de Contratación Administrativa"
 institucion: "Municipalidad de Sarapiquí"

@@ -1,7 +1,7 @@
 ---
 numero: "C-325-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/11/2019"
+fecha: "2019-11-06"
 consultante: "Cruz Maduro Giselle"
 institucion: "Ministerio de Educación Pública"
 materia: "Código de Trabajo"

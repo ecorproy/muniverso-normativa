@@ -1,7 +1,7 @@
 ---
 numero: "C-029-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/02/2024"
+fecha: "2024-02-26"
 consultante: "Rojas Figueredo Ana Patricia"
 institucion: "Promotora Costarricense de Innovación e Investigación"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

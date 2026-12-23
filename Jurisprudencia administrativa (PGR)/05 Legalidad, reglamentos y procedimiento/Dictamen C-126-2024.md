@@ -1,7 +1,7 @@
 ---
 numero: "C-126-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/06/2024"
+fecha: "2024-06-17"
 consultante: "Solís Rojas Ana Patricia"
 institucion: "Municipalidad de San Carlos"
 materia: "Legalidad, reglamentos y procedimiento"

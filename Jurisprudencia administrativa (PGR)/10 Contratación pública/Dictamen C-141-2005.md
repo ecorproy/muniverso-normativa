@@ -1,7 +1,7 @@
 ---
 numero: "C-141-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/04/2005"
+fecha: "2005-04-21"
 consultante: "Marta Eugenia Acosta Zúñiga"
 institucion: "Contraloría General de la República"
 materia: "Contratación pública"

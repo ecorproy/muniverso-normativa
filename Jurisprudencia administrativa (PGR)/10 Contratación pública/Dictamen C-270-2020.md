@@ -1,7 +1,7 @@
 ---
 numero: "C-270-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/07/2020"
+fecha: "2020-07-09"
 consultante: "Chinchilla Fallas Roxana"
 institucion: "Municipalidad de Poás"
 materia: "Contratación pública"

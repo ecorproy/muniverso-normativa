@@ -1,7 +1,7 @@
 ---
 numero: "C-057-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/03/2011"
+fecha: "2011-03-04"
 consultante: "Mario González Salazar"
 institucion: "Municipalidad de Santa Bárbara"
 materia: "Empleo público municipal"

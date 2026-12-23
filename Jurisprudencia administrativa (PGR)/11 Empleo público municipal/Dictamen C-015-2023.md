@@ -1,7 +1,7 @@
 ---
 numero: "C-015-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/02/2023"
+fecha: "2023-02-03"
 consultante: "Meléndez Sánchez David"
 institucion: "Municipalidad de Tibás"
 materia: "Empleo público municipal"

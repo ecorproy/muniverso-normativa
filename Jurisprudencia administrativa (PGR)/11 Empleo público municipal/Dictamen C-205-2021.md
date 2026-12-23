@@ -1,7 +1,7 @@
 ---
 numero: "C-205-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/07/2021"
+fecha: "2021-07-15"
 consultante: "Urbina Jiménez Marvin"
 institucion: "Municipalidad de Golfito"
 materia: "Empleo público municipal"

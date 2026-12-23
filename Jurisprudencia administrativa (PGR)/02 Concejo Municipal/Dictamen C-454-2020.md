@@ -1,7 +1,7 @@
 ---
 numero: "C-454-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/11/2020"
+fecha: "2020-11-18"
 consultante: "Jiménez Siles Gilbert Adolfo"
 institucion: "Municipalidad de Desamparados"
 materia: "Concejo Municipal"

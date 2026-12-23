@@ -1,7 +1,7 @@
 ---
 numero: "C-152-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/07/2016"
+fecha: "2016-07-07"
 consultante: "Johnny Araya Monge"
 institucion: "Municipalidad de San José"
 materia: "Contabilidad, tesorería y patrimonio"

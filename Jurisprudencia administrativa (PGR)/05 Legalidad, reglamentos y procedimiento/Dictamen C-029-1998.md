@@ -1,7 +1,7 @@
 ---
 numero: "C-029-1998"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/02/1998"
+fecha: "1998-02-19"
 consultante: "Muñoz Alpízar Harry"
 institucion: "Consejo de Gobierno"
 materia: "Legalidad, reglamentos y procedimiento"

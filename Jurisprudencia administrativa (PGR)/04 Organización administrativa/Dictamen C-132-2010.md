@@ -1,7 +1,7 @@
 ---
 numero: "C-132-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/07/2010"
+fecha: "2010-07-06"
 consultante: "Guillermo Vargas Roldán"
 institucion: "Instituto Nacional de Seguros"
 materia: "Organización administrativa"

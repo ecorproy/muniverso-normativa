@@ -1,7 +1,7 @@
 ---
 numero: "C-078-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/04/2023"
+fecha: "2023-04-21"
 consultante: "Venegas Vargas Magally"
 institucion: "Municipalidad de Pococí"
 materia: "Tributación municipal"

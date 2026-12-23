@@ -1,7 +1,7 @@
 ---
 numero: "C-023-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/01/2018"
+fecha: "2018-01-30"
 consultante: "Astorga Espeleta Yamileth"
 institucion: "Instituto Costarricense de Acueductos y Alcantarillados"
 materia: "Empleo público municipal"

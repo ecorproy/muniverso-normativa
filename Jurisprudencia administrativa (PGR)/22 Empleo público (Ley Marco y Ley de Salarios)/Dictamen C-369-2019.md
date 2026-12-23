@@ -1,7 +1,7 @@
 ---
 numero: "C-369-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/12/2019"
+fecha: "2019-12-11"
 consultante: "Piña Contreras Rodolfo"
 institucion: "Consejo Nacional de Supervisión del Sistema Financiero"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

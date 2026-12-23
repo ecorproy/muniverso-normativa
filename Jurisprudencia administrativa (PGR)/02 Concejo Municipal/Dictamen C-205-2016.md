@@ -1,7 +1,7 @@
 ---
 numero: "C-205-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/10/2016"
+fecha: "2016-10-05"
 consultante: "Sánchez Ortiz Silvio"
 institucion: "Municipalidad de San Ramón"
 materia: "Concejo Municipal"

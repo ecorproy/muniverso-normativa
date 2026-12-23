@@ -1,7 +1,7 @@
 ---
 numero: "C-113-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/04/2019"
+fecha: "2019-04-29"
 consultante: "Fernández Quesada Gustavo"
 institucion: "Instituto Nacional de Fomento Cooperativo"
 materia: "Código de Trabajo"

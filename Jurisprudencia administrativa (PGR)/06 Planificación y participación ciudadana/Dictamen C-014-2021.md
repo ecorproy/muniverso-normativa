@@ -1,7 +1,7 @@
 ---
 numero: "C-014-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/01/2021"
+fecha: "2021-01-20"
 consultante: "Jiménez Gómez Roberto"
 institucion: "Autoridad Reguladora de los Servicios Públicos"
 materia: "Planificación y participación ciudadana"

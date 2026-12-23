@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-01969-2025"
 tipo: "Resolución de la División de Contratación Pública (recurso de apelación)"
-fecha: "20/10/2025"
+fecha: "2025-10-20"
 hora: "22:50"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Universidad Nacional"

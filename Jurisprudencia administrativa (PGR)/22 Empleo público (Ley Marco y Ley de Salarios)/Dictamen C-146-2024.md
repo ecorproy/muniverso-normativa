@@ -1,7 +1,7 @@
 ---
 numero: "C-146-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/07/2024"
+fecha: "2024-07-22"
 consultante: "Calderón Umaña Yeiner Mauricio"
 institucion: "Municipalidad de Turrubares"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

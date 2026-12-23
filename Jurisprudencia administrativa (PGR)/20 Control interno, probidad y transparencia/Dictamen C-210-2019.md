@@ -1,7 +1,7 @@
 ---
 numero: "C-210-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/07/2019"
+fecha: "2019-07-23"
 consultante: "Vargas Aguirre Julio César"
 institucion: "Municipalidad de Garabito"
 materia: "Control interno, probidad y transparencia"

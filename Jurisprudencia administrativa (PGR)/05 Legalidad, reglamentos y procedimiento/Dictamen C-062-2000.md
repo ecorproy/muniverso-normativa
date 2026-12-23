@@ -1,7 +1,7 @@
 ---
 numero: "C-062-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/03/2000"
+fecha: "2000-03-31"
 consultante: "Lilliana Fallas Valverde"
 institucion: "Dirección Nacional de Desarrollo Comunal"
 materia: "Legalidad, reglamentos y procedimiento"

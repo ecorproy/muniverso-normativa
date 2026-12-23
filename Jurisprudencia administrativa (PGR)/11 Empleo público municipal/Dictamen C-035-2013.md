@@ -1,7 +1,7 @@
 ---
 numero: "C-035-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/03/2013"
+fecha: "2013-03-07"
 consultante: "Astúa Venegas Melchor"
 institucion: "Sindicato de Policías y Oficiales de la Seguridad Pública y Privada"
 materia: "Empleo público municipal"

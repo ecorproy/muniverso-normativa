@@ -1,7 +1,7 @@
 ---
 numero: "C-191-2001"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/07/2001"
+fecha: "2001-07-05"
 consultante: "Beliza Jiménez Chavarría"
 institucion: "Patronato Nacional de la Infancia"
 materia: "Autonomía y régimen municipal"

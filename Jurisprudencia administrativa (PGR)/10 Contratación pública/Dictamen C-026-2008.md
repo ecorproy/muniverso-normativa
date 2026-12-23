@@ -1,7 +1,7 @@
 ---
 numero: "C-026-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/01/2008"
+fecha: "2008-01-30"
 consultante: "Carlos Fernández Román"
 institucion: "Banco de Costa Rica"
 materia: "Contratación pública"

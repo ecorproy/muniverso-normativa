@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-LOC-2535 (18852)-2023"
 tipo: "Oficio de la Contraloría General de la República (aprobación presupuestaria)"
-fecha: "21/12/2023"
+fecha: "2023-12-21"
 emisor: "División de Fiscalización Operativa y Evaluativa, Área de Fiscalización para el Desarrollo Local"
 consultante: "Concejo Municipal y Alcaldía"
 institucion: "Municipalidad de Alajuelita"

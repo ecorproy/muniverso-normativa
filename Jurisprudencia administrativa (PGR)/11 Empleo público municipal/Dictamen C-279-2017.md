@@ -1,7 +1,7 @@
 ---
 numero: "C-279-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/11/2017"
+fecha: "2017-11-27"
 consultante: "Fallas Venegas Helio"
 institucion: "Ministerio de Hacienda"
 materia: "Empleo público municipal"

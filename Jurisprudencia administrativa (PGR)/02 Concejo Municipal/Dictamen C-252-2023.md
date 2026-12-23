@@ -1,7 +1,7 @@
 ---
 numero: "C-252-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/11/2023"
+fecha: "2023-11-29"
 consultante: "Soto Hernández Tanya"
 institucion: "Municipalidad de Desamparados"
 materia: "Concejo Municipal"

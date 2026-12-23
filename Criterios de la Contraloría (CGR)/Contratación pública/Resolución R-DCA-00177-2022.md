@@ -1,7 +1,7 @@
 ---
 numero: "R-DCA-00177-2022"
 tipo: "Resolución de la División de Contratación Administrativa (recursos de objeción)"
-fecha: "21/02/2022"
+fecha: "2022-02-21"
 hora: "14:27"
 emisor: "División de Contratación Administrativa"
 institucion: "Caja Costarricense de Seguro Social"

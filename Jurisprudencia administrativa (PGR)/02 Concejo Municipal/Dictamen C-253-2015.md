@@ -1,7 +1,7 @@
 ---
 numero: "C-253-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/09/2015"
+fecha: "2015-09-11"
 consultante: "Pérez Ruiz Dalia"
 institucion: "Municipalidad de Zarcero"
 materia: "Concejo Municipal"

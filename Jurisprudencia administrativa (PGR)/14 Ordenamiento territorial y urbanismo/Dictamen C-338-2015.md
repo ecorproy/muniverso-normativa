@@ -1,7 +1,7 @@
 ---
 numero: "C-338-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/12/2015"
+fecha: "2015-12-08"
 consultante: "Gerardo Villalobos Leitón"
 institucion: "Municipalidad de Tibás"
 materia: "Ordenamiento territorial y urbanismo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-240-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/08/2019"
+fecha: "2019-08-30"
 consultante: "Edgar Villarreal Ruiz"
 institucion: "Municipalidad de Escazú"
 materia: "Autonomía y régimen municipal"

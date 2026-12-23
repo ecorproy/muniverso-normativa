@@ -1,7 +1,7 @@
 ---
 numero: "C-032-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/02/2023"
+fecha: "2023-02-23"
 consultante: "Araya Alpízar José Luis"
 institucion: "Ministerio de Hacienda"
 materia: "Presupuesto municipal"

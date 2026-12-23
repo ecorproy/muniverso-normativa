@@ -1,7 +1,7 @@
 ---
 numero: "C-057-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/02/2014"
+fecha: "2014-02-26"
 consultante: "Lizano Villareal Adriana"
 institucion: "Municipalidad de San Mateo"
 materia: "Empleo público municipal"

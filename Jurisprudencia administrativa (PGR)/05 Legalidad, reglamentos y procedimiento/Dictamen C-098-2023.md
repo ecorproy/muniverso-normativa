@@ -1,7 +1,7 @@
 ---
 numero: "C-098-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/05/2023"
+fecha: "2023-05-10"
 consultante: "Acosta Jaén Nogui"
 institucion: "Ministerio de Hacienda"
 materia: "Legalidad, reglamentos y procedimiento"

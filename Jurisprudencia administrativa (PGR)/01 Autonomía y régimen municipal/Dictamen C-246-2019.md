@@ -1,7 +1,7 @@
 ---
 numero: "C-246-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/09/2019"
+fecha: "2019-09-02"
 consultante: "Arce Astorga Daniel Francisco"
 institucion: "Municipalidad de Goicoechea"
 materia: "Autonomía y régimen municipal"

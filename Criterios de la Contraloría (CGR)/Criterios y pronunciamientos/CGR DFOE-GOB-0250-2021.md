@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-GOB-0250-2021"
 tipo: "Criterios y pronunciamientos"
-fecha: "15/10/2021"
+fecha: "2021-10-15"
 publicacion: "19/10/2021"
 emisor: "Contraloría General de la República, Área de Fiscalización para el Desarrollo de la Gobernanza"
 institucion: "ASAMBLEA LEGISLATIVA"
@@ -10,6 +10,7 @@ asunto: "SE ATIENDE CONSULTA PLANTEADA POR OFICIO AL-AUIN-OFI-0108-2021, SOBRE E
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2021/SIGYD_D/SIGYD_D_2021017839.pdf"
 sigyd: "SIGYD_D_2021017839"
 corriente: "criterio general"
+clase: "criterio"
 descargado: "2026-12-22"
 ---
 # Criterios y pronunciamientos DFOE-GOB-0250-2021 de la Contraloría General de la República

@@ -1,7 +1,7 @@
 ---
 numero: "C-197-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/09/2024"
+fecha: "2024-09-06"
 consultante: "González Céspedes Ronald"
 institucion: "Instituto Costarricense sobre Drogas"
 materia: "Control interno, probidad y transparencia"

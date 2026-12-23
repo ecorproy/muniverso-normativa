@@ -1,7 +1,7 @@
 ---
 numero: "C-193-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/09/2016"
+fecha: "2016-09-16"
 consultante: "Durán Gamboa Luis"
 institucion: "Municipalidad de Acosta"
 materia: "Servicios municipales"

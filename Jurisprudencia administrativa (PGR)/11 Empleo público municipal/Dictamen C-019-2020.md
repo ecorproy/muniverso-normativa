@@ -1,7 +1,7 @@
 ---
 numero: "C-019-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/01/2020"
+fecha: "2020-01-22"
 consultante: "Arce Delgado Maricruz"
 institucion: "Municipalidad de Atenas"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-303-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/09/2014"
+fecha: "2014-09-23"
 consultante: "Señores Regidores"
 institucion: "Municipalidad de Carrillo"
 materia: "Autonomía y régimen municipal"

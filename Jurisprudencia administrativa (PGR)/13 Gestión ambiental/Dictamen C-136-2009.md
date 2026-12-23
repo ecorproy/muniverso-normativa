@@ -1,7 +1,7 @@
 ---
 numero: "C-136-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/05/2009"
+fecha: "2009-05-15"
 consultante: "Edgar Cambronero Herrera"
 institucion: "Municipalidad de Siquirres"
 materia: "Gestión ambiental"

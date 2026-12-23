@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-SOS-0507-2023"
 tipo: "Criterios y pronunciamientos"
-fecha: "12/10/2023"
+fecha: "2023-10-12"
 publicacion: "17/10/2023"
 emisor: "Contraloría General de la República, Área de Fiscalización para el Desarrollo Sostenible"
 institucion: "INSTITUTO NACIONAL DE INNOVACION TECNOLOGICA AGROPECUARIA INTA"
@@ -10,6 +10,7 @@ asunto: "EMISION DE CRITERIO ACERCA DE LA POSIBILIDAD DE AMPLIACION DEL PLAZO QU
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2023/SIGYD_D/SIGYD_D_2023017262.pdf"
 sigyd: "SIGYD_D_2023017262"
 corriente: "criterio general"
+clase: "por revisar"
 descargado: "2026-12-23"
 ---
 # Criterios y pronunciamientos DFOE-SOS-0507-2023 de la Contraloría General de la República

@@ -1,7 +1,7 @@
 ---
 numero: "C-240-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/07/2005"
+fecha: "2005-07-01"
 consultante: "María del Rocío Muñoz González"
 institucion: "Municipalidad de Alajuela"
 materia: "Concejo Municipal"

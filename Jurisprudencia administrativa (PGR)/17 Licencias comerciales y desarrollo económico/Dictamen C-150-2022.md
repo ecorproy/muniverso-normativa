@@ -1,7 +1,7 @@
 ---
 numero: "C-150-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/07/2022"
+fecha: "2022-07-20"
 consultante: "Araya Alpízar José Luis"
 institucion: "Ministerio de Hacienda"
 materia: "Licencias comerciales y desarrollo económico"

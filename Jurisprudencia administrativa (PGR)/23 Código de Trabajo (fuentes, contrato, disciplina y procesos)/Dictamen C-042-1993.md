@@ -1,7 +1,7 @@
 ---
 numero: "C-042-1993"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/03/1993"
+fecha: "1993-03-30"
 consultante: "Vargas Chavarria Jeremías"
 institucion: "Instituto Nacional de Fomento Cooperativo"
 materia: "Código de Trabajo"

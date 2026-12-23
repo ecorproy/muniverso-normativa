@@ -1,7 +1,7 @@
 ---
 numero: "C-164-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/06/2015"
+fecha: "2015-06-25"
 consultante: "Miriam Orozco Valerio"
 institucion: "Comisión Nacional de Prevención de Riesgos y Atención de Emergencias"
 materia: "Legalidad, reglamentos y procedimiento"

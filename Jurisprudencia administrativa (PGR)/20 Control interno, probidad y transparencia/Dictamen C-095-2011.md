@@ -1,7 +1,7 @@
 ---
 numero: "C-095-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/04/2011"
+fecha: "2011-04-25"
 consultante: "Deynis Pérez Arguedas"
 institucion: "Municipalidad de Coto Brus"
 materia: "Control interno, probidad y transparencia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-162-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/05/2020"
+fecha: "2020-05-04"
 consultante: "Garro Arias Freddy"
 institucion: "Municipalidad de Parrita"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

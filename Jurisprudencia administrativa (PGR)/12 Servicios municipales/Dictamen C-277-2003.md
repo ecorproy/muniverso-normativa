@@ -1,7 +1,7 @@
 ---
 numero: "C-277-2003"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/09/2003"
+fecha: "2003-09-19"
 consultante: "Luis Diego Obando Espinach"
 institucion: "Corporación ganadera"
 materia: "Servicios municipales"

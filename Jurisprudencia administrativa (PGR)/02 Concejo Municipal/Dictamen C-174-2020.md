@@ -1,7 +1,7 @@
 ---
 numero: "C-174-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/05/2020"
+fecha: "2020-05-15"
 consultante: "Anayansie Herrera Araya"
 institucion: "Autoridad Reguladora de los Servicios Públicos"
 materia: "Concejo Municipal"

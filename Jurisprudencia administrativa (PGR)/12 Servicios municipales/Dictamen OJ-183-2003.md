@@ -1,7 +1,7 @@
 ---
 numero: "OJ-183-2003"
 tipo: "Opinión jurídica de la Procuraduría General de la República"
-fecha: "29/09/2003"
+fecha: "2003-09-29"
 consultante: "Anabelle Barboza Castro"
 institucion: "Municipalidad de La Unión"
 materia: "Servicios municipales"

@@ -1,7 +1,7 @@
 ---
 numero: "C-088-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/04/2022"
+fecha: "2022-04-27"
 consultante: "Zúñiga Hernández Guisella"
 institucion: "Municipalidad de Cartago"
 materia: "Licencias comerciales y desarrollo económico"

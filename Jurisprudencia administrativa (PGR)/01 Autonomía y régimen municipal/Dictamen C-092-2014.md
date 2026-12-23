@@ -1,7 +1,7 @@
 ---
 numero: "C-092-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/03/2014"
+fecha: "2014-03-20"
 consultante: "Meza Sandoval Adela María"
 institucion: "Municipalidad de Paraíso"
 materia: "Autonomía y régimen municipal"

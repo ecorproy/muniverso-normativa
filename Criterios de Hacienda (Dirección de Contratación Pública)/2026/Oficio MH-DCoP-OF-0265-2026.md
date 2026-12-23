@@ -1,7 +1,7 @@
 ---
 numero: "MH-DCoP-OF-0265-2026"
 tipo: "Oficio de la Dirección de Contratación Pública (criterio técnico consultivo)"
-fecha: "23/04/2026"
+fecha: "2026-04-23"
 emisor: "Ministerio de Hacienda, Dirección de Contratación Pública"
 consultante: "Soluciones Tecnológicas Integrales"
 materia: "Contratación pública (Estudio de mercado)"

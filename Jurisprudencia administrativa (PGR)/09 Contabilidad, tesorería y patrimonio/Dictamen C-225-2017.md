@@ -1,7 +1,7 @@
 ---
 numero: "C-225-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/10/2017"
+fecha: "2017-10-05"
 consultante: "Arias Poveda Carlos"
 institucion: "Superintendencia General de Valores"
 materia: "Contabilidad, tesorería y patrimonio"

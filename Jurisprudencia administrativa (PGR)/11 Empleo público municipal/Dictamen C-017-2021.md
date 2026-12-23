@@ -1,7 +1,7 @@
 ---
 numero: "C-017-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/01/2021"
+fecha: "2021-01-21"
 consultante: "Cubero Morera Heriberto"
 institucion: "Municipalidad de Abangares"
 materia: "Empleo público municipal"

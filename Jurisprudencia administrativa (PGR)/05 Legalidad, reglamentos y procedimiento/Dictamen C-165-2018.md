@@ -1,7 +1,7 @@
 ---
 numero: "C-165-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/07/2018"
+fecha: "2018-07-19"
 consultante: "Ana Cristina Brenes Jaubert"
 institucion: "Municipalidad de San Rafael de Heredia"
 materia: "Legalidad, reglamentos y procedimiento"

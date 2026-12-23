@@ -1,7 +1,7 @@
 ---
 numero: "C-334-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/11/2019"
+fecha: "2019-11-11"
 consultante: "Quesada Rodríguez Alba"
 institucion: "Instituto Costarricense del Deporte y la Recreación"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

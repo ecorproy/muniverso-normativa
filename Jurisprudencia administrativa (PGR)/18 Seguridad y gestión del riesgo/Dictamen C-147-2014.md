@@ -1,7 +1,7 @@
 ---
 numero: "C-147-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/05/2014"
+fecha: "2014-05-12"
 consultante: "Cole de León Alberto"
 institucion: "Municipalidad de Osa"
 materia: "Seguridad y gestión del riesgo"

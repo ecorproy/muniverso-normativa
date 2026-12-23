@@ -1,7 +1,7 @@
 ---
 numero: "C-189-2001"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/07/2001"
+fecha: "2001-07-02"
 consultante: "Enrique Montealegre Martín"
 institucion: "Comisión Nacional de Prevención de Riesgos y Atención de Emergencias"
 materia: "Servicios municipales"

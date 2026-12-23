@@ -1,7 +1,7 @@
 ---
 numero: "OJ-081-2001"
 tipo: "Opinión jurídica de la Procuraduría General de la República"
-fecha: "25/06/2001"
+fecha: "2001-06-25"
 consultante: "Jesús María Hernández Hernández"
 institucion: "Patronato Nacional de Ciegos"
 materia: "Organización administrativa"

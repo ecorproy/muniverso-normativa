@@ -1,7 +1,7 @@
 ---
 numero: "C-306-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/12/2013"
+fecha: "2013-12-17"
 consultante: "Lizano Villareal Adriana"
 institucion: "Municipalidad de San Mateo"
 materia: "Infraestructura vial y obra pública"

@@ -1,7 +1,7 @@
 ---
 numero: "C-134-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/06/2017"
+fecha: "2017-06-16"
 consultante: "León Sáenz Ana Teresa"
 institucion: "Patronato Nacional de la Infancia"
 materia: "Seguridad y gestión del riesgo"

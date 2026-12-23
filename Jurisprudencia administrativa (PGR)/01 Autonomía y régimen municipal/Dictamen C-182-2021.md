@@ -1,7 +1,7 @@
 ---
 numero: "C-182-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/06/2021"
+fecha: "2021-06-25"
 consultante: "Méndez Soto Rolando"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-311-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/08/2020"
+fecha: "2020-08-05"
 consultante: "González Jiménez Mauricio"
 institucion: "Comité Cantonal de Deportes y Recreación de Cartago"
 materia: "Control interno, probidad y transparencia"

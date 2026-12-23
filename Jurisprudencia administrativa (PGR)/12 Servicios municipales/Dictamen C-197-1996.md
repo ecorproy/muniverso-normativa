@@ -1,7 +1,7 @@
 ---
 numero: "C-197-1996"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/12/1996"
+fecha: "1996-12-05"
 consultante: "Marceth Aguero Rosalinda"
 institucion: "Municipalidad de San José"
 materia: "Servicios municipales"

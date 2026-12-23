@@ -1,7 +1,7 @@
 ---
 numero: "C-210-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/05/2006"
+fecha: "2006-05-25"
 consultante: "Allan P. Sevilla Mora"
 institucion: "Municipalidad de Curridabat"
 materia: "Concejo Municipal"

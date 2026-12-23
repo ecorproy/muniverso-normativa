@@ -1,7 +1,7 @@
 ---
 numero: "C-181-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/10/2026"
+fecha: "2026-10-19"
 consultante: "Vargas Bolaños Mónica"
 institucion: "Colegio de Licenciados y Profesores en Letras, Filosofía, Ciencias y Artes"
 materia: "Control interno, probidad y transparencia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-062-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/03/2021"
+fecha: "2021-03-04"
 consultante: "Artavia González Lineth"
 institucion: "Municipalidad de San Pablo"
 materia: "Concejo Municipal"

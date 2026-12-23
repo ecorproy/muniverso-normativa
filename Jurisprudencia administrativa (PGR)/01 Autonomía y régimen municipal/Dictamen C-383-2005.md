@@ -1,7 +1,7 @@
 ---
 numero: "C-383-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/11/2005"
+fecha: "2005-11-10"
 consultante: "Mario Vindas Navarro"
 institucion: "Municipalidad de Desamparados"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-205-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/06/2008"
+fecha: "2008-06-13"
 consultante: "Pedro Golcher Flores y otros"
 institucion: "Colegio de Licenciados y Profesores en Letras, Filosofía, Ciencias y Artes"
 materia: "Empleo público municipal"

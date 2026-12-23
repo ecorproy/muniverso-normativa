@@ -1,7 +1,7 @@
 ---
 numero: "C-171-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/10/2026"
+fecha: "2026-10-12"
 consultante: "Zeledón Leiva Efraím"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Ordenamiento territorial y urbanismo"

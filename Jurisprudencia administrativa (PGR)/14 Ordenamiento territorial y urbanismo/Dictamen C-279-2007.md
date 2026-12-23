@@ -1,7 +1,7 @@
 ---
 numero: "C-279-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/08/2007"
+fecha: "2007-08-21"
 consultante: "Bernardo Portuguez Calderón"
 institucion: "Municipalidad de Cartago"
 materia: "Ordenamiento territorial y urbanismo"

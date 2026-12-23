@@ -1,7 +1,7 @@
 ---
 numero: "C-450-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/11/2020"
+fecha: "2020-11-17"
 consultante: "Cruz Maduro Guiselle"
 institucion: "Ministerio de Educación Pública"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

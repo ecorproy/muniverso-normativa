@@ -1,7 +1,7 @@
 ---
 numero: "C-136-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/07/1997"
+fecha: "1997-07-29"
 consultante: "Sancho Rojas Rodolfo"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Ordenamiento territorial y urbanismo"

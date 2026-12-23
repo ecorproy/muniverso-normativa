@@ -1,7 +1,7 @@
 ---
 numero: "C-199-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/11/2026"
+fecha: "2026-11-03"
 consultante: "Alan Corea Luis Alonso"
 institucion: "Municipalidad de La Cruz"
 materia: "Autonomía y régimen municipal"

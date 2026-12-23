@@ -1,7 +1,7 @@
 ---
 numero: "C-093-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/05/2023"
+fecha: "2023-05-08"
 consultante: "Noguera Calderón Yanancy"
 institucion: "Colegio de Periodistas de Costa Rica"
 materia: "Gobierno digital y gestión documental"

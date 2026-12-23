@@ -1,7 +1,7 @@
 ---
 numero: "C-084-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/05/1997"
+fecha: "1997-05-30"
 consultante: "Tribunal del Escalafón Médico Nacional"
 institucion: "Dirección General de Servicio Civil"
 materia: "Código de Trabajo"

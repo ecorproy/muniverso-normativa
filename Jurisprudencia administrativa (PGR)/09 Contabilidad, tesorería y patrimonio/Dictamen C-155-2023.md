@@ -1,7 +1,7 @@
 ---
 numero: "C-155-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/08/2023"
+fecha: "2023-08-07"
 consultante: "Aguiar Bermúdez Miguel"
 institucion: "Secretaría Técnica del Sistema de Banca para el Desarrollo"
 materia: "Contabilidad, tesorería y patrimonio"

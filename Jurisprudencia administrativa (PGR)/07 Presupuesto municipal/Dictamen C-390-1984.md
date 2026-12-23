@@ -1,7 +1,7 @@
 ---
 numero: "C-390-1984"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/12/1984"
+fecha: "1984-12-13"
 consultante: "Barrantes Ureña Felix"
 institucion: "Consejo Superior de Educación"
 materia: "Presupuesto municipal"

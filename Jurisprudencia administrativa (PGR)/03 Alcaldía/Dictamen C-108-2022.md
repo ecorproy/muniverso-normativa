@@ -1,7 +1,7 @@
 ---
 numero: "C-108-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/05/2022"
+fecha: "2022-05-19"
 consultante: "López Chacón Favio"
 institucion: "Concejo Municipal de Distrito de Cóbano"
 materia: "Alcaldía"

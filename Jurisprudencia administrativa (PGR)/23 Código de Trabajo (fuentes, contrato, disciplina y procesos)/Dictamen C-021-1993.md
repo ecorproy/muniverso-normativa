@@ -1,7 +1,7 @@
 ---
 numero: "C-021-1993"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/02/1993"
+fecha: "1993-02-09"
 consultante: "Bravo Trejos Hernán"
 institucion: "Ministerio de Recursos Naturales Energía y Minas"
 materia: "Código de Trabajo"

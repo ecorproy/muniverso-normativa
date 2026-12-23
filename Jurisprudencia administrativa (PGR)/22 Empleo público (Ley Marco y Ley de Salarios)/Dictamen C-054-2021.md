@@ -1,7 +1,7 @@
 ---
 numero: "C-054-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/02/2021"
+fecha: "2021-02-25"
 consultante: "Muñoz Villalobos Alejandro"
 institucion: "Refinadora Costarricense de Petróleo"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

@@ -1,7 +1,7 @@
 ---
 numero: "C-012-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/01/2019"
+fecha: "2019-01-16"
 consultante: "Daniel Fco. Arce Astorga"
 institucion: "Municipalidad de Goicoechea"
 materia: "Alcaldía"

@@ -1,7 +1,7 @@
 ---
 numero: "C-323-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/11/2015"
+fecha: "2015-11-27"
 consultante: "Ann Mc Kinley Meza"
 institucion: "Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica"
 materia: "Licencias comerciales y desarrollo económico"

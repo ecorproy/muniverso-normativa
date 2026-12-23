@@ -1,7 +1,7 @@
 ---
 numero: "C-030-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/02/2022"
+fecha: "2022-02-17"
 consultante: "Mora Rodríguez Carlos T."
 institucion: "Corte Suprema de Justicia"
 materia: "Empleo público municipal"

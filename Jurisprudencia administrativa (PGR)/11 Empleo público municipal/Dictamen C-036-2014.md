@@ -1,7 +1,7 @@
 ---
 numero: "C-036-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/02/2014"
+fecha: "2014-02-05"
 consultante: "Carabaguiaz Murillo Miguel A."
 institucion: "Instituto Costarricense de Ferrocarriles"
 materia: "Empleo público municipal"

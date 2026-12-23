@@ -1,7 +1,7 @@
 ---
 numero: "C-332-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/12/2015"
+fecha: "2015-12-04"
 consultante: "Alejandro Solano Ortiz"
 institucion: "Ministerio de Relaciones Exteriores"
 materia: "Código de Trabajo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-048-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/03/2015"
+fecha: "2015-03-06"
 consultante: "Víctor Solís Rodríguez"
 institucion: "Compañía Nacional de Fuerza y Luz S.A."
 materia: "Autonomía y régimen municipal"

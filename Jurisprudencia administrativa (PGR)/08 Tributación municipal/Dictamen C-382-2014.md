@@ -1,7 +1,7 @@
 ---
 numero: "C-382-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/11/2014"
+fecha: "2014-11-06"
 consultante: "Lidieth Angulo Fernandez"
 institucion: "Concejo Municipal de Distrito de Paquera"
 materia: "Tributación municipal"

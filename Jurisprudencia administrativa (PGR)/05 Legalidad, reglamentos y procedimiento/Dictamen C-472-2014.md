@@ -1,7 +1,7 @@
 ---
 numero: "C-472-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/12/2014"
+fecha: "2014-12-19"
 consultante: "Monge Durán Yolanda"
 institucion: "Hospital Dr. Rafael Angel Calderón Guardia"
 materia: "Legalidad, reglamentos y procedimiento"

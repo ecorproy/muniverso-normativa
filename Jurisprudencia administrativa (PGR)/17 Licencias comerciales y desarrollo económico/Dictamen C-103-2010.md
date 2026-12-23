@@ -1,7 +1,7 @@
 ---
 numero: "C-103-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/05/2010"
+fecha: "2010-05-18"
 consultante: "Francisco Jiménez Reyes"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Licencias comerciales y desarrollo económico"

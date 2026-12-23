@@ -1,7 +1,7 @@
 ---
 numero: "C-253-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/11/2024"
+fecha: "2024-11-04"
 consultante: "Barrantes Rivera Jorge Arturo"
 institucion: "Junta de Desarrollo Regional de la Zona Sur"
 materia: "Autonomía y régimen municipal"

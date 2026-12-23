@@ -1,7 +1,7 @@
 ---
 numero: "C-150-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/06/2018"
+fecha: "2018-06-20"
 consultante: "Randall Alexis Chavarría Matarrita"
 institucion: "Municipalidad de Puntarenas"
 materia: "Legalidad, reglamentos y procedimiento"

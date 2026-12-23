@@ -1,7 +1,7 @@
 ---
 numero: "C-011-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/01/2018"
+fecha: "2018-01-22"
 consultante: "Villalobos Hernández Omar"
 institucion: "Municipalidad de Orotina"
 materia: "Licencias comerciales y desarrollo económico"

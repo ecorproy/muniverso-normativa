@@ -1,7 +1,7 @@
 ---
 numero: "C-086-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/05/2024"
+fecha: "2024-05-07"
 consultante: "Hidalgo Cortés Dagoberto"
 institucion: "Banco Hipotecario de la Vivienda"
 materia: "Empleo público municipal"

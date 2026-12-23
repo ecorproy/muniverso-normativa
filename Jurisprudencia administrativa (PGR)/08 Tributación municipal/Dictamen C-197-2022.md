@@ -1,7 +1,7 @@
 ---
 numero: "C-197-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/09/2022"
+fecha: "2022-09-16"
 consultante: "Salazar Ruiz Priscila"
 institucion: "Municipalidad de Bagaces"
 materia: "Tributación municipal"

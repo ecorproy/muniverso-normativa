@@ -1,7 +1,7 @@
 ---
 numero: "C-287-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/12/2024"
+fecha: "2024-12-09"
 consultante: "Miranda Mejía Adirman"
 institucion: "Sistema de Emergencias 911"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-184-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/09/2016"
+fecha: "2016-09-02"
 consultante: "Ileana Acuña Jarquín"
 institucion: "Municipalidad de San José"
 materia: "Ordenamiento territorial y urbanismo"

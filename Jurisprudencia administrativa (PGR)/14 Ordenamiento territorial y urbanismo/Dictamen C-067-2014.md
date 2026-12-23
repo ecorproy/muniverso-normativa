@@ -1,7 +1,7 @@
 ---
 numero: "C-067-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/03/2014"
+fecha: "2014-03-04"
 consultante: "Señores Regidores"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Ordenamiento territorial y urbanismo"

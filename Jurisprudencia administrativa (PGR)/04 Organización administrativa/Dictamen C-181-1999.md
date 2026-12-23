@@ -1,7 +1,7 @@
 ---
 numero: "C-181-1999"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/09/1999"
+fecha: "1999-09-14"
 consultante: "Edgardo Chaverri Chacón"
 institucion: "Dirección de Desarrollo Social y Asignaciones Familiares"
 materia: "Organización administrativa"

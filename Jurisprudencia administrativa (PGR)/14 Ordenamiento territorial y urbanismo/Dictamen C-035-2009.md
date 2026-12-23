@@ -1,7 +1,7 @@
 ---
 numero: "C-035-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/02/2009"
+fecha: "2009-02-10"
 consultante: "Carlos E. Cascante Gutiérrez"
 institucion: "Municipalidad de Carrillo"
 materia: "Ordenamiento territorial y urbanismo"

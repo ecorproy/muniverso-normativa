@@ -1,7 +1,7 @@
 ---
 numero: "C-118-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/06/2025"
+fecha: "2025-06-10"
 consultante: "González Ulate Bilbia Alejandra"
 institucion: "Consejo Nacional de Personas con Discapacidad"
 materia: "Control interno, probidad y transparencia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-058-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/04/2013"
+fecha: "2013-04-10"
 consultante: "José Manuel Ulate Avendaño"
 institucion: "Municipalidad de Heredia"
 materia: "Autonomía y régimen municipal"

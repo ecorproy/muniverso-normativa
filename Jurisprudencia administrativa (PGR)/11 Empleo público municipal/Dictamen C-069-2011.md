@@ -1,7 +1,7 @@
 ---
 numero: "C-069-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/03/2011"
+fecha: "2011-03-16"
 consultante: "Víctor Arias Richmond"
 institucion: "Municipalidad de El Guarco"
 materia: "Empleo público municipal"

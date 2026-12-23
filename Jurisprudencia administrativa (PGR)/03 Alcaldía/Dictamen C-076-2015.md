@@ -1,7 +1,7 @@
 ---
 numero: "C-076-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/04/2015"
+fecha: "2015-04-10"
 consultante: "Gerardo Villalobos Leitón"
 institucion: "Municipalidad de Tibás"
 materia: "Alcaldía"

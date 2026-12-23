@@ -1,7 +1,7 @@
 ---
 numero: "C-064-1996"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/05/1996"
+fecha: "1996-05-03"
 consultante: "Manuel Sandí Solís"
 institucion: "Municipalidad de Escazú"
 materia: "Autonomía y régimen municipal"

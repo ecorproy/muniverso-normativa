@@ -1,7 +1,7 @@
 ---
 numero: "C-073-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/04/2010"
+fecha: "2010-04-19"
 consultante: "Bernardo Portugués Calderón"
 institucion: "Municipalidad de Cartago"
 materia: "Legalidad, reglamentos y procedimiento"

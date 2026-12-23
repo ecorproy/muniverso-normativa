@@ -1,7 +1,7 @@
 ---
 numero: "C-245-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/10/2024"
+fecha: "2024-10-24"
 consultante: "Porras Morales Maikol"
 institucion: "Municipalidad de Sarchí"
 materia: "Infraestructura vial y obra pública"

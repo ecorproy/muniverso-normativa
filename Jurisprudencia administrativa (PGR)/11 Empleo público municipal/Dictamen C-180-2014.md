@@ -1,7 +1,7 @@
 ---
 numero: "C-180-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/06/2014"
+fecha: "2014-06-02"
 consultante: "Jorge Arturo Rivas Campos"
 institucion: "Consejo de Salud Ocupacional"
 materia: "Empleo público municipal"

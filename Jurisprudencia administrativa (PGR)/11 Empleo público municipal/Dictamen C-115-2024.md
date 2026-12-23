@@ -1,7 +1,7 @@
 ---
 numero: "C-115-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/06/2024"
+fecha: "2024-06-10"
 consultante: "Campos Valverde Gerald"
 institucion: "Ministerio de Justicia y Paz"
 materia: "Empleo público municipal"

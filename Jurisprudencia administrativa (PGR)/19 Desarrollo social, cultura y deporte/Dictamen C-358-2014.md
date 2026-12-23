@@ -1,7 +1,7 @@
 ---
 numero: "C-358-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/10/2014"
+fecha: "2014-10-27"
 consultante: "Alejandra Bustamante Segura"
 institucion: "Municipalidad de San Carlos"
 materia: "Desarrollo social, cultura y deporte"

@@ -1,7 +1,7 @@
 ---
 numero: "C-155-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/04/2005"
+fecha: "2005-04-28"
 consultante: "Javier González Castro"
 institucion: "Ministerio de Trabajo y Seguridad Social"
 materia: "Autonomía y régimen municipal"

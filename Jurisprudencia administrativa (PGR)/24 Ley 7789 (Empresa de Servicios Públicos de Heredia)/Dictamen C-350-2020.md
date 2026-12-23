@@ -1,7 +1,7 @@
 ---
 numero: "C-350-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/09/2020"
+fecha: "2020-09-02"
 materia: "Empresa de Servicios Públicos de Heredia (Ley 7789)"
 norma: "Ley 7789, Transformación de la Empresa de Servicios Públicos de Heredia ESPH"
 articulos_ley_7789: "Artículo: 1; Artículo: 7; Artículo: 20"

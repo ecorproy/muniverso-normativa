@@ -1,7 +1,7 @@
 ---
 numero: "C-018-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/01/2026"
+fecha: "2026-01-27"
 consultante: "Ceciliano Alfaro Emmanuel"
 institucion: "Municipalidad de Pérez Zeledón"
 materia: "Autonomía y régimen municipal"

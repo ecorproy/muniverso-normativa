@@ -1,7 +1,7 @@
 ---
 numero: "C-358-2003"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/11/2003"
+fecha: "2003-11-13"
 consultante: "Silena Alvarado Víquez"
 institucion: "Ministerio de Hacienda"
 materia: "Tributación municipal"

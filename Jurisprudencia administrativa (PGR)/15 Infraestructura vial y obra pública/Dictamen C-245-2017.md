@@ -1,7 +1,7 @@
 ---
 numero: "C-245-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/10/2017"
+fecha: "2017-10-27"
 consultante: "Gamboa Flores Roger"
 institucion: "Municipalidad de Abangares"
 materia: "Infraestructura vial y obra pública"

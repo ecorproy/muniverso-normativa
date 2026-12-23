@@ -1,7 +1,7 @@
 ---
 numero: "C-263-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/11/2013"
+fecha: "2013-11-25"
 consultante: "Vega Díaz Damaris"
 institucion: "Municipalidad de Guácimo"
 materia: "Infraestructura vial y obra pública"

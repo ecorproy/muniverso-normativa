@@ -1,7 +1,7 @@
 ---
 numero: "C-056-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/03/2012"
+fecha: "2012-03-06"
 consultante: "Leonardo Quesada Durán"
 institucion: "Municipalidad de León Cortes"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-018-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/01/2016"
+fecha: "2016-01-29"
 consultante: "Carlos Luis Mora Vargas"
 institucion: "Municipalidad de Buenos Aires"
 materia: "Empleo público municipal"

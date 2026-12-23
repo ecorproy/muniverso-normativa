@@ -1,7 +1,7 @@
 ---
 numero: "C-115-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/07/2026"
+fecha: "2026-07-20"
 consultante: "Aguilar Vargas Gabriel"
 institucion: "Ministerio de Justicia y Paz"
 materia: "Legalidad, reglamentos y procedimiento"

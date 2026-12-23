@@ -1,7 +1,7 @@
 ---
 numero: "C-201-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/06/2014"
+fecha: "2014-06-24"
 consultante: "Badilla Marín Lilliana"
 institucion: "Municipalidad de Buenos Aires"
 materia: "Contabilidad, tesorería y patrimonio"

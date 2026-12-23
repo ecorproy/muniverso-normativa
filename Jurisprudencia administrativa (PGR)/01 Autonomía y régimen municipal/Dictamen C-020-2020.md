@@ -1,7 +1,7 @@
 ---
 numero: "C-020-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/01/2020"
+fecha: "2020-01-22"
 consultante: "Barrantes Rivera Jorge"
 institucion: "Junta de Desarrollo Regional de la Zona Sur"
 materia: "Autonomía y régimen municipal"

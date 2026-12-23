@@ -1,7 +1,7 @@
 ---
 numero: "C-332-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/08/2020"
+fecha: "2020-08-21"
 consultante: "García Molina Ernestina"
 institucion: "Concejo Municipal del Distrito de Colorado"
 materia: "Autonomía y régimen municipal"

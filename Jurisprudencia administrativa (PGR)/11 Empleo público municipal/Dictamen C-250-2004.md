@@ -1,7 +1,7 @@
 ---
 numero: "C-250-2004"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/08/2004"
+fecha: "2004-08-30"
 consultante: "Harry J. Maynard F."
 institucion: "Ministerio de Educación Pública"
 materia: "Empleo público municipal"

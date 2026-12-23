@@ -1,7 +1,7 @@
 ---
 numero: "C-092-2001"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/03/2001"
+fecha: "2001-03-28"
 consultante: "Licenciado Gerardo Alvarez Herrera"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Código de Trabajo"

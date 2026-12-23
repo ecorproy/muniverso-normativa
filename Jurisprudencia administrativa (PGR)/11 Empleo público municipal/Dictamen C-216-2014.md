@@ -1,7 +1,7 @@
 ---
 numero: "C-216-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/07/2014"
+fecha: "2014-07-11"
 consultante: "José Manuel Ulate Avendaño"
 institucion: "Municipalidad de Heredia"
 materia: "Empleo público municipal"

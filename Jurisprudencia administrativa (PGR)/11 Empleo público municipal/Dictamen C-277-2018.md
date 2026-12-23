@@ -1,7 +1,7 @@
 ---
 numero: "C-277-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/11/2018"
+fecha: "2018-11-06"
 consultante: "Navarro Romanini Silvia"
 institucion: "Corte Suprema de Justicia"
 materia: "Empleo público municipal"

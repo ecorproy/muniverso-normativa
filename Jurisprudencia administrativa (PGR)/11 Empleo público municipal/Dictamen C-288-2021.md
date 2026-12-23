@@ -1,7 +1,7 @@
 ---
 numero: "C-288-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/10/2021"
+fecha: "2021-10-08"
 consultante: "Arguedas Vargas Carolina"
 institucion: "Caja Costarricense de Seguro Social"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-007-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/01/2016"
+fecha: "2016-01-13"
 consultante: "Moya Araya Mercedes"
 institucion: "Municipalidad de San Ramón"
 materia: "Empleo público municipal"

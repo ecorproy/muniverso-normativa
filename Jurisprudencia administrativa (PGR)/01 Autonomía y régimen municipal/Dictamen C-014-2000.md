@@ -1,7 +1,7 @@
 ---
 numero: "C-014-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/01/2000"
+fecha: "2000-01-27"
 consultante: "Margoth León Vásquez"
 institucion: "Municipalidad de Esparza"
 materia: "Autonomía y régimen municipal"

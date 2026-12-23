@@ -1,7 +1,7 @@
 ---
 numero: "C-475-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/12/2020"
+fecha: "2020-12-14"
 consultante: "Centeno Rodríguez Andrea"
 institucion: "Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica"
 materia: "Concejo Municipal"

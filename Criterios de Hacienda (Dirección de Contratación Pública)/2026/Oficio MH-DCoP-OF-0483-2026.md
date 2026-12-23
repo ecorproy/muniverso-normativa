@@ -1,7 +1,7 @@
 ---
 numero: "MH-DCoP-OF-0483-2026"
 tipo: "Oficio de la Dirección de Contratación Pública (criterio técnico consultivo)"
-fecha: "20/08/2026"
+fecha: "2026-08-20"
 emisor: "Ministerio de Hacienda, Dirección de Contratación Pública"
 consultante: "Instituto Costarricense de Acueductos y Alcantarillados"
 materia: "Contratación pública (Compra pública innovadora)"

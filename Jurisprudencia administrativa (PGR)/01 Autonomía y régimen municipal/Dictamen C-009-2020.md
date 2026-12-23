@@ -1,7 +1,7 @@
 ---
 numero: "C-009-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/01/2020"
+fecha: "2020-01-14"
 consultante: "Arce Astorga Daniel"
 institucion: "Municipalidad de Goicoechea"
 materia: "Autonomía y régimen municipal"

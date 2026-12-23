@@ -1,7 +1,7 @@
 ---
 numero: "C-231-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/11/2010"
+fecha: "2010-11-16"
 consultante: "Carlos Acosta Monge"
 institucion: "Consejo Nacional de Vialidad"
 materia: "Código de Trabajo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-331-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/12/2011"
+fecha: "2011-12-22"
 consultante: "Arnoldo Barahona Cortés"
 institucion: "Municipalidad de Escazú"
 materia: "Servicios municipales"

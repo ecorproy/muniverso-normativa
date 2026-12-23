@@ -1,7 +1,7 @@
 ---
 numero: "C-313-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/10/2019"
+fecha: "2019-10-24"
 consultante: "Hidalgo Ramírez Leticia"
 institucion: "Patronato Nacional de Ciegos"
 materia: "Empleo público municipal"

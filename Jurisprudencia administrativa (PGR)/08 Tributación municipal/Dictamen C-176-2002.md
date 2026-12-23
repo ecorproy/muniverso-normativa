@@ -1,7 +1,7 @@
 ---
 numero: "C-176-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/07/2002"
+fecha: "2002-07-05"
 consultante: "Jovel Arias Ortega"
 institucion: "Municipalidad de Tilarán"
 materia: "Tributación municipal"

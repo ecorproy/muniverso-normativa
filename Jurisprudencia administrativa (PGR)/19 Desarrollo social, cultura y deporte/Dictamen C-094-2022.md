@@ -1,7 +1,7 @@
 ---
 numero: "C-094-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/05/2022"
+fecha: "2022-05-10"
 consultante: "Alcalde de Vázquez de Coronado"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Desarrollo social, cultura y deporte"

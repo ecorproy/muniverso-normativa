@@ -1,7 +1,7 @@
 ---
 numero: "C-047-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/03/2023"
+fecha: "2023-03-15"
 consultante: "Caravaca Zúñiga Adilia"
 institucion: "Instituto Nacional de las Mujeres"
 materia: "Alcaldía"

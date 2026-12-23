@@ -1,7 +1,7 @@
 ---
 numero: "C-117-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/06/2017"
+fecha: "2017-06-02"
 consultante: "Roberto Zoch Gutiérrez"
 institucion: "Municipalidad de Moravia"
 materia: "Concejo Municipal"

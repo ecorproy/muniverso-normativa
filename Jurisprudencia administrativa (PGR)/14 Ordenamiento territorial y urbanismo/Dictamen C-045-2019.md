@@ -1,7 +1,7 @@
 ---
 numero: "C-045-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/02/2019"
+fecha: "2019-02-20"
 consultante: "Lobo Granados Roxana"
 institucion: "Concejo Municipal de Distrito de Cóbano"
 materia: "Ordenamiento territorial y urbanismo"

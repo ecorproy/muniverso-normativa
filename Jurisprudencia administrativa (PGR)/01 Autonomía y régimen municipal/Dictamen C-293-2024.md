@@ -1,7 +1,7 @@
 ---
 numero: "C-293-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/12/2024"
+fecha: "2024-12-12"
 consultante: "Jiménez Cascante Alfonso"
 institucion: "Municipalidad de Mora"
 materia: "Autonomía y régimen municipal"

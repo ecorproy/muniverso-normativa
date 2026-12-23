@@ -1,7 +1,7 @@
 ---
 numero: "C-066-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/03/2021"
+fecha: "2021-03-08"
 consultante: "Arce Astorga Daniel Francisco"
 institucion: "Municipalidad de Goicoechea"
 materia: "Ordenamiento territorial y urbanismo"

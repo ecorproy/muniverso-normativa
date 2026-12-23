@@ -1,7 +1,7 @@
 ---
 numero: "C-198-2004"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/06/2004"
+fecha: "2004-06-14"
 consultante: "Rodolfo Coto Pacheco"
 institucion: "Ministerio de Agricultura y Ganadería"
 materia: "Tributación municipal"

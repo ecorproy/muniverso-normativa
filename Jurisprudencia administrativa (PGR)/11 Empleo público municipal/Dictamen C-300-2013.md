@@ -1,7 +1,7 @@
 ---
 numero: "C-300-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/12/2013"
+fecha: "2013-12-13"
 consultante: "Rojas Sánchez Xiomara"
 institucion: "Sindicato Independiente de Trabajadores Costarricenses"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-202-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/09/2013"
+fecha: "2013-09-25"
 consultante: "Jugo Romero Rodolfo"
 institucion: "Sistema de Emergencias 911"
 materia: "Alcaldía"

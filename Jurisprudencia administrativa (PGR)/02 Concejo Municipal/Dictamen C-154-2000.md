@@ -1,7 +1,7 @@
 ---
 numero: "C-154-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/07/2000"
+fecha: "2000-07-11"
 consultante: "Jorge Rodríguez Araya"
 institucion: "Casa Hogar de la Tía Tere"
 materia: "Concejo Municipal"

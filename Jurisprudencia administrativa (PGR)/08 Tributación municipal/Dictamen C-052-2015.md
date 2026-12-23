@@ -1,7 +1,7 @@
 ---
 numero: "C-052-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/02/2015"
+fecha: "2015-02-06"
 consultante: "Emilio Espinoza Vargas"
 institucion: "Municipalidad de Pococí"
 materia: "Tributación municipal"

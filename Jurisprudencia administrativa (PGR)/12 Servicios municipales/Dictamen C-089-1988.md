@@ -1,7 +1,7 @@
 ---
 numero: "C-089-1988"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/05/1988"
+fecha: "1988-05-27"
 consultante: "Arturo Castro Figueres"
 institucion: "Instituto Costarricense de Acueductos y Alcantarillados"
 materia: "Servicios municipales"

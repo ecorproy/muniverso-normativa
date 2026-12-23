@@ -1,7 +1,7 @@
 ---
 numero: "C-351-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/08/2006"
+fecha: "2006-08-31"
 consultante: "Haydée Foster Benjamín"
 institucion: "Municipalidad de Matina"
 materia: "Legalidad, reglamentos y procedimiento"

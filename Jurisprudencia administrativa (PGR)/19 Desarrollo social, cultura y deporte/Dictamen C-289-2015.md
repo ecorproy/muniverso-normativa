@@ -1,7 +1,7 @@
 ---
 numero: "C-289-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/10/2015"
+fecha: "2015-10-22"
 consultante: "Morales Mora Víctor"
 institucion: "Ministerio de Trabajo y Seguridad Social"
 materia: "Desarrollo social, cultura y deporte"

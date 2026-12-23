@@ -1,7 +1,7 @@
 ---
 numero: "C-385-2003"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/12/2003"
+fecha: "2003-12-09"
 consultante: "Mario Morales Guzmán"
 institucion: "Municipalidad de Aserrí"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-074-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/05/1997"
+fecha: "1997-05-13"
 consultante: "Escalante W. Otto"
 institucion: "Dirección General de Aviación Civil"
 materia: "Autonomía y régimen municipal"

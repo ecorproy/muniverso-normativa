@@ -1,7 +1,7 @@
 ---
 numero: "C-114-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/05/2023"
+fecha: "2023-05-31"
 consultante: "Ruiz Delgado María Jeannette"
 institucion: "Banco Nacional de Costa Rica"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

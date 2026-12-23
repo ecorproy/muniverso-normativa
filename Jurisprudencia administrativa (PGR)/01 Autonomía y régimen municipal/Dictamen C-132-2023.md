@@ -1,7 +1,7 @@
 ---
 numero: "C-132-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/07/2023"
+fecha: "2023-07-06"
 consultante: "Aguilar Vargas Angela Ileana"
 institucion: "Municipalidad de Heredia"
 materia: "Autonomía y régimen municipal"

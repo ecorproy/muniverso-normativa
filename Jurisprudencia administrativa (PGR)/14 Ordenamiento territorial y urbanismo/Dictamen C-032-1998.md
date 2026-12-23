@@ -1,7 +1,7 @@
 ---
 numero: "C-032-1998"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/02/1998"
+fecha: "1998-02-25"
 consultante: "Consejo Municipal"
 institucion: "Municipalidad de Alajuela"
 materia: "Ordenamiento territorial y urbanismo"

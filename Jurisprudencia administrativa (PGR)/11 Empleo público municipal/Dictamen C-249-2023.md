@@ -1,7 +1,7 @@
 ---
 numero: "C-249-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/11/2023"
+fecha: "2023-11-27"
 consultante: "Coto Avendaño Pío Alejandro"
 institucion: "Comisión Nacional de Asuntos Indígenas"
 materia: "Empleo público municipal"

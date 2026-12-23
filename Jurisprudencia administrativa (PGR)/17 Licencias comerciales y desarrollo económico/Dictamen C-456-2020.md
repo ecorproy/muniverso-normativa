@@ -1,7 +1,7 @@
 ---
 numero: "C-456-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/11/2020"
+fecha: "2020-11-18"
 consultante: "González Salazar Mario"
 institucion: "Municipalidad de Santa Bárbara"
 materia: "Licencias comerciales y desarrollo económico"

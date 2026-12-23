@@ -1,7 +1,7 @@
 ---
 numero: "OJ-080-2000"
 tipo: "Opinión jurídica de la Procuraduría General de la República"
-fecha: "03/08/2000"
+fecha: "2000-08-03"
 consultante: "Manuel A. Bolaños Salas"
 institucion: "Asamblea Legislativa"
 materia: "Seguridad y gestión del riesgo"

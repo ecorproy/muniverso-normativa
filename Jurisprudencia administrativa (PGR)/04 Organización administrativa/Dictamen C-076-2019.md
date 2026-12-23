@@ -1,7 +1,7 @@
 ---
 numero: "C-076-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/03/2019"
+fecha: "2019-03-22"
 consultante: "Mario González Salazar"
 institucion: "Municipalidad de Santa Bárbara"
 materia: "Organización administrativa"

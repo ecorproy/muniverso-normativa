@@ -1,7 +1,7 @@
 ---
 numero: "C-312-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/08/2006"
+fecha: "2006-08-03"
 consultante: "Celina Víquez González"
 institucion: "Popular Sociedad de Fondos de Inversión S.A."
 materia: "Empleo público municipal"

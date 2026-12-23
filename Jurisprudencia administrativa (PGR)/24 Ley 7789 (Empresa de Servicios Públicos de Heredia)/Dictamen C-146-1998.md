@@ -1,7 +1,7 @@
 ---
 numero: "C-146-1998"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/07/1998"
+fecha: "1998-07-24"
 materia: "Empresa de Servicios Públicos de Heredia (Ley 7789)"
 norma: "Ley 7789, Transformación de la Empresa de Servicios Públicos de Heredia ESPH"
 articulos_ley_7789: "Artículo: 1; Artículo: 3; Artículo: 8; Artículo: 13"

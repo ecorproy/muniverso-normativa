@@ -1,7 +1,7 @@
 ---
 numero: "C-248-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/11/2023"
+fecha: "2023-11-27"
 consultante: "Vargas Aguilar Gabriela"
 institucion: "Municipalidad de Santo Domingo de Heredia"
 materia: "Desarrollo social, cultura y deporte"

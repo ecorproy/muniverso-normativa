@@ -1,7 +1,7 @@
 ---
 numero: "C-147-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/07/2025"
+fecha: "2025-07-07"
 consultante: "Madriz Mora Gerardina Iriabel"
 institucion: "Municipalidad de Osa"
 materia: "Empleo público municipal"

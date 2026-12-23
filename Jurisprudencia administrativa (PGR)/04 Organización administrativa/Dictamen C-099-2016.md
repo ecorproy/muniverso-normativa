@@ -1,7 +1,7 @@
 ---
 numero: "C-099-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/04/2016"
+fecha: "2016-04-29"
 consultante: "Córdoba Soro Alfredo"
 institucion: "Municipalidad de San Carlos"
 materia: "Organización administrativa"

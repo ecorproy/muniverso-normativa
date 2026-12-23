@@ -1,7 +1,7 @@
 ---
 numero: "C-373-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/12/2019"
+fecha: "2019-12-16"
 consultante: "Barquero Soto Verónica"
 institucion: "Colegio de Contadores Privados de Costa Rica"
 materia: "Legalidad, reglamentos y procedimiento"

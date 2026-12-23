@@ -1,7 +1,7 @@
 ---
 numero: "C-175-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/07/2018"
+fecha: "2018-07-24"
 consultante: "Villalobos Hernández Omar"
 institucion: "Municipalidad de Orotina"
 materia: "Licencias comerciales y desarrollo económico"

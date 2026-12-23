@@ -1,7 +1,7 @@
 ---
 numero: "C-312-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/10/2019"
+fecha: "2019-10-24"
 consultante: "Molina Bonilla Mario Alberto"
 institucion: "Ministerio de Agricultura y Ganadería"
 materia: "Control interno, probidad y transparencia"

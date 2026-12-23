@@ -1,7 +1,7 @@
 ---
 numero: "C-135-2001"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/05/2001"
+fecha: "2001-05-07"
 consultante: "Ricardo León Sandí"
 institucion: "Banco Hipotecario de la Vivienda"
 materia: "Empleo público municipal"

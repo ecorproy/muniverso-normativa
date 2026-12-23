@@ -1,7 +1,7 @@
 ---
 numero: "Ley 17"
 nombre: "Ley Constitutiva de la Caja Costarricense de Seguro Social CCSS"
-materia: "seguridad-social"
+materia: "seguridad social"
 estado: "vigente"
 version_sinalevi: "14 de 14"
 fecha_version: "27/09/2021"

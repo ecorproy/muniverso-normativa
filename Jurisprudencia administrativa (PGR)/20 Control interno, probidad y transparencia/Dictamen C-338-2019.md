@@ -1,7 +1,7 @@
 ---
 numero: "C-338-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/11/2019"
+fecha: "2019-11-12"
 consultante: "Marleni Myrie Pérez"
 institucion: "Municipalidad de Guácimo"
 materia: "Control interno, probidad y transparencia"

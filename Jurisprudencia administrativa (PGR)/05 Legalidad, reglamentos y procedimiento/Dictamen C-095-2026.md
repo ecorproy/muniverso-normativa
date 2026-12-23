@@ -1,7 +1,7 @@
 ---
 numero: "C-095-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/06/2026"
+fecha: "2026-06-15"
 consultante: "Castro Mena Alexander"
 institucion: "Ministerio de Cultura y Juventud"
 materia: "Legalidad, reglamentos y procedimiento"

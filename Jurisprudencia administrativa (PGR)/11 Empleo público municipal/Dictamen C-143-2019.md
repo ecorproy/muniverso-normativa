@@ -1,7 +1,7 @@
 ---
 numero: "C-143-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/05/2019"
+fecha: "2019-05-24"
 consultante: "Pérez Arguedas Deynis"
 institucion: "Municipalidad de Coto Brus"
 materia: "Empleo público municipal"

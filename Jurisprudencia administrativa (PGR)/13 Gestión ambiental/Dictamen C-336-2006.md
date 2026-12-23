@@ -1,7 +1,7 @@
 ---
 numero: "C-336-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/08/2006"
+fecha: "2006-08-23"
 consultante: "Luis Felipe Vega, Jhonny Méndez Gamboa"
 institucion: "Oficina Nacional Forestal"
 materia: "Gestión ambiental"

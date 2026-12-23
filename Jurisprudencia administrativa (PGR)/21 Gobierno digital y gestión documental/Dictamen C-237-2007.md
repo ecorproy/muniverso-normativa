@@ -1,7 +1,7 @@
 ---
 numero: "C-237-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/07/2007"
+fecha: "2007-07-18"
 consultante: "Doris Chen Cheang"
 institucion: "Junta de Protección Social"
 materia: "Gobierno digital y gestión documental"

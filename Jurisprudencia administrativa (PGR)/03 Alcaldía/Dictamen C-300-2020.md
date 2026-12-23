@@ -1,7 +1,7 @@
 ---
 numero: "C-300-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/07/2020"
+fecha: "2020-07-31"
 consultante: "Jersen Pennington Henning"
 institucion: "Universidad de Costa Rica"
 materia: "Alcaldía"

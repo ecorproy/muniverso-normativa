@@ -1,7 +1,7 @@
 ---
 numero: "C-139-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/05/2021"
+fecha: "2021-05-24"
 consultante: "Arce Astorga Daniel"
 institucion: "Municipalidad de Goicoechea"
 materia: "Concejo Municipal"

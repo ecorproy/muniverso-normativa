@@ -1,7 +1,7 @@
 ---
 numero: "C-262-2004"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/09/2004"
+fecha: "2004-09-09"
 consultante: "Olger Méndez Rojas"
 institucion: "Consejo de Salud Ocupacional"
 materia: "Empleo público municipal"

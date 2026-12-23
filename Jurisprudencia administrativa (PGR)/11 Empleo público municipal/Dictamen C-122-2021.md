@@ -1,7 +1,7 @@
 ---
 numero: "C-122-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/05/2021"
+fecha: "2021-05-10"
 consultante: "Fernández Sáenz Lucía"
 institucion: "Instituto Nacional de Seguros"
 materia: "Empleo público municipal"

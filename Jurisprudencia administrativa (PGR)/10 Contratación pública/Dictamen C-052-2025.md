@@ -1,7 +1,7 @@
 ---
 numero: "C-052-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/03/2025"
+fecha: "2025-03-17"
 consultante: "Madriz Salas Guillermo"
 institucion: "Teatro Nacional"
 materia: "Contratación pública"

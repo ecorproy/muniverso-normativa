@@ -1,7 +1,7 @@
 ---
 numero: "C-215-2003"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/07/2003"
+fecha: "2003-07-17"
 consultante: "Dagoberto Venegas Porras"
 institucion: "Municipalidad de Esparza"
 materia: "Autonomía y régimen municipal"

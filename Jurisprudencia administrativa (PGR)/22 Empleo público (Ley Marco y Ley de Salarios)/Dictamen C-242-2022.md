@@ -1,7 +1,7 @@
 ---
 numero: "C-242-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/11/2022"
+fecha: "2022-11-07"
 consultante: "Harley Cárdenas Gledys"
 institucion: "Municipalidad de La Cruz"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

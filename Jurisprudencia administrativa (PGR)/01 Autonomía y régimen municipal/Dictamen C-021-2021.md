@@ -1,7 +1,7 @@
 ---
 numero: "C-021-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/01/2021"
+fecha: "2021-01-29"
 consultante: "Montero Zúñiga Carlos Alberto"
 institucion: "Junta Administradora del Fondo de Jubilaciones y Pensiones del Poder Judicial"
 materia: "Autonomía y régimen municipal"

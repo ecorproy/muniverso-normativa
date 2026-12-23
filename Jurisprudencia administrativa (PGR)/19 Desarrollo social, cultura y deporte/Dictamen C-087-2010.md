@@ -1,7 +1,7 @@
 ---
 numero: "C-087-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/04/2010"
+fecha: "2010-04-28"
 consultante: "Jorge Arturo Rojas Segura"
 institucion: "Consejo Nacional de Política Pública de la Persona Joven"
 materia: "Desarrollo social, cultura y deporte"

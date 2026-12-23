@@ -1,7 +1,7 @@
 ---
 numero: "C-104-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/04/2019"
+fecha: "2019-04-08"
 consultante: "Araya Monge Johnny"
 institucion: "Municipalidad de San José"
 materia: "Empleo público municipal"

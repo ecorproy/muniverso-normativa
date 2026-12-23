@@ -1,7 +1,7 @@
 ---
 numero: "C-279-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/10/2015"
+fecha: "2015-10-09"
 consultante: "Cole de León Jorge Alberto"
 institucion: "Municipalidad de Osa"
 materia: "Organización administrativa"

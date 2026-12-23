@@ -1,7 +1,7 @@
 ---
 numero: "C-149-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/06/2018"
+fecha: "2018-06-19"
 consultante: "Sánchez Ortiz Silvino"
 institucion: "Municipalidad de San Ramón"
 materia: "Ordenamiento territorial y urbanismo"

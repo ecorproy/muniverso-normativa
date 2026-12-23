@@ -1,7 +1,7 @@
 ---
 numero: "C-358-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/09/2006"
+fecha: "2006-09-08"
 consultante: "Joyce Mary Hernández Arburola"
 institucion: "Instituto Costarricense de Turismo"
 materia: "Código de Trabajo"

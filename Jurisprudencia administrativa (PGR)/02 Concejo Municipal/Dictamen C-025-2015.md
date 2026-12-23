@@ -1,7 +1,7 @@
 ---
 numero: "C-025-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/02/2015"
+fecha: "2015-02-17"
 consultante: "Morales Prado Susan"
 institucion: "Municipalidad de Acosta"
 materia: "Concejo Municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-060-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/03/2025"
+fecha: "2025-03-21"
 consultante: "Hidalgo Cortés Dagoberto"
 institucion: "Banco Hipotecario de la Vivienda"
 materia: "Autonomía y régimen municipal"

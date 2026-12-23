@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-LOC-1854 (17598)-2026"
 tipo: "Oficio de la Contraloría General de la República (aprobación presupuestaria)"
-fecha: "14/12/2026"
+fecha: "2026-12-14"
 emisor: "División de Fiscalización Operativa y Evaluativa, Área de Fiscalización para el Desarrollo Local"
 consultante: "Concejo Municipal y Alcaldía"
 institucion: "Municipalidad de Alajuelita"

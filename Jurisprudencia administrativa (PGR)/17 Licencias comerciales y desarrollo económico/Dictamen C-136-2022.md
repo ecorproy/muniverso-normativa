@@ -1,7 +1,7 @@
 ---
 numero: "C-136-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/06/2022"
+fecha: "2022-06-24"
 consultante: "Torres Carrillo Jorge Luis"
 institucion: "Ministerio de Seguridad Pública"
 materia: "Licencias comerciales y desarrollo económico"

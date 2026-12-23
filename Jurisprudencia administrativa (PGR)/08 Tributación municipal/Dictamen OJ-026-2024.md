@@ -1,7 +1,7 @@
 ---
 numero: "OJ-026-2024"
 tipo: "Opinión jurídica de la Procuraduría General de la República"
-fecha: "26/02/2024"
+fecha: "2024-02-26"
 consultante: "Waldo Agüero Sanabria"
 institucion: "Asamblea Legislativa"
 materia: "Tributación municipal"

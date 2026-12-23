@@ -1,7 +1,7 @@
 ---
 numero: "C-272-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/12/2016"
+fecha: "2016-12-16"
 consultante: "Jorge Alberto Cole de León"
 institucion: "Municipalidad de Osa"
 materia: "Servicios municipales"

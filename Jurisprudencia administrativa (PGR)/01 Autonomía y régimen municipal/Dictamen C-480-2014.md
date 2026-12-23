@@ -1,7 +1,7 @@
 ---
 numero: "C-480-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/12/2014"
+fecha: "2014-12-19"
 consultante: "Edgar Gutiérrez Espeleta"
 institucion: "Ministerio de Ambiente y Energía"
 materia: "Autonomía y régimen municipal"

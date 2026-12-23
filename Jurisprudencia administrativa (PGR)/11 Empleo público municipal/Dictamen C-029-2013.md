@@ -1,7 +1,7 @@
 ---
 numero: "C-029-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/03/2013"
+fecha: "2013-03-06"
 consultante: "Delgado Cárdenas Gladys"
 institucion: "Municipalidad de La Cruz"
 materia: "Empleo público municipal"

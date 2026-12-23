@@ -1,7 +1,7 @@
 ---
 numero: "C-142-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/07/2022"
+fecha: "2022-07-04"
 consultante: "Campos Romero Ivonne G."
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Ordenamiento territorial y urbanismo"

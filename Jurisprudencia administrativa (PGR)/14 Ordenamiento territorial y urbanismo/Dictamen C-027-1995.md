@@ -1,7 +1,7 @@
 ---
 numero: "C-027-1995"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/01/1995"
+fecha: "1995-01-30"
 consultante: "Iliana Arce Umaña"
 institucion: "Instituto Costarricense de Acueductos y Alcantarillados"
 materia: "Ordenamiento territorial y urbanismo"

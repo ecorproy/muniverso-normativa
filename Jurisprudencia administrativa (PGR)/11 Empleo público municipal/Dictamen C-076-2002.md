@@ -1,7 +1,7 @@
 ---
 numero: "C-076-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/03/2002"
+fecha: "2002-03-14"
 consultante: "Junta Directiva"
 institucion: "Instituto de Desarrollo Agrario"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "Resolución R-DCP-SICOP-01080-2026"
 tipo: "Resolución de la Contraloría General de la República (recurso de objeción, segunda ronda)"
-fecha: "18/06/2026"
+fecha: "2026-06-18"
 emisor: "División de Contratación Pública"
 consultante: "Objetante (empresa consultora)"
 institucion: "Poder Judicial (Corte Suprema de Justicia)"

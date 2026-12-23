@@ -1,7 +1,7 @@
 ---
 numero: "C-024-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/02/2021"
+fecha: "2021-02-01"
 consultante: "Jiménez Siles Gilbert"
 institucion: "Municipalidad de Desamparados"
 materia: "Ordenamiento territorial y urbanismo"

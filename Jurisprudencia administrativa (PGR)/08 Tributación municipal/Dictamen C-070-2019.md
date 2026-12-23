@@ -1,7 +1,7 @@
 ---
 numero: "C-070-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/03/2019"
+fecha: "2019-03-19"
 consultante: "Ronald Serrano Mena"
 institucion: "Municipalidad de Mora"
 materia: "Tributación municipal"

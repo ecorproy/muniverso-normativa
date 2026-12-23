@@ -1,7 +1,7 @@
 ---
 numero: "C-095-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/04/2009"
+fecha: "2009-04-03"
 consultante: "José Miguel Carrillo Villarreal"
 institucion: "Consejo Nacional de Producción"
 materia: "Empleo público municipal"

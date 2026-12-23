@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-00705-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de apelación, SICOP)"
-fecha: "29/04/2026"
+fecha: "2026-04-29"
 hora: "20:24"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Fideicomiso 872 Ministerio de Salud - Banco Nacional de Costa Rica"

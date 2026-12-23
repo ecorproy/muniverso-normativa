@@ -1,7 +1,7 @@
 ---
 numero: "C-281-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/12/2016"
+fecha: "2016-12-23"
 consultante: "Castañeda Avellán Donaldo"
 institucion: "Municipalidad de Liberia"
 materia: "Control interno, probidad y transparencia"

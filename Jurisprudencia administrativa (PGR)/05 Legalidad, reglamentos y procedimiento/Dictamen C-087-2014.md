@@ -1,7 +1,7 @@
 ---
 numero: "C-087-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/03/2014"
+fecha: "2014-03-19"
 consultante: "Bermúdez Villegas Querima"
 institucion: "Municipalidad de Atenas"
 materia: "Legalidad, reglamentos y procedimiento"

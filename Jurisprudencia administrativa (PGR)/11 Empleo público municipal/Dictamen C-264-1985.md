@@ -1,7 +1,7 @@
 ---
 numero: "C-264-1985"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/10/1985"
+fecha: "1985-10-23"
 consultante: "Flor Rojas de Núñez"
 institucion: "Ministerio de Trabajo y Seguridad Social"
 materia: "Empleo público municipal"

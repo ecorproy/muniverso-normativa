@@ -1,7 +1,7 @@
 ---
 numero: "C-129-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/04/2020"
+fecha: "2020-04-06"
 consultante: "Marín Coto María Teresa"
 institucion: "Municipalidad de Oreamuno"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

@@ -1,7 +1,7 @@
 ---
 numero: "OJ-012-2024"
 tipo: "Opinión jurídica de la Procuraduría General de la República"
-fecha: "23/01/2024"
+fecha: "2024-01-23"
 consultante: "Díaz Briceño Cinthya"
 institucion: "Asamblea Legislativa"
 materia: "Sector eléctrico"

@@ -1,7 +1,7 @@
 ---
 numero: "C-357-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/09/2020"
+fecha: "2020-09-07"
 consultante: "Solís Rojas Ana Patricia"
 institucion: "Municipalidad de San Carlos"
 materia: "Legalidad, reglamentos y procedimiento"

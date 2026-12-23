@@ -1,7 +1,7 @@
 ---
 numero: "C-159-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/09/2026"
+fecha: "2026-09-18"
 consultante: "Vargas Santamaría Martín"
 institucion: "Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica"
 materia: "Licencias comerciales y desarrollo económico"

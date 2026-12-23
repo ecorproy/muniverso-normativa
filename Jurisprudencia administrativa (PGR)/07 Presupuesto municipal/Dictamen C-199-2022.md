@@ -1,7 +1,7 @@
 ---
 numero: "C-199-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/09/2022"
+fecha: "2022-09-14"
 consultante: "Navarro Torres Pedro"
 institucion: "Concejo Municipal de El Guarco"
 materia: "Presupuesto municipal"

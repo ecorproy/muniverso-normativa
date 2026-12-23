@@ -1,7 +1,7 @@
 ---
 numero: "C-090-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/05/2025"
+fecha: "2025-05-13"
 consultante: "Porras Morales Maikol"
 institucion: "Municipalidad de Sarchí"
 materia: "Empleo público municipal"

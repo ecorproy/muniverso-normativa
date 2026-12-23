@@ -1,7 +1,7 @@
 ---
 numero: "C-295-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/12/2012"
+fecha: "2012-12-04"
 consultante: "Antonio Ayales"
 institucion: "Asamblea Legislativa"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-315-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/08/2020"
+fecha: "2020-08-10"
 consultante: "Ramírez Segura Eder"
 institucion: "Municipalidad de Flores"
 materia: "Empleo público municipal"

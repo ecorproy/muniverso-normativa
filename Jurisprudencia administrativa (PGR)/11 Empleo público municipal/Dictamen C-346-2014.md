@@ -1,7 +1,7 @@
 ---
 numero: "C-346-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/10/2014"
+fecha: "2014-10-20"
 consultante: "Álvaro Moreno Moreno"
 institucion: "Municipalidad de Santa Cruz"
 materia: "Empleo público municipal"

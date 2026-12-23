@@ -1,7 +1,7 @@
 ---
 numero: "C-125-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/05/2021"
+fecha: "2021-05-12"
 consultante: "Vargas Aguirre Julio César"
 institucion: "Municipalidad de Garabito"
 materia: "Empleo público municipal"

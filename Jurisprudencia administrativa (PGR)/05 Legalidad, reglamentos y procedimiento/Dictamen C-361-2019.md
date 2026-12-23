@@ -1,7 +1,7 @@
 ---
 numero: "C-361-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/12/2019"
+fecha: "2019-12-03"
 consultante: "Ocampo Sirias Teresa"
 institucion: "Colegio Técnico Profesional de Granadilla"
 materia: "Legalidad, reglamentos y procedimiento"

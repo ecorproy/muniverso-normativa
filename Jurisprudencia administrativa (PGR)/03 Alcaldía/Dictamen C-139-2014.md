@@ -1,7 +1,7 @@
 ---
 numero: "C-139-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/05/2014"
+fecha: "2014-05-05"
 consultante: "Hernández Chinchilla Sandra"
 institucion: "Municipalidad de Parrita"
 materia: "Alcaldía"

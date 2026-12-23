@@ -1,7 +1,7 @@
 ---
 numero: "C-170-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/07/2017"
+fecha: "2017-07-18"
 consultante: "Guisella Zúñiga Hernández"
 institucion: "Municipalidad de Cartago"
 materia: "Catastro, valoración y bienes inmuebles"

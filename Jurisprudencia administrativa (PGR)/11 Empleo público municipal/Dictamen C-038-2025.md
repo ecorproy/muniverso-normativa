@@ -1,7 +1,7 @@
 ---
 numero: "C-038-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/03/2025"
+fecha: "2025-03-03"
 consultante: "Sandi Chacón Fernando"
 institucion: "Sistema Nacional de Radio y Televisión Cultural"
 materia: "Empleo público municipal"

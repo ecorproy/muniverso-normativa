@@ -1,7 +1,7 @@
 ---
 numero: "C-227-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/06/2020"
+fecha: "2020-06-16"
 consultante: "Mora Calderón Yoselyn"
 institucion: "Municipalidad de Goicoechea"
 materia: "Concejo Municipal"

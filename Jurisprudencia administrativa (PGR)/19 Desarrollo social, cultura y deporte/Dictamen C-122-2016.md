@@ -1,7 +1,7 @@
 ---
 numero: "C-122-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/05/2016"
+fecha: "2016-05-30"
 consultante: "Fernando Corrales Barrantes"
 institucion: "Federación de Municipalidades de Heredia"
 materia: "Desarrollo social, cultura y deporte"

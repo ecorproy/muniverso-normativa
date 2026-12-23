@@ -1,7 +1,7 @@
 ---
 numero: "C-066-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/02/2020"
+fecha: "2020-02-27"
 consultante: "Alcázar Arroyo Yilena"
 institucion: "Museo de Arte Costarricense"
 materia: "Control interno, probidad y transparencia"

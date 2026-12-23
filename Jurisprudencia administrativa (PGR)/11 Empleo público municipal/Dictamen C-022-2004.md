@@ -1,7 +1,7 @@
 ---
 numero: "C-022-2004"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/01/2004"
+fecha: "2004-01-20"
 consultante: "Priscilla Quirós Múñoz"
 institucion: "Instituto de Fomento y Asesoría Municipal"
 materia: "Empleo público municipal"

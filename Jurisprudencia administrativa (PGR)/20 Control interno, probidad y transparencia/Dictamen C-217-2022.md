@@ -1,7 +1,7 @@
 ---
 numero: "C-217-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/10/2022"
+fecha: "2022-10-06"
 consultante: "Luna Alfaro Marlen"
 institucion: "Ministerio de Gobernación y Policía"
 materia: "Control interno, probidad y transparencia"

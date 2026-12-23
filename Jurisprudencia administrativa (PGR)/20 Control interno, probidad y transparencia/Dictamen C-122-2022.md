@@ -1,7 +1,7 @@
 ---
 numero: "C-122-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/06/2022"
+fecha: "2022-06-01"
 consultante: "Cruz Méndez Widman"
 institucion: "Instituto Costarricense de Puertos del Pacífico"
 materia: "Control interno, probidad y transparencia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-043-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/02/2019"
+fecha: "2019-02-20"
 consultante: "Gómez Vargas Irma"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Código de Trabajo"

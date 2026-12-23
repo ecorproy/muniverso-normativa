@@ -1,7 +1,7 @@
 ---
 numero: "C-227-1984"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/06/1984"
+fecha: "1984-06-28"
 consultante: "Villegas M. Hernán"
 institucion: "Municipalidad de Belén"
 materia: "Ordenamiento territorial y urbanismo"

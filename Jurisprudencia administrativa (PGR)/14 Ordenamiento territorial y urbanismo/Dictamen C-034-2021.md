@@ -1,7 +1,7 @@
 ---
 numero: "C-034-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/02/2021"
+fecha: "2021-02-11"
 consultante: "Hidalgo Zúñiga Marco Vinicio"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Ordenamiento territorial y urbanismo"

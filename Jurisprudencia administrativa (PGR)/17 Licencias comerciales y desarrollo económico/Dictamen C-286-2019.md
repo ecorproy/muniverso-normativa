@@ -1,7 +1,7 @@
 ---
 numero: "C-286-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/09/2019"
+fecha: "2019-09-26"
 consultante: "Vargas Segura Álvaro"
 institucion: "Dirección General de Aviación Civil"
 materia: "Licencias comerciales y desarrollo económico"

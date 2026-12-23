@@ -1,7 +1,7 @@
 ---
 numero: "C-326-2004"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/11/2004"
+fecha: "2004-11-09"
 consultante: "Carlos Cruz Chang"
 institucion: "Consejo Nacional de Producción"
 materia: "Código de Trabajo"

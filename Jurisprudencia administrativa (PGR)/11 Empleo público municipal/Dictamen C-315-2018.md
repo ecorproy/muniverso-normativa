@@ -1,7 +1,7 @@
 ---
 numero: "C-315-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/12/2018"
+fecha: "2018-12-14"
 consultante: "Fernando Chaves Peralta"
 institucion: "Municipalidad de San Carlos"
 materia: "Empleo público municipal"

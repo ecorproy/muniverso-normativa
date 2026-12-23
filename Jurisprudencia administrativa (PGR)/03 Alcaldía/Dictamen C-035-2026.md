@@ -1,7 +1,7 @@
 ---
 numero: "C-035-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/02/2026"
+fecha: "2026-02-16"
 consultante: "Venegas Vargas Magally"
 institucion: "Municipalidad de Pococí"
 materia: "Alcaldía"

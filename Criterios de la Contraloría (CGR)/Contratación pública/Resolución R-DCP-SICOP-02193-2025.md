@@ -1,7 +1,7 @@
 ---
 numero: "Resolución R-DCP-SICOP-02193-2025"
 tipo: "Resolución de la Contraloría General de la República (recursos de objeción)"
-fecha: "24/11/2025"
+fecha: "2025-11-24"
 emisor: "División de Contratación Pública"
 consultante: "Objetantes (empresas de publicidad)"
 institucion: "Instituto Nacional de Seguros"

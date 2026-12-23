@@ -1,7 +1,7 @@
 ---
 numero: "C-130-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/06/2016"
+fecha: "2016-06-07"
 consultante: "Lic. Oscar Serrano Madrigal"
 institucion: "Consejo Técnico de Aviación Civil"
 materia: "Licencias comerciales y desarrollo económico"

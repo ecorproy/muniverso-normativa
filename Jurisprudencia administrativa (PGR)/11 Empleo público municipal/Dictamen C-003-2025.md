@@ -1,7 +1,7 @@
 ---
 numero: "C-003-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/01/2025"
+fecha: "2025-01-17"
 consultante: "Rojas Cartín Mauricio"
 institucion: "Correos de Costa Rica S. A."
 materia: "Empleo público municipal"

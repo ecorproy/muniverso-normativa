@@ -1,7 +1,7 @@
 ---
 numero: "C-063-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/03/2017"
+fecha: "2017-03-31"
 consultante: "Oviedo Espinoza Gerardo"
 institucion: "Municipalidad de Santa Ana"
 materia: "Catastro, valoración y bienes inmuebles"

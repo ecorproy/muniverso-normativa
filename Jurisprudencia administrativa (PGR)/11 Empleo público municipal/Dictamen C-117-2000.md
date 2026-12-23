@@ -1,7 +1,7 @@
 ---
 numero: "C-117-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/05/2000"
+fecha: "2000-05-22"
 consultante: "Elizabeth Molina Soto"
 institucion: "Ministerio de Trabajo y Seguridad Social"
 materia: "Empleo público municipal"

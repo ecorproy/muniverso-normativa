@@ -1,7 +1,7 @@
 ---
 numero: "C-292-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/12/2022"
+fecha: "2022-12-22"
 consultante: "Barboza Castro Anabelle"
 institucion: "Municipalidad de La Unión"
 materia: "Concejo Municipal"

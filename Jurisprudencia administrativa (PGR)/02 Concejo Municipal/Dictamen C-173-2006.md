@@ -1,7 +1,7 @@
 ---
 numero: "C-173-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/05/2006"
+fecha: "2006-05-03"
 consultante: "Litheton Bolton Jones"
 institucion: "Refinadora Costarricense de Petróleo"
 materia: "Concejo Municipal"

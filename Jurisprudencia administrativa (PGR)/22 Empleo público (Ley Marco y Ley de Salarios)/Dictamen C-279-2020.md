@@ -1,7 +1,7 @@
 ---
 numero: "C-279-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/07/2020"
+fecha: "2020-07-13"
 consultante: "Guadamuz Zumbado Juan Carlos"
 institucion: "Teatro Melico Salazar"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

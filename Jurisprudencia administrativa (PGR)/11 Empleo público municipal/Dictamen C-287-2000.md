@@ -1,7 +1,7 @@
 ---
 numero: "C-287-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/11/2000"
+fecha: "2000-11-17"
 consultante: "Olga Patricia Rivera Bustamante"
 institucion: "Patronato Nacional de la Infancia"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-187-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/10/2023"
+fecha: "2023-10-09"
 consultante: "Valverde Miranda Karol"
 institucion: "Municipalidad de Desamparados"
 materia: "Autonomía y régimen municipal"

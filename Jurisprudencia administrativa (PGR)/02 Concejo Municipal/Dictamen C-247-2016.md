@@ -1,7 +1,7 @@
 ---
 numero: "C-247-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/11/2016"
+fecha: "2016-11-15"
 consultante: "Portuguez Méndez Carlos Miguel"
 institucion: "Tribunal Administrativo de Transporte"
 materia: "Concejo Municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-171-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/08/2024"
+fecha: "2024-08-06"
 consultante: "Mata Acuña Alfredo"
 institucion: "Sistema Nacional de Acreditación de la Educación Superior"
 materia: "Autonomía y régimen municipal"

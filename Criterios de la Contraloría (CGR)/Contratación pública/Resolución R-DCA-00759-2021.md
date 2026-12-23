@@ -1,7 +1,7 @@
 ---
 numero: "R-DCA-00759-2021"
 tipo: "Resolución de la División de Contratación Administrativa (recurso de apelación)"
-fecha: "07/07/2021"
+fecha: "2021-07-07"
 hora: "12:44"
 emisor: "División de Contratación Administrativa"
 institucion: "Ministerio de Educación Pública"

@@ -1,7 +1,7 @@
 ---
 numero: "C-016-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/01/2020"
+fecha: "2020-01-17"
 consultante: "Solórzano Campos Keylor Julián"
 institucion: "Municipalidad de Nicoya"
 materia: "Control interno, probidad y transparencia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-230-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/10/2024"
+fecha: "2024-10-07"
 consultante: "Mora Navarro Margoth"
 institucion: "Municipalidad de Buenos Aires"
 materia: "Empleo público municipal"

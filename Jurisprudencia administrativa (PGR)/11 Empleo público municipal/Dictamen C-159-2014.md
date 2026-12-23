@@ -1,7 +1,7 @@
 ---
 numero: "C-159-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/05/2014"
+fecha: "2014-05-27"
 consultante: "Duarte Carlos Miguel"
 institucion: "Municipalidad de La Cruz"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-337-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/09/2007"
+fecha: "2007-09-20"
 consultante: "Karla González Carvajal"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Empleo público municipal"

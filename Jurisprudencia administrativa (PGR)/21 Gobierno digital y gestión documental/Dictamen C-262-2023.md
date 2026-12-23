@@ -1,7 +1,7 @@
 ---
 numero: "C-262-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/12/2023"
+fecha: "2023-12-12"
 consultante: "Guillén Pérez Sofía"
 institucion: "Asamblea Legislativa"
 materia: "Gobierno digital y gestión documental"

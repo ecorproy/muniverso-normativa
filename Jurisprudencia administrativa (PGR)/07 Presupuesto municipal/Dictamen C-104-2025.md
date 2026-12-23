@@ -1,7 +1,7 @@
 ---
 numero: "C-104-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/06/2025"
+fecha: "2025-06-02"
 consultante: "Siles Zúñiga Milton"
 institucion: "Comisión Permanente de Cooperativas de Autogestión"
 materia: "Presupuesto municipal"

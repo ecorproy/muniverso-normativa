@@ -1,7 +1,7 @@
 ---
 numero: "C-186-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/10/2026"
+fecha: "2026-10-19"
 consultante: "Ceciliano Alafaro Emmanuel"
 institucion: "Municipalidad de Pérez Zeledón"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-157-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/08/2023"
+fecha: "2023-08-24"
 consultante: "Somarribas Segura Hellen"
 institucion: "Instituto Mixto de Ayuda Social"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

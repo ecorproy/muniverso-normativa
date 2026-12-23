@@ -1,7 +1,7 @@
 ---
 numero: "C-172-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/09/2023"
+fecha: "2023-09-11"
 consultante: "Ángela Ileana Aguilar Vargas"
 institucion: "Municipalidad de Heredia"
 materia: "Contabilidad, tesorería y patrimonio"

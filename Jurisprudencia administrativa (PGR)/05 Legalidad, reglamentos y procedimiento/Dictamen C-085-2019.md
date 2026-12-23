@@ -1,7 +1,7 @@
 ---
 numero: "C-085-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/04/2019"
+fecha: "2019-04-02"
 consultante: "Josephs Vega Hazel"
 institucion: "Municipalidad de Puntarenas"
 materia: "Legalidad, reglamentos y procedimiento"

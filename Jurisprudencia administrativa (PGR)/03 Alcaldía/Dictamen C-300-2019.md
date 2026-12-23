@@ -1,7 +1,7 @@
 ---
 numero: "C-300-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/10/2019"
+fecha: "2019-10-22"
 consultante: "Arce Astorga Daniel"
 institucion: "Municipalidad de Goicoechea"
 materia: "Alcaldía"

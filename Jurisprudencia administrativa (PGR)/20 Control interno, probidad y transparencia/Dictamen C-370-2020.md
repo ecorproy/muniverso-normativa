@@ -1,7 +1,7 @@
 ---
 numero: "C-370-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/09/2020"
+fecha: "2020-09-17"
 consultante: "Fernández Gamboa Rónald"
 institucion: "Banco Central de Costa Rica"
 materia: "Control interno, probidad y transparencia"

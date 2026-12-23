@@ -1,7 +1,7 @@
 ---
 numero: "C-041-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/02/2011"
+fecha: "2011-02-23"
 consultante: "Hernando Paris R."
 institucion: "Ministerio de Justicia y Paz"
 materia: "Contratación pública"

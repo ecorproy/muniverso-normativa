@@ -1,7 +1,7 @@
 ---
 numero: "C-032-2004"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/01/2004"
+fecha: "2004-01-27"
 consultante: "Oscar Meneses Quesada"
 institucion: "Junta Administrativa del Servicio Eléctrico Municipal de Cartago"
 materia: "Contabilidad, tesorería y patrimonio"

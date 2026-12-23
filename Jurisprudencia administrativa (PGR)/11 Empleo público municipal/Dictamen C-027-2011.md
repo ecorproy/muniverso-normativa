@@ -1,7 +1,7 @@
 ---
 numero: "C-027-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/02/2011"
+fecha: "2011-02-07"
 consultante: "Leonardo Garnier Rímolo"
 institucion: "Ministerio de Educación Pública"
 materia: "Empleo público municipal"

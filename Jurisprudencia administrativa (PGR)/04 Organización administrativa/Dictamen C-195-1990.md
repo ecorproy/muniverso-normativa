@@ -1,7 +1,7 @@
 ---
 numero: "C-195-1990"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/11/1990"
+fecha: "1990-11-30"
 consultante: "Guillermo de la Rocha Hidalgo"
 institucion: "Colegio Federado de Ingenieros y Arquitectos"
 materia: "Organización administrativa"

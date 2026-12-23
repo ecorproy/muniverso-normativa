@@ -1,7 +1,7 @@
 ---
 numero: "C-317-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/10/2014"
+fecha: "2014-10-03"
 consultante: "Benavides Vílchez Allan"
 institucion: "Empresa de Servicios Públicos de Heredia"
 materia: "Ordenamiento territorial y urbanismo"

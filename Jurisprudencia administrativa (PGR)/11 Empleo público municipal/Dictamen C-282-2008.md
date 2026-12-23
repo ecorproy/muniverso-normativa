@@ -1,7 +1,7 @@
 ---
 numero: "C-282-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/08/2008"
+fecha: "2008-08-18"
 consultante: "Rodolfo Jugo Romero"
 institucion: "Sistema de Emergencias 911"
 materia: "Empleo público municipal"

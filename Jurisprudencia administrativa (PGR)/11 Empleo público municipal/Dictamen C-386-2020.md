@@ -1,7 +1,7 @@
 ---
 numero: "C-386-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/10/2020"
+fecha: "2020-10-01"
 consultante: "Nuñez Obando Fressy"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-064-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/04/2026"
+fecha: "2026-04-17"
 consultante: "Taylor Hernández Mónica"
 institucion: "Caja Costarricense de Seguro Social"
 materia: "Desarrollo social, cultura y deporte"

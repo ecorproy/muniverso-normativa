@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-CIU-0234-2024"
 tipo: "Criterios y pronunciamientos"
-fecha: "20/05/2024"
+fecha: "2024-05-20"
 publicacion: "23/05/2024"
 emisor: "Contraloría General de la República, Área de Fiscalización para el Desarrollo de las Ciudades"
 institucion: "SUPERINTENDENCIA DE TELECOMUNICACIONES (SUTEL)"
@@ -10,6 +10,7 @@ asunto: "EMISION DE CRITERIO REFERENTE AL SUPERAVIT ESPECIFICO DEL CANON DE REGU
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2024/SIGYD_D/SIGYD_D_2024009927.pdf"
 sigyd: "SIGYD_D_2024009927"
 corriente: "criterio general"
+clase: "criterio"
 descargado: "2026-12-23"
 ---
 # Criterios y pronunciamientos DFOE-CIU-0234-2024 de la Contraloría General de la República

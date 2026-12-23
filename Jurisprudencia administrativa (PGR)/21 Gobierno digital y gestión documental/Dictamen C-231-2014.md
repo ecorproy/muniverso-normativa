@@ -1,7 +1,7 @@
 ---
 numero: "C-231-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/08/2014"
+fecha: "2014-08-04"
 consultante: "Sala Solano Karleny"
 institucion: "Municipalidad de Turrialba"
 materia: "Gobierno digital y gestión documental"

@@ -1,7 +1,7 @@
 ---
 numero: "C-238-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/08/2014"
+fecha: "2014-08-11"
 consultante: "Deynis Pérez Arguedas"
 institucion: "Municipalidad de Coto Brus"
 materia: "Alcaldía"

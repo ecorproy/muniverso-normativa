@@ -1,7 +1,7 @@
 ---
 numero: "C-005-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/01/2018"
+fecha: "2018-01-09"
 consultante: "Brenes Castro Susana"
 institucion: "Municipalidad de Santo Domingo"
 materia: "Planificación y participación ciudadana"

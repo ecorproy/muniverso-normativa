@@ -1,7 +1,7 @@
 ---
 numero: "C-360-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/09/2020"
+fecha: "2020-09-08"
 consultante: "Vargas Aguilar Gabriela"
 institucion: "Municipalidad de Santo Domingo"
 materia: "Servicios municipales"

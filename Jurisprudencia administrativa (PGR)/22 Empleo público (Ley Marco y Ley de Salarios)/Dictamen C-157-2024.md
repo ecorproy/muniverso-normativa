@@ -1,7 +1,7 @@
 ---
 numero: "C-157-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/07/2024"
+fecha: "2024-07-22"
 consultante: "López Chaves Alberto"
 institucion: "Instituto Costarricense de Turismo"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

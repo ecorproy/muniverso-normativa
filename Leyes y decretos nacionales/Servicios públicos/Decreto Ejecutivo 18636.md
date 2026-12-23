@@ -1,7 +1,7 @@
 ---
 numero: "Decreto Ejecutivo 18636"
 nombre: "Arancel de Servicios Profesionales de Consultoría para Edificaciones"
-materia: "servicios-publicos"
+materia: "servicios públicos"
 estado: "vigente"
 version_sinalevi: "14 de 14"
 fecha_version: ""

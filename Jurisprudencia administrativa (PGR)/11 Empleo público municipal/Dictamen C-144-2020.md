@@ -1,7 +1,7 @@
 ---
 numero: "C-144-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/04/2020"
+fecha: "2020-04-20"
 consultante: "Barquero Paniagua María Eugenia"
 institucion: "Ministerio de Gobernación y Policía"
 materia: "Empleo público municipal"

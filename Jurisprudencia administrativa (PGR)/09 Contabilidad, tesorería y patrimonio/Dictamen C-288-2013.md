@@ -1,7 +1,7 @@
 ---
 numero: "C-288-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/12/2013"
+fecha: "2013-12-06"
 consultante: "Cubillo Jiménez Martha E."
 institucion: "Ministerio de Hacienda"
 materia: "Contabilidad, tesorería y patrimonio"

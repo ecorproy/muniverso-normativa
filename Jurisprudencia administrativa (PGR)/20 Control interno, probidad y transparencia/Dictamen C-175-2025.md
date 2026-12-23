@@ -1,7 +1,7 @@
 ---
 numero: "C-175-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/08/2025"
+fecha: "2025-08-11"
 consultante: "Madrigal Lizano María Celina"
 institucion: "Junta Administrativa del Servicio Eléctrico Municipal de Cartago"
 materia: "Control interno, probidad y transparencia"

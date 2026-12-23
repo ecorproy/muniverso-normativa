@@ -1,7 +1,7 @@
 ---
 numero: "C-258-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/11/2017"
+fecha: "2017-11-09"
 consultante: "Sra. Gabriela Vargas Aguilar"
 institucion: "Municipalidad de Santo Domingo de Heredia"
 materia: "Ordenamiento territorial y urbanismo"

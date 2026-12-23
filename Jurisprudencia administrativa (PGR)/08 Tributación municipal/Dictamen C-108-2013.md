@@ -1,7 +1,7 @@
 ---
 numero: "C-108-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/06/2013"
+fecha: "2013-06-21"
 consultante: "Olga Marta Corrales Sánchez"
 institucion: "Municipalidad de Naranjo"
 materia: "Tributación municipal"

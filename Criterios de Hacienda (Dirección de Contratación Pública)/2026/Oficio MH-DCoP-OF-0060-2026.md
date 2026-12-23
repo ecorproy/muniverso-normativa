@@ -1,7 +1,7 @@
 ---
 numero: "MH-DCoP-OF-0060-2026"
 tipo: "Oficio de la Dirección de Contratación Pública (criterio técnico consultivo)"
-fecha: "04/02/2026"
+fecha: "2026-02-04"
 emisor: "Ministerio de Hacienda, Dirección de Contratación Pública"
 consultante: "Banco Popular y de Desarrollo Comunal"
 materia: "Contratación pública (Ámbito de aplicación)"

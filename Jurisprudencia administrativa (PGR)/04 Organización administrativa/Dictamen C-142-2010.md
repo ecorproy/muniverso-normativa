@@ -1,7 +1,7 @@
 ---
 numero: "C-142-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/07/2010"
+fecha: "2010-07-19"
 consultante: "Rodrigo Bolaños"
 institucion: "Banco Central de Costa Rica"
 materia: "Organización administrativa"

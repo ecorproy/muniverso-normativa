@@ -1,7 +1,7 @@
 ---
 numero: "C-176-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/07/2015"
+fecha: "2015-07-06"
 consultante: "William Araya"
 institucion: "Consejo Nacional de Investigaciones Científicas y Tecnológicas"
 materia: "Empleo público municipal"

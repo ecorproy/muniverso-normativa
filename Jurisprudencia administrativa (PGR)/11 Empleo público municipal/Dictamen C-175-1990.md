@@ -1,7 +1,7 @@
 ---
 numero: "C-175-1990"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/10/1990"
+fecha: "1990-10-19"
 consultante: "Jiménez Calderón Álvaro"
 institucion: "Ministerio de Relaciones Exteriores"
 materia: "Empleo público municipal"

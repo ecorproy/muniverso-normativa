@@ -1,7 +1,7 @@
 ---
 numero: "C-261-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/12/2023"
+fecha: "2023-12-11"
 consultante: "Noguera Calderón Yanancy"
 institucion: "Colegio de Periodistas de Costa Rica"
 materia: "Tributación municipal"

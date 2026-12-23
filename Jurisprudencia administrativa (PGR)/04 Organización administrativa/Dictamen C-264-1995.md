@@ -1,7 +1,7 @@
 ---
 numero: "C-264-1995"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/12/1995"
+fecha: "1995-12-20"
 consultante: "Montero Pacheco Rodolfo"
 institucion: "Dirección de Desarrollo Social y Asignaciones Familiares"
 materia: "Organización administrativa"

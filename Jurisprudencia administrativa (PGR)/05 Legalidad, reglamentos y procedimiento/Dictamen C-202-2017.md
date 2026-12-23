@@ -1,7 +1,7 @@
 ---
 numero: "C-202-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/09/2017"
+fecha: "2017-09-11"
 consultante: "Waynner Guillén Jiménez"
 institucion: "Colegio Profesional de Psicólogos de Costa Rica"
 materia: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-085-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/04/2010"
+fecha: "2010-04-26"
 consultante: "Leonardo Herrera Sánchez"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Legalidad, reglamentos y procedimiento"

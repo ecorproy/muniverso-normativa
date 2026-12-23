@@ -1,7 +1,7 @@
 ---
 numero: "C-198-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/06/2008"
+fecha: "2008-06-12"
 consultante: "Rodolfo Jugo Romero"
 institucion: "Sistema de Emergencias 911"
 materia: "Empleo público municipal"

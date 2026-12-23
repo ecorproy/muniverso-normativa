@@ -1,7 +1,7 @@
 ---
 numero: "C-111-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/04/2021"
+fecha: "2021-04-26"
 consultante: "Herrera Quirós Adriana"
 institucion: "Municipalidad de Pérez Zeledón"
 materia: "Ordenamiento territorial y urbanismo"

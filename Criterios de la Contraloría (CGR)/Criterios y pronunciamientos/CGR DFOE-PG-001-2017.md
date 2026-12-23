@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-PG-001-2017"
 tipo: "Criterios y pronunciamientos"
-fecha: "08/11/2017"
+fecha: "2017-11-08"
 publicacion: "11/11/2017"
 emisor: "Contraloría General de la República, AREA FISC. SERVICIOS PUBLICOS GENERALES"
 institucion: "IMPRENTA NACIONAL"
@@ -10,6 +10,7 @@ asunto: "CONSULTA REFERENTE AL PAGO DE GARANTIA POR PARTE DEL AUDITOR INTERNO DE
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2017/SIGYD_D/SIGYD_D_2017016708.pdf"
 sigyd: "SIGYD_D_2017016708"
 corriente: "criterio general"
+clase: "criterio"
 descargado: "2026-12-22"
 ---
 # Criterios y pronunciamientos DFOE-PG-001-2017 de la Contraloría General de la República

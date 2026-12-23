@@ -1,7 +1,7 @@
 ---
 numero: "C-178-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/10/2026"
+fecha: "2026-10-15"
 consultante: "Ciudadano particular"
 institucion: "Ciudadano particular"
 materia: "Desarrollo social, cultura y deporte"

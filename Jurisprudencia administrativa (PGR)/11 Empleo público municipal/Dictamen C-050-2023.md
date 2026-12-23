@@ -1,7 +1,7 @@
 ---
 numero: "C-050-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/03/2023"
+fecha: "2023-03-16"
 consultante: "Ramírez González Katerine"
 institucion: "Municipalidad de Palmares"
 materia: "Empleo público municipal"

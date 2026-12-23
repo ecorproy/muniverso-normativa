@@ -1,7 +1,7 @@
 ---
 numero: "C-082-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/04/2018"
+fecha: "2018-04-23"
 consultante: "Karleny Salas Solano"
 institucion: "Municipalidad de Turrialba"
 materia: "Empleo público municipal"

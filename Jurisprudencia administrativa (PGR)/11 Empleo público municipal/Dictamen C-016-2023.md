@@ -1,7 +1,7 @@
 ---
 numero: "C-016-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/02/2023"
+fecha: "2023-02-03"
 consultante: "Monge Salas Luis Fernando"
 institucion: "Instituto Nacional de Seguros"
 materia: "Empleo público municipal"

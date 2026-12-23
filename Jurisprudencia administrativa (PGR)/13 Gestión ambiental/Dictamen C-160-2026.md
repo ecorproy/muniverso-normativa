@@ -1,7 +1,7 @@
 ---
 numero: "C-160-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/09/2026"
+fecha: "2026-09-18"
 consultante: "López Guzmán Yalile"
 institucion: "Concejo Municipal Distrito de Peñas Blancas"
 materia: "Gestión ambiental"

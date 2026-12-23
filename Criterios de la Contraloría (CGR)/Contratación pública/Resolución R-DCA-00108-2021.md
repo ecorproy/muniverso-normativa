@@ -1,7 +1,7 @@
 ---
 numero: "R-DCA-00108-2021"
 tipo: "Resolución de la División de Contratación Administrativa (recurso de objeción)"
-fecha: "25/01/2021"
+fecha: "2021-01-25"
 hora: "08:51"
 emisor: "División de Contratación Administrativa"
 institucion: "Caja Costarricense de Seguro Social"

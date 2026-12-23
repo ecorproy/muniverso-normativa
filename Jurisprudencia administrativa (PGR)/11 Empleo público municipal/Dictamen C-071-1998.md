@@ -1,7 +1,7 @@
 ---
 numero: "C-071-1998"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/04/1998"
+fecha: "1998-04-20"
 consultante: "Rosales Valladares Jesús"
 institucion: "Movimiento Nacional de Juventudes"
 materia: "Empleo público municipal"

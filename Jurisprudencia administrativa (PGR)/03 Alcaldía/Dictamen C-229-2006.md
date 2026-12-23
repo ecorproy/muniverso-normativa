@@ -1,7 +1,7 @@
 ---
 numero: "C-229-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/06/2006"
+fecha: "2006-06-05"
 consultante: "Ginneth Bolaños Arguedas"
 institucion: "Municipalidad de Palmares"
 materia: "Alcaldía"

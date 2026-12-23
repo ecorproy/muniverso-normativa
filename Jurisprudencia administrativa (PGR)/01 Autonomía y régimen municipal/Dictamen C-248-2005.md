@@ -1,7 +1,7 @@
 ---
 numero: "C-248-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/07/2005"
+fecha: "2005-07-05"
 consultante: "Alejandro Hidalgo Carballo"
 institucion: "Municipalidad de Moravia"
 materia: "Autonomía y régimen municipal"

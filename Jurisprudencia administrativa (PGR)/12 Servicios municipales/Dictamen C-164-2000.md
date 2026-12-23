@@ -1,7 +1,7 @@
 ---
 numero: "C-164-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/07/2000"
+fecha: "2000-07-24"
 consultante: "Jeannette Solano García"
 institucion: "Proveeduría Nacional"
 materia: "Servicios municipales"

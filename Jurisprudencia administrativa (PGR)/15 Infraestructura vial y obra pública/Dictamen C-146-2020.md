@@ -1,7 +1,7 @@
 ---
 numero: "C-146-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/04/2020"
+fecha: "2020-04-21"
 consultante: "Fallas Porras Daniela"
 institucion: "Municipalidad de Tarrazú"
 materia: "Infraestructura vial y obra pública"

@@ -1,7 +1,7 @@
 ---
 numero: "C-245-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/11/2022"
+fecha: "2022-11-10"
 consultante: "Soto Herrera Humberto"
 institucion: "Municipalidad de Alajuela"
 materia: "Alcaldía"

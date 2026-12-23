@@ -1,7 +1,7 @@
 ---
 numero: "C-014-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/01/2023"
+fecha: "2023-01-31"
 consultante: "Osejo Villegas Mike"
 institucion: "Instituto de Fomento y Asesoría Municipal"
 materia: "Legalidad, reglamentos y procedimiento"

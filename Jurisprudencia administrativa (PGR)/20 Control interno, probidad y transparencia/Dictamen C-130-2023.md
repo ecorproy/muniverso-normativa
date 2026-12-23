@@ -1,7 +1,7 @@
 ---
 numero: "C-130-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/07/2023"
+fecha: "2023-07-05"
 consultante: "Guadamuz Rosales Nayuribe"
 institucion: "Ministerio de Cultura y Juventud"
 materia: "Control interno, probidad y transparencia"

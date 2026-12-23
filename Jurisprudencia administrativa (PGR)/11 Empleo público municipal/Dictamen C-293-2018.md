@@ -1,7 +1,7 @@
 ---
 numero: "C-293-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/11/2018"
+fecha: "2018-11-22"
 consultante: "Campbell Barr Epsy"
 institucion: "Ministerio de Relaciones Exteriores"
 materia: "Empleo público municipal"

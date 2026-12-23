@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-AE-0511-2018"
 tipo: "Criterios y pronunciamientos"
-fecha: "12/11/2018"
+fecha: "2018-11-12"
 publicacion: "15/11/2018"
 emisor: "Contraloría General de la República, AREA FISC. SERV. AMBIENTALES Y ENERGIA"
 institucion: "CONTRALORIA GENERAL DE LA REPUBLICA DE COSTA RICA"
@@ -10,6 +10,7 @@ asunto: "CRITERIO SOBRE PROYECTO DE LEY REFORMA AL ARTICULO 45 Y ADICION DEL ART
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2018/SIGYD_D/SIGYD_D_2018019233.pdf"
 sigyd: "SIGYD_D_2018019233"
 corriente: "criterio general"
+clase: "opinión sobre proyecto de ley"
 descargado: "2026-12-21"
 ---
 # Criterios y pronunciamientos DFOE-AE-0511-2018 de la Contraloría General de la República

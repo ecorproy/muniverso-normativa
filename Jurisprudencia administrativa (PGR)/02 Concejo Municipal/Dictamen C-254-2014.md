@@ -1,7 +1,7 @@
 ---
 numero: "C-254-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/08/2014"
+fecha: "2014-08-18"
 consultante: "Luis Enrique Montero Méndez"
 institucion: "Municipalidad de Montes de Oca"
 materia: "Concejo Municipal"

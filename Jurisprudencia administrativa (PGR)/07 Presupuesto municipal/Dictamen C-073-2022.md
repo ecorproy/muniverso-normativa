@@ -1,7 +1,7 @@
 ---
 numero: "C-073-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/04/2022"
+fecha: "2022-04-05"
 consultante: "Valverde Cordero Verny"
 institucion: "Imprenta Nacional"
 materia: "Presupuesto municipal"

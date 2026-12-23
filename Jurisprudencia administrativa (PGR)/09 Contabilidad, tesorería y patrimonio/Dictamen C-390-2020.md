@@ -1,7 +1,7 @@
 ---
 numero: "C-390-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/10/2020"
+fecha: "2020-10-07"
 consultante: "Rocío Aguilar"
 institucion: "Superintendencia de Pensiones"
 materia: "Contabilidad, tesorería y patrimonio"

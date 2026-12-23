@@ -1,7 +1,7 @@
 ---
 numero: "C-112-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/06/2025"
+fecha: "2025-06-06"
 consultante: "Wing Chin Sucy"
 institucion: "Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica"
 materia: "Ordenamiento territorial y urbanismo"

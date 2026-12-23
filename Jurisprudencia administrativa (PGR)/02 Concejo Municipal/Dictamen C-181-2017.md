@@ -1,7 +1,7 @@
 ---
 numero: "C-181-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/08/2017"
+fecha: "2017-08-01"
 consultante: "Araya Rodríguez Armando"
 institucion: "Municipalidad de Moravia"
 materia: "Concejo Municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-059-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/04/2010"
+fecha: "2010-04-06"
 consultante: "Margarita Fernández"
 institucion: "Instituto Mixto de Ayuda Social"
 materia: "Legalidad, reglamentos y procedimiento"

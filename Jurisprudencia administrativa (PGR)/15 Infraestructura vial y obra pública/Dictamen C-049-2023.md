@@ -1,7 +1,7 @@
 ---
 numero: "C-049-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/03/2023"
+fecha: "2023-03-15"
 consultante: "Batalla Otárola Mauricio"
 institucion: "Consejo Nacional de Vialidad"
 materia: "Infraestructura vial y obra pública"

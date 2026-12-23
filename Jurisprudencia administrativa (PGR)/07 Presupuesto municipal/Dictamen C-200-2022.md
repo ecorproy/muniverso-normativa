@@ -1,7 +1,7 @@
 ---
 numero: "C-200-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/09/2022"
+fecha: "2022-09-15"
 consultante: "Calvo Solano Luis Francisco"
 institucion: "Junta Administrativa del Servicio Eléctrico Municipal de Cartago"
 materia: "Presupuesto municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-350-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/12/2015"
+fecha: "2015-12-16"
 consultante: "Oscar Enrique Barrionuevo Chen"
 institucion: "Municipalidad de Alvarado"
 materia: "Legalidad, reglamentos y procedimiento"

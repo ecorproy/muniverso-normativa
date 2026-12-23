@@ -1,7 +1,7 @@
 ---
 numero: "C-218-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/06/2020"
+fecha: "2020-06-10"
 consultante: "Jiménez Araya José Miguel"
 institucion: "Municipalidad de Río Cuarto"
 materia: "Empleo público municipal"

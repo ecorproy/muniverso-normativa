@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-LOC-1539 (17458)-2024"
 tipo: "Oficio de la Contraloría General de la República (opinión sobre proyecto de ley)"
-fecha: "21/10/2024"
+fecha: "2024-10-21"
 emisor: "División de Fiscalización Operativa y Evaluativa, Área de Fiscalización para el Desarrollo Local"
 consultante: "Comisión Permanente Especial de Asuntos Municipales"
 institucion: "Asamblea Legislativa"

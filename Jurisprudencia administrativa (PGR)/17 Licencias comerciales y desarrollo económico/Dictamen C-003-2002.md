@@ -1,7 +1,7 @@
 ---
 numero: "C-003-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/01/2002"
+fecha: "2002-01-07"
 consultante: "Leonel Fonseca Cubillo"
 institucion: "Autoridad Reguladora de los Servicios Públicos"
 materia: "Licencias comerciales y desarrollo económico"

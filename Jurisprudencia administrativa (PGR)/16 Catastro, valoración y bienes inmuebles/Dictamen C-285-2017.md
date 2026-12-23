@@ -1,7 +1,7 @@
 ---
 numero: "C-285-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/12/2017"
+fecha: "2017-12-05"
 consultante: "Ramírez Castro Eduardo"
 institucion: "Banco de Costa Rica"
 materia: "Catastro, valoración y bienes inmuebles"

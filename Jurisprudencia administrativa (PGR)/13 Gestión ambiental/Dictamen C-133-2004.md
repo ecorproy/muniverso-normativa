@@ -1,7 +1,7 @@
 ---
 numero: "C-133-2004"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/05/2004"
+fecha: "2004-05-04"
 consultante: "Raúl Solórzano Soto"
 institucion: "Sistema Nacional de Áreas de Conservación"
 materia: "Gestión ambiental"

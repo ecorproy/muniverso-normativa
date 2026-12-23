@@ -1,7 +1,7 @@
 ---
 numero: "C-228-1984"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/06/1984"
+fecha: "1984-06-25"
 consultante: "Venegas Monge Ma. Idalie"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Ordenamiento territorial y urbanismo"

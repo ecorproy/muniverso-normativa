@@ -1,7 +1,7 @@
 ---
 numero: "MH-DCoP-OF-0001-2026"
 tipo: "Oficio de la Dirección de Contratación Pública (criterio técnico consultivo)"
-fecha: "06/01/2026"
+fecha: "2026-01-06"
 emisor: "Ministerio de Hacienda, Dirección de Contratación Pública"
 consultante: "Municipalidad de Alajuela"
 materia: "Contratación pública (Procedimientos)"

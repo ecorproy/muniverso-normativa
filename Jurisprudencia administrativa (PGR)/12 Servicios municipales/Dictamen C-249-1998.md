@@ -1,7 +1,7 @@
 ---
 numero: "C-249-1998"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/11/1998"
+fecha: "1998-11-20"
 consultante: "José Manuel Echandi Meza"
 institucion: "Junta de Protección Social"
 materia: "Servicios municipales"

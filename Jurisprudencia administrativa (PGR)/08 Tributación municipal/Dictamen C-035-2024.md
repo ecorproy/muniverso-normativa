@@ -1,7 +1,7 @@
 ---
 numero: "C-035-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/03/2024"
+fecha: "2024-03-04"
 consultante: "Castañeda Díaz Luis Gerardo"
 institucion: "Municipalidad de Liberia"
 materia: "Tributación municipal"

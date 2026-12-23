@@ -1,7 +1,7 @@
 ---
 numero: "C-266-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/12/2023"
+fecha: "2023-12-14"
 consultante: "Madriz Arguedas Wilber"
 institucion: "Municipalidad de Puntarenas"
 materia: "Autonomía y régimen municipal"

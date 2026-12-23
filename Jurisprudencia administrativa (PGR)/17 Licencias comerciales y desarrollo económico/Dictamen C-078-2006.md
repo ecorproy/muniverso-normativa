@@ -1,7 +1,7 @@
 ---
 numero: "C-078-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/02/2006"
+fecha: "2006-02-28"
 consultante: "Rosibel Ramos Madrigal"
 institucion: "Municipalidad de Pérez Zeledón"
 materia: "Licencias comerciales y desarrollo económico"

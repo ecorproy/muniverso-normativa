@@ -1,7 +1,7 @@
 ---
 numero: "C-166-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/09/2026"
+fecha: "2026-09-25"
 consultante: "Leiva Badilla Johnny"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Control interno, probidad y transparencia"

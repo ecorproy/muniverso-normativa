@@ -1,7 +1,7 @@
 ---
 numero: "C-274-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/11/2024"
+fecha: "2024-11-25"
 consultante: "Munive Angermüller Mary Dennise"
 institucion: "Consejo Nacional de la Persona Adulta Mayor"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

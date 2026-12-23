@@ -1,7 +1,7 @@
 ---
 numero: "C-209-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/06/2014"
+fecha: "2014-06-27"
 consultante: "Sánchez Rojas Jorge Alberto"
 institucion: "Municipalidad de Turrubares"
 materia: "Gestión ambiental"

@@ -1,7 +1,7 @@
 ---
 numero: "C-011-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/01/2019"
+fecha: "2019-01-16"
 consultante: "González Salazar Mario"
 institucion: "Municipalidad de Santa Bárbara"
 materia: "Infraestructura vial y obra pública"

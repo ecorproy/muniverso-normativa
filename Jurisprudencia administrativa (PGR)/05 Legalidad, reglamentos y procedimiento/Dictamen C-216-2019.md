@@ -1,7 +1,7 @@
 ---
 numero: "C-216-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/08/2019"
+fecha: "2019-08-05"
 consultante: "Guzman Vargas Erick"
 institucion: "Tribunal Supremo de Elecciones"
 materia: "Legalidad, reglamentos y procedimiento"

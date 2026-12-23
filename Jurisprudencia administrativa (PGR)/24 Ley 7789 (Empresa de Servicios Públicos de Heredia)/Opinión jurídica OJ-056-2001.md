@@ -1,7 +1,7 @@
 ---
 numero: "OJ-056-2001"
 tipo: "Opinión jurídica de la Procuraduría General de la República"
-fecha: "23/05/2001"
+fecha: "2001-05-23"
 materia: "Empresa de Servicios Públicos de Heredia (Ley 7789)"
 norma: "Ley 7789, Transformación de la Empresa de Servicios Públicos de Heredia ESPH"
 articulos_ley_7789: "Artículo: 8"

@@ -1,7 +1,7 @@
 ---
 numero: "C-259-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/09/2015"
+fecha: "2015-09-16"
 consultante: "Corrales Blanco Vera Violeta"
 institucion: "Municipalidad de Pérez Zeledón"
 materia: "Empleo público municipal"

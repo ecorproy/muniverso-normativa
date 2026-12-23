@@ -1,7 +1,7 @@
 ---
 numero: "C-282-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/10/2015"
+fecha: "2015-10-13"
 consultante: "Mario González Salazar"
 institucion: "Municipalidad de Santa Bárbara"
 materia: "Autonomía y régimen municipal"

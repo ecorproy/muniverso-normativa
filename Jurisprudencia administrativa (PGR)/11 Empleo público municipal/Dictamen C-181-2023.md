@@ -1,7 +1,7 @@
 ---
 numero: "C-181-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/10/2023"
+fecha: "2023-10-02"
 consultante: "Esquivel Rodríguez Marta Eugenia"
 institucion: "Caja Costarricense de Seguro Social"
 materia: "Empleo público municipal"

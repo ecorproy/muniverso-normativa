@@ -1,7 +1,7 @@
 ---
 numero: "C-178-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/08/2024"
+fecha: "2024-08-13"
 consultante: "Rodríguez Garita Lisseth"
 institucion: "Sistema Nacional de Información y Régistro único de Beneficiarios del Estado"
 materia: "Gobierno digital y gestión documental"

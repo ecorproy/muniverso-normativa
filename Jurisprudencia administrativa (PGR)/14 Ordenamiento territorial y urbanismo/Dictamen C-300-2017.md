@@ -1,7 +1,7 @@
 ---
 numero: "C-300-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/12/2017"
+fecha: "2017-12-13"
 consultante: "Señor Marco Hidalgo Zúñiga"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Ordenamiento territorial y urbanismo"

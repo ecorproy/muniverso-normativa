@@ -1,7 +1,7 @@
 ---
 numero: "C-004-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/01/2024"
+fecha: "2024-01-22"
 consultante: "Ledezma Rodríguez Yesenia"
 institucion: "Ministerio de Hacienda"
 materia: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-196-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/05/2020"
+fecha: "2020-05-26"
 consultante: "Corella Víquez Luis"
 institucion: "Consejo Nacional de Cooperativas"
 materia: "Seguridad y gestión del riesgo"

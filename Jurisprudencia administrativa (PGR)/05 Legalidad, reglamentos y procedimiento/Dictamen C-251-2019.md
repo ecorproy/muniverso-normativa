@@ -1,7 +1,7 @@
 ---
 numero: "C-251-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/09/2019"
+fecha: "2019-09-04"
 consultante: "Villalobos Hernández Omar Antonio"
 institucion: "Municipalidad de Orotina"
 materia: "Legalidad, reglamentos y procedimiento"

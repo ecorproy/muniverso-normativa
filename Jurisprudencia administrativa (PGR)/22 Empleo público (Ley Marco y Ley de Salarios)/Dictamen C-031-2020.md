@@ -1,7 +1,7 @@
 ---
 numero: "C-031-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/01/2020"
+fecha: "2020-01-30"
 consultante: "Calvo Sánchez Marisol"
 institucion: "Municipalidad de Moravia"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

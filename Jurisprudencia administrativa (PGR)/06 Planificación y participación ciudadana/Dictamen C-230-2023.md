@@ -1,7 +1,7 @@
 ---
 numero: "C-230-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/11/2023"
+fecha: "2023-11-22"
 consultante: "Valerín Sandino Henry"
 institucion: "Servicio Fitosanitario del Estado"
 materia: "Planificación y participación ciudadana"

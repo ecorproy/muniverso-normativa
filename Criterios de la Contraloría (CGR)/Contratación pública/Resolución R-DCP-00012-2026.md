@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-00012-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de apelación)"
-fecha: "23/02/2026"
+fecha: "2026-02-23"
 hora: "02:33"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Junta de Educación de la Escuela Juan Lara Alfaro"

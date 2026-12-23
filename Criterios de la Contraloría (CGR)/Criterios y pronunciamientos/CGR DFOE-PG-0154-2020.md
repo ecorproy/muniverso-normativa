@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-PG-0154-2020"
 tipo: "Criterios y pronunciamientos"
-fecha: "19/03/2020"
+fecha: "2020-03-19"
 publicacion: "22/03/2020"
 emisor: "Contraloría General de la República, AREA FISC. SERVICIOS PUBLICOS GENERALES"
 institucion: "CORREOS DE COSTA RICA S.A."
@@ -10,6 +10,7 @@ asunto: "SE ATIENDE CONSULTA PLANTEADA POR OFICIO JD-AI-023-2010, SOBRE EL CODIG
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2020/SIGYD_D/SIGYD_D_2020004165.pdf"
 sigyd: "SIGYD_D_2020004165"
 corriente: "criterio general"
+clase: "criterio"
 descargado: "2026-12-22"
 ---
 # Criterios y pronunciamientos DFOE-PG-0154-2020 de la Contraloría General de la República

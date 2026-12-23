@@ -1,7 +1,7 @@
 ---
 numero: "C-082-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/04/2017"
+fecha: "2017-04-21"
 consultante: "Luis Carlos Delgado Murillo"
 institucion: "Consejo Nacional de Supervisión del Sistema Financiero"
 materia: "Control interno, probidad y transparencia"

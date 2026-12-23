@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-FIP-0024-2022"
 tipo: "Criterios y pronunciamientos"
-fecha: "02/02/2022"
+fecha: "2022-02-02"
 publicacion: "03/02/2022"
 emisor: "Contraloría General de la República, Área de Fiscalización para el Desarrollo de las Finanzas Públicas"
 institucion: "ASAMBLEA LEGISLATIVA"
@@ -10,6 +10,7 @@ asunto: "CRITERIO DE LA CONTRALORIA GENERAL DE LA REPUBLICA SOBRE EL PROYECTO DE
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2022/SIGYD_D/SIGYD_D_2022000896.pdf"
 sigyd: "SIGYD_D_2022000896"
 corriente: "criterio general"
+clase: "opinión sobre proyecto de ley"
 descargado: "2026-12-23"
 ---
 # Criterios y pronunciamientos DFOE-FIP-0024-2022 de la Contraloría General de la República

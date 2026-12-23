@@ -1,7 +1,7 @@
 ---
 numero: "C-154-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/07/2016"
+fecha: "2016-07-13"
 consultante: "Señores Concejo Municipal"
 institucion: "Municipalidad de Escazú"
 materia: "Concejo Municipal"

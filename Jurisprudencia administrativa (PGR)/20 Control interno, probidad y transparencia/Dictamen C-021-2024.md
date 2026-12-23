@@ -1,7 +1,7 @@
 ---
 numero: "C-021-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/02/2024"
+fecha: "2024-02-12"
 consultante: "Muñoz Corea Ronald"
 institucion: "Tribunal Administrativo de Transporte"
 materia: "Control interno, probidad y transparencia"

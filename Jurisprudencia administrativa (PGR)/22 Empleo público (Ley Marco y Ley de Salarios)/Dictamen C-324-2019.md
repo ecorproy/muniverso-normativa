@@ -1,7 +1,7 @@
 ---
 numero: "C-324-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/11/2019"
+fecha: "2019-11-06"
 consultante: "Donaldo Castañeda Abellán"
 institucion: "Municipalidad de Liberia"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

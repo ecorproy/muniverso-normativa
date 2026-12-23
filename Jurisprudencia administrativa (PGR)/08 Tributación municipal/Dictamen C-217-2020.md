@@ -1,7 +1,7 @@
 ---
 numero: "C-217-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/06/2020"
+fecha: "2020-06-09"
 consultante: "Borja Rodríguez Alicia"
 institucion: "Municipalidad de Curridabat"
 materia: "Tributación municipal"

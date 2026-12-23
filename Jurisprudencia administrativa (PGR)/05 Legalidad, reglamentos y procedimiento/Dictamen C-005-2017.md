@@ -1,7 +1,7 @@
 ---
 numero: "C-005-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/01/2017"
+fecha: "2017-01-13"
 consultante: "Bolaños Arguedas Ginneth"
 institucion: "Municipalidad de Palmares"
 materia: "Legalidad, reglamentos y procedimiento"

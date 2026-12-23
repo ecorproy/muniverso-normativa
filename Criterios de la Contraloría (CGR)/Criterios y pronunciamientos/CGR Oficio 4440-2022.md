@@ -1,7 +1,7 @@
 ---
 numero: "Oficio 4440-2022"
 tipo: "Criterios y pronunciamientos"
-fecha: "16/03/2022"
+fecha: "2022-03-16"
 publicacion: "16/03/2022"
 emisor: "Contraloría General de la República, División Jurídica"
 institucion: "ASAMBLEA LEGISLATIVA"
@@ -10,6 +10,7 @@ asunto: "SE EMITE CRITERIO RESPECTO DEL PROYECTO DE LEY N° 22.740"
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2022/SIGYD_D/SIGYD_D_2022004967.pdf"
 sigyd: "SIGYD_D_2022004967"
 corriente: "criterio general"
+clase: "opinión sobre proyecto de ley"
 descargado: "2026-12-23"
 ---
 # Criterios y pronunciamientos Oficio 4440-2022 de la Contraloría General de la República

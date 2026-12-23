@@ -1,7 +1,7 @@
 ---
 numero: "C-240-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/09/2000"
+fecha: "2000-09-29"
 consultante: "Gilbert Acuña Cerdas y Ronald Arce Villalobos"
 institucion: "Municipalidad de San Isidro de Heredia"
 materia: "Ordenamiento territorial y urbanismo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-149-1998"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/07/1998"
+fecha: "1998-07-29"
 consultante: "Sauma Aguilar Jorge A."
 institucion: "Corporación Bananera Nacional"
 materia: "Código de Trabajo"

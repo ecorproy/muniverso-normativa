@@ -1,7 +1,7 @@
 ---
 numero: "C-111-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/03/2005"
+fecha: "2005-03-15"
 consultante: "Percy Rodríguez A."
 institucion: "Municipalidad de Tibás"
 materia: "Gobierno digital y gestión documental"

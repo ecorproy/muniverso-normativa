@@ -1,7 +1,7 @@
 ---
 numero: "C-227-2001"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/08/2001"
+fecha: "2001-08-21"
 materia: "Empresa de Servicios Públicos de Heredia (Ley 7789)"
 norma: "Ley 7789, Transformación de la Empresa de Servicios Públicos de Heredia ESPH"
 articulos_ley_7789: "Artículo: 1; Artículo: 5; Artículo: 6; Artículo: 8; Artículo: 9"

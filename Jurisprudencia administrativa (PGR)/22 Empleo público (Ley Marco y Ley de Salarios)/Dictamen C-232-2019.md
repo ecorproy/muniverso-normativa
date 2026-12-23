@@ -1,7 +1,7 @@
 ---
 numero: "C-232-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/08/2019"
+fecha: "2019-08-14"
 consultante: "Steven Nuñez Rímola"
 institucion: "Ministerio de Trabajo y Seguridad Social"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

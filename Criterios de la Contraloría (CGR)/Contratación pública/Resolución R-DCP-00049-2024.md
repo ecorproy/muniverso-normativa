@@ -1,7 +1,7 @@
 ---
 numero: "Resolución R-DCP-00049-2024"
 tipo: "Resolución de la Contraloría General de la República (recurso de objeción)"
-fecha: "01/10/2024"
+fecha: "2024-10-01"
 emisor: "División de Contratación Pública"
 consultante: "Constructora Hernán Solís S.R.L. (objetante)"
 institucion: "Ministerio de Educación Pública"

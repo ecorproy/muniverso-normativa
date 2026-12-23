@@ -1,7 +1,7 @@
 ---
 numero: "C-201-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/09/2024"
+fecha: "2024-09-10"
 consultante: "Barahona Cortés Arnoldo Valentín"
 institucion: "Municipalidad de Escazú"
 materia: "Empleo público municipal"

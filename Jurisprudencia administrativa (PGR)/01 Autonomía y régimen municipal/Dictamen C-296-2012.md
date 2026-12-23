@@ -1,7 +1,7 @@
 ---
 numero: "C-296-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/12/2012"
+fecha: "2012-12-04"
 consultante: "Yelgi Lavinia Verley Knight"
 institucion: "Municipalidad de Siquirres"
 materia: "Autonomía y régimen municipal"

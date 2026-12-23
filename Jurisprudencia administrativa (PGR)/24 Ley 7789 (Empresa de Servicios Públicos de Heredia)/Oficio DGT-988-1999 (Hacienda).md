@@ -1,7 +1,7 @@
 ---
 numero: "988"
 tipo: "Oficio de la Dirección General de Tributación (consulta)"
-fecha: "07/09/1999"
+fecha: "1999-09-07"
 origen: "Dirección General de Tributación, Ministerio de Hacienda"
 estado: "Vigente"
 descriptores: "Exoneración de tributos; Impuesto a los activos de las empresas; Impuesto general sobre las ventas; Impuesto sobre la renta; Impuestos al consumo"

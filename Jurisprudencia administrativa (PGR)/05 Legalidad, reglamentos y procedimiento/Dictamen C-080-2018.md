@@ -1,7 +1,7 @@
 ---
 numero: "C-080-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/04/2018"
+fecha: "2018-04-19"
 consultante: "MBA. César Enrique Quirós Mora"
 institucion: "Consejo de Seguridad Vial"
 materia: "Legalidad, reglamentos y procedimiento"

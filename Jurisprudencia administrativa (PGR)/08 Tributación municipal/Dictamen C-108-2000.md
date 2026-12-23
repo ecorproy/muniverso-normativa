@@ -1,7 +1,7 @@
 ---
 numero: "C-108-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/05/2000"
+fecha: "2000-05-16"
 consultante: "Secretaría del Concejo Municipal"
 institucion: "Municipalidad de Cañas"
 materia: "Tributación municipal"

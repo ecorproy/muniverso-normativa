@@ -1,7 +1,7 @@
 ---
 numero: "C-187-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/10/2026"
+fecha: "2026-10-19"
 consultante: "Murillo Herrera Mauricio"
 institucion: "Comisión Arqueológica Nacional"
 materia: "Organización administrativa"

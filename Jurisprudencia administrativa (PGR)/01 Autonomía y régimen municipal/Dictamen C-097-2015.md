@@ -1,7 +1,7 @@
 ---
 numero: "C-097-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/04/2015"
+fecha: "2015-04-23"
 consultante: "Señores Regidores"
 institucion: "Concejo Municipal de Osa"
 materia: "Autonomía y régimen municipal"

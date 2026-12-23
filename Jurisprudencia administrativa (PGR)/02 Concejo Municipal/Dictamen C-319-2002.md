@@ -1,7 +1,7 @@
 ---
 numero: "C-319-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/11/2002"
+fecha: "2002-11-28"
 consultante: "Roberto Sossa Sandí"
 institucion: "Municipalidad de Tibás"
 materia: "Concejo Municipal"

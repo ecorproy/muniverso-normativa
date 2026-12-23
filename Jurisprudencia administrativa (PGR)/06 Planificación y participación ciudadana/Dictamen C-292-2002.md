@@ -1,7 +1,7 @@
 ---
 numero: "C-292-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/10/2002"
+fecha: "2002-10-30"
 consultante: "Jorge Mario Rodríguez Zúñiga"
 institucion: "Fondo Nacional de Financiamiento Forestal"
 materia: "Planificación y participación ciudadana"

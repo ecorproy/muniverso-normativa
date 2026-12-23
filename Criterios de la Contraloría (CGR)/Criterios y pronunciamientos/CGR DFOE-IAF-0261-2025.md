@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-IAF-0261-2025"
 tipo: "Criterios y pronunciamientos"
-fecha: "02/10/2025"
+fecha: "2025-10-02"
 publicacion: "03/10/2025"
 emisor: "Contraloría General de la República, Área para la Innovación y Aprendizaje en la Fiscalización"
 institucion: "INSTITUTO DE DESARROLLO RURAL (INDER)"
@@ -10,6 +10,7 @@ asunto: "EMISION  DE  CRITERIO SOBRE LA APLICACION DE VIATICOS PARA HOSPEDAJE EN
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2025/SIGYD_D/SIGYD_D_2025021227.pdf"
 sigyd: "SIGYD_D_2025021227"
 corriente: "criterio general"
+clase: "criterio"
 descargado: "2026-12-23"
 ---
 # Criterios y pronunciamientos DFOE-IAF-0261-2025 de la Contraloría General de la República

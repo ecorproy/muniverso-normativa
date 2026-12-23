@@ -1,7 +1,7 @@
 ---
 numero: "C-028-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/02/2025"
+fecha: "2025-02-10"
 consultante: "Ulloa Villalobos Rosaysella"
 institucion: "Banco Nacional de Costa Rica"
 materia: "Empleo público municipal"

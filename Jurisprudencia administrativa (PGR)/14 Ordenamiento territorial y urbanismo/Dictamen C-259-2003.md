@@ -1,7 +1,7 @@
 ---
 numero: "C-259-2003"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/08/2003"
+fecha: "2003-08-29"
 consultante: "Heibel Rodríguez Araya"
 institucion: "Instituto Costarricense de Acueductos y Alcantarillados"
 materia: "Ordenamiento territorial y urbanismo"

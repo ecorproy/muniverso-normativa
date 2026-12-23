@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-SOS-0093 (4736)-2023"
 tipo: "Criterio de la Contraloría General de la República sobre proyecto de ley"
-fecha: "13/04/2023"
+fecha: "2023-04-13"
 emisor: "División de Fiscalización Operativa y Evaluativa"
 institucion: "Asamblea Legislativa"
 materia: "Sector eléctrico"

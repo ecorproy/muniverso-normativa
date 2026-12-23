@@ -1,7 +1,7 @@
 ---
 numero: "C-396-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/10/2020"
+fecha: "2020-10-12"
 consultante: "Crespo Sancho Catalina"
 institucion: "Defensoría de los Habitantes de la República"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

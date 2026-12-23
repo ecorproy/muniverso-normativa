@@ -1,7 +1,7 @@
 ---
 numero: "C-352-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/10/2014"
+fecha: "2014-10-24"
 consultante: "Nydya Arroyo Mora"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Concejo Municipal"

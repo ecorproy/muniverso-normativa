@@ -1,7 +1,7 @@
 ---
 numero: "C-129-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/06/2017"
+fecha: "2017-06-12"
 consultante: "Gómez Vargas Irma"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Empleo público municipal"

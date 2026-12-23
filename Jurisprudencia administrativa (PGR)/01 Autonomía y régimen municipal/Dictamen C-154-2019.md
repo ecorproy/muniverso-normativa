@@ -1,7 +1,7 @@
 ---
 numero: "C-154-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/06/2019"
+fecha: "2019-06-07"
 consultante: "Anabelle Barboza Castro"
 institucion: "Municipalidad de La Unión"
 materia: "Autonomía y régimen municipal"

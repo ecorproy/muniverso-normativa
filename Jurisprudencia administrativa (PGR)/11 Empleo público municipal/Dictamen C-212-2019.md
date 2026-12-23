@@ -1,7 +1,7 @@
 ---
 numero: "C-212-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/07/2019"
+fecha: "2019-07-23"
 consultante: "Lic. Gledys Delgado Cárdenas"
 institucion: "Municipalidad de La Cruz"
 materia: "Empleo público municipal"

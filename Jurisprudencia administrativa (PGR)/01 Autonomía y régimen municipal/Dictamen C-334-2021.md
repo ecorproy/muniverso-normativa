@@ -1,7 +1,7 @@
 ---
 numero: "C-334-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/12/2021"
+fecha: "2021-12-07"
 consultante: "Bolaños Arguedas Ginneth"
 institucion: "Municipalidad de Palmares"
 materia: "Autonomía y régimen municipal"

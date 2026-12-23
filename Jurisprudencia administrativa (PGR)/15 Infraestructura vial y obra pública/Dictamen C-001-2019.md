@@ -1,7 +1,7 @@
 ---
 numero: "C-001-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/01/2019"
+fecha: "2019-01-08"
 consultante: "Li Sing José Luis"
 institucion: "Municipalidad de Bagaces"
 materia: "Infraestructura vial y obra pública"

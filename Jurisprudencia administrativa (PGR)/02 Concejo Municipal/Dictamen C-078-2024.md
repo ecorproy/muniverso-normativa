@@ -1,7 +1,7 @@
 ---
 numero: "C-078-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/04/2024"
+fecha: "2024-04-29"
 consultante: "Umaña López Sandra"
 institucion: "Municipalidad de Pococí"
 materia: "Concejo Municipal"

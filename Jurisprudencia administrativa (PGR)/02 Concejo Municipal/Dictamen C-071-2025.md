@@ -1,7 +1,7 @@
 ---
 numero: "C-071-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/04/2025"
+fecha: "2025-04-02"
 consultante: "Portillo Luna Álvaro Alejandro"
 institucion: "Municipalidad de Siquirres"
 materia: "Concejo Municipal"

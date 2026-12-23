@@ -1,7 +1,7 @@
 ---
 numero: "C-353-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/11/2019"
+fecha: "2019-11-26"
 consultante: "Méndez Mata Rodolfo"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Organización administrativa"

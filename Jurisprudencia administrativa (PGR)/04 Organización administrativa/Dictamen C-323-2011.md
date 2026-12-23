@@ -1,7 +1,7 @@
 ---
 numero: "C-323-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/12/2011"
+fecha: "2011-12-20"
 consultante: "Señores Concejo Municipal"
 institucion: "Municipalidad de Orotina"
 materia: "Organización administrativa"

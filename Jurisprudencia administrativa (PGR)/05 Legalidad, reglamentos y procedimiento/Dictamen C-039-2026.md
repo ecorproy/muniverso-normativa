@@ -1,7 +1,7 @@
 ---
 numero: "C-039-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/02/2026"
+fecha: "2026-02-19"
 consultante: "Rojas Morales Patricia"
 institucion: "Ministerio de Economía, Industria y Comercio"
 materia: "Legalidad, reglamentos y procedimiento"

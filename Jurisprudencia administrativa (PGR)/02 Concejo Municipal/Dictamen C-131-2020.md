@@ -1,7 +1,7 @@
 ---
 numero: "C-131-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/04/2020"
+fecha: "2020-04-07"
 consultante: "Ugarte Rojas Ronald"
 institucion: "Municipalidad de Poás"
 materia: "Concejo Municipal"

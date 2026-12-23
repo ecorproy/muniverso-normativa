@@ -1,7 +1,7 @@
 ---
 numero: "C-232-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/10/2022"
+fecha: "2022-10-27"
 consultante: "Herrera Araya Anayansie"
 institucion: "Autoridad Reguladora de los Servicios Públicos"
 materia: "Planificación y participación ciudadana"

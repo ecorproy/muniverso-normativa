@@ -1,7 +1,7 @@
 ---
 numero: "C-200-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/09/2013"
+fecha: "2013-09-24"
 consultante: "Alfredo Córdoba Soro"
 institucion: "Municipalidad de San Carlos"
 materia: "Empleo público municipal"

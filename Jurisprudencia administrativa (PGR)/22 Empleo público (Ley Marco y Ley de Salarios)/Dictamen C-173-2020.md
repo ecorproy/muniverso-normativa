@@ -1,7 +1,7 @@
 ---
 numero: "C-173-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/05/2020"
+fecha: "2020-05-11"
 consultante: "Calderón Umaña Yeiner"
 institucion: "Municipalidad de Turrubares"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

@@ -1,7 +1,7 @@
 ---
 numero: "C-070-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/02/2005"
+fecha: "2005-02-15"
 consultante: "Gabriel Esteban Alpízar Chaves"
 institucion: "Ministerio de Hacienda"
 materia: "Contabilidad, tesorería y patrimonio"

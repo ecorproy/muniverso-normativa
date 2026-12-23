@@ -1,7 +1,7 @@
 ---
 numero: "C-096-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/04/2008"
+fecha: "2008-04-03"
 consultante: "Sandra Mora Muñoz"
 institucion: "Municipalidad de Jiménez"
 materia: "Autonomía y régimen municipal"

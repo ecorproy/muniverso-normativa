@@ -1,7 +1,7 @@
 ---
 numero: "C-087-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/04/2011"
+fecha: "2011-04-14"
 consultante: "Julio Rodríguez González"
 institucion: "Corporación ganadera"
 materia: "Servicios municipales"

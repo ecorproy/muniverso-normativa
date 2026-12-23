@@ -1,7 +1,7 @@
 ---
 numero: "C-174-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/08/2016"
+fecha: "2016-08-23"
 consultante: "Cinthya Rodríguez Quesada"
 institucion: "Concejo Municipal de Distrito de Cóbano"
 materia: "Ordenamiento territorial y urbanismo"

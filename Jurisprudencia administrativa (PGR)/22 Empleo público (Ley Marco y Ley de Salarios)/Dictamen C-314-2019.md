@@ -1,7 +1,7 @@
 ---
 numero: "C-314-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/10/2019"
+fecha: "2019-10-24"
 consultante: "Solís Rodríguez Víctor"
 institucion: "Compañía Nacional de Fuerza y Luz S.A."
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

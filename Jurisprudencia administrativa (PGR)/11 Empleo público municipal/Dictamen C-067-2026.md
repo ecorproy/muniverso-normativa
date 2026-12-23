@@ -1,7 +1,7 @@
 ---
 numero: "C-067-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/04/2026"
+fecha: "2026-04-17"
 consultante: "Quesada Rodríguez Donald"
 institucion: "Municipalidad de Grecia"
 materia: "Empleo público municipal"

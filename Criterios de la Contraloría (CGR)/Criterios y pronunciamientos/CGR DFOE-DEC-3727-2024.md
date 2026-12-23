@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-DEC-3727-2024"
 tipo: "Criterios y pronunciamientos"
-fecha: "28/06/2024"
+fecha: "2024-06-28"
 publicacion: "01/07/2024"
 emisor: "Contraloría General de la República, Área de Investigación para la Denuncia Ciudadana"
 institucion: "MUNICIPALIDAD DE VASQUEZ DE CORONADO"
@@ -10,6 +10,7 @@ asunto: "RESPUESTA A CONSULTA RELACIONADA CON DJB, NI 10484-2024"
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2024/SIGYD_D/SIGYD_D_2024012883.pdf"
 sigyd: "SIGYD_D_2024012883"
 corriente: "criterio general"
+clase: "criterio"
 descargado: "2026-12-23"
 ---
 # Criterios y pronunciamientos DFOE-DEC-3727-2024 de la Contraloría General de la República

@@ -1,7 +1,7 @@
 ---
 numero: "C-351-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/12/2021"
+fecha: "2021-12-13"
 consultante: "Arce Alvarado Fanni Maribel"
 institucion: "Instituto Nac de Innovación y Transferencia en Tecnología Agropecuaria"
 materia: "Planificación y participación ciudadana"

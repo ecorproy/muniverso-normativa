@@ -1,7 +1,7 @@
 ---
 numero: "C-208-2003"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/07/2003"
+fecha: "2003-07-09"
 consultante: "Luis Paulino Rodríguez González"
 institucion: "Municipalidad de Santa Bárbara"
 materia: "Alcaldía"

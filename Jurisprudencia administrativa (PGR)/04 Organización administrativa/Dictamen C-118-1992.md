@@ -1,7 +1,7 @@
 ---
 numero: "C-118-1992"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/08/1992"
+fecha: "1992-08-03"
 consultante: "Chaverri Chacón Edgardo"
 institucion: "Dirección de Desarrollo Social y Asignaciones Familiares"
 materia: "Organización administrativa"

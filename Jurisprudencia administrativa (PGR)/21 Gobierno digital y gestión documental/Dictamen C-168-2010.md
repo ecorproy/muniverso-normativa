@@ -1,7 +1,7 @@
 ---
 numero: "C-168-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/08/2010"
+fecha: "2010-08-11"
 consultante: "José María Tijerino Pacheco"
 institucion: "Ministerio de Gobernación, Policía y Seguridad Pública"
 materia: "Gobierno digital y gestión documental"

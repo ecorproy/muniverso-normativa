@@ -1,7 +1,7 @@
 ---
 numero: "C-099-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/05/2024"
+fecha: "2024-05-29"
 consultante: "Wing Ching Sucy"
 institucion: "Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

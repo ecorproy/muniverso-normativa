@@ -1,7 +1,7 @@
 ---
 numero: "C-148-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/07/2016"
+fecha: "2016-07-01"
 consultante: "Cecilia Sánchez R."
 institucion: "Ministerio de Justicia y Paz"
 materia: "Empleo público municipal"

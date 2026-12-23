@@ -1,7 +1,7 @@
 ---
 numero: "C-231-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/10/2024"
+fecha: "2024-10-14"
 consultante: "Arias Aguilar Marvin"
 institucion: "Banco Nacional de Costa Rica"
 materia: "Legalidad, reglamentos y procedimiento"

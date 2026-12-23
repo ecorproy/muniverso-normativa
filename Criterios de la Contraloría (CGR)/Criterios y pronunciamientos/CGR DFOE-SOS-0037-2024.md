@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-SOS-0037-2024"
 tipo: "Criterios y pronunciamientos"
-fecha: "31/01/2024"
+fecha: "2024-01-31"
 publicacion: "05/02/2024"
 emisor: "Contraloría General de la República, Área de Fiscalización para el Desarrollo Sostenible"
 institucion: "SERVICIO NACIONAL DE AGUAS SUBTERRANEAS RIEGO Y AVENAMIENTO"
@@ -10,6 +10,7 @@ asunto: "EMISION DE CRITERIO SOLICITADO POR LA GERENCIA DEL SENARA, SOBRE EL TRA
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2024/SIGYD_D/SIGYD_D_2024001328.pdf"
 sigyd: "SIGYD_D_2024001328"
 corriente: "criterio general"
+clase: "por revisar"
 descargado: "2026-12-23"
 ---
 # Criterios y pronunciamientos DFOE-SOS-0037-2024 de la Contraloría General de la República

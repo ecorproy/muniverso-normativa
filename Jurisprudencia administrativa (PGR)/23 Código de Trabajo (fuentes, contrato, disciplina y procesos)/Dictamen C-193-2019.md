@@ -1,7 +1,7 @@
 ---
 numero: "C-193-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/07/2019"
+fecha: "2019-07-08"
 consultante: "González Cabezas Manuel"
 institucion: "Banco Popular y Desarrollo Comunal"
 materia: "Código de Trabajo"

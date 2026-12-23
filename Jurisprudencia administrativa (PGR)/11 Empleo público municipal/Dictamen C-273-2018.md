@@ -1,7 +1,7 @@
 ---
 numero: "C-273-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/11/2018"
+fecha: "2018-11-01"
 consultante: "Delgado Negrini Luis Fernando"
 institucion: "Instituto de Fomento y Asesoría Municipal"
 materia: "Empleo público municipal"

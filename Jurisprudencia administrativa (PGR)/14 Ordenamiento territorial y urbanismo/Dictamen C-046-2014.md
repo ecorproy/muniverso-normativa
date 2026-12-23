@@ -1,7 +1,7 @@
 ---
 numero: "C-046-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/02/2014"
+fecha: "2014-02-19"
 consultante: "Naranjo Mora Helen"
 institucion: "Municipalidad de Tarrazú"
 materia: "Ordenamiento territorial y urbanismo"

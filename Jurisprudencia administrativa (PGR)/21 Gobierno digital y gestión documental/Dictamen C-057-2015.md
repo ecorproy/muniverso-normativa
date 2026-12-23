@@ -1,7 +1,7 @@
 ---
 numero: "C-057-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/03/2015"
+fecha: "2015-03-16"
 consultante: "Mora Escalante Sonia Marta"
 institucion: "Ministerio de Educación Pública"
 materia: "Gobierno digital y gestión documental"

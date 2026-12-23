@@ -1,7 +1,7 @@
 ---
 numero: "C-088-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/03/2019"
+fecha: "2019-03-03"
 consultante: "Marciel Soler Rubio"
 institucion: "Municipalidad de Montes de Oca"
 materia: "Infraestructura vial y obra pública"

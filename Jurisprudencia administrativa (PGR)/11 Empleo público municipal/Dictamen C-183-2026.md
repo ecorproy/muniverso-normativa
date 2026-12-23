@@ -1,7 +1,7 @@
 ---
 numero: "C-183-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/10/2026"
+fecha: "2026-10-19"
 consultante: "Navarro Rodríguez Juan Carlos"
 institucion: "Colegio de Profesionales en Ciencias Políticas y Relaciones Internacionales"
 materia: "Empleo público municipal"

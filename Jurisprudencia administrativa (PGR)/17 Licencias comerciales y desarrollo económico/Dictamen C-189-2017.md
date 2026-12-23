@@ -1,7 +1,7 @@
 ---
 numero: "C-189-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/08/2017"
+fecha: "2017-08-18"
 consultante: "Villalobos Solís Jannina"
 institucion: "Municipalidad de Tibás"
 materia: "Licencias comerciales y desarrollo económico"

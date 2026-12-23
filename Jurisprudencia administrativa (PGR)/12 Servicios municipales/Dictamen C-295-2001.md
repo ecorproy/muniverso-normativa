@@ -1,7 +1,7 @@
 ---
 numero: "C-295-2001"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/10/2001"
+fecha: "2001-10-25"
 consultante: "Marcelo Prieto Jiménez"
 institucion: "Municipalidad de Alajuela"
 materia: "Servicios municipales"

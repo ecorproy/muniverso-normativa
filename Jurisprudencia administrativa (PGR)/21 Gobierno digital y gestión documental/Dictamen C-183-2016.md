@@ -1,7 +1,7 @@
 ---
 numero: "C-183-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/09/2016"
+fecha: "2016-09-01"
 consultante: "Chacón Arias Virginia"
 institucion: "Archivo Nacional"
 materia: "Gobierno digital y gestión documental"

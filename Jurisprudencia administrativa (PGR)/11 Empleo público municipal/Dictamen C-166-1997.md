@@ -1,7 +1,7 @@
 ---
 numero: "C-166-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/09/1997"
+fecha: "1997-09-01"
 consultante: "Muñoz Alpízar Harry"
 institucion: "Consejo de Gobierno"
 materia: "Empleo público municipal"

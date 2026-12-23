@@ -1,7 +1,7 @@
 ---
 numero: "C-082-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/03/2020"
+fecha: "2020-03-10"
 consultante: "Chaves Robles Rodrigo"
 institucion: "Ministerio de Hacienda"
 materia: "Autonomía y régimen municipal"

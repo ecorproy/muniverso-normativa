@@ -1,7 +1,7 @@
 ---
 numero: "C-095-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/05/2010"
+fecha: "2010-05-05"
 consultante: "Alberto Camacho Pereira"
 institucion: "Federación de Municipalidades de la provincia de Cartago"
 materia: "Empleo público municipal"

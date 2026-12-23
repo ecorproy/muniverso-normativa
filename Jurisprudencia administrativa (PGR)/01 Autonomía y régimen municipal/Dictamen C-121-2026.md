@@ -1,7 +1,7 @@
 ---
 numero: "C-121-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/07/2026"
+fecha: "2026-07-27"
 consultante: "Cruz Rodríguez José Gerardo"
 institucion: "Concejo Municipal de Abangares"
 materia: "Autonomía y régimen municipal"

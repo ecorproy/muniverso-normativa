@@ -1,7 +1,7 @@
 ---
 numero: "C-166-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/08/2016"
+fecha: "2016-08-05"
 consultante: "Marta E. Acosta Zúñiga"
 institucion: "Contraloría General de la República"
 materia: "Gestión ambiental"

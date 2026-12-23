@@ -1,7 +1,7 @@
 ---
 numero: "C-302-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/08/2020"
+fecha: "2020-08-03"
 consultante: "Hernández Méndez Mercedes"
 institucion: "Municipalidad de Barva"
 materia: "Planificación y participación ciudadana"

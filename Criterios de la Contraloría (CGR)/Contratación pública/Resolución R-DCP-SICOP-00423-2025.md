@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-00423-2025"
 tipo: "Resolución de la División de Contratación Pública (recurso de apelación)"
-fecha: "11/03/2025"
+fecha: "2025-03-11"
 hora: "15:29"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Instituto de Desarrollo Rural"

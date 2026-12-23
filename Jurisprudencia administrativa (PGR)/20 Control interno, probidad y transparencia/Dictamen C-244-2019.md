@@ -1,7 +1,7 @@
 ---
 numero: "C-244-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/08/2019"
+fecha: "2019-08-30"
 consultante: "Elizabeth Castillo Cerdas"
 institucion: "Comisión Nacional de Prevención de Riesgos y Atención de Emergencias"
 materia: "Control interno, probidad y transparencia"

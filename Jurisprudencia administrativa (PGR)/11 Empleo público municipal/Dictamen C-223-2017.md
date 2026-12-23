@@ -1,7 +1,7 @@
 ---
 numero: "C-223-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/10/2017"
+fecha: "2017-10-04"
 consultante: "Villalobos Hernández Omar"
 institucion: "Municipalidad de Orotina"
 materia: "Empleo público municipal"

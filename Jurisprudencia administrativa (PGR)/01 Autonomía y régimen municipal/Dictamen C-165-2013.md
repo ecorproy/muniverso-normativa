@@ -1,7 +1,7 @@
 ---
 numero: "C-165-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/08/2013"
+fecha: "2013-08-26"
 consultante: "Gallardo Núñez Roberto"
 institucion: "Ministerio de Planificación Nacional y Política Económica"
 materia: "Autonomía y régimen municipal"

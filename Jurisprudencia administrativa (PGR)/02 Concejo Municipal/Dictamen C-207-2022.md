@@ -1,7 +1,7 @@
 ---
 numero: "C-207-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/09/2022"
+fecha: "2022-09-28"
 consultante: "Britton González Sadie Esmeralda"
 institucion: "Junta de Protección Social"
 materia: "Concejo Municipal"

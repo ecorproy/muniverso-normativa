@@ -1,7 +1,7 @@
 ---
 numero: "C-296-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/12/2024"
+fecha: "2024-12-16"
 consultante: "Araya Carranza Luis Orlando"
 institucion: "Ministerio de Economía, Industria y Comercio"
 materia: "Tributación municipal"

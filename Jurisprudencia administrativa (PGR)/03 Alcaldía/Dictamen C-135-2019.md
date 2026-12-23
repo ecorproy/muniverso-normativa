@@ -1,7 +1,7 @@
 ---
 numero: "C-135-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/05/2019"
+fecha: "2019-05-15"
 consultante: "Geovanny Chinchilla Sánchez"
 institucion: "Municipalidad de Flores"
 materia: "Alcaldía"

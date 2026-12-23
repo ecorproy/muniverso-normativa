@@ -1,7 +1,7 @@
 ---
 numero: "C-201-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/09/2016"
+fecha: "2016-09-28"
 consultante: "Mata Rodríguez Néstor"
 institucion: "Municipalidad de Sarapiquí"
 materia: "Legalidad, reglamentos y procedimiento"

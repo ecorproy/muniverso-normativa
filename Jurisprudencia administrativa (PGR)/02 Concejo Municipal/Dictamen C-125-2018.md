@@ -1,7 +1,7 @@
 ---
 numero: "C-125-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/06/2018"
+fecha: "2018-06-08"
 consultante: "Yadira Cruz Fallas"
 institucion: "Municipalidad de Aserrí"
 materia: "Concejo Municipal"

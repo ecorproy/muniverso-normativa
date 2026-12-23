@@ -1,7 +1,7 @@
 ---
 numero: "C-113-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/07/2026"
+fecha: "2026-07-20"
 consultante: "Ulloa Villalobos Rosaysella"
 institucion: "Banco Nacional de Costa Rica"
 materia: "Empleo público municipal"

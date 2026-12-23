@@ -1,7 +1,7 @@
 ---
 numero: "C-102-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/04/2009"
+fecha: "2009-04-15"
 consultante: "Clara Zomer Rezler"
 institucion: "Ministerio de Vivienda y Asentamientos Humanos"
 materia: "Empleo público municipal"

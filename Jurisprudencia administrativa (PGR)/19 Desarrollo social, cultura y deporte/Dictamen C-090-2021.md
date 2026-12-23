@@ -1,7 +1,7 @@
 ---
 numero: "C-090-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/03/2021"
+fecha: "2021-03-25"
 consultante: "Bermúdez Madriz Juan Luis (Presidente Ejecutivo)"
 institucion: "Instituto Mixto de Ayuda Social"
 materia: "Desarrollo social, cultura y deporte"

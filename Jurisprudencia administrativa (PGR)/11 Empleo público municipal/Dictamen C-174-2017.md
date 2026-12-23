@@ -1,7 +1,7 @@
 ---
 numero: "C-174-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/07/2017"
+fecha: "2017-07-20"
 consultante: "Leonel Fernández Chaves"
 institucion: "Instituto Nacional de Seguros"
 materia: "Empleo público municipal"

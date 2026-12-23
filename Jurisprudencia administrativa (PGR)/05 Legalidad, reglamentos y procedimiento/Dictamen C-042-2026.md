@@ -1,7 +1,7 @@
 ---
 numero: "C-042-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/02/2026"
+fecha: "2026-02-20"
 consultante: "Barrantes Rivera Jorge Arturo"
 institucion: "Junta de Desarrollo Regional de la Zona Sur"
 materia: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-120-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/06/2023"
+fecha: "2023-06-12"
 consultante: "Wing Ching Sucy"
 institucion: "Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica"
 materia: "Contabilidad, tesorería y patrimonio"

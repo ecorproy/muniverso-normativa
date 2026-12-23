@@ -1,7 +1,7 @@
 ---
 numero: "C-029-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/02/2015"
+fecha: "2015-02-19"
 consultante: "Villalobos Arguello Melvin"
 institucion: "Municipalidad de San Isidro de Heredia"
 materia: "Ordenamiento territorial y urbanismo"

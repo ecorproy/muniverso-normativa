@@ -1,7 +1,7 @@
 ---
 numero: "Resolución R-DCP-SICOP-00761-2025"
 tipo: "Resolución de la Contraloría General de la República (recurso de apelación)"
-fecha: "08/05/2025"
+fecha: "2025-05-08"
 emisor: "División de Contratación Pública"
 consultante: "Apelante (empresa oferente)"
 institucion: "Caja Costarricense de Seguro Social"

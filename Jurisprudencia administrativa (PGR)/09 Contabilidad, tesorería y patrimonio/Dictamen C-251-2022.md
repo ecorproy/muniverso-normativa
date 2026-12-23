@@ -1,7 +1,7 @@
 ---
 numero: "C-251-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/11/2022"
+fecha: "2022-11-15"
 consultante: "Torres Carrillo Jorge Luis"
 institucion: "Ministerio de Seguridad Pública"
 materia: "Contabilidad, tesorería y patrimonio"

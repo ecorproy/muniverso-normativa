@@ -1,7 +1,7 @@
 ---
 numero: "C-194-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/09/2017"
+fecha: "2017-09-05"
 consultante: "Sra. Susan Morales Prado"
 institucion: "Municipalidad de Acosta"
 materia: "Ordenamiento territorial y urbanismo"

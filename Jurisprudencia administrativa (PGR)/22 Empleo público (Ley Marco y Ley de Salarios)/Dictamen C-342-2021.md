@@ -1,7 +1,7 @@
 ---
 numero: "C-342-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/12/2021"
+fecha: "2021-12-09"
 consultante: "Ramírez Segura Eder"
 institucion: "Municipalidad de Flores"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

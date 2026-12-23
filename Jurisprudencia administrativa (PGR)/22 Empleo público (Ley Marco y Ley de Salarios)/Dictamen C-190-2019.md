@@ -1,7 +1,7 @@
 ---
 numero: "C-190-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/07/2019"
+fecha: "2019-07-05"
 consultante: "Jennifer Brenes Moya"
 institucion: "Municipalidad de Alvarado"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

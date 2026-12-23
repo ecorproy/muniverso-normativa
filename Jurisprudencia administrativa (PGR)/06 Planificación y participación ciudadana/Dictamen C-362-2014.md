@@ -1,7 +1,7 @@
 ---
 numero: "C-362-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/10/2014"
+fecha: "2014-10-29"
 consultante: "Pedro Miguel Juárez Gutiérrez"
 institucion: "Municipalidad de Acosta"
 materia: "Planificación y participación ciudadana"

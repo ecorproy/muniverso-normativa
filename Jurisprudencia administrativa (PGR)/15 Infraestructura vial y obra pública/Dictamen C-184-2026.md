@@ -1,7 +1,7 @@
 ---
 numero: "C-184-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/10/2026"
+fecha: "2026-10-19"
 consultante: "López Obregón Aura Yamileth"
 institucion: "Municipalidad de Upala"
 materia: "Infraestructura vial y obra pública"

@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-02158-2026"
 tipo: "Resolución de la División de Contratación Pública (diligencias de adición y aclaración)"
-fecha: "24/11/2026"
+fecha: "2026-11-24"
 hora: "19:26"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Refinadora Costarricense de Petróleo"

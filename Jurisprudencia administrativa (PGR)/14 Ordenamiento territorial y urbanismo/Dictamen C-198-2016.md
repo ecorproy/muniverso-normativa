@@ -1,7 +1,7 @@
 ---
 numero: "C-198-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/09/2016"
+fecha: "2016-09-20"
 consultante: "Noemy Chaves Pérez"
 institucion: "Municipalidad de Turrialba"
 materia: "Ordenamiento territorial y urbanismo"

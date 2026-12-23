@@ -1,7 +1,7 @@
 ---
 numero: "C-248-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/12/2025"
+fecha: "2025-12-17"
 consultante: "Solano Sánchez Cristian"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Ordenamiento territorial y urbanismo"

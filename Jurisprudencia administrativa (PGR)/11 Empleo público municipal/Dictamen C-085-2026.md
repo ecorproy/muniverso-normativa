@@ -1,7 +1,7 @@
 ---
 numero: "C-085-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/06/2026"
+fecha: "2026-06-03"
 consultante: "Montero Rodríguez Randall Emilio"
 institucion: "Municipalidad de Moravia"
 materia: "Empleo público municipal"

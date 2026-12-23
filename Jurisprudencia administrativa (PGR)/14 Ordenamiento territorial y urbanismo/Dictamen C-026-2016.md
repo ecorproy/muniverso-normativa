@@ -1,7 +1,7 @@
 ---
 numero: "C-026-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/02/2016"
+fecha: "2016-02-08"
 consultante: "Leonardo Herrera Sánchez"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Ordenamiento territorial y urbanismo"

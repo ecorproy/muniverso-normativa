@@ -1,7 +1,7 @@
 ---
 numero: "C-008-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/01/2008"
+fecha: "2008-01-14"
 consultante: "Silvia María Centeno González"
 institucion: "Municipalidad de Tilarán"
 materia: "Concejo Municipal"

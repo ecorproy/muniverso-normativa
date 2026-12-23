@@ -1,7 +1,7 @@
 ---
 numero: "MH-DCoP-OF-0408-2026"
 tipo: "Oficio de la Dirección de Contratación Pública (criterio técnico consultivo)"
-fecha: "06/07/2026"
+fecha: "2026-07-06"
 emisor: "Ministerio de Hacienda, Dirección de Contratación Pública"
 consultante: "Sistema Nacional de Radio y Televisión S.A."
 materia: "Contratación pública (Ámbito de aplicación)"

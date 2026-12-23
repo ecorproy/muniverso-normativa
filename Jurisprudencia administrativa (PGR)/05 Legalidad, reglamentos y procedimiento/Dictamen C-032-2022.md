@@ -1,7 +1,7 @@
 ---
 numero: "C-032-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/02/2022"
+fecha: "2022-02-14"
 consultante: "Zamora Chavarría Eugenia María"
 institucion: "Tribunal Supremo de Elecciones"
 materia: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-157-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/06/2019"
+fecha: "2019-06-04"
 consultante: "Morales Prado Susan"
 institucion: "Municipalidad de Acosta"
 materia: "Empleo público municipal"

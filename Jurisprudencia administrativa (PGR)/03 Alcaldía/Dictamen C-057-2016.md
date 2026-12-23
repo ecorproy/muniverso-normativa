@@ -1,7 +1,7 @@
 ---
 numero: "C-057-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/03/2016"
+fecha: "2016-03-18"
 consultante: "Sánchez Rojas Jorge"
 institucion: "Municipalidad de Turrubares"
 materia: "Alcaldía"

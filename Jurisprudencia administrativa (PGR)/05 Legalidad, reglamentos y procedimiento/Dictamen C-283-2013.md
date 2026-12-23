@@ -1,7 +1,7 @@
 ---
 numero: "C-283-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/12/2013"
+fecha: "2013-12-04"
 consultante: "Zamora Cordero Mario"
 institucion: "Ministerio de Seguridad Pública"
 materia: "Legalidad, reglamentos y procedimiento"

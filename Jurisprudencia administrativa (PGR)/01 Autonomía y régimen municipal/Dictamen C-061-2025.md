@@ -1,7 +1,7 @@
 ---
 numero: "C-061-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/03/2025"
+fecha: "2025-03-21"
 consultante: "Meléndez Rojas Raudin Esteban"
 institucion: "Municipalidad de Montes de Oca"
 materia: "Autonomía y régimen municipal"

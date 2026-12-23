@@ -1,7 +1,7 @@
 ---
 numero: "C-158-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/06/2021"
+fecha: "2021-06-07"
 consultante: "Araya Solís Ronald"
 institucion: "Municipalidad de Zarcero"
 materia: "Alcaldía"

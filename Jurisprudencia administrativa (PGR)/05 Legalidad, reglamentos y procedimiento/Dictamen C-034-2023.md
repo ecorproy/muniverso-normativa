@@ -1,7 +1,7 @@
 ---
 numero: "C-034-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/02/2023"
+fecha: "2023-02-28"
 consultante: "Mc Lean Villalobos Mangell"
 institucion: "Municipalidad de Siquirres"
 materia: "Legalidad, reglamentos y procedimiento"

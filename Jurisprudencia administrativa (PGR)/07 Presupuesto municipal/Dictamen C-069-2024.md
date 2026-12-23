@@ -1,7 +1,7 @@
 ---
 numero: "C-069-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/04/2024"
+fecha: "2024-04-22"
 consultante: "Madrigal López Róger y otros"
 institucion: "Banco Central de Costa Rica"
 materia: "Presupuesto municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-115-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/05/2022"
+fecha: "2022-05-24"
 consultante: "Méndez Fonseca Floribel"
 institucion: "Instituto Nacional de Estadísticas y Censos"
 materia: "Presupuesto municipal"

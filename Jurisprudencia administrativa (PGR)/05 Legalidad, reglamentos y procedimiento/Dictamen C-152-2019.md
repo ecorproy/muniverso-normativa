@@ -1,7 +1,7 @@
 ---
 numero: "C-152-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/06/2019"
+fecha: "2019-06-05"
 consultante: "Guisella Zúñiga Hernández"
 institucion: "Municipalidad de Cartago"
 materia: "Legalidad, reglamentos y procedimiento"

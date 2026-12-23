@@ -1,7 +1,7 @@
 ---
 numero: "C-109-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/04/2007"
+fecha: "2007-04-11"
 consultante: "Gilberto Quirós Solano"
 institucion: "Municipalidad de Quepos"
 materia: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-046-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/03/2017"
+fecha: "2017-03-08"
 consultante: "Deynis Pérez Arguedas"
 institucion: "Municipalidad de Coto Brus"
 materia: "Legalidad, reglamentos y procedimiento"

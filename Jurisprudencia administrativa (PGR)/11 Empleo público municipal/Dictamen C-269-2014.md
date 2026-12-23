@@ -1,7 +1,7 @@
 ---
 numero: "C-269-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/09/2014"
+fecha: "2014-09-04"
 consultante: "Oviedo Espinoza Gerardo"
 institucion: "Municipalidad de Santa Ana"
 materia: "Empleo público municipal"

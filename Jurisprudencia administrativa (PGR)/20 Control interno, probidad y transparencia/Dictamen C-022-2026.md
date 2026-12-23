@@ -1,7 +1,7 @@
 ---
 numero: "C-022-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/01/2026"
+fecha: "2026-01-28"
 consultante: "Hernández Rojas Ligia"
 institucion: "Municipalidad de Escazú"
 materia: "Control interno, probidad y transparencia"

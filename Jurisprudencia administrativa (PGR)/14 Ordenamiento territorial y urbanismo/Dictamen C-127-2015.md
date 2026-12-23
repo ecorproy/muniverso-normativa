@@ -1,7 +1,7 @@
 ---
 numero: "C-127-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/05/2015"
+fecha: "2015-05-27"
 consultante: "Fallas Fallas Maureen"
 institucion: "Municipalidad de Desamparados"
 materia: "Ordenamiento territorial y urbanismo"

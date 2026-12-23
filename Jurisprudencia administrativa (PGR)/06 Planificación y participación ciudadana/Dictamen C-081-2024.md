@@ -1,7 +1,7 @@
 ---
 numero: "C-081-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/04/2024"
+fecha: "2024-04-30"
 consultante: "Esquivel Rodríguez Marta Eugenia"
 institucion: "Caja Costarricense de Seguro Social"
 materia: "Planificación y participación ciudadana"

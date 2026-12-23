@@ -1,7 +1,7 @@
 ---
 numero: "C-233-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/12/2025"
+fecha: "2025-12-08"
 consultante: "Guillen Vargas Gabriela"
 institucion: "Municipalidad de Pérez Zeledón"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-051-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/03/2026"
+fecha: "2026-03-05"
 consultante: "Araya Porras Ana Miriam"
 institucion: "Secretaría Técnica de la Autoridad Presupuestaria"
 materia: "Organización administrativa"

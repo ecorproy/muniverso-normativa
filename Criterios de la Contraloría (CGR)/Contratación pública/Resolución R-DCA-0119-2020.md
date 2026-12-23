@@ -1,7 +1,7 @@
 ---
 numero: "R-DCA-0119-2020"
 tipo: "Resolución de la División de Contratación Administrativa (recurso de apelación)"
-fecha: "10/02/2020"
+fecha: "2020-02-10"
 hora: "07:50"
 emisor: "División de Contratación Administrativa"
 institucion: "Instituto de Desarrollo Rural"

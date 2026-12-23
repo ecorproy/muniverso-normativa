@@ -1,7 +1,7 @@
 ---
 numero: "C-141-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/08/2026"
+fecha: "2026-08-17"
 consultante: "Campos Porras Katherine"
 institucion: "Municipalidad de Hojancha"
 materia: "Legalidad, reglamentos y procedimiento"

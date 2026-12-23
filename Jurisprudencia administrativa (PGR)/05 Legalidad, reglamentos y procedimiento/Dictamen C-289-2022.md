@@ -1,7 +1,7 @@
 ---
 numero: "C-289-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/12/2022"
+fecha: "2022-12-21"
 consultante: "Müller Castro Anna Katharina"
 institucion: "Ministerio de Educación Pública"
 materia: "Legalidad, reglamentos y procedimiento"

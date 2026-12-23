@@ -1,7 +1,7 @@
 ---
 numero: "C-110-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/03/2020"
+fecha: "2020-03-31"
 consultante: "Chacón Martínez Lorna"
 institucion: "Sistema Nacional de Radio y Televisión Cultural"
 materia: "Contratación pública"

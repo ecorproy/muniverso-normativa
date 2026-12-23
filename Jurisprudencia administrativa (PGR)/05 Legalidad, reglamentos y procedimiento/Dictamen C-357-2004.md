@@ -1,7 +1,7 @@
 ---
 numero: "C-357-2004"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/11/2004"
+fecha: "2004-11-29"
 consultante: "J. Arturo Vargas Ríos"
 institucion: "Municipalidad de Dota"
 materia: "Legalidad, reglamentos y procedimiento"

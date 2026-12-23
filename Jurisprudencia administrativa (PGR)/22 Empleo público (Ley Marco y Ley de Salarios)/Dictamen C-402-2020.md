@@ -1,7 +1,7 @@
 ---
 numero: "C-402-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/10/2020"
+fecha: "2020-10-15"
 consultante: "Calvo Bonilla Francisco"
 institucion: "Radiográfica Costarricense Sociedad Anónima"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

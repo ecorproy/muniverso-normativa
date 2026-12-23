@@ -1,7 +1,7 @@
 ---
 numero: "C-260-1998"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/12/1998"
+fecha: "1998-12-03"
 consultante: "Van Patten Max Koberg"
 institucion: "Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica"
 materia: "Código de Trabajo"

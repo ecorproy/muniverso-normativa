@@ -1,7 +1,7 @@
 ---
 numero: "C-427-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/11/2014"
+fecha: "2014-11-27"
 consultante: "Fonseca Corrales Elizabeth"
 institucion: "Ministerio de Cultura, Juventud y Deportes"
 materia: "Ordenamiento territorial y urbanismo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-004-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/01/2016"
+fecha: "2016-01-11"
 consultante: "Ivonne Campos R."
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Control interno, probidad y transparencia"

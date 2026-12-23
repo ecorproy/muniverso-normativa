@@ -1,7 +1,7 @@
 ---
 numero: "C-209-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/08/2015"
+fecha: "2015-08-12"
 consultante: "Pérez Ruíz Dalia"
 institucion: "Municipalidad de Zarcero"
 materia: "Ordenamiento territorial y urbanismo"

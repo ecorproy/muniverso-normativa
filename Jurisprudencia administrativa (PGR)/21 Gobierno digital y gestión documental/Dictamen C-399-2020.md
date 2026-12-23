@@ -1,7 +1,7 @@
 ---
 numero: "C-399-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/10/2020"
+fecha: "2020-10-14"
 consultante: "Garita Mora Enrique"
 institucion: "Colegio de Optometristas de Costa Rica"
 materia: "Gobierno digital y gestión documental"

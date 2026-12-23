@@ -1,7 +1,7 @@
 ---
 numero: "C-180-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/08/2017"
+fecha: "2017-08-01"
 consultante: "Rosendo Pujol Mesalles"
 institucion: "Ministerio de Vivienda y Asentamientos Humanos"
 materia: "Legalidad, reglamentos y procedimiento"

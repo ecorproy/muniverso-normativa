@@ -1,7 +1,7 @@
 ---
 numero: "C-144-1988"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/08/1988"
+fecha: "1988-08-23"
 consultante: "María Eugenia Badilla Rojas"
 institucion: "Asamblea Legislativa"
 materia: "Autonomía y régimen municipal"

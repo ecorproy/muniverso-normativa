@@ -1,7 +1,7 @@
 ---
 numero: "C-091-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/06/2026"
+fecha: "2026-06-08"
 consultante: "Montero Araya Johann Orlando"
 institucion: "Empresa de Servicios Públicos de Heredia"
 materia: "Control interno, probidad y transparencia"

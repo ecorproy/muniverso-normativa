@@ -1,7 +1,7 @@
 ---
 numero: "C-291-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/12/2022"
+fecha: "2022-12-22"
 consultante: "Solís Cortés Sandra"
 institucion: "Municipalidad de Paraíso"
 materia: "Control interno, probidad y transparencia"

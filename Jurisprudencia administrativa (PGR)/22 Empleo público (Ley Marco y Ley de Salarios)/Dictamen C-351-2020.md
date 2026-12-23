@@ -1,7 +1,7 @@
 ---
 numero: "C-351-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/09/2020"
+fecha: "2020-09-03"
 consultante: "Villegas Valverde Elián"
 institucion: "Ministerio de Hacienda"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

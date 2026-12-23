@@ -1,7 +1,7 @@
 ---
 numero: "C-239-2001"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/08/2001"
+fecha: "2001-08-30"
 consultante: "Ronny A. Jiménez Padilla."
 institucion: "Municipalidad de Alajuela"
 materia: "Ordenamiento territorial y urbanismo"

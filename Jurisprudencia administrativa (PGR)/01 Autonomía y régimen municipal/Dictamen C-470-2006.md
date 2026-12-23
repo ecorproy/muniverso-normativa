@@ -1,7 +1,7 @@
 ---
 numero: "C-470-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/11/2006"
+fecha: "2006-11-23"
 consultante: "Laura Rojas Araya"
 institucion: "Municipalidad de Oreamuno"
 materia: "Autonomía y régimen municipal"

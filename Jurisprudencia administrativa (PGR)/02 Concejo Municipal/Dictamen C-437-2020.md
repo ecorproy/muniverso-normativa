@@ -1,7 +1,7 @@
 ---
 numero: "C-437-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/11/2020"
+fecha: "2020-11-05"
 consultante: "Salas Solano Karleny"
 institucion: "Municipalidad de Turrialba"
 materia: "Concejo Municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-196-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/09/2022"
+fecha: "2022-09-13"
 consultante: "Araya Esquivel Mónica"
 institucion: "Instituto Nacional de Seguros"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

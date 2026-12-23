@@ -1,7 +1,7 @@
 ---
 numero: "C-137-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/05/2019"
+fecha: "2019-05-17"
 consultante: "Hernández Méndez Mercedes"
 institucion: "Municipalidad de Barva"
 materia: "Concejo Municipal"

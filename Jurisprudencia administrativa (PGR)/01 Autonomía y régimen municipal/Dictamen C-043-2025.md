@@ -1,7 +1,7 @@
 ---
 numero: "C-043-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/03/2025"
+fecha: "2025-03-17"
 consultante: "Porras Arguedas Karen"
 institucion: "Unión Nacional de Gobiernos Locales"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-025-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/02/2024"
+fecha: "2024-02-19"
 consultante: "Romero Rodríguez Andrés"
 institucion: "Ministerio de Trabajo y Seguridad Social"
 materia: "Legalidad, reglamentos y procedimiento"

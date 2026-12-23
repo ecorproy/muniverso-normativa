@@ -1,7 +1,7 @@
 ---
 numero: "C-200-1989"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/11/1989"
+fecha: "1989-11-24"
 consultante: "Ruphy Mora Humberto"
 institucion: "Ciudadano particular"
 materia: "Ordenamiento territorial y urbanismo"

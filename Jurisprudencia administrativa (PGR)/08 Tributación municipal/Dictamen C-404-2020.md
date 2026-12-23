@@ -1,7 +1,7 @@
 ---
 numero: "C-404-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/10/2020"
+fecha: "2020-10-14"
 consultante: "Dinarte Romero Geannina"
 institucion: "Ministerio de Trabajo y Seguridad Social"
 materia: "Tributación municipal"

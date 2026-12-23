@@ -1,7 +1,7 @@
 ---
 numero: "C-042-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/02/2016"
+fecha: "2016-02-25"
 consultante: "Fallas Moreno Jorge (Secretario del Concejo Municipal)"
 institucion: "Municipalidad de Santa Ana"
 materia: "Ordenamiento territorial y urbanismo"

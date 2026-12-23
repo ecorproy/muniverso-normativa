@@ -1,7 +1,7 @@
 ---
 numero: "C-049-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/03/2010"
+fecha: "2010-03-23"
 consultante: "Rosibel Ramos Madrigal"
 institucion: "Municipalidad de Pérez Zeledón"
 materia: "Empleo público municipal"

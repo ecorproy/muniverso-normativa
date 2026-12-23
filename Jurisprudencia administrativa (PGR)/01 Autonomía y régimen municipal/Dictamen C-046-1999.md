@@ -1,7 +1,7 @@
 ---
 numero: "C-046-1999"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/02/1999"
+fecha: "1999-02-26"
 consultante: "Manuel Rodríguez Espinoza"
 institucion: "Oficina Nacional de Semillas"
 materia: "Autonomía y régimen municipal"

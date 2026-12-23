@@ -1,7 +1,7 @@
 ---
 numero: "C-238-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/12/1997"
+fecha: "1997-12-09"
 consultante: "Mario Chavarría Gutiérrez"
 institucion: "Consejo de Seguridad Vial"
 materia: "Tributación municipal"

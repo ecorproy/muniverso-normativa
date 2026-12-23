@@ -1,7 +1,7 @@
 ---
 numero: "C-183-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/08/2022"
+fecha: "2022-08-26"
 consultante: "González Grau Ángela"
 institucion: "Comisión Nacional para la Gestión de la Biodiversidad"
 materia: "Gestión ambiental"

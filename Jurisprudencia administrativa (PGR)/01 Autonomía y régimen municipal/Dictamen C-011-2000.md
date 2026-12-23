@@ -1,7 +1,7 @@
 ---
 numero: "C-011-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/01/2000"
+fecha: "2000-01-26"
 consultante: "Roger Arturo Chacón Zúñiga"
 institucion: "Municipalidad de Dota"
 materia: "Autonomía y régimen municipal"

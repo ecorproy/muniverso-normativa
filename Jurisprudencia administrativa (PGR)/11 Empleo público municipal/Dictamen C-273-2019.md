@@ -1,7 +1,7 @@
 ---
 numero: "C-273-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/09/2019"
+fecha: "2019-09-18"
 consultante: "Villalobos Campos Sheirys"
 institucion: "Municipalidad de San Isidro de Heredia"
 materia: "Empleo público municipal"

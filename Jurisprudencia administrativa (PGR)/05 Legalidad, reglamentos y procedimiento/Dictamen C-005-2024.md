@@ -1,7 +1,7 @@
 ---
 numero: "C-005-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/01/2024"
+fecha: "2024-01-25"
 consultante: "Campos Valverde Gerald"
 institucion: "Ministerio de Justicia y Paz"
 materia: "Legalidad, reglamentos y procedimiento"

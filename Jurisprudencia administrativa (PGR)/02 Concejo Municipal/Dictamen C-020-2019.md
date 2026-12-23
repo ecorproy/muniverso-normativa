@@ -1,7 +1,7 @@
 ---
 numero: "C-020-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/01/2019"
+fecha: "2019-01-23"
 consultante: "Marcel Soler Rubio"
 institucion: "Municipalidad de Montes de Oca"
 materia: "Concejo Municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-108-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/04/2007"
+fecha: "2007-04-10"
 consultante: "Francisco Morales Hernández"
 institucion: "Ministerio de Trabajo y Seguridad Social"
 materia: "Código de Trabajo"

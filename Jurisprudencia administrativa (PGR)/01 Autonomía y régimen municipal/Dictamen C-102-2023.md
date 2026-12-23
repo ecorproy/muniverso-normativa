@@ -1,7 +1,7 @@
 ---
 numero: "C-102-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/05/2023"
+fecha: "2023-05-12"
 consultante: "Camacho Mora Gilbert"
 institucion: "Superintendencia de Telecomunicaciones"
 materia: "Autonomía y régimen municipal"

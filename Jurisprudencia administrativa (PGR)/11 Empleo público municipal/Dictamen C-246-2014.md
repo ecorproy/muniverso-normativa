@@ -1,7 +1,7 @@
 ---
 numero: "C-246-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/08/2014"
+fecha: "2014-08-13"
 consultante: "Fernando Trejos B."
 institucion: "Municipalidad de Montes de Oca"
 materia: "Empleo público municipal"

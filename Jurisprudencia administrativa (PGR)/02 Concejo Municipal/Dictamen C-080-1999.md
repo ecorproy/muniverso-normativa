@@ -1,7 +1,7 @@
 ---
 numero: "C-080-1999"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/04/1999"
+fecha: "1999-04-28"
 consultante: "Rosa Ma. Alfaro Leitón"
 institucion: "Municipalidad de San Rafael de Heredia"
 materia: "Concejo Municipal"

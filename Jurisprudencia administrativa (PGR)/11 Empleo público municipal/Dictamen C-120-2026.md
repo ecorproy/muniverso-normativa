@@ -1,7 +1,7 @@
 ---
 numero: "C-120-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/07/2026"
+fecha: "2026-07-27"
 consultante: "Montero Jiménez Ana Lucrecia"
 institucion: "Municipalidad de San Mateo"
 materia: "Empleo público municipal"

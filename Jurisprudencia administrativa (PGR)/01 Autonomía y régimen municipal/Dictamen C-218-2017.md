@@ -1,7 +1,7 @@
 ---
 numero: "C-218-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/09/2017"
+fecha: "2017-09-22"
 consultante: "Edgar E. Gutiérrez Espeleta"
 institucion: "Ministerio de Ambiente y Energía"
 materia: "Autonomía y régimen municipal"

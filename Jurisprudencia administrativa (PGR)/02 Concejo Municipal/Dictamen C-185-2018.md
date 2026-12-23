@@ -1,7 +1,7 @@
 ---
 numero: "C-185-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/08/2018"
+fecha: "2018-08-10"
 consultante: "Chaves Borbón Manrique"
 institucion: "Municipalidad de Heredia"
 materia: "Concejo Municipal"

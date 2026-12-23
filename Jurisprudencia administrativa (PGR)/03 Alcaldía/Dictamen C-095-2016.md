@@ -1,7 +1,7 @@
 ---
 numero: "C-095-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/04/2016"
+fecha: "2016-04-28"
 consultante: "Hernández Matarrita José Gilberto"
 institucion: "Municipalidad de Nandayure"
 materia: "Alcaldía"

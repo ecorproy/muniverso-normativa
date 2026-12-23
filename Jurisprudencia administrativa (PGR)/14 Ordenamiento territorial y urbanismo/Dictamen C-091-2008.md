@@ -1,7 +1,7 @@
 ---
 numero: "C-091-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/03/2008"
+fecha: "2008-03-28"
 consultante: "Vargas Aguilar Gabriela"
 institucion: "Municipalidad de Santo Domingo"
 materia: "Ordenamiento territorial y urbanismo"

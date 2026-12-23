@@ -1,7 +1,7 @@
 ---
 numero: "C-458-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/11/2020"
+fecha: "2020-11-19"
 consultante: "Rodríguez Vega Benjamín"
 institucion: "Municipalidad de Orotina"
 materia: "Concejo Municipal"

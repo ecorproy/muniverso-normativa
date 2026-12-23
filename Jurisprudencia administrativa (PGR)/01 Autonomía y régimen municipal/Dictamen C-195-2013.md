@@ -1,7 +1,7 @@
 ---
 numero: "C-195-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/09/2013"
+fecha: "2013-09-23"
 consultante: "Lozano Mackay Xenia"
 institucion: "Federación Occidental de Municipalidades de Alajuela"
 materia: "Autonomía y régimen municipal"

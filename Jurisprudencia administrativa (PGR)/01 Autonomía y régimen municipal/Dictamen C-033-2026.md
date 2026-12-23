@@ -1,7 +1,7 @@
 ---
 numero: "C-033-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/02/2026"
+fecha: "2026-02-13"
 consultante: "Montero Orozco Ronny"
 institucion: "Concejo Municipal de Distrito de Cóbano"
 materia: "Autonomía y régimen municipal"

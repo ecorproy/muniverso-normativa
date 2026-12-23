@@ -1,7 +1,7 @@
 ---
 numero: "C-339-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/08/2020"
+fecha: "2020-08-25"
 consultante: "González Pulido Francisco Javier"
 institucion: "Municipalidad de Abangares"
 materia: "Legalidad, reglamentos y procedimiento"

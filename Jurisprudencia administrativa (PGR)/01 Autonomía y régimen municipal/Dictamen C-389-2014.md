@@ -1,7 +1,7 @@
 ---
 numero: "C-389-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/11/2014"
+fecha: "2014-11-18"
 consultante: "Jiménez Moraga Bernal"
 institucion: "Concejo Municipal de Distrito de Paquera"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "Resolución R-DCA-SICOP-00218-2022"
 tipo: "Resolución de la Contraloría General de la República (recurso de objeción al cartel)"
-fecha: "07/07/2022"
+fecha: "2022-07-07"
 emisor: "División de Contratación Administrativa"
 consultante: "Consultoría y Diseños S.A. (objetante)"
 institucion: "Fideicomiso Inmobiliario CCSS/BCR 2017"

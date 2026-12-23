@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-PG-003-2018"
 tipo: "Criterios y pronunciamientos"
-fecha: "08/01/2018"
+fecha: "2018-01-08"
 publicacion: "11/01/2018"
 emisor: "Contraloría General de la República, AREA FISC. SERVICIOS PUBLICOS GENERALES"
 institucion: "ASAMBLEA LEGISLATIVA"
@@ -10,6 +10,7 @@ asunto: "CRITERIO SOBRE EL PROYECTO DE LEY DENOMINADO “REFORMA A LA LEY DE CRE
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2017/SIGYD_D/SIGYD_D_2017018867.pdf"
 sigyd: "SIGYD_D_2017018867"
 corriente: "criterio general"
+clase: "opinión sobre proyecto de ley"
 descargado: "2026-12-22"
 ---
 # Criterios y pronunciamientos DFOE-PG-003-2018 de la Contraloría General de la República

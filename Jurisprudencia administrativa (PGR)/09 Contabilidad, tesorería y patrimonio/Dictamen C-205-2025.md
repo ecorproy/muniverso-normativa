@@ -1,7 +1,7 @@
 ---
 numero: "C-205-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/10/2025"
+fecha: "2025-10-09"
 consultante: "Munive Angermüller Mary Denisse"
 institucion: "Ministerio de Salud"
 materia: "Contabilidad, tesorería y patrimonio"

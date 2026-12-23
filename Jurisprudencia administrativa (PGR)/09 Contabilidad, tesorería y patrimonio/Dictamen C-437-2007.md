@@ -1,7 +1,7 @@
 ---
 numero: "C-437-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/12/2007"
+fecha: "2007-12-10"
 consultante: "Manuel Roldán Brenes"
 institucion: "Concejo Municipal de Distrito de Cervantes"
 materia: "Contabilidad, tesorería y patrimonio"

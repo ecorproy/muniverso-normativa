@@ -1,7 +1,7 @@
 ---
 numero: "C-157-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/07/2025"
+fecha: "2025-07-18"
 consultante: "Martha Esquivel"
 institucion: "Ministerio de Planificación Nacional y Política Económica"
 materia: "Organización administrativa"

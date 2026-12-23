@@ -1,7 +1,7 @@
 ---
 numero: "C-197-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/07/2021"
+fecha: "2021-07-02"
 consultante: "Castañeda Avellán Donaldo"
 institucion: "Municipalidad de Liberia"
 materia: "Licencias comerciales y desarrollo económico"

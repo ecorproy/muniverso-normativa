@@ -1,7 +1,7 @@
 ---
 numero: "C-015-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/01/2012"
+fecha: "2012-01-16"
 consultante: "Luis Eduardo Peraza Murillo"
 institucion: "Instituto Costarricense del Deporte y la Recreación"
 materia: "Desarrollo social, cultura y deporte"

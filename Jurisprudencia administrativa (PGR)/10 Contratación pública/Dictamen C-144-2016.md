@@ -1,7 +1,7 @@
 ---
 numero: "C-144-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/06/2016"
+fecha: "2016-06-21"
 consultante: "Cruz Fallas Yadira"
 institucion: "Municipalidad de Aserrí"
 materia: "Contratación pública"

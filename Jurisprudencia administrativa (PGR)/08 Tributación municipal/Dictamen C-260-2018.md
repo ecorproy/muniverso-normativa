@@ -1,7 +1,7 @@
 ---
 numero: "C-260-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/10/2018"
+fecha: "2018-10-11"
 consultante: "Marcela Guerrero Campos"
 institucion: "Instituto de Fomento y Asesoría Municipal"
 materia: "Tributación municipal"

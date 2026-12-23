@@ -1,7 +1,7 @@
 ---
 numero: "C-448-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/11/2006"
+fecha: "2006-11-09"
 consultante: "Anabelle Barboza Castro"
 institucion: "Municipalidad de La Unión"
 materia: "Alcaldía"

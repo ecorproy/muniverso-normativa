@@ -1,7 +1,7 @@
 ---
 numero: "C-224-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/11/2025"
+fecha: "2025-11-19"
 consultante: "Miranda Mejía Adirman"
 institucion: "Sistema de Emergencias 911"
 materia: "Legalidad, reglamentos y procedimiento"

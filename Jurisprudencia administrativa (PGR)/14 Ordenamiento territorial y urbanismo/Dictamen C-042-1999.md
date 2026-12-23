@@ -1,7 +1,7 @@
 ---
 numero: "C-042-1999"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/02/1999"
+fecha: "1999-02-19"
 consultante: "Rodolfo Sancho Rojas"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Ordenamiento territorial y urbanismo"

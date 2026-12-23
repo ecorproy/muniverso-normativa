@@ -1,7 +1,7 @@
 ---
 numero: "C-045-1996"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/03/1996"
+fecha: "1996-03-15"
 consultante: "Aronne Benach José Luis"
 institucion: "Colegio Federado de Químicos e Ingenieros Químicos"
 materia: "Empleo público municipal"

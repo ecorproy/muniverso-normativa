@@ -1,7 +1,7 @@
 ---
 numero: "C-237-1999"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/12/1999"
+fecha: "1999-12-07"
 consultante: "Carlos Manuel Rodríguez Echandi"
 institucion: "Ministerio de Ambiente, Energía y Telecomunicaciones"
 materia: "Legalidad, reglamentos y procedimiento"

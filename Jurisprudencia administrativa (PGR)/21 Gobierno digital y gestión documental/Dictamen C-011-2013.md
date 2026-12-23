@@ -1,7 +1,7 @@
 ---
 numero: "C-011-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/01/2013"
+fecha: "2013-01-30"
 consultante: "Portuguez Méndez Carlos Miguel"
 institucion: "Tibunal Administrativo de Transporte"
 materia: "Gobierno digital y gestión documental"

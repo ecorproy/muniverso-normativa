@@ -1,7 +1,7 @@
 ---
 numero: "C-398-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/10/2020"
+fecha: "2020-10-13"
 consultante: "Campos Montes Luis Fernando"
 institucion: "Instituto Nacional de Seguros"
 materia: "Empleo público municipal"

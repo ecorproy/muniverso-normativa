@@ -1,7 +1,7 @@
 ---
 numero: "C-379-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/12/2019"
+fecha: "2019-12-20"
 consultante: "Chaves Robles Rodrigo"
 institucion: "Ministerio de Hacienda"
 materia: "Tributación municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-132-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/06/2018"
+fecha: "2018-06-13"
 consultante: "Andrés Sandí Solís"
 institucion: "Municipalidad de Mora"
 materia: "Planificación y participación ciudadana"

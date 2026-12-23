@@ -1,7 +1,7 @@
 ---
 numero: "C-201-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/07/2021"
+fecha: "2021-07-12"
 consultante: "López Chacón Favio"
 institucion: "Concejo Municipal de Distrito de Cóbano"
 materia: "Control interno, probidad y transparencia"

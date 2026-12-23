@@ -1,7 +1,7 @@
 ---
 numero: "C-168-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/05/2020"
+fecha: "2020-05-07"
 consultante: "Calvo Solano Luis Francisco"
 institucion: "Junta Administrativa del Servicio Eléctrico Municipal de Cartago"
 materia: "Empleo público municipal"

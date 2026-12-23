@@ -1,7 +1,7 @@
 ---
 numero: "C-019-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/01/2017"
+fecha: "2017-01-26"
 consultante: "Aguiar Bermúdez Miguel Ángel"
 institucion: "Sistema de Banca para el Desarrollo"
 materia: "Presupuesto municipal"

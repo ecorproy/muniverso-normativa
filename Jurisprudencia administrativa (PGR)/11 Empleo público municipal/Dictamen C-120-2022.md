@@ -1,7 +1,7 @@
 ---
 numero: "C-120-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/05/2022"
+fecha: "2022-05-31"
 consultante: "Cantillo Álvarez Carlos Gerardo"
 institucion: "Municipalidad de Carrillo"
 materia: "Empleo público municipal"

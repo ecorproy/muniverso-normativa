@@ -1,7 +1,7 @@
 ---
 numero: "C-128-1999"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/06/1999"
+fecha: "1999-06-24"
 consultante: "Isabel Rodríguez Alvarado"
 institucion: "Municipalidad de Nandayure"
 materia: "Ordenamiento territorial y urbanismo"

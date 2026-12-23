@@ -1,7 +1,7 @@
 ---
 numero: "C-202-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/05/2020"
+fecha: "2020-05-29"
 consultante: "Villegas Valverde Elián"
 institucion: "Ministerio de Hacienda"
 materia: "Legalidad, reglamentos y procedimiento"

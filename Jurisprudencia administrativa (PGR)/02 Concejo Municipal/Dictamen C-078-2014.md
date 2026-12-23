@@ -1,7 +1,7 @@
 ---
 numero: "C-078-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/03/2014"
+fecha: "2014-03-14"
 consultante: "Cascante Gutiérrez Carlos"
 institucion: "Municipalidad de Carrillo"
 materia: "Concejo Municipal"

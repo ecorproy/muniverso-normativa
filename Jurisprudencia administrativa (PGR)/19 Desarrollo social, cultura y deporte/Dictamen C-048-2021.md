@@ -1,7 +1,7 @@
 ---
 numero: "C-048-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/02/2021"
+fecha: "2021-02-19"
 consultante: "Artavia González Lineth"
 institucion: "Municipalidad de San Pablo"
 materia: "Desarrollo social, cultura y deporte"

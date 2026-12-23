@@ -1,7 +1,7 @@
 ---
 numero: "C-322-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/11/2015"
+fecha: "2015-11-24"
 consultante: "Luis Alberto Gamboa Cabezas"
 institucion: "Municipalidad de Puntarenas"
 materia: "Organización administrativa"

@@ -1,7 +1,7 @@
 ---
 numero: "C-198-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/09/2024"
+fecha: "2024-09-09"
 consultante: "Parra Campos María de los Ángeles"
 institucion: "Municipalidad de San Isidro de Heredia"
 materia: "Organización administrativa"

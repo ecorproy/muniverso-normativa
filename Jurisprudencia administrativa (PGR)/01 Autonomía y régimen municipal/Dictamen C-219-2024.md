@@ -1,7 +1,7 @@
 ---
 numero: "C-219-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/10/2024"
+fecha: "2024-10-03"
 consultante: "Acuña Mora Marco"
 institucion: "Instituto Costarricense de Electricidad"
 materia: "Autonomía y régimen municipal"

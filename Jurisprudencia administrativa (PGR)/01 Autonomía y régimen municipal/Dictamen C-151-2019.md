@@ -1,7 +1,7 @@
 ---
 numero: "C-151-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/05/2019"
+fecha: "2019-05-31"
 consultante: "Allan Sevilla Mora"
 institucion: "Municipalidad de Curridabat"
 materia: "Autonomía y régimen municipal"

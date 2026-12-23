@@ -1,7 +1,7 @@
 ---
 numero: "C-323-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/11/2009"
+fecha: "2009-11-25"
 consultante: "Alfredo Córdoba Soro"
 institucion: "Municipalidad de San Carlos"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-261-2003"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/09/2003"
+fecha: "2003-09-03"
 consultante: "Rogelio Ramos Martínez"
 institucion: "Ministerio de Gobernación, Policía y Seguridad Pública"
 materia: "Licencias comerciales y desarrollo económico"

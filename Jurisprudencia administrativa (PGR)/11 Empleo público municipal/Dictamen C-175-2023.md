@@ -1,7 +1,7 @@
 ---
 numero: "C-175-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/09/2023"
+fecha: "2023-09-14"
 consultante: "Jara Castro José Mario"
 institucion: "Compañía Nacional de Fuerza y Luz S.A."
 materia: "Empleo público municipal"

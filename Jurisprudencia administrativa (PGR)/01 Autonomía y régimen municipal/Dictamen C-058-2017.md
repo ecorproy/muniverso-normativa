@@ -1,7 +1,7 @@
 ---
 numero: "C-058-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/03/2017"
+fecha: "2017-03-30"
 consultante: "Carlos Villalta Villegas"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Autonomía y régimen municipal"

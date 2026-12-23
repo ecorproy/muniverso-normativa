@@ -1,7 +1,7 @@
 ---
 numero: "C-147-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/06/2018"
+fecha: "2018-06-19"
 consultante: "Piza Rocafort Rodolfo"
 institucion: "Ministerio de la Presidencia"
 materia: "Empleo público municipal"

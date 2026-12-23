@@ -1,7 +1,7 @@
 ---
 numero: "C-334-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/08/2006"
+fecha: "2006-08-23"
 consultante: "López Ugalde Floribeth"
 institucion: "Popular Valores Puesto de Bolsa S. A."
 materia: "Contabilidad, tesorería y patrimonio"

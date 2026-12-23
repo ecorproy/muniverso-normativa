@@ -1,7 +1,7 @@
 ---
 numero: "C-145-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/06/2015"
+fecha: "2015-06-12"
 consultante: "Obando Vílchez Lorena"
 institucion: "Junta Administrativa de Cementerios de Goicoechea"
 materia: "Servicios municipales"

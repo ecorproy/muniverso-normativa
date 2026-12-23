@@ -1,7 +1,7 @@
 ---
 numero: "C-198-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/08/2012"
+fecha: "2012-08-17"
 consultante: "Grace Montero Salas"
 institucion: "Municipalidad de Goicoechea"
 materia: "Presupuesto municipal"

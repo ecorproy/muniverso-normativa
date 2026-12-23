@@ -1,7 +1,7 @@
 ---
 numero: "C-006-1988"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/01/1988"
+fecha: "1988-01-14"
 consultante: "Joyce Campos Garbanzo"
 institucion: "Municipalidad de Coto Brus"
 materia: "Seguridad y gestión del riesgo"

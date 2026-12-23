@@ -1,7 +1,7 @@
 ---
 numero: "C-204-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/10/2025"
+fecha: "2025-10-02"
 consultante: "Murillo González Jorge"
 institucion: "Tribunal Administrativo Migratorio"
 materia: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-112-1985"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/05/1985"
+fecha: "1985-05-22"
 consultante: "Castro Figueres Arturo"
 institucion: "Instituto Costarricense de Acueductos y Alcantarillados"
 materia: "Catastro, valoración y bienes inmuebles"

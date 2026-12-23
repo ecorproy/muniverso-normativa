@@ -1,7 +1,7 @@
 ---
 numero: "C-299-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/07/2020"
+fecha: "2020-07-31"
 consultante: "Solano Solano Belisario"
 institucion: "Colegio de Periodistas de Costa Rica"
 materia: "Gobierno digital y gestión documental"

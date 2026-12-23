@@ -1,7 +1,7 @@
 ---
 numero: "C-134-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/06/2024"
+fecha: "2024-06-24"
 consultante: "Gamboa Soto Francisco"
 institucion: "Ministerio de Economía, Industria y Comercio"
 materia: "Autonomía y régimen municipal"

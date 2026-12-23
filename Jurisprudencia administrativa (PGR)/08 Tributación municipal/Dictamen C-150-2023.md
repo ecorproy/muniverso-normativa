@@ -1,7 +1,7 @@
 ---
 numero: "C-150-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/08/2023"
+fecha: "2023-08-01"
 consultante: "Araya Alpízar José Luis"
 institucion: "Ministerio de Hacienda"
 materia: "Tributación municipal"

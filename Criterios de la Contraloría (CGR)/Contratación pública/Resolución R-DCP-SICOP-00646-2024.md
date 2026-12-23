@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-00646-2024"
 tipo: "Resolución de la División de Contratación Pública (recurso de apelación, SICOP)"
-fecha: "08/05/2024"
+fecha: "2024-05-08"
 hora: "13:17"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Caja Costarricense de Seguro Social (Hospital y Área de Salud de Upala)"

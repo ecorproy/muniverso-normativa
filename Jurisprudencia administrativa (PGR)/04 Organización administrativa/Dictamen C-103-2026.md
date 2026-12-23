@@ -1,7 +1,7 @@
 ---
 numero: "C-103-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/07/2026"
+fecha: "2026-07-06"
 consultante: "Obando Matarrita María Lorena y otro"
 institucion: "Escuela Sarchí Norte"
 materia: "Organización administrativa"

@@ -1,7 +1,7 @@
 ---
 numero: "C-329-2001"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/11/2001"
+fecha: "2001-11-28"
 consultante: "Rodolfo Solano Quirós"
 institucion: "Dirección General de Policía de Tránsito"
 materia: "Servicios municipales"

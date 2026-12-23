@@ -1,7 +1,7 @@
 ---
 numero: "C-218-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/07/2014"
+fecha: "2014-07-14"
 consultante: "José Manuel Ulate Avendaño"
 institucion: "Municipalidad de Heredia"
 materia: "Alcaldía"

@@ -1,7 +1,7 @@
 ---
 numero: "C-177-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/07/2015"
+fecha: "2015-07-09"
 consultante: "Moreno Moreno Álvaro"
 institucion: "Municipalidad de Santa Cruz"
 materia: "Infraestructura vial y obra pública"

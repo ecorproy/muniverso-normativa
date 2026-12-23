@@ -1,7 +1,7 @@
 ---
 numero: "C-084-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/06/2026"
+fecha: "2026-06-03"
 consultante: "Martínez Arias Carlos Armando"
 institucion: "Municipalidad de Nicoya"
 materia: "Empleo público municipal"

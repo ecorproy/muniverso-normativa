@@ -1,7 +1,7 @@
 ---
 numero: "C-184-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/08/2022"
+fecha: "2022-08-31"
 consultante: "Rodríguez Vargas Mario Alberto"
 institucion: "Consejo Nacional de Vialidad"
 materia: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-128-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/07/2023"
+fecha: "2023-07-05"
 consultante: "Hidalgo Solís Víctor"
 institucion: "Municipalidad de Santa Bárbara"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

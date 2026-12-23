@@ -1,7 +1,7 @@
 ---
 numero: "C-228-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/11/2025"
+fecha: "2025-11-24"
 consultante: "Campos Valverde Gerald"
 institucion: "Ministerio de Justicia y Paz"
 materia: "Legalidad, reglamentos y procedimiento"

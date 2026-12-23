@@ -1,7 +1,7 @@
 ---
 numero: "C-312-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/12/2018"
+fecha: "2018-12-14"
 consultante: "Rodolfo Méndez Mata"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Ordenamiento territorial y urbanismo"

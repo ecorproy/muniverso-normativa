@@ -1,7 +1,7 @@
 ---
 numero: "C-134-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/06/2022"
+fecha: "2022-06-21"
 consultante: "Méndez Fonseca Floribel"
 institucion: "Instituto Nacional de Estadísticas y Censos"
 materia: "Código de Trabajo"

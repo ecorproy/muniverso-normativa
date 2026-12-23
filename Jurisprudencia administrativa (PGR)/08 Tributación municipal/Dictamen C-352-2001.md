@@ -1,7 +1,7 @@
 ---
 numero: "C-352-2001"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/12/2001"
+fecha: "2001-12-19"
 consultante: "Alberto Dent Zeledón"
 institucion: "Ministerio de Hacienda"
 materia: "Tributación municipal"

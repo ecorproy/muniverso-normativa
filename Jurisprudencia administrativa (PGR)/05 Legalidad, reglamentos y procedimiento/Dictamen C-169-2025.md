@@ -1,7 +1,7 @@
 ---
 numero: "C-169-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/08/2025"
+fecha: "2025-08-06"
 consultante: "André Tinoco Arnoldo"
 institucion: "Ministerio de Relaciones Exteriores"
 materia: "Legalidad, reglamentos y procedimiento"

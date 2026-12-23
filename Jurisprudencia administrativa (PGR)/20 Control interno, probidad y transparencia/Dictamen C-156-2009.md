@@ -1,7 +1,7 @@
 ---
 numero: "C-156-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/06/2009"
+fecha: "2009-06-01"
 consultante: "Alfredo Araya Leandro"
 institucion: "Municipalidad de Cartago"
 materia: "Control interno, probidad y transparencia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-295-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/07/2020"
+fecha: "2020-07-24"
 consultante: "Mora Castellanos Ana Patricia"
 institucion: "Instituto Nacional de las Mujeres"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

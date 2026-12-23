@@ -1,7 +1,7 @@
 ---
 numero: "C-345-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/10/2014"
+fecha: "2014-10-20"
 consultante: "Emilce León Céspedes"
 institucion: "Municipalidad de Guácimo"
 materia: "Ordenamiento territorial y urbanismo"

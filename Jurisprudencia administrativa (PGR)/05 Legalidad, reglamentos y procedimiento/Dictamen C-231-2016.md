@@ -1,7 +1,7 @@
 ---
 numero: "C-231-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/11/2016"
+fecha: "2016-11-04"
 consultante: "Chinchilla Sánchez Geovanny"
 institucion: "Municipalidad de Flores"
 materia: "Legalidad, reglamentos y procedimiento"

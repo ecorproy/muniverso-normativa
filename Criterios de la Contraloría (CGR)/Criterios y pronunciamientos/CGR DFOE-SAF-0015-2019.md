@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-SAF-0015-2019"
 tipo: "Criterios y pronunciamientos"
-fecha: "10/01/2019"
+fecha: "2019-01-10"
 publicacion: "13/01/2019"
 emisor: "Contraloría General de la República, AREA FISC. SIST.  ADM. FINAN. DE LA REP."
 institucion: "INSTITUTO COSTARRICENSE DE ACUEDUCTOS Y ALCANTARILLADOS (AYA)"
@@ -10,6 +10,7 @@ asunto: "EMISION DE CRITERIO SOBRE LA APLICACION DEL ARTICULO 10 DEL REGLAMENTO 
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2019/SIGYD_D/SIGYD_D_2019000282.pdf"
 sigyd: "SIGYD_D_2019000282"
 corriente: "criterio general"
+clase: "criterio"
 descargado: "2026-12-22"
 ---
 # Criterios y pronunciamientos DFOE-SAF-0015-2019 de la Contraloría General de la República

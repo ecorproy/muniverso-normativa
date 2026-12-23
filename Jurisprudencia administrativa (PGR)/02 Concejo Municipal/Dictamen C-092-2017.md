@@ -1,7 +1,7 @@
 ---
 numero: "C-092-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/05/2017"
+fecha: "2017-05-03"
 consultante: "Gabriela Vargas Aguilar"
 institucion: "Municipalidad de Santo Domingo"
 materia: "Concejo Municipal"

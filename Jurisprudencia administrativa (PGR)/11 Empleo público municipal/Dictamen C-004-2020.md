@@ -1,7 +1,7 @@
 ---
 numero: "C-004-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/01/2020"
+fecha: "2020-01-09"
 consultante: "Vega Villalobos Manuel"
 institucion: "Consejo de Transporte Público"
 materia: "Empleo público municipal"

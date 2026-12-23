@@ -1,7 +1,7 @@
 ---
 numero: "C-027-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/02/2026"
+fecha: "2026-02-02"
 consultante: "Lucke Bolaños Rudolf"
 institucion: "Ministerio de Hacienda"
 materia: "Presupuesto municipal"

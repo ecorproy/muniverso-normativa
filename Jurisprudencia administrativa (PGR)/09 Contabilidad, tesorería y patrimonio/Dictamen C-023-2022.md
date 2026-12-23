@@ -1,7 +1,7 @@
 ---
 numero: "C-023-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/02/2022"
+fecha: "2022-02-07"
 consultante: "Auditor interno de Parrita"
 institucion: "Municipalidad de Parrita"
 materia: "Bienes públicos y permiso de uso"

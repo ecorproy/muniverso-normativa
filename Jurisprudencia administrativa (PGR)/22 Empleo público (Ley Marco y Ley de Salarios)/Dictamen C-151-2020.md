@@ -1,7 +1,7 @@
 ---
 numero: "C-151-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/04/2020"
+fecha: "2020-04-24"
 consultante: "Solórzano Campos Keylor Julián"
 institucion: "Municipalidad de Nicoya"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

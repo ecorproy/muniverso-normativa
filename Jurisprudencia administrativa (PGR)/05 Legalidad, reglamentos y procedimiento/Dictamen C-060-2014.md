@@ -1,7 +1,7 @@
 ---
 numero: "C-060-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/02/2014"
+fecha: "2014-02-27"
 consultante: "Chinchilla Fallas Roxana"
 institucion: "Municipalidad de Poás"
 materia: "Legalidad, reglamentos y procedimiento"

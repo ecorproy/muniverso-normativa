@@ -1,7 +1,7 @@
 ---
 numero: "C-152-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/07/2025"
+fecha: "2025-07-14"
 consultante: "Salazar Rodríguez Alberto Hamer"
 institucion: "Fundación para el desarrollo ecológico y del medio ambiente de los potreros de puax"
 materia: "Concejo Municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-263-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/09/2019"
+fecha: "2019-09-16"
 consultante: "Ileana Acuña J."
 institucion: "Municipalidad de San José"
 materia: "Empleo público municipal"

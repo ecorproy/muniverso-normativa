@@ -1,7 +1,7 @@
 ---
 numero: "C-314-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/12/2018"
+fecha: "2018-12-14"
 consultante: "Dalia María Pérez Ruiz"
 institucion: "Municipalidad de Zarcero"
 materia: "Empleo público municipal"

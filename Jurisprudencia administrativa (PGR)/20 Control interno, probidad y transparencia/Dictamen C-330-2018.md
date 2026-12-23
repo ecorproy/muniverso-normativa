@@ -1,7 +1,7 @@
 ---
 numero: "C-330-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/12/2018"
+fecha: "2018-12-20"
 consultante: "Mario González Salazar"
 institucion: "Municipalidad de Santa Bárbara"
 materia: "Control interno, probidad y transparencia"

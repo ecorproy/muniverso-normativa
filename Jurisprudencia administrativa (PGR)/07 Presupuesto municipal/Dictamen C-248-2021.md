@@ -1,7 +1,7 @@
 ---
 numero: "C-248-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/08/2021"
+fecha: "2021-08-26"
 consultante: "Villegas Valverde Elián"
 institucion: "Ministerio de Hacienda"
 materia: "Presupuesto municipal"

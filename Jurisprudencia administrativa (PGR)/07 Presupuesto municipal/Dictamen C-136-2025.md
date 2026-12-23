@@ -1,7 +1,7 @@
 ---
 numero: "C-136-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/06/2025"
+fecha: "2025-06-30"
 consultante: "Hasbum Camacho Alfredo"
 institucion: "Instituto Nacional de Aprendizaje"
 materia: "Presupuesto municipal"

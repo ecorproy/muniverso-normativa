@@ -1,7 +1,7 @@
 ---
 numero: "C-261-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/10/2018"
+fecha: "2018-10-16"
 consultante: "Édgar Mora Altamirano"
 institucion: "Ministerio de Educación Pública"
 materia: "Legalidad, reglamentos y procedimiento"

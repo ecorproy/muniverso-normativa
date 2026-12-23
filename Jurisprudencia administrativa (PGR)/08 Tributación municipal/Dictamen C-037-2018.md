@@ -1,7 +1,7 @@
 ---
 numero: "C-037-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/02/2018"
+fecha: "2018-02-23"
 consultante: "Helio Fallas V."
 institucion: "Ministerio de Hacienda"
 materia: "Tributación municipal"

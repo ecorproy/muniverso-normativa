@@ -1,7 +1,7 @@
 ---
 numero: "C-157-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/07/2016"
+fecha: "2016-07-18"
 consultante: "Chacón Arias Virginia"
 institucion: "Archivo Nacional"
 materia: "Alcaldía"

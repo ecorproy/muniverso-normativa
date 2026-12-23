@@ -1,7 +1,7 @@
 ---
 numero: "C-217-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/10/2025"
+fecha: "2025-10-27"
 consultante: "López López Diego"
 institucion: "Municipalidad de Moravia"
 materia: "Autonomía y régimen municipal"

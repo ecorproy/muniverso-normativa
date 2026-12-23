@@ -1,7 +1,7 @@
 ---
 numero: "C-090-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/05/2023"
+fecha: "2023-05-08"
 consultante: "Arias Varela Julián"
 institucion: "Programa Integral de Mercadeo Agropecuario"
 materia: "Código de Trabajo"

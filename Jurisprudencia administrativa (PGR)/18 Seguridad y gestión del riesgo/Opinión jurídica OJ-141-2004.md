@@ -1,7 +1,7 @@
 ---
 numero: "OJ-141-2004"
 tipo: "Opinión jurídica de la Procuraduría General de la República"
-fecha: "03/11/2004"
+fecha: "2004-11-03"
 consultante: "Ronaldo Alfaro García"
 institucion: "Asamblea Legislativa"
 materia: "Seguridad y gestión del riesgo"

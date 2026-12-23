@@ -1,7 +1,7 @@
 ---
 numero: "C-034-1999"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/02/1999"
+fecha: "1999-02-05"
 consultante: "Alexander Salas Araya"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Legalidad, reglamentos y procedimiento"

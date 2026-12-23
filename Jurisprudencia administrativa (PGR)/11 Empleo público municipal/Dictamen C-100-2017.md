@@ -1,7 +1,7 @@
 ---
 numero: "C-100-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/05/2017"
+fecha: "2017-05-18"
 consultante: "Msc. Gilberto Monge Pizarro"
 institucion: "Municipalidad de Mora"
 materia: "Empleo público municipal"

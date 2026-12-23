@@ -1,7 +1,7 @@
 ---
 numero: "C-001-1990"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/01/1990"
+fecha: "1990-01-08"
 consultante: "Córdoba Jarquín Francisco"
 institucion: "Servicio Nacional de Electricidad"
 materia: "Código de Trabajo"

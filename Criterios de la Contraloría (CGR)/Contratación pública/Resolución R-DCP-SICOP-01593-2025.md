@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-01593-2025"
 tipo: "Resolución de la División de Contratación Pública (recurso de objeción, SICOP)"
-fecha: "26/08/2025"
+fecha: "2025-08-26"
 hora: "15:13"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Consejo Nacional de Producción"

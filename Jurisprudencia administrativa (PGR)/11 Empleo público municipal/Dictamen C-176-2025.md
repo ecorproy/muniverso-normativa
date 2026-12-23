@@ -1,7 +1,7 @@
 ---
 numero: "C-176-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/08/2025"
+fecha: "2025-08-11"
 consultante: "Sánchez Hernández Leonardo"
 institucion: "Ministerio de Educación Pública"
 materia: "Empleo público municipal"

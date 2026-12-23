@@ -1,7 +1,7 @@
 ---
 numero: "C-196-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/11/2026"
+fecha: "2026-11-02"
 consultante: "Umaña Villalobos Randall"
 institucion: "Instituto Nacional de las Mujeres"
 materia: "Autonomía y régimen municipal"

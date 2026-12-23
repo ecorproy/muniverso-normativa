@@ -1,7 +1,7 @@
 ---
 numero: "C-097-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/03/2006"
+fecha: "2006-03-07"
 consultante: "Guillermo Quesada Q."
 institucion: "Banco Crédito Agrícola de Cartago"
 materia: "Control interno, probidad y transparencia"

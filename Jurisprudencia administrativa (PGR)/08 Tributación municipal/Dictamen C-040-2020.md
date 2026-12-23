@@ -1,7 +1,7 @@
 ---
 numero: "C-040-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/02/2020"
+fecha: "2020-02-05"
 consultante: "Regidor Barboza Harys"
 institucion: "Instituto de Desarrollo Rural"
 materia: "Tributación municipal"

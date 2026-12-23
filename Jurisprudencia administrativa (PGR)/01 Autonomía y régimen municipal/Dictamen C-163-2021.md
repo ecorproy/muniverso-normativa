@@ -1,7 +1,7 @@
 ---
 numero: "C-163-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/06/2021"
+fecha: "2021-06-09"
 consultante: "Hernández Méndez Mercedes"
 institucion: "Municipalidad de Barva"
 materia: "Autonomía y régimen municipal"

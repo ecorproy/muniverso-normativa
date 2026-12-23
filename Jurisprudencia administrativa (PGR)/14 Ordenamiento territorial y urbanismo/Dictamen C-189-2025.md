@@ -1,7 +1,7 @@
 ---
 numero: "C-189-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/09/2025"
+fecha: "2025-09-15"
 consultante: "Hidalgo Cortés Dagoberto"
 institucion: "Banco Hipotecario de la Vivienda"
 materia: "Ordenamiento territorial y urbanismo"

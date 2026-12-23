@@ -1,7 +1,7 @@
 ---
 numero: "C-181-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/06/2021"
+fecha: "2021-06-25"
 consultante: "Garro Arias Freddy"
 institucion: "Municipalidad de Parrita"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-275-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/09/2019"
+fecha: "2019-09-19"
 consultante: "Valerio Hernández Cinthya"
 institucion: "Municipalidad de Barva"
 materia: "Concejo Municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-059-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/02/2019"
+fecha: "2019-02-28"
 consultante: "Salas Peraza Daniel"
 institucion: "Ministerio de Salud"
 materia: "Control interno, probidad y transparencia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-136-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/06/2012"
+fecha: "2012-06-01"
 consultante: "Elvis Lawson Villafuerte"
 institucion: "Municipalidad de Matina"
 materia: "Tributación municipal"

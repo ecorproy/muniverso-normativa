@@ -1,7 +1,7 @@
 ---
 numero: "C-135-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/05/2012"
+fecha: "2012-05-31"
 consultante: "Félix Delgado"
 institucion: "Banco Central de Costa Rica"
 materia: "Servicios municipales"

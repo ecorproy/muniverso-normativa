@@ -1,7 +1,7 @@
 ---
 numero: "C-145-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/05/2019"
+fecha: "2019-05-29"
 consultante: "Aguilar Gatjens Wilberth Martín"
 institucion: "Municipalidad de Atenas"
 materia: "Empleo público municipal"

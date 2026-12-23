@@ -1,7 +1,7 @@
 ---
 numero: "C-101-1992"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/06/1992"
+fecha: "1992-06-24"
 consultante: "Mora V. Rodolfo"
 institucion: "Banco Hipotecario de la Vivienda"
 materia: "Tributación municipal"

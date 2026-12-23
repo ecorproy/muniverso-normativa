@@ -1,7 +1,7 @@
 ---
 numero: "C-182-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/08/2011"
+fecha: "2011-08-04"
 consultante: "Eugenia Vargas Gurdián"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Planificación y participación ciudadana"

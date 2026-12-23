@@ -1,7 +1,7 @@
 ---
 numero: "C-156-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/08/2023"
+fecha: "2023-08-24"
 consultante: "Porras Arguedas Karen"
 institucion: "Unión Nacional de Gobiernos Locales"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-127-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/06/2018"
+fecha: "2018-06-08"
 consultante: "Castañeda Avellán Donaldo"
 institucion: "Municipalidad de Liberia"
 materia: "Desarrollo social, cultura y deporte"

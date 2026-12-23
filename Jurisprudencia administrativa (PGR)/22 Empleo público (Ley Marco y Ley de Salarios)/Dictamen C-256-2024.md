@@ -1,7 +1,7 @@
 ---
 numero: "C-256-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/11/2024"
+fecha: "2024-11-11"
 consultante: "Benavides Vílchez Edgar Allan"
 institucion: "Empresa de Servicios Públicos de Heredia"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

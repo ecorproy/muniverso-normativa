@@ -1,7 +1,7 @@
 ---
 numero: "C-195-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/09/2024"
+fecha: "2024-09-05"
 consultante: "Soler Rubio Marcel"
 institucion: "Municipalidad de Montes de Oca"
 materia: "Infraestructura vial y obra pública"

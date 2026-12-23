@@ -1,7 +1,7 @@
 ---
 numero: "C-210-1998"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/10/1998"
+fecha: "1998-10-09"
 consultante: "Pereira Esteban Carlos"
 institucion: "Consejo de Seguridad Vial"
 materia: "Código de Trabajo"

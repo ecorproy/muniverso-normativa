@@ -1,7 +1,7 @@
 ---
 numero: "C-143-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/08/2026"
+fecha: "2026-08-19"
 consultante: "Torres Núñez Eduardo Francisco"
 institucion: "Comité Cantonal de Deportes y Recreación de Grecia"
 materia: "Autonomía y régimen municipal"

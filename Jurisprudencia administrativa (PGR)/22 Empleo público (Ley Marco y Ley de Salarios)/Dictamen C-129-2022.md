@@ -1,7 +1,7 @@
 ---
 numero: "C-129-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/06/2022"
+fecha: "2022-06-10"
 consultante: "Zamora Chavarría Eugenia María"
 institucion: "Tribunal Supremo de Elecciones"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

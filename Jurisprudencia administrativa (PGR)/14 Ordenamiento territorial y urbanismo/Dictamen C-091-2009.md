@@ -1,7 +1,7 @@
 ---
 numero: "C-091-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/03/2009"
+fecha: "2009-03-30"
 consultante: "Carlos Matías Gonzaga Martínez"
 institucion: "Municipalidad de La Cruz"
 materia: "Ordenamiento territorial y urbanismo"

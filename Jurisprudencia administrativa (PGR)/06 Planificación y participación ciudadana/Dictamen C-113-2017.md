@@ -1,7 +1,7 @@
 ---
 numero: "C-113-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/05/2017"
+fecha: "2017-05-31"
 consultante: "Viales Padilla Julio Alexander"
 institucion: "Municipalidad de Liberia"
 materia: "Planificación y participación ciudadana"

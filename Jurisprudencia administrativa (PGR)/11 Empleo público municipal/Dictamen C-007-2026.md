@@ -1,7 +1,7 @@
 ---
 numero: "C-007-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/01/2026"
+fecha: "2026-01-12"
 consultante: "Lücke Bolaños Rudolf"
 institucion: "Ministerio de Hacienda"
 materia: "Empleo público municipal"

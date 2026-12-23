@@ -1,7 +1,7 @@
 ---
 numero: "C-429-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/11/2020"
+fecha: "2020-11-02"
 consultante: "Guillén Villalobos Sandra"
 institucion: "Junta Administrativa de Cementerios de Goicoechea"
 materia: "Autonomía y régimen municipal"

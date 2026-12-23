@@ -1,7 +1,7 @@
 ---
 numero: "C-165-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/08/2022"
+fecha: "2022-08-10"
 consultante: "Vargas Segura Gricelda"
 institucion: "Municipalidad de Cañas"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

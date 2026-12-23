@@ -1,7 +1,7 @@
 ---
 numero: "C-276-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/09/2014"
+fecha: "2014-09-05"
 consultante: "Oscar Enrique Barrionuevo Chen"
 institucion: "Municipalidad de Alvarado"
 materia: "Autonomía y régimen municipal"

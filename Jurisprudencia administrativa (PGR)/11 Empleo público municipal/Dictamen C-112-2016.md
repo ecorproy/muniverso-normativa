@@ -1,7 +1,7 @@
 ---
 numero: "C-112-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/05/2016"
+fecha: "2016-05-12"
 consultante: "Karleny Salas Solano"
 institucion: "Municipalidad de Turrialba"
 materia: "Empleo público municipal"

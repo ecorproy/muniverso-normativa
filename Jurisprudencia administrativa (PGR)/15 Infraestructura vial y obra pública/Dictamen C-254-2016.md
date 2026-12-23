@@ -1,7 +1,7 @@
 ---
 numero: "C-254-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/12/2016"
+fecha: "2016-12-01"
 consultante: "Juan Pablo Barquero Sánchez"
 institucion: "Municipalidad de Tilarán"
 materia: "Infraestructura vial y obra pública"

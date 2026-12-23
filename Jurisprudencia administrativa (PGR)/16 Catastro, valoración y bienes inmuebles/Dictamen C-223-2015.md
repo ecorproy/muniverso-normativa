@@ -1,7 +1,7 @@
 ---
 numero: "C-223-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/08/2015"
+fecha: "2015-08-19"
 consultante: "Rodríguez Barquero Ricardo"
 institucion: "Instituto de Desarrollo Rural"
 materia: "Catastro, valoración y bienes inmuebles"

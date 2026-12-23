@@ -1,7 +1,7 @@
 ---
 numero: "C-192-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/07/2015"
+fecha: "2015-07-24"
 consultante: "Ana Virginia Arce León"
 institucion: "Municipalidad de Heredia"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-242-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/11/2016"
+fecha: "2016-11-10"
 consultante: "Mario González Salazar"
 institucion: "Municipalidad de Santa Bárbara"
 materia: "Autonomía y régimen municipal"

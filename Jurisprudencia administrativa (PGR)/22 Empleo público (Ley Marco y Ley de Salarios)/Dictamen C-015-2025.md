@@ -1,7 +1,7 @@
 ---
 numero: "C-015-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/01/2025"
+fecha: "2025-01-27"
 consultante: "Zamora Chavarría Eugenia María"
 institucion: "Tribunal Supremo de Elecciones"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

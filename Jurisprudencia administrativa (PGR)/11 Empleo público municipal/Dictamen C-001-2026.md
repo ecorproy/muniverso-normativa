@@ -1,7 +1,7 @@
 ---
 numero: "C-001-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/01/2026"
+fecha: "2026-01-05"
 consultante: "Montero Ramírez Laura"
 institucion: "Compañía Nacional de Fuerza y Luz S.A."
 materia: "Empleo público municipal"

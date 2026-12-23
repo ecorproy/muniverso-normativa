@@ -1,7 +1,7 @@
 ---
 numero: "C-440-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/11/2020"
+fecha: "2020-11-09"
 consultante: "Rojas Jiménez Dennia del Pilar"
 institucion: "Municipalidad de Zarcero"
 materia: "Concejo Municipal"

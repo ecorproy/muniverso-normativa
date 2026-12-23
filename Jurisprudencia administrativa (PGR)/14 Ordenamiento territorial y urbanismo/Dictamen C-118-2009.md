@@ -1,7 +1,7 @@
 ---
 numero: "C-118-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/05/2009"
+fecha: "2009-05-04"
 consultante: "Marcela Guzmán Calderón"
 institucion: "Municipalidad de San Isidro de Heredia"
 materia: "Ordenamiento territorial y urbanismo"

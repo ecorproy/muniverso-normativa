@@ -1,7 +1,7 @@
 ---
 numero: "C-162-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/06/2015"
+fecha: "2015-06-23"
 consultante: "Rafael Ángel Rodríguez Castro"
 institucion: "Municipalidad de Puntarenas"
 materia: "Ordenamiento territorial y urbanismo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-190-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/09/2024"
+fecha: "2024-09-04"
 consultante: "Montero Arce Kattya"
 institucion: "Concejo Municipal de Distrito de Lepanto"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

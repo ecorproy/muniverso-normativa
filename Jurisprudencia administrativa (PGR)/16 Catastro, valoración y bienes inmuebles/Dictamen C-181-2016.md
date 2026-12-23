@@ -1,7 +1,7 @@
 ---
 numero: "C-181-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/08/2016"
+fecha: "2016-08-31"
 consultante: "Hernández Cortés Juan Pablo"
 institucion: "Municipalidad de Moravia"
 materia: "Catastro, valoración y bienes inmuebles"

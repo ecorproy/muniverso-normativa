@@ -1,7 +1,7 @@
 ---
 numero: "C-276-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/12/2022"
+fecha: "2022-12-14"
 consultante: "Díaz Quintana Natalia"
 institucion: "Ministerio de la Presidencia"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

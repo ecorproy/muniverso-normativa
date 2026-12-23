@@ -1,7 +1,7 @@
 ---
 numero: "C-031-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/02/2026"
+fecha: "2026-02-12"
 consultante: "Pérez Soto José Rolando"
 institucion: "Municipalidad de Zarcero"
 materia: "Contabilidad, tesorería y patrimonio"

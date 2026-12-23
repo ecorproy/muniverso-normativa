@@ -1,7 +1,7 @@
 ---
 numero: "C-120-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/06/2025"
+fecha: "2025-06-16"
 consultante: "Munive Angermüller Mary Dennise"
 institucion: "Consejo Nacional de la Persona Adulta Mayor"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

@@ -1,7 +1,7 @@
 ---
 numero: "C-245-2001"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/09/2001"
+fecha: "2001-09-13"
 consultante: "Roberto Rojas López"
 institucion: "Ministerio de Relaciones Exteriores"
 materia: "Contabilidad, tesorería y patrimonio"

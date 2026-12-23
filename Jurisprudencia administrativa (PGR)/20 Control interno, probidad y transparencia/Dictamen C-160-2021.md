@@ -1,7 +1,7 @@
 ---
 numero: "C-160-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/06/2021"
+fecha: "2021-06-07"
 consultante: "Hernández Camacho Alexander"
 institucion: "Colegio Universitario de Cartago"
 materia: "Control interno, probidad y transparencia"

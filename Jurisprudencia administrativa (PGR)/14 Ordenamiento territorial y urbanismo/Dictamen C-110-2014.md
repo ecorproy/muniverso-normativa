@@ -1,7 +1,7 @@
 ---
 numero: "C-110-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/03/2014"
+fecha: "2014-03-28"
 consultante: "Calderón Solano Yesenia"
 institucion: "Instituto Costarricense de Acueductos y Alcantarillados"
 materia: "Ordenamiento territorial y urbanismo"

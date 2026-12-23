@@ -1,7 +1,7 @@
 ---
 numero: "C-045-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/02/2012"
+fecha: "2012-02-20"
 consultante: "Allan Benavides Vílchez"
 institucion: "Empresa de Servicios Públicos de Heredia"
 materia: "Seguridad y gestión del riesgo"

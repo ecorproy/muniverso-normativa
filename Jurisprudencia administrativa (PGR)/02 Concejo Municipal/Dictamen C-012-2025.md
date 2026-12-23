@@ -1,7 +1,7 @@
 ---
 numero: "C-012-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/01/2025"
+fecha: "2025-01-27"
 consultante: "Bogantes Cabezas Eric"
 institucion: "Autoridad Reguladora de los Servicios Públicos"
 materia: "Concejo Municipal"

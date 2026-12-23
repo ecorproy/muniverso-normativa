@@ -1,7 +1,7 @@
 ---
 numero: "C-076-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/05/2026"
+fecha: "2026-05-15"
 consultante: "Arias Aguilar Marvin"
 institucion: "Banco Nacional de Costa Rica"
 materia: "Empleo público municipal"

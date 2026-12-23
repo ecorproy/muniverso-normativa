@@ -1,7 +1,7 @@
 ---
 numero: "C-077-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/04/2016"
+fecha: "2016-04-18"
 consultante: "Rugama Morales Enoc"
 institucion: "Municipalidad de Osa"
 materia: "Licencias comerciales y desarrollo económico"

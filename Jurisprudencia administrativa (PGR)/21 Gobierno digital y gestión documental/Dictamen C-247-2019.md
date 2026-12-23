@@ -1,7 +1,7 @@
 ---
 numero: "C-247-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/09/2019"
+fecha: "2019-09-02"
 consultante: "Chinchilla Sánchez Giovanny"
 institucion: "Municipalidad de Flores"
 materia: "Gobierno digital y gestión documental"

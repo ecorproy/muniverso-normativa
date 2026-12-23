@@ -1,7 +1,7 @@
 ---
 numero: "C-175-2001"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/06/2001"
+fecha: "2001-06-19"
 consultante: "Leonel Baruch"
 institucion: "Ministerio de Hacienda"
 materia: "Legalidad, reglamentos y procedimiento"

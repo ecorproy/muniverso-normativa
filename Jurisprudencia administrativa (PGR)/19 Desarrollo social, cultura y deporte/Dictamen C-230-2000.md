@@ -1,7 +1,7 @@
 ---
 numero: "C-230-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/09/2000"
+fecha: "2000-09-22"
 consultante: "Roxana Víquez Salazar"
 institucion: "Instituto Mixto de Ayuda Social"
 materia: "Desarrollo social, cultura y deporte"

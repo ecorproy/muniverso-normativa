@@ -1,7 +1,7 @@
 ---
 numero: "C-100-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/05/2023"
+fecha: "2023-05-10"
 consultante: "Gutiérrez Rojas Rafael"
 institucion: "Sistema Nacional de Áreas de Conservación"
 materia: "Ordenamiento territorial y urbanismo"

@@ -1,7 +1,7 @@
 ---
 numero: "R-DCA-00746-2021"
 tipo: "Resolución de la División de Contratación Administrativa (recursos de apelación)"
-fecha: "06/07/2021"
+fecha: "2021-07-06"
 hora: "07:56"
 emisor: "Contraloría General de la República, División de Contratación Administrativa"
 institucion: "Caja Costarricense de Seguro Social"

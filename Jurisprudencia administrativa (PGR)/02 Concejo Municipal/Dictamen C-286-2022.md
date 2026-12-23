@@ -1,7 +1,7 @@
 ---
 numero: "C-286-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/12/2022"
+fecha: "2022-12-20"
 consultante: "Artavia González Lineth"
 institucion: "Municipalidad de San Pablo"
 materia: "Concejo Municipal"

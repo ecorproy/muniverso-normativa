@@ -1,7 +1,7 @@
 ---
 numero: "C-077-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/04/2017"
+fecha: "2017-04-17"
 consultante: "Rolando Méndez Soto"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Empleo público municipal"

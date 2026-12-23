@@ -1,7 +1,7 @@
 ---
 numero: "C-238-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/11/2023"
+fecha: "2023-11-22"
 consultante: "Barquero Castro Jean Carlo"
 institucion: "Municipalidad de Sarchí"
 materia: "Autonomía y régimen municipal"

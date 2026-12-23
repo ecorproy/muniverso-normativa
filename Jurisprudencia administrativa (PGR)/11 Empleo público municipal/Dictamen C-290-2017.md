@@ -1,7 +1,7 @@
 ---
 numero: "C-290-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/12/2017"
+fecha: "2017-12-11"
 consultante: "Víctor López Villalobos"
 institucion: "Municipalidad de Tilarán"
 materia: "Empleo público municipal"

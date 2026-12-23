@@ -1,7 +1,7 @@
 ---
 numero: "C-145-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/05/2008"
+fecha: "2008-05-05"
 consultante: "Guillermo Zúñiga Chaves"
 institucion: "Ministerio de Hacienda"
 materia: "Tributación municipal"

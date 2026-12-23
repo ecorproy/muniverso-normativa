@@ -1,7 +1,7 @@
 ---
 numero: "C-117-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/07/2026"
+fecha: "2026-07-23"
 consultante: "Vargas Santamaría Martín"
 institucion: "Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica"
 materia: "Legalidad, reglamentos y procedimiento"

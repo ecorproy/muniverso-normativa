@@ -1,7 +1,7 @@
 ---
 numero: "C-045-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/03/2022"
+fecha: "2022-03-01"
 consultante: "Bolaños Aguilar María"
 institucion: "Colegio de profesionales en Nutrición de Costa Rica"
 materia: "Legalidad, reglamentos y procedimiento"

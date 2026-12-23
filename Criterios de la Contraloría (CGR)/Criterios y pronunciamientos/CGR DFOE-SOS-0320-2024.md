@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-SOS-0320-2024"
 tipo: "Criterios y pronunciamientos"
-fecha: "17/06/2024"
+fecha: "2024-06-17"
 publicacion: "20/06/2024"
 emisor: "Contraloría General de la República, Área de Fiscalización para el Desarrollo Sostenible"
 institucion: "ASAMBLEA LEGISLATIVA"
@@ -10,6 +10,7 @@ asunto: "EMISION DE CRITERIO SOLICITADO SOBRE LA NATURALEZA JURIDICA DE LOS FOND
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2024/SIGYD_D/SIGYD_D_2024011948.pdf"
 sigyd: "SIGYD_D_2024011948"
 corriente: "criterio general"
+clase: "criterio"
 descargado: "2026-12-23"
 ---
 # Criterios y pronunciamientos DFOE-SOS-0320-2024 de la Contraloría General de la República

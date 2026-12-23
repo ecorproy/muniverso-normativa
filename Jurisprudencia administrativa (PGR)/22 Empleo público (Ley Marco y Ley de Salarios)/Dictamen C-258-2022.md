@@ -1,7 +1,7 @@
 ---
 numero: "C-258-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/11/2022"
+fecha: "2022-11-22"
 consultante: "Arroyo Herrera Iris"
 institucion: "Municipalidad de Puriscal"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

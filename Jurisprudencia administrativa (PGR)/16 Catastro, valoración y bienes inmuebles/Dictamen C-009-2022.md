@@ -1,7 +1,7 @@
 ---
 numero: "C-009-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/01/2022"
+fecha: "2022-01-14"
 consultante: "Soto Herrera Humberto"
 institucion: "Municipalidad de Alajuela"
 materia: "Catastro, valoración y bienes inmuebles"

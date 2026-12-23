@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-SOS-0713 (19019)-2023"
 tipo: "Criterio de la Contraloría General de la República sobre proyecto de ley"
-fecha: "22/12/2023"
+fecha: "2023-12-22"
 emisor: "División de Fiscalización Operativa y Evaluativa"
 institucion: "Asamblea Legislativa"
 materia: "Sector eléctrico"

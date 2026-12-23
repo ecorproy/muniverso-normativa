@@ -1,7 +1,7 @@
 ---
 numero: "C-179-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/06/2019"
+fecha: "2019-06-25"
 consultante: "Rodríguez Quesada Cinthya"
 institucion: "Concejo Municipal de Distrito de Cóbano"
 materia: "Ordenamiento territorial y urbanismo"

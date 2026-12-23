@@ -1,7 +1,7 @@
 ---
 numero: "C-252-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/11/2016"
+fecha: "2016-11-29"
 consultante: "Msc. Ana Isabel Solano Brenes"
 institucion: "Banco Nacional de Costa Rica"
 materia: "Legalidad, reglamentos y procedimiento"

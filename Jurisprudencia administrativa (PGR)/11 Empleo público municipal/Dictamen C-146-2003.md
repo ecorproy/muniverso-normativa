@@ -1,7 +1,7 @@
 ---
 numero: "C-146-2003"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/05/2003"
+fecha: "2003-05-26"
 consultante: "Guillermo Hernández Ramírez"
 institucion: "Instituto Costarricense sobre Drogas"
 materia: "Empleo público municipal"

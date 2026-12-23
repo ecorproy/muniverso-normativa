@@ -1,7 +1,7 @@
 ---
 numero: "C-235-1988"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/11/1988"
+fecha: "1988-11-28"
 consultante: "Miriam Calvo Quesada"
 institucion: "Dirección Nacional de Comunicaciones"
 materia: "Gobierno digital y gestión documental"

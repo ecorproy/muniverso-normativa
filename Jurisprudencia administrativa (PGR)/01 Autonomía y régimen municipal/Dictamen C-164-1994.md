@@ -1,7 +1,7 @@
 ---
 numero: "C-164-1994"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/10/1994"
+fecha: "1994-10-31"
 consultante: "Vargas Brenes Rafael Angel"
 institucion: "Municipalidad de Goicoechea"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-111-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/05/2015"
+fecha: "2015-05-12"
 consultante: "Chinchilla Sánchez Geovanny"
 institucion: "Municipalidad de Flores"
 materia: "Gobierno digital y gestión documental"

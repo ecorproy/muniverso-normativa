@@ -1,7 +1,7 @@
 ---
 numero: "C-046-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/03/2023"
+fecha: "2023-03-13"
 consultante: "Zúñiga Hernández Guisella"
 institucion: "Municipalidad de Cartago"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

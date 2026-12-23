@@ -1,7 +1,7 @@
 ---
 numero: "C-030-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/02/2026"
+fecha: "2026-02-09"
 consultante: "Fallas Jiménez Anthony"
 institucion: "Municipalidad de Montes de Oro"
 materia: "Empleo público municipal"

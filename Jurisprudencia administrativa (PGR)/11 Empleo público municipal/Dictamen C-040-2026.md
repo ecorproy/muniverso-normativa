@@ -1,7 +1,7 @@
 ---
 numero: "C-040-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/02/2026"
+fecha: "2026-02-20"
 consultante: "Mora Valverde Beatriz"
 institucion: "Municipalidad de Guácimo"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-267-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/09/2014"
+fecha: "2014-09-02"
 consultante: "Lozano Mackay Xenia"
 institucion: "Federación Occidental de Municipalidades de Alajuela"
 materia: "Autonomía y régimen municipal"

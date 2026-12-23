@@ -1,7 +1,7 @@
 ---
 numero: "C-049-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/02/2006"
+fecha: "2006-02-14"
 consultante: "Gabriel Esteban Alpizar Chaves"
 institucion: "Ministerio de Hacienda"
 materia: "Contabilidad, tesorería y patrimonio"

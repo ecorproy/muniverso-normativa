@@ -1,7 +1,7 @@
 ---
 numero: "C-390-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/10/2008"
+fecha: "2008-10-28"
 consultante: "Francisco Ibarra Arana, MAE"
 institucion: "Junta de Protección Social"
 materia: "Legalidad, reglamentos y procedimiento"

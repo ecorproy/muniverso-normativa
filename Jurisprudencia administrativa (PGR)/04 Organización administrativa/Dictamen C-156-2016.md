@@ -1,7 +1,7 @@
 ---
 numero: "C-156-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/07/2016"
+fecha: "2016-07-15"
 consultante: "Ginneth Bolaños Arguedas"
 institucion: "Municipalidad de Palmares"
 materia: "Organización administrativa"

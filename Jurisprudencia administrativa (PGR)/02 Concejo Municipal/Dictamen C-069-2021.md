@@ -1,7 +1,7 @@
 ---
 numero: "C-069-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/03/2021"
+fecha: "2021-03-09"
 consultante: "Calvo Sánchez Marisol"
 institucion: "Concejo Municipal de Moravia"
 materia: "Concejo Municipal"

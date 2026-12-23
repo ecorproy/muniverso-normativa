@@ -1,7 +1,7 @@
 ---
 numero: "C-393-1984"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/12/1984"
+fecha: "1984-12-17"
 consultante: "Rodríguez Calderón Danilo"
 institucion: "Colegio Universitario de Puntarenas"
 materia: "Presupuesto municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-099-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/04/2015"
+fecha: "2015-04-23"
 consultante: "Sáenz Madrigal María del Rocío"
 institucion: "Caja Costarricense de Seguro Social"
 materia: "Empleo público municipal"

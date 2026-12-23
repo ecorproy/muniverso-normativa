@@ -1,7 +1,7 @@
 ---
 numero: "C-247-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/06/2020"
+fecha: "2020-06-29"
 consultante: "Chinchilla Fallas Roxana"
 institucion: "Municipalidad de Poás"
 materia: "Legalidad, reglamentos y procedimiento"

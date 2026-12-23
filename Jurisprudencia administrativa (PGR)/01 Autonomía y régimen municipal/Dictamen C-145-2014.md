@@ -1,7 +1,7 @@
 ---
 numero: "C-145-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/05/2014"
+fecha: "2014-05-12"
 consultante: "Vargas Chavarría Luis Ángel"
 institucion: "Municipalidad de Santa Ana"
 materia: "Autonomía y régimen municipal"

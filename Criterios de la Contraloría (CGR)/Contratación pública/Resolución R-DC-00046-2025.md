@@ -1,7 +1,7 @@
 ---
 numero: "R-DC-00046-2025"
 tipo: "Resolución del Despacho Contralor"
-fecha: "08/05/2025"
+fecha: "2025-05-08"
 hora: "14:30"
 emisor: "Contraloría General de la República, Despacho Contralor"
 institucion: "Instituto Costarricense de Electricidad"

@@ -1,7 +1,7 @@
 ---
 numero: "C-166-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/09/2023"
+fecha: "2023-09-04"
 consultante: "Arroyo Herrera Iris"
 institucion: "Municipalidad de Puriscal"
 materia: "Ordenamiento territorial y urbanismo"

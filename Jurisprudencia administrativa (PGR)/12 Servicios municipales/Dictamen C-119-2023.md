@@ -1,7 +1,7 @@
 ---
 numero: "C-119-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/06/2023"
+fecha: "2023-06-12"
 consultante: "Ronald Araya Solís"
 institucion: "Municipalidad de Zarcero"
 materia: "Servicios municipales"

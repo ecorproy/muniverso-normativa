@@ -1,7 +1,7 @@
 ---
 numero: "C-138-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/08/2026"
+fecha: "2026-08-17"
 consultante: "Guzmán Meza Beatriz"
 institucion: "Caja Costarricense de Seguro Social"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-193-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/10/2023"
+fecha: "2023-10-23"
 consultante: "Montero Arce Kattya"
 institucion: "Concejo Municipal del Distrito de Lepanto"
 materia: "Ordenamiento territorial y urbanismo"

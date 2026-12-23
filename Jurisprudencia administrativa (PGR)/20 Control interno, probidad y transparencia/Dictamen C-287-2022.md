@@ -1,7 +1,7 @@
 ---
 numero: "C-287-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/12/2022"
+fecha: "2022-12-20"
 consultante: "Arroyo Sánchez María"
 institucion: "Instituto Costarricense de Pesca y Acuicultura"
 materia: "Control interno, probidad y transparencia"

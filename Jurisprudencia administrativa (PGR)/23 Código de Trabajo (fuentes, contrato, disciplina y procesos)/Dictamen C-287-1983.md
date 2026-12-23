@@ -1,7 +1,7 @@
 ---
 numero: "C-287-1983"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/08/1983"
+fecha: "1983-08-28"
 consultante: "BIANCHINI GUZMAN GIOVANNA"
 institucion: "SinDefinir"
 materia: "Código de Trabajo"

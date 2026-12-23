@@ -1,7 +1,7 @@
 ---
 numero: "C-070-1988"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/04/1988"
+fecha: "1988-04-25"
 consultante: "Lic. Rolando Chacón Murillo"
 institucion: "Registro Nacional"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-091-1996"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/06/1996"
+fecha: "1996-06-12"
 consultante: "Vásquez Jiménez Félix A"
 institucion: "Municipalidad de Nicoya"
 materia: "Concejo Municipal"

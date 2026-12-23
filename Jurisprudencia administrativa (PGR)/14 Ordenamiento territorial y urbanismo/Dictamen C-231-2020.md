@@ -1,7 +1,7 @@
 ---
 numero: "C-231-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/06/2020"
+fecha: "2020-06-16"
 consultante: "Araya Solís Ronald"
 institucion: "Municipalidad de Zarcero"
 materia: "Ordenamiento territorial y urbanismo"

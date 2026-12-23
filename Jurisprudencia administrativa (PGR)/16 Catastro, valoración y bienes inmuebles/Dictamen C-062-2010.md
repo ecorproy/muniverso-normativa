@@ -1,7 +1,7 @@
 ---
 numero: "C-062-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/04/2010"
+fecha: "2010-04-12"
 consultante: "Guillermo Delgado Orozco"
 institucion: "Municipalidad de Pococí"
 materia: "Catastro, valoración y bienes inmuebles"

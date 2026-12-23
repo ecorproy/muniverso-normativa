@@ -1,7 +1,7 @@
 ---
 numero: "C-022-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/01/2014"
+fecha: "2014-01-22"
 consultante: "Calvo Calvo Jorge"
 institucion: "Municipalidad de Abangares"
 materia: "Empleo público municipal"

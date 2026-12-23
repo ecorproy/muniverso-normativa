@@ -1,7 +1,7 @@
 ---
 numero: "C-105-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/05/2011"
+fecha: "2011-05-17"
 consultante: "Teófilo de la Torre Argüello"
 institucion: "Ministerio de Ambiente, Energía y Telecomunicaciones"
 materia: "Autonomía y régimen municipal"

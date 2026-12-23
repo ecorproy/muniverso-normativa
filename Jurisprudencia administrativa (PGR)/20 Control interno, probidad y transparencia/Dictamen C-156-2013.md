@@ -1,7 +1,7 @@
 ---
 numero: "C-156-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/08/2013"
+fecha: "2013-08-09"
 consultante: "María Eugenia Barquero Paniagua"
 institucion: "Ministerio de Gobernación y Policía"
 materia: "Control interno, probidad y transparencia"

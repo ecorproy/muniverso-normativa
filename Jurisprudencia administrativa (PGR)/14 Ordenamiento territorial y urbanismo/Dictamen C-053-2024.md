@@ -1,7 +1,7 @@
 ---
 numero: "C-053-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/04/2024"
+fecha: "2024-04-01"
 consultante: "Alán Corea Luis Alonso"
 institucion: "Municipalidad de La Cruz"
 materia: "Ordenamiento territorial y urbanismo"

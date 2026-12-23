@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-02092-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de objeción)"
-fecha: "16/11/2026"
+fecha: "2026-11-16"
 hora: "11:30"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Ministerio de Seguridad Pública"

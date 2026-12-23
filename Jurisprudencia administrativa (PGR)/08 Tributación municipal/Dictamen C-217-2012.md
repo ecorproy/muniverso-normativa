@@ -1,7 +1,7 @@
 ---
 numero: "C-217-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/09/2012"
+fecha: "2012-09-20"
 consultante: "Araya Monge Johnny"
 institucion: "Municipalidad de San José"
 materia: "Tributación municipal"

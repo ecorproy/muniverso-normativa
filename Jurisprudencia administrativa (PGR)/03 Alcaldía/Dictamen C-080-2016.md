@@ -1,7 +1,7 @@
 ---
 numero: "C-080-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/04/2016"
+fecha: "2016-04-18"
 consultante: "Carlos G. Cantillo Álvarez"
 institucion: "Municipalidad de Carrillo"
 materia: "Alcaldía"

@@ -1,7 +1,7 @@
 ---
 numero: "C-168-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/08/2025"
+fecha: "2025-08-06"
 consultante: "Esquivel Villalobos Marta Elena"
 institucion: "Instituto Nacional de Estadísticas y Censos"
 materia: "Empleo público municipal"

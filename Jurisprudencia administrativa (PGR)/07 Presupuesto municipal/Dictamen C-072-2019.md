@@ -1,7 +1,7 @@
 ---
 numero: "C-072-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/03/2019"
+fecha: "2019-03-20"
 consultante: "José Luis Araya Alpízar"
 institucion: "Ministerio de Hacienda"
 materia: "Presupuesto municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-405-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/11/2008"
+fecha: "2008-11-11"
 consultante: "Virginia Chacón Arias"
 institucion: "Dirección General de Archivos Nacionales"
 materia: "Gobierno digital y gestión documental"

@@ -1,7 +1,7 @@
 ---
 numero: "C-047-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/02/2016"
+fecha: "2016-02-29"
 consultante: "Alfaro Salas Melvin"
 institucion: "Municipalidad de Santa Bárbara"
 materia: "Alcaldía"

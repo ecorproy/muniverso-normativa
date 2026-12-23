@@ -1,7 +1,7 @@
 ---
 numero: "C-161-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/06/2015"
+fecha: "2015-06-23"
 consultante: "Rodríguez Chaves Olga"
 institucion: "Ministerio de Cultura y Juventud"
 materia: "Desarrollo social, cultura y deporte"

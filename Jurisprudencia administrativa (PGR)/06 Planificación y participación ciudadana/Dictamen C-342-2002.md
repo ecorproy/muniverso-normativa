@@ -1,7 +1,7 @@
 ---
 numero: "C-342-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/12/2002"
+fecha: "2002-12-18"
 consultante: "Guillermo Alvarado Herrera"
 institucion: "Instituto Costarricense de Turismo"
 materia: "Planificación y participación ciudadana"

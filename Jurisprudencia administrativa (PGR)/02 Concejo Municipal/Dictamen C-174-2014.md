@@ -1,7 +1,7 @@
 ---
 numero: "C-174-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/06/2014"
+fecha: "2014-06-02"
 consultante: "Ginneth Bolaños Arguedas"
 institucion: "Municipalidad de Palmares"
 materia: "Concejo Municipal"

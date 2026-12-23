@@ -1,7 +1,7 @@
 ---
 numero: "C-226-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/10/2022"
+fecha: "2022-10-17"
 consultante: "Ramos Madrigal Rosibel"
 institucion: "Municipalidad de Pérez Zeledón"
 materia: "Autonomía y régimen municipal"

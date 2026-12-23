@@ -1,7 +1,7 @@
 ---
 numero: "C-298-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/10/2009"
+fecha: "2009-10-27"
 consultante: "Marielos Cascante Castro"
 institucion: "Comisión Nacional de Préstamos para la Educación"
 materia: "Código de Trabajo"

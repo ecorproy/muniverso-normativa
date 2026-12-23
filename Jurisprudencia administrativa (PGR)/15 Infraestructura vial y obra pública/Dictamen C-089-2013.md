@@ -1,7 +1,7 @@
 ---
 numero: "C-089-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/05/2013"
+fecha: "2013-05-27"
 consultante: "Araya Rodriguez Armando"
 institucion: "Municipalidad de Moravia"
 materia: "Infraestructura vial y obra pública"

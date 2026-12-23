@@ -1,7 +1,7 @@
 ---
 numero: "C-083-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/04/2015"
+fecha: "2015-04-15"
 consultante: "Chinchilla Sánchez Geovanny"
 institucion: "Municipalidad de Flores"
 materia: "Legalidad, reglamentos y procedimiento"

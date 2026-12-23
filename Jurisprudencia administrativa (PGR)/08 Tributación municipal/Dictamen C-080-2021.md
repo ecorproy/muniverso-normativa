@@ -1,7 +1,7 @@
 ---
 numero: "C-080-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/03/2021"
+fecha: "2021-03-17"
 consultante: "Parajeles Villalobos Melvin"
 institucion: "Junta de Desarrollo Regional de la Zona Sur"
 materia: "Tributación municipal"

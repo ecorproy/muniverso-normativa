@@ -1,7 +1,7 @@
 ---
 numero: "C-435-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/11/2020"
+fecha: "2020-11-05"
 consultante: "Morales Chavarría Osvaldo"
 institucion: "Banco Nacional de Costa Rica"
 materia: "Legalidad, reglamentos y procedimiento"

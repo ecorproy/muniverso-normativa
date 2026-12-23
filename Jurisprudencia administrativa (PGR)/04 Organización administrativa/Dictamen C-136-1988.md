@@ -1,7 +1,7 @@
 ---
 numero: "C-136-1988"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/08/1988"
+fecha: "1988-08-17"
 consultante: "Rodolfo Navas Alvarado"
 institucion: "Banco Popular y Desarrollo Comunal"
 materia: "Organización administrativa"

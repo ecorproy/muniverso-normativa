@@ -1,7 +1,7 @@
 ---
 numero: "C-255-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/11/2013"
+fecha: "2013-11-19"
 consultante: "Ortíz Barboza Adolfo"
 institucion: "Instituto Costarricense de Investigación y Enseñanza en Nutrición y Salud"
 materia: "Legalidad, reglamentos y procedimiento"

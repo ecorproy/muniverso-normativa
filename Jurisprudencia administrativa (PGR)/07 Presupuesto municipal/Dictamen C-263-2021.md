@@ -1,7 +1,7 @@
 ---
 numero: "C-263-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/09/2021"
+fecha: "2021-09-09"
 consultante: "Araya Alpízar José Luis"
 institucion: "Ministerio de Hacienda"
 materia: "Presupuesto municipal"

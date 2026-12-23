@@ -1,7 +1,7 @@
 ---
 numero: "C-321-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/09/2007"
+fecha: "2007-09-12"
 consultante: "Guillermo Zúñiga Chaves"
 institucion: "Ministerio de Hacienda"
 materia: "Contratación pública"

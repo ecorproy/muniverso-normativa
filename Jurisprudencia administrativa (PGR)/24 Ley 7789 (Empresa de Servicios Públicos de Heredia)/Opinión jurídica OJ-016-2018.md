@@ -1,7 +1,7 @@
 ---
 numero: "OJ-016-2018"
 tipo: "Opinión jurídica de la Procuraduría General de la República"
-fecha: "25/01/2018"
+fecha: "2018-01-25"
 materia: "Empresa de Servicios Públicos de Heredia (Ley 7789)"
 norma: "Ley 7789, Transformación de la Empresa de Servicios Públicos de Heredia ESPH"
 articulos_ley_7789: "Artículo: 8"

@@ -1,7 +1,7 @@
 ---
 numero: "C-027-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/01/2019"
+fecha: "2019-01-31"
 consultante: "Jiménez León Marvin"
 institucion: "Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica"
 materia: "Empleo público municipal"

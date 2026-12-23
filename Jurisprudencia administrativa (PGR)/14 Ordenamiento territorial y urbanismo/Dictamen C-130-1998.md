@@ -1,7 +1,7 @@
 ---
 numero: "C-130-1998"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/07/1998"
+fecha: "1998-07-03"
 consultante: "Rojas Rojas Edgar"
 institucion: "Instituto del Café"
 materia: "Ordenamiento territorial y urbanismo"

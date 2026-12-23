@@ -1,7 +1,7 @@
 ---
 numero: "C-135-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/08/2026"
+fecha: "2026-08-17"
 consultante: "León Sánchez Cabo Alexander"
 institucion: "Ministerio de Salud"
 materia: "Empleo público municipal"

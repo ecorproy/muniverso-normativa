@@ -1,7 +1,7 @@
 ---
 numero: "C-033-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/02/2016"
+fecha: "2016-02-18"
 consultante: "Córdoba Soro Alfredo"
 institucion: "Municipalidad de San Carlos"
 materia: "Alcaldía"

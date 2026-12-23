@@ -1,7 +1,7 @@
 ---
 numero: "C-161-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/06/2019"
+fecha: "2019-06-10"
 consultante: "Ureña Guillén Nixon"
 institucion: "Municipalidad de San Ramón"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

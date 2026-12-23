@@ -1,7 +1,7 @@
 ---
 numero: "C-015-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/01/2016"
+fecha: "2016-01-21"
 consultante: "Mora Gómez Carlos"
 institucion: "Ministerio de Economía, Industria y Comercio"
 materia: "Servicios municipales"

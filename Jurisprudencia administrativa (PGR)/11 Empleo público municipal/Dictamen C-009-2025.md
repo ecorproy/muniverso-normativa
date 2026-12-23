@@ -1,7 +1,7 @@
 ---
 numero: "C-009-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/01/2025"
+fecha: "2025-01-20"
 consultante: "Solís Torres Xinia"
 institucion: "Presidencia de la República"
 materia: "Empleo público municipal"

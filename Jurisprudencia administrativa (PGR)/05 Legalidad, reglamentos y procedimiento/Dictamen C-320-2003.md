@@ -1,7 +1,7 @@
 ---
 numero: "C-320-2003"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/10/2003"
+fecha: "2003-10-09"
 consultante: "César E. Quiros Mora"
 institucion: "Consejo de Seguridad Vial"
 materia: "Legalidad, reglamentos y procedimiento"

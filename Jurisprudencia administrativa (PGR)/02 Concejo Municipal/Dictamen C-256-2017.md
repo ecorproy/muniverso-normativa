@@ -1,7 +1,7 @@
 ---
 numero: "C-256-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/11/2017"
+fecha: "2017-11-07"
 consultante: "Nayla Leilany Galagarza Calero"
 institucion: "Municipalidad de Cañas"
 materia: "Concejo Municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-045-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/02/2014"
+fecha: "2014-02-19"
 consultante: "Casasola Chaves Giancarlo"
 institucion: "Municipalidad de Moravia"
 materia: "Servicios municipales"

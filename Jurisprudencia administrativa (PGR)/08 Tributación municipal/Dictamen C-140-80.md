@@ -1,7 +1,7 @@
 ---
 numero: "C-140-80"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/06/1980"
+fecha: "1980-06-19"
 consultante: "Nísida Jiménez Dam"
 institucion: "Ministerio de Gobernación"
 materia: "Tributación municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-372-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/12/2019"
+fecha: "2019-12-13"
 consultante: "Alfaro Espinoza Kattia"
 institucion: "Consejo Nacional de la Persona Adulta Mayor"
 materia: "Desarrollo social, cultura y deporte"

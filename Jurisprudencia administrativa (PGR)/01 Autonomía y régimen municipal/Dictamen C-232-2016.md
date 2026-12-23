@@ -1,7 +1,7 @@
 ---
 numero: "C-232-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/11/2016"
+fecha: "2016-11-07"
 consultante: "Randall Chavarria Matarrita"
 institucion: "Municipalidad de Puntarenas"
 materia: "Autonomía y régimen municipal"

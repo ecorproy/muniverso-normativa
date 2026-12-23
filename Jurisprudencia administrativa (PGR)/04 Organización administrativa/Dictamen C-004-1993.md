@@ -1,7 +1,7 @@
 ---
 numero: "C-004-1993"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/01/1993"
+fecha: "1993-01-04"
 consultante: "Blanco Sáenz Carlos Eduardo"
 institucion: "Instituto sobre Alcoholismo y Farmacodependencia"
 materia: "Organización administrativa"

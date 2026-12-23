@@ -1,7 +1,7 @@
 ---
 numero: "C-234-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/10/2022"
+fecha: "2022-10-30"
 consultante: "Arce Delgado Maricruz"
 institucion: "Municipalidad de Atenas"
 materia: "Ordenamiento territorial y urbanismo"

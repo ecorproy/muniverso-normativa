@@ -1,7 +1,7 @@
 ---
 numero: "C-132-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/04/2005"
+fecha: "2005-04-07"
 consultante: "Ana L. Arce Villalobos."
 institucion: "Municipalidad de Alfaro Ruiz"
 materia: "Tributación municipal"

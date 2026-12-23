@@ -1,7 +1,7 @@
 ---
 numero: "C-055-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/04/2013"
+fecha: "2013-04-01"
 consultante: "Rodríguez Aguilera Edwin"
 institucion: "Consejo Nacional de Concesiones"
 materia: "Legalidad, reglamentos y procedimiento"

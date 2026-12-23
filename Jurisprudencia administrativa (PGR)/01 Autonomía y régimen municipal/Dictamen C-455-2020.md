@@ -1,7 +1,7 @@
 ---
 numero: "C-455-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/11/2020"
+fecha: "2020-11-18"
 consultante: "Zúñiga Hernández Guisela"
 institucion: "Municipalidad de Cartago"
 materia: "Autonomía y régimen municipal"

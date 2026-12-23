@@ -1,7 +1,7 @@
 ---
 numero: "C-261-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/08/2014"
+fecha: "2014-08-20"
 consultante: "Navas Orozco Maureen"
 institucion: "Consejo Nacional de Rehabilitación y Educación Especial"
 materia: "Organización administrativa"

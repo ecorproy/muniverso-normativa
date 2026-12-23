@@ -1,7 +1,7 @@
 ---
 numero: "C-235-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/09/2018"
+fecha: "2018-09-19"
 consultante: "Portuguez Cascante Dennis"
 institucion: "Ministerio de Cultura y Juventud"
 materia: "Presupuesto municipal"

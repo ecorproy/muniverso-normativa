@@ -1,7 +1,7 @@
 ---
 numero: "C-209-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/10/2013"
+fecha: "2013-10-03"
 consultante: "Zúñiga López Lizanías"
 institucion: "Municipalidad de Cañas"
 materia: "Infraestructura vial y obra pública"

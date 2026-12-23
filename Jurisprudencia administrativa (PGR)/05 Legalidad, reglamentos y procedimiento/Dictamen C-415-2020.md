@@ -1,7 +1,7 @@
 ---
 numero: "C-415-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/10/2020"
+fecha: "2020-10-27"
 consultante: "Villegas Valverde Elián"
 institucion: "Ministerio de Hacienda"
 materia: "Legalidad, reglamentos y procedimiento"

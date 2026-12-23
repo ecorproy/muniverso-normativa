@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-LOC-2329 (23957)-2025"
 tipo: "Oficio de la Contraloría General de la República (aprobación presupuestaria)"
-fecha: "18/12/2025"
+fecha: "2025-12-18"
 emisor: "División de Fiscalización Operativa y Evaluativa, Área de Fiscalización para el Desarrollo Local"
 consultante: "Concejo Municipal y Alcaldía"
 institucion: "Municipalidad de Vásquez de Coronado"

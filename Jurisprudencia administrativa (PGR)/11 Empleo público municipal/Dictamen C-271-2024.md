@@ -1,7 +1,7 @@
 ---
 numero: "C-271-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/11/2024"
+fecha: "2024-11-26"
 consultante: "Meléndez Brenes Roberto J."
 institucion: "Municipalidad de Santa Ana"
 materia: "Empleo público municipal"

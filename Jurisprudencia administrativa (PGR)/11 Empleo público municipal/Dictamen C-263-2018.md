@@ -1,7 +1,7 @@
 ---
 numero: "C-263-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/10/2018"
+fecha: "2018-10-16"
 consultante: "García Segura Oldemar"
 institucion: "Municipalidad de Aserrí"
 materia: "Empleo público municipal"

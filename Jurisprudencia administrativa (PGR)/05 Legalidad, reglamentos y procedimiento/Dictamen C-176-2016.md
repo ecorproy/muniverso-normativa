@@ -1,7 +1,7 @@
 ---
 numero: "C-176-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/08/2016"
+fecha: "2016-08-25"
 consultante: "Elvis Lawson Villafuerte"
 institucion: "Municipalidad de Matina"
 materia: "Legalidad, reglamentos y procedimiento"

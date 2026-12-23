@@ -1,7 +1,7 @@
 ---
 numero: "C-098-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/03/2007"
+fecha: "2007-03-29"
 consultante: "Allan Flores Moya"
 institucion: "Instituto Costarricense de Turismo"
 materia: "Control interno, probidad y transparencia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-002-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/01/2016"
+fecha: "2016-01-11"
 consultante: "Ginneth Bolaños Arguedas"
 institucion: "Municipalidad de Palmares"
 materia: "Empleo público municipal"

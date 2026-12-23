@@ -1,7 +1,7 @@
 ---
 numero: "C-007-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/01/2021"
+fecha: "2021-01-13"
 consultante: "Arroyo Herrera Iris"
 institucion: "Municipalidad de Puriscal"
 materia: "Infraestructura vial y obra pública"

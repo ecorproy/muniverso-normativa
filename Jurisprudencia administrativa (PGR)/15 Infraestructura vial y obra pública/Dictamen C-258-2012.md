@@ -1,7 +1,7 @@
 ---
 numero: "C-258-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/11/2012"
+fecha: "2012-11-08"
 consultante: "Claribeth Piedra Córdoba"
 institucion: "Municipalidad de Parrita"
 materia: "Infraestructura vial y obra pública"

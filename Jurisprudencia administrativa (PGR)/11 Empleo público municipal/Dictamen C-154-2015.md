@@ -1,7 +1,7 @@
 ---
 numero: "C-154-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/06/2015"
+fecha: "2015-06-19"
 consultante: "Walter Jiménez Sorio"
 institucion: "Poder Judicial"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-157-1998"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/08/1998"
+fecha: "1998-08-06"
 consultante: "Fallas Valverde Lilliana"
 institucion: "Ministro de Gobernación y Policía"
 materia: "Legalidad, reglamentos y procedimiento"

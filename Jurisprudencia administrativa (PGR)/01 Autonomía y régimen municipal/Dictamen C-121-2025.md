@@ -1,7 +1,7 @@
 ---
 numero: "C-121-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/06/2025"
+fecha: "2025-06-16"
 consultante: "********"
 institucion: "Comité Cantonal de Deportes y Recreación de Moravia"
 materia: "Autonomía y régimen municipal"

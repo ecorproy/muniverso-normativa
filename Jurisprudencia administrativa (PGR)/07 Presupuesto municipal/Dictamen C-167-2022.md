@@ -1,7 +1,7 @@
 ---
 numero: "C-167-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/08/2022"
+fecha: "2022-08-11"
 consultante: "Chaves Robles Rodrigo"
 institucion: "Presidencia de la República"
 materia: "Presupuesto municipal"

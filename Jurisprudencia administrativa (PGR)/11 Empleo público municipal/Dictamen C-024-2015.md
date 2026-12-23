@@ -1,7 +1,7 @@
 ---
 numero: "C-024-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/02/2015"
+fecha: "2015-02-16"
 consultante: "Irma Gómez Vargas"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Empleo público municipal"

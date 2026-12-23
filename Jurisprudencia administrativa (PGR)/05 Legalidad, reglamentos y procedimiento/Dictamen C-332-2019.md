@@ -1,7 +1,7 @@
 ---
 numero: "C-332-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/11/2019"
+fecha: "2019-11-07"
 consultante: "Britton González Esmeralda"
 institucion: "Junta de Protección Social"
 materia: "Legalidad, reglamentos y procedimiento"

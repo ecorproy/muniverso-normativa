@@ -1,7 +1,7 @@
 ---
 numero: "C-168-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/10/2026"
+fecha: "2026-10-07"
 consultante: "Guzmán Meza Beatriz"
 institucion: "Caja Costarricense de Seguro Social"
 materia: "Legalidad, reglamentos y procedimiento"

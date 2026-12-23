@@ -1,7 +1,7 @@
 ---
 numero: "C-169-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/05/2020"
+fecha: "2020-05-07"
 consultante: "Pérez Arguedas Deynis"
 institucion: "Municipalidad de Coto Brus"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

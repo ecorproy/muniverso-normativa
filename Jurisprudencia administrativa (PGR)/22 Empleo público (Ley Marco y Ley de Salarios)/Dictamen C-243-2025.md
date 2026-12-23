@@ -1,7 +1,7 @@
 ---
 numero: "C-243-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/12/2025"
+fecha: "2025-12-17"
 consultante: "Araya Porras Ana Miriam"
 institucion: "Secretaría Técnica de la Autoridad Presupuestaria"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

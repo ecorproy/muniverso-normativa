@@ -1,7 +1,7 @@
 ---
 numero: "C-258-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/06/2006"
+fecha: "2006-06-22"
 consultante: "Marcony Suárez Soto"
 institucion: "Concejo Municipal de Distrito de Monteverde"
 materia: "Ordenamiento territorial y urbanismo"

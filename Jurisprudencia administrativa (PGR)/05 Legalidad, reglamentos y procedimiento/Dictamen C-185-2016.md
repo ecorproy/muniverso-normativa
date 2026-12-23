@@ -1,7 +1,7 @@
 ---
 numero: "C-185-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/09/2016"
+fecha: "2016-09-02"
 consultante: "Gutiérrez Espeleta Edgar E."
 institucion: "Ministerio de Ambiente y Energía"
 materia: "Legalidad, reglamentos y procedimiento"

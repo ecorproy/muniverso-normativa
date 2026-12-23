@@ -1,7 +1,7 @@
 ---
 numero: "C-265-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/09/2019"
+fecha: "2019-09-17"
 consultante: "Durán Salvatierra Silvye"
 institucion: "Ministerio de Cultura y Juventud"
 materia: "Ordenamiento territorial y urbanismo"

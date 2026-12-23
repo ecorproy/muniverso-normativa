@@ -1,7 +1,7 @@
 ---
 numero: "C-014-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/01/2026"
+fecha: "2026-01-23"
 consultante: "Araya Solís Ronald"
 institucion: "Municipalidad de Zarcero"
 materia: "Ordenamiento territorial y urbanismo"

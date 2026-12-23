@@ -1,7 +1,7 @@
 ---
 numero: "C-043-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/02/2026"
+fecha: "2026-02-20"
 consultante: "Campos Valverde Gerald"
 institucion: "Ministerio de Justicia y Paz"
 materia: "Empleo público municipal"

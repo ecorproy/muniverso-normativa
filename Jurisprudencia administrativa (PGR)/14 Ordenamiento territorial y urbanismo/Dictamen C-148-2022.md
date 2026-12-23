@@ -1,7 +1,7 @@
 ---
 numero: "C-148-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/07/2022"
+fecha: "2022-07-18"
 consultante: "Marín Navarro Mary"
 institucion: "Municipalidad de Dota"
 materia: "Ordenamiento territorial y urbanismo"

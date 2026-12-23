@@ -1,7 +1,7 @@
 ---
 numero: "C-182-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/05/2020"
+fecha: "2020-05-22"
 consultante: "Galán Ramírez David"
 institucion: "Banco Central de Costa Rica"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

@@ -1,7 +1,7 @@
 ---
 numero: "C-006-2004"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/01/2004"
+fecha: "2004-01-09"
 consultante: "Róger Carvajal Bonilla"
 institucion: "Instituto Nacional de Aprendizaje"
 materia: "Contabilidad, tesorería y patrimonio"

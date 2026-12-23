@@ -1,7 +1,7 @@
 ---
 numero: "C-301-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/10/2019"
+fecha: "2019-10-22"
 consultante: "Zúñiga Hernández Guisella"
 institucion: "Municipalidad de Cartago"
 materia: "Concejo Municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-303-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/12/2017"
+fecha: "2017-12-15"
 consultante: "Valerio Herrera Cinthya"
 institucion: "Municipalidad de Barva"
 materia: "Concejo Municipal"

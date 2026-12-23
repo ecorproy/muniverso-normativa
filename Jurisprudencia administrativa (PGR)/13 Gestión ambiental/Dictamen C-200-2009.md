@@ -1,7 +1,7 @@
 ---
 numero: "C-200-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/07/2009"
+fecha: "2009-07-21"
 consultante: "Gilberth Quirós Solano"
 institucion: "Municipalidad de Quepos"
 materia: "Gestión ambiental"

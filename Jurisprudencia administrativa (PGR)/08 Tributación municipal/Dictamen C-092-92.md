@@ -1,7 +1,7 @@
 ---
 numero: "C-092-92"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/06/1992"
+fecha: "1992-06-16"
 consultante: "Guillermo Saborío Mora"
 institucion: "Instituto de Fomento y Asesoría Municipal"
 materia: "Tributación municipal"

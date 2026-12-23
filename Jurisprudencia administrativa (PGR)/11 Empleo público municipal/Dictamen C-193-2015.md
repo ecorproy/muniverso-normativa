@@ -1,7 +1,7 @@
 ---
 numero: "C-193-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/07/2015"
+fecha: "2015-07-27"
 consultante: "Espinoza Vindas Karen"
 institucion: "Sistema Nacional de Áreas de Conservación"
 materia: "Empleo público municipal"

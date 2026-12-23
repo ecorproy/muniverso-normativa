@@ -1,7 +1,7 @@
 ---
 numero: "C-037-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/02/2022"
+fecha: "2022-02-21"
 consultante: "Centeno Rodríguez Andrea"
 institucion: "Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica"
 materia: "Empleo público municipal"

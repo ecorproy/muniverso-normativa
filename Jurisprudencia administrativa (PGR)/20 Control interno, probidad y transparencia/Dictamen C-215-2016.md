@@ -1,7 +1,7 @@
 ---
 numero: "C-215-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/10/2016"
+fecha: "2016-10-26"
 consultante: "Camacho Monge Natalia"
 institucion: "Ministerio de Cultura y Juventud"
 materia: "Control interno, probidad y transparencia"

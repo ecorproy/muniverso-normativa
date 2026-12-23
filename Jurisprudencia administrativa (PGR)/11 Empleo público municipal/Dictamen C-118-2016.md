@@ -1,7 +1,7 @@
 ---
 numero: "C-118-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/05/2016"
+fecha: "2016-05-25"
 consultante: "Rita María Mora Bustamante"
 institucion: "Instituto Nacional de Aprendizaje"
 materia: "Empleo público municipal"

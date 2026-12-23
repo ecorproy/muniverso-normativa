@@ -1,7 +1,7 @@
 ---
 numero: "C-280-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/11/2018"
+fecha: "2018-11-09"
 consultante: "Rodrigo Aguilar Arce"
 institucion: "Junta de Pensiones y Jubilaciones del Magisterio Nacional"
 materia: "Legalidad, reglamentos y procedimiento"

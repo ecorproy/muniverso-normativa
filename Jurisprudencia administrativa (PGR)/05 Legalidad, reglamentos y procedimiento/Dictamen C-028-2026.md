@@ -1,7 +1,7 @@
 ---
 numero: "C-028-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/02/2026"
+fecha: "2026-02-02"
 consultante: "del Toro Hernández Raciel"
 institucion: "Asamblea Legislativa"
 materia: "Legalidad, reglamentos y procedimiento"

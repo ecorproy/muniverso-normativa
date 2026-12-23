@@ -1,7 +1,7 @@
 ---
 numero: "C-131-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/06/2024"
+fecha: "2024-06-17"
 consultante: "Urbina Jiménez Marvin"
 institucion: "Municipalidad de Golfito"
 materia: "Tributación municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-339-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/12/2009"
+fecha: "2009-12-08"
 consultante: "Dionisio Miranda Rodríguez"
 institucion: "Instituto de Fomento y Asesoría Municipal"
 materia: "Contratación pública"

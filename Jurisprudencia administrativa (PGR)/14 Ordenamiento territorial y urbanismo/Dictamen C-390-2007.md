@@ -1,7 +1,7 @@
 ---
 numero: "C-390-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/11/2007"
+fecha: "2007-11-06"
 consultante: "Víctor M. Víquez Bolaños"
 institucion: "Municipalidad de Belén"
 materia: "Ordenamiento territorial y urbanismo"

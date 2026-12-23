@@ -2,7 +2,7 @@
 numero: "Reglamento del 06/10/1999"
 numero_sinalevi: "Reglamento 0"
 nombre: "Reglamento Autónomo de Servicios del Instituto Mixto de Ayuda Social"
-materia: "seguridad-social"
+materia: "seguridad social"
 estado: "vigente"
 version_sinalevi: "7 de 7"
 fecha_version: "27/05/2016"

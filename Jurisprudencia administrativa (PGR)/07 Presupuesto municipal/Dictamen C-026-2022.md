@@ -1,7 +1,7 @@
 ---
 numero: "C-026-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/02/2022"
+fecha: "2022-02-10"
 consultante: "Britton González Esmeralda"
 institucion: "Junta de Protección Social"
 materia: "Presupuesto municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-222-1988"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/11/1988"
+fecha: "1988-11-08"
 consultante: "Mora Rodríguez Javier"
 institucion: "Centro para la Promoción de las Exportaciones e Inversiones"
 materia: "Empleo público municipal"

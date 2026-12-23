@@ -1,7 +1,7 @@
 ---
 numero: "C-227-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/11/2025"
+fecha: "2025-11-24"
 consultante: "Salazar Morales Adrián"
 institucion: "Banco Nacional de Costa Rica"
 materia: "Empleo público municipal"

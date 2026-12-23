@@ -1,7 +1,7 @@
 ---
 numero: "C-001-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/01/1997"
+fecha: "1997-01-02"
 consultante: "Herman Weinstok Wolfowicz"
 institucion: "Ministerio de Salud"
 materia: "Tributación municipal"

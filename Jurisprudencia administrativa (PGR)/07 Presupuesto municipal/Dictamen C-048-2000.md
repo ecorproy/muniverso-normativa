@@ -1,7 +1,7 @@
 ---
 numero: "C-048-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/03/2000"
+fecha: "2000-03-10"
 consultante: "Mónica Nagel Berger"
 institucion: "Ministerio de Justicia y Gracia"
 materia: "Presupuesto municipal"

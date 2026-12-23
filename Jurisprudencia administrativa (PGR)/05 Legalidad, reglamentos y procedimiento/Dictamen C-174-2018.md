@@ -1,7 +1,7 @@
 ---
 numero: "C-174-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/07/2018"
+fecha: "2018-07-23"
 consultante: "Carlos Solís Murillo"
 institucion: "Consejo Nacional de Vialidad"
 materia: "Legalidad, reglamentos y procedimiento"

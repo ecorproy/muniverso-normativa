@@ -1,7 +1,7 @@
 ---
 numero: "C-067-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/04/2017"
+fecha: "2017-04-03"
 consultante: "Juárez Gutiérrez Pedro Miguel"
 institucion: "Municipalidad de Acosta"
 materia: "Empleo público municipal"

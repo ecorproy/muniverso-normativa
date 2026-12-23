@@ -1,7 +1,7 @@
 ---
 numero: "C-024-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/02/2016"
+fecha: "2016-02-03"
 consultante: "Señores"
 institucion: "Municipalidad de Carrillo"
 materia: "Autonomía y régimen municipal"

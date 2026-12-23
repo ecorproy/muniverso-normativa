@@ -1,7 +1,7 @@
 ---
 numero: "C-089-1996"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/06/1996"
+fecha: "1996-06-07"
 consultante: "Concejo Municipal"
 institucion: "Municipalidad de Golfito"
 materia: "Legalidad, reglamentos y procedimiento"

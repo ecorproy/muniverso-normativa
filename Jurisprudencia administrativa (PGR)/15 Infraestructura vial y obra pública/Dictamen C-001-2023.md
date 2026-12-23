@@ -1,7 +1,7 @@
 ---
 numero: "C-001-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/01/2023"
+fecha: "2023-01-10"
 consultante: "Jiménez Cascante Alfonso"
 institucion: "Municipalidad de Mora"
 materia: "Infraestructura vial y obra pública"

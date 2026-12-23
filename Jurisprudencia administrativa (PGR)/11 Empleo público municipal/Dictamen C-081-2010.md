@@ -1,7 +1,7 @@
 ---
 numero: "C-081-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/04/2010"
+fecha: "2010-04-22"
 consultante: "Marta Gabriela Calvo Venegas"
 institucion: "Municipalidad de Escazú"
 materia: "Empleo público municipal"

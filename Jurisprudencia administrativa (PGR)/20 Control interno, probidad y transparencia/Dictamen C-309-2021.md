@@ -1,7 +1,7 @@
 ---
 numero: "C-309-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/11/2021"
+fecha: "2021-11-11"
 consultante: "Gómez Vargas Irma"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Control interno, probidad y transparencia"

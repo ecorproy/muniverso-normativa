@@ -1,7 +1,7 @@
 ---
 numero: "C-055-1994"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/04/1994"
+fecha: "1994-04-13"
 consultante: "Carvajal Bonilla Róger"
 institucion: "Dirección de Desarrollo Social y Asignaciones Familiares"
 materia: "Organización administrativa"

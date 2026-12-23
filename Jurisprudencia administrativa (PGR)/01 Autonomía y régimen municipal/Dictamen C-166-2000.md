@@ -1,7 +1,7 @@
 ---
 numero: "C-166-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/07/2000"
+fecha: "2000-07-28"
 consultante: "Luis Eduardo Sandí Esquivel"
 institucion: "Instituto sobre Alcoholismo y Farmacodependencia"
 materia: "Autonomía y régimen municipal"

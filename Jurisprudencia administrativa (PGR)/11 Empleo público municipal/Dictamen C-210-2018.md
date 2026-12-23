@@ -1,7 +1,7 @@
 ---
 numero: "C-210-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/08/2018"
+fecha: "2018-08-29"
 consultante: "Marco Hernández Ávila"
 institucion: "Banco Crédito Agrícola de Cartago"
 materia: "Empleo público municipal"

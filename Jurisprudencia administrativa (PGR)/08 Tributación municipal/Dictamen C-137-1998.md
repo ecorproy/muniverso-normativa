@@ -1,7 +1,7 @@
 ---
 numero: "C-137-1998"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/07/1998"
+fecha: "1998-07-17"
 consultante: "Lizano Fait Eduardo y otro"
 institucion: "Banco Central de Costa Rica"
 materia: "Tributación municipal"

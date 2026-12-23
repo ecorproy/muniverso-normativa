@@ -1,7 +1,7 @@
 ---
 numero: "C-210-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/09/2024"
+fecha: "2024-09-20"
 consultante: "Mora González Franklin"
 institucion: "Tribunal Supremo de Elecciones"
 materia: "Autonomía y régimen municipal"

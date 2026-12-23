@@ -1,7 +1,7 @@
 ---
 numero: "C-419-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/10/2006"
+fecha: "2006-10-20"
 consultante: "Karla González Carvajal"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Legalidad, reglamentos y procedimiento"

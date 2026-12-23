@@ -1,7 +1,7 @@
 ---
 numero: "C-341-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/12/2015"
+fecha: "2015-12-09"
 consultante: "Azofeifa Murillo Francisco"
 institucion: "Consejo Nacional de Personas con Discapacidad"
 materia: "Desarrollo social, cultura y deporte"

@@ -1,7 +1,7 @@
 ---
 numero: "C-198-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/07/2019"
+fecha: "2019-07-08"
 consultante: "Vargas Navarro Fabio"
 institucion: "Municipalidad de Tarrazú"
 materia: "Empleo público municipal"

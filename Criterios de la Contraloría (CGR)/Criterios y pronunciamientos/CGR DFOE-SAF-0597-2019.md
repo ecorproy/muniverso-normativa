@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-SAF-0597-2019"
 tipo: "Criterios y pronunciamientos"
-fecha: "30/10/2019"
+fecha: "2019-10-30"
 publicacion: "01/11/2019"
 emisor: "Contraloría General de la República, AREA FISC. SIST.  ADM. FINAN. DE LA REP."
 institucion: "ASAMBLEA LEGISLATIVA"
@@ -10,6 +10,7 @@ asunto: "CRITERIO SOBRE EXPEDIENTE LEGISLATIVO N° 27.877.INCORPORACION DE UN NU
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2019/SIGYD_D/SIGYD_D_2019019268.pdf"
 sigyd: "SIGYD_D_2019019268"
 corriente: "criterio general"
+clase: "opinión sobre proyecto de ley"
 descargado: "2026-12-22"
 ---
 # Criterios y pronunciamientos DFOE-SAF-0597-2019 de la Contraloría General de la República

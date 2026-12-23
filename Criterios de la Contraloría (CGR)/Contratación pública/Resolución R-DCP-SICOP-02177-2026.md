@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-02177-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de apelación)"
-fecha: "26/11/2026"
+fecha: "2026-11-26"
 hora: "14:52"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Instituto Costarricense de Acueductos y Alcantarillados"

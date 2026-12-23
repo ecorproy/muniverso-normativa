@@ -1,7 +1,7 @@
 ---
 numero: "C-128-1994"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/08/1994"
+fecha: "1994-08-09"
 consultante: "Peralta Nieto Rodolfo"
 institucion: "Ministerio de Hacienda"
 materia: "Presupuesto municipal"

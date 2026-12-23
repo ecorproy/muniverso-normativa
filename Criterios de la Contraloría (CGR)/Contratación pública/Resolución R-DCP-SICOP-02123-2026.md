@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-02123-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de objeción)"
-fecha: "19/11/2026"
+fecha: "2026-11-19"
 hora: "11:11"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Consejo Municipal de Distrito de Lepanto"

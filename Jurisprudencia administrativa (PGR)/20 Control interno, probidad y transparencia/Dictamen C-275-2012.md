@@ -1,7 +1,7 @@
 ---
 numero: "C-275-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/11/2012"
+fecha: "2012-11-22"
 consultante: "Benavides Vílchez Allan"
 institucion: "Empresa de Servicios Públicos de Heredia"
 materia: "Control interno, probidad y transparencia"

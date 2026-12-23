@@ -1,7 +1,7 @@
 ---
 numero: "C-167-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/09/2023"
+fecha: "2023-09-04"
 consultante: "Artavia Carballo Osvaldo"
 institucion: "Instituto de Desarrollo Rural"
 materia: "Catastro, valoración y bienes inmuebles"

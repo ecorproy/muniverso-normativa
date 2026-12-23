@@ -1,7 +1,7 @@
 ---
 numero: "C-256-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/12/2016"
+fecha: "2016-12-02"
 consultante: "Fallas Fallas Maureen"
 institucion: "Municipalidad de Desamparados"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-083-1998"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/05/1998"
+fecha: "1998-05-06"
 consultante: "Vásquez Jiménez Félix A."
 institucion: "Municipalidad de Nicoya"
 materia: "Concejo Municipal"

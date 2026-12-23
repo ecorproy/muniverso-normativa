@@ -1,7 +1,7 @@
 ---
 numero: "C-118-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/04/2008"
+fecha: "2008-04-11"
 consultante: "Wilberth Rojas Cordero"
 institucion: "Municipalidad de San Carlos"
 materia: "Alcaldía"

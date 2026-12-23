@@ -1,7 +1,7 @@
 ---
 numero: "C-295-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/11/2018"
+fecha: "2018-11-23"
 consultante: "Marín Monge Francisco"
 institucion: "Colegio San Luis Gonzaga de Cartago"
 materia: "Empleo público municipal"

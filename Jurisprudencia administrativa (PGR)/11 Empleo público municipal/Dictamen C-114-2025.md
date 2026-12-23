@@ -1,7 +1,7 @@
 ---
 numero: "C-114-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/06/2025"
+fecha: "2025-06-09"
 consultante: "Porras Morales Maikol"
 institucion: "Municipalidad de Sarchí"
 materia: "Empleo público municipal"

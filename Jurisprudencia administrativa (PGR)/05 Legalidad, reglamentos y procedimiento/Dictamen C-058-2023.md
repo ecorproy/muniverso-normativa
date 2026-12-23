@@ -1,7 +1,7 @@
 ---
 numero: "C-058-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/03/2023"
+fecha: "2023-03-27"
 consultante: "Zúñiga Hernández Guisella"
 institucion: "Municipalidad de Cartago"
 materia: "Legalidad, reglamentos y procedimiento"

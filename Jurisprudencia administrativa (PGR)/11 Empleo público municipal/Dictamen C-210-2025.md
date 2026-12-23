@@ -1,7 +1,7 @@
 ---
 numero: "C-210-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/10/2025"
+fecha: "2025-10-14"
 consultante: "Munive Angermüller Mary Denisse"
 institucion: "Ministerio de Salud"
 materia: "Empleo público municipal"

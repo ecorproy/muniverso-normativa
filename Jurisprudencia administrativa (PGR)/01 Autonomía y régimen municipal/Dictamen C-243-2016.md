@@ -1,7 +1,7 @@
 ---
 numero: "C-243-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/11/2016"
+fecha: "2016-11-14"
 consultante: "Ericka Ugalde Camacho"
 institucion: "Asamblea Legislativa"
 materia: "Autonomía y régimen municipal"

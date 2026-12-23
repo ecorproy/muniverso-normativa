@@ -1,7 +1,7 @@
 ---
 numero: "C-098-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/05/2018"
+fecha: "2018-05-11"
 consultante: "Sonia González Núñez"
 institucion: "Municipalidad de Corredores"
 materia: "Desarrollo social, cultura y deporte"

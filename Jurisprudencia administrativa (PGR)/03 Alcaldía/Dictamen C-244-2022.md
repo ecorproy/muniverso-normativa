@@ -1,7 +1,7 @@
 ---
 numero: "C-244-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/11/2022"
+fecha: "2022-11-09"
 consultante: "Amuy Jiménez Elena"
 institucion: "Sistema de Emergencias 911"
 materia: "Alcaldía"

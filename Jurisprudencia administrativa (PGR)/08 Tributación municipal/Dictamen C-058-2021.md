@@ -1,7 +1,7 @@
 ---
 numero: "C-058-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/02/2021"
+fecha: "2021-02-25"
 consultante: "Araya Monge Johnny"
 institucion: "Municipalidad de San José"
 materia: "Tributación municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-101-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/03/2014"
+fecha: "2014-03-24"
 consultante: "Peraza Ulate Isabel Cristina"
 institucion: "Municipalidad de San Mateo"
 materia: "Empleo público municipal"

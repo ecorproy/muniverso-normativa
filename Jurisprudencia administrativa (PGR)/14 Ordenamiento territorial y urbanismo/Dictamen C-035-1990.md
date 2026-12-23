@@ -1,7 +1,7 @@
 ---
 numero: "C-035-1990"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/03/1990"
+fecha: "1990-03-07"
 consultante: "Del Valle Garbanzo Gerardo R."
 institucion: "Municipalidad de Goicoechea"
 materia: "Ordenamiento territorial y urbanismo"

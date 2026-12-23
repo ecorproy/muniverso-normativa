@@ -1,7 +1,7 @@
 ---
 numero: "C-144-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/06/2002"
+fecha: "2002-06-07"
 consultante: "Fernando Apuy Sirias"
 institucion: "Registro Nacional"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-010-1989"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/01/1989"
+fecha: "1989-01-10"
 consultante: "Alba Brenes González"
 institucion: "Poder Judicial"
 materia: "Ordenamiento territorial y urbanismo"

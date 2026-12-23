@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-DL-2449 (20151)-2020"
 tipo: "Oficio de la Contraloría General de la República (aprobación presupuestaria)"
-fecha: "18/12/2020"
+fecha: "2020-12-18"
 emisor: "División de Fiscalización Operativa y Evaluativa, Área de Fiscalización de Servicios para el Desarrollo Local"
 consultante: "Concejo Municipal y Alcaldía"
 institucion: "Municipalidad de Alajuelita"

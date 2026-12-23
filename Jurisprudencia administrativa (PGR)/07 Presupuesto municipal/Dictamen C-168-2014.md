@@ -1,7 +1,7 @@
 ---
 numero: "C-168-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/05/2014"
+fecha: "2014-05-28"
 consultante: "Córdoba Soro Alfredo"
 institucion: "Municipalidad de San Carlos"
 materia: "Presupuesto municipal"

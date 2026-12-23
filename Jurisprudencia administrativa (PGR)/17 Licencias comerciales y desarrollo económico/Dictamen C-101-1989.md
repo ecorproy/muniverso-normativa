@@ -1,7 +1,7 @@
 ---
 numero: "C-101-1989"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/06/1989"
+fecha: "1989-06-16"
 consultante: "Venegas Sibaja Victorino"
 institucion: "Municipalidad de San José"
 materia: "Licencias comerciales y desarrollo económico"

@@ -1,7 +1,7 @@
 ---
 numero: "C-050-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/03/2016"
+fecha: "2016-03-08"
 consultante: "Arias Ortega Jovel"
 institucion: "Municipalidad de Tilarán"
 materia: "Organización administrativa"

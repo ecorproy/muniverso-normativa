@@ -1,7 +1,7 @@
 ---
 numero: "C-358-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/12/2015"
+fecha: "2015-12-18"
 consultante: "Doris Chen Cheang"
 institucion: "Junta de Protección Social"
 materia: "Código de Trabajo"

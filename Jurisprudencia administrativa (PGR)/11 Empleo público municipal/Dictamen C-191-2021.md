@@ -1,7 +1,7 @@
 ---
 numero: "C-191-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/06/2021"
+fecha: "2021-06-30"
 consultante: "Chaves Vargas Juan Luis"
 institucion: "Municipalidad de Naranjo"
 materia: "Empleo público municipal"

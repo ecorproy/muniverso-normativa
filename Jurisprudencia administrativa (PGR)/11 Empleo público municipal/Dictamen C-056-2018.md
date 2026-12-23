@@ -1,7 +1,7 @@
 ---
 numero: "C-056-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/04/2018"
+fecha: "2018-04-02"
 consultante: "Mario Alberto López Benavides"
 institucion: "Ministerio de Educación Pública"
 materia: "Empleo público municipal"

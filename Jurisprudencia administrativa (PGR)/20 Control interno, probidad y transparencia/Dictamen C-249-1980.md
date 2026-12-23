@@ -1,7 +1,7 @@
 ---
 numero: "C-249-1980"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/10/1980"
+fecha: "1980-10-30"
 consultante: "Secretaria Ejecutiva de la Comisión Especial sobre el trasiego de armas"
 institucion: "Asamblea Legislativa"
 materia: "Control interno, probidad y transparencia"

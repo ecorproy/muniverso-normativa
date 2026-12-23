@@ -1,7 +1,7 @@
 ---
 numero: "C-264-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/09/2009"
+fecha: "2009-09-25"
 consultante: "Deynis Pérez Arguedas"
 institucion: "Municipalidad de Coto Brus"
 materia: "Autonomía y régimen municipal"

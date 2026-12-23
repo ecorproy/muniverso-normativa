@@ -1,7 +1,7 @@
 ---
 numero: "C-021-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/01/2020"
+fecha: "2020-01-23"
 consultante: "Ulate Avendaño José Manuel"
 institucion: "Municipalidad de Heredia"
 materia: "Concejo Municipal"

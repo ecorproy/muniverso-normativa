@@ -1,7 +1,7 @@
 ---
 numero: "C-113-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/05/2023"
+fecha: "2023-05-31"
 consultante: "Loaiza Madriz Carmen"
 institucion: "Colegio de Enfermeras de Costa Rica"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

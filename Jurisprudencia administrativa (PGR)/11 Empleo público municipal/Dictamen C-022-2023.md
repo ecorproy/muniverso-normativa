@@ -1,7 +1,7 @@
 ---
 numero: "C-022-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/02/2023"
+fecha: "2023-02-14"
 consultante: "Rojas Méndez José Bernardino"
 institucion: "Municipalidad de Buenos Aires"
 materia: "Empleo público municipal"

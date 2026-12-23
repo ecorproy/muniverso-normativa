@@ -1,7 +1,7 @@
 ---
 numero: "C-225-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/11/2023"
+fecha: "2023-11-20"
 consultante: "González Rodríguez Roberto"
 institucion: "Municipalidad de Santo Domingo"
 materia: "Contabilidad, tesorería y patrimonio"

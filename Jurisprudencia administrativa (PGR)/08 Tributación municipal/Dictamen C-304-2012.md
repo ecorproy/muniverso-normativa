@@ -1,7 +1,7 @@
 ---
 numero: "C-304-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/12/2012"
+fecha: "2012-12-10"
 consultante: "Roxana Chinchilla Fallas"
 institucion: "Municipalidad de Poás"
 materia: "Tributación municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-090-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/04/2010"
+fecha: "2010-04-30"
 consultante: "Ileana Acuña Jarquín"
 institucion: "Municipalidad de San José"
 materia: "Organización administrativa"

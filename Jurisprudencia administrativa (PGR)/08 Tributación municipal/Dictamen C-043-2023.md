@@ -1,7 +1,7 @@
 ---
 numero: "C-043-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/03/2023"
+fecha: "2023-03-09"
 consultante: "Morales Prado Susan"
 institucion: "Municipalidad de Acosta"
 materia: "Tributación municipal"

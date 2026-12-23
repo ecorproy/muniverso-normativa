@@ -1,7 +1,7 @@
 ---
 numero: "C-002-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/01/2026"
+fecha: "2026-01-05"
 consultante: "Villalta Fallas Mauricio"
 institucion: "Junta Administradora del Fondo de Jubilaciones y Pensiones del Poder Judicial"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-297-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/08/2005"
+fecha: "2005-08-18"
 consultante: "Jinney Castillo Rojas"
 institucion: "Fondo Nacional de Becas"
 materia: "Contabilidad, tesorería y patrimonio"

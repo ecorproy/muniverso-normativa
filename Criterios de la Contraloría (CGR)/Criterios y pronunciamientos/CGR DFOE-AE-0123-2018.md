@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-AE-0123-2018"
 tipo: "Criterios y pronunciamientos"
-fecha: "20/04/2018"
+fecha: "2018-04-20"
 publicacion: "25/04/2018"
 emisor: "Contraloría General de la República, AREA FISC. SERV. AMBIENTALES Y ENERGIA"
 institucion: "ASAMBLEA LEGISLATIVA"
@@ -10,6 +10,7 @@ asunto: "CRITERIO NO VINCULANTE SOBRE EL PROYECTO DE LEY DENOMINADO LEY PARA EST
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2018/SIGYD_D/SIGYD_D_2018005631.pdf"
 sigyd: "SIGYD_D_2018005631"
 corriente: "criterio general"
+clase: "opinión sobre proyecto de ley"
 descargado: "2026-12-21"
 ---
 # Criterios y pronunciamientos DFOE-AE-0123-2018 de la Contraloría General de la República

@@ -1,7 +1,7 @@
 ---
 numero: "C-173-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/10/2026"
+fecha: "2026-10-12"
 consultante: "Alfaro López Katterin"
 institucion: "Municipalidad de Tilarán"
 materia: "Ordenamiento territorial y urbanismo"

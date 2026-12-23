@@ -1,7 +1,7 @@
 ---
 numero: "C-282-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/12/2013"
+fecha: "2013-12-04"
 consultante: "Calderón Solano Yesenia"
 institucion: "Instituto Costarricense de Acueductos y Alcantarillados"
 materia: "Legalidad, reglamentos y procedimiento"

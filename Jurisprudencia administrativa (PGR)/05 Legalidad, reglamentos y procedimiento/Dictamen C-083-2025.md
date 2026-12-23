@@ -1,7 +1,7 @@
 ---
 numero: "C-083-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/05/2025"
+fecha: "2025-05-02"
 consultante: "Castro Fonseca Jorge"
 institucion: "Imprenta Nacional"
 materia: "Legalidad, reglamentos y procedimiento"

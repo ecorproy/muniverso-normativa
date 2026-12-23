@@ -1,7 +1,7 @@
 ---
 numero: "C-172-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/06/2014"
+fecha: "2014-06-02"
 consultante: "Leonardo Herrera Sánchez"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Ordenamiento territorial y urbanismo"

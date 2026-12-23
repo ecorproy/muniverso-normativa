@@ -1,7 +1,7 @@
 ---
 numero: "C-185-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/07/2019"
+fecha: "2019-07-04"
 consultante: "Aguilar Montoya Rocío"
 institucion: "Ministerio de Hacienda"
 materia: "Tributación municipal"

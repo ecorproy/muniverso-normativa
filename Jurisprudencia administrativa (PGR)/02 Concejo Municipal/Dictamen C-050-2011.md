@@ -1,7 +1,7 @@
 ---
 numero: "C-050-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/03/2011"
+fecha: "2011-03-03"
 consultante: "María del Pilar Muñoz Alvarado"
 institucion: "Municipalidad de Alajuela"
 materia: "Concejo Municipal"

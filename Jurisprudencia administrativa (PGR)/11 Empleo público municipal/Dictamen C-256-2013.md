@@ -1,7 +1,7 @@
 ---
 numero: "C-256-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/11/2013"
+fecha: "2013-11-15"
 consultante: "Mónica Brenes Madrigal"
 institucion: "Ciudadano particular"
 materia: "Empleo público municipal"

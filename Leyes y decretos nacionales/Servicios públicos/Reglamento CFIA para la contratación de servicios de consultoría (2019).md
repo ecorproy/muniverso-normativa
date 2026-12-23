@@ -1,7 +1,7 @@
 ---
 numero: "Reglamento CFIA JDG-0904-18/19"
 nombre: "Reglamento para la Contratación de Servicios de Consultoría en Ingeniería y Arquitectura"
-materia: "servicios-publicos"
+materia: "servicios públicos"
 estado: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: ""

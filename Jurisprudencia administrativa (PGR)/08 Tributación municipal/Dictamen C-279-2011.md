@@ -1,7 +1,7 @@
 ---
 numero: "C-279-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/11/2011"
+fecha: "2011-11-10"
 consultante: "Jorge Luis Vargas Espinoza"
 institucion: "Imprenta Nacional"
 materia: "Tributación municipal"

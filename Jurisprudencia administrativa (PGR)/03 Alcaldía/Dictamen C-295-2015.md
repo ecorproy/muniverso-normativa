@@ -1,7 +1,7 @@
 ---
 numero: "C-295-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/10/2015"
+fecha: "2015-10-29"
 consultante: "Jorge A. Sánchez Rojas"
 institucion: "Municipalidad de Turrubares"
 materia: "Alcaldía"

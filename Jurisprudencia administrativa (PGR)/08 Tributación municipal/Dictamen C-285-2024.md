@@ -1,7 +1,7 @@
 ---
 numero: "C-285-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/12/2024"
+fecha: "2024-12-09"
 consultante: "Rodríguez Rojas Gina"
 institucion: "Municipalidad de Zarcero"
 materia: "Tributación municipal"

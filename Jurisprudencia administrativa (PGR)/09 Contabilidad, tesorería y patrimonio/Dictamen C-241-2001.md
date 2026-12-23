@@ -1,7 +1,7 @@
 ---
 numero: "C-241-2001"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/09/2001"
+fecha: "2001-09-05"
 consultante: "Alberto Dent Zeledón"
 institucion: "Ministerio de Hacienda"
 materia: "Contabilidad, tesorería y patrimonio"

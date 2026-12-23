@@ -1,7 +1,7 @@
 ---
 numero: "C-315-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/11/2015"
+fecha: "2015-11-20"
 consultante: "Araya Rodríguez Armando"
 institucion: "Municipalidad de Moravia"
 materia: "Planificación y participación ciudadana"

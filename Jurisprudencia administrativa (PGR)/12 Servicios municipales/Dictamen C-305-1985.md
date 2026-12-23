@@ -1,7 +1,7 @@
 ---
 numero: "C-305-1985"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/11/1985"
+fecha: "1985-11-26"
 consultante: "Rosalía Bravo de Vargas"
 institucion: "Autoridad Presupuestaria"
 materia: "Servicios municipales"

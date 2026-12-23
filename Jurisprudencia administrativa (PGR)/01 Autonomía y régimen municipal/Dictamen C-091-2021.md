@@ -1,7 +1,7 @@
 ---
 numero: "C-091-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/04/2021"
+fecha: "2021-04-05"
 consultante: "Cubero Morera Heriberto"
 institucion: "Municipalidad de Abangares"
 materia: "Autonomía y régimen municipal"

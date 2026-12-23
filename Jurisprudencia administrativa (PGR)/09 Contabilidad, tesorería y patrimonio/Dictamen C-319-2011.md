@@ -1,7 +1,7 @@
 ---
 numero: "C-319-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/12/2011"
+fecha: "2011-12-16"
 consultante: "Mayra Díaz Méndez"
 institucion: "Instituto Mixto de Ayuda Social"
 materia: "Contabilidad, tesorería y patrimonio"

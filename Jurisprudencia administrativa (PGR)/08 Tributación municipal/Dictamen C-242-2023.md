@@ -1,7 +1,7 @@
 ---
 numero: "C-242-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/11/2023"
+fecha: "2023-11-24"
 consultante: "Porras Morales Maikol Gerardo"
 institucion: "Municipalidad de Sarchí"
 materia: "Tributación municipal"

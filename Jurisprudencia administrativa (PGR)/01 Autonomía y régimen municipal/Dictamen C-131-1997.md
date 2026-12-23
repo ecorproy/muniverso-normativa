@@ -1,7 +1,7 @@
 ---
 numero: "C-131-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/07/1997"
+fecha: "1997-07-18"
 consultante: "Vargas Espinoza Jorge Luis"
 institucion: "Gobernación de San José"
 materia: "Autonomía y régimen municipal"

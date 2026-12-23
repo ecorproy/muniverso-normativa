@@ -1,7 +1,7 @@
 ---
 numero: "C-197-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/05/2020"
+fecha: "2020-05-27"
 consultante: "Arias Richmond Víctor Luis"
 institucion: "Municipalidad de El Guarco"
 materia: "Empleo público municipal"

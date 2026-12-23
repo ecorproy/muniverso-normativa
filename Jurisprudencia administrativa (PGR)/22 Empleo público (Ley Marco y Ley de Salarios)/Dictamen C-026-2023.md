@@ -1,7 +1,7 @@
 ---
 numero: "C-026-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/02/2023"
+fecha: "2023-02-15"
 consultante: "Mora Muñoz Sandra"
 institucion: "Municipalidad de Jiménez"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

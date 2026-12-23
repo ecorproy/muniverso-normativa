@@ -1,7 +1,7 @@
 ---
 numero: "C-254-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/12/2023"
+fecha: "2023-12-04"
 consultante: "Britton González Esmeralda"
 institucion: "Junta de Protección Social"
 materia: "Autonomía y régimen municipal"

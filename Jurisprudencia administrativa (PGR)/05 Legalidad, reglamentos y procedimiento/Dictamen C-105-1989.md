@@ -1,7 +1,7 @@
 ---
 numero: "C-105-1989"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/06/1989"
+fecha: "1989-06-19"
 consultante: "Edgar Brenes André"
 institucion: "Ministerio de Comercio Exterior"
 materia: "Legalidad, reglamentos y procedimiento"

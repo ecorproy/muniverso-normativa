@@ -1,7 +1,7 @@
 ---
 numero: "C-250-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/08/2014"
+fecha: "2014-08-14"
 consultante: "Francisco López Alvarez"
 institucion: "Colegio de Terapeutas de Costa Rica"
 materia: "Autonomía y régimen municipal"

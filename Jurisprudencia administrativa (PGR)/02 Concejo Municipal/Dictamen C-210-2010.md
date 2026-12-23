@@ -1,7 +1,7 @@
 ---
 numero: "C-210-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/10/2010"
+fecha: "2010-10-15"
 consultante: "Allan Sevilla Mora"
 institucion: "Municipalidad de Curridabat"
 materia: "Concejo Municipal"

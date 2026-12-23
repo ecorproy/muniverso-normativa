@@ -1,7 +1,7 @@
 ---
 numero: "C-321-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/11/2019"
+fecha: "2019-11-05"
 consultante: "Ulate Avendaño José Manuel"
 institucion: "Municipalidad de Heredia"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-388-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/10/2020"
+fecha: "2020-10-05"
 consultante: "Solano Quirós Rodolfo"
 institucion: "Ministerio de Relaciones Exteriores"
 materia: "Empleo público municipal"

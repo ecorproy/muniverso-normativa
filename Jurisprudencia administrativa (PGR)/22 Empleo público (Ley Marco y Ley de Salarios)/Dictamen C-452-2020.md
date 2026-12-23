@@ -1,7 +1,7 @@
 ---
 numero: "C-452-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/11/2020"
+fecha: "2020-11-18"
 consultante: "Hernández Camacho Alexander"
 institucion: "Colegio Universitario de Cartago"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

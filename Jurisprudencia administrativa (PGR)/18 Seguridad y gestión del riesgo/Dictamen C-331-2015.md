@@ -1,7 +1,7 @@
 ---
 numero: "C-331-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/12/2015"
+fecha: "2015-12-04"
 consultante: "Ulate Avendaño José Manuel"
 institucion: "Municipalidad de Heredia"
 materia: "Seguridad y gestión del riesgo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-079-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/04/2022"
+fecha: "2022-04-18"
 consultante: "Porras Morales Maikol Gerardo"
 institucion: "Municipalidad de Sarchí"
 materia: "Gestión ambiental"

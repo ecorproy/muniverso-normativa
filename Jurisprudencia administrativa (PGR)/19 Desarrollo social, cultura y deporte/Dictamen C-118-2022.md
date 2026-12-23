@@ -1,7 +1,7 @@
 ---
 numero: "C-118-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/05/2022"
+fecha: "2022-05-27"
 consultante: "Benavides Vílchez Edgar Allan"
 institucion: "Empresa de Servicios Públicos de Heredia"
 materia: "Desarrollo social, cultura y deporte"

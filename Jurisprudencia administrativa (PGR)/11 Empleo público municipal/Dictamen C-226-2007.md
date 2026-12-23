@@ -1,7 +1,7 @@
 ---
 numero: "C-226-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/07/2007"
+fecha: "2007-07-09"
 consultante: "José Francisco Oreamuno Gómez"
 institucion: "Consejo Nacional de Producción"
 materia: "Empleo público municipal"

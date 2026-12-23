@@ -1,7 +1,7 @@
 ---
 numero: "C-161-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/07/2024"
+fecha: "2024-07-23"
 consultante: "Rodríguez Rojas Gina María"
 institucion: "Municipalidad de Zarcero"
 materia: "Tributación municipal"

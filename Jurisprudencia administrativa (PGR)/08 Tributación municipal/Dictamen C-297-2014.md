@@ -1,7 +1,7 @@
 ---
 numero: "C-297-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/09/2014"
+fecha: "2014-09-16"
 consultante: "Sossa Siles Xinia"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Tributación municipal"

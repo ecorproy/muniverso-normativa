@@ -1,7 +1,7 @@
 ---
 numero: "C-125-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/07/2023"
+fecha: "2023-07-03"
 consultante: "Aguilar Montoya Rocío"
 institucion: "Superintendencia General de Entidades Financieras"
 materia: "Autonomía y régimen municipal"

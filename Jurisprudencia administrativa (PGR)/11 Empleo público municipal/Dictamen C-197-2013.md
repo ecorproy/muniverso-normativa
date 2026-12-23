@@ -1,7 +1,7 @@
 ---
 numero: "C-197-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/09/2013"
+fecha: "2013-09-24"
 consultante: "Carvajal Quesada Eduardo"
 institucion: "Sindicato de Trabajadores del Registro Nacional"
 materia: "Empleo público municipal"

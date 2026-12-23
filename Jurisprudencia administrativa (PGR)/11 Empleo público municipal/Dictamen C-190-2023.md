@@ -1,7 +1,7 @@
 ---
 numero: "C-190-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/10/2023"
+fecha: "2023-10-16"
 consultante: "Álvarez Alfaro Olman Emilio"
 institucion: "Junta de Educación de la Escuela de Excelencia de Batán"
 materia: "Empleo público municipal"

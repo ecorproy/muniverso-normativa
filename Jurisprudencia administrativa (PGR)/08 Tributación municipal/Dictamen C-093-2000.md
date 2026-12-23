@@ -1,7 +1,7 @@
 ---
 numero: "C-093-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/05/2000"
+fecha: "2000-05-09"
 consultante: "Graciela Moreno Ulloa"
 institucion: "Teatro Nacional"
 materia: "Tributación municipal"

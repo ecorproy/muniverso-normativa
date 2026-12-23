@@ -1,7 +1,7 @@
 ---
 numero: "C-303-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/11/2015"
+fecha: "2015-11-11"
 consultante: "Chaves Duarte Rebeca"
 institucion: "Municipalidad de Nandayure"
 materia: "Desarrollo social, cultura y deporte"

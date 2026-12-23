@@ -1,7 +1,7 @@
 ---
 numero: "C-337-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/08/2020"
+fecha: "2020-08-25"
 consultante: "Sobrado Barquero Alejandra"
 institucion: "Defensoría de los Habitantes de la República"
 materia: "Empleo público municipal"

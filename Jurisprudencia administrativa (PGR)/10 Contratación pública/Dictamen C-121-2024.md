@@ -1,7 +1,7 @@
 ---
 numero: "C-121-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/06/2024"
+fecha: "2024-06-12"
 consultante: "Porras Mora Sara"
 institucion: "Sistema de Banca para el Desarrollo"
 materia: "Contratación pública"

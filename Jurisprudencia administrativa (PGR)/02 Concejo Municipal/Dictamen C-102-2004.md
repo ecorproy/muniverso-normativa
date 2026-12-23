@@ -1,7 +1,7 @@
 ---
 numero: "C-102-2004"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/04/2004"
+fecha: "2004-04-02"
 consultante: "Eduardo Villalta Mata"
 institucion: "Junta Administrativa del Servicio Eléctrico Municipal de Cartago"
 materia: "Concejo Municipal"

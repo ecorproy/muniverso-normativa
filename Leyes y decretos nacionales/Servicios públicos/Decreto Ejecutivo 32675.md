@@ -1,7 +1,7 @@
 ---
 numero: "Decreto Ejecutivo 32675"
 nombre: "Declara de interés público el Proyecto «Centros Comunitarios de Acceso a Internet» (C.C.A.I.)"
-materia: "servicios-publicos"
+materia: "servicios públicos"
 estado: "derogado"
 version_sinalevi: "3 de 3"
 ente_emisor: "Poder Ejecutivo"

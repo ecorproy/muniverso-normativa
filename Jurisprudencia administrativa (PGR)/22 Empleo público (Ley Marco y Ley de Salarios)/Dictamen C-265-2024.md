@@ -1,7 +1,7 @@
 ---
 numero: "C-265-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/11/2024"
+fecha: "2024-11-18"
 consultante: "Céspedes Brenes María del Rocío"
 institucion: "Junta Administrativa del Servicio Eléctrico Municipal de Cartago"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

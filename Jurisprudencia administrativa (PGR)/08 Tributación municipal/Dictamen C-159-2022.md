@@ -1,7 +1,7 @@
 ---
 numero: "C-159-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/08/2022"
+fecha: "2022-08-03"
 consultante: "Cubero Morera Heriberto"
 institucion: "Municipalidad de Abangares"
 materia: "Tributación municipal"

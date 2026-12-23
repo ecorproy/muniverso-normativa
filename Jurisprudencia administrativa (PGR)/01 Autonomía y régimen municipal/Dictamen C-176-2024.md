@@ -1,7 +1,7 @@
 ---
 numero: "C-176-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/08/2024"
+fecha: "2024-08-12"
 consultante: "Romero Rodríguez Andrés"
 institucion: "Ministerio de Trabajo y Seguridad Social"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-028-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/02/2024"
+fecha: "2024-02-19"
 consultante: "Granados Brenes Karla"
 institucion: "Asamblea Legislativa"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

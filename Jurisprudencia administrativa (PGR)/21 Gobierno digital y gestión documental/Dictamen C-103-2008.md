@@ -1,7 +1,7 @@
 ---
 numero: "C-103-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/04/2008"
+fecha: "2008-04-08"
 consultante: "Guillermo E. Zúñiga Chaves"
 institucion: "Ministerio de Hacienda"
 materia: "Gobierno digital y gestión documental"

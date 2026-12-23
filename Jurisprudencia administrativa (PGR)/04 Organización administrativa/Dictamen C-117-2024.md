@@ -1,7 +1,7 @@
 ---
 numero: "C-117-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/06/2024"
+fecha: "2024-06-10"
 consultante: "Arce Alvarado Fanny"
 institucion: "Instituto Nac de Innovación y Transferencia en Tecnología Agropecuaria"
 materia: "Organización administrativa"

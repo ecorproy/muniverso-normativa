@@ -1,7 +1,7 @@
 ---
 numero: "C-038-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/02/2002"
+fecha: "2002-02-11"
 consultante: "Jorge Mario Rodríguez"
 institucion: "Fondo Nacional de Financiamiento Forestal"
 materia: "Catastro, valoración y bienes inmuebles"

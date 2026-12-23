@@ -1,7 +1,7 @@
 ---
 numero: "C-290-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/12/2022"
+fecha: "2022-12-22"
 consultante: "Fallas Pérez Johnny"
 institucion: "Promotora Costarricense de Innovación e Investigación"
 materia: "Gobierno digital y gestión documental"

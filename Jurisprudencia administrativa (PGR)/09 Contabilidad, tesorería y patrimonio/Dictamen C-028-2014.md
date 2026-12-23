@@ -1,7 +1,7 @@
 ---
 numero: "C-028-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/01/2014"
+fecha: "2014-01-29"
 consultante: "Salas Vargas Mauricio Antonio"
 institucion: "Municipalidad de Montes de Oca"
 materia: "Contabilidad, tesorería y patrimonio"

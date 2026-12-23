@@ -1,7 +1,7 @@
 ---
 numero: "C-174-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/07/2012"
+fecha: "2012-07-06"
 consultante: "Ana Celia Pastrana Gutiérrez"
 institucion: "Municipalidad de Santa Cruz"
 materia: "Alcaldía"

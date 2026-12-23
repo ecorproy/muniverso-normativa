@@ -1,7 +1,7 @@
 ---
 numero: "C-133-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/06/2025"
+fecha: "2025-06-23"
 consultante: "Montero Arguedas Douglas"
 institucion: "BCR Sociedad Administradora de Fondos de Inversión S.A"
 materia: "Control interno, probidad y transparencia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-197-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/08/2012"
+fecha: "2012-08-14"
 consultante: "Fernando Naranjo Villalobos"
 institucion: "Banco Nacional de Costa Rica"
 materia: "Tributación municipal"

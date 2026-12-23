@@ -1,7 +1,7 @@
 ---
 numero: "C-136-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/06/2002"
+fecha: "2002-06-04"
 consultante: "Juan Manuel González Zamora"
 institucion: "Municipalidad de Belén"
 materia: "Tributación municipal"

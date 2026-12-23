@@ -1,7 +1,7 @@
 ---
 numero: "C-370-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/12/2019"
+fecha: "2019-12-12"
 consultante: "Dinarte Romero Carmen Geannina"
 institucion: "Ministerio de Trabajo y Seguridad Social"
 materia: "Control interno, probidad y transparencia"

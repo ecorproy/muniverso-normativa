@@ -1,7 +1,7 @@
 ---
 numero: "C-320-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/12/2018"
+fecha: "2018-12-17"
 consultante: "Geiner Calderón Umaña"
 institucion: "Municipalidad de Parrita"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-291-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/12/2024"
+fecha: "2024-12-12"
 consultante: "Bermúdez Peña Álvaro"
 institucion: "Instituto Costarricense de Ferrocarriles"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

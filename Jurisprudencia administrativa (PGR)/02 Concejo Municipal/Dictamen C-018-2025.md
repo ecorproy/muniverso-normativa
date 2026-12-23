@@ -1,7 +1,7 @@
 ---
 numero: "C-018-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/01/2025"
+fecha: "2025-01-27"
 consultante: "Montiel López Sonia Yamileth"
 institucion: "Municipalidad de Monteverde"
 materia: "Concejo Municipal"

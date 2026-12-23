@@ -1,7 +1,7 @@
 ---
 numero: "C-055-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/03/2016"
+fecha: "2016-03-11"
 consultante: "Villalobos Solís Jannina"
 institucion: "Municipalidad de Tibás"
 materia: "Control interno, probidad y transparencia"

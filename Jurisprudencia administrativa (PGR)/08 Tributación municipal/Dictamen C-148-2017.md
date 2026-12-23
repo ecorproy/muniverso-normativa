@@ -1,7 +1,7 @@
 ---
 numero: "C-148-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/06/2017"
+fecha: "2017-06-26"
 consultante: "Fred Herrera Bermúdez"
 institucion: "Teatro Nacional"
 materia: "Tributación municipal"

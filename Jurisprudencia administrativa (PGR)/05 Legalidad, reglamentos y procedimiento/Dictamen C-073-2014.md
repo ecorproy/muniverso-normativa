@@ -1,7 +1,7 @@
 ---
 numero: "C-073-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/03/2014"
+fecha: "2014-03-06"
 consultante: "Baum Gutiérrez Tamara"
 institucion: "Junta Administrativa del Archivo Nacional"
 materia: "Legalidad, reglamentos y procedimiento"

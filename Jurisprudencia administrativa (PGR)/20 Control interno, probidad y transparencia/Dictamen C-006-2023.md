@@ -1,7 +1,7 @@
 ---
 numero: "C-006-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/01/2023"
+fecha: "2023-01-25"
 consultante: "Vega Vargas José Dimas"
 institucion: "Municipalidad de Los Chiles"
 materia: "Control interno, probidad y transparencia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-011-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/01/2024"
+fecha: "2024-01-30"
 consultante: "Calvo Campos Esteban Alfredo"
 institucion: "Museo de Arte Costarricense"
 materia: "Contabilidad, tesorería y patrimonio"

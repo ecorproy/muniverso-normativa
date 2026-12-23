@@ -1,7 +1,7 @@
 ---
 numero: "C-251-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/07/2020"
+fecha: "2020-07-02"
 consultante: "Hernández González Ana Lidieth"
 institucion: "Municipalidad de San Isidro de Heredia"
 materia: "Tributación municipal"

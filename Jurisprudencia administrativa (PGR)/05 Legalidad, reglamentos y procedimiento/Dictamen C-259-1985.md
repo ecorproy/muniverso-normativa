@@ -1,7 +1,7 @@
 ---
 numero: "C-259-1985"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/10/1985"
+fecha: "1985-10-17"
 consultante: "Eduardo E. Mora Valverde"
 institucion: "Colegio Federado de Ingenieros y Arquitectos"
 materia: "Legalidad, reglamentos y procedimiento"

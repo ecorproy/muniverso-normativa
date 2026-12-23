@@ -1,7 +1,7 @@
 ---
 numero: "C-329-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/11/2021"
+fecha: "2021-11-26"
 consultante: "Montoya Rodríguez Jeffry"
 institucion: "Municipalidad de Pérez Zeledón"
 materia: "Alcaldía"

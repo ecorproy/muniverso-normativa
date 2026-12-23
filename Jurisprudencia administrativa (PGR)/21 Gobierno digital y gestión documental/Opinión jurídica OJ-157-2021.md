@@ -1,7 +1,7 @@
 ---
 numero: "OJ-157-2021"
 tipo: "Opinión jurídica de la Procuraduría General de la República"
-fecha: "28/09/2021"
+fecha: "2021-09-28"
 consultante: "Comisiones Legislativas VI"
 institucion: "Asamblea Legislativa"
 materia: "Proyecto de ley 22.206, «Programa Nacional de Alfabetización Digital» (texto sustitutivo)"

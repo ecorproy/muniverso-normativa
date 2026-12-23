@@ -1,7 +1,7 @@
 ---
 numero: "C-190-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/08/2011"
+fecha: "2011-08-16"
 consultante: "Eliecer Leitón Cambronero"
 institucion: "Municipalidad de Belén"
 materia: "Empleo público municipal"

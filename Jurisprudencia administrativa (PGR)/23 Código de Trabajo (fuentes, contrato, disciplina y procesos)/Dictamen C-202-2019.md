@@ -1,7 +1,7 @@
 ---
 numero: "C-202-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/07/2019"
+fecha: "2019-07-09"
 consultante: "Irene Cañas Díaz"
 institucion: "Instituto Costarricense de Electricidad"
 materia: "Código de Trabajo"

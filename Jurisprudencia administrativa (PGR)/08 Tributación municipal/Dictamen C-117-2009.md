@@ -1,7 +1,7 @@
 ---
 numero: "C-117-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/05/2009"
+fecha: "2009-05-04"
 consultante: "Mario Gonzalez Salazar"
 institucion: "Municipalidad de Santa Bárbara"
 materia: "Tributación municipal"

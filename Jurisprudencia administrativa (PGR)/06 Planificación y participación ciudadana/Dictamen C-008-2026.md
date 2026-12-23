@@ -1,7 +1,7 @@
 ---
 numero: "C-008-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/01/2026"
+fecha: "2026-01-12"
 consultante: "Garza Sánchez Kennly"
 institucion: "Consejo Nacional de la Niñez y la Adolescencia"
 materia: "Planificación y participación ciudadana"

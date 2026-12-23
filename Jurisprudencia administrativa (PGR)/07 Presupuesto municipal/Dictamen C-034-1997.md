@@ -1,7 +1,7 @@
 ---
 numero: "C-034-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/02/1997"
+fecha: "1997-02-28"
 consultante: "Araya Alpízar José Luis"
 institucion: "Ministerio de Hacienda"
 materia: "Presupuesto municipal"

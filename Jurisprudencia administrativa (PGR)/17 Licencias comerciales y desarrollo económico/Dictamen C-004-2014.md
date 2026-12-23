@@ -1,7 +1,7 @@
 ---
 numero: "C-004-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/01/2014"
+fecha: "2014-01-08"
 consultante: "Barboza Castro Anabelle"
 institucion: "Municipalidad de La Unión"
 materia: "Licencias comerciales y desarrollo económico"

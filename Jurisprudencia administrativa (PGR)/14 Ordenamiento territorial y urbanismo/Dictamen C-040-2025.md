@@ -1,7 +1,7 @@
 ---
 numero: "C-040-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/03/2025"
+fecha: "2025-03-03"
 consultante: "Arley Pérez Henry"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Ordenamiento territorial y urbanismo"

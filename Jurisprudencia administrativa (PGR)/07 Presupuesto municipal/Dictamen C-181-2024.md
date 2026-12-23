@@ -1,7 +1,7 @@
 ---
 numero: "C-181-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/08/2024"
+fecha: "2024-08-19"
 consultante: "Campos Víquez Edith"
 institucion: "Municipalidad de Poás"
 materia: "Presupuesto municipal"

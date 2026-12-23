@@ -1,7 +1,7 @@
 ---
 numero: "C-218-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/11/2023"
+fecha: "2023-11-16"
 consultante: "Loaiza Madriz Carmen"
 institucion: "Colegio de Enfermeras de Costa Rica"
 materia: "Legalidad, reglamentos y procedimiento"

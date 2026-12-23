@@ -1,7 +1,7 @@
 ---
 numero: "C-108-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/07/2026"
+fecha: "2026-07-13"
 consultante: "Elizondo Castillo Evelyn"
 institucion: "Fiscalía Adjunta de Probidad, Transparencia y Anticorrupción"
 materia: "Control interno, probidad y transparencia"

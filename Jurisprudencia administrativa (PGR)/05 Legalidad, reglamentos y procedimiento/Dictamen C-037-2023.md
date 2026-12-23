@@ -1,7 +1,7 @@
 ---
 numero: "C-037-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/03/2023"
+fecha: "2023-03-05"
 consultante: "Peralta Quirós Gabriela"
 institucion: "Municipalidad de Cartago"
 materia: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-160-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/06/2015"
+fecha: "2015-06-23"
 consultante: "MBA. José Manuel Ulate Avendaño"
 institucion: "Municipalidad de Heredia"
 materia: "Legalidad, reglamentos y procedimiento"

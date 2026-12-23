@@ -1,7 +1,7 @@
 ---
 numero: "C-239-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/06/2020"
+fecha: "2020-06-24"
 consultante: "González Salazar Mario"
 institucion: "Municipalidad de Santa Bárbara"
 materia: "Organización administrativa"

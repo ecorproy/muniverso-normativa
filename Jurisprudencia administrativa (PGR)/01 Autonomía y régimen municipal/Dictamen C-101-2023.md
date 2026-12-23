@@ -1,7 +1,7 @@
 ---
 numero: "C-101-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/05/2023"
+fecha: "2023-05-11"
 consultante: "Alán Corea Luis Alonso"
 institucion: "Municipalidad de La Cruz"
 materia: "Autonomía y régimen municipal"

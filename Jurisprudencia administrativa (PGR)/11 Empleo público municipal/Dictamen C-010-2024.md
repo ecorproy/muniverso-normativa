@@ -1,7 +1,7 @@
 ---
 numero: "C-010-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/01/2024"
+fecha: "2024-01-30"
 consultante: "Duarte Sibaja Gerardo"
 institucion: "Consejo Nacional de Producción"
 materia: "Empleo público municipal"

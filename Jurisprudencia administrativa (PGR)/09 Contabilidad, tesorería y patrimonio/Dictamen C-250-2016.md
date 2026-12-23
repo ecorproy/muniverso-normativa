@@ -1,7 +1,7 @@
 ---
 numero: "C-250-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/11/2016"
+fecha: "2016-11-23"
 consultante: "Gerardo Porras Sanabria"
 institucion: "Banco Crédito Agrícola de Cartago"
 materia: "Contabilidad, tesorería y patrimonio"

@@ -1,7 +1,7 @@
 ---
 numero: "C-060-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/03/2015"
+fecha: "2015-03-20"
 consultante: "Vilma Rosa Santamaría Barquero"
 institucion: "Municipalidad de Naranjo"
 materia: "Tributación municipal"

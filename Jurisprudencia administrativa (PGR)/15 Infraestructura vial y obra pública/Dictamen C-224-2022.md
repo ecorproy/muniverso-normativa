@@ -1,7 +1,7 @@
 ---
 numero: "C-224-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/10/2022"
+fecha: "2022-10-12"
 consultante: "Arroyo Herrera Iris"
 institucion: "Municipalidad de Puriscal"
 materia: "Infraestructura vial y obra pública"

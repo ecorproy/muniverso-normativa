@@ -1,7 +1,7 @@
 ---
 numero: "C-355-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/12/2015"
+fecha: "2015-12-17"
 consultante: "Alcalde de Vázquez de Coronado"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Actividad económica municipal y patentes"

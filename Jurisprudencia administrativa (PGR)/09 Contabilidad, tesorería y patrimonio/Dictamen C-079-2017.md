@@ -1,7 +1,7 @@
 ---
 numero: "C-079-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/04/2017"
+fecha: "2017-04-17"
 consultante: "Thompson Chacón Roberto H."
 institucion: "Municipalidad de Alajuela"
 materia: "Contabilidad, tesorería y patrimonio"

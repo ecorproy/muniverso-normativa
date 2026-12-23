@@ -1,7 +1,7 @@
 ---
 numero: "C-133-1984"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/04/1984"
+fecha: "1984-04-06"
 consultante: "Fernández Moreno Rogelio"
 institucion: "Instituto Mixto de Ayuda Social"
 materia: "Empleo público municipal"

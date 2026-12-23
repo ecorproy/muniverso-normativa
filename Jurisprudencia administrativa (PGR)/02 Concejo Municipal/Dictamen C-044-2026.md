@@ -1,7 +1,7 @@
 ---
 numero: "C-044-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/02/2026"
+fecha: "2026-02-20"
 consultante: "Gamboa Barboza Arline"
 institucion: "Municipalidad de Tarrazú"
 materia: "Concejo Municipal"

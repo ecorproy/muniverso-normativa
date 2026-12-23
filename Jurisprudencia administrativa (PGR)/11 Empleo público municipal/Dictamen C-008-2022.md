@@ -1,7 +1,7 @@
 ---
 numero: "C-008-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/01/2022"
+fecha: "2022-01-12"
 consultante: "Calderón Carvajal Erick"
 institucion: "Municipalidad de Escazú"
 materia: "Empleo público municipal"

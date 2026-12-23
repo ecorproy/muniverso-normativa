@@ -1,7 +1,7 @@
 ---
 numero: "C-082-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/04/2015"
+fecha: "2015-04-15"
 consultante: "Msc. Mercedes Moya Arata"
 institucion: "Municipalidad de San Ramón"
 materia: "Autonomía y régimen municipal"

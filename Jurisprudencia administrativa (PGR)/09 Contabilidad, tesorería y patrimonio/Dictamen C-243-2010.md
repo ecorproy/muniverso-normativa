@@ -1,7 +1,7 @@
 ---
 numero: "C-243-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/12/2010"
+fecha: "2010-12-06"
 consultante: "Maureen Fallas Fallas"
 institucion: "Municipalidad de Desamparados"
 materia: "Contabilidad, tesorería y patrimonio"

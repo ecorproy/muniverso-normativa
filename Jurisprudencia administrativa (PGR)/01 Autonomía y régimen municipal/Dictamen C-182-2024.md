@@ -1,7 +1,7 @@
 ---
 numero: "C-182-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/08/2024"
+fecha: "2024-08-19"
 consultante: "González Zamora Flor"
 institucion: "Municipalidad de Alajuela"
 materia: "Autonomía y régimen municipal"

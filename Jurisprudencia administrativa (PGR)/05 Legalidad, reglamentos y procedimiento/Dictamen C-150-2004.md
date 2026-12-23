@@ -1,7 +1,7 @@
 ---
 numero: "C-150-2004"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/05/2004"
+fecha: "2004-05-19"
 consultante: "Juan José Echeverría Alfaro"
 institucion: "Instituto de Fomento y Asesoría Municipal"
 materia: "Legalidad, reglamentos y procedimiento"

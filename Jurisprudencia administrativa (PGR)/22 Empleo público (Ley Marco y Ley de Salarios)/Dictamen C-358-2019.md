@@ -1,7 +1,7 @@
 ---
 numero: "C-358-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/12/2019"
+fecha: "2019-12-03"
 consultante: "Soler Rubio Marcel"
 institucion: "Municipalidad de Montes de Oca"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

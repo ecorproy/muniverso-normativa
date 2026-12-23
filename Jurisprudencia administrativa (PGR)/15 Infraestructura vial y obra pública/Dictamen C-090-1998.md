@@ -1,7 +1,7 @@
 ---
 numero: "C-090-1998"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/05/1998"
+fecha: "1998-05-18"
 consultante: "Gamboa Gutiérrez Roberto"
 institucion: "Contraloría General de la República"
 materia: "Infraestructura vial y obra pública"

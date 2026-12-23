@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-PG-0366-2020"
 tipo: "Criterios y pronunciamientos"
-fecha: "03/08/2020"
+fecha: "2020-08-03"
 publicacion: "06/08/2020"
 emisor: "Contraloría General de la República, AREA FISC. SERVICIOS PUBLICOS GENERALES"
 institucion: "FUNDACION MUSEOS BANCO CENTRAL"
@@ -10,6 +10,7 @@ asunto: "SE ATIENDE CONSULTA RECIBIDA POR OFICIO GFA973-20, SOBRE PROCEDIMIENTO 
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2020/SIGYD_D/SIGYD_D_2020010646.pdf"
 sigyd: "SIGYD_D_2020010646"
 corriente: "criterio general"
+clase: "criterio"
 descargado: "2026-12-22"
 ---
 # Criterios y pronunciamientos DFOE-PG-0366-2020 de la Contraloría General de la República

@@ -1,7 +1,7 @@
 ---
 numero: "C-236-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/09/2018"
+fecha: "2018-09-19"
 consultante: "Ana Cristina Brenes Jaubert"
 institucion: "Municipalidad de San Rafael de Heredia"
 materia: "Tributación municipal"

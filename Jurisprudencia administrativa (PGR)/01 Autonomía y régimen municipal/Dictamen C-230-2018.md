@@ -1,7 +1,7 @@
 ---
 numero: "C-230-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/09/2018"
+fecha: "2018-09-13"
 consultante: "Rafael Ángel Navarro Umaña"
 institucion: "Municipalidad de Coto Brus"
 materia: "Autonomía y régimen municipal"

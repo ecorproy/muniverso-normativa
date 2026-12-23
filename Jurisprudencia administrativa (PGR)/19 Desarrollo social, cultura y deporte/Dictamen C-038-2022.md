@@ -1,7 +1,7 @@
 ---
 numero: "C-038-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/02/2022"
+fecha: "2022-02-21"
 consultante: "Berry Moya Austin"
 institucion: "Comité Cantonal de Deportes y Recreación de Curridabat"
 materia: "Desarrollo social, cultura y deporte"

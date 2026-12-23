@@ -1,7 +1,7 @@
 ---
 numero: "C-412-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/10/2020"
+fecha: "2020-10-21"
 consultante: "Rodríguez de la Peña Roxana"
 institucion: "Fondo Nacional de Becas"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-017-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/01/2019"
+fecha: "2019-01-23"
 consultante: "Barahona Cortés Arnoldo"
 institucion: "Municipalidad de Escazú"
 materia: "Empleo público municipal"

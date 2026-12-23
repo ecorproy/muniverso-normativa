@@ -1,7 +1,7 @@
 ---
 numero: "C-095-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/03/2005"
+fecha: "2005-03-03"
 consultante: "Rodolfo Coto Pacheco"
 institucion: "Ministerio de Agricultura y Ganadería"
 materia: "Servicios municipales"

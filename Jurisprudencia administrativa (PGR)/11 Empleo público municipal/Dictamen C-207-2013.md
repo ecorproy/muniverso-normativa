@@ -1,7 +1,7 @@
 ---
 numero: "C-207-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/10/2013"
+fecha: "2013-10-02"
 consultante: "Marín Monge Francisco"
 institucion: "Instituto Nacional de Aprendizaje"
 materia: "Empleo público municipal"

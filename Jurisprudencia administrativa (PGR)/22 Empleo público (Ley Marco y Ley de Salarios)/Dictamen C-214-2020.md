@@ -1,7 +1,7 @@
 ---
 numero: "C-214-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/06/2020"
+fecha: "2020-06-08"
 consultante: "Soto Leitón Douglas"
 institucion: "Banco de Costa Rica"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

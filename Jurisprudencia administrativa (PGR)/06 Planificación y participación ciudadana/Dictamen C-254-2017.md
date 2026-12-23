@@ -1,7 +1,7 @@
 ---
 numero: "C-254-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/11/2017"
+fecha: "2017-11-03"
 consultante: "Geiner Calderón Umaña"
 institucion: "Municipalidad de Parrita"
 materia: "Planificación y participación ciudadana"

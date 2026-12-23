@@ -1,7 +1,7 @@
 ---
 numero: "C-031-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/01/2002"
+fecha: "2002-01-24"
 consultante: "Carlos Pereira Esteban"
 institucion: "Consejo de Seguridad Vial"
 materia: "Infraestructura vial y obra pública"

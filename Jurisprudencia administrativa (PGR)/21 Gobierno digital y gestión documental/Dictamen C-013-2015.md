@@ -1,7 +1,7 @@
 ---
 numero: "C-013-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/02/2015"
+fecha: "2015-02-03"
 consultante: "Murillo Jenkins Gabriela"
 institucion: "Caja Costarricense de Seguro Social"
 materia: "Gobierno digital y gestión documental"

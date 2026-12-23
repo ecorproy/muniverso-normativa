@@ -1,7 +1,7 @@
 ---
 numero: "C-106-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/04/2019"
+fecha: "2019-04-09"
 consultante: "Leonidas Alberto Gutiérrez Víquez"
 institucion: "Municipalidad de Aserrí"
 materia: "Contabilidad, tesorería y patrimonio"

@@ -1,7 +1,7 @@
 ---
 numero: "C-135-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/06/2011"
+fecha: "2011-06-23"
 consultante: "Johnny Araya Monge"
 institucion: "Municipalidad de San José"
 materia: "Contabilidad, tesorería y patrimonio"

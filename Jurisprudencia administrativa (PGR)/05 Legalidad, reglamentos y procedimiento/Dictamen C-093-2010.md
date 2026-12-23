@@ -1,7 +1,7 @@
 ---
 numero: "C-093-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/05/2010"
+fecha: "2010-05-05"
 consultante: "Marielos Marchena Hernández"
 institucion: "Municipalidad de Puntarenas"
 materia: "Legalidad, reglamentos y procedimiento"

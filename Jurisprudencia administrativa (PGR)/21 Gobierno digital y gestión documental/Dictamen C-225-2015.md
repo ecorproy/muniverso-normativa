@@ -1,7 +1,7 @@
 ---
 numero: "C-225-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/08/2015"
+fecha: "2015-08-26"
 consultante: "Chacón Arias Virginia"
 institucion: "Archivo Nacional"
 materia: "Gobierno digital y gestión documental"

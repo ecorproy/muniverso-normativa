@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-00490-2026"
 tipo: "Resolución de la División de Contratación Pública (recursos de apelación)"
-fecha: "25/03/2026"
+fecha: "2026-03-25"
 hora: "15:44"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Instituto de Desarrollo Rural"

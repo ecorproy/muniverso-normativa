@@ -1,7 +1,7 @@
 ---
 numero: "C-261-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/07/2020"
+fecha: "2020-07-08"
 consultante: "González Salazar Mario"
 institucion: "Municipalidad de Santa Bárbara"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-289-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/12/2017"
+fecha: "2017-12-11"
 consultante: "Rodríguez Rodríguez Minor"
 institucion: "Instituto Nacional de Aprendizaje"
 materia: "Desarrollo social, cultura y deporte"

@@ -1,7 +1,7 @@
 ---
 numero: "C-170-1990"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/10/1990"
+fecha: "1990-10-16"
 consultante: "Castro Monge Rodrigo"
 institucion: "Organismo de Investigación Judicial"
 materia: "Legalidad, reglamentos y procedimiento"

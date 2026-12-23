@@ -1,7 +1,7 @@
 ---
 numero: "C-068-1999"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/04/1999"
+fecha: "1999-04-08"
 consultante: "Xinia Brenes Campos"
 institucion: "Municipalidad de Orotina"
 materia: "Licencias comerciales y desarrollo económico"

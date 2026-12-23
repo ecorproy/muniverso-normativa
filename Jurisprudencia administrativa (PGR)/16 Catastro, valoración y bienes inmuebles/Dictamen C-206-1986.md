@@ -1,7 +1,7 @@
 ---
 numero: "C-206-1986"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/07/1986"
+fecha: "1986-07-31"
 consultante: "Ana María Tato Guillén"
 institucion: "Servicio de Parques Nacionales"
 materia: "Catastro, valoración y bienes inmuebles"

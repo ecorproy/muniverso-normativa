@@ -1,7 +1,7 @@
 ---
 numero: "C-451-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/12/2007"
+fecha: "2007-12-17"
 consultante: "Doris Chen Cheang"
 institucion: "Junta de Protección Social"
 materia: "Control interno, probidad y transparencia"

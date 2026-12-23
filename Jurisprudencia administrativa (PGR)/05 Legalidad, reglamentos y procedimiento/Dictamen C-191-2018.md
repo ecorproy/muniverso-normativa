@@ -1,7 +1,7 @@
 ---
 numero: "C-191-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/08/2018"
+fecha: "2018-08-09"
 consultante: "González Nuñez Sonia"
 institucion: "Municipalidad de Corredores"
 materia: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-180-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/10/2026"
+fecha: "2026-10-19"
 consultante: "González Jiménez Ulises"
 institucion: "Concejo Municipal de Distrito de Paquera"
 materia: "Autonomía y régimen municipal"

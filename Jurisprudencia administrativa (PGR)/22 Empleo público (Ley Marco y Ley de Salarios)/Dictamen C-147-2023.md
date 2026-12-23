@@ -1,7 +1,7 @@
 ---
 numero: "C-147-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/07/2023"
+fecha: "2023-07-31"
 consultante: "López Chaves Alberto"
 institucion: "Instituto Costarricense de Turismo"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

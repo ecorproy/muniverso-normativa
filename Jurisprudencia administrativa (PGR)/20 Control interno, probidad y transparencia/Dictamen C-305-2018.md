@@ -1,7 +1,7 @@
 ---
 numero: "C-305-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/12/2018"
+fecha: "2018-12-10"
 consultante: "Valverde Moya Víctor Julio"
 institucion: "Junta de Pensiones y Jubilaciones del Magisterio Nacional"
 materia: "Control interno, probidad y transparencia"

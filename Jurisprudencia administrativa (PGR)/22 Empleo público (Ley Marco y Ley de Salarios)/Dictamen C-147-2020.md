@@ -1,7 +1,7 @@
 ---
 numero: "C-147-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/04/2020"
+fecha: "2020-04-22"
 consultante: "Acevedo Hurtado Juan Bosco"
 institucion: "Municipalidad de Upala"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

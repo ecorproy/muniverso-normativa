@@ -1,7 +1,7 @@
 ---
 numero: "C-222-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/10/2024"
+fecha: "2024-10-04"
 consultante: "Barrantes Sánchez Israel"
 institucion: "Municipalidad de San José"
 materia: "Control interno, probidad y transparencia"

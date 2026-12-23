@@ -1,7 +1,7 @@
 ---
 numero: "C-007-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/01/2025"
+fecha: "2025-01-20"
 consultante: "Aguirre Vidaurre Ernestina"
 institucion: "Colegio de Enfermeras de Costa Rica"
 materia: "Legalidad, reglamentos y procedimiento"

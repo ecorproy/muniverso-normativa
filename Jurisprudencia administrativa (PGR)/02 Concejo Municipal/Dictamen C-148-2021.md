@@ -1,7 +1,7 @@
 ---
 numero: "C-148-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/05/2021"
+fecha: "2021-05-26"
 consultante: "Mora Calderón Yoselyn"
 institucion: "Municipalidad de Goicoechea"
 materia: "Concejo Municipal"

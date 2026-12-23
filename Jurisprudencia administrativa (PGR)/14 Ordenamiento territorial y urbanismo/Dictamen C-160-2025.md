@@ -1,7 +1,7 @@
 ---
 numero: "C-160-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/07/2025"
+fecha: "2025-07-23"
 consultante: "Mora Segura María Alejandra"
 institucion: "Instituto Costarricense de Acueductos y Alcantarillados"
 materia: "Ordenamiento territorial y urbanismo"

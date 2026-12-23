@@ -1,7 +1,7 @@
 ---
 numero: "C-025-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/02/2009"
+fecha: "2009-02-04"
 consultante: "Guillermo Zúñiga Chaves"
 institucion: "Ministerio de Hacienda"
 materia: "Contabilidad, tesorería y patrimonio"

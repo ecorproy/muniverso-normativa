@@ -1,7 +1,7 @@
 ---
 numero: "C-220-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/06/2020"
+fecha: "2020-06-12"
 consultante: "Artavia González Lineth"
 institucion: "Municipalidad de San Pablo"
 materia: "Tributación municipal"

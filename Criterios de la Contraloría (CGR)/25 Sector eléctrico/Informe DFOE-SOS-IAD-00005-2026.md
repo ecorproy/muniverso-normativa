@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-SOS-IAD-00005-2026"
 tipo: "Informe de auditoría de la Contraloría General de la República"
-fecha: "21/09/2026"
+fecha: "2026-09-21"
 emisor: "División de Fiscalización Operativa y Evaluativa"
 institucion: "Instituto Costarricense de Electricidad"
 materia: "Sector eléctrico"

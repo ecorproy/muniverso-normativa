@@ -1,7 +1,7 @@
 ---
 numero: "C-104-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/04/2021"
+fecha: "2021-04-19"
 consultante: "Fernández Mora Víctor Manuel"
 institucion: "Consejo Municipal distrito de Colorado"
 materia: "Licencias comerciales y desarrollo económico"

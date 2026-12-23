@@ -1,7 +1,7 @@
 ---
 numero: "C-220-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/07/2014"
+fecha: "2014-07-18"
 consultante: "Néstor Mattis Williams"
 institucion: "Municipalidad de Limón"
 materia: "Ordenamiento territorial y urbanismo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-079-1992"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/05/1992"
+fecha: "1992-05-13"
 consultante: "Carvajal Bonilla Róger"
 institucion: "Dirección de Desarrollo Social y Asignaciones Familiares"
 materia: "Organización administrativa"

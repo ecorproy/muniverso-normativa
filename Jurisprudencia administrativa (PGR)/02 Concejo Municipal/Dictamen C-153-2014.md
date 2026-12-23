@@ -1,7 +1,7 @@
 ---
 numero: "C-153-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/05/2014"
+fecha: "2014-05-19"
 consultante: "Bolaños Arguedas Ginneth"
 institucion: "Municipalidad de Palmares"
 materia: "Concejo Municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "R-DC-00142-2025"
 tipo: "Resolución del Despacho Contralor"
-fecha: "10/12/2025"
+fecha: "2025-12-10"
 hora: "09:00"
 emisor: "Contraloría General de la República, Despacho Contralor"
 institucion: "Administración Pública (alcance general)"

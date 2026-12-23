@@ -1,7 +1,7 @@
 ---
 numero: "C-096-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/05/2023"
+fecha: "2023-05-09"
 consultante: "Coto Calvo Cindy"
 institucion: "Consejo de Seguridad Vial"
 materia: "Infraestructura vial y obra pública"

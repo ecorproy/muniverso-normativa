@@ -1,7 +1,7 @@
 ---
 numero: "C-196-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/07/2021"
+fecha: "2021-07-02"
 consultante: "Ramírez Porras Eilyn"
 institucion: "Municipalidad de San Rafael de Heredia"
 materia: "Ordenamiento territorial y urbanismo"

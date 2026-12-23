@@ -1,7 +1,7 @@
 ---
 numero: "C-028-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/02/2010"
+fecha: "2010-02-25"
 consultante: "Rosaura Cascante Cascante"
 institucion: "Municipalidad de Mora"
 materia: "Alcaldía"

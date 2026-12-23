@@ -1,7 +1,7 @@
 ---
 numero: "C-136-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/05/2014"
+fecha: "2014-05-02"
 consultante: "Jose Luis Araya Alpízar"
 institucion: "Ministerio de Hacienda"
 materia: "Presupuesto municipal"

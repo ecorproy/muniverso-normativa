@@ -1,7 +1,7 @@
 ---
 numero: "C-162-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/07/2024"
+fecha: "2024-07-29"
 consultante: "Brenes Jaubert Ana Cristina"
 institucion: "Municipalidad de San Rafael de Heredia"
 materia: "Empleo público municipal"

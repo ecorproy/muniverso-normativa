@@ -1,7 +1,7 @@
 ---
 numero: "C-283-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/09/2014"
+fecha: "2014-09-08"
 consultante: "Jiménez Godínez Ricardo"
 institucion: "Consejo de Transporte Público"
 materia: "Control interno, probidad y transparencia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-252-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/07/2007"
+fecha: "2007-07-27"
 consultante: "Martín Zuñiga Morales"
 institucion: "Promotora de Comercio Exterior"
 materia: "Servicios municipales"

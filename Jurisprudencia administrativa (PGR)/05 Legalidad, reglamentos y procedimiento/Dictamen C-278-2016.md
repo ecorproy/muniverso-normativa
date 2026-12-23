@@ -1,7 +1,7 @@
 ---
 numero: "C-278-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/12/2016"
+fecha: "2016-12-19"
 consultante: "Edgar E. Gutiérrez Espeleta"
 institucion: "Ministerio de Ambiente y Energía"
 materia: "Legalidad, reglamentos y procedimiento"

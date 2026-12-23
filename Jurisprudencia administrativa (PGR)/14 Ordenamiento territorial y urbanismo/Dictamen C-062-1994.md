@@ -1,7 +1,7 @@
 ---
 numero: "C-062-1994"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/04/1994"
+fecha: "1994-04-25"
 consultante: "Rosa María Quirós Del Valle"
 institucion: "Municipalidad de Goicoechea"
 materia: "Ordenamiento territorial y urbanismo"

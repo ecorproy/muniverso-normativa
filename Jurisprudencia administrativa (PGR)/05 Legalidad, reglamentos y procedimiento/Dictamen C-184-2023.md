@@ -1,7 +1,7 @@
 ---
 numero: "C-184-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/10/2023"
+fecha: "2023-10-02"
 consultante: "Álvarez Bolaños Seydi"
 institucion: "Junta de Pensiones y Jubilaciones del Magisterio Nacional"
 materia: "Legalidad, reglamentos y procedimiento"

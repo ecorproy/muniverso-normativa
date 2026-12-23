@@ -1,7 +1,7 @@
 ---
 numero: "C-474-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/11/2006"
+fecha: "2006-11-21"
 consultante: "Juan Bosco Acevedo Hurtado"
 institucion: "Municipalidad de Upala"
 materia: "Catastro, valoración y bienes inmuebles"

@@ -1,7 +1,7 @@
 ---
 numero: "C-315-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/12/2017"
+fecha: "2017-12-15"
 consultante: "Hernández González Ana Lidieth"
 institucion: "Municipalidad de San Isidro de Heredia"
 materia: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-336-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/08/2020"
+fecha: "2020-08-24"
 consultante: "Arce Astorga Daniel"
 institucion: "Municipalidad de Goicoechea"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-150-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/09/2026"
+fecha: "2026-09-16"
 consultante: "Bogantes Castro Javier"
 institucion: "Municipalidad de Abangares"
 materia: "Autonomía y régimen municipal"

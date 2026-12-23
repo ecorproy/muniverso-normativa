@@ -1,7 +1,7 @@
 ---
 numero: "C-014-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/01/2016"
+fecha: "2016-01-19"
 consultante: "Doctora"
 institucion: "Ministerio de Educación Pública"
 materia: "Legalidad, reglamentos y procedimiento"

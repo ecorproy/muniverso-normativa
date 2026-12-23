@@ -1,7 +1,7 @@
 ---
 numero: "C-150-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/07/2025"
+fecha: "2025-07-09"
 consultante: "Cubillo Ortiz Dinorah"
 institucion: "Municipalidad de Siquirres"
 materia: "Desarrollo social, cultura y deporte"

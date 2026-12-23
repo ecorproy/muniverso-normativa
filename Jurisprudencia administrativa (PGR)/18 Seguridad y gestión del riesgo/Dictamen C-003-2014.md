@@ -1,7 +1,7 @@
 ---
 numero: "C-003-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/01/2014"
+fecha: "2014-01-08"
 consultante: "Herrera Sánchez Leonardo"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Seguridad y gestión del riesgo"

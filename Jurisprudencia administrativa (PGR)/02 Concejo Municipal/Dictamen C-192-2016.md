@@ -1,7 +1,7 @@
 ---
 numero: "C-192-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/09/2016"
+fecha: "2016-09-14"
 consultante: "Geovanny Chinchilla Sánchez"
 institucion: "Municipalidad de Flores"
 materia: "Concejo Municipal"

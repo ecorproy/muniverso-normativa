@@ -1,7 +1,7 @@
 ---
 numero: "C-358-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/10/2007"
+fecha: "2007-10-03"
 consultante: "Luis Fernando Sequeira Solís"
 institucion: "Autoridad Reguladora de los Servicios Públicos"
 materia: "Empleo público municipal"

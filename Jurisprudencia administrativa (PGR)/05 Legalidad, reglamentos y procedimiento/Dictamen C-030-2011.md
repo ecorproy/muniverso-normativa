@@ -1,7 +1,7 @@
 ---
 numero: "C-030-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/02/2011"
+fecha: "2011-02-14"
 consultante: "Hernando París R."
 institucion: "Ministerio de Justicia y Paz"
 materia: "Legalidad, reglamentos y procedimiento"

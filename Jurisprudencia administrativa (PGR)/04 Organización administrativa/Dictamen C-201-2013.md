@@ -1,7 +1,7 @@
 ---
 numero: "C-201-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/09/2013"
+fecha: "2013-09-25"
 consultante: "Huertas Guillén José Rafael"
 institucion: "Municipalidad de Oreamuno"
 materia: "Organización administrativa"

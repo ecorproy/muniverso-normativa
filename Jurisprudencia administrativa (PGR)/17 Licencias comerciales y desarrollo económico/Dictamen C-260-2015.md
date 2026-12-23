@@ -1,7 +1,7 @@
 ---
 numero: "C-260-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/09/2015"
+fecha: "2015-09-18"
 consultante: "Alexander Arias Valle"
 institucion: "Promotora de Comercio Exterior"
 materia: "Licencias comerciales y desarrollo económico"

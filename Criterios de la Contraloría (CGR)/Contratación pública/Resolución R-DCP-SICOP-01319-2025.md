@@ -1,7 +1,7 @@
 ---
 numero: "Resolución R-DCP-SICOP-01319-2025"
 tipo: "Resolución de la Contraloría General de la República (recurso de objeción)"
-fecha: "17/07/2025"
+fecha: "2025-07-17"
 emisor: "División de Contratación Pública"
 consultante: "Objetante (empresa consultora)"
 institucion: "Municipalidad de Heredia"

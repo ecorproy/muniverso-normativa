@@ -1,7 +1,7 @@
 ---
 numero: "C-058-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/04/2018"
+fecha: "2018-04-03"
 consultante: "Cindy Magaly Cortés Miranda"
 institucion: "Municipalidad de Carrillo"
 materia: "Empleo público municipal"

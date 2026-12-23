@@ -1,7 +1,7 @@
 ---
 numero: "C-196-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/09/2017"
+fecha: "2017-09-06"
 consultante: "Carlos Cascante Duarte"
 institucion: "Municipalidad de Tibás"
 materia: "Licencias comerciales y desarrollo económico"

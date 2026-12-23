@@ -1,7 +1,7 @@
 ---
 numero: "C-135-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/06/2017"
+fecha: "2017-06-16"
 consultante: "González Cabezas Manuel"
 institucion: "Banco Popular y Desarrollo Comunal"
 materia: "Concejo Municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-232-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/10/2017"
+fecha: "2017-10-18"
 consultante: "Helio Fallas y German Valverde"
 institucion: "Dirección General de Hacienda"
 materia: "Infraestructura vial y obra pública"

@@ -1,7 +1,7 @@
 ---
 numero: "C-276-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/12/2013"
+fecha: "2013-12-02"
 consultante: "Zamora Cordero Mario"
 institucion: "Ministerio de Seguridad Pública"
 materia: "Legalidad, reglamentos y procedimiento"

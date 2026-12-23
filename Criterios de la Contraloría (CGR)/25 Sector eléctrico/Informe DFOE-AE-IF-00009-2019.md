@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-AE-IF-00009-2019"
 tipo: "Informe de auditoría de la Contraloría General de la República"
-fecha: "16/09/2019"
+fecha: "2019-09-16"
 emisor: "División de Fiscalización Operativa y Evaluativa"
 institucion: "Instituto Costarricense de Electricidad; Autoridad Reguladora de los Servicios Públicos"
 materia: "Sector eléctrico"

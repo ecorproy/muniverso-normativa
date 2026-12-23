@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-SOS-IAD-00011-2023"
 tipo: "Informe de auditoría de la Contraloría General de la República"
-fecha: "30/11/2023"
+fecha: "2023-11-30"
 emisor: "División de Fiscalización Operativa y Evaluativa"
 institucion: "Instituto Costarricense de Electricidad"
 materia: "Sector eléctrico"

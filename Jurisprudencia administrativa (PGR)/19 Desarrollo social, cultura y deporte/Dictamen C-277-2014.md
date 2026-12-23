@@ -1,7 +1,7 @@
 ---
 numero: "C-277-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/09/2014"
+fecha: "2014-09-05"
 consultante: "Hernández Cortés Juan Pablo"
 institucion: "Municipalidad de Moravia"
 materia: "Desarrollo social, cultura y deporte"

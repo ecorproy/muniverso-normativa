@@ -1,7 +1,7 @@
 ---
 numero: "C-183-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/05/2020"
+fecha: "2020-05-22"
 consultante: "Arroyo Herrera Iris"
 institucion: "Municipalidad de Puriscal"
 materia: "Alcaldía"

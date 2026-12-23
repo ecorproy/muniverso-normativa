@@ -1,7 +1,7 @@
 ---
 numero: "C-078-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/05/2026"
+fecha: "2026-05-28"
 consultante: "Quesada Zúñiga Yamilet"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Control interno, probidad y transparencia"

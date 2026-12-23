@@ -1,7 +1,7 @@
 ---
 numero: "C-271-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/09/2021"
+fecha: "2021-09-21"
 consultante: "Santamaría Barquero Vilma"
 institucion: "Municipalidad de Naranjo"
 materia: "Ordenamiento territorial y urbanismo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-053-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/03/2026"
+fecha: "2026-03-16"
 consultante: "Concejo Municipal"
 institucion: "Municipalidad de Liberia"
 materia: "Autonomía y régimen municipal"

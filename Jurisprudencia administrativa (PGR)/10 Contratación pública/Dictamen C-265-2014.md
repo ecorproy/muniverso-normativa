@@ -1,7 +1,7 @@
 ---
 numero: "C-265-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/08/2014"
+fecha: "2014-08-27"
 consultante: "Quirós Mora César E."
 institucion: "Consejo de Seguridad Vial"
 materia: "Contratación pública"

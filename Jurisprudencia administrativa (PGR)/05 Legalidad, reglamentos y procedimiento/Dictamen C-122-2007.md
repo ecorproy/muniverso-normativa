@@ -1,7 +1,7 @@
 ---
 numero: "C-122-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/04/2007"
+fecha: "2007-04-18"
 consultante: "Eddy Rodríguez Céspedes"
 institucion: "Superintendencia General de Valores"
 materia: "Legalidad, reglamentos y procedimiento"

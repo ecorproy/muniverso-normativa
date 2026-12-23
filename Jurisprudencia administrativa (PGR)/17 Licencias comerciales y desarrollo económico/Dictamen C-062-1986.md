@@ -1,7 +1,7 @@
 ---
 numero: "C-062-1986"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/03/1986"
+fecha: "1986-03-25"
 consultante: "Dietrich Schellert"
 institucion: "Archivo Nacional"
 materia: "Licencias comerciales y desarrollo económico"

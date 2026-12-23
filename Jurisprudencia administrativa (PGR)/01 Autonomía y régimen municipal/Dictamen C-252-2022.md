@@ -1,7 +1,7 @@
 ---
 numero: "C-252-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/11/2022"
+fecha: "2022-11-17"
 consultante: "Vargas Brenes Rafael Ángel"
 institucion: "Municipalidad de Goicoechea"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-107-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/04/2021"
+fecha: "2021-04-20"
 consultante: "Centeno Rodríguez Andrea"
 institucion: "Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica"
 materia: "Empleo público municipal"

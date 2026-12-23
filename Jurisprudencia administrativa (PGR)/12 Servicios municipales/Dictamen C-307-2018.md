@@ -1,7 +1,7 @@
 ---
 numero: "C-307-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/12/2018"
+fecha: "2018-12-11"
 consultante: "Balmaceda Arias Ileana"
 institucion: "Hospital San Juan de Dios"
 materia: "Servicios municipales"

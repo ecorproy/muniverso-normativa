@@ -1,7 +1,7 @@
 ---
 numero: "C-449-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/12/2007"
+fecha: "2007-12-17"
 consultante: "Rafael Vindas Vindas"
 institucion: "Municipalidad de Turrubares"
 materia: "Infraestructura vial y obra pública"

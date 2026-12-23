@@ -1,7 +1,7 @@
 ---
 numero: "C-280-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/07/2020"
+fecha: "2020-07-14"
 consultante: "Marín Coto María Teresa"
 institucion: "Municipalidad de Oreamuno"
 materia: "Control interno, probidad y transparencia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-469-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/11/2006"
+fecha: "2006-11-23"
 consultante: "Mario González Salazar"
 institucion: "Municipalidad de Santa Bárbara"
 materia: "Infraestructura vial y obra pública"

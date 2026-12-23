@@ -1,7 +1,7 @@
 ---
 numero: "C-059-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/03/2023"
+fecha: "2023-03-29"
 consultante: "Herrera Jiménez Allan"
 institucion: "Municipalidad de Osa"
 materia: "Autonomía y régimen municipal"

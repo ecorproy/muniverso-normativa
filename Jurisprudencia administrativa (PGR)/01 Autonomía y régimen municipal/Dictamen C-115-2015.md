@@ -1,7 +1,7 @@
 ---
 numero: "C-115-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/05/2015"
+fecha: "2015-05-13"
 consultante: "Sánchez Rojas Jorge"
 institucion: "Municipalidad de Turrubares"
 materia: "Autonomía y régimen municipal"

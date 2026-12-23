@@ -1,7 +1,7 @@
 ---
 numero: "C-051-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/02/2008"
+fecha: "2008-02-19"
 consultante: "Adrián Rojas Jaén y otro"
 institucion: "Unión Nacional de Gobiernos Locales"
 materia: "Ordenamiento territorial y urbanismo"

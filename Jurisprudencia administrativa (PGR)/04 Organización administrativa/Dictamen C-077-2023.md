@@ -1,7 +1,7 @@
 ---
 numero: "C-077-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/04/2023"
+fecha: "2023-04-20"
 consultante: "Navas Orozco Maureen"
 institucion: "Dirección Nacional de Centros de Educación y Nutrición y Centros Infantiles de Atención Integral"
 materia: "Organización administrativa"

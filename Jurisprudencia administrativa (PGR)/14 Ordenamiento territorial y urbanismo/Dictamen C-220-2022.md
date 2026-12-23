@@ -1,7 +1,7 @@
 ---
 numero: "C-220-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/10/2022"
+fecha: "2022-10-06"
 consultante: "Arroyo Herrera Iris"
 institucion: "Municipalidad de Puriscal"
 materia: "Ordenamiento territorial y urbanismo"

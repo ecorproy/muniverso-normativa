@@ -1,7 +1,7 @@
 ---
 numero: "C-092-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/05/2024"
+fecha: "2024-05-27"
 consultante: "Hernández Mora Marielos y otro"
 institucion: "Concejo Municipal de Moravia"
 materia: "Servicios municipales"

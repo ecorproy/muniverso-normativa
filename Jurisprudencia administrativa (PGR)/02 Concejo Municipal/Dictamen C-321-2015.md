@@ -1,7 +1,7 @@
 ---
 numero: "C-321-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/11/2015"
+fecha: "2015-11-23"
 consultante: "Brenes Jaubert Ana Cristina"
 institucion: "Municipalidad de San Rafael de Heredia"
 materia: "Concejo Municipal"

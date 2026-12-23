@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-00004-2025"
 tipo: "Resolución de la División de Contratación Pública (recursos de objeción)"
-fecha: "20/01/2025"
+fecha: "2025-01-20"
 hora: "15:44"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Instituto Costarricense de Puertos del Pacífico"

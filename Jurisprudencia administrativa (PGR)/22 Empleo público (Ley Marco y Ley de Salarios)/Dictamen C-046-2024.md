@@ -1,7 +1,7 @@
 ---
 numero: "C-046-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/03/2024"
+fecha: "2024-03-11"
 consultante: "Salas Salas Marta"
 institucion: "Municipalidad de San Pablo"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

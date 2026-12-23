@@ -1,7 +1,7 @@
 ---
 numero: "C-294-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/10/2015"
+fecha: "2015-10-28"
 consultante: "Luis Ángel Rojas Madrigal"
 institucion: "Municipalidad de Bagaces"
 materia: "Empleo público municipal"

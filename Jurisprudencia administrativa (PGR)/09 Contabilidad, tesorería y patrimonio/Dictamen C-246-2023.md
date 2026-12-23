@@ -1,7 +1,7 @@
 ---
 numero: "C-246-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/11/2023"
+fecha: "2023-11-27"
 consultante: "Calvo Campos Esteban Alfredo"
 institucion: "Museo de Arte Costarricense"
 materia: "Contabilidad, tesorería y patrimonio"

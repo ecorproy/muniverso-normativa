@@ -1,7 +1,7 @@
 ---
 numero: "C-092-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/05/2025"
+fecha: "2025-05-13"
 consultante: "Mayorga Hernández Nancy"
 institucion: "Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica"
 materia: "Licencias comerciales y desarrollo económico"

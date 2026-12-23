@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-02139-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de objeción)"
-fecha: "23/11/2026"
+fecha: "2026-11-23"
 hora: "10:56"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Poder Judicial"

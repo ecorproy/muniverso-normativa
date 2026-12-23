@@ -1,7 +1,7 @@
 ---
 numero: "C-413-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/11/2007"
+fecha: "2007-11-19"
 consultante: "Nelson Loaiza Sojo"
 institucion: "Imprenta Nacional"
 materia: "Empleo público municipal"

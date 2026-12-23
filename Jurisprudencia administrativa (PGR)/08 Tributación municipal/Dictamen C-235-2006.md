@@ -1,7 +1,7 @@
 ---
 numero: "C-235-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/06/2006"
+fecha: "2006-06-07"
 consultante: "Fernando Berrocal Soto"
 institucion: "Ministerio de Gobernación, Policía y Seguridad Pública"
 materia: "Tributación municipal"

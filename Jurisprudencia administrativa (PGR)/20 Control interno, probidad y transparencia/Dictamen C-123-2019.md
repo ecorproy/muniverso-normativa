@@ -1,7 +1,7 @@
 ---
 numero: "C-123-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/05/2019"
+fecha: "2019-05-08"
 consultante: "González Salazar Mario"
 institucion: "Municipalidad de Santa Bárbara"
 materia: "Control interno, probidad y transparencia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-162-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/05/2007"
+fecha: "2007-05-25"
 consultante: "Margarita Rojas"
 institucion: "Ministerio de Cultura, Juventud y Deportes"
 materia: "Desarrollo social, cultura y deporte"

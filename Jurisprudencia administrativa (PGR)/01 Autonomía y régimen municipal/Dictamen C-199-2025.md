@@ -1,7 +1,7 @@
 ---
 numero: "C-199-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/09/2025"
+fecha: "2025-09-29"
 consultante: "Vargas Fallas Juan José"
 institucion: "Municipalidad de Santa Ana"
 materia: "Autonomía y régimen municipal"

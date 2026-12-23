@@ -1,7 +1,7 @@
 ---
 numero: "C-125-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/04/2014"
+fecha: "2014-04-22"
 consultante: "Castro Salazar Rene"
 institucion: "Ministerio de Ambiente y Energía"
 materia: "Código de Trabajo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-151-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/07/2011"
+fecha: "2011-07-05"
 consultante: "Teófilo de la Torre A"
 institucion: "Ministerio de Ambiente, Energía y Telecomunicaciones"
 materia: "Licencias comerciales y desarrollo económico"

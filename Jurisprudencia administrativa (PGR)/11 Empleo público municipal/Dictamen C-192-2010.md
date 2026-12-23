@@ -1,7 +1,7 @@
 ---
 numero: "C-192-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/09/2010"
+fecha: "2010-09-06"
 consultante: "Manolo Bogantes Bolaños"
 institucion: "Municipalidad de Turrialba"
 materia: "Empleo público municipal"

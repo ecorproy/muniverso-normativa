@@ -1,7 +1,7 @@
 ---
 numero: "C-127-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/04/2020"
+fecha: "2020-04-03"
 consultante: "Casasola Chaves Giancarlo"
 institucion: "Municipalidad de Moravia"
 materia: "Organización administrativa"

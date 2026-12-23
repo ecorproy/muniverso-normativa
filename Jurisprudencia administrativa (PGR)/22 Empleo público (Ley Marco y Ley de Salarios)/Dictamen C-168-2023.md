@@ -1,7 +1,7 @@
 ---
 numero: "C-168-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/09/2023"
+fecha: "2023-09-04"
 consultante: "Fernández Delgado Laura"
 institucion: "Ministerio de Planificación Nacional y Política Económica"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

@@ -1,7 +1,7 @@
 ---
 numero: "C-043-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/03/1997"
+fecha: "1997-03-21"
 consultante: "Ramirez Barquero Emilia"
 institucion: "Municipalidad de Santo Domingo"
 materia: "Tributación municipal"

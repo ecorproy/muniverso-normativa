@@ -1,7 +1,7 @@
 ---
 numero: "C-292-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/07/2020"
+fecha: "2020-07-20"
 consultante: "Calderón Umaña Yeiner"
 institucion: "Municipalidad de Turrubares"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

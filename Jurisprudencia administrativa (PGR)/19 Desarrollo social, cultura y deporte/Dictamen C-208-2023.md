@@ -1,7 +1,7 @@
 ---
 numero: "C-208-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/11/2023"
+fecha: "2023-11-13"
 consultante: "Britton González Esmeralda"
 institucion: "Junta de Protección Social"
 materia: "Desarrollo social, cultura y deporte"

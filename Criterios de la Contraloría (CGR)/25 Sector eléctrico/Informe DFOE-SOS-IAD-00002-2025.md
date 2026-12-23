@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-SOS-IAD-00002-2025"
 tipo: "Informe de auditoría de la Contraloría General de la República"
-fecha: "12/05/2025"
+fecha: "2025-05-12"
 emisor: "División de Fiscalización Operativa y Evaluativa"
 institucion: "Instituto Costarricense de Electricidad; Autoridad Reguladora de los Servicios Públicos"
 materia: "Sector eléctrico"

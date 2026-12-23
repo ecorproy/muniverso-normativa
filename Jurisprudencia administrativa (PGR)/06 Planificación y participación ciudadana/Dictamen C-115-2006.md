@@ -1,7 +1,7 @@
 ---
 numero: "C-115-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/03/2006"
+fecha: "2006-03-17"
 consultante: "Rodrigo A. Campos Hidalgo"
 institucion: "Instituto Mixto de Ayuda Social"
 materia: "Planificación y participación ciudadana"

@@ -1,7 +1,7 @@
 ---
 numero: "C-066-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/03/2025"
+fecha: "2025-03-24"
 consultante: "Zeledón Leiva Efraím"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Ordenamiento territorial y urbanismo"

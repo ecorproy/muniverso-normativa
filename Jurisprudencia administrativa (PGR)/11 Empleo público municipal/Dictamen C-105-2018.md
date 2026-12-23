@@ -1,7 +1,7 @@
 ---
 numero: "C-105-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/05/2018"
+fecha: "2018-05-21"
 consultante: "Aguilar Montoya Rocío"
 institucion: "Ministerio de Hacienda"
 materia: "Empleo público municipal"

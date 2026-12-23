@@ -1,7 +1,7 @@
 ---
 numero: "C-068-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/02/2020"
+fecha: "2020-02-28"
 consultante: "Lizano Múñoz Luis Alonso"
 institucion: "Banco Popular y Desarrollo Comunal"
 materia: "Empleo público municipal"

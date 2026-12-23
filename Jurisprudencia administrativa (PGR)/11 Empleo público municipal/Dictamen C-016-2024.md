@@ -1,7 +1,7 @@
 ---
 numero: "C-016-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/02/2024"
+fecha: "2024-02-12"
 consultante: "Araya Porras Ana Miriam"
 institucion: "Secretaría Técnica de la Autoridad Presupuestaria"
 materia: "Empleo público municipal"

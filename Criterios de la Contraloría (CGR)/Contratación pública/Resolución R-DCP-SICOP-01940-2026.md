@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-01940-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de objeción)"
-fecha: "26/10/2026"
+fecha: "2026-10-26"
 hora: "15:22"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Municipalidad de Santa Ana"

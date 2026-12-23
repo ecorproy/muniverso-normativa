@@ -1,7 +1,7 @@
 ---
 numero: "C-289-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/11/2012"
+fecha: "2012-11-30"
 consultante: "Gutiérrez Rojas Rafael"
 institucion: "Sistema Nacional de Áreas de Conservación"
 materia: "Infraestructura vial y obra pública"

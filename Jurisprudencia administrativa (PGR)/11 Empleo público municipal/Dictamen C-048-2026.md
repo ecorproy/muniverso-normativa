@@ -1,7 +1,7 @@
 ---
 numero: "C-048-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/03/2026"
+fecha: "2026-03-02"
 consultante: "Solano Bolaños Errol"
 institucion: "Municipalidad de Curridabat"
 materia: "Empleo público municipal"

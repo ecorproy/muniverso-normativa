@@ -1,7 +1,7 @@
 ---
 numero: "C-021-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/02/2023"
+fecha: "2023-02-09"
 consultante: "Vega Vargas José Dimas"
 institucion: "Municipalidad de Los Chiles"
 materia: "Autonomía y régimen municipal"

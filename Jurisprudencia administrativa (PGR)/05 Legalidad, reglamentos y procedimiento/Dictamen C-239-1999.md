@@ -1,7 +1,7 @@
 ---
 numero: "C-239-1999"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/12/1999"
+fecha: "1999-12-06"
 consultante: "Marlene Gómez Calderón"
 institucion: "Patronato Nacional de la Infancia"
 materia: "Legalidad, reglamentos y procedimiento"

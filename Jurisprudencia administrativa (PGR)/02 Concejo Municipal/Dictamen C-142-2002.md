@@ -1,7 +1,7 @@
 ---
 numero: "C-142-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/06/2002"
+fecha: "2002-06-06"
 consultante: "Leonel Fonseca Cubillo"
 institucion: "Autoridad Reguladora de los Servicios Públicos"
 materia: "Concejo Municipal"

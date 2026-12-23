@@ -1,7 +1,7 @@
 ---
 numero: "C-428-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/10/2020"
+fecha: "2020-10-30"
 consultante: "Villalobos Astúa Flora"
 institucion: "Comisión Nacional de Préstamos para la Educación"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

@@ -1,7 +1,7 @@
 ---
 numero: "C-218-2003"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/07/2003"
+fecha: "2003-07-21"
 consultante: "Diego Solís Monge"
 institucion: "Dirección de Desarrollo Social y Asignaciones Familiares"
 materia: "Organización administrativa"

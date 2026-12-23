@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-02171-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de objeción)"
-fecha: "02/12/2026"
+fecha: "2026-12-02"
 hora: "19:10"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Instituto Nacional de Seguros"

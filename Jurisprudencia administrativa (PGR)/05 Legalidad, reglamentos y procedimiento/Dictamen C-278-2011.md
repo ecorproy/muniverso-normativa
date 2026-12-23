@@ -1,7 +1,7 @@
 ---
 numero: "C-278-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/11/2011"
+fecha: "2011-11-10"
 consultante: "Dennis Meléndez Howell"
 institucion: "Autoridad Reguladora de los Servicios Públicos"
 materia: "Legalidad, reglamentos y procedimiento"

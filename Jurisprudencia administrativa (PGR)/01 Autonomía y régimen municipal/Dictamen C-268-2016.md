@@ -1,7 +1,7 @@
 ---
 numero: "C-268-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/12/2016"
+fecha: "2016-12-16"
 consultante: "Arnoldo Barahona Cortés"
 institucion: "Municipalidad de Escazú"
 materia: "Autonomía y régimen municipal"

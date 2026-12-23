@@ -1,7 +1,7 @@
 ---
 numero: "C-127-1995"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/06/1995"
+fecha: "1995-06-05"
 consultante: "Chavarría Chinchilla Edgar"
 institucion: "Ministerio de Gobernación, Policía y Seguridad Pública"
 materia: "Legalidad, reglamentos y procedimiento"

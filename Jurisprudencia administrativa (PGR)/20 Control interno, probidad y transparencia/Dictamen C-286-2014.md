@@ -1,7 +1,7 @@
 ---
 numero: "C-286-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/09/2014"
+fecha: "2014-09-10"
 consultante: "Kattia Vargas Jiménez"
 institucion: "Municipalidad de Tibás"
 materia: "Control interno, probidad y transparencia"

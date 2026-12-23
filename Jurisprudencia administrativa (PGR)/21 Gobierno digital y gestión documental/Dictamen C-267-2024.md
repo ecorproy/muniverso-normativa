@@ -1,7 +1,7 @@
 ---
 numero: "C-267-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/11/2024"
+fecha: "2024-11-18"
 consultante: "Rodríguez Garita Lisseth"
 institucion: "Sistema Nacional de Información y Régistro único de Beneficiarios del Estado"
 materia: "Gobierno digital y gestión documental"

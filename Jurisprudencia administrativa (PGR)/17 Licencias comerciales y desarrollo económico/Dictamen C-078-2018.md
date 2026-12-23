@@ -1,7 +1,7 @@
 ---
 numero: "C-078-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/04/2018"
+fecha: "2018-04-19"
 consultante: "Silvino Sánchez Ortiz"
 institucion: "Municipalidad de San Ramón"
 materia: "Licencias comerciales y desarrollo económico"

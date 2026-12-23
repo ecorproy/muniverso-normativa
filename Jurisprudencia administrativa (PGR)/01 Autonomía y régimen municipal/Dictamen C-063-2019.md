@@ -1,7 +1,7 @@
 ---
 numero: "C-063-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/03/2019"
+fecha: "2019-03-08"
 consultante: "Fallas Moreno Jorge A."
 institucion: "Municipalidad de Santa Ana"
 materia: "Autonomía y régimen municipal"

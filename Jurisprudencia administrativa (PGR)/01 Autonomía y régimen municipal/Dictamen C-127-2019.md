@@ -1,7 +1,7 @@
 ---
 numero: "C-127-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/05/2019"
+fecha: "2019-05-10"
 consultante: "Porras Arguedas Karen"
 institucion: "Unión Nacional de Gobiernos Locales"
 materia: "Autonomía y régimen municipal"

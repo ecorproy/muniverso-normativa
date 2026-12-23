@@ -1,7 +1,7 @@
 ---
 numero: "C-376-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/12/2019"
+fecha: "2019-12-18"
 consultante: "Carvajal Rojas Luis Alberto"
 institucion: "Federación de Municipalidades de Heredia"
 materia: "Autonomía y régimen municipal"

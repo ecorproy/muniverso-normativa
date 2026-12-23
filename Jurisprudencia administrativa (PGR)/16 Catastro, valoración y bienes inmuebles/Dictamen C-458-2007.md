@@ -1,7 +1,7 @@
 ---
 numero: "C-458-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/12/2007"
+fecha: "2007-12-20"
 consultante: "Beana Cecilia Cubero Castro"
 institucion: "Municipalidad de Santa Bárbara"
 materia: "Catastro, valoración y bienes inmuebles"

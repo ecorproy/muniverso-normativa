@@ -1,7 +1,7 @@
 ---
 numero: "C-479-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/12/2020"
+fecha: "2020-12-17"
 consultante: "Jiménez Siles Gilberth"
 institucion: "Municipalidad de Desamparados"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

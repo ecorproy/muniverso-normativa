@@ -1,7 +1,7 @@
 ---
 numero: "C-148-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/05/2007"
+fecha: "2007-05-10"
 consultante: "Jorge Arturo Rojas Segura"
 institucion: "Consejo Nacional de Política Pública de la Persona Joven"
 materia: "Empleo público municipal"

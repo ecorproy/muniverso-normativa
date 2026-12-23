@@ -1,7 +1,7 @@
 ---
 numero: "C-301-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/07/2020"
+fecha: "2020-07-31"
 consultante: "Gómez Vargas Irma"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Legalidad, reglamentos y procedimiento"

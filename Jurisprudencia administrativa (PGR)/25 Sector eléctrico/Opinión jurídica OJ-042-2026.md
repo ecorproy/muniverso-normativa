@@ -1,7 +1,7 @@
 ---
 numero: "OJ-042-2026"
 tipo: "Opinión jurídica de la Procuraduría General de la República"
-fecha: "16/03/2026"
+fecha: "2026-03-16"
 consultante: "Montero Guerrero Noemy"
 institucion: "Asamblea Legislativa"
 materia: "Sector eléctrico"

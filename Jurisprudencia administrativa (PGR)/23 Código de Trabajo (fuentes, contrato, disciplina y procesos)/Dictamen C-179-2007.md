@@ -1,7 +1,7 @@
 ---
 numero: "C-179-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/06/2007"
+fecha: "2007-06-11"
 consultante: "Allan Flores Moya"
 institucion: "Instituto Costarricense de Turismo"
 materia: "Código de Trabajo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-023-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/01/2011"
+fecha: "2011-01-31"
 consultante: "Mario Morales Gamboa"
 institucion: "Colegio Universitario de Cartago"
 materia: "Servicios municipales"

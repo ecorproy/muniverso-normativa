@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-01220-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de apelación)"
-fecha: "09/07/2026"
+fecha: "2026-07-09"
 hora: "11:34"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Instituto Costarricense de Electricidad"

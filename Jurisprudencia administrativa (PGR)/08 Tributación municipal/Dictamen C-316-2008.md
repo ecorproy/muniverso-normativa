@@ -1,7 +1,7 @@
 ---
 numero: "C-316-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/09/2008"
+fecha: "2008-09-11"
 consultante: "Laura Chinchilla Miranda"
 institucion: "Ministerio de Justicia y Gracia"
 materia: "Tributación municipal"

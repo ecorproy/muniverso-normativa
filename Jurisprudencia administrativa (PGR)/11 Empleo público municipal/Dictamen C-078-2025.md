@@ -1,7 +1,7 @@
 ---
 numero: "C-078-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/04/2025"
+fecha: "2025-04-21"
 consultante: "Zeledón Leiva Efraín"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-300-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/12/2018"
+fecha: "2018-12-03"
 consultante: "Luis Fernando Mendoza Jiménez"
 institucion: "Municipalidad de Cañas"
 materia: "Tributación municipal"

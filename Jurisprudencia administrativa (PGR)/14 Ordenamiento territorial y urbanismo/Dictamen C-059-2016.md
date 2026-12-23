@@ -1,7 +1,7 @@
 ---
 numero: "C-059-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/04/2016"
+fecha: "2016-04-01"
 consultante: "Castañeda Avellán Donaldo"
 institucion: "Municipalidad de Liberia"
 materia: "Ordenamiento territorial y urbanismo"

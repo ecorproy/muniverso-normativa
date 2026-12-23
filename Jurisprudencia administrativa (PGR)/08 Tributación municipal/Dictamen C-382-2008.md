@@ -1,7 +1,7 @@
 ---
 numero: "C-382-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/10/2008"
+fecha: "2008-10-22"
 consultante: "Mario González Salazar"
 institucion: "Municipalidad de Santa Bárbara"
 materia: "Tributación municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-164-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/07/2024"
+fecha: "2024-07-29"
 consultante: "Thompson Chacón Roberto Hernán"
 institucion: "Municipalidad de Alajuela"
 materia: "Empleo público municipal"

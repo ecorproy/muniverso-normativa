@@ -1,7 +1,7 @@
 ---
 numero: "C-443-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/11/2020"
+fecha: "2020-11-13"
 consultante: "Villegas Valverde Elián"
 institucion: "Ministerio de Hacienda"
 materia: "Tributación municipal"

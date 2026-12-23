@@ -1,7 +1,7 @@
 ---
 numero: "C-030-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/02/2015"
+fecha: "2015-02-19"
 consultante: "González Castro Lilliam"
 institucion: "Colegio de Licenciados y Profesores en Letras, Filosofía, Ciencias y Artes"
 materia: "Contabilidad, tesorería y patrimonio"

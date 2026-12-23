@@ -1,7 +1,7 @@
 ---
 numero: "C-185-1999"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/09/1999"
+fecha: "1999-09-20"
 consultante: "Juan José Delgado Zúñiga"
 institucion: "Colegio de Abogados y Abogadas"
 materia: "Concejo Municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-017-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/01/2018"
+fecha: "2018-01-25"
 consultante: "Salas Solano Karleny"
 institucion: "Municipalidad de Turrialba"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-126-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/07/2023"
+fecha: "2023-07-03"
 consultante: "Mora Calderón Yoselyn"
 institucion: "Municipalidad de Goicoechea"
 materia: "Autonomía y régimen municipal"

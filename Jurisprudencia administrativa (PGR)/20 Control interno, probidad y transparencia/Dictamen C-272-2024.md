@@ -1,7 +1,7 @@
 ---
 numero: "C-272-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/11/2024"
+fecha: "2024-11-26"
 consultante: "Barboza Castro Anabelle"
 institucion: "Municipalidad de La Unión"
 materia: "Control interno, probidad y transparencia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-045-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/02/2016"
+fecha: "2016-02-29"
 consultante: "Señores"
 institucion: "Concejo Municipal de Aserrí"
 materia: "Autonomía y régimen municipal"

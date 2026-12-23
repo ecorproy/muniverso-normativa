@@ -1,7 +1,7 @@
 ---
 numero: "C-253-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/11/2017"
+fecha: "2017-11-03"
 consultante: "Jorge Arturo Fallas Moreno"
 institucion: "Municipalidad de Santa Ana"
 materia: "Ordenamiento territorial y urbanismo"

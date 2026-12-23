@@ -1,7 +1,7 @@
 ---
 numero: "C-051-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/03/2016"
+fecha: "2016-03-09"
 consultante: "Palma Obando Rafael"
 institucion: "Municipalidad de Alajuelita"
 materia: "Tributación municipal"

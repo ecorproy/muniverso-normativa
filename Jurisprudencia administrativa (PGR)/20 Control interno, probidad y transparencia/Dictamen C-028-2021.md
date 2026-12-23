@@ -1,7 +1,7 @@
 ---
 numero: "C-028-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/02/2021"
+fecha: "2021-02-03"
 consultante: "Herrera Araya Anayansie"
 institucion: "Autoridad Reguladora de los Servicios Públicos"
 materia: "Control interno, probidad y transparencia"

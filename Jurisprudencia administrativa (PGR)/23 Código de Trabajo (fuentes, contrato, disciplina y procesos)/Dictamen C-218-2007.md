@@ -1,7 +1,7 @@
 ---
 numero: "C-218-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/07/2007"
+fecha: "2007-07-03"
 consultante: "José Joaquín Arguedas Herrera"
 institucion: "Dirección General de Servicio Civil"
 materia: "Código de Trabajo"

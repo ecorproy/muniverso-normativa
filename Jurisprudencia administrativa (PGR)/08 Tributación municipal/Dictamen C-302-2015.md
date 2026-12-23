@@ -1,7 +1,7 @@
 ---
 numero: "C-302-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/11/2015"
+fecha: "2015-11-06"
 consultante: "Helio Fallas"
 institucion: "Ministerio de Hacienda"
 materia: "Tributación municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-064-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/03/2025"
+fecha: "2025-03-24"
 consultante: "Vargas Aguirre Julio Cesar"
 institucion: "Municipalidad de Garabito"
 materia: "Empleo público municipal"

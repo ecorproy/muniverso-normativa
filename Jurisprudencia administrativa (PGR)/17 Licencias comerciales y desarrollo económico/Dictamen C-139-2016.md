@@ -1,7 +1,7 @@
 ---
 numero: "C-139-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/06/2016"
+fecha: "2016-06-15"
 consultante: "Montero Jiménez Margot"
 institucion: "Municipalidad de Orotina"
 materia: "Licencias comerciales y desarrollo económico"

@@ -1,7 +1,7 @@
 ---
 numero: "C-144-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/05/2014"
+fecha: "2014-05-07"
 consultante: "Luis Antonio Barrantes Castro"
 institucion: "Municipalidad de Valverde Vega"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-239-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/09/2009"
+fecha: "2009-09-01"
 consultante: "Marvin R. Sibaja Castillo"
 institucion: "Universidad Técnica Nacional"
 materia: "Legalidad, reglamentos y procedimiento"

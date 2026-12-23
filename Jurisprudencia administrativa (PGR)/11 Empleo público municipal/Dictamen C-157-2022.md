@@ -1,7 +1,7 @@
 ---
 numero: "C-157-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/08/2022"
+fecha: "2022-08-01"
 consultante: "Chinchilla Villegas Grace"
 institucion: "Municipalidad de Pococí"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-066-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/04/2017"
+fecha: "2017-04-03"
 consultante: "Arnoldo Barahona Cortés"
 institucion: "Municipalidad de Escazú"
 materia: "Infraestructura vial y obra pública"

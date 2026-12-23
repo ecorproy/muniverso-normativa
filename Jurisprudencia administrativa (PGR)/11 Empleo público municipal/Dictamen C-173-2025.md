@@ -1,7 +1,7 @@
 ---
 numero: "C-173-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/08/2025"
+fecha: "2025-08-08"
 consultante: "Muñoz Solís Antonieta"
 institucion: "Colegio de Cirujanos Dentistas"
 materia: "Empleo público municipal"

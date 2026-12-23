@@ -1,7 +1,7 @@
 ---
 numero: "C-268-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/12/2010"
+fecha: "2010-12-16"
 consultante: "Álvaro Moreno Moreno"
 institucion: "Municipalidad de Santa Cruz"
 materia: "Ordenamiento territorial y urbanismo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-333-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/12/2018"
+fecha: "2018-12-20"
 consultante: "Hidalgo Marco Vinicio"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Legalidad, reglamentos y procedimiento"

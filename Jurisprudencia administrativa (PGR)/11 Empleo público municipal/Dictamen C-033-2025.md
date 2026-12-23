@@ -1,7 +1,7 @@
 ---
 numero: "C-033-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/02/2025"
+fecha: "2025-02-17"
 consultante: "Jiménez Cascante Alfonso"
 institucion: "Municipalidad de Mora"
 materia: "Empleo público municipal"

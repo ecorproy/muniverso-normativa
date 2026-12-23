@@ -1,7 +1,7 @@
 ---
 numero: "C-215-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/11/2023"
+fecha: "2023-11-16"
 consultante: "Robles Sánchez Ricardo"
 institucion: "Municipalidad de León Cortes"
 materia: "Concejo Municipal"

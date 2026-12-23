@@ -1,7 +1,7 @@
 ---
 numero: "C-058-1999"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/03/1999"
+fecha: "1999-03-19"
 materia: "Empresa de Servicios Públicos de Heredia (Ley 7789)"
 norma: "Ley 7789, Transformación de la Empresa de Servicios Públicos de Heredia ESPH"
 articulos_ley_7789: "Artículo: 1"

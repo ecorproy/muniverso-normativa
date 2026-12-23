@@ -1,7 +1,7 @@
 ---
 numero: "C-485-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/12/2020"
+fecha: "2020-12-17"
 consultante: "Salas Vargas Mauricio Antonio"
 institucion: "Municipalidad de Montes de Oca"
 materia: "Concejo Municipal"

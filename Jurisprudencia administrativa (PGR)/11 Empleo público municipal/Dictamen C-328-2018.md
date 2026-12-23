@@ -1,7 +1,7 @@
 ---
 numero: "C-328-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/12/2018"
+fecha: "2018-12-18"
 consultante: "Álvaro Moreno Moreno"
 institucion: "Municipalidad de Santa Cruz"
 materia: "Empleo público municipal"

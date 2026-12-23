@@ -1,7 +1,7 @@
 ---
 numero: "C-290-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/10/2019"
+fecha: "2019-10-04"
 consultante: "Casasola Chaves Giancarlo y otro"
 institucion: "Municipalidad de Moravia"
 materia: "Licencias comerciales y desarrollo económico"

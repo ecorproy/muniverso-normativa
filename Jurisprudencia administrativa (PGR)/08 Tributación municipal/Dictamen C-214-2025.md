@@ -1,7 +1,7 @@
 ---
 numero: "C-214-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/10/2025"
+fecha: "2025-10-23"
 consultante: "Anchía Angulo Mainor Fernando"
 institucion: "Municipalidad de Osa"
 materia: "Tributación municipal"

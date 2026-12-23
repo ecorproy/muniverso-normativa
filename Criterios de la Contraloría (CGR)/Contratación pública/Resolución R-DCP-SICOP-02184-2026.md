@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-02184-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de apelación)"
-fecha: "27/11/2026"
+fecha: "2026-11-27"
 hora: "11:18"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Caja Costarricense de Seguro Social"

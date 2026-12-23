@@ -1,7 +1,7 @@
 ---
 numero: "C-109-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/05/2018"
+fecha: "2018-05-21"
 consultante: "Soto Leitón Douglas"
 institucion: "Banco de Costa Rica"
 materia: "Concejo Municipal"

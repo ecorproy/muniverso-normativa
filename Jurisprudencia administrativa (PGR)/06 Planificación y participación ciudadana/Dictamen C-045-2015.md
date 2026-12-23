@@ -1,7 +1,7 @@
 ---
 numero: "C-045-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/03/2015"
+fecha: "2015-03-04"
 consultante: "Calvo Chaves Asdrúbal"
 institucion: "Municipalidad de Esparza"
 materia: "Planificación y participación ciudadana"

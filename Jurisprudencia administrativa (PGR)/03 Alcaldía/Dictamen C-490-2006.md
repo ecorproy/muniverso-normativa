@@ -1,7 +1,7 @@
 ---
 numero: "C-490-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/12/2006"
+fecha: "2006-12-12"
 consultante: "Ana Lucía Solano Garro"
 institucion: "Instituto Nacional de Fomento Cooperativo"
 materia: "Alcaldía"

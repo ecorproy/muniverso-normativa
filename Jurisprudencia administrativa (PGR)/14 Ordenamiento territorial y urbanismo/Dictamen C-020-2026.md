@@ -1,7 +1,7 @@
 ---
 numero: "C-020-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/01/2026"
+fecha: "2026-01-28"
 consultante: "Madrigal Garro Gabriela"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Ordenamiento territorial y urbanismo"

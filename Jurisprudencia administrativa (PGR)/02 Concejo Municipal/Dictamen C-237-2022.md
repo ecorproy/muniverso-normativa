@@ -1,7 +1,7 @@
 ---
 numero: "C-237-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/11/2022"
+fecha: "2022-11-02"
 consultante: "Rodríguez La Peña Roxana"
 institucion: "Dirección Nacional de Notariado"
 materia: "Concejo Municipal"

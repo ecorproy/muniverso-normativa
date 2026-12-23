@@ -1,7 +1,7 @@
 ---
 numero: "C-063-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/03/2000"
+fecha: "2000-03-31"
 consultante: "Nora María Lizano C."
 institucion: "Centro de Investigación y Perfeccionamiento para la EducaciónTénica"
 materia: "Empleo público municipal"

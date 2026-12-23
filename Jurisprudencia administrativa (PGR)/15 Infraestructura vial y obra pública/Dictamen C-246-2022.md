@@ -1,7 +1,7 @@
 ---
 numero: "C-246-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/11/2022"
+fecha: "2022-11-11"
 consultante: "Torres Hernández Hazel"
 institucion: "Municipalidad de Desamparados"
 materia: "Infraestructura vial y obra pública"

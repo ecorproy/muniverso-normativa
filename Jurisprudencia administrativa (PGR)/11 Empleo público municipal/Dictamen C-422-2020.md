@@ -1,7 +1,7 @@
 ---
 numero: "C-422-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/10/2020"
+fecha: "2020-10-29"
 consultante: "Montero Jiménez Ana Lucrecia"
 institucion: "Municipalidad de San Mateo"
 materia: "Empleo público municipal"

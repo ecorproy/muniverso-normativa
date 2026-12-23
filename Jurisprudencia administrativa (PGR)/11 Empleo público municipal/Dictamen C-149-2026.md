@@ -1,7 +1,7 @@
 ---
 numero: "C-149-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/09/2026"
+fecha: "2026-09-16"
 consultante: "Flores Badilla Mercedes"
 institucion: "Ministerio de Trabajo y Seguridad Social"
 materia: "Empleo público municipal"

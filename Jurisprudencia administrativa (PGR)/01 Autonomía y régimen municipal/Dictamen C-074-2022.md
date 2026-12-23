@@ -1,7 +1,7 @@
 ---
 numero: "C-074-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/04/2022"
+fecha: "2022-04-06"
 consultante: "Alvarado Martínez Silvia"
 institucion: "Municipalidad de Cartago"
 materia: "Autonomía y régimen municipal"

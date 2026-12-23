@@ -1,7 +1,7 @@
 ---
 numero: "C-294-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/10/2019"
+fecha: "2019-10-17"
 consultante: "Masís Castro Erwen"
 institucion: "Asamblea Legislativa"
 materia: "Legalidad, reglamentos y procedimiento"

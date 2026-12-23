@@ -1,7 +1,7 @@
 ---
 numero: "C-158-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/08/2023"
+fecha: "2023-08-24"
 consultante: "Solís Madrigal Luis Humberto"
 institucion: "Programa Integral de Mercadeo Agropecuario"
 materia: "Contratación pública"

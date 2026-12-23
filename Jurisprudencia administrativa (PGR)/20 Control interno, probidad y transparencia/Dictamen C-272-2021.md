@@ -1,7 +1,7 @@
 ---
 numero: "C-272-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/09/2021"
+fecha: "2021-09-22"
 consultante: "Valerín Sandino Henry"
 institucion: "Servicio Fitosanitario del Estado"
 materia: "Control interno, probidad y transparencia"

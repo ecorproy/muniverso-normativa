@@ -1,7 +1,7 @@
 ---
 numero: "C-107-2004"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/04/2004"
+fecha: "2004-04-15"
 consultante: "Marjorie Morera González"
 institucion: "Autoridad Presupuestaria"
 materia: "Empleo público municipal"

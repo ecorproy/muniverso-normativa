@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-GOB-0443-2025"
 tipo: "Criterios y pronunciamientos"
-fecha: "31/10/2025"
+fecha: "2025-10-31"
 publicacion: "31/10/2025"
 emisor: "Contraloría General de la República, Área de Fiscalización para el Desarrollo de la Gobernanza"
 institucion: "DIRECCION NACIONAL DE DESARROLLO DE LA COMUNIDAD"
@@ -10,6 +10,7 @@ asunto: "EMISION DE CRITERIO SOBRE LA APLICABILIDAD DE LAS NORMAS RELATIVAS A LA
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2025/SIGYD_D/SIGYD_D_2025025618.pdf"
 sigyd: "SIGYD_D_2025025618"
 corriente: "criterio general"
+clase: "criterio"
 descargado: "2026-12-23"
 ---
 # Criterios y pronunciamientos DFOE-GOB-0443-2025 de la Contraloría General de la República

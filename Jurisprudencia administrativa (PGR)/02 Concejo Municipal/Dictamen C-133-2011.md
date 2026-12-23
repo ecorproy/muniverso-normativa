@@ -1,7 +1,7 @@
 ---
 numero: "C-133-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/06/2011"
+fecha: "2011-06-22"
 consultante: "Damaris Espinoza Guzmán"
 institucion: "Municipalidad de Pérez Zeledón"
 materia: "Concejo Municipal"

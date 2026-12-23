@@ -1,7 +1,7 @@
 ---
 numero: "C-435-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/11/2014"
+fecha: "2014-11-28"
 consultante: "Álvarez Rodríguez Flory"
 institucion: "Municipalidad de Heredia"
 materia: "Legalidad, reglamentos y procedimiento"

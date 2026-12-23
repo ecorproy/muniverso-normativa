@@ -1,7 +1,7 @@
 ---
 numero: "C-375-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/10/2014"
+fecha: "2014-10-31"
 consultante: "Valerín Sandino Henry"
 institucion: "Servicio Fitosanitario del Estado"
 materia: "Tributación municipal"

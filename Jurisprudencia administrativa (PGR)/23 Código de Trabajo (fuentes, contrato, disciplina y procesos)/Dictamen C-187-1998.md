@@ -1,7 +1,7 @@
 ---
 numero: "C-187-1998"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/09/1998"
+fecha: "1998-09-04"
 consultante: "Cristóbal H. Zawadzki"
 institucion: "Instituto Nacional de Seguros"
 materia: "Código de Trabajo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-335-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/11/2019"
+fecha: "2019-11-11"
 consultante: "Calderón Umaña Geiner"
 institucion: "Municipalidad de Parrita"
 materia: "Control interno, probidad y transparencia"

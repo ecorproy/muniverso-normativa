@@ -1,7 +1,7 @@
 ---
 numero: "C-014-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/01/2018"
+fecha: "2018-01-24"
 consultante: "Rodríguez Estrada Hugo Virgilio"
 institucion: "Municipalidad de Palmares"
 materia: "Ordenamiento territorial y urbanismo"

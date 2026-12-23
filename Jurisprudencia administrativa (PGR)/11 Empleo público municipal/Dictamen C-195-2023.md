@@ -1,7 +1,7 @@
 ---
 numero: "C-195-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/10/2023"
+fecha: "2023-10-30"
 consultante: "Barrantes Bonilla Ana Cecilia"
 institucion: "Municipalidad de Abangares"
 materia: "Empleo público municipal"

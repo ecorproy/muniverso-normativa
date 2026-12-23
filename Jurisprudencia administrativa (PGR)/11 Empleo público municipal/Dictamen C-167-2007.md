@@ -1,7 +1,7 @@
 ---
 numero: "C-167-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/05/2007"
+fecha: "2007-05-21"
 consultante: "Fernando Berrocal Soto"
 institucion: "Ministerio de Gobernación, Policía y Seguridad Pública"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-071-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/04/2010"
+fecha: "2010-04-14"
 consultante: "Emilio J. Rodríguez Molina"
 institucion: "Municipalidad de Orotina"
 materia: "Autonomía y régimen municipal"

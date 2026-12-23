@@ -1,7 +1,7 @@
 ---
 numero: "C-063-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/04/2015"
+fecha: "2015-04-06"
 consultante: "Salazar Badilla Sara"
 institucion: "Refinadora Costarricense de Petróleo"
 materia: "Licencias comerciales y desarrollo económico"

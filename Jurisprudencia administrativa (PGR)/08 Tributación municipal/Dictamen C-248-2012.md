@@ -1,7 +1,7 @@
 ---
 numero: "C-248-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/10/2012"
+fecha: "2012-10-18"
 consultante: "Johnny Araya Monge"
 institucion: "Municipalidad de San José"
 materia: "Tributación municipal"

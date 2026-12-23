@@ -1,7 +1,7 @@
 ---
 numero: "C-069-2003"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/03/2003"
+fecha: "2003-03-10"
 consultante: "Margot Montero Jiménez"
 institucion: "Municipalidad de Orotina"
 materia: "Ordenamiento territorial y urbanismo"

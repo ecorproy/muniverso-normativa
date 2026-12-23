@@ -1,7 +1,7 @@
 ---
 numero: "C-232-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/10/2012"
+fecha: "2012-10-02"
 consultante: "Javier González Castro"
 institucion: "Ministerio de Trabajo y Seguridad Social"
 materia: "Organización administrativa"

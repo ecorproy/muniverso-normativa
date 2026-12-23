@@ -1,7 +1,7 @@
 ---
 numero: "C-071-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/05/1997"
+fecha: "1997-05-09"
 consultante: "García Manuel Emilio"
 institucion: "Dirección General de Aviación Civil"
 materia: "Código de Trabajo"

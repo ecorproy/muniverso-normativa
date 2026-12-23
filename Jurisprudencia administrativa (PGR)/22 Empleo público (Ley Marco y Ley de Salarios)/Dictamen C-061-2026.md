@@ -1,7 +1,7 @@
 ---
 numero: "C-061-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/04/2026"
+fecha: "2026-04-06"
 consultante: "Villalobos González Pablo"
 institucion: "Banco Central de Costa Rica"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

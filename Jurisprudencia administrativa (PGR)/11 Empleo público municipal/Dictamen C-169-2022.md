@@ -1,7 +1,7 @@
 ---
 numero: "C-169-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/08/2022"
+fecha: "2022-08-11"
 consultante: "Hernández Méndez Mercedes"
 institucion: "Concejo Municipal de Barva"
 materia: "Empleo público municipal"

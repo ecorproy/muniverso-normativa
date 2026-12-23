@@ -1,7 +1,7 @@
 ---
 numero: "C-072-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/05/2026"
+fecha: "2026-05-05"
 consultante: "Céspedes Cruz Luis Diego"
 institucion: "Instituto Costarricense del Deporte y la Recreación"
 materia: "Desarrollo social, cultura y deporte"

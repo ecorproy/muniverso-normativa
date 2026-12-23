@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-AE-0220-2017"
 tipo: "Criterios y pronunciamientos"
-fecha: "06/06/2017"
+fecha: "2017-06-06"
 publicacion: "11/07/2017"
 emisor: "Contraloría General de la República, AREA FISC. SERV. AMBIENTALES Y ENERGIA"
 institucion: "BANCO NACIONAL DE COSTA RICA"
@@ -10,6 +10,7 @@ asunto: "CRITERIO SOBRE EL PROYECTO DE LEY DENOMINADO “CREACION DEL SERVICIO D
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2017/SIGYD_D/SIGYD_D_2017009385.pdf"
 sigyd: "SIGYD_D_2017009385"
 corriente: "criterio general"
+clase: "opinión sobre proyecto de ley"
 descargado: "2026-12-21"
 ---
 # Criterios y pronunciamientos DFOE-AE-0220-2017 de la Contraloría General de la República

@@ -1,7 +1,7 @@
 ---
 numero: "C-086-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/06/2026"
+fecha: "2026-06-03"
 consultante: "Serrano Brenes Ivannia"
 institucion: "Colegio de Profesionales en Psicología de Costa Rica"
 materia: "Gobierno digital y gestión documental"

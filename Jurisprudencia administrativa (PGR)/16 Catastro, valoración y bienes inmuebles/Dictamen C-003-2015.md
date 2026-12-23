@@ -1,7 +1,7 @@
 ---
 numero: "C-003-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/01/2015"
+fecha: "2015-01-27"
 consultante: "Madrigal Faerron Ana Lucía"
 institucion: "Municipalidad de Goicoechea"
 materia: "Catastro, valoración y bienes inmuebles"

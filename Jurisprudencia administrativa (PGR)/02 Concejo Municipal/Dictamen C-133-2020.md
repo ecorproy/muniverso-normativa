@@ -1,7 +1,7 @@
 ---
 numero: "C-133-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/04/2020"
+fecha: "2020-04-13"
 consultante: "Vargas Aguirre Julio Cesar"
 institucion: "Municipalidad de Garabito"
 materia: "Concejo Municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-362-2004"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/12/2004"
+fecha: "2004-12-01"
 consultante: "Ana Virginia Guzmán Sibaja"
 institucion: "Municipalidad de Santa Ana"
 materia: "Catastro, valoración y bienes inmuebles"

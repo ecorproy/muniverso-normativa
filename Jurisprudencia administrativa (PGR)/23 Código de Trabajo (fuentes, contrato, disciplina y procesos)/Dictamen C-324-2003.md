@@ -1,7 +1,7 @@
 ---
 numero: "C-324-2003"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/10/2003"
+fecha: "2003-10-10"
 consultante: "Silvia Navarro Romanini"
 institucion: "Consejo Superior del Poder Judicial"
 materia: "Código de Trabajo"

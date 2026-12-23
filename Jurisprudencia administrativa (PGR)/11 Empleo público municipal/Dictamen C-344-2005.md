@@ -1,7 +1,7 @@
 ---
 numero: "C-344-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/10/2005"
+fecha: "2005-10-04"
 consultante: "Maryorie Monge Muñoz"
 institucion: "Consejo de Salud Ocupacional"
 materia: "Empleo público municipal"

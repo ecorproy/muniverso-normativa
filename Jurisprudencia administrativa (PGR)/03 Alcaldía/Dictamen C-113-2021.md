@@ -1,7 +1,7 @@
 ---
 numero: "C-113-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/04/2021"
+fecha: "2021-04-27"
 consultante: "Lara Povedano Silvia"
 institucion: "Ministerio de Trabajo y Seguridad Social"
 materia: "Alcaldía"

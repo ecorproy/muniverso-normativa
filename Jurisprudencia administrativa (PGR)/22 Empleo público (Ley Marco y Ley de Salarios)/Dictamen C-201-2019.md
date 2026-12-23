@@ -1,7 +1,7 @@
 ---
 numero: "C-201-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/07/2019"
+fecha: "2019-07-08"
 consultante: "Villalobos Arguedas Juanita"
 institucion: "Municipalidad de Montes de Oro"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

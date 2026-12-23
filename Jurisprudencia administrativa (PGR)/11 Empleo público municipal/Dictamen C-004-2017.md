@@ -1,7 +1,7 @@
 ---
 numero: "C-004-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/01/2017"
+fecha: "2017-01-12"
 consultante: "Jiménez Muñoz Marco Antonio"
 institucion: "Municipalidad de Nicoya"
 materia: "Empleo público municipal"

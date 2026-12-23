@@ -1,7 +1,7 @@
 ---
 numero: "C-094-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/06/2013"
+fecha: "2013-06-06"
 consultante: "Erick Hess Araya"
 institucion: "Consejo Nacional de Rehabilitación y Educación Especial"
 materia: "Organización administrativa"

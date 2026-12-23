@@ -1,7 +1,7 @@
 ---
 numero: "C-253-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/09/2018"
+fecha: "2018-09-27"
 consultante: "Chacón Chacón Gonzalo Antonio"
 institucion: "Municipalidad de Curridabat"
 materia: "Concejo Municipal"

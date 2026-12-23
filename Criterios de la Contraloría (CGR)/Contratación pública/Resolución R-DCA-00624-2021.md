@@ -1,7 +1,7 @@
 ---
 numero: "Resolución R-DCA-00624-2021"
 tipo: "Resolución de la Contraloría General de la República (recurso de objeción al cartel)"
-fecha: "07/06/2021"
+fecha: "2021-06-07"
 emisor: "División de Contratación Administrativa"
 consultante: "Carazo Arquitectura y otra objetante"
 institucion: "Ministerio de Educación Pública"

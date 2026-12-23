@@ -1,7 +1,7 @@
 ---
 numero: "C-221-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/08/2015"
+fecha: "2015-08-14"
 consultante: "Espinoza Campos Manuel"
 institucion: "Municipalidad de Puriscal"
 materia: "Empleo público municipal"

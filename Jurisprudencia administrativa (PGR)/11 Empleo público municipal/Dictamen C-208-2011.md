@@ -1,7 +1,7 @@
 ---
 numero: "C-208-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/09/2011"
+fecha: "2011-09-06"
 consultante: "Sandra Mora Muñoz"
 institucion: "Municipalidad de Jiménez"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-010-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/01/2026"
+fecha: "2026-01-20"
 consultante: "Sancho García Maribelle"
 institucion: "Municipalidad de Belén"
 materia: "Concejo Municipal"

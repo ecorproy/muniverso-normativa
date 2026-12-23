@@ -1,7 +1,7 @@
 ---
 numero: "C-009-1994"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/01/1994"
+fecha: "1994-01-17"
 consultante: "Concejo Municipal de Garabito"
 institucion: "Concejo Municipal de Garabito"
 materia: "Ordenamiento territorial y urbanismo"

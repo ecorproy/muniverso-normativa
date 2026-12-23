@@ -1,7 +1,7 @@
 ---
 numero: "C-160-1992"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/10/1992"
+fecha: "1992-10-01"
 consultante: "Pro Secretario"
 institucion: "Municipalidad de Montes de Oca"
 materia: "Seguridad y gestión del riesgo"

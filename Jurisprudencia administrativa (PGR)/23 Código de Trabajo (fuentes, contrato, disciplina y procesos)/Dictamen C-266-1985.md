@@ -1,7 +1,7 @@
 ---
 numero: "C-266-1985"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/10/1985"
+fecha: "1985-10-23"
 consultante: "León de Mekbel Virginia"
 institucion: "Instituto Nacional sobre Alcoholismo"
 materia: "Código de Trabajo"

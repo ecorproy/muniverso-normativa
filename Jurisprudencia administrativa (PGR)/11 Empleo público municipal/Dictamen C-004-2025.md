@@ -1,7 +1,7 @@
 ---
 numero: "C-004-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/01/2025"
+fecha: "2025-01-20"
 consultante: "Arias Sánchez Rodrigo"
 institucion: "Asamblea Legislativa"
 materia: "Empleo público municipal"

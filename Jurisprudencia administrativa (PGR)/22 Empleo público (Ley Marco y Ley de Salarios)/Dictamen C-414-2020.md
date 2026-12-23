@@ -1,7 +1,7 @@
 ---
 numero: "C-414-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/10/2020"
+fecha: "2020-10-22"
 consultante: "Cruickshank Smith Eduardo"
 institucion: "Asamblea Legislativa"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

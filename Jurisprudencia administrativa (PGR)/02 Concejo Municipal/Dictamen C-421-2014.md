@@ -1,7 +1,7 @@
 ---
 numero: "C-421-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/11/2014"
+fecha: "2014-11-27"
 consultante: "Cascante Gutiérrez Carlos E."
 institucion: "Municipalidad de Carrillo"
 materia: "Concejo Municipal"

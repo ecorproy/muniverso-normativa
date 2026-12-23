@@ -1,7 +1,7 @@
 ---
 numero: "C-229-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/06/2020"
+fecha: "2020-06-16"
 consultante: "Arroyo Herrera Iris"
 institucion: "Municipalidad de Puriscal"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

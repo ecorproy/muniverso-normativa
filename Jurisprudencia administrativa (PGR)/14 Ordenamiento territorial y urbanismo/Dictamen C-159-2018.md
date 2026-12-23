@@ -1,7 +1,7 @@
 ---
 numero: "C-159-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/06/2018"
+fecha: "2018-06-29"
 consultante: "Víquez Salas Eliana"
 institucion: "Municipalidad de Santa Bárbara"
 materia: "Ordenamiento territorial y urbanismo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-208-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/10/2016"
+fecha: "2016-10-07"
 consultante: "Arnoldo Barahona Cortés"
 institucion: "Municipalidad de Escazú"
 materia: "Catastro, valoración y bienes inmuebles"

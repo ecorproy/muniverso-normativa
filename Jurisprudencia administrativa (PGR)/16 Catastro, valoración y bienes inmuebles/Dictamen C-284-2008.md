@@ -1,7 +1,7 @@
 ---
 numero: "C-284-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/08/2008"
+fecha: "2008-08-18"
 consultante: "Jimmy José Cubillo Mora"
 institucion: "Municipalidad de Golfito"
 materia: "Catastro, valoración y bienes inmuebles"

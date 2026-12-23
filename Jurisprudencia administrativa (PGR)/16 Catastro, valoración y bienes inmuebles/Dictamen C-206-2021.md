@@ -1,7 +1,7 @@
 ---
 numero: "C-206-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/07/2021"
+fecha: "2021-07-15"
 consultante: "Alan Corea Luis Alonso (Alcalde)"
 institucion: "Municipalidad de La Cruz"
 materia: "Catastro, valoración y bienes inmuebles"

@@ -1,7 +1,7 @@
 ---
 numero: "C-026-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/02/2024"
+fecha: "2024-02-19"
 consultante: "Araya Carranza Luis Orlando"
 institucion: "Ministerio de Economía, Industria y Comercio"
 materia: "Control interno, probidad y transparencia"

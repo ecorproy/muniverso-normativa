@@ -1,7 +1,7 @@
 ---
 numero: "C-069-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/04/2023"
+fecha: "2023-04-11"
 consultante: "Araya Robles Daniel"
 institucion: "Ministerio de Cultura y Juventud"
 materia: "Desarrollo social, cultura y deporte"

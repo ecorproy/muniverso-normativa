@@ -1,7 +1,7 @@
 ---
 numero: "C-198-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/06/2014"
+fecha: "2014-06-19"
 consultante: "Sonia Mora Arias"
 institucion: "Municipalidad de Acosta"
 materia: "Concejo Municipal"

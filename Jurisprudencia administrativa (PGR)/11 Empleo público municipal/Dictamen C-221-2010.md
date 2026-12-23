@@ -1,7 +1,7 @@
 ---
 numero: "C-221-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/11/2010"
+fecha: "2010-11-05"
 consultante: "Mario Badilla Apuy"
 institucion: "Consejo de Transporte Público"
 materia: "Empleo público municipal"

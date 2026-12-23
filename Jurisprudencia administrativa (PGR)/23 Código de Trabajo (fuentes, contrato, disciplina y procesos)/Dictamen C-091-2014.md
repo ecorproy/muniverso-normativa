@@ -1,7 +1,7 @@
 ---
 numero: "C-091-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/03/2014"
+fecha: "2014-03-20"
 consultante: "Arce Mata Andrés"
 institucion: "Fondo Nacional de Becas"
 materia: "Código de Trabajo"

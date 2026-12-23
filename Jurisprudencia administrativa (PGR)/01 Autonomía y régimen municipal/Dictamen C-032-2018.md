@@ -1,7 +1,7 @@
 ---
 numero: "C-032-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/02/2018"
+fecha: "2018-02-08"
 consultante: "Hannia Alejandra Campos Campos"
 institucion: "Municipalidad de Coto Brus"
 materia: "Autonomía y régimen municipal"

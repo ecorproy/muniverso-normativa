@@ -1,7 +1,7 @@
 ---
 numero: "C-158-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/09/2026"
+fecha: "2026-09-18"
 consultante: "Rescia Barahona Álvaro Fidel"
 institucion: "Municipalidad de Desamparados"
 materia: "Autonomía y régimen municipal"

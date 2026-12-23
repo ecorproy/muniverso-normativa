@@ -1,7 +1,7 @@
 ---
 numero: "C-003-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/01/2018"
+fecha: "2018-01-09"
 consultante: "Jiménez Sancho Luis"
 institucion: "Registro Nacional"
 materia: "Autonomía y régimen municipal"

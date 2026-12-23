@@ -1,7 +1,7 @@
 ---
 numero: "C-250-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/11/2017"
+fecha: "2017-11-01"
 consultante: "Luis Gustavo Mata Vega"
 institucion: "Ministerio de Seguridad Pública"
 materia: "Empleo público municipal"

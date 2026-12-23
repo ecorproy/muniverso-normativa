@@ -1,7 +1,7 @@
 ---
 numero: "C-023-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/02/2025"
+fecha: "2025-02-04"
 consultante: "Benavides Vílchez Edgar Allan"
 institucion: "Empresa de Servicios Públicos de Heredia"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

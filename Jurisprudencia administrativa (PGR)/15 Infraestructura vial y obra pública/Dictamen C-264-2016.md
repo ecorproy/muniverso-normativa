@@ -1,7 +1,7 @@
 ---
 numero: "C-264-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/12/2016"
+fecha: "2016-12-12"
 consultante: "Ing. Johnny Araya Monge"
 institucion: "Municipalidad de San José"
 materia: "Infraestructura vial y obra pública"

@@ -1,7 +1,7 @@
 ---
 numero: "C-339-2004"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/11/2004"
+fecha: "2004-11-17"
 consultante: "Rafael Gutiérrez Rojas"
 institucion: "Sistema Nacional de Áreas de Conservación"
 materia: "Licencias comerciales y desarrollo económico"

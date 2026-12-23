@@ -1,7 +1,7 @@
 ---
 numero: "C-015-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/02/2013"
+fecha: "2013-02-11"
 consultante: "Monge Pizarro Gilberto"
 institucion: "Municipalidad de Mora"
 materia: "Desarrollo social, cultura y deporte"

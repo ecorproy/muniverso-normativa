@@ -1,7 +1,7 @@
 ---
 numero: "C-145-1991"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/09/1991"
+fecha: "1991-09-02"
 consultante: "Bravo Trejos Hernán"
 institucion: "Ministerio de Recursos Naturales Energía y Minas"
 materia: "Ordenamiento territorial y urbanismo"

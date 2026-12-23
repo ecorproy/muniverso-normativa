@@ -1,7 +1,7 @@
 ---
 numero: "C-033-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/01/2005"
+fecha: "2005-01-26"
 consultante: "Subdirector del Área de Conservación Tempisque"
 institucion: "Ministerio del Ambiente (SINAC)"
 materia: "Servicios municipales"

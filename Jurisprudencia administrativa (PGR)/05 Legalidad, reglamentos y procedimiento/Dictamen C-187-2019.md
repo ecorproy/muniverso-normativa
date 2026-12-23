@@ -1,7 +1,7 @@
 ---
 numero: "C-187-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/07/2019"
+fecha: "2019-07-05"
 consultante: "Navarro Romanini Silvia"
 institucion: "Corte Suprema de Justicia"
 materia: "Legalidad, reglamentos y procedimiento"

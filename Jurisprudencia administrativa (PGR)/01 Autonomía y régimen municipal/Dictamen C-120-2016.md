@@ -1,7 +1,7 @@
 ---
 numero: "C-120-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/05/2016"
+fecha: "2016-05-27"
 consultante: "Fernando Corrales Barrantes"
 institucion: "Federación de Municipalidades de Heredia"
 materia: "Autonomía y régimen municipal"

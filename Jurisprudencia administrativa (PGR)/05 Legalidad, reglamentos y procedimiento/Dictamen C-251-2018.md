@@ -1,7 +1,7 @@
 ---
 numero: "C-251-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/09/2018"
+fecha: "2018-09-26"
 consultante: "Salas Vargas Mauricio Antonio"
 institucion: "Municipalidad de Montes de Oca"
 materia: "Legalidad, reglamentos y procedimiento"

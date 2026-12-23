@@ -1,7 +1,7 @@
 ---
 numero: "C-219-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/10/2016"
+fecha: "2016-10-27"
 consultante: "Arias Richmond Victor"
 institucion: "Municipalidad de El Guarco"
 materia: "Licencias comerciales y desarrollo económico"

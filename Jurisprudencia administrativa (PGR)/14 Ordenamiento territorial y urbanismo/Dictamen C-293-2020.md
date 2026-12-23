@@ -1,7 +1,7 @@
 ---
 numero: "C-293-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/07/2020"
+fecha: "2020-07-22"
 consultante: "Niño Villamizar Silvia"
 institucion: "Servicio Nacional de Salud Animal"
 materia: "Ordenamiento territorial y urbanismo"

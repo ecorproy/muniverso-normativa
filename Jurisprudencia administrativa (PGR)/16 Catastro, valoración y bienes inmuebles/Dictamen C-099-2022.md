@@ -1,7 +1,7 @@
 ---
 numero: "C-099-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/05/2022"
+fecha: "2022-05-10"
 consultante: "Madriz Arguedas Wilber"
 institucion: "Municipalidad de Puntarenas"
 materia: "Catastro, valoración y bienes inmuebles"

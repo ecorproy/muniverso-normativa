@@ -1,7 +1,7 @@
 ---
 numero: "C-077-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/03/2008"
+fecha: "2008-03-13"
 consultante: "Laura Pasos Pastrana"
 institucion: "Municipalidad de Liberia"
 materia: "Concejo Municipal"

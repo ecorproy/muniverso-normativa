@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-00548-2026"
 tipo: "Resolución de la División de Contratación Pública (admisibilidad de recurso de apelación, SICOP)"
-fecha: "06/04/2026"
+fecha: "2026-04-06"
 hora: "14:33"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "BN Sociedad Corredora de Seguros S. A."

@@ -1,7 +1,7 @@
 ---
 numero: "C-323-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/12/2017"
+fecha: "2017-12-22"
 consultante: "Deynis Pérez Arguedas"
 institucion: "Municipalidad de Coto Brus"
 materia: "Alcaldía"

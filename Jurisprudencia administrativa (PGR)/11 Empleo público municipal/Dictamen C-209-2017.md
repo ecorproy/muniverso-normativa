@@ -1,7 +1,7 @@
 ---
 numero: "C-209-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/09/2017"
+fecha: "2017-09-13"
 consultante: "Alfaro Morera Guillermo"
 institucion: "Sindicato de Trabajadores de la Municipalidad de Alajuela en Solidaridad"
 materia: "Empleo público municipal"

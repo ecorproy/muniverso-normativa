@@ -1,7 +1,7 @@
 ---
 numero: "C-241-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/11/2016"
+fecha: "2016-11-08"
 consultante: "Jiménez Siles Gilberth y otro"
 institucion: "Municipalidad de Desamparados"
 materia: "Infraestructura vial y obra pública"

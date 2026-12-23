@@ -1,7 +1,7 @@
 ---
 numero: "MH-DCoP-OF-0337-2026"
 tipo: "Oficio de la Dirección de Contratación Pública (criterio técnico consultivo)"
-fecha: "29/05/2026"
+fecha: "2026-05-29"
 emisor: "Ministerio de Hacienda, Dirección de Contratación Pública"
 consultante: "Contraloría General de la República (Unidad de Servicios de Proveeduría)"
 materia: "Contratación pública (Procedimientos)"

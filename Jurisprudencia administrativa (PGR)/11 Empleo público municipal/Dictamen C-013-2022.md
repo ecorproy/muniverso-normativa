@@ -1,7 +1,7 @@
 ---
 numero: "C-013-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/01/2022"
+fecha: "2022-01-18"
 consultante: "Gómez Vargas Irma"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Empleo público municipal"

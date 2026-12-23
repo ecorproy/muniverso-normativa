@@ -1,7 +1,7 @@
 ---
 numero: "C-156-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/08/2022"
+fecha: "2022-08-01"
 consultante: "Acosta Jaén Nogui"
 institucion: "Ministerio de Hacienda"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

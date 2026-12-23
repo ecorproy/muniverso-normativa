@@ -1,7 +1,7 @@
 ---
 numero: "C-121-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/06/2023"
+fecha: "2023-06-15"
 consultante: "Guzmán Meza Beatriz"
 institucion: "Caja Costarricense de Seguro Social"
 materia: "Legalidad, reglamentos y procedimiento"

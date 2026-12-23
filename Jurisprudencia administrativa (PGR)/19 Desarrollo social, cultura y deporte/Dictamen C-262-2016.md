@@ -1,7 +1,7 @@
 ---
 numero: "C-262-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/12/2016"
+fecha: "2016-12-05"
 consultante: "Dennis Portuguez Cascante"
 institucion: "Ministerio de Cultura, Juventud y Deportes"
 materia: "Desarrollo social, cultura y deporte"

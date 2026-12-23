@@ -1,7 +1,7 @@
 ---
 numero: "C-102-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/05/2010"
+fecha: "2010-05-17"
 consultante: "Fabio Vargas Navarro"
 institucion: "Municipalidad de Tarrazú"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-184-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/08/2011"
+fecha: "2011-08-08"
 consultante: "Andrés Arce Mata"
 institucion: "Fondo Nacional de Becas"
 materia: "Presupuesto municipal"

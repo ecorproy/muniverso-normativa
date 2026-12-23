@@ -1,7 +1,7 @@
 ---
 numero: "C-017-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/01/2022"
+fecha: "2022-01-20"
 consultante: "Hernández López Victoria"
 institucion: "Ministerio de Economía, Industria y Comercio"
 materia: "Legalidad, reglamentos y procedimiento"

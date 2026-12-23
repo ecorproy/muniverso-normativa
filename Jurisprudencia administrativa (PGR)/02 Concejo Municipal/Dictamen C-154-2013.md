@@ -1,7 +1,7 @@
 ---
 numero: "C-154-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/08/2013"
+fecha: "2013-08-09"
 consultante: "Eduardo A. Castillo Rojas"
 institucion: "Municipalidad de Cartago"
 materia: "Concejo Municipal"

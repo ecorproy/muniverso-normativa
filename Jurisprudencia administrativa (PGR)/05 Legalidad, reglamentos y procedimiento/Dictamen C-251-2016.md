@@ -1,7 +1,7 @@
 ---
 numero: "C-251-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/11/2016"
+fecha: "2016-11-28"
 consultante: "Hidalgo Ramírez Leticia"
 institucion: "Patronato Nacional de Ciegos"
 materia: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-347-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/08/2020"
+fecha: "2020-08-31"
 consultante: "Calderón Carvajal Erick"
 institucion: "Municipalidad de Escazú"
 materia: "Empleo público municipal"

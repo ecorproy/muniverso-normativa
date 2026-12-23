@@ -1,7 +1,7 @@
 ---
 numero: "C-138-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/06/2016"
+fecha: "2016-06-14"
 consultante: "Elvis Lawson Villafuerte"
 institucion: "Municipalidad de Matina"
 materia: "Tributación municipal"

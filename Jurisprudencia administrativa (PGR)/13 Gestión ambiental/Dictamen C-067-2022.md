@@ -1,7 +1,7 @@
 ---
 numero: "C-067-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/03/2022"
+fecha: "2022-03-28"
 consultante: "Araya Solís Ronald"
 institucion: "Municipalidad de Zarcero"
 materia: "Gestión ambiental"

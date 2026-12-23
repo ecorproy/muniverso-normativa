@@ -1,7 +1,7 @@
 ---
 numero: "C-127-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/06/2017"
+fecha: "2017-06-09"
 consultante: "Jiménez Sorio Walter"
 institucion: "Poder Judicial"
 materia: "Empleo público municipal"

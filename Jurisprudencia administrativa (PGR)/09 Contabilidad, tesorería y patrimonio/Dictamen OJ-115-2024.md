@@ -1,7 +1,7 @@
 ---
 numero: "OJ-115-2024"
 tipo: "Opinión jurídica de la Procuraduría General de la República"
-fecha: "04/10/2024"
+fecha: "2024-10-04"
 consultante: "Comisiones Legislativas, Área VIII"
 institucion: "Asamblea Legislativa"
 materia: "Bienes públicos y permiso de uso"

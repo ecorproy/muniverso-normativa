@@ -1,7 +1,7 @@
 ---
 numero: "C-097-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/04/2021"
+fecha: "2021-04-12"
 consultante: "Aguiar Bermúdez Miguel"
 institucion: "Sistema de Banca para el Desarrollo"
 materia: "Planificación y participación ciudadana"

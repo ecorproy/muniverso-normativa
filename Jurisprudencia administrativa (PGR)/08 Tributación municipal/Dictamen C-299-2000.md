@@ -1,7 +1,7 @@
 ---
 numero: "C-299-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/12/2000"
+fecha: "2000-12-05"
 consultante: "Mario Fernández Silva"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Tributación municipal"

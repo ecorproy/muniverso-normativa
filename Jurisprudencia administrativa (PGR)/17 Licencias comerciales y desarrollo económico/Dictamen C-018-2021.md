@@ -1,7 +1,7 @@
 ---
 numero: "C-018-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/01/2021"
+fecha: "2021-01-21"
 consultante: "Benavidez Vilchez Allan"
 institucion: "Empresa de Servicios Públicos de Heredia"
 materia: "Licencias comerciales y desarrollo económico"

@@ -1,7 +1,7 @@
 ---
 numero: "C-343-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/12/2015"
+fecha: "2015-12-09"
 consultante: "Mauricio Antonio Salas Vargas"
 institucion: "Municipalidad de Montes de Oca"
 materia: "Autonomía y régimen municipal"

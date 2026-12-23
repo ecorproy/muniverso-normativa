@@ -1,7 +1,7 @@
 ---
 numero: "C-140-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/08/2026"
+fecha: "2026-08-17"
 consultante: "Collado Chaves Adriana"
 institucion: "Museo Nacional"
 materia: "Ordenamiento territorial y urbanismo"

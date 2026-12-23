@@ -1,7 +1,7 @@
 ---
 numero: "C-377-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/09/2020"
+fecha: "2020-09-24"
 consultante: "Calderón Umaña Yeiner"
 institucion: "Municipalidad de Turrubares"
 materia: "Autonomía y régimen municipal"

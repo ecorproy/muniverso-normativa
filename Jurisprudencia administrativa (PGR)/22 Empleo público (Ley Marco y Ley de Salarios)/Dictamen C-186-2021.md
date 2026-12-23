@@ -1,7 +1,7 @@
 ---
 numero: "C-186-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/06/2021"
+fecha: "2021-06-28"
 consultante: "Villegas Valverde Elián"
 institucion: "Ministerio de Hacienda"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

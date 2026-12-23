@@ -1,7 +1,7 @@
 ---
 numero: "C-230-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/10/2017"
+fecha: "2017-10-17"
 consultante: "Vargas Leitón José Francisco"
 institucion: "Concejo Municipal de Distrito de Monteverde"
 materia: "Licencias comerciales y desarrollo económico"

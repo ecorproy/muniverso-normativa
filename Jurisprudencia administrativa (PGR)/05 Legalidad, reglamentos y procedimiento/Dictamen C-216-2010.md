@@ -1,7 +1,7 @@
 ---
 numero: "C-216-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/11/2010"
+fecha: "2010-11-02"
 consultante: "Maureen Clarke Clarke"
 institucion: "Instituto Nacional de las Mujeres"
 materia: "Legalidad, reglamentos y procedimiento"

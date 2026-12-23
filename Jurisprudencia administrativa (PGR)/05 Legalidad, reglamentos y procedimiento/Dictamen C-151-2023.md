@@ -1,7 +1,7 @@
 ---
 numero: "C-151-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/08/2023"
+fecha: "2023-08-03"
 consultante: "Cerdas Ruiz Sidia"
 institucion: "Consejo de Transporte Público"
 materia: "Legalidad, reglamentos y procedimiento"

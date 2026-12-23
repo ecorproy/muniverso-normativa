@@ -1,7 +1,7 @@
 ---
 numero: "C-277-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/09/2019"
+fecha: "2019-09-20"
 consultante: "Delgado Cárdenas Gledys"
 institucion: "Municipalidad de La Cruz"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

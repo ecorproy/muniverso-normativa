@@ -1,7 +1,7 @@
 ---
 numero: "C-222-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/11/2025"
+fecha: "2025-11-17"
 consultante: "Munive Angermüller Mary Denisse"
 institucion: "Ministerio de Salud"
 materia: "Legalidad, reglamentos y procedimiento"

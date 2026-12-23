@@ -1,7 +1,7 @@
 ---
 numero: "C-109-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/06/2025"
+fecha: "2025-06-05"
 consultante: "Vargas Goméz Paola"
 institucion: "Colegio de Profesionales en Psicología de Costa Rica"
 materia: "Autonomía y régimen municipal"

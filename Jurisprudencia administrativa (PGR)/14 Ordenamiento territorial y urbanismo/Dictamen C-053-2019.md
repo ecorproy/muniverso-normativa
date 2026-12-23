@@ -1,7 +1,7 @@
 ---
 numero: "C-053-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/02/2019"
+fecha: "2019-02-22"
 consultante: "Vargas Zeledón Olman"
 institucion: "Colegio Federado de Ingenieros y Arquitectos"
 materia: "Ordenamiento territorial y urbanismo"

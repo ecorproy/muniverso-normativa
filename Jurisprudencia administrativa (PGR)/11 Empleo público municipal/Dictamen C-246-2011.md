@@ -1,7 +1,7 @@
 ---
 numero: "C-246-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/09/2011"
+fecha: "2011-09-30"
 consultante: "Dalia María Pérez Ruiz"
 institucion: "Municipalidad de Montes de Oro"
 materia: "Empleo público municipal"

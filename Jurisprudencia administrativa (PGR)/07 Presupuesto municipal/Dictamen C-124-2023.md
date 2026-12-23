@@ -1,7 +1,7 @@
 ---
 numero: "C-124-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/06/2023"
+fecha: "2023-06-21"
 consultante: "Blanco Barboza Viviana"
 institucion: "Comisión para Promover la Competencia, MEIC"
 materia: "Presupuesto municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-188-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/07/2019"
+fecha: "2019-07-05"
 consultante: "Deynis Pérez Arguedas"
 institucion: "Municipalidad de Coto Brus"
 materia: "Autonomía y régimen municipal"

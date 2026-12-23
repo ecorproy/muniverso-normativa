@@ -1,7 +1,7 @@
 ---
 numero: "C-134-2004"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/05/2004"
+fecha: "2004-05-04"
 consultante: "Juan Bautista Moya Fernández"
 institucion: "Instituto del Café"
 materia: "Tributación municipal"

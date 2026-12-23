@@ -1,7 +1,7 @@
 ---
 numero: "C-465-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/12/2014"
+fecha: "2014-12-15"
 consultante: "Ugalde Rojas Ronald"
 institucion: "Municipalidad de Poás"
 materia: "Ordenamiento territorial y urbanismo"

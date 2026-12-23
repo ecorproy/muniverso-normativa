@@ -1,7 +1,7 @@
 ---
 numero: "C-228-1998"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/11/1998"
+fecha: "1998-11-03"
 consultante: "Avendaño Machado Jorge"
 institucion: "Catastro Nacional"
 materia: "Catastro, valoración y bienes inmuebles"

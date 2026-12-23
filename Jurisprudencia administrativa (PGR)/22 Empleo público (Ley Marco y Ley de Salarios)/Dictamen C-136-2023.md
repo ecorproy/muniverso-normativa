@@ -1,7 +1,7 @@
 ---
 numero: "C-136-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/07/2023"
+fecha: "2023-07-11"
 consultante: "Araya Porras Ana Miriam"
 institucion: "Secretaría Técnica de la Autoridad Presupuestaria"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

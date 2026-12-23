@@ -1,7 +1,7 @@
 ---
 numero: "C-211-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/09/2000"
+fecha: "2000-09-05"
 consultante: "Gerardo Alvarez Herrera"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Ordenamiento territorial y urbanismo"

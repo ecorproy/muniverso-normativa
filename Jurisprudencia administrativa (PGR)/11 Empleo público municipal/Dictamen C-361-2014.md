@@ -1,7 +1,7 @@
 ---
 numero: "C-361-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/10/2014"
+fecha: "2014-10-29"
 consultante: "Villalobos Hernandez Omar"
 institucion: "Municipalidad de Orotina"
 materia: "Empleo público municipal"

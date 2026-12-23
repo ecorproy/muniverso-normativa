@@ -1,7 +1,7 @@
 ---
 numero: "C-051-1986"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/03/1986"
+fecha: "1986-03-04"
 consultante: "*******"
 institucion: "Servicio Nacional de Aguas Subterráneas Riego y Avenamiento"
 materia: "Infraestructura vial y obra pública"

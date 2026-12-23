@@ -1,7 +1,7 @@
 ---
 numero: "C-249-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/11/2022"
+fecha: "2022-11-12"
 consultante: "Vargas Segura Gricelda"
 institucion: "Municipalidad de Cañas"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

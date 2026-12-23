@@ -1,7 +1,7 @@
 ---
 numero: "C-006-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/01/2019"
+fecha: "2019-01-10"
 consultante: "Vega Salas Rólger"
 institucion: "Municipalidad de San Ramón"
 materia: "Alcaldía"

@@ -1,7 +1,7 @@
 ---
 numero: "C-343-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/12/2021"
+fecha: "2021-12-09"
 consultante: "Dinarte Romero Geannina y otro"
 institucion: "Ministerio de la Presidencia"
 materia: "Seguridad y gestión del riesgo"

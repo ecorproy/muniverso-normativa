@@ -1,7 +1,7 @@
 ---
 numero: "C-333-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/10/2014"
+fecha: "2014-10-14"
 consultante: "Ulate Avendaño José Manuel"
 institucion: "Municipalidad de Heredia"
 materia: "Ordenamiento territorial y urbanismo"

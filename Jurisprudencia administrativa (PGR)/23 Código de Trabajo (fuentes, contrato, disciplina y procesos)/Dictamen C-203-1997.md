@@ -1,7 +1,7 @@
 ---
 numero: "C-203-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/10/1997"
+fecha: "1997-10-21"
 consultante: "Mora Rodríguez Javier"
 institucion: "Promotora de Comercio Exterior"
 materia: "Código de Trabajo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-212-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/10/2025"
+fecha: "2025-10-15"
 consultante: "Navarro Romanini Silvia"
 institucion: "Corte Suprema de Justicia"
 materia: "Legalidad, reglamentos y procedimiento"

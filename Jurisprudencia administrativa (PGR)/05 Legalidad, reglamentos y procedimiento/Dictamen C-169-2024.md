@@ -1,7 +1,7 @@
 ---
 numero: "C-169-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/08/2024"
+fecha: "2024-08-05"
 consultante: "Acosta Jaen Nogui"
 institucion: "Ministerio de Hacienda"
 materia: "Legalidad, reglamentos y procedimiento"

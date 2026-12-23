@@ -1,7 +1,7 @@
 ---
 numero: "C-023-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/01/2020"
+fecha: "2020-01-23"
 consultante: "Vargas Murillo Oscar"
 institucion: "Consejo Nacional de Concesiones"
 materia: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-231-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/10/2017"
+fecha: "2017-10-17"
 consultante: "Córdoba Cordero Alfredo"
 institucion: "Municipalidad de San Carlos"
 materia: "Infraestructura vial y obra pública"

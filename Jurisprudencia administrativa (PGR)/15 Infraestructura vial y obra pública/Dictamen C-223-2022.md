@@ -1,7 +1,7 @@
 ---
 numero: "C-223-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/10/2022"
+fecha: "2022-10-10"
 consultante: "Gómez Vargas Irma"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Infraestructura vial y obra pública"

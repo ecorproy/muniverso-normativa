@@ -1,7 +1,7 @@
 ---
 numero: "C-171-1992"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/10/1992"
+fecha: "1992-10-23"
 consultante: "Murillo Pizarro Renán"
 institucion: "Corporación Costarricense de Desarrollo"
 materia: "Contabilidad, tesorería y patrimonio"

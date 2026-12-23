@@ -1,7 +1,7 @@
 ---
 numero: "C-196-1996"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/12/1996"
+fecha: "1996-12-03"
 consultante: "Mondragón Hernández Wilberth"
 institucion: "Municipalidad de Nicoya"
 materia: "Ordenamiento territorial y urbanismo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-063-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/02/2007"
+fecha: "2007-02-27"
 consultante: "Geovanny Chinchilla Sánchez"
 institucion: "Municipalidad de Parrita"
 materia: "Legalidad, reglamentos y procedimiento"

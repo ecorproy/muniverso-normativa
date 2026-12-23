@@ -1,7 +1,7 @@
 ---
 numero: "C-005-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/01/2026"
+fecha: "2026-01-07"
 consultante: "Elizondo Duarte Alexander"
 institucion: "Municipalidad de Cañas"
 materia: "Concejo Municipal"

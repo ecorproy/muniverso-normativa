@@ -1,7 +1,7 @@
 ---
 numero: "C-159-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/08/1997"
+fecha: "1997-08-28"
 consultante: "Antonio Ayales"
 institucion: "Asamblea Legislativa"
 materia: "Empleo público municipal"

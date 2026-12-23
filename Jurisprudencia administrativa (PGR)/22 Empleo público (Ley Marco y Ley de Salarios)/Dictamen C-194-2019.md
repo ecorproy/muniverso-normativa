@@ -1,7 +1,7 @@
 ---
 numero: "C-194-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/07/2019"
+fecha: "2019-07-08"
 consultante: "Jeannette González Sandoval"
 institucion: "Municipalidad de Matina"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

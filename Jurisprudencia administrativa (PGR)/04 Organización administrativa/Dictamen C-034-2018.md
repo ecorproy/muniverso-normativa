@@ -1,7 +1,7 @@
 ---
 numero: "C-034-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/02/2018"
+fecha: "2018-02-19"
 consultante: "Mario Humberto Zárate Sánchez"
 institucion: "Consejo de Transporte Público"
 materia: "Organización administrativa"

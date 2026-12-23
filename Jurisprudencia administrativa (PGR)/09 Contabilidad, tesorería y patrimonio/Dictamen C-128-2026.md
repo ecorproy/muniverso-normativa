@@ -1,7 +1,7 @@
 ---
 numero: "C-128-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/08/2026"
+fecha: "2026-08-12"
 consultante: "Zamora Solano Dunia"
 institucion: "Colegio de Contadores Públicos"
 materia: "Contabilidad, tesorería y patrimonio"

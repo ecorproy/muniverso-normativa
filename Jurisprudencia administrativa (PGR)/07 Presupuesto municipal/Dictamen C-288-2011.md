@@ -1,7 +1,7 @@
 ---
 numero: "C-288-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/11/2011"
+fecha: "2011-11-25"
 consultante: "Leonardo Garnier Rimolo"
 institucion: "Ministerio de Educación Pública"
 materia: "Presupuesto municipal"

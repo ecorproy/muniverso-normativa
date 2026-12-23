@@ -1,7 +1,7 @@
 ---
 numero: "C-155-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/08/2010"
+fecha: "2010-08-04"
 consultante: "Jorge Sequeira Picado"
 institucion: "Promotora de Comercio Exterior"
 materia: "Tributación municipal"

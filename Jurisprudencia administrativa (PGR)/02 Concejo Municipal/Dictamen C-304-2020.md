@@ -1,7 +1,7 @@
 ---
 numero: "C-304-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/08/2020"
+fecha: "2020-08-04"
 consultante: "Jiménez Muñoz Marco Antonio"
 institucion: "Municipalidad de Nicoya"
 materia: "Concejo Municipal"

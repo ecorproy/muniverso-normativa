@@ -1,7 +1,7 @@
 ---
 numero: "C-098-1993"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/07/1993"
+fecha: "1993-07-20"
 consultante: "Canales Líos Mayela"
 institucion: "Municipalidad de Carrillo"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "OJ-103-1999"
 tipo: "Opinión jurídica de la Procuraduría General de la República"
-fecha: "31/08/1999"
+fecha: "1999-08-31"
 consultante: "Walter Robinson Davis"
 institucion: "Asamblea Legislativa"
 materia: "Autonomía y régimen municipal"

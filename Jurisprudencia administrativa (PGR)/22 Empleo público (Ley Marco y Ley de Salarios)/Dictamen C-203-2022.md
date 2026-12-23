@@ -1,7 +1,7 @@
 ---
 numero: "C-203-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/09/2022"
+fecha: "2022-09-16"
 consultante: "Fernández Delgado Laura"
 institucion: "Ministerio de Planificación Nacional y Política Económica"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

@@ -1,7 +1,7 @@
 ---
 numero: "C-029-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/01/2008"
+fecha: "2008-01-31"
 consultante: "Rodolfo Jugo Romero"
 institucion: "Sistema de Emergencias 911"
 materia: "Servicios municipales"

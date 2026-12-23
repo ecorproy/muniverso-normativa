@@ -1,7 +1,7 @@
 ---
 numero: "C-086-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/03/2020"
+fecha: "2020-03-16"
 consultante: "Carboni Méndez Rodrigo"
 institucion: "Universidad de Costa Rica"
 materia: "Empleo público municipal"

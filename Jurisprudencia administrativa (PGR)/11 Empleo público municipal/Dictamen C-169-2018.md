@@ -1,7 +1,7 @@
 ---
 numero: "C-169-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/07/2018"
+fecha: "2018-07-20"
 consultante: "Villalobos Monestel Luis Carlos"
 institucion: "Municipalidad de La Unión"
 materia: "Empleo público municipal"

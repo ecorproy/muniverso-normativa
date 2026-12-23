@@ -1,7 +1,7 @@
 ---
 numero: "C-415-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/12/2005"
+fecha: "2005-12-07"
 consultante: "Luis Polinares Vargas"
 institucion: "Junta de Protección Social"
 materia: "Tributación municipal"

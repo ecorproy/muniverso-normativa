@@ -1,7 +1,7 @@
 ---
 numero: "C-151-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/05/2021"
+fecha: "2021-05-31"
 consultante: "Salazar Rojas Fiorella"
 institucion: "Ministerio de Justicia y Paz"
 materia: "Presupuesto municipal"

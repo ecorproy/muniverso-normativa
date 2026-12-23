@@ -1,7 +1,7 @@
 ---
 numero: "C-054-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/03/2015"
+fecha: "2015-03-09"
 consultante: "Edgar E. Gutiérrez Espeleta"
 institucion: "Ministerio de Ambiente y Energía"
 materia: "Empleo público municipal"

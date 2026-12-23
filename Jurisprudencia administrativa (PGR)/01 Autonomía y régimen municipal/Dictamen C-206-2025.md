@@ -1,7 +1,7 @@
 ---
 numero: "C-206-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/10/2025"
+fecha: "2025-10-09"
 consultante: "Sibaja Blanco Nidia Isabel"
 institucion: "Junta Administradora del Cementerio General y Las Rosas de Alajuela"
 materia: "Autonomía y régimen municipal"

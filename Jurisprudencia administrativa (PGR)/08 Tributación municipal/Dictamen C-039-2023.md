@@ -1,7 +1,7 @@
 ---
 numero: "C-039-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/03/2023"
+fecha: "2023-03-07"
 consultante: "Aguilar Vargas Ángela"
 institucion: "Municipalidad de Heredia"
 materia: "Tributación municipal"

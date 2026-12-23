@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-SOS-0750-2025"
 tipo: "Criterios y pronunciamientos"
-fecha: "04/12/2025"
+fecha: "2025-12-04"
 publicacion: "04/12/2025"
 emisor: "Contraloría General de la República, Área de Fiscalización para el Desarrollo Sostenible"
 institucion: "INSTITUTO COSTARRICENSE DE ACUEDUCTOS Y ALCANTARILLADOS (AYA)"
@@ -10,6 +10,7 @@ asunto: "SE PREVIENE CUMPLIMIENTO DE REQUISITO PARA PRESENTACION DE CONSULTAS AN
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2025/SIGYD_D/SIGYD_D_2025027707.pdf"
 sigyd: "SIGYD_D_2025027707"
 corriente: "criterio general"
+clase: "rechazo o prevención"
 descargado: "2026-12-23"
 ---
 # Criterios y pronunciamientos DFOE-SOS-0750-2025 de la Contraloría General de la República

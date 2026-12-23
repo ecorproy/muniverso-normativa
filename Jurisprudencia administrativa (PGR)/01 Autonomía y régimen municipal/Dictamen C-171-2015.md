@@ -1,7 +1,7 @@
 ---
 numero: "C-171-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/06/2015"
+fecha: "2015-06-29"
 consultante: "González Pulido Francisco Javier"
 institucion: "Municipalidad de Abangares"
 materia: "Autonomía y régimen municipal"

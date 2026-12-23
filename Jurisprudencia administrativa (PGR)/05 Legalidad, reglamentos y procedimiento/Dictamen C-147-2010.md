@@ -1,7 +1,7 @@
 ---
 numero: "C-147-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/07/2010"
+fecha: "2010-07-20"
 consultante: "Laura Chinchilla Miranda"
 institucion: "Presidencia de la República"
 materia: "Legalidad, reglamentos y procedimiento"

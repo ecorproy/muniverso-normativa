@@ -1,7 +1,7 @@
 ---
 numero: "C-160-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/08/2023"
+fecha: "2023-08-29"
 consultante: "Vargas Soto Álvaro Antonio"
 institucion: "Federación de Municipalidades de Guanacaste"
 materia: "Autonomía y régimen municipal"

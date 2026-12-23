@@ -1,7 +1,7 @@
 ---
 numero: "C-174-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/06/2007"
+fecha: "2007-06-01"
 consultante: "Rodrigo Brenes Sebiani y otro"
 institucion: "Municipalidad de Montes de Oca"
 materia: "Concejo Municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-276-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/11/2011"
+fecha: "2011-11-08"
 consultante: "Gerardo José Alvarado Martínez"
 institucion: "Corporación Arrocera Nacional"
 materia: "Legalidad, reglamentos y procedimiento"

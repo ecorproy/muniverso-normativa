@@ -1,7 +1,7 @@
 ---
 numero: "C-190-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/08/2017"
+fecha: "2017-08-21"
 consultante: "Anabelle Barboza Castro"
 institucion: "Municipalidad de La Unión"
 materia: "Licencias comerciales y desarrollo económico"

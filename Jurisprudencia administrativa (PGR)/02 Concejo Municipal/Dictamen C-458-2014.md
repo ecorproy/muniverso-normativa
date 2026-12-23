@@ -1,7 +1,7 @@
 ---
 numero: "C-458-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/12/2014"
+fecha: "2014-12-12"
 consultante: "Alfredo Araya Leandro"
 institucion: "Municipalidad de Cartago"
 materia: "Concejo Municipal"

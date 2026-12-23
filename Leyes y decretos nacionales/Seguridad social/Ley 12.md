@@ -1,7 +1,7 @@
 ---
 numero: "Ley 12"
 nombre: "Ley del Instituto Nacional de Seguros"
-materia: "seguridad-social"
+materia: "seguridad social"
 estado: "vigente"
 version_sinalevi: "5 de 5"
 fecha_version: "27/05/2021"

@@ -1,7 +1,7 @@
 ---
 numero: "C-164-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/09/2026"
+fecha: "2026-09-22"
 consultante: "Aguilar Vargas Gabriel"
 institucion: "Ministerio de Justicia y Paz"
 materia: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-291-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/10/2021"
+fecha: "2021-10-11"
 consultante: "Solano Quirós Rodolfo"
 institucion: "Ministerio de Relaciones Exteriores"
 materia: "Legalidad, reglamentos y procedimiento"

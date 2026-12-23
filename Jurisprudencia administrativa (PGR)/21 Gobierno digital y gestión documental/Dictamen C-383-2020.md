@@ -1,7 +1,7 @@
 ---
 numero: "C-383-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/09/2020"
+fecha: "2020-09-29"
 consultante: "Robles Coronas Arturo"
 institucion: "Colegio de Ingenieros Agrónomos de Costa Rica"
 materia: "Gobierno digital y gestión documental"

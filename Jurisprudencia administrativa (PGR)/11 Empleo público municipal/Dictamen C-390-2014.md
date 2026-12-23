@@ -1,7 +1,7 @@
 ---
 numero: "C-390-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/11/2014"
+fecha: "2014-11-18"
 consultante: "Guzmán Soto Jairo Emilio"
 institucion: "Municipalidad de San Mateo"
 materia: "Empleo público municipal"

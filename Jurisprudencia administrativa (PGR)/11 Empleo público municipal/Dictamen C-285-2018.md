@@ -1,7 +1,7 @@
 ---
 numero: "C-285-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/11/2018"
+fecha: "2018-11-12"
 consultante: "Cerdas Montoya Geovanni"
 institucion: "Municipalidad de El Guarco"
 materia: "Empleo público municipal"

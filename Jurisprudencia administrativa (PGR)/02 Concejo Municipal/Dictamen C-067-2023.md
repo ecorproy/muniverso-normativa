@@ -1,7 +1,7 @@
 ---
 numero: "C-067-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/03/2023"
+fecha: "2023-03-31"
 consultante: "Zúñiga Hernández Guisella"
 institucion: "Concejo Municipal de Cartago"
 materia: "Concejo Municipal"

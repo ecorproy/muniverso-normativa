@@ -1,7 +1,7 @@
 ---
 numero: "C-269-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/07/2020"
+fecha: "2020-07-09"
 consultante: "Ulate Avendaño José Manuel"
 institucion: "Municipalidad de Heredia"
 materia: "Ordenamiento territorial y urbanismo"

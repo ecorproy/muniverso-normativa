@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-01715-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de apelación)"
-fecha: "21/09/2026"
+fecha: "2026-09-21"
 hora: "15:47"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Banco Popular y de Desarrollo Comunal"

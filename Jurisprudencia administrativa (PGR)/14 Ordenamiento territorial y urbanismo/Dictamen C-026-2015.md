@@ -1,7 +1,7 @@
 ---
 numero: "C-026-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/02/2015"
+fecha: "2015-02-17"
 consultante: "Kattia Montero Arce"
 institucion: "Concejo Municipal de Distrito de Lepanto"
 materia: "Ordenamiento territorial y urbanismo"

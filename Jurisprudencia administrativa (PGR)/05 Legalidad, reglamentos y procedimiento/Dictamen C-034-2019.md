@@ -1,7 +1,7 @@
 ---
 numero: "C-034-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/02/2019"
+fecha: "2019-02-12"
 consultante: "Alba Guiselle Quesada Rodríguez"
 institucion: "Instituto Costarricense del Deporte y la Recreación"
 materia: "Legalidad, reglamentos y procedimiento"

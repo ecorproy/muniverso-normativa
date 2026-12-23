@@ -1,7 +1,7 @@
 ---
 numero: "C-133-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/05/2021"
+fecha: "2021-05-17"
 consultante: "William H. Kelly"
 institucion: "Ministerio de Cultura y Juventud"
 materia: "Organización administrativa"

@@ -1,7 +1,7 @@
 ---
 numero: "C-331-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/08/2020"
+fecha: "2020-08-21"
 consultante: "Jiménez Cascante Rodrigo Alfonso"
 institucion: "Municipalidad de Mora"
 materia: "Empleo público municipal"

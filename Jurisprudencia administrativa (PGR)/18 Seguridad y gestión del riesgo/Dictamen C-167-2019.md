@@ -1,7 +1,7 @@
 ---
 numero: "C-167-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/06/2019"
+fecha: "2019-06-17"
 consultante: "Solís Delgado Alexander"
 institucion: "Comisión Nacional de Prevención de Riesgos y Atención de Emergencias"
 materia: "Seguridad y gestión del riesgo"

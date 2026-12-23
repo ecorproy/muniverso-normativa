@@ -1,7 +1,7 @@
 ---
 numero: "C-093-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/05/2024"
+fecha: "2024-05-27"
 consultante: "Rodríguez Esquivel Marta"
 institucion: "Caja Costarricense de Seguro Social"
 materia: "Empleo público municipal"

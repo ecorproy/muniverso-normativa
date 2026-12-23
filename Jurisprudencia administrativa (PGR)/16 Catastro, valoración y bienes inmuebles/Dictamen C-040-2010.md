@@ -1,7 +1,7 @@
 ---
 numero: "C-040-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/03/2010"
+fecha: "2010-03-16"
 consultante: "Joyce Zürcher Blen"
 institucion: "Municipalidad de Alajuela"
 materia: "Catastro, valoración y bienes inmuebles"

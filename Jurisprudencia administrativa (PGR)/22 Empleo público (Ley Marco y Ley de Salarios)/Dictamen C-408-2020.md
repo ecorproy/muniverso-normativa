@@ -1,7 +1,7 @@
 ---
 numero: "C-408-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/10/2020"
+fecha: "2020-10-16"
 consultante: "Acosta Gutiérrez María Wilman"
 institucion: "Concejo Municipal del Distrito de Colorado"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

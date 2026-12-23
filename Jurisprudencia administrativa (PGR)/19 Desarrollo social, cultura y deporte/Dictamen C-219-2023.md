@@ -1,7 +1,7 @@
 ---
 numero: "C-219-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/11/2023"
+fecha: "2023-11-20"
 consultante: "Solano Cárdenas John"
 institucion: "Municipalidad de El Guarco"
 materia: "Desarrollo social, cultura y deporte"

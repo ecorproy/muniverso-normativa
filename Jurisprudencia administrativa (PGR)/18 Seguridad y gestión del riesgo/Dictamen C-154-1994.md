@@ -1,7 +1,7 @@
 ---
 numero: "C-154-1994"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/10/1994"
+fecha: "1994-10-10"
 consultante: "Salas Vargas Mauricio Antonio"
 institucion: "Municipalidad de Montes de Oca"
 materia: "Seguridad y gestión del riesgo"

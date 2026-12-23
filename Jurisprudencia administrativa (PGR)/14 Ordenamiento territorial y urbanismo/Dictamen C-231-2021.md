@@ -1,7 +1,7 @@
 ---
 numero: "C-231-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/08/2021"
+fecha: "2021-08-12"
 consultante: "Barrantes Núñez Steven"
 institucion: "Municipalidad de Coto Brus"
 materia: "Ordenamiento territorial y urbanismo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-024-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/02/2025"
+fecha: "2025-02-10"
 consultante: "López Obregón Aura Yamileth"
 institucion: "Municipalidad de Upala"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

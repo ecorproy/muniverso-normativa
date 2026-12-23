@@ -1,7 +1,7 @@
 ---
 numero: "C-108-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/04/2019"
+fecha: "2019-04-10"
 consultante: "Hellen Hernández Pérez"
 institucion: "Instituto Nacional de Estadísticas y Censos"
 materia: "Legalidad, reglamentos y procedimiento"

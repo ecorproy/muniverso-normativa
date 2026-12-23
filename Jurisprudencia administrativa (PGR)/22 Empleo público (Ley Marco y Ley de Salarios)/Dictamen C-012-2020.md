@@ -1,7 +1,7 @@
 ---
 numero: "C-012-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/01/2020"
+fecha: "2020-01-15"
 consultante: "Pérez Arguedas Deynis"
 institucion: "Municipalidad de Coto Brus"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

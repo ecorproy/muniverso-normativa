@@ -1,7 +1,7 @@
 ---
 numero: "C-059-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/02/2021"
+fecha: "2021-02-26"
 consultante: "Beirute Prada Pedro"
 institucion: "Promotora de Comercio Exterior"
 materia: "Tributación municipal"

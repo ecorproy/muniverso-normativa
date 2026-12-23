@@ -1,7 +1,7 @@
 ---
 numero: "C-244-1998"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/11/1998"
+fecha: "1998-11-16"
 consultante: "Ruiz Castro Guillermo"
 institucion: "Instituto Costarricense de Puertos del Pacífico"
 materia: "Legalidad, reglamentos y procedimiento"

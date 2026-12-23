@@ -1,7 +1,7 @@
 ---
 numero: "C-350-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/12/2021"
+fecha: "2021-12-10"
 consultante: "Campos Romero Ivonne G."
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Seguridad y gestión del riesgo"

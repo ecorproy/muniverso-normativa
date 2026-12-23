@@ -1,7 +1,7 @@
 ---
 numero: "C-243-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/12/1997"
+fecha: "1997-12-16"
 consultante: "Oscar Figueroa Fieujean"
 institucion: "Municipalidad de Goicoechea"
 materia: "Planificación y participación ciudadana"

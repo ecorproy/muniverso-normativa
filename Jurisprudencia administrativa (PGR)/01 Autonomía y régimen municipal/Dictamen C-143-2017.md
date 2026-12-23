@@ -1,7 +1,7 @@
 ---
 numero: "C-143-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/06/2017"
+fecha: "2017-06-23"
 consultante: "Porras López Bernardo"
 institucion: "Municipalidad de San Pablo"
 materia: "Autonomía y régimen municipal"

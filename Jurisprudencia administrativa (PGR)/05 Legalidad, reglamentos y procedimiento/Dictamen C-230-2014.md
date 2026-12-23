@@ -1,7 +1,7 @@
 ---
 numero: "C-230-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/08/2014"
+fecha: "2014-08-04"
 consultante: "Laura Rojas Araya"
 institucion: "Municipalidad de Oreamuno"
 materia: "Legalidad, reglamentos y procedimiento"

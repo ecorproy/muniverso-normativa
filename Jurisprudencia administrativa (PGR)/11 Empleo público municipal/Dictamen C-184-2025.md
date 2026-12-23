@@ -1,7 +1,7 @@
 ---
 numero: "C-184-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/09/2025"
+fecha: "2025-09-01"
 consultante: "Cruickshank Lambert Angie"
 institucion: "Defensoría de los Habitantes de la República"
 materia: "Empleo público municipal"

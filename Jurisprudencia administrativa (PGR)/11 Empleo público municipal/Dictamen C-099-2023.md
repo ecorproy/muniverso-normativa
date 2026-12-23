@@ -1,7 +1,7 @@
 ---
 numero: "C-099-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/05/2023"
+fecha: "2023-05-10"
 consultante: "Espinoza Vindas Karen"
 institucion: "Instituto Costarricense de Acueductos y Alcantarillados"
 materia: "Empleo público municipal"

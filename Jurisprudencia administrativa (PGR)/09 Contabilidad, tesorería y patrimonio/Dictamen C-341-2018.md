@@ -1,7 +1,7 @@
 ---
 numero: "C-341-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/12/2018"
+fecha: "2018-12-21"
 consultante: "Fernández Garita María Lucía"
 institucion: "Superintendencia General de Valores"
 materia: "Contabilidad, tesorería y patrimonio"

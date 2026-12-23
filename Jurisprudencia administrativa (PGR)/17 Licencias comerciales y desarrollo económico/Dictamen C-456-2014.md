@@ -1,7 +1,7 @@
 ---
 numero: "C-456-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/12/2014"
+fecha: "2014-12-09"
 consultante: "Gerardo Rojas Barrantes"
 institucion: "Municipalidad de Flores"
 materia: "Licencias comerciales y desarrollo económico"

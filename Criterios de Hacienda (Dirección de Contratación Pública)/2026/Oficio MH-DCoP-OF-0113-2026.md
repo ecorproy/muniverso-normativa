@@ -1,7 +1,7 @@
 ---
 numero: "MH-DCoP-OF-0113-2026"
 tipo: "Oficio de la Dirección de Contratación Pública (criterio técnico consultivo)"
-fecha: "20/02/2026"
+fecha: "2026-02-20"
 emisor: "Ministerio de Hacienda, Dirección de Contratación Pública"
 consultante: "Instituto Costarricense de Electricidad"
 materia: "Contratación pública (Procedimientos)"

@@ -1,7 +1,7 @@
 ---
 numero: "C-293-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/07/2006"
+fecha: "2006-07-20"
 consultante: "Carlos Manuel Obregón Quesada"
 institucion: "Instituto Costarricense de Electricidad"
 materia: "Sector eléctrico"

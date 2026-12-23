@@ -1,7 +1,7 @@
 ---
 numero: "C-186-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/09/2022"
+fecha: "2022-09-06"
 consultante: "Ayales Esna Antonio"
 institucion: "Asamblea Legislativa"
 materia: "Empleo público municipal"

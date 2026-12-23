@@ -1,7 +1,7 @@
 ---
 numero: "C-333-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/12/2011"
+fecha: "2011-12-22"
 consultante: "Gerardo Rojas Barrantes"
 institucion: "Municipalidad de Flores"
 materia: "Catastro, valoración y bienes inmuebles"

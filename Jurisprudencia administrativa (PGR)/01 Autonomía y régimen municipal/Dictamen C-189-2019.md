@@ -1,7 +1,7 @@
 ---
 numero: "C-189-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/07/2019"
+fecha: "2019-07-05"
 consultante: "Zúñiga Hernández Guisella"
 institucion: "Municipalidad de Cartago"
 materia: "Autonomía y régimen municipal"

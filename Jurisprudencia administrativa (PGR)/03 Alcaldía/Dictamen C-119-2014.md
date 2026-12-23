@@ -1,7 +1,7 @@
 ---
 numero: "C-119-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/04/2014"
+fecha: "2014-04-07"
 consultante: "Obregón López Manuel"
 institucion: "Ministerio de Cultura y Juventud"
 materia: "Alcaldía"

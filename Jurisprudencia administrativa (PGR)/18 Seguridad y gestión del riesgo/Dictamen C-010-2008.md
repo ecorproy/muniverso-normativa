@@ -1,7 +1,7 @@
 ---
 numero: "C-010-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/01/2008"
+fecha: "2008-01-17"
 consultante: "Rodolfo Jugo Romero"
 institucion: "Sistema de Emergencias 911"
 materia: "Seguridad y gestión del riesgo"

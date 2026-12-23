@@ -1,7 +1,7 @@
 ---
 numero: "C-142-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/05/2021"
+fecha: "2021-05-25"
 consultante: "Zoch Gutiérrez Roberto"
 institucion: "Municipalidad de Moravia"
 materia: "Alcaldía"

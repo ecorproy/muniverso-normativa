@@ -1,7 +1,7 @@
 ---
 numero: "C-154-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/07/2011"
+fecha: "2011-07-07"
 consultante: "José Manuel Avendaño Ulate"
 institucion: "Municipalidad de Heredia"
 materia: "Alcaldía"

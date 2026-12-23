@@ -1,7 +1,7 @@
 ---
 numero: "C-255-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/12/2010"
+fecha: "2010-12-09"
 consultante: "Leonardo Garnier Rímolo"
 institucion: "Ministerio de Educación Pública"
 materia: "Empleo público municipal"

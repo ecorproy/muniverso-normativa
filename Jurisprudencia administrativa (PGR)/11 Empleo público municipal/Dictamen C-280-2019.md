@@ -1,7 +1,7 @@
 ---
 numero: "C-280-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/10/2019"
+fecha: "2019-10-01"
 consultante: "Quirós Mora César"
 institucion: "Consejo de Seguridad Vial"
 materia: "Empleo público municipal"

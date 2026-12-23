@@ -1,7 +1,7 @@
 ---
 numero: "C-340-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/08/2020"
+fecha: "2020-08-25"
 consultante: "Arroyo Herrera Iris"
 institucion: "Municipalidad de Puriscal"
 materia: "Empleo público municipal"

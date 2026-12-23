@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-02147-2026"
 tipo: "Resolución de la División de Contratación Pública (diligencias de adición y aclaración)"
-fecha: "23/11/2026"
+fecha: "2026-11-23"
 hora: "14:46"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Caja Costarricense de Seguro Social"

@@ -1,7 +1,7 @@
 ---
 numero: "C-129-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/08/2026"
+fecha: "2026-08-12"
 consultante: "Sánchez Cabo Alexander"
 institucion: "Consejo Nacional de la Persona Adulta Mayor"
 materia: "Autonomía y régimen municipal"

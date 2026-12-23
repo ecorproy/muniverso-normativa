@@ -1,7 +1,7 @@
 ---
 numero: "C-257-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/12/2016"
+fecha: "2016-12-02"
 consultante: "Señores"
 institucion: "Municipalidad de San José"
 materia: "Autonomía y régimen municipal"

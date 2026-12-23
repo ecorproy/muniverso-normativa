@@ -1,7 +1,7 @@
 ---
 numero: "C-420-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/12/2005"
+fecha: "2005-12-07"
 consultante: "Ligia Castro Ulate"
 institucion: "Instituto Costarricense de Pesca y Acuicultura"
 materia: "Autonomía y régimen municipal"

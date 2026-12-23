@@ -1,7 +1,7 @@
 ---
 numero: "C-128-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/06/2016"
+fecha: "2016-06-06"
 consultante: "Señores"
 institucion: "Municipalidad de Alajuela"
 materia: "Autonomía y régimen municipal"

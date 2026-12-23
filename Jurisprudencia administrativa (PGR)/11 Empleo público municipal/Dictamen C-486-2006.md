@@ -1,7 +1,7 @@
 ---
 numero: "C-486-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/12/2006"
+fecha: "2006-12-08"
 consultante: "Sergio Ramírez Acuña"
 institucion: "Junta de Protección Social"
 materia: "Empleo público municipal"

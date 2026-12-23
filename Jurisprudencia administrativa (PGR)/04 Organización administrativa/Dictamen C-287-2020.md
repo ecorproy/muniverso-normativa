@@ -1,7 +1,7 @@
 ---
 numero: "C-287-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/07/2020"
+fecha: "2020-07-17"
 consultante: "Vega Villalobos Manuel Enrique"
 institucion: "Dirección General de Transporte Público"
 materia: "Organización administrativa"

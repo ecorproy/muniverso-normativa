@@ -1,7 +1,7 @@
 ---
 numero: "C-104-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/03/2006"
+fecha: "2006-03-10"
 consultante: "Enrique Víquez Fonseca"
 institucion: "Colegio Universitario de Cartago"
 materia: "Empleo público municipal"

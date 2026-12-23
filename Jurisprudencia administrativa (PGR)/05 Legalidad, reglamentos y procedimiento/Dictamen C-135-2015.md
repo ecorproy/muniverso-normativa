@@ -1,7 +1,7 @@
 ---
 numero: "C-135-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/06/2015"
+fecha: "2015-06-04"
 consultante: "León Vásquez Margoth"
 institucion: "Municipalidad de Esparza"
 materia: "Legalidad, reglamentos y procedimiento"

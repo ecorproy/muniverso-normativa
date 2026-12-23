@@ -1,7 +1,7 @@
 ---
 numero: "C-108-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/03/2020"
+fecha: "2020-03-31"
 consultante: "Durán Salvatierra Sylvie"
 institucion: "Ministerio de Cultura y Juventud"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

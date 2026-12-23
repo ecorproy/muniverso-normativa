@@ -1,7 +1,7 @@
 ---
 numero: "C-060-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/02/2020"
+fecha: "2020-02-20"
 consultante: "Castro Miranda Carlos"
 institucion: "Banco Hipotecario de la Vivienda"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

@@ -1,7 +1,7 @@
 ---
 numero: "C-143-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/07/2025"
+fecha: "2025-07-03"
 consultante: "Araya Alpízar José Luis"
 institucion: "Dirección General de Presupuesto Nacional"
 materia: "Presupuesto municipal"

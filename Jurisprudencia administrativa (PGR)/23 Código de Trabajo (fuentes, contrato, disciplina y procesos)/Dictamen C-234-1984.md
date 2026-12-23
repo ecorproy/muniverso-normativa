@@ -1,7 +1,7 @@
 ---
 numero: "C-234-1984"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/07/1984"
+fecha: "1984-07-04"
 consultante: "Chaves V. Carlos"
 institucion: "Escuela Centroamericana de Ganadería"
 materia: "Código de Trabajo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-073-1993"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/05/1993"
+fecha: "1993-05-26"
 consultante: "Randall Castro Vargas"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Organización administrativa"

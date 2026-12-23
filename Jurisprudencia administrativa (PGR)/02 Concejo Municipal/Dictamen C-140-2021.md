@@ -1,7 +1,7 @@
 ---
 numero: "C-140-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/05/2021"
+fecha: "2021-05-25"
 consultante: "Robles Coronas Arturo"
 institucion: "Colegio de Ingenieros Agrónomos de Costa Rica"
 materia: "Concejo Municipal"

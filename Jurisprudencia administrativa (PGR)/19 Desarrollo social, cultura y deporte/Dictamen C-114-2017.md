@@ -1,7 +1,7 @@
 ---
 numero: "C-114-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/06/2017"
+fecha: "2017-06-01"
 consultante: "Bermúdez Calderón Deyanira"
 institucion: "Instituto Costarricense sobre Drogas"
 materia: "Desarrollo social, cultura y deporte"

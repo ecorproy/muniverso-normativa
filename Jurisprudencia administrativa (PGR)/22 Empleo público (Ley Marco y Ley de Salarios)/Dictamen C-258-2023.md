@@ -1,7 +1,7 @@
 ---
 numero: "C-258-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/12/2023"
+fecha: "2023-12-06"
 consultante: "Salas Solano Marlon"
 institucion: "Colegio de Profesionales en Orientación"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

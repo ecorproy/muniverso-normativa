@@ -1,7 +1,7 @@
 ---
 numero: "C-307-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/08/2006"
+fecha: "2006-08-01"
 consultante: "Carlos Hernández"
 institucion: "Banco de Costa Rica"
 materia: "Empleo público municipal"

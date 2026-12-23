@@ -1,7 +1,7 @@
 ---
 numero: "C-081-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/04/2022"
+fecha: "2022-04-20"
 consultante: "Bermúdez Madriz Juan Luis"
 institucion: "Instituto Mixto de Ayuda Social"
 materia: "Desarrollo social, cultura y deporte"

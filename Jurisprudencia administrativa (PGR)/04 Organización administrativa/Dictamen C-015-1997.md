@@ -1,7 +1,7 @@
 ---
 numero: "C-015-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/01/1997"
+fecha: "1997-01-27"
 consultante: "Calderón Castro Antonio"
 institucion: "Ministerio de Trabajo y Seguridad Social"
 materia: "Organización administrativa"

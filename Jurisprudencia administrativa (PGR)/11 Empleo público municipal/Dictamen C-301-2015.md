@@ -1,7 +1,7 @@
 ---
 numero: "C-301-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/10/2015"
+fecha: "2015-10-29"
 consultante: "Rodolfo Calderón Zamora"
 institucion: "Defensoría de los Habitantes de la República"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-203-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/09/2024"
+fecha: "2024-09-19"
 consultante: "André Tinoco Arnoldo"
 institucion: "Ministerio de Relaciones Exteriores"
 materia: "Legalidad, reglamentos y procedimiento"

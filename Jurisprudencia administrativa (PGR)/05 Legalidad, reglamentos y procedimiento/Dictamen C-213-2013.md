@@ -1,7 +1,7 @@
 ---
 numero: "C-213-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/10/2013"
+fecha: "2013-10-08"
 consultante: "Alberto Cole De León"
 institucion: "Municipalidad de Osa"
 materia: "Legalidad, reglamentos y procedimiento"

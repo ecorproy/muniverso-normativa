@@ -1,7 +1,7 @@
 ---
 numero: "C-037-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/02/2015"
+fecha: "2015-02-24"
 consultante: "Torres Chavarría Jessica"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Ordenamiento territorial y urbanismo"

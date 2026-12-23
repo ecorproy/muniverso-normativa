@@ -1,7 +1,7 @@
 ---
 numero: "C-438-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/12/2008"
+fecha: "2008-12-15"
 consultante: "Fernando Trejos Ballestero"
 institucion: "Municipalidad de Montes de Oca"
 materia: "Tributación municipal"

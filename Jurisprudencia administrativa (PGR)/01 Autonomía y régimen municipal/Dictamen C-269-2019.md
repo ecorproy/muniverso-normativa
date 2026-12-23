@@ -1,7 +1,7 @@
 ---
 numero: "C-269-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/09/2019"
+fecha: "2019-09-17"
 consultante: "Zúñiga Hernández Guisella"
 institucion: "Municipalidad de Cartago"
 materia: "Autonomía y régimen municipal"

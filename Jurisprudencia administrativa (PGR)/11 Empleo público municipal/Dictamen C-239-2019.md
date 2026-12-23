@@ -1,7 +1,7 @@
 ---
 numero: "C-239-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/08/2019"
+fecha: "2019-08-29"
 consultante: "Padilla Morales María Rebeca"
 institucion: "Comité de Deportes y Recreación de Liberia"
 materia: "Empleo público municipal"

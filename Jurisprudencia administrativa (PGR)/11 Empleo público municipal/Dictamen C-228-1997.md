@@ -1,7 +1,7 @@
 ---
 numero: "C-228-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/12/1997"
+fecha: "1997-12-02"
 consultante: "Eliseo Joseph Wignall"
 institucion: "Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-022-2001"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/02/2001"
+fecha: "2001-02-01"
 consultante: "Rogelio Ramos Martínez"
 institucion: "Ministerio de Gobernación y Policía"
 materia: "Organización administrativa"

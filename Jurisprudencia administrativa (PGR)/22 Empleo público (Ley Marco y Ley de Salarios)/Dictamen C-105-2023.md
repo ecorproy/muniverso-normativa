@@ -1,7 +1,7 @@
 ---
 numero: "C-105-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/05/2023"
+fecha: "2023-05-15"
 consultante: "Guillén Guardia Alejandro"
 institucion: "Instituto Costarricense de Acueductos y Alcantarillados"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

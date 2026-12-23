@@ -1,7 +1,7 @@
 ---
 numero: "C-161-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/08/2010"
+fecha: "2010-08-09"
 consultante: "Róger Porras Rojas"
 institucion: "Dirección Nacional de Pensiones del Ministerio de Trabajo y Seguridad Social"
 materia: "Legalidad, reglamentos y procedimiento"

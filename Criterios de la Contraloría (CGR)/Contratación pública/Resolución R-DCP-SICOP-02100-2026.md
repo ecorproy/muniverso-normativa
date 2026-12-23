@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-02100-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de objeción)"
-fecha: "17/11/2026"
+fecha: "2026-11-17"
 hora: "08:59"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Universidad de Costa Rica"

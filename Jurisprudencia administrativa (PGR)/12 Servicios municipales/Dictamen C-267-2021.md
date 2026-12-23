@@ -1,7 +1,7 @@
 ---
 numero: "C-267-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/09/2021"
+fecha: "2021-09-15"
 consultante: "González Zúñiga Martín"
 institucion: "Corporación Hortícola Nacional"
 materia: "Servicios municipales"

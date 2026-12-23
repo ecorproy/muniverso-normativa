@@ -1,7 +1,7 @@
 ---
 numero: "C-095-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/05/2025"
+fecha: "2025-05-19"
 consultante: "Redondo Poveda Mario"
 institucion: "Municipalidad de Cartago"
 materia: "Desarrollo social, cultura y deporte"

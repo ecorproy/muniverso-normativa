@@ -1,7 +1,7 @@
 ---
 numero: "C-323-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/09/2007"
+fecha: "2007-09-14"
 consultante: "Doris Chen Cheang"
 institucion: "Junta de Protección Social"
 materia: "Código de Trabajo"

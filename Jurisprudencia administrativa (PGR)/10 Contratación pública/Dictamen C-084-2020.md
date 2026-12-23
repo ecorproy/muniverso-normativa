@@ -1,7 +1,7 @@
 ---
 numero: "C-084-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/02/2020"
+fecha: "2020-02-16"
 consultante: "Delgado Cárdenas Gledys"
 institucion: "Municipalidad de La Cruz"
 materia: "Contratación pública"

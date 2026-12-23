@@ -1,7 +1,7 @@
 ---
 numero: "C-050-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/02/2019"
+fecha: "2019-02-22"
 consultante: "Manuel E. Ventura Robles"
 institucion: "Ministerio de Relaciones Exteriores"
 materia: "Código de Trabajo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-275-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/11/2017"
+fecha: "2017-11-22"
 consultante: "Cortés miranda Cindy Magaly"
 institucion: "Municipalidad de Carrillo"
 materia: "Ordenamiento territorial y urbanismo"

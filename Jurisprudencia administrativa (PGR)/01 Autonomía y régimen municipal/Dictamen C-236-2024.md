@@ -1,7 +1,7 @@
 ---
 numero: "C-236-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/10/2024"
+fecha: "2024-10-21"
 consultante: "Hernández Ruíz Maricela"
 institucion: "Instituto de Fomento y Asesoría Municipal"
 materia: "Autonomía y régimen municipal"

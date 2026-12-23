@@ -1,7 +1,7 @@
 ---
 numero: "C-096-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/06/1997"
+fecha: "1997-06-12"
 consultante: "Escalante Wiepking Otto"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Tributación municipal"

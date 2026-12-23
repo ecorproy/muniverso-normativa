@@ -1,7 +1,7 @@
 ---
 numero: "C-062-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/02/2014"
+fecha: "2014-02-28"
 consultante: "Hidalgo Méndez Eithel"
 institucion: "Municipalidad de Palmares"
 materia: "Concejo Municipal"

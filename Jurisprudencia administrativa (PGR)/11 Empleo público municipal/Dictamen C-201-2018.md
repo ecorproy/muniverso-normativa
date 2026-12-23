@@ -1,7 +1,7 @@
 ---
 numero: "C-201-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/08/2018"
+fecha: "2018-08-21"
 consultante: "Harys Regidor Barboza"
 institucion: "Dirección Nacional de Desarrollo de la Comunidad"
 materia: "Empleo público municipal"

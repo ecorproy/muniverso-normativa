@@ -1,7 +1,7 @@
 ---
 numero: "C-121-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/03/2006"
+fecha: "2006-03-21"
 consultante: "Oscar R. Serrano Madrigal"
 institucion: "Consejo Técnico de Aviación Civil"
 materia: "Infraestructura vial y obra pública"

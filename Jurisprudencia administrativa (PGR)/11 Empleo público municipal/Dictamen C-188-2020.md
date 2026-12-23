@@ -1,7 +1,7 @@
 ---
 numero: "C-188-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/05/2020"
+fecha: "2020-05-25"
 consultante: "Redondo Poveda Mario"
 institucion: "Municipalidad de Cartago"
 materia: "Empleo público municipal"

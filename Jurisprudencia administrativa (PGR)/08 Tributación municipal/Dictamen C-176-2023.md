@@ -1,7 +1,7 @@
 ---
 numero: "C-176-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/09/2023"
+fecha: "2023-09-18"
 consultante: "Solís Torres Xinia"
 institucion: "Ministerio de la Presidencia"
 materia: "Tributación municipal"

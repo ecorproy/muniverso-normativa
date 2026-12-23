@@ -1,7 +1,7 @@
 ---
 numero: "C-013-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/01/2017"
+fecha: "2017-01-24"
 consultante: "Cascante Duarte Carlos"
 institucion: "Municipalidad de Tibás"
 materia: "Ordenamiento territorial y urbanismo"

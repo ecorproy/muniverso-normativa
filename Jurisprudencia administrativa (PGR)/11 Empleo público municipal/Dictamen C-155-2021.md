@@ -1,7 +1,7 @@
 ---
 numero: "C-155-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/06/2021"
+fecha: "2021-06-01"
 consultante: "Sobrado González Luis Antonio"
 institucion: "Tribunal Supremo de Elecciones"
 materia: "Empleo público municipal"

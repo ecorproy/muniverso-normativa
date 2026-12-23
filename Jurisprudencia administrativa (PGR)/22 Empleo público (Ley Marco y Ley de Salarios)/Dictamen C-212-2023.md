@@ -1,7 +1,7 @@
 ---
 numero: "C-212-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/11/2023"
+fecha: "2023-11-14"
 consultante: "Arroyo Herrera Iris"
 institucion: "Municipalidad de Puriscal"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

@@ -1,7 +1,7 @@
 ---
 numero: "C-094-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/04/2015"
+fecha: "2015-04-22"
 consultante: "Omar Villalobos Hernández"
 institucion: "Municipalidad de Orotina"
 materia: "Empleo público municipal"

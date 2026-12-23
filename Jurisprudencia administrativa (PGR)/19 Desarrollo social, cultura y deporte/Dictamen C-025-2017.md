@@ -1,7 +1,7 @@
 ---
 numero: "C-025-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/02/2017"
+fecha: "2017-02-09"
 consultante: "Vargas Aguilar Gabriela"
 institucion: "Municipalidad de Santo Domingo"
 materia: "Desarrollo social, cultura y deporte"

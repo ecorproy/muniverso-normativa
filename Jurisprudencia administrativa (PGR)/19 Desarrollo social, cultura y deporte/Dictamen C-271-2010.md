@@ -1,7 +1,7 @@
 ---
 numero: "C-271-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/12/2010"
+fecha: "2010-12-20"
 consultante: "Manuel Obregón"
 institucion: "Ministerio de Cultura y Juventud"
 materia: "Desarrollo social, cultura y deporte"

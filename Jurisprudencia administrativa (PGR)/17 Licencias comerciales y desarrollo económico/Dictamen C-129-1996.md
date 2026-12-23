@@ -1,7 +1,7 @@
 ---
 numero: "C-129-1996"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/08/1996"
+fecha: "1996-08-06"
 consultante: "Arce Gutiérrez Bernardo"
 institucion: "Ministerio de Gobernación y Policía"
 materia: "Licencias comerciales y desarrollo económico"

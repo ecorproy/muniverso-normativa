@@ -1,7 +1,7 @@
 ---
 numero: "C-147-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/05/2019"
+fecha: "2019-05-29"
 consultante: "Valladares Rosado Paola"
 institucion: "Asamblea Legislativa"
 materia: "Legalidad, reglamentos y procedimiento"

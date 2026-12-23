@@ -1,7 +1,7 @@
 ---
 numero: "C-285-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/09/2019"
+fecha: "2019-09-26"
 consultante: "Barquero Sánchez Juan Pablo"
 institucion: "Municipalidad de Tilarán"
 materia: "Empleo público municipal"

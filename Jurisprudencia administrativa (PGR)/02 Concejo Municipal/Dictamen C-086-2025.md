@@ -1,7 +1,7 @@
 ---
 numero: "C-086-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/05/2025"
+fecha: "2025-05-05"
 consultante: "Cossio Betancur John Jaime"
 institucion: "Municipalidad de Sarchí"
 materia: "Concejo Municipal"

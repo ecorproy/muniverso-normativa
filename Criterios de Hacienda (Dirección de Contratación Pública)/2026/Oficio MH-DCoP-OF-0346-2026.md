@@ -1,7 +1,7 @@
 ---
 numero: "MH-DCoP-OF-0346-2026"
 tipo: "Oficio de la Dirección de Contratación Pública (criterio técnico consultivo)"
-fecha: "02/06/2026"
+fecha: "2026-06-02"
 emisor: "Ministerio de Hacienda, Dirección de Contratación Pública"
 consultante: "Municipalidad de Nicoya"
 materia: "Contratación pública (Régimen de prohibiciones)"

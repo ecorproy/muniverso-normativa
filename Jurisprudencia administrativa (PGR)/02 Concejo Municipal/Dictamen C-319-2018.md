@@ -1,7 +1,7 @@
 ---
 numero: "C-319-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/12/2018"
+fecha: "2018-12-17"
 consultante: "Salas Solano Karleny"
 institucion: "Municipalidad de Turrialba"
 materia: "Concejo Municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-191-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/08/2012"
+fecha: "2012-08-06"
 consultante: "Emma C. Zúñiga Valverde"
 institucion: "Caja Costarricense de Seguro Social"
 materia: "Empleo público municipal"

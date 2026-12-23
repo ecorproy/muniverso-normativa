@@ -1,7 +1,7 @@
 ---
 numero: "C-080-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/03/2014"
+fecha: "2014-03-17"
 consultante: "Fernando Trejos B."
 institucion: "Municipalidad de Montes de Oca"
 materia: "Legalidad, reglamentos y procedimiento"

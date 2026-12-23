@@ -1,7 +1,7 @@
 ---
 numero: "C-189-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/08/2018"
+fecha: "2018-08-08"
 consultante: "Artavia Blanco Zahyra"
 institucion: "Municipalidad de Goicoechea"
 materia: "Servicios municipales"

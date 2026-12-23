@@ -1,7 +1,7 @@
 ---
 numero: "C-233-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/08/2019"
+fecha: "2019-08-19"
 consultante: "Cedeño Monge William"
 institucion: "Ministerio de Justicia y Paz"
 materia: "Empleo público municipal"

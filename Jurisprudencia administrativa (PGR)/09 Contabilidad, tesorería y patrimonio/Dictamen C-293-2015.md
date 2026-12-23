@@ -1,7 +1,7 @@
 ---
 numero: "C-293-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/10/2015"
+fecha: "2015-10-22"
 consultante: "Arias Poveda Carlos"
 institucion: "Superintendencia General de Valores"
 materia: "Contabilidad, tesorería y patrimonio"

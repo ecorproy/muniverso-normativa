@@ -1,7 +1,7 @@
 ---
 numero: "C-165-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/06/2012"
+fecha: "2012-06-28"
 consultante: "Julieta Rodríguez Aguilar"
 institucion: "Municipalidad de Goicoechea"
 materia: "Concejo Municipal"

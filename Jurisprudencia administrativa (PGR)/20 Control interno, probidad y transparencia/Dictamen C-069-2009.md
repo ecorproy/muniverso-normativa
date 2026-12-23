@@ -1,7 +1,7 @@
 ---
 numero: "C-069-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/03/2009"
+fecha: "2009-03-10"
 consultante: "Lilliam Zamora Sandí"
 institucion: "Municipalidad de Puntarenas"
 materia: "Control interno, probidad y transparencia"

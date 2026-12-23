@@ -1,7 +1,7 @@
 ---
 numero: "C-002-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/01/2009"
+fecha: "2009-01-15"
 consultante: "Francisco Morales Hernández"
 institucion: "Ministerio de Trabajo y Seguridad Social"
 materia: "Legalidad, reglamentos y procedimiento"

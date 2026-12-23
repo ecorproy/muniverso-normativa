@@ -1,7 +1,7 @@
 ---
 numero: "C-212-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/07/2021"
+fecha: "2021-07-19"
 consultante: "Hernández Méndez Mercedes"
 institucion: "Municipalidad de Barva"
 materia: "Ordenamiento territorial y urbanismo"

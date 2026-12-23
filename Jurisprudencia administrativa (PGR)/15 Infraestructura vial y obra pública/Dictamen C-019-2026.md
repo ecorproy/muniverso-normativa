@@ -1,7 +1,7 @@
 ---
 numero: "C-019-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/01/2026"
+fecha: "2026-01-27"
 consultante: "Rescia Barahona Álvaro Fidel"
 institucion: "Municipalidad de Desamparados"
 materia: "Infraestructura vial y obra pública"

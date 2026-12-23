@@ -1,7 +1,7 @@
 ---
 numero: "C-062-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/04/2018"
+fecha: "2018-04-04"
 consultante: "Carlos Cascante Duarte"
 institucion: "Municipalidad de Tibás"
 materia: "Desarrollo social, cultura y deporte"

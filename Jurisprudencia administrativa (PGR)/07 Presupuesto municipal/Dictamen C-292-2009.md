@@ -1,7 +1,7 @@
 ---
 numero: "C-292-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/10/2009"
+fecha: "2009-10-19"
 consultante: "Ricardo Zúñiga Cambronero"
 institucion: "Consejo Nacional de Producción"
 materia: "Presupuesto municipal"

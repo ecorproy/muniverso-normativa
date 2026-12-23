@@ -1,7 +1,7 @@
 ---
 numero: "C-006-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/01/2025"
+fecha: "2025-01-20"
 consultante: "Quesada Rodríguez Donald"
 institucion: "Municipalidad de Grecia"
 materia: "Autonomía y régimen municipal"

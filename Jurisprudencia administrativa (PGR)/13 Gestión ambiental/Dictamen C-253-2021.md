@@ -1,7 +1,7 @@
 ---
 numero: "C-253-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/09/2021"
+fecha: "2021-09-06"
 consultante: "Gutiérrez Rojas Rafael"
 institucion: "Sistema Nacional de Áreas de Conservación"
 materia: "Gestión ambiental"

@@ -1,7 +1,7 @@
 ---
 numero: "C-245-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/07/2008"
+fecha: "2008-07-15"
 consultante: "Allan Sevilla Mora"
 institucion: "Municipalidad de Curridabat"
 materia: "Concejo Municipal"

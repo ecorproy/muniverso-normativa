@@ -1,7 +1,7 @@
 ---
 numero: "C-006-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/01/2024"
+fecha: "2024-01-30"
 consultante: "Soler Rubio Marcel"
 institucion: "Municipalidad de Montes de Oca"
 materia: "Ordenamiento territorial y urbanismo"

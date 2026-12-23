@@ -1,7 +1,7 @@
 ---
 numero: "C-216-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/11/1997"
+fecha: "1997-11-19"
 consultante: "Marvin Taylor Dormond"
 institucion: "Ministerio de Hacienda"
 materia: "Licencias comerciales y desarrollo económico"

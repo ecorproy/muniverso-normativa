@@ -1,7 +1,7 @@
 ---
 numero: "C-253-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/09/2019"
+fecha: "2019-09-04"
 consultante: "Soto Rojas Michael"
 institucion: "Ministerio de Seguridad Pública"
 materia: "Empleo público municipal"

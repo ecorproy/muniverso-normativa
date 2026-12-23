@@ -1,7 +1,7 @@
 ---
 numero: "C-192-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/08/2017"
+fecha: "2017-08-22"
 consultante: "Jorge Alberto Cole de León"
 institucion: "Municipalidad de Osa"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-212-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/08/2015"
+fecha: "2015-08-13"
 consultante: "Gilbert Fuentes González"
 institucion: "Municipalidad de Escazú"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-022-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/01/2025"
+fecha: "2025-01-29"
 consultante: "Murillo Arce Oldemar"
 institucion: "Ministerio de Hacienda"
 materia: "Control interno, probidad y transparencia"

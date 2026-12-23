@@ -1,7 +1,7 @@
 ---
 numero: "C-182-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/08/2017"
+fecha: "2017-08-03"
 consultante: "Deynis Pérez Arguedas"
 institucion: "Municipalidad de Coto Brus"
 materia: "Concejo Municipal"

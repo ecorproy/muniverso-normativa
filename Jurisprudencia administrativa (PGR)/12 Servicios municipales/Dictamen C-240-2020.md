@@ -1,7 +1,7 @@
 ---
 numero: "C-240-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/06/2020"
+fecha: "2020-06-24"
 consultante: "Brenes Mora Jennifer"
 institucion: "Municipalidad de Alvarado"
 materia: "Servicios municipales"

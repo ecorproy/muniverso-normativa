@@ -1,7 +1,7 @@
 ---
 numero: "C-136-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/05/2019"
+fecha: "2019-05-15"
 consultante: "Sandra Hernández Chinchilla"
 institucion: "Municipalidad de Parrita"
 materia: "Empleo público municipal"

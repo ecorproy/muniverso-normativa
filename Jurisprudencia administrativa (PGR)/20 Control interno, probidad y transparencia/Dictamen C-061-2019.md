@@ -1,7 +1,7 @@
 ---
 numero: "C-061-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/03/2019"
+fecha: "2019-03-06"
 consultante: "Cruz Fallas Yadira"
 institucion: "Municipalidad de Aserrí"
 materia: "Control interno, probidad y transparencia"

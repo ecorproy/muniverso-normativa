@@ -1,7 +1,7 @@
 ---
 numero: "C-007-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/01/2017"
+fecha: "2017-01-18"
 consultante: "Mora Pérez Greivin"
 institucion: "Colegio Técnico Profesional Rosario de Naranjo"
 materia: "Ordenamiento territorial y urbanismo"

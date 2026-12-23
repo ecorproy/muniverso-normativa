@@ -1,7 +1,7 @@
 ---
 numero: "C-374-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/09/2020"
+fecha: "2020-09-21"
 consultante: "Reyes Salinas Martín Antonio"
 institucion: "Municipalidad de Nicoya"
 materia: "Seguridad y gestión del riesgo"

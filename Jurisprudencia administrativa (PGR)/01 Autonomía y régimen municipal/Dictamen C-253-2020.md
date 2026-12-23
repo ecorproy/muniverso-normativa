@@ -1,7 +1,7 @@
 ---
 numero: "C-253-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/07/2020"
+fecha: "2020-07-03"
 consultante: "Monge Pizarro Gilberto"
 institucion: "Municipalidad de Mora"
 materia: "Autonomía y régimen municipal"

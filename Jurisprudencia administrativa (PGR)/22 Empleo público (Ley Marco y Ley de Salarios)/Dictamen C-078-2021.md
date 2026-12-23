@@ -1,7 +1,7 @@
 ---
 numero: "C-078-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/03/2021"
+fecha: "2021-03-15"
 consultante: "Araya Porras Ana Miriam"
 institucion: "Ministerio de Hacienda"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

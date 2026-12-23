@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-00830-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de apelación, SICOP)"
-fecha: "22/05/2026"
+fecha: "2026-05-22"
 hora: "15:41"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Ministerio de Seguridad Pública"

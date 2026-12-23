@@ -1,7 +1,7 @@
 ---
 numero: "C-126-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/06/2025"
+fecha: "2025-06-18"
 consultante: "Calvo Campos Esteban"
 institucion: "Museo de Arte Costarricense"
 materia: "Concejo Municipal"

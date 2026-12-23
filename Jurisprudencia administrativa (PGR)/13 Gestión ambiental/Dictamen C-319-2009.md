@@ -1,7 +1,7 @@
 ---
 numero: "C-319-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/11/2009"
+fecha: "2009-11-18"
 consultante: "Sonia Espinoza Valverde"
 institucion: "Secretaría Técnica Ambiental"
 materia: "Gestión ambiental"

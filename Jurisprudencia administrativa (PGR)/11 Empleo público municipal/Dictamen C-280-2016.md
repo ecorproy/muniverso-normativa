@@ -1,7 +1,7 @@
 ---
 numero: "C-280-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/12/2016"
+fecha: "2016-12-20"
 consultante: "Maricel Rojas León"
 institucion: "Concejo Municipal de Distrito de Cóbano"
 materia: "Empleo público municipal"

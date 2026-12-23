@@ -1,7 +1,7 @@
 ---
 numero: "C-003-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/01/2007"
+fecha: "2007-01-10"
 consultante: "José Luis Guzmán Jiménez"
 institucion: "Municipalidad de San José"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-PG-0328-2020"
 tipo: "Criterios y pronunciamientos"
-fecha: "03/07/2020"
+fecha: "2020-07-03"
 publicacion: "08/07/2020"
 emisor: "Contraloría General de la República, AREA FISC. SERVICIOS PUBLICOS GENERALES"
 institucion: "ASAMBLEA LEGISLATIVA"
@@ -10,6 +10,7 @@ asunto: "RESPUESTA A LA CONSULTA SOLICITADA POR LA COMISION DE ASUNTOS JURIDICOS
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2020/SIGYD_D/SIGYD_D_2020011431.pdf"
 sigyd: "SIGYD_D_2020011431"
 corriente: "criterio general"
+clase: "opinión sobre proyecto de ley"
 descargado: "2026-12-22"
 ---
 # Criterios y pronunciamientos DFOE-PG-0328-2020 de la Contraloría General de la República

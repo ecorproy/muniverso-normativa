@@ -1,7 +1,7 @@
 ---
 numero: "C-011-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/01/2005"
+fecha: "2005-01-14"
 consultante: "Rugeli Morales Rodríguez"
 institucion: "Municipalidad de Talamanca"
 materia: "Catastro, valoración y bienes inmuebles"

@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-00843-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de apelación)"
-fecha: "21/05/2026"
+fecha: "2026-05-21"
 hora: "14:57"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Poder Judicial"

@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-02185-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de objeción)"
-fecha: "27/11/2026"
+fecha: "2026-11-27"
 hora: "11:30"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Instituto Costarricense de Electricidad"

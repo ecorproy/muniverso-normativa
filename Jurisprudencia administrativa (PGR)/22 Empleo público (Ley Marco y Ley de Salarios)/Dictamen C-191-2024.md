@@ -1,7 +1,7 @@
 ---
 numero: "C-191-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/09/2024"
+fecha: "2024-09-04"
 consultante: "Retana Zúñiga Vivian María"
 institucion: "Municipalidad de La Unión"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

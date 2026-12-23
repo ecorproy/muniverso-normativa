@@ -1,7 +1,7 @@
 ---
 numero: "C-087-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/05/2017"
+fecha: "2017-05-02"
 consultante: "Castañeda Avellán Donaldo"
 institucion: "Municipalidad de Liberia"
 materia: "Control interno, probidad y transparencia"

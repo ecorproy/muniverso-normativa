@@ -1,7 +1,7 @@
 ---
 numero: "C-037-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/02/2025"
+fecha: "2025-02-24"
 consultante: "Quesada Rodríguez Donald"
 institucion: "Municipalidad de Grecia"
 materia: "Legalidad, reglamentos y procedimiento"

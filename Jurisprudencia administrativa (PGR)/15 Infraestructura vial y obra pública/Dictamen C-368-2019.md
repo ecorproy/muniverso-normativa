@@ -1,7 +1,7 @@
 ---
 numero: "C-368-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/12/2019"
+fecha: "2019-12-11"
 consultante: "Madrigal Hidalgo Luis"
 institucion: "Municipalidad de Puriscal"
 materia: "Infraestructura vial y obra pública"

@@ -1,7 +1,7 @@
 ---
 numero: "C-159-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/07/2000"
+fecha: "2000-07-20"
 consultante: "Alberto Dent Zeledón"
 institucion: "Ministerio de Agricultura y Ganadería"
 materia: "Código de Trabajo"

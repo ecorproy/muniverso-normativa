@@ -1,7 +1,7 @@
 ---
 numero: "C-066-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/04/2023"
+fecha: "2023-04-05"
 consultante: "Arroyo Herrera Iris"
 institucion: "Municipalidad de Puriscal"
 materia: "Infraestructura vial y obra pública"

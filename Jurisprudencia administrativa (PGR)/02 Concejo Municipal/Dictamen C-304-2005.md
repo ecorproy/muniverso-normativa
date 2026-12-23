@@ -1,7 +1,7 @@
 ---
 numero: "C-304-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/08/2005"
+fecha: "2005-08-22"
 consultante: "Alfonso Vargas Delgado"
 institucion: "Federación Municipal Regional del Este"
 materia: "Concejo Municipal"

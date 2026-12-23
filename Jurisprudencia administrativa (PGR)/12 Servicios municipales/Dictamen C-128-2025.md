@@ -1,7 +1,7 @@
 ---
 numero: "C-128-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/06/2025"
+fecha: "2025-06-18"
 consultante: "Castañeda Avellan Donaldo"
 institucion: "Municipalidad de Liberia"
 materia: "Servicios municipales"

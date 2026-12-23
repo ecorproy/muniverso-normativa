@@ -1,7 +1,7 @@
 ---
 numero: "C-120-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/05/2009"
+fecha: "2009-05-05"
 consultante: "Maribel Ureña Solís"
 institucion: "Municipalidad de León Cortes"
 materia: "Planificación y participación ciudadana"

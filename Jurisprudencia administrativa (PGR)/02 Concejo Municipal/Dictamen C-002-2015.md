@@ -1,7 +1,7 @@
 ---
 numero: "C-002-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/01/2015"
+fecha: "2015-01-27"
 consultante: "Gerardo Villalobos Leitón"
 institucion: "Municipalidad de Tibás"
 materia: "Concejo Municipal"

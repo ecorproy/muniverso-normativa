@@ -1,7 +1,7 @@
 ---
 numero: "C-298-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/09/2008"
+fecha: "2008-09-01"
 consultante: "Alcalde de Montes de Oro"
 institucion: "Municipalidad de Montes de Oro"
 materia: "Actividad económica municipal y patentes"

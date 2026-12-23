@@ -1,7 +1,7 @@
 ---
 numero: "C-049-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/03/2013"
+fecha: "2013-03-26"
 consultante: "Ofelia Taitelbaum Yoselewich"
 institucion: "Defensoría de los Habitantes de la República"
 materia: "Autonomía y régimen municipal"

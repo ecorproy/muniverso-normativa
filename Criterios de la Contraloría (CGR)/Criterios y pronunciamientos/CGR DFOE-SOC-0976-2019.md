@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-SOC-0976-2019"
 tipo: "Criterios y pronunciamientos"
-fecha: "24/09/2019"
+fecha: "2019-09-24"
 publicacion: "27/09/2019"
 emisor: "Contraloría General de la República, AREA FISC. SERVICIOS SOCIALES"
 institucion: "JUNTA DE PROTECCION SOCIAL DE SAN JOSE"
@@ -10,6 +10,7 @@ asunto: "CONSULTA SOBRE LOS ALCANCES DEL INCISO D) DEL ARTICULO 22 DE LA LEY GEN
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2019/SIGYD_D/SIGYD_D_2019016332.pdf"
 sigyd: "SIGYD_D_2019016332"
 corriente: "criterio general"
+clase: "criterio"
 descargado: "2026-12-22"
 ---
 # Criterios y pronunciamientos DFOE-SOC-0976-2019 de la Contraloría General de la República

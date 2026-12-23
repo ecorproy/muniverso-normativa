@@ -1,7 +1,7 @@
 ---
 numero: "C-401-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/11/2008"
+fecha: "2008-11-04"
 consultante: "Oscar Robert Aguilar"
 institucion: "Junta de Protección Social"
 materia: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-185-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/08/2000"
+fecha: "2000-08-16"
 consultante: "Rafael Angel Vargas Brenes"
 institucion: "Municipalidad de Goicoechea"
 materia: "Tributación municipal"

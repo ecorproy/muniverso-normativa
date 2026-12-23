@@ -1,7 +1,7 @@
 ---
 numero: "C-164-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/05/2020"
+fecha: "2020-05-06"
 consultante: "Jiménez Siles Gilberth"
 institucion: "Municipalidad de Desamparados"
 materia: "Tributación municipal"

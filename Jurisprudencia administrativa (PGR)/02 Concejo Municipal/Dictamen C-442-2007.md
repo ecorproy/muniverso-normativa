@@ -1,7 +1,7 @@
 ---
 numero: "C-442-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/12/2007"
+fecha: "2007-12-13"
 consultante: "Anabelle Barboza Castro"
 institucion: "Municipalidad de La Unión"
 materia: "Concejo Municipal"

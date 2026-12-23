@@ -1,7 +1,7 @@
 ---
 numero: "C-339-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/11/2019"
+fecha: "2019-11-12"
 consultante: "Calvo Sánchez Marisol y otro"
 institucion: "Municipalidad de Moravia"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-469-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/12/2020"
+fecha: "2020-12-08"
 consultante: "Gómez Vargas Irma"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Ordenamiento territorial y urbanismo"

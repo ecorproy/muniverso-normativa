@@ -1,7 +1,7 @@
 ---
 numero: "C-034-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/03/2024"
+fecha: "2024-03-04"
 consultante: "Wing Ching Sucy Yesenia"
 institucion: "Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

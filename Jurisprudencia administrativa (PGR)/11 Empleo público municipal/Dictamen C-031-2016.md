@@ -1,7 +1,7 @@
 ---
 numero: "C-031-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/02/2016"
+fecha: "2016-02-17"
 consultante: "Ureña Oviedo Luis"
 institucion: "Colegio Universitario de Cartago"
 materia: "Empleo público municipal"

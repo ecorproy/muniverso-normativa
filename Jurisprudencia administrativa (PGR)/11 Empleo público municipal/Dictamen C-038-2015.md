@@ -1,7 +1,7 @@
 ---
 numero: "C-038-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/02/2015"
+fecha: "2015-02-24"
 consultante: "García Pérez Sandra"
 institucion: "Municipalidad de San José"
 materia: "Empleo público municipal"

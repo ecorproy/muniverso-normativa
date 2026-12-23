@@ -1,7 +1,7 @@
 ---
 numero: "C-120-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/07/1997"
+fecha: "1997-07-02"
 consultante: "Weinstok Wolfowicz Herman"
 institucion: "Ministerio de Salud"
 materia: "Ordenamiento territorial y urbanismo"

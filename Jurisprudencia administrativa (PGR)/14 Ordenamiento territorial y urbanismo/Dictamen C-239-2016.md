@@ -1,7 +1,7 @@
 ---
 numero: "C-239-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/11/2016"
+fecha: "2016-11-08"
 consultante: "Molina Murillo Minor"
 institucion: "Municipalidad de Grecia"
 materia: "Ordenamiento territorial y urbanismo"

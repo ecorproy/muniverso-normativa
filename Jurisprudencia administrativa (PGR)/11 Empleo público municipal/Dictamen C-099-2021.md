@@ -1,7 +1,7 @@
 ---
 numero: "C-099-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/04/2021"
+fecha: "2021-04-13"
 consultante: "González Salazar Mario"
 institucion: "Municipalidad de Santa Bárbara"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-277-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/09/2021"
+fecha: "2021-09-29"
 consultante: "Mora Calderón Yoselyn"
 institucion: "Municipalidad de Goicoechea"
 materia: "Concejo Municipal"

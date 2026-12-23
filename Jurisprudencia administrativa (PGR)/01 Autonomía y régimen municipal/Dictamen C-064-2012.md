@@ -1,7 +1,7 @@
 ---
 numero: "C-064-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/03/2012"
+fecha: "2012-03-08"
 consultante: "Pedro Rojas Guzmán"
 institucion: "Municipalidad de Sarapiquí"
 materia: "Autonomía y régimen municipal"

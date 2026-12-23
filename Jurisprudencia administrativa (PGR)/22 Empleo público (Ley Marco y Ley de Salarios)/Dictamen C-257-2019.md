@@ -1,7 +1,7 @@
 ---
 numero: "C-257-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/09/2019"
+fecha: "2019-09-09"
 consultante: "Britton González Esmeralda"
 institucion: "Junta de Protección Social"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

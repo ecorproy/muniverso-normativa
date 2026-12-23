@@ -1,7 +1,7 @@
 ---
 numero: "C-195-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/09/2016"
+fecha: "2016-09-19"
 consultante: "Cascante Duarte Carlos"
 institucion: "Municipalidad de Tibás"
 materia: "Concejo Municipal"

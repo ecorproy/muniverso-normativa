@@ -1,7 +1,7 @@
 ---
 numero: "C-140-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/06/2017"
+fecha: "2017-06-21"
 consultante: "Francisco Javier Marín Monge"
 institucion: "Colegio San Luis Gonzaga de Cartago"
 materia: "Presupuesto municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-005-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/01/2025"
+fecha: "2025-01-20"
 consultante: "Montero Arce Kattya"
 institucion: "Concejo Municipal de Distrito de Lepanto"
 materia: "Empleo público municipal"

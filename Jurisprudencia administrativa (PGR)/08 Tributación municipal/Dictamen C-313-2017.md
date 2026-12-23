@@ -1,7 +1,7 @@
 ---
 numero: "C-313-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/12/2017"
+fecha: "2017-12-15"
 consultante: "Villalta Bolaños Zulema"
 institucion: "Consejo Nacional de la Persona Adulta Mayor"
 materia: "Tributación municipal"

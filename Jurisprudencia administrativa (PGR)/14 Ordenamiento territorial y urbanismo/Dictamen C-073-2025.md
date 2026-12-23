@@ -1,7 +1,7 @@
 ---
 numero: "C-073-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/04/2025"
+fecha: "2025-04-03"
 consultante: "Tattenbach Capra Franz"
 institucion: "Ministerio de Ambiente y Energía"
 materia: "Ordenamiento territorial y urbanismo"

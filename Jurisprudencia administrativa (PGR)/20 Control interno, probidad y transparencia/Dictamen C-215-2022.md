@@ -1,7 +1,7 @@
 ---
 numero: "C-215-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/10/2022"
+fecha: "2022-10-05"
 consultante: "Bolaños Arguedas Ginneth"
 institucion: "Municipalidad de Palmares"
 materia: "Control interno, probidad y transparencia"

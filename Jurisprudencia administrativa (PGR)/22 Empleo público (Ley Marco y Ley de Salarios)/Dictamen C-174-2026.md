@@ -1,7 +1,7 @@
 ---
 numero: "C-174-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/10/2026"
+fecha: "2026-10-12"
 consultante: "Araya Porras Ana Miriam"
 institucion: "Secretaría Técnica de la Autoridad Presupuestaria"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

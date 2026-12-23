@@ -1,7 +1,7 @@
 ---
 numero: "C-088-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/04/2016"
+fecha: "2016-04-26"
 consultante: "Gerardo Villalobos Leitón"
 institucion: "Municipalidad de Tibás"
 materia: "Concejo Municipal"

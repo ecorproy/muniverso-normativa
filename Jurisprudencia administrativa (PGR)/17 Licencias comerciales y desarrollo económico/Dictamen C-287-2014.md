@@ -1,7 +1,7 @@
 ---
 numero: "C-287-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/09/2014"
+fecha: "2014-09-10"
 consultante: "Varela Granados Hellen"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Licencias comerciales y desarrollo económico"

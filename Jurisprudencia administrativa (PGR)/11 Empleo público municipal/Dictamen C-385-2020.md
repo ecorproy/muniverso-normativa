@@ -1,7 +1,7 @@
 ---
 numero: "C-385-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/09/2020"
+fecha: "2020-09-30"
 consultante: "León Alvarado Luis Fernando"
 institucion: "Municipalidad de Turrialba"
 materia: "Empleo público municipal"

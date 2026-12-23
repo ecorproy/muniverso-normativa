@@ -1,7 +1,7 @@
 ---
 numero: "C-150-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/05/2007"
+fecha: "2007-05-21"
 consultante: "Emilio J. Rodríguez Molina"
 institucion: "Municipalidad de Orotina"
 materia: "Empleo público municipal"

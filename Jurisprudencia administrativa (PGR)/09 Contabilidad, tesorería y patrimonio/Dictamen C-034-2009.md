@@ -1,7 +1,7 @@
 ---
 numero: "C-034-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/02/2009"
+fecha: "2009-02-10"
 consultante: "Rosibel Ramos Madrigal"
 institucion: "Municipalidad de Pérez Zeledón"
 materia: "Contabilidad, tesorería y patrimonio"

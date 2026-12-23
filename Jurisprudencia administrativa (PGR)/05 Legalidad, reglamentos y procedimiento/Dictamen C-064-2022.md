@@ -1,7 +1,7 @@
 ---
 numero: "C-064-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/03/2022"
+fecha: "2022-03-22"
 consultante: "Rodríguez Johnson José Francisco"
 institucion: "Concejo Municipal de Distrito de Lepanto"
 materia: "Legalidad, reglamentos y procedimiento"

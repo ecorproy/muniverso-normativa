@@ -1,7 +1,7 @@
 ---
 numero: "C-059-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/03/2015"
+fecha: "2015-03-19"
 consultante: "Rojas Fernández Walter"
 institucion: "Consejo Nacional de Investigaciones Científicas y Tecnológicas"
 materia: "Legalidad, reglamentos y procedimiento"

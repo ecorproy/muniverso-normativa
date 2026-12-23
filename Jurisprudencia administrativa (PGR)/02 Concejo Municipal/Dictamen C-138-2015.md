@@ -1,7 +1,7 @@
 ---
 numero: "C-138-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/06/2015"
+fecha: "2015-06-08"
 consultante: "Pedro Miguel Juárez Gutiérrez"
 institucion: "Municipalidad de Acosta"
 materia: "Concejo Municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-158-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/07/2024"
+fecha: "2024-07-22"
 consultante: "Fallas Jiménez Anthony"
 institucion: "Municipalidad de Montes de Oro"
 materia: "Tributación municipal"

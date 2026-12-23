@@ -1,7 +1,7 @@
 ---
 numero: "C-354-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/09/2020"
+fecha: "2020-09-07"
 consultante: "Vindas Navarro Mario"
 institucion: "Municipalidad de Desamparados"
 materia: "Concejo Municipal"

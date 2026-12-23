@@ -1,7 +1,7 @@
 ---
 numero: "C-231-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/11/2023"
+fecha: "2023-11-22"
 consultante: "Jara Le Maire Georgina Francheska"
 institucion: "Colegio de Licenciados y Profesores en Letras, Filosofía, Ciencias y Artes"
 materia: "Autonomía y régimen municipal"

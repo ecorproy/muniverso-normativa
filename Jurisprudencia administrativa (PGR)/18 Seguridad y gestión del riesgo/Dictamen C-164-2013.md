@@ -1,7 +1,7 @@
 ---
 numero: "C-164-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/08/2013"
+fecha: "2013-08-23"
 consultante: "Ana Virginia Guzmán Sibaja"
 institucion: "Concejo Municipal de Santa Ana"
 materia: "Seguridad y gestión del riesgo"

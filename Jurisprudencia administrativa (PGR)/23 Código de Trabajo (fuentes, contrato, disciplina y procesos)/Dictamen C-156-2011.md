@@ -1,7 +1,7 @@
 ---
 numero: "C-156-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/07/2011"
+fecha: "2011-07-08"
 consultante: "Pedro M. Juárez Gutiérrez"
 institucion: "Municipalidad de Acosta"
 materia: "Código de Trabajo"

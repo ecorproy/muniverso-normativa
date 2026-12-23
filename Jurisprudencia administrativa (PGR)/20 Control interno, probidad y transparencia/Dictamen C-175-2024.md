@@ -1,7 +1,7 @@
 ---
 numero: "C-175-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/08/2024"
+fecha: "2024-08-06"
 consultante: "Porras Mora Sara"
 institucion: "Sistema Banca para el Desarrollo"
 materia: "Control interno, probidad y transparencia"

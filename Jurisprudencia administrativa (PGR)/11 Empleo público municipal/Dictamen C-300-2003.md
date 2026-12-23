@@ -1,7 +1,7 @@
 ---
 numero: "C-300-2003"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/10/2003"
+fecha: "2003-10-01"
 consultante: "Abel Pacheco de la Espriella"
 institucion: "Presidencia de la República"
 materia: "Empleo público municipal"

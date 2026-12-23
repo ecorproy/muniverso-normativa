@@ -1,7 +1,7 @@
 ---
 numero: "C-249-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/07/2007"
+fecha: "2007-07-25"
 consultante: "Alberto Vargas Esquivel"
 institucion: "Municipalidad de San Rafael de Heredia"
 materia: "Código de Trabajo"

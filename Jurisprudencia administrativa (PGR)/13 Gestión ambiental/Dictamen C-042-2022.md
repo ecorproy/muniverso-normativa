@@ -1,7 +1,7 @@
 ---
 numero: "C-042-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/02/2022"
+fecha: "2022-02-25"
 consultante: "González Grau Ángela"
 institucion: "Comisión Nacional para la Gestión de la Biodiversidad"
 materia: "Gestión ambiental"

@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-AE-0405-2019"
 tipo: "Criterios y pronunciamientos"
-fecha: "09/09/2019"
+fecha: "2019-09-09"
 publicacion: "12/09/2019"
 emisor: "Contraloría General de la República, AREA FISC. SERV. AMBIENTALES Y ENERGIA"
 institucion: "SISTEMA NACIONAL DE AREAS DE CONSERVACION"
@@ -10,6 +10,7 @@ asunto: "CONSULTA ACERCA DE LA PROCEDENCIA DE EXCLUIR A LA AUDITORIA INTERNA DEL
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2019/SIGYD_D/SIGYD_D_2019015394.pdf"
 sigyd: "SIGYD_D_2019015394"
 corriente: "criterio general"
+clase: "por revisar"
 descargado: "2026-12-22"
 ---
 # Criterios y pronunciamientos DFOE-AE-0405-2019 de la Contraloría General de la República

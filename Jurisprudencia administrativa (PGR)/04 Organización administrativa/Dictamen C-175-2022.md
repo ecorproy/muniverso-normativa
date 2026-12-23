@@ -1,7 +1,7 @@
 ---
 numero: "C-175-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/08/2022"
+fecha: "2022-08-18"
 consultante: "Arias Valle Alexander"
 institucion: "Promotora de Comercio Exterior"
 materia: "Organización administrativa"

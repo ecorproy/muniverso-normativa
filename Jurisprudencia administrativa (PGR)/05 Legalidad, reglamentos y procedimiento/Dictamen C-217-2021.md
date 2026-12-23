@@ -1,7 +1,7 @@
 ---
 numero: "C-217-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/08/2021"
+fecha: "2021-08-03"
 consultante: "Dent Zeledón Alberto"
 institucion: "Consejo Nacional de Supervisión del Sistema Financiero"
 materia: "Legalidad, reglamentos y procedimiento"

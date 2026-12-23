@@ -1,7 +1,7 @@
 ---
 numero: "C-111-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/05/2018"
+fecha: "2018-05-23"
 consultante: "Ulate Alfaro María de los Ángeles"
 institucion: "Municipalidad de Flores"
 materia: "Empleo público municipal"

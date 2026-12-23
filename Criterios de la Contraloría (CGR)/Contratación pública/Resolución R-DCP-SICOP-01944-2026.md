@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-01944-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de apelación)"
-fecha: "26/10/2026"
+fecha: "2026-10-26"
 hora: "15:36"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Instituto Nacional de Seguros"

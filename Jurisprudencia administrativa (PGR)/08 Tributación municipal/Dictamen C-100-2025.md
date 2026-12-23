@@ -1,7 +1,7 @@
 ---
 numero: "C-100-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/05/2025"
+fecha: "2025-05-26"
 consultante: "Carvajal Porras Víctor Julio"
 institucion: "Ministerio de Agricultura y Ganadería"
 materia: "Tributación municipal"

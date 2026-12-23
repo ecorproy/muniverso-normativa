@@ -1,7 +1,7 @@
 ---
 numero: "C-058-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/04/2016"
+fecha: "2016-04-01"
 consultante: "Dalia Pérez Ruiz"
 institucion: "Municipalidad de Zarcero"
 materia: "Empleo público municipal"

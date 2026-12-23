@@ -1,7 +1,7 @@
 ---
 numero: "C-047-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/02/2021"
+fecha: "2021-02-19"
 consultante: "Solano Méndez Jorge"
 institucion: "Correos de Costa Rica S. A."
 materia: "Legalidad, reglamentos y procedimiento"

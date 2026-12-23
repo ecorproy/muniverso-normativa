@@ -1,7 +1,7 @@
 ---
 numero: "C-116-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/05/2015"
+fecha: "2015-05-13"
 consultante: "Melissa Espinoza Mejía"
 institucion: "Concejo Municipal de Cañas"
 materia: "Ordenamiento territorial y urbanismo"

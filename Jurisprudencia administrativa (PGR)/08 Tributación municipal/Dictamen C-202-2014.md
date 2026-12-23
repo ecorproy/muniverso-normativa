@@ -1,7 +1,7 @@
 ---
 numero: "C-202-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/06/2014"
+fecha: "2014-06-24"
 consultante: "Luis Antonio Barrantes Castro"
 institucion: "Federación Occidental de Municipalidades de Alajuela"
 materia: "Tributación municipal"

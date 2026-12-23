@@ -1,7 +1,7 @@
 ---
 numero: "C-378-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/09/2020"
+fecha: "2020-09-24"
 consultante: "Hasbum Camacho Alfredo"
 institucion: "Dirección General del Servicio Civil"
 materia: "Empleo público municipal"

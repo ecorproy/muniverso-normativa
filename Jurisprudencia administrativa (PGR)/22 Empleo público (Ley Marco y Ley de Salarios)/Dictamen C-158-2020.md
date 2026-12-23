@@ -1,7 +1,7 @@
 ---
 numero: "C-158-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/04/2020"
+fecha: "2020-04-30"
 consultante: "Miranda Chavarría Ronald"
 institucion: "Empresa de Servicios Públicos de Heredia"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

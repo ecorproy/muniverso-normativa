@@ -1,7 +1,7 @@
 ---
 numero: "C-098-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/05/2022"
+fecha: "2022-05-10"
 consultante: "Müller Marín Katharine"
 institucion: "Ministerio de Educación Pública"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

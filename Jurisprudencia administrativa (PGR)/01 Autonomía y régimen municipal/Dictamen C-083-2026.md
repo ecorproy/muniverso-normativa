@@ -1,7 +1,7 @@
 ---
 numero: "C-083-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/06/2026"
+fecha: "2026-06-03"
 consultante: "Arburola Umaña Rosaura"
 institucion: "Municipalidad de San Mateo"
 materia: "Autonomía y régimen municipal"

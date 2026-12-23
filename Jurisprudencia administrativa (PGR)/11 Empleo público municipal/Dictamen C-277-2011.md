@@ -1,7 +1,7 @@
 ---
 numero: "C-277-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/11/2011"
+fecha: "2011-11-09"
 consultante: "Antonio Ayales Esna"
 institucion: "Asamblea Legislativa"
 materia: "Empleo público municipal"

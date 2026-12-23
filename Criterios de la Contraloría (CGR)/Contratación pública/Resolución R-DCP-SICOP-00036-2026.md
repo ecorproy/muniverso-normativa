@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-00036-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de apelación)"
-fecha: "08/01/2026"
+fecha: "2026-01-08"
 hora: "13:32"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Ministerio de Obras Públicas y Transportes"

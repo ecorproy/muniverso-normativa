@@ -1,7 +1,7 @@
 ---
 numero: "C-133-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/06/2024"
+fecha: "2024-06-24"
 consultante: "Parra Campos María"
 institucion: "Municipalidad de San Isidro de Heredia"
 materia: "Ordenamiento territorial y urbanismo"

@@ -1,7 +1,7 @@
 ---
 numero: "MH-DCoP-OF-0341-2026"
 tipo: "Oficio de la Dirección de Contratación Pública (criterio técnico consultivo)"
-fecha: "01/06/2026"
+fecha: "2026-06-01"
 emisor: "Ministerio de Hacienda, Dirección de Contratación Pública"
 consultante: "Instituto Nacional de Seguros"
 materia: "Contratación pública (Precio de la oferta)"

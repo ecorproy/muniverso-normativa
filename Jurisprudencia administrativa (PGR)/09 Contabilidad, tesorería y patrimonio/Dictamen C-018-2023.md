@@ -1,7 +1,7 @@
 ---
 numero: "C-018-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/02/2023"
+fecha: "2023-02-08"
 consultante: "Acosta Jaén Nogui"
 institucion: "Ministerio de Hacienda"
 materia: "Contabilidad, tesorería y patrimonio"

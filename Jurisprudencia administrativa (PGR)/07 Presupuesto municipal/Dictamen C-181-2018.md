@@ -1,7 +1,7 @@
 ---
 numero: "C-181-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/08/2018"
+fecha: "2018-08-01"
 consultante: "Morera González Marjorie"
 institucion: "Ministerio de Hacienda"
 materia: "Presupuesto municipal"

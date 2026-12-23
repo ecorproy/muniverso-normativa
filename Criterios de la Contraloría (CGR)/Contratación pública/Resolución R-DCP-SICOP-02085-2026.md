@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-02085-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de apelación)"
-fecha: "13/11/2026"
+fecha: "2026-11-13"
 hora: "15:51"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Banco Nacional de Costa Rica"

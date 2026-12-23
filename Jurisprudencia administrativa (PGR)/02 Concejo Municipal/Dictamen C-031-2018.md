@@ -1,7 +1,7 @@
 ---
 numero: "C-031-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/02/2018"
+fecha: "2018-02-07"
 consultante: "González Núñez Sonia"
 institucion: "Municipalidad de Corredores"
 materia: "Concejo Municipal"

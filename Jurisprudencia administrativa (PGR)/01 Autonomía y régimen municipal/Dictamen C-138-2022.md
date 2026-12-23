@@ -1,7 +1,7 @@
 ---
 numero: "C-138-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/06/2022"
+fecha: "2022-06-27"
 consultante: "Crawford Stewart Jeanneth"
 institucion: "Municipalidad de Guácimo"
 materia: "Autonomía y régimen municipal"

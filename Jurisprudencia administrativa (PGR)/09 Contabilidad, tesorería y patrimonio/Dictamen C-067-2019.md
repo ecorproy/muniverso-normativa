@@ -1,7 +1,7 @@
 ---
 numero: "C-067-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/03/2019"
+fecha: "2019-03-15"
 consultante: "Delgado Murillo Luis Carlos"
 institucion: "Consejo Nacional de Supervisión del Sistema Financiero"
 materia: "Contabilidad, tesorería y patrimonio"

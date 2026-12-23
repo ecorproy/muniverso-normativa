@@ -1,7 +1,7 @@
 ---
 numero: "C-109-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/05/2015"
+fecha: "2015-05-11"
 consultante: "Madriz Mora Idriabel"
 institucion: "Municipalidad de Osa"
 materia: "Concejo Municipal"

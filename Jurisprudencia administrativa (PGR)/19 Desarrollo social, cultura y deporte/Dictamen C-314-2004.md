@@ -1,7 +1,7 @@
 ---
 numero: "C-314-2004"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/11/2004"
+fecha: "2004-11-01"
 consultante: "Warren Chavarría Chaves"
 institucion: "Banco Popular y Desarrollo Comunal"
 materia: "Desarrollo social, cultura y deporte"

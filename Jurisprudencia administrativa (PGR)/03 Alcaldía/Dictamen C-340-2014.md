@@ -1,7 +1,7 @@
 ---
 numero: "C-340-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/10/2014"
+fecha: "2014-10-16"
 consultante: "Álvaro Jiménez Cruz"
 institucion: "Municipalidad de Montes de Oro"
 materia: "Alcaldía"

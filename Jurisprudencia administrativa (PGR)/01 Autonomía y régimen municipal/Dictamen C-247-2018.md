@@ -1,7 +1,7 @@
 ---
 numero: "C-247-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/09/2018"
+fecha: "2018-09-21"
 consultante: "Rosales Contreras José Yorjani"
 institucion: "Municipalidad de Santa Cruz"
 materia: "Autonomía y régimen municipal"

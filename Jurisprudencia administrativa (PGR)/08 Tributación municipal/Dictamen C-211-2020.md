@@ -1,7 +1,7 @@
 ---
 numero: "C-211-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/06/2020"
+fecha: "2020-06-04"
 consultante: "Gutiérrez Umaña Freddy"
 institucion: "Comité Cantonal de Deportes y Recreación Desamparados"
 materia: "Tributación municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-029-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/02/2000"
+fecha: "2000-02-16"
 consultante: "Danilo Chaverri Soto"
 institucion: "Ministerio de la Presidencia"
 materia: "Seguridad y gestión del riesgo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-113-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/06/2024"
+fecha: "2024-06-04"
 consultante: "Soto Leitón Douglas"
 institucion: "Banco de Costa Rica"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

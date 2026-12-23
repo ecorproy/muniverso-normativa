@@ -1,7 +1,7 @@
 ---
 numero: "C-281-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/10/2019"
+fecha: "2019-10-01"
 consultante: "Garrido Gonzalo Pilar"
 institucion: "Ministerio de Planificación Nacional y Política Económica"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

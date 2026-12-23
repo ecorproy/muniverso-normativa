@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-LOC-1621 (18831)-2024"
 tipo: "Oficio de la Contraloría General de la República (aprobación presupuestaria)"
-fecha: "04/11/2024"
+fecha: "2024-11-04"
 emisor: "División de Fiscalización Operativa y Evaluativa, Área de Fiscalización para el Desarrollo Local"
 consultante: "Concejo Municipal y Alcaldía"
 institucion: "Municipalidad de Alajuelita"

@@ -1,7 +1,7 @@
 ---
 numero: "C-177-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/07/2012"
+fecha: "2012-07-19"
 consultante: "William Barrantes Sáenz"
 institucion: "Consejo Nacional de Producción"
 materia: "Empleo público municipal"

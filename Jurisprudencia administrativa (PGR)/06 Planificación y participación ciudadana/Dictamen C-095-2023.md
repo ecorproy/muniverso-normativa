@@ -1,7 +1,7 @@
 ---
 numero: "C-095-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/05/2023"
+fecha: "2023-05-09"
 consultante: "Robles Sánchez Ricardo"
 institucion: "Municipalidad de León Cortes"
 materia: "Planificación y participación ciudadana"

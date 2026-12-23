@@ -1,7 +1,7 @@
 ---
 numero: "C-308-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/11/2015"
+fecha: "2015-11-18"
 consultante: "Licda. Dalia Pérez Ruiz"
 institucion: "Municipalidad de Zarcero"
 materia: "Gestión ambiental"

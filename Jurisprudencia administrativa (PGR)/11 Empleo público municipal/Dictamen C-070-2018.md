@@ -1,7 +1,7 @@
 ---
 numero: "C-070-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/04/2018"
+fecha: "2018-04-17"
 consultante: "Manuel A. González Sanz"
 institucion: "Ministerio de Relaciones Exteriores"
 materia: "Empleo público municipal"

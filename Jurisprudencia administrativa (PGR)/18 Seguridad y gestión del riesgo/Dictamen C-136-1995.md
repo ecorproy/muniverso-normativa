@@ -1,7 +1,7 @@
 ---
 numero: "C-136-1995"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/06/1995"
+fecha: "1995-06-14"
 consultante: "Mora Valverde Eduardo E."
 institucion: "Comisión Nacional de Prevención de Riesgos y Atención de Emergencias"
 materia: "Seguridad y gestión del riesgo"

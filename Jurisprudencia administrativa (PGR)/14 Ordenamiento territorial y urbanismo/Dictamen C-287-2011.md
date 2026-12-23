@@ -1,7 +1,7 @@
 ---
 numero: "C-287-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/11/2011"
+fecha: "2011-11-21"
 consultante: "María del Carmen Redondo Solís"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Ordenamiento territorial y urbanismo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-016-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/01/2009"
+fecha: "2009-01-28"
 consultante: "Manuel Araya Incera"
 institucion: "Museo Nacional"
 materia: "Código de Trabajo"

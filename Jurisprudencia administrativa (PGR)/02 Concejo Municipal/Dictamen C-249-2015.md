@@ -1,7 +1,7 @@
 ---
 numero: "C-249-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/09/2015"
+fecha: "2015-09-09"
 consultante: "Bolaños Arguedas Ginneth"
 institucion: "Municipalidad de Palmares"
 materia: "Concejo Municipal"

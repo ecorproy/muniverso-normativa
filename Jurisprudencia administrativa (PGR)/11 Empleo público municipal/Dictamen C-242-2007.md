@@ -1,7 +1,7 @@
 ---
 numero: "C-242-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/07/2007"
+fecha: "2007-07-20"
 consultante: "Mayela Naranjo Monge"
 institucion: "Registro Nacional"
 materia: "Empleo público municipal"

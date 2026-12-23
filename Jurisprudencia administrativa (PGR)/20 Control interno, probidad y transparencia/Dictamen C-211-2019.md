@@ -1,7 +1,7 @@
 ---
 numero: "C-211-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/07/2019"
+fecha: "2019-07-23"
 consultante: "Barquero Sánchez Juan Pablo"
 institucion: "Municipalidad de Tilarán"
 materia: "Control interno, probidad y transparencia"

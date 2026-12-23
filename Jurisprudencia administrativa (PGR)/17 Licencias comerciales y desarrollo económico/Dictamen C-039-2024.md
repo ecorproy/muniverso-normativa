@@ -1,7 +1,7 @@
 ---
 numero: "C-039-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/03/2024"
+fecha: "2024-03-04"
 consultante: "Monge Corrales Juan Bautista"
 institucion: "Comité Cantonal de Deportes y Recreación Desamparados"
 materia: "Licencias comerciales y desarrollo económico"

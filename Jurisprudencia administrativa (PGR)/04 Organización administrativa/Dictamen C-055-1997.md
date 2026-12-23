@@ -1,7 +1,7 @@
 ---
 numero: "C-055-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/04/1997"
+fecha: "1997-04-15"
 consultante: "Muñóz V. Carlos E."
 institucion: "Banco Central de Costa Rica"
 materia: "Organización administrativa"

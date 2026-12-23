@@ -1,7 +1,7 @@
 ---
 numero: "C-216-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/10/2025"
+fecha: "2025-10-27"
 consultante: "Rucavado Leandro Christian"
 institucion: "Instituto Nacional de Aprendizaje"
 materia: "Empleo público municipal"

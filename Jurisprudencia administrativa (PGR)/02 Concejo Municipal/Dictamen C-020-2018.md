@@ -1,7 +1,7 @@
 ---
 numero: "C-020-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/01/2018"
+fecha: "2018-01-29"
 consultante: "Idriabel Madriz Mora"
 institucion: "Municipalidad de Osa"
 materia: "Concejo Municipal"

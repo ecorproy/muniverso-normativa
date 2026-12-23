@@ -1,7 +1,7 @@
 ---
 numero: "C-187-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/09/2025"
+fecha: "2025-09-01"
 consultante: "Navas Orozco Maureen"
 institucion: "Dirección Nacional de Centros de Educación y Nutrición y Centros Infantiles de Atención Integral"
 materia: "Autonomía y régimen municipal"

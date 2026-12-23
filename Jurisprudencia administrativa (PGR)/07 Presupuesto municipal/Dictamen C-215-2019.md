@@ -1,7 +1,7 @@
 ---
 numero: "C-215-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/08/2019"
+fecha: "2019-08-01"
 consultante: "Araya Alpízar José Luis"
 institucion: "Ministerio de Hacienda"
 materia: "Presupuesto municipal"

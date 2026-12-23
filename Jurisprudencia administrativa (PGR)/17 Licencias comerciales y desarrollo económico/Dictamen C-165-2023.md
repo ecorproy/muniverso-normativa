@@ -1,7 +1,7 @@
 ---
 numero: "C-165-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/09/2023"
+fecha: "2023-09-04"
 consultante: "Benavides Vílchez Edgar Allan"
 institucion: "Empresa de Servicios Públicos de Heredia"
 materia: "Licencias comerciales y desarrollo económico"

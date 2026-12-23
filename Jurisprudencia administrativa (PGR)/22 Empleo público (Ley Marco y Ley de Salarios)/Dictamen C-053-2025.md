@@ -1,7 +1,7 @@
 ---
 numero: "C-053-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/03/2025"
+fecha: "2025-03-17"
 consultante: "Chaves Ovares Máximo"
 institucion: "Municipalidad de Atenas"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

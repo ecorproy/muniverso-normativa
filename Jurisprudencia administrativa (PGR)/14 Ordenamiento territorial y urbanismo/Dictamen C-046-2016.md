@@ -1,7 +1,7 @@
 ---
 numero: "C-046-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/02/2016"
+fecha: "2016-02-29"
 consultante: "Yelgi Lavinia Verley Knight"
 institucion: "Municipalidad de Siquirres"
 materia: "Ordenamiento territorial y urbanismo"

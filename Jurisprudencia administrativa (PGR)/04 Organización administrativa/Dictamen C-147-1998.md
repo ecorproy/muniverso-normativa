@@ -1,7 +1,7 @@
 ---
 numero: "C-147-1998"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/07/1998"
+fecha: "1998-07-27"
 consultante: "Benavides Benavides Bernardo"
 institucion: "Dirección de Desarrollo Social y Asignaciones Familiares"
 materia: "Organización administrativa"

@@ -1,7 +1,7 @@
 ---
 numero: "C-214-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/09/2024"
+fecha: "2024-09-30"
 consultante: "Munive Angermüller Mary Denisse"
 institucion: "Ministerio de Salud"
 materia: "Empleo público municipal"

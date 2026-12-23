@@ -1,7 +1,7 @@
 ---
 numero: "C-141-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/06/2018"
+fecha: "2018-06-18"
 consultante: "Oscar Vargas Murillo"
 institucion: "Consejo Nacional de Concesiones"
 materia: "Concejo Municipal"

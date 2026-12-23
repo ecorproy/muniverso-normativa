@@ -1,7 +1,7 @@
 ---
 numero: "OJ-089-2000"
 tipo: "Opinión jurídica de la Procuraduría General de la República"
-fecha: "18/08/2000"
+fecha: "2000-08-18"
 consultante: "Vanessa Castro Mora"
 institucion: "Asamblea Legislativa"
 materia: "Seguridad y gestión del riesgo"

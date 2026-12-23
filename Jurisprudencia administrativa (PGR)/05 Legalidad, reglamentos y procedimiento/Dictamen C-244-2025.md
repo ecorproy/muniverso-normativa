@@ -1,7 +1,7 @@
 ---
 numero: "C-244-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/12/2025"
+fecha: "2025-12-17"
 consultante: "Arias Agüero Juan Carlos"
 institucion: "Ministerio de Justicia y Paz"
 materia: "Legalidad, reglamentos y procedimiento"

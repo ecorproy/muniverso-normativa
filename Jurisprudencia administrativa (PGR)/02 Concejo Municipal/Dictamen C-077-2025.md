@@ -1,7 +1,7 @@
 ---
 numero: "C-077-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/04/2025"
+fecha: "2025-04-07"
 consultante: "Solís Rojas Ana Patricia"
 institucion: "Municipalidad de San Carlos"
 materia: "Concejo Municipal"

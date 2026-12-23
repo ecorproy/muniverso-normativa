@@ -1,7 +1,7 @@
 ---
 numero: "C-169-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/08/2017"
+fecha: "2017-08-29"
 consultante: "Chinchilla Sánchez Geovanny"
 institucion: "Municipalidad de Flores"
 materia: "Empleo público municipal"

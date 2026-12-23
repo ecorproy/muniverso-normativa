@@ -1,7 +1,7 @@
 ---
 numero: "C-227-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/10/2024"
+fecha: "2024-10-07"
 consultante: "Campos Barrantes Verónica"
 institucion: "Municipalidad de Hojancha"
 materia: "Ordenamiento territorial y urbanismo"

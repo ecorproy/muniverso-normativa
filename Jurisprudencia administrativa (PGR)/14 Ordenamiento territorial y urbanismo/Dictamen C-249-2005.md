@@ -1,7 +1,7 @@
 ---
 numero: "C-249-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/07/2005"
+fecha: "2005-07-07"
 consultante: "Bernardo López González"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Ordenamiento territorial y urbanismo"

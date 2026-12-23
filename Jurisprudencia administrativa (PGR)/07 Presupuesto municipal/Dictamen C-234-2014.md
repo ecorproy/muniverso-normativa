@@ -1,7 +1,7 @@
 ---
 numero: "C-234-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/08/2014"
+fecha: "2014-08-05"
 consultante: "Juan Manuel Castro Alfaro"
 institucion: "Junta Administradora del Cementerio General y Las Rosas de Alajuela"
 materia: "Presupuesto municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-050-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/03/2024"
+fecha: "2024-03-14"
 consultante: "Fernández Delgado Laura"
 institucion: "Ministerio de Planificación Nacional y Política Económica"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

@@ -1,7 +1,7 @@
 ---
 numero: "C-050-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/03/2026"
+fecha: "2026-03-02"
 consultante: "Arroyo Herrera Iris"
 institucion: "Municipalidad de Puriscal"
 materia: "Gestión ambiental"

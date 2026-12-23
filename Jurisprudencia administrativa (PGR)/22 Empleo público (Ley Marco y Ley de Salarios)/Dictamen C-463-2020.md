@@ -1,7 +1,7 @@
 ---
 numero: "C-463-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/11/2020"
+fecha: "2020-11-23"
 consultante: "Lara Blanco Freiner"
 institucion: "Municipalidad de Golfito"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

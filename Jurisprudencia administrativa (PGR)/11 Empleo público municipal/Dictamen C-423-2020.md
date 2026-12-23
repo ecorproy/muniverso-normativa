@@ -1,7 +1,7 @@
 ---
 numero: "C-423-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/10/2020"
+fecha: "2020-10-29"
 consultante: "Calderón Umaña Yeiner Mauricio"
 institucion: "Municipalidad de Turrubares"
 materia: "Empleo público municipal"

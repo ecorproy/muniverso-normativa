@@ -1,7 +1,7 @@
 ---
 numero: "C-228-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/09/2018"
+fecha: "2018-09-12"
 consultante: "Ana Isabel Solano Brenes"
 institucion: "Banco Nacional de Costa Rica"
 materia: "Empleo público municipal"

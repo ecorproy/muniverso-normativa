@@ -1,7 +1,7 @@
 ---
 numero: "C-224-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/06/2005"
+fecha: "2005-06-17"
 consultante: "Aracelly Pacheco Salazar"
 institucion: "Autoridad Reguladora de los Servicios Públicos"
 materia: "Organización administrativa"

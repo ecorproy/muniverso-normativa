@@ -1,7 +1,7 @@
 ---
 numero: "C-337-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/12/2009"
+fecha: "2009-12-04"
 consultante: "Johnny Araya Monge"
 institucion: "Municipalidad de San José"
 materia: "Licencias comerciales y desarrollo económico"

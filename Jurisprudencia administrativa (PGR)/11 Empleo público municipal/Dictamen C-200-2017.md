@@ -1,7 +1,7 @@
 ---
 numero: "C-200-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/09/2017"
+fecha: "2017-09-11"
 consultante: "Maricruz Arce Delgado"
 institucion: "Municipalidad de Atenas"
 materia: "Empleo público municipal"

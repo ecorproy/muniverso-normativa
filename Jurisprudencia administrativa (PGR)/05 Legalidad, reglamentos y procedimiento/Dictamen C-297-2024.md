@@ -1,7 +1,7 @@
 ---
 numero: "C-297-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/12/2024"
+fecha: "2024-12-16"
 consultante: "Arroyo Herrera Iris"
 institucion: "Municipalidad de Puriscal"
 materia: "Legalidad, reglamentos y procedimiento"

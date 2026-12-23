@@ -1,7 +1,7 @@
 ---
 numero: "C-071-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/03/2021"
+fecha: "2021-03-10"
 consultante: "Córdoba Fallas Yansy"
 institucion: "Municipalidad de Corredores"
 materia: "Control interno, probidad y transparencia"

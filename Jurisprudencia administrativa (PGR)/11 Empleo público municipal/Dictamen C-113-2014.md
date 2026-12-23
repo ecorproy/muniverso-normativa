@@ -1,7 +1,7 @@
 ---
 numero: "C-113-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/03/2014"
+fecha: "2014-03-31"
 consultante: "Garnier Rímolo Leonardo"
 institucion: "Ministerio de Educación Pública"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-264-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/11/2022"
+fecha: "2022-11-30"
 consultante: "Dent Zeledón Alberto"
 institucion: "Consejo Nacional de Supervisión del Sistema Financiero"
 materia: "Control interno, probidad y transparencia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-148-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/09/2026"
+fecha: "2026-09-07"
 consultante: "Bolaños Guevara Alejandra"
 institucion: "Asamblea Legislativa"
 materia: "Presupuesto municipal"

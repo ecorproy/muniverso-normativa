@@ -1,7 +1,7 @@
 ---
 numero: "C-063-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/04/2013"
+fecha: "2013-04-22"
 consultante: "Montoya Piedra María Elena"
 institucion: "Municipalidad de Turrialba"
 materia: "Gestión ambiental"

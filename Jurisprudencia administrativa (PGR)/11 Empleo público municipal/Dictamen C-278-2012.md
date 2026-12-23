@@ -1,7 +1,7 @@
 ---
 numero: "C-278-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/11/2012"
+fecha: "2012-11-23"
 consultante: "Donaldo Castañeda Abellán"
 institucion: "Municipalidad de Liberia"
 materia: "Empleo público municipal"

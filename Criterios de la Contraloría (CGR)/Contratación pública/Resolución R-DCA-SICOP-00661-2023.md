@@ -1,7 +1,7 @@
 ---
 numero: "Resolución R-DCA-SICOP-00661-2023"
 tipo: "Resolución de la Contraloría General de la República (recurso de apelación)"
-fecha: "13/06/2023"
+fecha: "2023-06-13"
 emisor: "División de Contratación Administrativa"
 consultante: "Apelante (empresa oferente)"
 institucion: "Compañía Nacional de Fuerza y Luz"

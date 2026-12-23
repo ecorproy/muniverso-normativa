@@ -1,7 +1,7 @@
 ---
 numero: "C-056-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/03/2016"
+fecha: "2016-03-15"
 consultante: "Susan Morales Prado"
 institucion: "Municipalidad de Acosta"
 materia: "Empleo público municipal"

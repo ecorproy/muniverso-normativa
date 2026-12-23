@@ -1,7 +1,7 @@
 ---
 numero: "C-031-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/01/2014"
+fecha: "2014-01-30"
 consultante: "Morales Muñoz Paulo"
 institucion: "Comité Cantonal de Deportes y Recreación de Escazú"
 materia: "Empleo público municipal"

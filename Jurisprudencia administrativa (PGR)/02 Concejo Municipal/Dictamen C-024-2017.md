@@ -1,7 +1,7 @@
 ---
 numero: "C-024-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/02/2017"
+fecha: "2017-02-07"
 consultante: "Donaldo Castañeda Avellán"
 institucion: "Municipalidad de Liberia"
 materia: "Concejo Municipal"

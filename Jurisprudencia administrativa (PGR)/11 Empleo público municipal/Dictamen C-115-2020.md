@@ -1,7 +1,7 @@
 ---
 numero: "C-115-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/04/2020"
+fecha: "2020-04-02"
 consultante: "Calderón Umaña Yeiner"
 institucion: "Municipalidad de Turrubares"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-240-1995"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/11/1995"
+fecha: "1995-11-21"
 consultante: "Quirós Acevedo Emma Arelys"
 institucion: "Municipalidad de Puntarenas"
 materia: "Infraestructura vial y obra pública"

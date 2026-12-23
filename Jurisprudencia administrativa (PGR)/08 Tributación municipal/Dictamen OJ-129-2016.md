@@ -1,7 +1,7 @@
 ---
 numero: "OJ-129-2016"
 tipo: "Opinión jurídica de la Procuraduría General de la República"
-fecha: "27/10/2016"
+fecha: "2016-10-27"
 consultante: "Ericka Ugalde Camacho"
 institucion: "Asamblea Legislativa"
 materia: "Tributación municipal"

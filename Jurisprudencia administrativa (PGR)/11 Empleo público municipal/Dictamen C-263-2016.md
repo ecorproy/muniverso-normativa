@@ -1,7 +1,7 @@
 ---
 numero: "C-263-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/12/2016"
+fecha: "2016-12-07"
 consultante: "Ureña Salazar Ana Cecilia"
 institucion: "Tribunal Administrativo de Servicio Civil"
 materia: "Empleo público municipal"

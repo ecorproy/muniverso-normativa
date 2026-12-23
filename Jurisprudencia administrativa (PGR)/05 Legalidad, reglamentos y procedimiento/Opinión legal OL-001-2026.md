@@ -1,7 +1,7 @@
 ---
 numero: "OL-001-2026"
 tipo: "Opinión legal de la Procuraduría General de la República"
-fecha: "25/05/2026"
+fecha: "2026-05-25"
 materia: "Legalidad, reglamentos y procedimiento"
 nota: "Texto recuperado de un archivo con el número equivocado; sin ficha de SINALEVI."
 fondo: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-449-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/12/2014"
+fecha: "2014-12-03"
 consultante: "Ramírez Chavarría Cristina"
 institucion: "Ministerio de Justicia y Paz"
 materia: "Presupuesto municipal"

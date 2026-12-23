@@ -1,7 +1,7 @@
 ---
 numero: "C-120-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/06/2024"
+fecha: "2024-06-12"
 consultante: "Vargas Aguirre Julio Cesar"
 institucion: "Municipalidad de Garabito"
 materia: "Control interno, probidad y transparencia"

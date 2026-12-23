@@ -1,7 +1,7 @@
 ---
 numero: "C-092-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/05/2018"
+fecha: "2018-05-03"
 consultante: "Aracelly Salas Eduarte"
 institucion: "Escuela de San Pablo de Heredia"
 materia: "Empleo público municipal"

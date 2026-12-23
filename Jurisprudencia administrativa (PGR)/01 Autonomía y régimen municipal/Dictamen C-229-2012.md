@@ -1,7 +1,7 @@
 ---
 numero: "C-229-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/09/2012"
+fecha: "2012-09-25"
 consultante: "Cubillo Ortiz Dinorah"
 institucion: "Municipalidad de Siquirres"
 materia: "Autonomía y régimen municipal"

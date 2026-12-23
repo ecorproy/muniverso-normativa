@@ -1,7 +1,7 @@
 ---
 numero: "C-025-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/02/2025"
+fecha: "2025-02-10"
 consultante: "Munive Angermüller Mary Denisse"
 institucion: "Ministerio de Salud"
 materia: "Organización administrativa"

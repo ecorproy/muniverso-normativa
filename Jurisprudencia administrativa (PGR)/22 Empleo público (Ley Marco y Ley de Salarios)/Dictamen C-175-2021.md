@@ -1,7 +1,7 @@
 ---
 numero: "C-175-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/06/2021"
+fecha: "2021-06-21"
 consultante: "Jiménez Siles Gilberth"
 institucion: "Municipalidad de Desamparados"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

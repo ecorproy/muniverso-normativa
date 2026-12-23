@@ -1,7 +1,7 @@
 ---
 numero: "C-113-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/06/2025"
+fecha: "2025-06-09"
 consultante: "Navas Alvarado Lissette"
 institucion: "Instituto Costarricense de Investigación y Enseñanza en Nutrición y Salud"
 materia: "Legalidad, reglamentos y procedimiento"

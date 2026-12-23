@@ -1,7 +1,7 @@
 ---
 numero: "C-019-1995"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/01/1995"
+fecha: "1995-01-17"
 consultante: "Victoria León Wong"
 institucion: "Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica"
 materia: "Empleo público municipal"

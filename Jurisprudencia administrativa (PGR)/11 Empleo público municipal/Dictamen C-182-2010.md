@@ -1,7 +1,7 @@
 ---
 numero: "C-182-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/08/2010"
+fecha: "2010-08-25"
 consultante: "José María Tijerino"
 institucion: "Ministerio de Gobernación, Policía y Seguridad Pública"
 materia: "Empleo público municipal"

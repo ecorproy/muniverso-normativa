@@ -1,7 +1,7 @@
 ---
 numero: "C-059-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/04/2018"
+fecha: "2018-04-03"
 consultante: "Thompson Chacón Roberto"
 institucion: "Municipalidad de Alajuela"
 materia: "Empleo público municipal"

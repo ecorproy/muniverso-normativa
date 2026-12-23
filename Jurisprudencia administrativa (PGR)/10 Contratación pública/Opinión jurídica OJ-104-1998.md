@@ -1,7 +1,7 @@
 ---
 numero: "OJ-104-1998"
 tipo: "Opinión jurídica de la Procuraduría General de la República"
-fecha: "14/12/1998"
+fecha: "1998-12-14"
 consultante: "Rodolfo Méndez Mata"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Contratación pública"

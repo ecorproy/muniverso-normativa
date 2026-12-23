@@ -1,7 +1,7 @@
 ---
 numero: "C-157-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/06/2012"
+fecha: "2012-06-25"
 consultante: "Adilsa Suárez Alfaro"
 institucion: "Municipalidad de Grecia"
 materia: "Gestión ambiental"

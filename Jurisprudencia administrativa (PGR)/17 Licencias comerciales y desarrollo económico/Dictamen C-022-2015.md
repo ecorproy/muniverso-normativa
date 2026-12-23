@@ -1,7 +1,7 @@
 ---
 numero: "C-022-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/02/2015"
+fecha: "2015-02-09"
 consultante: "Geovanni Garro Mora"
 institucion: "Banco Popular y Desarrollo Comunal"
 materia: "Licencias comerciales y desarrollo económico"

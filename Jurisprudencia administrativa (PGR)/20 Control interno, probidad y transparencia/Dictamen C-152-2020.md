@@ -1,7 +1,7 @@
 ---
 numero: "C-152-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/04/2020"
+fecha: "2020-04-24"
 consultante: "Calderón Umaña Geiner"
 institucion: "Municipalidad de Parrita"
 materia: "Control interno, probidad y transparencia"

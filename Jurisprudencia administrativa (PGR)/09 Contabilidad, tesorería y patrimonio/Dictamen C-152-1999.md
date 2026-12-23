@@ -1,7 +1,7 @@
 ---
 numero: "C-152-1999"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/07/1999"
+fecha: "1999-07-27"
 consultante: "Alexander Salas Araya"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Contabilidad, tesorería y patrimonio"

@@ -1,7 +1,7 @@
 ---
 numero: "C-134-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/05/2019"
+fecha: "2019-05-15"
 consultante: "Álvaro Moreno Moreno"
 institucion: "Municipalidad de Santa Cruz"
 materia: "Licencias comerciales y desarrollo económico"

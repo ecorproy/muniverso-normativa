@@ -1,7 +1,7 @@
 ---
 numero: "C-262-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/07/2020"
+fecha: "2020-07-08"
 consultante: "Córdoba Soro Alfredo"
 institucion: "Municipalidad de San Carlos"
 materia: "Empleo público municipal"

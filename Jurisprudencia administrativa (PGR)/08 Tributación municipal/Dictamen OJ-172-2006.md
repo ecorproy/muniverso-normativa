@@ -1,7 +1,7 @@
 ---
 numero: "OJ-172-2006"
 tipo: "Opinión jurídica de la Procuraduría General de la República"
-fecha: "30/11/2006"
+fecha: "2006-11-30"
 consultante: "Rosa María Vega Campos"
 institucion: "Asamblea Legislativa"
 materia: "Tributación municipal"

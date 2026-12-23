@@ -1,7 +1,7 @@
 ---
 numero: "C-084-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/03/2021"
+fecha: "2021-03-18"
 consultante: "Artavia González Lineth"
 institucion: "Municipalidad de San Pablo"
 materia: "Desarrollo social, cultura y deporte"

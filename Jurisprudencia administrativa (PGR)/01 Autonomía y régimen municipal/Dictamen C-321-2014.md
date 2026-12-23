@@ -1,7 +1,7 @@
 ---
 numero: "C-321-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/10/2014"
+fecha: "2014-10-06"
 consultante: "Noel Carazo Kembly"
 institucion: "Municipalidad de Corredores"
 materia: "Autonomía y régimen municipal"

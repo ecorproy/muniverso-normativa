@@ -1,7 +1,7 @@
 ---
 numero: "C-116-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/05/2022"
+fecha: "2022-05-25"
 consultante: "Zúñiga Hernández Guisella"
 institucion: "Municipalidad de Cartago"
 materia: "Legalidad, reglamentos y procedimiento"

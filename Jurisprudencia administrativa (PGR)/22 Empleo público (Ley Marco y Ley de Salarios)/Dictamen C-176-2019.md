@@ -1,7 +1,7 @@
 ---
 numero: "C-176-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/06/2019"
+fecha: "2019-06-21"
 consultante: "Xinia Solís Torres"
 institucion: "Dirección Nacional de Notariado"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

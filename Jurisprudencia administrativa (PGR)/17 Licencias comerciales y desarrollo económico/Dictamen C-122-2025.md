@@ -1,7 +1,7 @@
 ---
 numero: "C-122-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/06/2025"
+fecha: "2025-06-16"
 consultante: "Araya Alpízar José Luis"
 institucion: "Ministerio de Hacienda"
 materia: "Licencias comerciales y desarrollo económico"

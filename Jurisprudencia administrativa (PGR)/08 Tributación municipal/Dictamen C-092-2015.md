@@ -1,7 +1,7 @@
 ---
 numero: "C-092-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/04/2015"
+fecha: "2015-04-17"
 consultante: "Sirelda Blanco Rojas"
 institucion: "Instituto Nacional de Seguros"
 materia: "Tributación municipal"

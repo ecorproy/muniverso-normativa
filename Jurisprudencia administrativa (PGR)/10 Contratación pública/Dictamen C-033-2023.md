@@ -1,7 +1,7 @@
 ---
 numero: "C-033-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/02/2023"
+fecha: "2023-02-24"
 consultante: "Araya Solís Ronald"
 institucion: "Municipalidad de Zarcero"
 materia: "Contratación pública"

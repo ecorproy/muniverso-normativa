@@ -1,7 +1,7 @@
 ---
 numero: "C-235-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/08/2021"
+fecha: "2021-08-17"
 consultante: "Soto Soto Rosa"
 institucion: "Municipalidad de San José"
 materia: "Concejo Municipal"

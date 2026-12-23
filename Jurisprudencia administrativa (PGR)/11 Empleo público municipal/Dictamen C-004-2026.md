@@ -1,7 +1,7 @@
 ---
 numero: "C-004-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/01/2026"
+fecha: "2026-01-05"
 consultante: "Montero Jiménez Margot"
 institucion: "Municipalidad de Orotina"
 materia: "Empleo público municipal"

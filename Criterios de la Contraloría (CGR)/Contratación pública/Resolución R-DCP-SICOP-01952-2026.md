@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-01952-2026"
 tipo: "Resolución de la División de Contratación Pública (diligencias de adición y aclaración)"
-fecha: "27/10/2026"
+fecha: "2026-10-27"
 hora: "11:50"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Ministerio de Hacienda"

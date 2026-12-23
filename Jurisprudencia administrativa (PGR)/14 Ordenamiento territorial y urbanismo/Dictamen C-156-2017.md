@@ -1,7 +1,7 @@
 ---
 numero: "C-156-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/07/2017"
+fecha: "2017-07-03"
 consultante: "Hazel Torres Hernández"
 institucion: "Municipalidad de Desamparados"
 materia: "Ordenamiento territorial y urbanismo"

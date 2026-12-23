@@ -1,7 +1,7 @@
 ---
 numero: "C-265-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/10/2018"
+fecha: "2018-10-19"
 consultante: "Muñoz Mora Sandra"
 institucion: "Municipalidad de Jiménez"
 materia: "Tributación municipal"

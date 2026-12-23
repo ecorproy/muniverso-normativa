@@ -1,7 +1,7 @@
 ---
 numero: "C-161-1988"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/09/1988"
+fecha: "1988-09-09"
 consultante: "Quirós Sánchez Roberto"
 institucion: "Municipalidad de Oreamuno"
 materia: "Contabilidad, tesorería y patrimonio"

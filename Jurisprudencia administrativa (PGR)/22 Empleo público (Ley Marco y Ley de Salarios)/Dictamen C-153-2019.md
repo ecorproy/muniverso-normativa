@@ -1,7 +1,7 @@
 ---
 numero: "C-153-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/06/2019"
+fecha: "2019-06-06"
 consultante: "Sobrado González Luis Antonio"
 institucion: "Tribunal Supremo de Elecciones"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

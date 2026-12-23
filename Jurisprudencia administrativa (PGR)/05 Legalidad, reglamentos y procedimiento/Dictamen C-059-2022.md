@@ -1,7 +1,7 @@
 ---
 numero: "C-059-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/03/2022"
+fecha: "2022-03-18"
 consultante: "Salazar Rojas Fiorella María"
 institucion: "Ministerio de Justicia y Paz"
 materia: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-187-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/09/2013"
+fecha: "2013-09-16"
 consultante: "Alvarado Valverde Carlos"
 institucion: "Instituto Costarricense sobre Drogas"
 materia: "Desarrollo social, cultura y deporte"

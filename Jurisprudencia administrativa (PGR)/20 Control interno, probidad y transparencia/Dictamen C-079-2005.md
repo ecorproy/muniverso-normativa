@@ -1,7 +1,7 @@
 ---
 numero: "C-079-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/02/2005"
+fecha: "2005-02-23"
 consultante: "Marvin Rodríguez Calderón"
 institucion: "Popular Pensiones, S.A"
 materia: "Control interno, probidad y transparencia"

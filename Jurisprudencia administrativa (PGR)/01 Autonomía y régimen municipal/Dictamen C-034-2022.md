@@ -1,7 +1,7 @@
 ---
 numero: "C-034-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/02/2022"
+fecha: "2022-02-15"
 consultante: "Salas Álvarez José Ricardo"
 institucion: "Imprenta Nacional"
 materia: "Autonomía y régimen municipal"

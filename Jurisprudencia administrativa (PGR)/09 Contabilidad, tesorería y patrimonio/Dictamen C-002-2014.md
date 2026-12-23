@@ -1,7 +1,7 @@
 ---
 numero: "C-002-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/01/2014"
+fecha: "2014-01-08"
 consultante: "Fallas Porras Daniela"
 institucion: "Municipalidad de Tarrazú"
 materia: "Contabilidad, tesorería y patrimonio"

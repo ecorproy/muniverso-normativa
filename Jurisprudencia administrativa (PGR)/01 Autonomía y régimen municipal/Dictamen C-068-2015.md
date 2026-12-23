@@ -1,7 +1,7 @@
 ---
 numero: "C-068-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/04/2015"
+fecha: "2015-04-09"
 consultante: "Nuria Madrigal Méndez Nuria Carmiol González Roberto González Rodríguez"
 institucion: "Municipalidad de Santo Domingo"
 materia: "Autonomía y régimen municipal"

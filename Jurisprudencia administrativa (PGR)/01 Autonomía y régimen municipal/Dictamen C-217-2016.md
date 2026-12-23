@@ -1,7 +1,7 @@
 ---
 numero: "C-217-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/10/2016"
+fecha: "2016-10-26"
 consultante: "Peters Seevers Ronald"
 institucion: "Instituto del Café"
 materia: "Autonomía y régimen municipal"

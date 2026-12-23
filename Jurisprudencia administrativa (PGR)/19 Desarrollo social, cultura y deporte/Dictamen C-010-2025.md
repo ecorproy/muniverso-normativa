@@ -1,7 +1,7 @@
 ---
 numero: "C-010-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/01/2025"
+fecha: "2025-01-23"
 consultante: "González Chacón Andrés (Presidente Ejecutivo a.i.)"
 institucion: "Patronato Nacional de la Infancia"
 materia: "Desarrollo social, cultura y deporte"

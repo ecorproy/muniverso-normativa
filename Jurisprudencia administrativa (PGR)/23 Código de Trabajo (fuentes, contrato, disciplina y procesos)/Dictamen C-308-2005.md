@@ -1,7 +1,7 @@
 ---
 numero: "C-308-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/08/2005"
+fecha: "2005-08-23"
 consultante: "Fernando Trejos Ballestero"
 institucion: "Ministerio de Trabajo y Seguridad Social"
 materia: "Código de Trabajo"

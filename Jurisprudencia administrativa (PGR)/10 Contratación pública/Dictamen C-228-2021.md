@@ -1,7 +1,7 @@
 ---
 numero: "C-228-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/08/2021"
+fecha: "2021-08-10"
 consultante: "Cañas Díaz Irene"
 institucion: "Instituto Costarricense de Electricidad"
 materia: "Contratación pública"

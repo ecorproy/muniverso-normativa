@@ -1,7 +1,7 @@
 ---
 numero: "C-254-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/11/2012"
+fecha: "2012-11-05"
 consultante: "Carlos Marías Gonzaga Martínez"
 institucion: "Municipalidad de La Cruz"
 materia: "Planificación y participación ciudadana"

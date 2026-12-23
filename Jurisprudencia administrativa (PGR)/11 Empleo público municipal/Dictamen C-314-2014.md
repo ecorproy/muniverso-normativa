@@ -1,7 +1,7 @@
 ---
 numero: "C-314-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/10/2014"
+fecha: "2014-10-01"
 consultante: "Carlos Segnini Villalobos"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Empleo público municipal"

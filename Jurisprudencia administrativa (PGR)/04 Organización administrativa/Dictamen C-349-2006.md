@@ -1,7 +1,7 @@
 ---
 numero: "C-349-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/08/2006"
+fecha: "2006-08-30"
 consultante: "Fernando Berrocal Soto"
 institucion: "Ministerio de Gobernación, Policía y Seguridad Pública"
 materia: "Organización administrativa"

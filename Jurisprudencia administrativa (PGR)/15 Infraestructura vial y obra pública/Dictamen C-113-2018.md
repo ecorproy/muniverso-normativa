@@ -1,7 +1,7 @@
 ---
 numero: "C-113-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/05/2018"
+fecha: "2018-05-23"
 consultante: "Chacón Agüero Jenny"
 institucion: "Municipalidad de San Carlos"
 materia: "Infraestructura vial y obra pública"

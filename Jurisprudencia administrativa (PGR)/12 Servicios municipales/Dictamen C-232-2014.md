@@ -1,7 +1,7 @@
 ---
 numero: "C-232-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/08/2014"
+fecha: "2014-08-04"
 consultante: "Jose Manuel Ulate Avendaño"
 institucion: "Municipalidad de Heredia"
 materia: "Servicios municipales"

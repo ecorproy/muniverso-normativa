@@ -1,7 +1,7 @@
 ---
 numero: "C-013-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/01/2026"
+fecha: "2026-01-23"
 consultante: "Llamas Echeverría María Isabel"
 institucion: "Municipalidad de Desamparados"
 materia: "Concejo Municipal"

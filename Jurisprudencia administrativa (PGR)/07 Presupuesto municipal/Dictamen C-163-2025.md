@@ -1,7 +1,7 @@
 ---
 numero: "C-163-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/07/2025"
+fecha: "2025-07-23"
 consultante: "Rojas Barrantes Rodolfo"
 institucion: "Ministerio de Justicia y Paz"
 materia: "Presupuesto municipal"

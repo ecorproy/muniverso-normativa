@@ -1,7 +1,7 @@
 ---
 numero: "C-022-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/02/2024"
+fecha: "2024-02-12"
 consultante: "Vargas Aguirre.Julio César"
 institucion: "Municipalidad de Garabito"
 materia: "Concejo Municipal"

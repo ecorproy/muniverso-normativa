@@ -1,7 +1,7 @@
 ---
 numero: "C-219-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/10/2025"
+fecha: "2025-10-27"
 consultante: "Vargas Aguirre Julio César"
 institucion: "Municipalidad de Garabito"
 materia: "Empleo público municipal"

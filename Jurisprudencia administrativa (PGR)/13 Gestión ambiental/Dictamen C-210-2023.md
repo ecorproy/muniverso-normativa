@@ -1,7 +1,7 @@
 ---
 numero: "C-210-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/11/2023"
+fecha: "2023-11-14"
 consultante: "Benavides Vílchez Edgar Allan"
 institucion: "Empresa de Servicios Públicos de Heredia"
 materia: "Gestión ambiental"

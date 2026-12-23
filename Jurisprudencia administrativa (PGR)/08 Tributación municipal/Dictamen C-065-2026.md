@@ -1,7 +1,7 @@
 ---
 numero: "C-065-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/04/2026"
+fecha: "2026-04-17"
 consultante: "Tovar Rivera Manuel"
 institucion: "Ministerio de Comercio Exterior"
 materia: "Tributación municipal"

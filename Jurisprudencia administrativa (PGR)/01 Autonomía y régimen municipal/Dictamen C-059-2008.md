@@ -1,7 +1,7 @@
 ---
 numero: "C-059-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/02/2008"
+fecha: "2008-02-25"
 consultante: "Vinicio Mesén Madrigal"
 institucion: "Patronato Nacional de Rehabilitación"
 materia: "Autonomía y régimen municipal"

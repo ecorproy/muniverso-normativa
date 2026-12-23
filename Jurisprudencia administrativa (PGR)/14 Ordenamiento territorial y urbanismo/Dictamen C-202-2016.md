@@ -1,7 +1,7 @@
 ---
 numero: "C-202-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/09/2016"
+fecha: "2016-09-29"
 consultante: "Villalta Villegas Carlos"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Ordenamiento territorial y urbanismo"

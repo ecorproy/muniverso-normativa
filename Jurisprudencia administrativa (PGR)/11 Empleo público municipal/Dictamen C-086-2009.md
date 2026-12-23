@@ -1,7 +1,7 @@
 ---
 numero: "C-086-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/03/2009"
+fecha: "2009-03-23"
 consultante: "Jorge Argüello Villalobos"
 institucion: "Municipalidad de Alajuelita"
 materia: "Empleo público municipal"

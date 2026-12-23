@@ -1,7 +1,7 @@
 ---
 numero: "C-337-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/10/2014"
+fecha: "2014-10-14"
 consultante: "Sánchez Rojas Jorge Alberto"
 institucion: "Municipalidad de Turrubares"
 materia: "Infraestructura vial y obra pública"

@@ -1,7 +1,7 @@
 ---
 numero: "C-139-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/07/2025"
+fecha: "2025-07-01"
 consultante: "Hay Villalobos Yeison"
 institucion: "Municipalidad de Corredores"
 materia: "Alcaldía"

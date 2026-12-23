@@ -1,7 +1,7 @@
 ---
 numero: "C-153-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/06/2009"
+fecha: "2009-06-02"
 consultante: "Armando Araya Rodríguez"
 institucion: "Municipalidad de Moravia"
 materia: "Concejo Municipal"

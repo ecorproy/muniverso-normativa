@@ -1,7 +1,7 @@
 ---
 numero: "C-074-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/05/2026"
+fecha: "2026-05-12"
 consultante: "Villar Bonilla Kathya"
 institucion: "Sistema de Emergencias 911"
 materia: "Empleo público municipal"

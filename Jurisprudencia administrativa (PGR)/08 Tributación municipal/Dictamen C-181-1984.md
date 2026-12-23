@@ -1,7 +1,7 @@
 ---
 numero: "C-181-1984"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/05/1984"
+fecha: "1984-05-22"
 consultante: "Segura C. Arístides"
 institucion: "Municipalidad de San José"
 materia: "Tributación municipal"

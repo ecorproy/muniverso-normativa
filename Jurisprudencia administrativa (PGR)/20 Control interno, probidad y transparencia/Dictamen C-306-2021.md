@@ -1,7 +1,7 @@
 ---
 numero: "C-306-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/11/2021"
+fecha: "2021-11-08"
 consultante: "Méndez Mata Rodolfo"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Control interno, probidad y transparencia"

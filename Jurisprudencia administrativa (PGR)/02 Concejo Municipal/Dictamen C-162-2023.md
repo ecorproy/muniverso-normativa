@@ -1,7 +1,7 @@
 ---
 numero: "C-162-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/09/2023"
+fecha: "2023-09-01"
 consultante: "Hernández Mora Marielos y otro"
 institucion: "Municipalidad de Moravia"
 materia: "Concejo Municipal"

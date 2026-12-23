@@ -1,7 +1,7 @@
 ---
 numero: "C-221-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/07/2014"
+fecha: "2014-07-18"
 consultante: "Gerardo Villalobos Leitón"
 institucion: "Municipalidad de Tibás"
 materia: "Ordenamiento territorial y urbanismo"

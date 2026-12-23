@@ -1,7 +1,7 @@
 ---
 numero: "C-298-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/11/2015"
+fecha: "2015-11-03"
 consultante: "Daniela Fallas Porras"
 institucion: "Municipalidad de Tarrazú"
 materia: "Empleo público municipal"

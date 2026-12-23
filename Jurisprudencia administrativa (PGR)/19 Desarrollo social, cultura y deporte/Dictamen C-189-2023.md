@@ -1,7 +1,7 @@
 ---
 numero: "C-189-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/10/2023"
+fecha: "2023-10-10"
 consultante: "Guadamuz Rosales Nayuribe"
 institucion: "Ministerio de Cultura y Juventud"
 materia: "Desarrollo social, cultura y deporte"

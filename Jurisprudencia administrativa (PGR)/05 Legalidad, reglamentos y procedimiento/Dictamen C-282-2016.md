@@ -1,7 +1,7 @@
 ---
 numero: "C-282-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/12/2016"
+fecha: "2016-12-23"
 consultante: "Damaris Ruiz Rojas"
 institucion: "Municipalidad de San Rafael de Heredia"
 materia: "Legalidad, reglamentos y procedimiento"

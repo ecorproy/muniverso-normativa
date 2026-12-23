@@ -1,7 +1,7 @@
 ---
 numero: "C-138-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/04/2020"
+fecha: "2020-04-15"
 consultante: "Vega Vargas José"
 institucion: "Municipalidad de Los Chiles"
 materia: "Empleo público municipal"

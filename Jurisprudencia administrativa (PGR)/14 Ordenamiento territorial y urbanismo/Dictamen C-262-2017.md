@@ -1,7 +1,7 @@
 ---
 numero: "C-262-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/11/2017"
+fecha: "2017-11-13"
 consultante: "Marcia Montes Cantillo"
 institucion: "Ministerio de Economía, Industria y Comercio"
 materia: "Ordenamiento territorial y urbanismo"

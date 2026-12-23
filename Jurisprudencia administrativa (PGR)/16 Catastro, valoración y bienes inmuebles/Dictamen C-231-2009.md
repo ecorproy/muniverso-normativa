@@ -1,7 +1,7 @@
 ---
 numero: "C-231-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/08/2009"
+fecha: "2009-08-26"
 consultante: "Mario Morales Guzmán"
 institucion: "Municipalidad de Aserrí"
 materia: "Catastro, valoración y bienes inmuebles"

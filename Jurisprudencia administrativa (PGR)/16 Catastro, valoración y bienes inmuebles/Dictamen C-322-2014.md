@@ -1,7 +1,7 @@
 ---
 numero: "C-322-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/10/2014"
+fecha: "2014-10-07"
 consultante: "Rosiris Arce Abarca"
 institucion: "Federación Occidental de Municipalidades de Alajuela"
 materia: "Catastro, valoración y bienes inmuebles"

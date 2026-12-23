@@ -1,7 +1,7 @@
 ---
 numero: "MH-DCoP-OF-0338-2026"
 tipo: "Oficio de la Dirección de Contratación Pública (criterio técnico consultivo)"
-fecha: "01/06/2026"
+fecha: "2026-06-01"
 emisor: "Ministerio de Hacienda, Dirección de Contratación Pública"
 consultante: "Comisión Costarricense de Cooperación con la UNESCO"
 materia: "Contratación pública (Ámbito de aplicación)"

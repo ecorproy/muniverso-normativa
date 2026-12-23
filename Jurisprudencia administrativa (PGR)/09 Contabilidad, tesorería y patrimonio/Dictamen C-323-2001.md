@@ -1,7 +1,7 @@
 ---
 numero: "C-323-2001"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/11/2001"
+fecha: "2001-11-26"
 consultante: "Nuria Estela Fallas Mejía"
 institucion: "Municipalidad de Jiménez"
 materia: "Contabilidad, tesorería y patrimonio"

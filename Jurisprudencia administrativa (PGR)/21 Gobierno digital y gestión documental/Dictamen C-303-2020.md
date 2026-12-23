@@ -1,7 +1,7 @@
 ---
 numero: "C-303-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/08/2020"
+fecha: "2020-08-04"
 consultante: "Salas Chaves María del Pilar"
 institucion: "Colegio de Microbiólogos y Químicos Clínicos"
 materia: "Gobierno digital y gestión documental"

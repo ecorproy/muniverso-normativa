@@ -1,7 +1,7 @@
 ---
 numero: "C-259-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/11/2017"
+fecha: "2017-11-09"
 consultante: "Calvo Chaves Asdrúbal y otro"
 institucion: "Municipalidad de Esparza"
 materia: "Ordenamiento territorial y urbanismo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-067-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/04/2018"
+fecha: "2018-04-12"
 consultante: "Arce Delgado Maricruz (Auditora Interna)"
 institucion: "Municipalidad de Atenas"
 materia: "Desarrollo social, cultura y deporte"

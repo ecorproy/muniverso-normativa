@@ -1,7 +1,7 @@
 ---
 numero: "C-246-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/06/2020"
+fecha: "2020-06-26"
 consultante: "Hernández Méndez Mercedes"
 institucion: "Municipalidad de Barva"
 materia: "Autonomía y régimen municipal"

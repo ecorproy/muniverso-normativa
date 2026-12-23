@@ -1,7 +1,7 @@
 ---
 numero: "C-200-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/10/2010"
+fecha: "2010-10-01"
 consultante: "MATI. Karino Alberto Lizano Arias"
 institucion: "Universidad Estatal a Distancia"
 materia: "Código de Trabajo"

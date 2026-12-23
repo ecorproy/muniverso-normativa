@@ -1,7 +1,7 @@
 ---
 numero: "C-046-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/03/2015"
+fecha: "2015-03-06"
 consultante: "Martín Robles Robles"
 institucion: "Instituto Nacional de Fomento Cooperativo"
 materia: "Tributación municipal"

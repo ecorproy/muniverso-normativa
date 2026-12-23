@@ -1,7 +1,7 @@
 ---
 numero: "C-163-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/07/2024"
+fecha: "2024-07-29"
 consultante: "Aguirre Retana Oswaldo"
 institucion: "Instituto sobre Alcoholismo y Farmacodependencia"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

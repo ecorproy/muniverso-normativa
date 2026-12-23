@@ -1,7 +1,7 @@
 ---
 numero: "C-230-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/10/2022"
+fecha: "2022-10-26"
 consultante: "Jiménez Cascante Alfonso"
 institucion: "Municipalidad de Mora"
 materia: "Organización administrativa"

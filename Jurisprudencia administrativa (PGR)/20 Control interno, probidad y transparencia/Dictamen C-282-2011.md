@@ -1,7 +1,7 @@
 ---
 numero: "C-282-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/11/2011"
+fecha: "2011-11-21"
 consultante: "Rodolfo Jugo Romero"
 institucion: "Sistema de Emergencias 911"
 materia: "Control interno, probidad y transparencia"

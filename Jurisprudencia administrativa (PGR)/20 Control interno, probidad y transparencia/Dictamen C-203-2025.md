@@ -1,7 +1,7 @@
 ---
 numero: "C-203-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/10/2025"
+fecha: "2025-10-01"
 consultante: "Soto Hernández Tannya"
 institucion: "Municipalidad de Desamparados"
 materia: "Control interno, probidad y transparencia"

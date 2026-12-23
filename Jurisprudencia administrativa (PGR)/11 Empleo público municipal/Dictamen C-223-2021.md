@@ -1,7 +1,7 @@
 ---
 numero: "C-223-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/08/2021"
+fecha: "2021-08-09"
 consultante: "Meléndez Sánchez David"
 institucion: "Municipalidad de Tibás"
 materia: "Empleo público municipal"

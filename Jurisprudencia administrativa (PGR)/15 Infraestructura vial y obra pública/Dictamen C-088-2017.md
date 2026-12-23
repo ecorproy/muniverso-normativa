@@ -1,7 +1,7 @@
 ---
 numero: "C-088-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/05/2017"
+fecha: "2017-05-02"
 consultante: "Soler Rubio Marcel"
 institucion: "Municipalidad de Montes de Oca"
 materia: "Infraestructura vial y obra pública"

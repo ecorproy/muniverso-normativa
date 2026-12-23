@@ -1,7 +1,7 @@
 ---
 numero: "C-068-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/03/2011"
+fecha: "2011-03-15"
 consultante: "Irma Gómez Vargas"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Contratación pública"

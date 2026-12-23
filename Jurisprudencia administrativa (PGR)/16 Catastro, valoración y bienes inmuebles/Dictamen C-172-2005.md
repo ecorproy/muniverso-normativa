@@ -1,7 +1,7 @@
 ---
 numero: "C-172-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/05/2005"
+fecha: "2005-05-09"
 consultante: "MSc. Percy Rodríguez A."
 institucion: "Municipalidad de Tibás"
 materia: "Catastro, valoración y bienes inmuebles"

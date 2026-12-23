@@ -1,7 +1,7 @@
 ---
 numero: "C-180-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/08/2025"
+fecha: "2025-08-28"
 consultante: "Monge Ortiz Marisol Andrea"
 institucion: "Municipalidad de Buenos Aires"
 materia: "Concejo Municipal"

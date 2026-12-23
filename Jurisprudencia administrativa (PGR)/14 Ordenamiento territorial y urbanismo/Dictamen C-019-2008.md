@@ -1,7 +1,7 @@
 ---
 numero: "C-019-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/01/2008"
+fecha: "2008-01-21"
 consultante: "Luis Quirós Rodríguez"
 institucion: "Ministerio de Ambiente, Energía y Telecomunicaciones"
 materia: "Ordenamiento territorial y urbanismo"

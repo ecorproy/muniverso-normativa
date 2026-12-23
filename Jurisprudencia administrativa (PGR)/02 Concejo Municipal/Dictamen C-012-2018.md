@@ -1,7 +1,7 @@
 ---
 numero: "C-012-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/01/2018"
+fecha: "2018-01-22"
 consultante: "Elizabeth Castillo Cerdas"
 institucion: "Comisión Nacional de Prevención de Riesgos y Atención de Emergencias"
 materia: "Concejo Municipal"

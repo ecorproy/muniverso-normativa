@@ -1,7 +1,7 @@
 ---
 numero: "C-221-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/07/2007"
+fecha: "2007-07-04"
 consultante: "Pedro Pablo Quirós Cortés"
 institucion: "Instituto Costarricense de Electricidad"
 materia: "Código de Trabajo"

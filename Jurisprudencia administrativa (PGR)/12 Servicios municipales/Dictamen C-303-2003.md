@@ -1,7 +1,7 @@
 ---
 numero: "C-303-2003"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/10/2003"
+fecha: "2003-10-06"
 consultante: "Rodolfo Coto Pacheco"
 institucion: "Ministerio de Agricultura y Ganadería"
 materia: "Servicios municipales"

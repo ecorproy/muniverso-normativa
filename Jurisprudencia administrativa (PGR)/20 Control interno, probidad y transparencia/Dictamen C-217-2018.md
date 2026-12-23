@@ -1,7 +1,7 @@
 ---
 numero: "C-217-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/09/2018"
+fecha: "2018-09-05"
 consultante: "Fernández Quesada Gustavo"
 institucion: "Instituto Nacional de Fomento Cooperativo"
 materia: "Control interno, probidad y transparencia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-005-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/01/2019"
+fecha: "2019-01-09"
 consultante: "Calderón Umaña Geiner"
 institucion: "Municipalidad de Parrita"
 materia: "Ordenamiento territorial y urbanismo"

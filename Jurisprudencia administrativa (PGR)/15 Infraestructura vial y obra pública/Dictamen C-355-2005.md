@@ -1,7 +1,7 @@
 ---
 numero: "C-355-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/10/2005"
+fecha: "2005-10-14"
 consultante: "Alejandro Molina Solís"
 institucion: "Consejo Nacional de Vialidad"
 materia: "Infraestructura vial y obra pública"

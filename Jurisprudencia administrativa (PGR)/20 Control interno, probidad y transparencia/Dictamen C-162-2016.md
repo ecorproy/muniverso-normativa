@@ -1,7 +1,7 @@
 ---
 numero: "C-162-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/08/2016"
+fecha: "2016-08-03"
 consultante: "Ivonne Campos Romero"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Control interno, probidad y transparencia"

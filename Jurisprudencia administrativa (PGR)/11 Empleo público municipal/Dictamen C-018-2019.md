@@ -1,7 +1,7 @@
 ---
 numero: "C-018-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/01/2019"
+fecha: "2019-01-23"
 consultante: "Nixon Ureña Guillén"
 institucion: "Municipalidad de San Ramón"
 materia: "Empleo público municipal"

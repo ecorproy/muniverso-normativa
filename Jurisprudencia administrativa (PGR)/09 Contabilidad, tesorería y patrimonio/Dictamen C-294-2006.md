@@ -1,7 +1,7 @@
 ---
 numero: "C-294-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/07/2006"
+fecha: "2006-07-20"
 consultante: "Alberto José Amador Zamora"
 institucion: "Ministerio de Agricultura y Ganadería"
 materia: "Contabilidad, tesorería y patrimonio"

@@ -1,7 +1,7 @@
 ---
 numero: "C-128-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/06/2024"
+fecha: "2024-06-17"
 consultante: "Brenes Rojas Angela María"
 institucion: "Municipalidad de La Unión"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

@@ -1,7 +1,7 @@
 ---
 numero: "C-033-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/02/2015"
+fecha: "2015-02-24"
 consultante: "Huertas Guillén José y otros"
 institucion: "Municipalidad de Oreamuno"
 materia: "Empleo público municipal"

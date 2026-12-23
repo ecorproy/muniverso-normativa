@@ -1,7 +1,7 @@
 ---
 numero: "C-085-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/04/2015"
+fecha: "2015-04-15"
 consultante: "Peters Seevers Ronald"
 institucion: "Instituto del Café"
 materia: "Autonomía y régimen municipal"

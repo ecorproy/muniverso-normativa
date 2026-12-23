@@ -1,7 +1,7 @@
 ---
 numero: "C-186-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/08/2011"
+fecha: "2011-08-08"
 consultante: "Fernando Trejos B."
 institucion: "Municipalidad de Montes de Oca"
 materia: "Legalidad, reglamentos y procedimiento"

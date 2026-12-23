@@ -1,7 +1,7 @@
 ---
 numero: "C-155-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/06/2019"
+fecha: "2019-06-07"
 consultante: "Madriz Mora Gerardina Iriabel"
 institucion: "Municipalidad de Osa"
 materia: "Infraestructura vial y obra pública"

@@ -1,7 +1,7 @@
 ---
 numero: "C-284-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/12/2024"
+fecha: "2024-12-09"
 consultante: "Villalobos Hernández Omar"
 institucion: "Municipalidad de Orotina"
 materia: "Planificación y participación ciudadana"

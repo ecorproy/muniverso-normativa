@@ -1,7 +1,7 @@
 ---
 numero: "C-208-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/08/2015"
+fecha: "2015-08-06"
 consultante: "Lic. Carlos Segnini Villalobos"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Infraestructura vial y obra pública"

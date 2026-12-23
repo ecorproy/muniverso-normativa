@@ -1,7 +1,7 @@
 ---
 numero: "C-056-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/02/2014"
+fecha: "2014-02-26"
 consultante: "Ruiz Rojas Damaris"
 institucion: "Municipalidad de San Rafael de Heredia"
 materia: "Legalidad, reglamentos y procedimiento"

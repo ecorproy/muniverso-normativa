@@ -1,7 +1,7 @@
 ---
 numero: "C-093-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/05/2022"
+fecha: "2022-05-04"
 consultante: "Méndez Mata Rodolfo"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Infraestructura vial y obra pública"

@@ -1,7 +1,7 @@
 ---
 numero: "C-107-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/04/2019"
+fecha: "2019-04-09"
 consultante: "Barrantes Rivera Jorge Arturo"
 institucion: "Junta de Desarrollo Regional de la Zona Sur"
 materia: "Gobierno digital y gestión documental"

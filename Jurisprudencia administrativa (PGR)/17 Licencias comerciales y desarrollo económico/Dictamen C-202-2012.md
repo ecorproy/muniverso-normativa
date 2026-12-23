@@ -1,7 +1,7 @@
 ---
 numero: "C-202-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/08/2012"
+fecha: "2012-08-21"
 consultante: "Campos Campos Hannia Alejandra"
 institucion: "Municipalidad de Coto Brus"
 materia: "Licencias comerciales y desarrollo económico"

@@ -1,7 +1,7 @@
 ---
 numero: "C-373-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/10/2014"
+fecha: "2014-10-31"
 consultante: "Herrera Sánchez Leonardo"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Catastro, valoración y bienes inmuebles"

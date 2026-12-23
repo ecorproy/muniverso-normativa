@@ -1,7 +1,7 @@
 ---
 numero: "C-132-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/05/2019"
+fecha: "2019-05-14"
 consultante: "Patricia Bolaños Murillo"
 institucion: "Municipalidad de Quepos"
 materia: "Ordenamiento territorial y urbanismo"

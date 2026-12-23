@@ -1,7 +1,7 @@
 ---
 numero: "C-123-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/06/2022"
+fecha: "2022-06-01"
 consultante: "Tinoco Arnoldo André"
 institucion: "Ministerio de Relaciones Exteriores"
 materia: "Empleo público municipal"

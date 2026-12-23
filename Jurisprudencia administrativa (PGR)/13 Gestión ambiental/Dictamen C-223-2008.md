@@ -1,7 +1,7 @@
 ---
 numero: "C-223-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/06/2008"
+fecha: "2008-06-25"
 consultante: "Angélica Madrigal Palacios"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Gestión ambiental"

@@ -1,7 +1,7 @@
 ---
 numero: "C-043-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/03/2024"
+fecha: "2024-03-11"
 consultante: "Hay Quesada Sucetty"
 institucion: "Municipalidad de Corredores"
 materia: "Ordenamiento territorial y urbanismo"

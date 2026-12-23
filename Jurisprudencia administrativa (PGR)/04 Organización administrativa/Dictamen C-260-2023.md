@@ -1,7 +1,7 @@
 ---
 numero: "C-260-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/12/2023"
+fecha: "2023-12-08"
 consultante: "Herrera Rodríguez Erick"
 institucion: "INS Servicios"
 materia: "Organización administrativa"

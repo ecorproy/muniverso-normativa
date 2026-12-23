@@ -1,7 +1,7 @@
 ---
 numero: "C-322-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/12/2017"
+fecha: "2017-12-22"
 consultante: "Roxana Chinchilla Fallas"
 institucion: "Municipalidad de Poás"
 materia: "Concejo Municipal"

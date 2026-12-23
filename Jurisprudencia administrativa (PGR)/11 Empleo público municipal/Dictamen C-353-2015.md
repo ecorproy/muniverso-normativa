@@ -1,7 +1,7 @@
 ---
 numero: "C-353-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/12/2015"
+fecha: "2015-12-16"
 consultante: "Antonio Araya Madrigal"
 institucion: "Fondo de Apoyo para la Educación Superior y Técnica del Puntarenense"
 materia: "Empleo público municipal"

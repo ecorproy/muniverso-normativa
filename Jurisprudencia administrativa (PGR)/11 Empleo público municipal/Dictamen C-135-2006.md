@@ -1,7 +1,7 @@
 ---
 numero: "C-135-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/04/2006"
+fecha: "2006-04-03"
 consultante: "Antonio Ayales"
 institucion: "Asamblea Legislativa"
 materia: "Empleo público municipal"

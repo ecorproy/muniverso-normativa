@@ -1,7 +1,7 @@
 ---
 numero: "C-331-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/12/2018"
+fecha: "2018-12-20"
 consultante: "Gatgens Gómez José Alberto"
 institucion: "Colegio de Farmacéuticos de Costa Rica"
 materia: "Código de Trabajo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-084-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/04/2015"
+fecha: "2015-04-15"
 consultante: "Lilliam González Castro"
 institucion: "Colegio de Licenciados y Profesores en Letras, Filosofía, Ciencias y Artes"
 materia: "Legalidad, reglamentos y procedimiento"

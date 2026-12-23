@@ -1,7 +1,7 @@
 ---
 numero: "C-164-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/07/2011"
+fecha: "2011-07-11"
 consultante: "Carlos Alberto Halabi Fauaz"
 institucion: "Municipalidad de Cartago"
 materia: "Autonomía y régimen municipal"

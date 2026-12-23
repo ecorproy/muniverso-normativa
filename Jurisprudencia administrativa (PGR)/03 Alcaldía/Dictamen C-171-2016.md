@@ -1,7 +1,7 @@
 ---
 numero: "C-171-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/08/2016"
+fecha: "2016-08-16"
 consultante: "López Gutiérrez María Rosa"
 institucion: "Municipalidad de Santa Cruz"
 materia: "Alcaldía"

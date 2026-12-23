@@ -1,7 +1,7 @@
 ---
 numero: "C-157-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/06/2015"
+fecha: "2015-06-19"
 consultante: "Barrantes Castro Luis Antonio"
 institucion: "Federación Occidental de Municipalidades de Alajuela"
 materia: "Autonomía y régimen municipal"

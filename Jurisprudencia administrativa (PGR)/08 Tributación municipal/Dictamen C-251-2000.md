@@ -1,7 +1,7 @@
 ---
 numero: "C-251-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/10/2000"
+fecha: "2000-10-11"
 consultante: "Guillermo Hernández Ramírez"
 institucion: "Centro de Inteligencia Conjunto Antidrogas"
 materia: "Tributación municipal"

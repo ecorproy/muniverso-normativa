@@ -1,7 +1,7 @@
 ---
 numero: "C-281-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/07/2020"
+fecha: "2020-07-15"
 consultante: "Villegas Valverde Elián"
 institucion: "Ministerio de Hacienda"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

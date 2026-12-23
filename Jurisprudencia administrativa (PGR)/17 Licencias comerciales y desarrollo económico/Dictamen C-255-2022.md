@@ -1,7 +1,7 @@
 ---
 numero: "C-255-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/11/2022"
+fecha: "2022-11-20"
 consultante: "Cruz Méndez Widman"
 institucion: "Instituto Costarricense de Puertos del Pacífico"
 materia: "Licencias comerciales y desarrollo económico"

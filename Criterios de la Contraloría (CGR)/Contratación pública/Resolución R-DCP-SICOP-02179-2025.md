@@ -1,7 +1,7 @@
 ---
 numero: "Resolución R-DCP-SICOP-02179-2025"
 tipo: "Resolución de la Contraloría General de la República (recurso de apelación, admisibilidad)"
-fecha: "18/11/2025"
+fecha: "2025-11-18"
 emisor: "División de Contratación Pública"
 consultante: "Apelante (consorcio oferente)"
 institucion: "Benemérito Cuerpo de Bomberos de Costa Rica"

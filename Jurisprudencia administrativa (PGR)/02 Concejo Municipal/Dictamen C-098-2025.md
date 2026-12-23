@@ -1,7 +1,7 @@
 ---
 numero: "C-098-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/05/2025"
+fecha: "2025-05-26"
 consultante: "Hay Villalobos Yeison"
 institucion: "Municipalidad de Corredores"
 materia: "Concejo Municipal"

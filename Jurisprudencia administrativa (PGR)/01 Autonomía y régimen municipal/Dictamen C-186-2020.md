@@ -1,7 +1,7 @@
 ---
 numero: "C-186-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/05/2020"
+fecha: "2020-05-22"
 consultante: "Porras Arguedas Karen"
 institucion: "Unión Nacional de Gobiernos Locales"
 materia: "Autonomía y régimen municipal"

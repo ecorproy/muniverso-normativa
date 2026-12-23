@@ -1,7 +1,7 @@
 ---
 numero: "C-152-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/06/2012"
+fecha: "2012-06-19"
 consultante: "Alonso Rodríguez Vargas"
 institucion: "Municipalidad de Barva"
 materia: "Ordenamiento territorial y urbanismo"

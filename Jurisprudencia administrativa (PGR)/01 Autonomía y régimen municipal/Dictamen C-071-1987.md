@@ -1,7 +1,7 @@
 ---
 numero: "C-071-1987"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/03/1987"
+fecha: "1987-03-31"
 consultante: "Marvin Rodríguez Varela"
 institucion: "Municipalidad de Nicoya"
 materia: "Autonomía y régimen municipal"

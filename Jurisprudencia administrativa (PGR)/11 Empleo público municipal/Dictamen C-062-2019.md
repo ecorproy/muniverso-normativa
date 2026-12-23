@@ -1,7 +1,7 @@
 ---
 numero: "C-062-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/03/2019"
+fecha: "2019-03-07"
 consultante: "Carlos Cabezas Alvarado"
 institucion: "INS Valores Puesto de Bolsa S.A."
 materia: "Empleo público municipal"

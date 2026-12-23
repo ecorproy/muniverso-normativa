@@ -1,7 +1,7 @@
 ---
 numero: "C-140-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/06/2018"
+fecha: "2018-06-14"
 consultante: "Roberto Zoch Gutiérrez"
 institucion: "Municipalidad de Moravia"
 materia: "Desarrollo social, cultura y deporte"

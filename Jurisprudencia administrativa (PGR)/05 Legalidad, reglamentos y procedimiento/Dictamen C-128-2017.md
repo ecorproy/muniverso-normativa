@@ -1,7 +1,7 @@
 ---
 numero: "C-128-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/06/2017"
+fecha: "2017-06-12"
 consultante: "Sr. Pio Alejandro Coto Avendaño"
 institucion: "Comisión Nacional de Asuntos Indígenas"
 materia: "Legalidad, reglamentos y procedimiento"

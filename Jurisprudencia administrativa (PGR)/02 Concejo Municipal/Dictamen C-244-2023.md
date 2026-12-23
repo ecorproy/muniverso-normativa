@@ -1,7 +1,7 @@
 ---
 numero: "C-244-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/11/2023"
+fecha: "2023-11-27"
 consultante: "Soto Leitón Douglas"
 institucion: "Banco de Costa Rica"
 materia: "Concejo Municipal"

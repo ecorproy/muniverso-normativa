@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-SAF-0097-2017"
 tipo: "Criterios y pronunciamientos"
-fecha: "06/02/2017"
+fecha: "2017-02-06"
 publicacion: "09/02/2017"
 emisor: "Contraloría General de la República, AREA FISC. SIST.  ADM. FINAN. DE LA REP."
 institucion: "JUZGADO DE TRABAJO II CIRCUITO JUDICIAL DE SAN JOSE"
@@ -10,6 +10,7 @@ asunto: "MANDAMIENTO JUDICIAL PARA NO CURSAR PRESUPUESTO EN ATENCION A PROCESO 0
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2017/SIGYD_D/SIGYD_D_2017001938.pdf"
 sigyd: "SIGYD_D_2017001938"
 corriente: "criterio general"
+clase: "criterio"
 descargado: "2026-12-21"
 ---
 # Criterios y pronunciamientos DFOE-SAF-0097-2017 de la Contraloría General de la República

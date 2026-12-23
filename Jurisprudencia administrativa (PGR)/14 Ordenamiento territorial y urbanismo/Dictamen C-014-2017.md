@@ -1,7 +1,7 @@
 ---
 numero: "C-014-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/01/2017"
+fecha: "2017-01-25"
 consultante: "Carlos E. Cascante Gutiérrez"
 institucion: "Municipalidad de Carrillo"
 materia: "Ordenamiento territorial y urbanismo"

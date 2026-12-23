@@ -1,7 +1,7 @@
 ---
 numero: "C-195-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/05/2020"
+fecha: "2020-05-26"
 consultante: "Delgado Negrini Luis Fernando"
 institucion: "Instituto de Fomento y Asesoría Municipal"
 materia: "Tributación municipal"

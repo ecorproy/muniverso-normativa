@@ -1,7 +1,7 @@
 ---
 numero: "C-226-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/11/2025"
+fecha: "2025-11-18"
 consultante: "André Tinoco Arnoldo"
 institucion: "Ministerio de Relaciones Exteriores"
 materia: "Empleo público municipal"

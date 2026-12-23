@@ -1,7 +1,7 @@
 ---
 numero: "C-178-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/08/2022"
+fecha: "2022-08-23"
 consultante: "Trigueros Vega Allan"
 institucion: "Sistema Nacional de Radio y Televisión Cultural"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-019-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/01/2022"
+fecha: "2022-01-31"
 consultante: "Sánchez Arias Carlos"
 institucion: "Instituto Nacional de Seguros"
 materia: "Empleo público municipal"

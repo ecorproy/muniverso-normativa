@@ -1,7 +1,7 @@
 ---
 numero: "C-154-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/07/2025"
+fecha: "2025-07-14"
 consultante: "Hernández Ruiz Maricela"
 institucion: "Instituto de Fomento y Asesoría Municipal"
 materia: "Autonomía y régimen municipal"

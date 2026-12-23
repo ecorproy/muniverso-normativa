@@ -1,7 +1,7 @@
 ---
 numero: "C-098-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/03/2014"
+fecha: "2014-03-21"
 consultante: "Corrales Blanco Vera Violeta"
 institucion: "Municipalidad de Pérez Zeledón"
 materia: "Empleo público municipal"

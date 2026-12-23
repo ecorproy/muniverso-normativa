@@ -1,7 +1,7 @@
 ---
 numero: "MH-DCoP-OF-0260-2026"
 tipo: "Oficio de la Dirección de Contratación Pública (criterio técnico consultivo)"
-fecha: "21/04/2026"
+fecha: "2026-04-21"
 emisor: "Ministerio de Hacienda, Dirección de Contratación Pública"
 consultante: "Trigas Sociedad Anónima"
 materia: "Contratación pública (Convenios marco)"

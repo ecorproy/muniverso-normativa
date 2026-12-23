@@ -1,7 +1,7 @@
 ---
 numero: "C-289-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/11/2018"
+fecha: "2018-11-12"
 consultante: "Corrales Salas Juan Carlos"
 institucion: "Banco Nacional de Costa Rica"
 materia: "Contabilidad, tesorería y patrimonio"

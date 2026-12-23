@@ -1,7 +1,7 @@
 ---
 numero: "C-309-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/12/2018"
+fecha: "2018-12-12"
 consultante: "Villalobos Campos Sheirys"
 institucion: "Municipalidad de San Isidro de Heredia"
 materia: "Concejo Municipal"

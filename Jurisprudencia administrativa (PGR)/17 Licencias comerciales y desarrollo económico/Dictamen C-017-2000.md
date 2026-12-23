@@ -1,7 +1,7 @@
 ---
 numero: "C-017-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/01/2000"
+fecha: "2000-01-31"
 consultante: "Carlos Castro Arias"
 institucion: "Ministerio de Gobernación y Policía"
 materia: "Licencias comerciales y desarrollo económico"

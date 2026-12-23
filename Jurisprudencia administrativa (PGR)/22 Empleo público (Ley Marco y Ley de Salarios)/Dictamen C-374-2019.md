@@ -1,7 +1,7 @@
 ---
 numero: "C-374-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/12/2019"
+fecha: "2019-12-17"
 consultante: "García González Roberth"
 institucion: "Poder Judicial"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

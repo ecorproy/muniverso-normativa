@@ -1,7 +1,7 @@
 ---
 numero: "C-143-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/07/2024"
+fecha: "2024-07-15"
 consultante: "Campos Valverde Gerald"
 institucion: "Ministerio de Justicia y Paz"
 materia: "Presupuesto municipal"

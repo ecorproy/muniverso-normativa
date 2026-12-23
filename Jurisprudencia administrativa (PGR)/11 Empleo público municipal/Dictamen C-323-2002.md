@@ -1,7 +1,7 @@
 ---
 numero: "C-323-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/12/2002"
+fecha: "2002-12-03"
 consultante: "Kattia Sequeira Muñoz"
 institucion: "Ministerio de Seguridad Pública"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-023-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/02/2021"
+fecha: "2021-02-01"
 consultante: "Durán Salvatierra Sylvie"
 institucion: "Ministerio de Cultura y Juventud"
 materia: "Desarrollo social, cultura y deporte"

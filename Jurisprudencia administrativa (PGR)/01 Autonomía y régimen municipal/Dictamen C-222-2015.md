@@ -1,7 +1,7 @@
 ---
 numero: "C-222-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/08/2015"
+fecha: "2015-08-14"
 consultante: "Donaldo Castañeda Avellán"
 institucion: "Municipalidad de Liberia"
 materia: "Autonomía y régimen municipal"

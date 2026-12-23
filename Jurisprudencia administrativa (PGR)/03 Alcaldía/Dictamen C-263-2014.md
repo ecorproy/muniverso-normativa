@@ -1,7 +1,7 @@
 ---
 numero: "C-263-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/08/2014"
+fecha: "2014-08-21"
 consultante: "Cole De León Alberto"
 institucion: "Municipalidad de Osa"
 materia: "Alcaldía"

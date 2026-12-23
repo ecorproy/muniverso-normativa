@@ -1,7 +1,7 @@
 ---
 numero: "C-065-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/03/2025"
+fecha: "2025-03-24"
 consultante: "Rojas Fernández Donald"
 institucion: "Instituto Costarricense del Deporte y la Recreación"
 materia: "Desarrollo social, cultura y deporte"

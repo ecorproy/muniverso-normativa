@@ -1,7 +1,7 @@
 ---
 numero: "C-002-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/01/2025"
+fecha: "2025-01-07"
 consultante: "Alan Corea Luis Alonso"
 institucion: "Municipalidad de La Cruz"
 materia: "Legalidad, reglamentos y procedimiento"

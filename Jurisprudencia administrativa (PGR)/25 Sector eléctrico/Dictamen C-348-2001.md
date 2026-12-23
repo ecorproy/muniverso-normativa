@@ -1,7 +1,7 @@
 ---
 numero: "C-348-2001"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/12/2001"
+fecha: "2001-12-17"
 consultante: "Leonel Fonseca Cubillo"
 institucion: "Autoridad Reguladora de los Servicios Públicos"
 materia: "Sector eléctrico"

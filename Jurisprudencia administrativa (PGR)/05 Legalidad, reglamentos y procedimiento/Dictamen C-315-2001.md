@@ -1,7 +1,7 @@
 ---
 numero: "C-315-2001"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/11/2001"
+fecha: "2001-11-16"
 consultante: "Eulogio Domínguez Vargas"
 institucion: "Municipalidad de Montes de Oca"
 materia: "Legalidad, reglamentos y procedimiento"

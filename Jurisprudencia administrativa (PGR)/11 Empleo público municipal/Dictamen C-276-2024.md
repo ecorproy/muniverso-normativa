@@ -1,7 +1,7 @@
 ---
 numero: "C-276-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/11/2024"
+fecha: "2024-11-25"
 consultante: "López Obregón Aura Yamilet"
 institucion: "Municipalidad de Upala"
 materia: "Empleo público municipal"

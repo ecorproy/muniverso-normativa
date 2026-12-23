@@ -1,7 +1,7 @@
 ---
 numero: "C-013-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/01/2006"
+fecha: "2006-01-16"
 consultante: "William Villalobos Umaña"
 institucion: "Banco Popular y Desarrollo Comunal"
 materia: "Contratación pública"

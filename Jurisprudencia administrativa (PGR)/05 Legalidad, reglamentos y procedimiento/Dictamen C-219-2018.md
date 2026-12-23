@@ -1,7 +1,7 @@
 ---
 numero: "C-219-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/09/2018"
+fecha: "2018-09-07"
 consultante: "Ramírez Cortés Luis"
 institucion: "Refinadora Costarricense de Petróleo"
 materia: "Legalidad, reglamentos y procedimiento"

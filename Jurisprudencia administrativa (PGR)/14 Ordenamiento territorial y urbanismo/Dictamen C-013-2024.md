@@ -1,7 +1,7 @@
 ---
 numero: "C-013-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/02/2024"
+fecha: "2024-02-02"
 consultante: "Calvo Coto Cindy"
 institucion: "Consejo de Seguridad Vial"
 materia: "Ordenamiento territorial y urbanismo"

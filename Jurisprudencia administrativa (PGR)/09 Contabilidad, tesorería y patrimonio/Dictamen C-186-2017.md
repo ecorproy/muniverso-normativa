@@ -1,7 +1,7 @@
 ---
 numero: "C-186-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/08/2017"
+fecha: "2017-08-10"
 consultante: "Jose Manuel Ulate Avendaño"
 institucion: "Concejo Municipal de Heredia"
 materia: "Contabilidad, tesorería y patrimonio"

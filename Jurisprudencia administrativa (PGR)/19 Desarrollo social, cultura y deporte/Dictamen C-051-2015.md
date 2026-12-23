@@ -1,7 +1,7 @@
 ---
 numero: "C-051-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/03/2015"
+fecha: "2015-03-06"
 consultante: "Ugalde Rojas Ronald"
 institucion: "Municipalidad de Poás"
 materia: "Desarrollo social, cultura y deporte"

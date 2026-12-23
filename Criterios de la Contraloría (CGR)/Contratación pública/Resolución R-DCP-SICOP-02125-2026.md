@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-02125-2026"
 tipo: "Resolución de la División de Contratación Pública (diligencias de adición y aclaración)"
-fecha: "19/11/2026"
+fecha: "2026-11-19"
 hora: "14:53"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Consejo Nacional de Vialidad"

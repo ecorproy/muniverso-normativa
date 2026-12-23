@@ -1,7 +1,7 @@
 ---
 numero: "C-105-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/03/2014"
+fecha: "2014-03-24"
 consultante: "González Salazar Mario"
 institucion: "Municipalidad de Santa Bárbara"
 materia: "Legalidad, reglamentos y procedimiento"

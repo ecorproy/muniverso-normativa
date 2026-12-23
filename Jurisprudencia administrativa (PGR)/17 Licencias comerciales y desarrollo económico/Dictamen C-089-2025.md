@@ -1,7 +1,7 @@
 ---
 numero: "C-089-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/05/2025"
+fecha: "2025-05-12"
 consultante: "Wing Chin Sucy"
 institucion: "Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica"
 materia: "Licencias comerciales y desarrollo económico"

@@ -1,7 +1,7 @@
 ---
 numero: "C-116-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/07/2026"
+fecha: "2026-07-20"
 consultante: "Sandí Morales Janice Patricia"
 institucion: "Asamblea Legislativa"
 materia: "Control interno, probidad y transparencia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-313-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/09/2008"
+fecha: "2008-09-10"
 consultante: "Luis Rafael Núñez Bohórquez"
 institucion: "Museo Histórico Rafael Ángel Calderón Guardia"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-017-1995"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/01/1995"
+fecha: "1995-01-16"
 consultante: "Vicente Bruno Salazar"
 institucion: "Municipalidad de Montes de Oca"
 materia: "Seguridad y gestión del riesgo"

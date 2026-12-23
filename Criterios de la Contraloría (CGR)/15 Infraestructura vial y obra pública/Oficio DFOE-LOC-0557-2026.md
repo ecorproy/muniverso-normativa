@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-LOC-0557 (05391)-2026"
 tipo: "Criterio de la Contraloría General de la República (oficio)"
-fecha: "04/05/2026"
+fecha: "2026-05-04"
 emisor: "División de Fiscalización Operativa y Evaluativa, Área de Fiscalización para el Desarrollo Local"
 consultante: "Alcaldía"
 institucion: "Municipalidad de Esparza"

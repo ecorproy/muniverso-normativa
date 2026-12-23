@@ -1,7 +1,7 @@
 ---
 numero: "C-082-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/05/2013"
+fecha: "2013-05-17"
 consultante: "Durán Sánchez Nancy"
 institucion: "Municipalidad de Acosta"
 materia: "Concejo Municipal"

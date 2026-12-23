@@ -1,7 +1,7 @@
 ---
 numero: "C-137-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/06/2025"
+fecha: "2025-06-30"
 consultante: "Luna Alfaro Marlen"
 institucion: "Instituto de Fomento y Asesoría Municipal"
 materia: "Autonomía y régimen municipal"

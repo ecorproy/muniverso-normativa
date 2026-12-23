@@ -1,7 +1,7 @@
 ---
 numero: "C-189-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/08/2012"
+fecha: "2012-08-06"
 consultante: "Sevilla Mora Allan P."
 institucion: "Municipalidad de Curridabat"
 materia: "Planificación y participación ciudadana"

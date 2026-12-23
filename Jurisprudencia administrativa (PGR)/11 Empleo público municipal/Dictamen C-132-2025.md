@@ -1,7 +1,7 @@
 ---
 numero: "C-132-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/06/2025"
+fecha: "2025-06-23"
 consultante: "Calvo Coto Carlos"
 institucion: "Dirección General de Registro Civil"
 materia: "Empleo público municipal"

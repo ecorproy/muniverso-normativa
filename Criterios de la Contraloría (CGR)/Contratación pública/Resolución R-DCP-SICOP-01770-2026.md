@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-01770-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de objeción)"
-fecha: "02/10/2026"
+fecha: "2026-10-02"
 hora: "13:53"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Caja Costarricense de Seguro Social"

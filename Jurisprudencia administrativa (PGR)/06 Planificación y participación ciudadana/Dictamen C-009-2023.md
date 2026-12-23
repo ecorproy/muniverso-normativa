@@ -1,7 +1,7 @@
 ---
 numero: "C-009-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/01/2023"
+fecha: "2023-01-30"
 consultante: "Fonseca González Lidiette"
 institucion: "Colegio de Farmacéuticos de Costa Rica"
 materia: "Planificación y participación ciudadana"

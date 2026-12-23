@@ -1,7 +1,7 @@
 ---
 numero: "C-161-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/07/2018"
+fecha: "2018-07-11"
 consultante: "Gamboa Flores Róger"
 institucion: "Municipalidad de Abangares"
 materia: "Infraestructura vial y obra pública"

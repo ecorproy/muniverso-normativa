@@ -1,7 +1,7 @@
 ---
 numero: "C-149-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/04/2020"
+fecha: "2020-04-23"
 consultante: "Oviedo Chavarría Gioconda"
 institucion: "Municipalidad de Puntarenas"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

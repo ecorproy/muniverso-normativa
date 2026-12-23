@@ -1,7 +1,7 @@
 ---
 numero: "C-134-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/04/2020"
+fecha: "2020-04-13"
 consultante: "Vargas Aguilar Gabriela"
 institucion: "Municipalidad de Santo Domingo"
 materia: "Organización administrativa"

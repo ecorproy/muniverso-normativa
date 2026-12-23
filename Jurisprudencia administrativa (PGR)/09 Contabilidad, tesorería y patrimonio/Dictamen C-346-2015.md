@@ -1,7 +1,7 @@
 ---
 numero: "C-346-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/12/2015"
+fecha: "2015-12-11"
 consultante: "Asdrúbal Calvo Chaves"
 institucion: "Municipalidad de Esparza"
 materia: "Contabilidad, tesorería y patrimonio"

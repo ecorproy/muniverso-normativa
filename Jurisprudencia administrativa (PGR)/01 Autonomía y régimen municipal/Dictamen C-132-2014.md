@@ -1,7 +1,7 @@
 ---
 numero: "C-132-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/04/2014"
+fecha: "2014-04-23"
 consultante: "Xenia Lozano Mackay"
 institucion: "Federación Occidental de Municipalidades de Alajuela"
 materia: "Autonomía y régimen municipal"

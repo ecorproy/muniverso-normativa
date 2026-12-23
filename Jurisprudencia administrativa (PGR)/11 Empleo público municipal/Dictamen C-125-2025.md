@@ -1,7 +1,7 @@
 ---
 numero: "C-125-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/06/2025"
+fecha: "2025-06-18"
 consultante: "Calvo Coto Carlos Eduardo"
 institucion: "Dirección General de Servicio Civil"
 materia: "Empleo público municipal"

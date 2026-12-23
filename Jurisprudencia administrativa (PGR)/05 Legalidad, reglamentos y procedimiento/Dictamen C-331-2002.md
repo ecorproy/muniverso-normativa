@@ -1,7 +1,7 @@
 ---
 numero: "C-331-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/12/2002"
+fecha: "2002-12-05"
 consultante: "Jorge Walter Bolaños Rojas"
 institucion: "Ministerio de Hacienda"
 materia: "Legalidad, reglamentos y procedimiento"

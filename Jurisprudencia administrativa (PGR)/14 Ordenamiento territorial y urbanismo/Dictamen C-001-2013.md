@@ -1,7 +1,7 @@
 ---
 numero: "C-001-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/01/2013"
+fecha: "2013-01-09"
 consultante: "Elizondo Cordero Marvin"
 institucion: "Municipalidad de Garabito"
 materia: "Ordenamiento territorial y urbanismo"

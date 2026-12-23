@@ -1,7 +1,7 @@
 ---
 numero: "C-267-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/11/2017"
+fecha: "2017-11-14"
 consultante: "Molina Murillo Minor"
 institucion: "Municipalidad de Grecia"
 materia: "Servicios municipales"

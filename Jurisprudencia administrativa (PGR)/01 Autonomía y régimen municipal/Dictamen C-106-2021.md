@@ -1,7 +1,7 @@
 ---
 numero: "C-106-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/04/2021"
+fecha: "2021-04-19"
 consultante: "Osejo Villegas Mike"
 institucion: "Instituto de Fomento y Asesoría Municipal"
 materia: "Autonomía y régimen municipal"

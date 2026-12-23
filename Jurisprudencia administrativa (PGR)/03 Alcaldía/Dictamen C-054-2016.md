@@ -1,7 +1,7 @@
 ---
 numero: "C-054-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/03/2016"
+fecha: "2016-03-11"
 consultante: "Ileana Acuña Jarquín"
 institucion: "Municipalidad de San José"
 materia: "Alcaldía"

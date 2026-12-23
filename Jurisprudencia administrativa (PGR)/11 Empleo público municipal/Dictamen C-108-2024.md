@@ -1,7 +1,7 @@
 ---
 numero: "C-108-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/06/2024"
+fecha: "2024-06-03"
 consultante: "Ávila Jarquín Carlos"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Empleo público municipal"

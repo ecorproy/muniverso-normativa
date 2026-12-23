@@ -1,7 +1,7 @@
 ---
 numero: "C-340-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/12/2015"
+fecha: "2015-12-09"
 consultante: "Lic. Alexis Campos Núñez"
 institucion: "Colegio de Cirujanos Dentistas"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-108-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/03/2014"
+fecha: "2014-03-28"
 consultante: "Ríos Abarca Mario"
 institucion: "Municipalidad de Garabito"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-006-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/01/2022"
+fecha: "2022-01-11"
 consultante: "Cruz Jiménez Jimmy"
 institucion: "Municipalidad de Curridabat"
 materia: "Catastro, valoración y bienes inmuebles"

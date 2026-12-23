@@ -1,7 +1,7 @@
 ---
 numero: "C-293-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/12/2017"
+fecha: "2017-12-11"
 consultante: "Quirós Mora César E."
 institucion: "Consejo de Seguridad Vial"
 materia: "Control interno, probidad y transparencia"

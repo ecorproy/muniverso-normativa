@@ -1,7 +1,7 @@
 ---
 numero: "C-054-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/03/2018"
+fecha: "2018-03-23"
 consultante: "Ann Mc Kinley Meza"
 institucion: "Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica"
 materia: "Empleo público municipal"

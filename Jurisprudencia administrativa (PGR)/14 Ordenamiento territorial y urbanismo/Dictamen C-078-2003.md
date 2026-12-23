@@ -1,7 +1,7 @@
 ---
 numero: "C-078-2003"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/03/2003"
+fecha: "2003-03-19"
 consultante: "Sahid Salazar Castro"
 institucion: "Municipalidad de Goicoechea"
 materia: "Ordenamiento territorial y urbanismo"

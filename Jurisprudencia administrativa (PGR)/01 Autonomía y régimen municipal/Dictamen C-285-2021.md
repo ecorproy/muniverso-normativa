@@ -1,7 +1,7 @@
 ---
 numero: "C-285-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/10/2021"
+fecha: "2021-10-04"
 consultante: "Rosales Contreras José Yorjani"
 institucion: "Municipalidad de Santa Cruz"
 materia: "Autonomía y régimen municipal"

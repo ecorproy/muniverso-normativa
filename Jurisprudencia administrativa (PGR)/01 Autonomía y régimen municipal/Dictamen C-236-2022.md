@@ -1,7 +1,7 @@
 ---
 numero: "C-236-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/10/2022"
+fecha: "2022-10-31"
 consultante: "Quirós Alvarez Yariela"
 institucion: "Patronato Nacional de la Infancia"
 materia: "Autonomía y régimen municipal"

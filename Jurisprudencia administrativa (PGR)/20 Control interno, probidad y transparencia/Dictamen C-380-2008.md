@@ -1,7 +1,7 @@
 ---
 numero: "C-380-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/10/2008"
+fecha: "2008-10-21"
 consultante: "Manuel Enrique Castillo Oreamuno"
 institucion: "Municipalidad de Curridabat"
 materia: "Control interno, probidad y transparencia"

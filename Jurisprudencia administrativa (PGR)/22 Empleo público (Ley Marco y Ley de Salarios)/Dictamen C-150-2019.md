@@ -1,7 +1,7 @@
 ---
 numero: "C-150-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/05/2019"
+fecha: "2019-05-30"
 consultante: "Néstor Solís Bonilla"
 institucion: "Banco de Costa Rica"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

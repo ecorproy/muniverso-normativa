@@ -1,7 +1,7 @@
 ---
 numero: "C-094-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/05/2023"
+fecha: "2023-05-08"
 consultante: "Araya Esquivel Mónica"
 institucion: "Instituto Nacional de Seguros"
 materia: "Concejo Municipal"

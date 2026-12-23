@@ -1,7 +1,7 @@
 ---
 numero: "C-136-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/04/2020"
+fecha: "2020-04-15"
 consultante: "Zoch Gutiérrez Roberto"
 institucion: "Municipalidad de Moravia"
 materia: "Concejo Municipal"

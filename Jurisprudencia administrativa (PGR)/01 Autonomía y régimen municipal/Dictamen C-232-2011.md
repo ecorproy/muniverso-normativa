@@ -1,7 +1,7 @@
 ---
 numero: "C-232-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/09/2011"
+fecha: "2011-09-16"
 consultante: "Guiselle Piedra Alvarez"
 institucion: "Municipalidad de Guatuso"
 materia: "Autonomía y régimen municipal"

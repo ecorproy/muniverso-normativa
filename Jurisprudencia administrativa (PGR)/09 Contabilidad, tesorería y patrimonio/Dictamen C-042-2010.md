@@ -1,7 +1,7 @@
 ---
 numero: "C-042-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/03/2010"
+fecha: "2010-03-18"
 consultante: "Jenny Phillips Aguilar"
 institucion: "Ministerio de Hacienda"
 materia: "Contabilidad, tesorería y patrimonio"

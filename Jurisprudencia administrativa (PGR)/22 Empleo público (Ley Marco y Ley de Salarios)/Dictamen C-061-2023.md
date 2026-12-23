@@ -1,7 +1,7 @@
 ---
 numero: "C-061-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/03/2023"
+fecha: "2023-03-29"
 consultante: "Juárez Gutiérrez Pedro Miguel"
 institucion: "Sistema de Emergencias 911"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

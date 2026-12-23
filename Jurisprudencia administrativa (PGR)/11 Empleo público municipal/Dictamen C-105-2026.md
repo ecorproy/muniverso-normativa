@@ -1,7 +1,7 @@
 ---
 numero: "C-105-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/07/2026"
+fecha: "2026-07-08"
 consultante: "Calderón Picado Mayron y otro"
 institucion: "Ciudadano particular"
 materia: "Empleo público municipal"

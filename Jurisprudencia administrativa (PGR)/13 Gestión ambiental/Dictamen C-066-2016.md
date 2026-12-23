@@ -1,7 +1,7 @@
 ---
 numero: "C-066-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/04/2016"
+fecha: "2016-04-04"
 consultante: "Llorca Castro Fernando"
 institucion: "Ministerio de Salud"
 materia: "Gestión ambiental"

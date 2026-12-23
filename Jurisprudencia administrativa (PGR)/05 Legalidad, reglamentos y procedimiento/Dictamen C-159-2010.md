@@ -1,7 +1,7 @@
 ---
 numero: "C-159-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/08/2010"
+fecha: "2010-08-06"
 consultante: "Francisco Javier Ibarra Arana"
 institucion: "Junta de Protección Social"
 materia: "Legalidad, reglamentos y procedimiento"

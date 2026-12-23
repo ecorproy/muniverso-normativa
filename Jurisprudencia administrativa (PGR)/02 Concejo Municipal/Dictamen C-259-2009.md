@@ -1,7 +1,7 @@
 ---
 numero: "C-259-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/09/2009"
+fecha: "2009-09-14"
 consultante: "Patricia Marta Campos Varela"
 institucion: "Municipalidad de Barva"
 materia: "Concejo Municipal"

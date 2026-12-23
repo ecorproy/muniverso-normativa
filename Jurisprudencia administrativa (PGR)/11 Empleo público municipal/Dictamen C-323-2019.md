@@ -1,7 +1,7 @@
 ---
 numero: "C-323-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/11/2019"
+fecha: "2019-11-05"
 consultante: "Quesada Esquivel Luis Oscar"
 institucion: "Municipalidad de Sarchí"
 materia: "Empleo público municipal"

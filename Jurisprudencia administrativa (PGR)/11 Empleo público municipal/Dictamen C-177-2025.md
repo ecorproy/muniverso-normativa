@@ -1,7 +1,7 @@
 ---
 numero: "C-177-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/08/2025"
+fecha: "2025-08-11"
 consultante: "Arias Sánchez Rodrigo"
 institucion: "Asamblea Legislativa"
 materia: "Empleo público municipal"

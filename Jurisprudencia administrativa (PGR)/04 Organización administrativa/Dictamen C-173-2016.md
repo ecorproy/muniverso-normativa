@@ -1,7 +1,7 @@
 ---
 numero: "C-173-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/08/2016"
+fecha: "2016-08-22"
 consultante: "Rescia Barahona Álvaro Fidel"
 institucion: "Municipalidad de Desamparados"
 materia: "Organización administrativa"

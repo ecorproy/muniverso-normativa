@@ -1,7 +1,7 @@
 ---
 numero: "C-169-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/10/2026"
+fecha: "2026-10-12"
 consultante: "Barrantes Sánchez Antonio Israel"
 institucion: "Municipalidad de San José"
 materia: "Autonomía y régimen municipal"

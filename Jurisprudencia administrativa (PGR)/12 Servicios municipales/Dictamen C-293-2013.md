@@ -1,7 +1,7 @@
 ---
 numero: "C-293-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/12/2013"
+fecha: "2013-12-10"
 consultante: "Msc. Lorena Polanco Morales"
 institucion: "Ministerio de Ambiente, Energía y Telecomunicaciones"
 materia: "Servicios municipales"

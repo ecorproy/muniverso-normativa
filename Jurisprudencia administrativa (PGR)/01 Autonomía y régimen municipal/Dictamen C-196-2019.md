@@ -1,7 +1,7 @@
 ---
 numero: "C-196-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/07/2019"
+fecha: "2019-07-08"
 consultante: "Omar Villalobos Hernández"
 institucion: "Municipalidad de Orotina"
 materia: "Autonomía y régimen municipal"

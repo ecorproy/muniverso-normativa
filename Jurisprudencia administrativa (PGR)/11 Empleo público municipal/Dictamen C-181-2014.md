@@ -1,7 +1,7 @@
 ---
 numero: "C-181-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/06/2014"
+fecha: "2014-06-03"
 consultante: "Guzmán Jairo Emilio"
 institucion: "Municipalidad de San Mateo"
 materia: "Empleo público municipal"

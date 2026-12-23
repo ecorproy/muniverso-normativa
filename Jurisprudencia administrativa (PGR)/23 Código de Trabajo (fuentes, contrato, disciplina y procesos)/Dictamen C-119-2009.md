@@ -1,7 +1,7 @@
 ---
 numero: "C-119-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/05/2009"
+fecha: "2009-05-04"
 consultante: "Jovel Arias Ortega"
 institucion: "Municipalidad de Tilarán"
 materia: "Código de Trabajo"

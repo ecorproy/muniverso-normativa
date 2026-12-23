@@ -1,7 +1,7 @@
 ---
 numero: "C-243-1995"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/11/1995"
+fecha: "1995-11-27"
 consultante: "Arce Umaña Iliana"
 institucion: "Instituto Costarricense de Acueductos y Alcantarillados"
 materia: "Legalidad, reglamentos y procedimiento"

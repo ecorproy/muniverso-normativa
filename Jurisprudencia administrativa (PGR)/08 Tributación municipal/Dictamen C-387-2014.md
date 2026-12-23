@@ -1,7 +1,7 @@
 ---
 numero: "C-387-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/11/2014"
+fecha: "2014-11-17"
 consultante: "Lozano Mackay Xenia"
 institucion: "Federación Occidental de Municipalidades de Alajuela"
 materia: "Tributación municipal"

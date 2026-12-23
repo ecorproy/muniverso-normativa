@@ -1,7 +1,7 @@
 ---
 numero: "C-065-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/03/2009"
+fecha: "2009-03-04"
 consultante: "María Elena Carballo Castegnaro"
 institucion: "Ministerio de Cultura y Juventud"
 materia: "Desarrollo social, cultura y deporte"

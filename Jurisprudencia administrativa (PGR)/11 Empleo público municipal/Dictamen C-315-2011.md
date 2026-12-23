@@ -1,7 +1,7 @@
 ---
 numero: "C-315-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/12/2011"
+fecha: "2011-12-12"
 consultante: "Alejandro Bermúdez Mora"
 institucion: "Tribunal Supremo de Elecciones"
 materia: "Empleo público municipal"

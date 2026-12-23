@@ -1,7 +1,7 @@
 ---
 numero: "C-057-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/03/2025"
+fecha: "2025-03-20"
 consultante: "Vargas Murillo Oscar"
 institucion: "Consejo Nacional de Concesiones"
 materia: "Legalidad, reglamentos y procedimiento"

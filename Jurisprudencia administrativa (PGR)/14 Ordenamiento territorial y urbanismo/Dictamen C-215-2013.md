@@ -1,7 +1,7 @@
 ---
 numero: "C-215-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/10/2013"
+fecha: "2013-10-10"
 consultante: "Valerín Sandino Henry"
 institucion: "Servicio Fitosanitario del Estado"
 materia: "Ordenamiento territorial y urbanismo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-334-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/12/2018"
+fecha: "2018-12-20"
 consultante: "Kattia María Salas Castro"
 institucion: "Municipalidad de Orotina"
 materia: "Legalidad, reglamentos y procedimiento"

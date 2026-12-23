@@ -1,7 +1,7 @@
 ---
 numero: "C-070-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/03/2011"
+fecha: "2011-03-16"
 consultante: "José Luis Li Sing"
 institucion: "Municipalidad de Bagaces"
 materia: "Catastro, valoración y bienes inmuebles"

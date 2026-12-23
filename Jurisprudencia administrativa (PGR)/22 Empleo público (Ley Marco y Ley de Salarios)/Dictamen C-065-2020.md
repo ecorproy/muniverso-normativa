@@ -1,7 +1,7 @@
 ---
 numero: "C-065-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/02/2020"
+fecha: "2020-02-26"
 consultante: "Madrigal Hidalgo Luis"
 institucion: "Municipalidad de Puriscal"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

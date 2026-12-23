@@ -1,7 +1,7 @@
 ---
 numero: "C-003-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/01/2016"
+fecha: "2016-01-11"
 consultante: "Monge Pizarro Gilberto"
 institucion: "Municipalidad de Mora"
 materia: "Empleo público municipal"

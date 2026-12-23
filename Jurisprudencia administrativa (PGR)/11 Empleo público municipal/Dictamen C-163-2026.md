@@ -1,7 +1,7 @@
 ---
 numero: "C-163-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/09/2026"
+fecha: "2026-09-21"
 consultante: "Vargas Guerrero José Joaquín"
 institucion: "Banco Central de Costa Rica"
 materia: "Empleo público municipal"

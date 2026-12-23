@@ -1,7 +1,7 @@
 ---
 numero: "C-226-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/09/2011"
+fecha: "2011-09-12"
 consultante: "Daysi Corrales Díaz"
 institucion: "Ministerio de Salud"
 materia: "Servicios municipales"

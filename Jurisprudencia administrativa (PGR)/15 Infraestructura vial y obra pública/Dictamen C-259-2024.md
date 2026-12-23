@@ -1,7 +1,7 @@
 ---
 numero: "C-259-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/11/2024"
+fecha: "2024-11-11"
 consultante: "Vargas Soto Reynaldo"
 institucion: "Consejo Nacional de Vialidad"
 materia: "Infraestructura vial y obra pública"

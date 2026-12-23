@@ -1,7 +1,7 @@
 ---
 numero: "C-092-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/06/2026"
+fecha: "2026-06-08"
 consultante: "González Jiménez Ulises"
 institucion: "Concejo Municipal de Distrito de Paquera"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-280-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/12/2024"
+fecha: "2024-12-02"
 consultante: "Batalla Otárola Mauricio"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Infraestructura vial y obra pública"

@@ -1,7 +1,7 @@
 ---
 numero: "C-133-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/06/2016"
+fecha: "2016-06-08"
 consultante: "Madriz Mora Idriabel"
 institucion: "Municipalidad de Osa"
 materia: "Empleo público municipal"

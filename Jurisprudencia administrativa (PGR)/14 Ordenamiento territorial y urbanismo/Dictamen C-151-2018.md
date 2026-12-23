@@ -1,7 +1,7 @@
 ---
 numero: "C-151-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/06/2018"
+fecha: "2018-06-21"
 consultante: "Astorga Espeleta Yamileth y otros"
 institucion: "Instituto Costarricense de Acueductos y Alcantarillados"
 materia: "Ordenamiento territorial y urbanismo"

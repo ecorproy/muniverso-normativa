@@ -1,7 +1,7 @@
 ---
 numero: "C-161-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/08/2022"
+fecha: "2022-08-05"
 consultante: "Acosta Jaén Nogui"
 institucion: "Ministerio de Hacienda"
 materia: "Tributación municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-141-1989"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/08/1989"
+fecha: "1989-08-21"
 consultante: "Coto Monge Rogelio"
 institucion: "Municipalidad de Cartago"
 materia: "Licencias comerciales y desarrollo económico"

@@ -1,7 +1,7 @@
 ---
 numero: "C-087-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/06/2026"
+fecha: "2026-06-03"
 consultante: "Rojas Figueredo Ana Patricia"
 institucion: "Promotora Costarricense de Innovación e Investigación"
 materia: "Presupuesto municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-461-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/11/2006"
+fecha: "2006-11-14"
 consultante: "Roberto Dobles Mora"
 institucion: "Ministerio de Ambiente, Energía y Telecomunicaciones"
 materia: "Código de Trabajo"

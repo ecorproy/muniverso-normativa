@@ -1,7 +1,7 @@
 ---
 numero: "C-326-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/12/2018"
+fecha: "2018-12-18"
 consultante: "MBA. Douglas Soto Leitón"
 institucion: "Banco de Costa Rica"
 materia: "Ordenamiento territorial y urbanismo"

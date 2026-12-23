@@ -1,7 +1,7 @@
 ---
 numero: "C-216-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/10/2022"
+fecha: "2022-10-06"
 consultante: "López Chacón Favio"
 institucion: "Concejo Municipal de Distrito de Cóbano"
 materia: "Autonomía y régimen municipal"

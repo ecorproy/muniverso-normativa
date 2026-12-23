@@ -1,7 +1,7 @@
 ---
 numero: "C-131-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/06/2018"
+fecha: "2018-06-12"
 consultante: "Mc Lean Villalobos Mangell"
 institucion: "Municipalidad de Siquirres"
 materia: "Ordenamiento territorial y urbanismo"

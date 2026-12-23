@@ -1,7 +1,7 @@
 ---
 numero: "C-249-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/10/2024"
+fecha: "2024-10-28"
 consultante: "Solís Rojas Ana Patricia"
 institucion: "Municipalidad de San Carlos"
 materia: "Ordenamiento territorial y urbanismo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-041-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/02/2019"
+fecha: "2019-02-19"
 consultante: "Alvarado Blanco Gerardo"
 institucion: "Instituto Mixto de Ayuda Social"
 materia: "Contabilidad, tesorería y patrimonio"

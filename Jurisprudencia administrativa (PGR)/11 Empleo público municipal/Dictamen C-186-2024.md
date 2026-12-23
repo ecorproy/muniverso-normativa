@@ -1,7 +1,7 @@
 ---
 numero: "C-186-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/09/2024"
+fecha: "2024-09-02"
 consultante: "Acosta Jaen Nogui"
 institucion: "Ministerio de Hacienda"
 materia: "Empleo público municipal"

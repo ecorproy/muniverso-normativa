@@ -1,7 +1,7 @@
 ---
 numero: "C-009-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/01/2010"
+fecha: "2010-01-13"
 consultante: "Cesar Quirós Mora"
 institucion: "Consejo de Seguridad Vial"
 materia: "Servicios municipales"

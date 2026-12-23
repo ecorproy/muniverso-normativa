@@ -1,7 +1,7 @@
 ---
 numero: "C-232-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/10/2013"
+fecha: "2013-10-24"
 consultante: "Edgar Ayales Esna"
 institucion: "Ministerio de Hacienda"
 materia: "Empleo público municipal"

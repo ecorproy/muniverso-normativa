@@ -1,7 +1,7 @@
 ---
 numero: "C-441-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/12/2008"
+fecha: "2008-12-16"
 consultante: "Carlos Luis Marín Muñoz"
 institucion: "Municipalidad de Liberia"
 materia: "Concejo Municipal"

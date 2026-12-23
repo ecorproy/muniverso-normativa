@@ -1,7 +1,7 @@
 ---
 numero: "C-323-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/08/2006"
+fecha: "2006-08-10"
 consultante: "William Pérez Quiros"
 institucion: "Junta de Desarrollo Regional de la Zona Sur"
 materia: "Tributación municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-185-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/05/2020"
+fecha: "2020-05-22"
 consultante: "Solano Solano Belisario"
 institucion: "Colegio de Periodistas de Costa Rica"
 materia: "Gobierno digital y gestión documental"

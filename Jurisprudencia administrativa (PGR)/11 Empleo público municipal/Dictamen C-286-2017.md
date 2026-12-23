@@ -1,7 +1,7 @@
 ---
 numero: "C-286-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/12/2017"
+fecha: "2017-12-07"
 consultante: "Roxana Rodríguez De la Peña"
 institucion: "Fondo Nacional de Becas"
 materia: "Empleo público municipal"

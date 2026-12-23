@@ -1,7 +1,7 @@
 ---
 numero: "C-287-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/12/2017"
+fecha: "2017-12-07"
 consultante: "Ing. Julio Alexander Viales Padilla"
 institucion: "Municipalidad de Liberia"
 materia: "Organización administrativa"

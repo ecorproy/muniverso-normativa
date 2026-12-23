@@ -1,7 +1,7 @@
 ---
 numero: "C-271-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/11/2017"
+fecha: "2017-11-16"
 consultante: "Monge Bolaños Gerardo"
 institucion: "Comisión Nacional de Prevención de Riesgos y Atención de Emergencias"
 materia: "Planificación y participación ciudadana"

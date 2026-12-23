@@ -1,7 +1,7 @@
 ---
 numero: "OJ-017-2010"
 tipo: "Opinión jurídica de la Procuraduría General de la República"
-fecha: "19/04/2010"
+fecha: "2010-04-19"
 consultante: "Gilberto Jerez Rojas"
 institucion: "Asamblea Legislativa"
 materia: "Contabilidad, tesorería y patrimonio"

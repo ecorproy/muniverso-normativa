@@ -1,7 +1,7 @@
 ---
 numero: "C-163-1996"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/10/1996"
+fecha: "1996-10-07"
 consultante: "Víquez Amador María del Carmen"
 institucion: "Contraloría General de la República"
 materia: "Código de Trabajo"

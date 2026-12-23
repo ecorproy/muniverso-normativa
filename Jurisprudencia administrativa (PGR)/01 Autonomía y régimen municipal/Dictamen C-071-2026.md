@@ -1,7 +1,7 @@
 ---
 numero: "C-071-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/04/2026"
+fecha: "2026-04-21"
 consultante: "Jiménez Corrales Gabriela"
 institucion: "Municipalidad de San Ramón"
 materia: "Autonomía y régimen municipal"

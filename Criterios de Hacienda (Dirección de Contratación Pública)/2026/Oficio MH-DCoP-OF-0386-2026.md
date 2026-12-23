@@ -1,7 +1,7 @@
 ---
 numero: "MH-DCoP-OF-0386-2026"
 tipo: "Oficio de la Dirección de Contratación Pública (criterio técnico consultivo)"
-fecha: "29/06/2026"
+fecha: "2026-06-29"
 emisor: "Ministerio de Hacienda, Dirección de Contratación Pública"
 consultante: "INS Valores Puesto de Bolsa S.A."
 materia: "Contratación pública (Excepciones)"

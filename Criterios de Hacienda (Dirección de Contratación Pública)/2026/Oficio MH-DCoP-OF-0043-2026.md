@@ -1,7 +1,7 @@
 ---
 numero: "MH-DCoP-OF-0043-2026"
 tipo: "Oficio de la Dirección de Contratación Pública (criterio técnico consultivo)"
-fecha: "27/01/2026"
+fecha: "2026-01-27"
 emisor: "Ministerio de Hacienda, Dirección de Contratación Pública"
 consultante: "Municipalidad de Montes de Oro"
 materia: "Contratación pública (Sistema Digital Unificado)"

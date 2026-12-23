@@ -1,7 +1,7 @@
 ---
 numero: "C-182-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/06/2007"
+fecha: "2007-06-11"
 consultante: "Ernesto Retana Delvó"
 institucion: "Banco Central de Costa Rica"
 materia: "Contratación pública"

@@ -1,7 +1,7 @@
 ---
 numero: "C-191-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/07/2019"
+fecha: "2019-07-08"
 consultante: "Cascante Duarte Carlos"
 institucion: "Municipalidad de Tibás"
 materia: "Licencias comerciales y desarrollo económico"

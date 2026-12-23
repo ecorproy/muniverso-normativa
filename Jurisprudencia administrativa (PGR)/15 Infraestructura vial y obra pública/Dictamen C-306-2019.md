@@ -1,7 +1,7 @@
 ---
 numero: "C-306-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/10/2019"
+fecha: "2019-10-22"
 consultante: "Mc Lean Villalobos Mangell"
 institucion: "Municipalidad de Siquirres"
 materia: "Infraestructura vial y obra pública"

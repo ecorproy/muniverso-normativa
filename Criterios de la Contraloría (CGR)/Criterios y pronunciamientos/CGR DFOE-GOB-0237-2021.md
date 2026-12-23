@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-GOB-0237-2021"
 tipo: "Criterios y pronunciamientos"
-fecha: "05/10/2021"
+fecha: "2021-10-05"
 publicacion: "05/10/2021"
 emisor: "Contraloría General de la República, Área de Fiscalización para el Desarrollo de la Gobernanza"
 institucion: "ASAMBLEA LEGISLATIVA"
@@ -10,6 +10,7 @@ asunto: "RESPUESTA A LA CONSULTA SOLICITADA POR LA COMISION PERMANENTE DE ASUNTO
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2021/SIGYD_D/SIGYD_D_2021016091.pdf"
 sigyd: "SIGYD_D_2021016091"
 corriente: "criterio general"
+clase: "opinión sobre proyecto de ley"
 descargado: "2026-12-22"
 ---
 # Criterios y pronunciamientos DFOE-GOB-0237-2021 de la Contraloría General de la República

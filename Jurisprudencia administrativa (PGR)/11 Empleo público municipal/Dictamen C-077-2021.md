@@ -1,7 +1,7 @@
 ---
 numero: "C-077-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/03/2021"
+fecha: "2021-03-12"
 consultante: "Donato Sancho Mauricio"
 institucion: "Fondo Nacional de Becas"
 materia: "Empleo público municipal"

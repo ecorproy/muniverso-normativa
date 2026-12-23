@@ -1,7 +1,7 @@
 ---
 numero: "C-178-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/05/2020"
+fecha: "2020-05-18"
 consultante: "Zúñiga Céspedes Diego"
 institucion: "Consejo Nacional de Política Pública de la Persona Joven"
 materia: "Seguridad y gestión del riesgo"

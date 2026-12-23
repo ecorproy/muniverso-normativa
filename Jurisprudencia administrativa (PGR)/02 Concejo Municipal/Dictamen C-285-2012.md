@@ -1,7 +1,7 @@
 ---
 numero: "C-285-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/11/2012"
+fecha: "2012-11-27"
 consultante: "Arias Hidalgo Karen"
 institucion: "Municipalidad de Pérez Zeledón"
 materia: "Concejo Municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-139-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/07/2023"
+fecha: "2023-07-17"
 consultante: "Espinoza Vindas Karen"
 institucion: "Instituto Costarricense de Acueductos y Alcantarillados"
 materia: "Ordenamiento territorial y urbanismo"

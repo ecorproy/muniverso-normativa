@@ -1,7 +1,7 @@
 ---
 numero: "C-305-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/10/2019"
+fecha: "2019-10-22"
 consultante: "Araya Rodríguez Armando"
 institucion: "Municipalidad de Moravia"
 materia: "Legalidad, reglamentos y procedimiento"

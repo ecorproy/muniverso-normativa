@@ -1,7 +1,7 @@
 ---
 numero: "C-245-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/09/2018"
+fecha: "2018-09-21"
 consultante: "Delgado Cárdenas Gledys"
 institucion: "Municipalidad de La Cruz"
 materia: "Empleo público municipal"

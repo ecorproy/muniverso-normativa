@@ -1,7 +1,7 @@
 ---
 numero: "C-303-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/12/2018"
+fecha: "2018-12-04"
 consultante: "Solís Delgado Alexander"
 institucion: "Comisión Nacional de Prevención de Riesgos y Atención de Emergencias"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-195-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/11/2026"
+fecha: "2026-11-02"
 consultante: "Ciudadano particular"
 institucion: "Registro Nacional"
 materia: "Empleo público municipal"

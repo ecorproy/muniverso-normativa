@@ -1,7 +1,7 @@
 ---
 numero: "C-157-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/07/2017"
+fecha: "2017-07-04"
 consultante: "Hernández González Ana Lidieth"
 institucion: "Municipalidad de San Isidro de Heredia"
 materia: "Ordenamiento territorial y urbanismo"

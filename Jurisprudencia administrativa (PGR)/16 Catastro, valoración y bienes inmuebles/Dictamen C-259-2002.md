@@ -1,7 +1,7 @@
 ---
 numero: "C-259-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/09/2002"
+fecha: "2002-09-30"
 consultante: "Institución: Municipalidad de Santa Ana"
 institucion: ""
 materia: "Catastro, valoración y bienes inmuebles"

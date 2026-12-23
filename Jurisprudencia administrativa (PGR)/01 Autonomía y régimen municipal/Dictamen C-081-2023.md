@@ -1,7 +1,7 @@
 ---
 numero: "C-081-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/04/2023"
+fecha: "2023-04-24"
 consultante: "Herrera Miranda Luz Marina"
 institucion: "Concejo Municipal Distrito de Peñas Blancas"
 materia: "Autonomía y régimen municipal"

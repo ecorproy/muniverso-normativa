@@ -1,7 +1,7 @@
 ---
 numero: "C-152-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/09/2026"
+fecha: "2026-09-16"
 consultante: "Córdoba Fallas Yansy"
 institucion: "Municipalidad de Coto Brus"
 materia: "Control interno, probidad y transparencia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-188-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/10/2023"
+fecha: "2023-10-10"
 consultante: "Cruickshank Lambert Angie"
 institucion: "Defensoría de los Habitantes de la República"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

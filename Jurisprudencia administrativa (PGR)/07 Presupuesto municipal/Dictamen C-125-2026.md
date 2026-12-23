@@ -1,7 +1,7 @@
 ---
 numero: "C-125-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/07/2026"
+fecha: "2026-07-29"
 consultante: "Araya Alpízar José Luis"
 institucion: "Dirección General de Presupuesto Nacional"
 materia: "Presupuesto municipal"

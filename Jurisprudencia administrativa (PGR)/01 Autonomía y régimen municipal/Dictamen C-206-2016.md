@@ -1,7 +1,7 @@
 ---
 numero: "C-206-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/10/2016"
+fecha: "2016-10-06"
 consultante: "Jorge Arturo Fallas Moreno"
 institucion: "Municipalidad de Santa Ana"
 materia: "Autonomía y régimen municipal"

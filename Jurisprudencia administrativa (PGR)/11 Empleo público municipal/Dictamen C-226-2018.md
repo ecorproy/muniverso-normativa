@@ -1,7 +1,7 @@
 ---
 numero: "C-226-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/09/2018"
+fecha: "2018-09-10"
 consultante: "Mauricio Donato Sancho"
 institucion: "Fondo Nacional de Becas"
 materia: "Empleo público municipal"

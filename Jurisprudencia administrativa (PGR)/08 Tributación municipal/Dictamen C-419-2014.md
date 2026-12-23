@@ -1,7 +1,7 @@
 ---
 numero: "C-419-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/11/2014"
+fecha: "2014-11-26"
 consultante: "Cervantes Benavides Orlando y otros"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Tributación municipal"

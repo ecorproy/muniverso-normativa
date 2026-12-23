@@ -1,7 +1,7 @@
 ---
 numero: "C-240-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/08/2021"
+fecha: "2021-08-19"
 consultante: "Arroyo Herrera Iris Cristina"
 institucion: "Municipalidad de Puriscal"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

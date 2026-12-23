@@ -1,7 +1,7 @@
 ---
 numero: "C-039-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/03/2013"
+fecha: "2013-03-12"
 consultante: "Cruz Méndez Widman"
 institucion: "Instituto Costarricense de Puertos del Pacífico"
 materia: "Empleo público municipal"

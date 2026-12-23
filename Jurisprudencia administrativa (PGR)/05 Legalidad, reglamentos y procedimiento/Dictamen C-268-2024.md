@@ -1,7 +1,7 @@
 ---
 numero: "C-268-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/11/2024"
+fecha: "2024-11-18"
 consultante: "Dinarte Ortiz Marianela"
 institucion: "Municipalidad de Matina"
 materia: "Legalidad, reglamentos y procedimiento"

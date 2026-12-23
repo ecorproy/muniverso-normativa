@@ -1,7 +1,7 @@
 ---
 numero: "C-184-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/09/2024"
+fecha: "2024-09-03"
 consultante: "André Tinoco Arnoldo Ricardo"
 institucion: "Ministerio de Relaciones Exteriores"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

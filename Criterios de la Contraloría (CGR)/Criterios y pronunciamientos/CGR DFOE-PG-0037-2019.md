@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-PG-0037-2019"
 tipo: "Criterios y pronunciamientos"
-fecha: "22/01/2019"
+fecha: "2019-01-22"
 publicacion: "25/01/2019"
 emisor: "Contraloría General de la República, AREA FISC. SERVICIOS PUBLICOS GENERALES"
 institucion: "TRIBUNAL SUPREMO DE ELECCIONES"
@@ -10,6 +10,7 @@ asunto: "SE ATIENDE CONSULTA SOLICITADA POR OFICIO AI-229-2018, SOBRE LA UTILIZA
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2019/SIGYD_D/SIGYD_D_2019000788.pdf"
 sigyd: "SIGYD_D_2019000788"
 corriente: "criterio general"
+clase: "criterio"
 descargado: "2026-12-22"
 ---
 # Criterios y pronunciamientos DFOE-PG-0037-2019 de la Contraloría General de la República

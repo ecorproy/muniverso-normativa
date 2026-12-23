@@ -1,7 +1,7 @@
 ---
 numero: "R-DCA-00267-2021"
 tipo: "Resolución de la División de Contratación Administrativa (recurso de apelación)"
-fecha: "08/03/2021"
+fecha: "2021-03-08"
 hora: "10:22"
 emisor: "División de Contratación Administrativa"
 institucion: "Consejo Nacional de Vialidad"

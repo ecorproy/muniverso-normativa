@@ -1,7 +1,7 @@
 ---
 numero: "Resolución R-DCP-SICOP-00720-2026"
 tipo: "Resolución de la Contraloría General de la República (recurso de objeción)"
-fecha: "04/05/2026"
+fecha: "2026-05-04"
 emisor: "División de Contratación Pública"
 consultante: "Objetantes (dos empresas consultoras)"
 institucion: "Poder Judicial (Corte Suprema de Justicia)"

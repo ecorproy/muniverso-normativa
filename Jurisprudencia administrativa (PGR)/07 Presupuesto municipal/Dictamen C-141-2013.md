@@ -1,7 +1,7 @@
 ---
 numero: "C-141-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/07/2013"
+fecha: "2013-07-26"
 consultante: "Sánchez Rojas Jorge"
 institucion: "Municipalidad de Turrubares"
 materia: "Presupuesto municipal"

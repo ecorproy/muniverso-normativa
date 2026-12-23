@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-02027-2025"
 tipo: "Resolución de la División de Contratación Pública (recurso de apelación, SICOP)"
-fecha: "30/10/2025"
+fecha: "2025-10-30"
 hora: "08:17"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Universidad Estatal a Distancia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-089-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/04/2022"
+fecha: "2022-04-28"
 consultante: "Rojas Méndez José"
 institucion: "Municipalidad de Buenos Aires"
 materia: "Ordenamiento territorial y urbanismo"

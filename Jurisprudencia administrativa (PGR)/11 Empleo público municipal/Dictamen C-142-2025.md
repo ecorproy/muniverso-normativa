@@ -1,7 +1,7 @@
 ---
 numero: "C-142-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/07/2025"
+fecha: "2025-07-02"
 consultante: "Meléndez García Agustín"
 institucion: "Registro Nacional"
 materia: "Empleo público municipal"

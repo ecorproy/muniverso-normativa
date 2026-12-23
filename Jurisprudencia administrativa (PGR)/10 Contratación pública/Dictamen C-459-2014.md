@@ -1,7 +1,7 @@
 ---
 numero: "C-459-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/12/2014"
+fecha: "2014-12-12"
 consultante: "Smith Ramírez Guillermo"
 institucion: "Colegio de Contadores Públicos"
 materia: "Contratación pública"

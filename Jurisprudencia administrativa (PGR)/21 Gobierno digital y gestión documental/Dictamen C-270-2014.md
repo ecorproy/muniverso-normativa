@@ -1,7 +1,7 @@
 ---
 numero: "C-270-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/09/2014"
+fecha: "2014-09-04"
 consultante: "Fernández Salazar Rocío"
 institucion: "Museo Nacional"
 materia: "Gobierno digital y gestión documental"

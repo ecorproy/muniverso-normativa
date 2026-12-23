@@ -1,7 +1,7 @@
 ---
 numero: "C-221-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/10/2013"
+fecha: "2013-10-14"
 consultante: "Juárez Gutiérrez Pedro Miguel"
 institucion: "Municipalidad de Acosta"
 materia: "Concejo Municipal"

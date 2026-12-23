@@ -1,7 +1,7 @@
 ---
 numero: "C-114-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/03/2006"
+fecha: "2006-03-16"
 consultante: "Alvaro Escalante Montealegre"
 institucion: "Instituto Nacional de Seguros"
 materia: "Desarrollo social, cultura y deporte"

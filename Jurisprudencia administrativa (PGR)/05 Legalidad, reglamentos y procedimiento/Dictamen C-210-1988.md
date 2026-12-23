@@ -1,7 +1,7 @@
 ---
 numero: "C-210-1988"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/10/1988"
+fecha: "1988-10-28"
 consultante: "Olga Marta Morice Muñoz"
 institucion: "Registro de Propiedad Industrial"
 materia: "Legalidad, reglamentos y procedimiento"

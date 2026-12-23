@@ -1,7 +1,7 @@
 ---
 numero: "C-230-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/06/2020"
+fecha: "2020-06-16"
 consultante: "Araya Porras Ana Miriam"
 institucion: "Secretaría Técnica de la Autoridad Presupuestaria"
 materia: "Gobierno digital y gestión documental"

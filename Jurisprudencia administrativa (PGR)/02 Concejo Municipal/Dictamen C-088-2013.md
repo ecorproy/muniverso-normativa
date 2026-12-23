@@ -1,7 +1,7 @@
 ---
 numero: "C-088-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/05/2013"
+fecha: "2013-05-27"
 consultante: "Campos Campos Hannia Alejandra"
 institucion: "Municipalidad de Coto Brus"
 materia: "Concejo Municipal"

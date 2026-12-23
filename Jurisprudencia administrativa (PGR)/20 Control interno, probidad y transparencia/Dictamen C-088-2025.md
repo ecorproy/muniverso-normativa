@@ -1,7 +1,7 @@
 ---
 numero: "C-088-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/05/2025"
+fecha: "2025-05-12"
 consultante: "Suárez Alfaro Adilsa"
 institucion: "Municipalidad de Grecia"
 materia: "Control interno, probidad y transparencia"

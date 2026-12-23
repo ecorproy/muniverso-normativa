@@ -1,7 +1,7 @@
 ---
 numero: "Decreto Ejecutivo 44615"
 nombre: "Reglamento RAC-RPAS Regulaciones Aeronáuticas Costarricenses, Operaciones con el Sistema de Aeronave piloteadas a Distancia"
-materia: "servicios-publicos"
+materia: "servicios públicos"
 estado: "vigente"
 version_sinalevi: "1 de 1"
 ente_emisor: "Poder Ejecutivo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-381-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/11/2014"
+fecha: "2014-11-05"
 consultante: "Castañeda Díaz Luis Gerardo"
 institucion: "Municipalidad de Liberia"
 materia: "Empleo público municipal"

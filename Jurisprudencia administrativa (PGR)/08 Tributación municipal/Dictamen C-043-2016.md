@@ -1,7 +1,7 @@
 ---
 numero: "C-043-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/02/2016"
+fecha: "2016-02-26"
 consultante: "Cubillo Ortiz Dinorah"
 institucion: "Municipalidad de Siquirres"
 materia: "Tributación municipal"

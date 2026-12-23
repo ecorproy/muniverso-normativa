@@ -1,7 +1,7 @@
 ---
 numero: "C-074-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/04/2025"
+fecha: "2025-04-03"
 consultante: "Quesada Rodríguez Donald"
 institucion: "Municipalidad de Grecia"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

@@ -1,7 +1,7 @@
 ---
 numero: "C-086-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/04/2023"
+fecha: "2023-04-27"
 consultante: "Araya Carranza Luis"
 institucion: "Ministerio de Economía, Industria y Comercio"
 materia: "Control interno, probidad y transparencia"

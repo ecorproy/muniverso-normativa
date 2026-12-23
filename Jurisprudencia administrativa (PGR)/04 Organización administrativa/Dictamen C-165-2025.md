@@ -1,7 +1,7 @@
 ---
 numero: "C-165-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/08/2025"
+fecha: "2025-08-04"
 consultante: "Retana Zúñiga Vivian María"
 institucion: "Municipalidad de La Unión"
 materia: "Organización administrativa"

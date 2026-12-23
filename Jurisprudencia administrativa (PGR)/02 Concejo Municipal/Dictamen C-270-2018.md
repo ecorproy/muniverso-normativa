@@ -1,7 +1,7 @@
 ---
 numero: "C-270-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/10/2018"
+fecha: "2018-10-30"
 consultante: "Sonia González Núñez"
 institucion: "Municipalidad de Corredores"
 materia: "Concejo Municipal"

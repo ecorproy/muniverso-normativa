@@ -1,7 +1,7 @@
 ---
 numero: "C-058-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/02/2020"
+fecha: "2020-02-19"
 consultante: "Méndez Mata Rodolfo"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Legalidad, reglamentos y procedimiento"

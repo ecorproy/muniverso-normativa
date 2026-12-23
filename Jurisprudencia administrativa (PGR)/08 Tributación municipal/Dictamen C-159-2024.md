@@ -1,7 +1,7 @@
 ---
 numero: "C-159-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/07/2024"
+fecha: "2024-07-22"
 consultante: "Méndez Masis Diana Cecilia"
 institucion: "Municipalidad de Carrillo"
 materia: "Tributación municipal"

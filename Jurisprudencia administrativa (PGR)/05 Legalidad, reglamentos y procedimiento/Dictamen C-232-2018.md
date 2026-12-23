@@ -1,7 +1,7 @@
 ---
 numero: "C-232-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/09/2018"
+fecha: "2018-09-17"
 consultante: "Cindy Magaly Cortés Miranda"
 institucion: "Concejo Municipal de Carrillo"
 materia: "Legalidad, reglamentos y procedimiento"

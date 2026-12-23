@@ -1,7 +1,7 @@
 ---
 numero: "C-106-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/03/2014"
+fecha: "2014-03-26"
 consultante: "Maria Milagro Chaves Barrantes"
 institucion: "Ministerio de Relaciones Exteriores"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-058-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/03/2015"
+fecha: "2015-03-16"
 consultante: "María Teresa Marín Coto"
 institucion: "Municipalidad de Oreamuno"
 materia: "Empleo público municipal"

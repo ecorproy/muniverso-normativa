@@ -1,7 +1,7 @@
 ---
 numero: "C-188-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/10/2026"
+fecha: "2026-10-20"
 consultante: "Alvarado Salas Hermes"
 institucion: "Superintendencia de Pensiones"
 materia: "Autonomía y régimen municipal"

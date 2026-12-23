@@ -1,7 +1,7 @@
 ---
 numero: "C-022-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/01/2019"
+fecha: "2019-01-25"
 consultante: "Carlos Cascante Duarte"
 institucion: "Municipalidad de Tibás"
 materia: "Ordenamiento territorial y urbanismo"

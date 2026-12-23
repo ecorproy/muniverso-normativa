@@ -1,7 +1,7 @@
 ---
 numero: "C-218-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/08/2021"
+fecha: "2021-08-04"
 consultante: "Rodríguez Fernández Sergio"
 institucion: "Instituto sobre Alcoholismo y Farmacodependencia"
 materia: "Desarrollo social, cultura y deporte"

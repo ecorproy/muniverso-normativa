@@ -1,7 +1,7 @@
 ---
 numero: "C-044-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/02/2022"
+fecha: "2022-02-28"
 consultante: "Carmona Ruiz María Ester"
 institucion: "Municipalidad de Nicoya"
 materia: "Licencias comerciales y desarrollo económico"

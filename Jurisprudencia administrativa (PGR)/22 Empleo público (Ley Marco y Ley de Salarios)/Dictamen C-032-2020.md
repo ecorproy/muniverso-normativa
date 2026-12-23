@@ -1,7 +1,7 @@
 ---
 numero: "C-032-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/01/2020"
+fecha: "2020-01-31"
 consultante: "López Villalobos Víctor"
 institucion: "Municipalidad de Tilarán"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

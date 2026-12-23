@@ -1,7 +1,7 @@
 ---
 numero: "C-063-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/03/2002"
+fecha: "2002-03-04"
 consultante: "Enrique Montealegre Martín"
 institucion: "Comisión Nacional de Prevención de Riesgos y Atención de Emergencias"
 materia: "Código de Trabajo"

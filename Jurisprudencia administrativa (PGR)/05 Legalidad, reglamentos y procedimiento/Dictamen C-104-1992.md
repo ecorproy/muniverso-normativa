@@ -1,7 +1,7 @@
 ---
 numero: "C-104-1992"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/07/1992"
+fecha: "1992-07-03"
 consultante: "Aguilar Artavia Gerardo"
 institucion: "Corte Suprema de Justicia"
 materia: "Legalidad, reglamentos y procedimiento"

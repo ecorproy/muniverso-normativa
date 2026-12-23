@@ -1,7 +1,7 @@
 ---
 numero: "C-025-2001"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/02/2001"
+fecha: "2001-02-07"
 consultante: "Juan de Dios Araya Navarro"
 institucion: "Ministerio de Seguridad Pública"
 materia: "Seguridad y gestión del riesgo"

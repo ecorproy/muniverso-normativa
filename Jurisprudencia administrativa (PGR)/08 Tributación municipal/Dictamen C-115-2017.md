@@ -1,7 +1,7 @@
 ---
 numero: "C-115-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/06/2017"
+fecha: "2017-06-01"
 consultante: "Villalobos Leitón Gerardo"
 institucion: "Municipalidad de Tibás"
 materia: "Tributación municipal"

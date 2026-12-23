@@ -1,7 +1,7 @@
 ---
 numero: "C-029-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/02/2023"
+fecha: "2023-02-20"
 consultante: "Jiménez Cascante Alfonso"
 institucion: "Municipalidad de Mora"
 materia: "Ordenamiento territorial y urbanismo"

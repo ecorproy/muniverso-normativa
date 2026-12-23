@@ -1,7 +1,7 @@
 ---
 numero: "C-256-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/11/2022"
+fecha: "2022-11-20"
 consultante: "Montoya Gamboa Lissette"
 institucion: "Empresa de Servicios Públicos de Heredia"
 materia: "Infraestructura vial y obra pública"

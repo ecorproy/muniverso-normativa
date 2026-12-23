@@ -1,7 +1,7 @@
 ---
 numero: "C-215-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/10/2010"
+fecha: "2010-10-29"
 consultante: "Gerardo Oviedo Espinoza"
 institucion: "Municipalidad de Santa Ana"
 materia: "Autonomía y régimen municipal"

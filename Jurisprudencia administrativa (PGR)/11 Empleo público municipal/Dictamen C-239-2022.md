@@ -1,7 +1,7 @@
 ---
 numero: "C-239-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/11/2022"
+fecha: "2022-11-02"
 consultante: "Pineda Rodríguez Brenda"
 institucion: "Ministerio de Agricultura y Ganadería"
 materia: "Empleo público municipal"

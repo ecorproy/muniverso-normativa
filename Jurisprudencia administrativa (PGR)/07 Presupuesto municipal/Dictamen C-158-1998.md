@@ -1,7 +1,7 @@
 ---
 numero: "C-158-1998"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/08/1998"
+fecha: "1998-08-07"
 consultante: "Jugo Romero Rodolfo"
 institucion: "Sistema de Emergencias 911"
 materia: "Presupuesto municipal"

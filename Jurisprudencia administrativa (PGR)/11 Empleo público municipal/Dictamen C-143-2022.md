@@ -1,7 +1,7 @@
 ---
 numero: "C-143-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/07/2022"
+fecha: "2022-07-04"
 consultante: "López Obregón Aura Yamileth"
 institucion: "Municipalidad de Upala"
 materia: "Empleo público municipal"

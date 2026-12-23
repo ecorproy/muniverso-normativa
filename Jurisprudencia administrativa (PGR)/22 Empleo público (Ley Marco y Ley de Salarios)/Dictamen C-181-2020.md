@@ -1,7 +1,7 @@
 ---
 numero: "C-181-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/05/2020"
+fecha: "2020-05-21"
 consultante: "Crespo Sancho Catalina"
 institucion: "Defensoría de los Habitantes de la República"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

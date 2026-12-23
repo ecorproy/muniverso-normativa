@@ -1,7 +1,7 @@
 ---
 numero: "C-085-1989"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/05/1989"
+fecha: "1989-05-22"
 consultante: "Cordero Araya Luis"
 institucion: "Corporación de la Zona Franca de Exportación"
 materia: "Licencias comerciales y desarrollo económico"

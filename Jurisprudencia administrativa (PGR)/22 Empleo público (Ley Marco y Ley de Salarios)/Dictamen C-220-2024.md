@@ -1,7 +1,7 @@
 ---
 numero: "C-220-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/10/2024"
+fecha: "2024-10-03"
 consultante: "Fernández Mora Víctor Manuel"
 institucion: "Concejo Municipal de Distrito de Colorado de Abangares"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

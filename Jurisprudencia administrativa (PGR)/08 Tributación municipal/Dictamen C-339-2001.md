@@ -1,7 +1,7 @@
 ---
 numero: "C-339-2001"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/12/2001"
+fecha: "2001-12-10"
 consultante: "Manuel Rodríguez Espinoza"
 institucion: "Oficina Nacional de Semillas"
 materia: "Tributación municipal"

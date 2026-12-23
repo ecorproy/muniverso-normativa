@@ -1,7 +1,7 @@
 ---
 numero: "C-266-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/12/2016"
+fecha: "2016-12-13"
 consultante: "MBA. Manuel González Cabezas"
 institucion: "Banco Popular y Desarrollo Comunal"
 materia: "Contabilidad, tesorería y patrimonio"

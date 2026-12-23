@@ -1,7 +1,7 @@
 ---
 numero: "C-083-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/04/2022"
+fecha: "2022-04-21"
 consultante: "Juárez Gutiérrez Pedro M."
 institucion: "Municipalidad de Acosta"
 materia: "Autonomía y régimen municipal"

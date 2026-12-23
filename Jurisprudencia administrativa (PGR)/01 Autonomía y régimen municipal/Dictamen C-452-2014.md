@@ -1,7 +1,7 @@
 ---
 numero: "C-452-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/12/2014"
+fecha: "2014-12-08"
 consultante: "Ana Cecilia Jara Sánchez"
 institucion: "Municipalidad de Esparza"
 materia: "Autonomía y régimen municipal"

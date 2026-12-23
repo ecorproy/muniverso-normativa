@@ -1,7 +1,7 @@
 ---
 numero: "C-107-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/04/2002"
+fecha: "2002-04-30"
 consultante: "Freddy Badilla Mora"
 institucion: "Consejo Nacional de Producción"
 materia: "Empleo público municipal"

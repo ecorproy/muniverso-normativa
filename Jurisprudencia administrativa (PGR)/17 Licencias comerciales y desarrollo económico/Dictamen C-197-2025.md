@@ -1,7 +1,7 @@
 ---
 numero: "C-197-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/09/2025"
+fecha: "2025-09-23"
 consultante: "Wing Ching Sucy"
 institucion: "Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica"
 materia: "Licencias comerciales y desarrollo económico"

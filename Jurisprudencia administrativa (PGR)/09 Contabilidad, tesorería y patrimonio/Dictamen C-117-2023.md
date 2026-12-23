@@ -1,7 +1,7 @@
 ---
 numero: "C-117-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/05/2023"
+fecha: "2023-05-31"
 consultante: "Peralta Cordero Lydia"
 institucion: "Ministerio de Relaciones Exteriores"
 materia: "Contabilidad, tesorería y patrimonio"

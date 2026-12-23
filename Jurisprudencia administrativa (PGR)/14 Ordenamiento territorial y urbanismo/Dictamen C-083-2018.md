@@ -1,7 +1,7 @@
 ---
 numero: "C-083-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/04/2018"
+fecha: "2018-04-23"
 consultante: "Sánchez Ordónez Sidney"
 institucion: "Concejo Municipal de Distrito de Paquera"
 materia: "Ordenamiento territorial y urbanismo"

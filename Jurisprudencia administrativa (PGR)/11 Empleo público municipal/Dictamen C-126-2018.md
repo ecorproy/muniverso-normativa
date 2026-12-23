@@ -1,7 +1,7 @@
 ---
 numero: "C-126-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/06/2018"
+fecha: "2018-06-08"
 consultante: "Franklin Corella Vargas"
 institucion: "Dirección Nacional de Desarrollo Comunal"
 materia: "Empleo público municipal"

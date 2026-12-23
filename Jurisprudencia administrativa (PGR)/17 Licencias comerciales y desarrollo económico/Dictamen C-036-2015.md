@@ -1,7 +1,7 @@
 ---
 numero: "C-036-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/02/2015"
+fecha: "2015-02-24"
 consultante: "Ana Cristina Brenes Jaubert"
 institucion: "Municipalidad de San Rafael de Heredia"
 materia: "Licencias comerciales y desarrollo económico"

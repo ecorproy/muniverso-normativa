@@ -1,7 +1,7 @@
 ---
 numero: "C-253-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/12/2025"
+fecha: "2025-12-18"
 consultante: "Miranda Mejía Adirman"
 institucion: "Sistema de Emergencias 911"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

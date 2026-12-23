@@ -1,7 +1,7 @@
 ---
 numero: "C-025-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/01/2019"
+fecha: "2019-01-30"
 consultante: "Gómez Vargas Irma"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Código de Trabajo"

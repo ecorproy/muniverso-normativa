@@ -1,7 +1,7 @@
 ---
 numero: "MH-DCoP-OF-0307-2026"
 tipo: "Oficio de la Dirección de Contratación Pública (criterio técnico consultivo)"
-fecha: "12/05/2026"
+fecha: "2026-05-12"
 emisor: "Ministerio de Hacienda, Dirección de Contratación Pública"
 consultante: "Banco Central de Costa Rica"
 materia: "Contratación pública (Ejecución contractual)"

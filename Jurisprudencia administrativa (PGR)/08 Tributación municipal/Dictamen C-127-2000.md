@@ -1,7 +1,7 @@
 ---
 numero: "C-127-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/06/2000"
+fecha: "2000-06-05"
 consultante: "Tomás Dueñas"
 institucion: "Ministerio de Comercio Exterior"
 materia: "Tributación municipal"

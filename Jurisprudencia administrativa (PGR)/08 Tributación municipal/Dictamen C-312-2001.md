@@ -1,7 +1,7 @@
 ---
 numero: "C-312-2001"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/11/2001"
+fecha: "2001-11-12"
 consultante: "Gerardo Rudín Arias"
 institucion: "Refinadora Costarricense de Petróleo"
 materia: "Tributación municipal"

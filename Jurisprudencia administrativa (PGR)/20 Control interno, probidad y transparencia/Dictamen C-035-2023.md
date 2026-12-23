@@ -1,7 +1,7 @@
 ---
 numero: "C-035-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/03/2023"
+fecha: "2023-03-01"
 consultante: "Lizano Céspedes Álvaro"
 institucion: "Municipalidad de Grecia"
 materia: "Control interno, probidad y transparencia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-092-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/05/2022"
+fecha: "2022-05-03"
 consultante: "Dinarte Romero Geannina"
 institucion: "Ministerio de la Presidencia"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

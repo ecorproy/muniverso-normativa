@@ -1,7 +1,7 @@
 ---
 numero: "C-156-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/05/2014"
+fecha: "2014-05-21"
 consultante: "Pedro M. Juárez Gutiérrez"
 institucion: "Municipalidad de Acosta"
 materia: "Empleo público municipal"

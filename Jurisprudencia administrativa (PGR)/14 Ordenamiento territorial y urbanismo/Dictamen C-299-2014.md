@@ -1,7 +1,7 @@
 ---
 numero: "C-299-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/09/2014"
+fecha: "2014-09-22"
 consultante: "Fonseca Corrales Elizabeth"
 institucion: "Ministerio de Cultura y Juventud"
 materia: "Ordenamiento territorial y urbanismo"

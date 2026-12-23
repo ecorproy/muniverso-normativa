@@ -1,7 +1,7 @@
 ---
 numero: "C-181-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/08/2022"
+fecha: "2022-08-24"
 consultante: "Alan Corea Luis Alonso"
 institucion: "Municipalidad de La Cruz"
 materia: "Ordenamiento territorial y urbanismo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-190-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/09/2022"
+fecha: "2022-09-08"
 consultante: "Rojas Ovares Ivette"
 institucion: "Ministerio de Justicia y Paz"
 materia: "Empleo público municipal"

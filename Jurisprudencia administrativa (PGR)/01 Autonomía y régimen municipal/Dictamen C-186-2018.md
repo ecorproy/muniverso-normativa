@@ -1,7 +1,7 @@
 ---
 numero: "C-186-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/08/2018"
+fecha: "2018-08-06"
 consultante: "Tomás Azofeifa Villalobos"
 institucion: "Federación de Municipalidades de Heredia"
 materia: "Autonomía y régimen municipal"

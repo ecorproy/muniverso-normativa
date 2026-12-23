@@ -1,7 +1,7 @@
 ---
 numero: "C-297-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/07/2006"
+fecha: "2006-07-21"
 consultante: "Mario Zamora Cordero"
 institucion: "Dirección General de Migración y Extranjería"
 materia: "Empleo público municipal"

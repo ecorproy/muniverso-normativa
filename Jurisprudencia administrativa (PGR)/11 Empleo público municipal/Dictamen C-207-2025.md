@@ -1,7 +1,7 @@
 ---
 numero: "C-207-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/10/2025"
+fecha: "2025-10-13"
 consultante: "Andrés Jácome Luis Fernando"
 institucion: "Compañía Nacional de Fuerza y Luz S.A."
 materia: "Empleo público municipal"

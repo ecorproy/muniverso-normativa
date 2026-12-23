@@ -1,7 +1,7 @@
 ---
 numero: "C-371-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/12/2019"
+fecha: "2019-12-12"
 consultante: "Jennifer Brenes Moya"
 institucion: "Municipalidad de Alvarado"
 materia: "Tributación municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "OJ-096-2024"
 tipo: "Opinión jurídica de la Procuraduría General de la República"
-fecha: "19/08/2024"
+fecha: "2024-08-19"
 consultante: "Vílchez Obando Nancy"
 institucion: "Asamblea Legislativa"
 materia: "Organización administrativa"

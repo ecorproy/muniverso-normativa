@@ -1,7 +1,7 @@
 ---
 numero: "C-108-1985"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/05/1985"
+fecha: "1985-05-20"
 consultante: "Briceño Castillo Orfilia"
 institucion: "Ministerio de Hacienda"
 materia: "Código de Trabajo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-442-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/12/2005"
+fecha: "2005-12-21"
 consultante: "Carlos Murillo Rodriguez"
 institucion: "Municipalidad de Goicoechea"
 materia: "Catastro, valoración y bienes inmuebles"

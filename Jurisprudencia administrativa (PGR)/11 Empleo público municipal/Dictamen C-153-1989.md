@@ -1,7 +1,7 @@
 ---
 numero: "C-153-1989"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/09/1989"
+fecha: "1989-09-07"
 consultante: "Guillén Marín Abel Eduardo"
 institucion: "Centro Nacional de Capacitación Penitenciario"
 materia: "Empleo público municipal"

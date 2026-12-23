@@ -1,7 +1,7 @@
 ---
 numero: "C-100-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/05/2000"
+fecha: "2000-05-11"
 consultante: "Guillermo Vargas Salazar"
 institucion: "Ministerio de Educación Pública"
 materia: "Legalidad, reglamentos y procedimiento"

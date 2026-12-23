@@ -1,7 +1,7 @@
 ---
 numero: "C-075-1999"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/04/1999"
+fecha: "1999-04-19"
 consultante: "Dayse Arce Rojas"
 institucion: "Municipalidad de Cañas"
 materia: "Tributación municipal"

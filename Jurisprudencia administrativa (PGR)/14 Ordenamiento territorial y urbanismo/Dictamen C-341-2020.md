@@ -1,7 +1,7 @@
 ---
 numero: "C-341-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/08/2020"
+fecha: "2020-08-27"
 consultante: "Campos Romero Ivonne"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Ordenamiento territorial y urbanismo"

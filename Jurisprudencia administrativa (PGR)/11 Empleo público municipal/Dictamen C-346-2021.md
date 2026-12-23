@@ -1,7 +1,7 @@
 ---
 numero: "C-346-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/12/2021"
+fecha: "2021-12-09"
 consultante: "Hernández González Ana Lidieth"
 institucion: "Municipalidad de San Isidro de Heredia"
 materia: "Empleo público municipal"

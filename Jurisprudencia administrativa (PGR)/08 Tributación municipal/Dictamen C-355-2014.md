@@ -1,7 +1,7 @@
 ---
 numero: "C-355-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/10/2014"
+fecha: "2014-10-27"
 consultante: "Gamboa Sánchez Celso"
 institucion: "Ministerio de Gobernación, Policía y Seguridad Pública"
 materia: "Tributación municipal"

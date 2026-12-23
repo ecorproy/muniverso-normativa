@@ -1,7 +1,7 @@
 ---
 numero: "C-260-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/12/2016"
+fecha: "2016-12-05"
 consultante: "MBA César Quirós Mora"
 institucion: "Consejo de Seguridad Vial"
 materia: "Legalidad, reglamentos y procedimiento"

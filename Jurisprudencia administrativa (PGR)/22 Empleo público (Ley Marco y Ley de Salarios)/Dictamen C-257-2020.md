@@ -1,7 +1,7 @@
 ---
 numero: "C-257-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/07/2020"
+fecha: "2020-07-08"
 consultante: "Hernández Méndez Mercedes"
 institucion: "Municipalidad de Barva"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

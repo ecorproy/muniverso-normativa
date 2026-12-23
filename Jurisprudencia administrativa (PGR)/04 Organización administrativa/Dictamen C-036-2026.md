@@ -1,7 +1,7 @@
 ---
 numero: "C-036-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/02/2026"
+fecha: "2026-02-16"
 consultante: "Navarro Álvarez Marlon"
 institucion: "Ministerio de Planificación Nacional y Política Económica"
 materia: "Organización administrativa"

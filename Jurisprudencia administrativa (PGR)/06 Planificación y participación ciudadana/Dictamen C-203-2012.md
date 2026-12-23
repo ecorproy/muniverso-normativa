@@ -1,7 +1,7 @@
 ---
 numero: "C-203-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/08/2012"
+fecha: "2012-08-21"
 consultante: "Espinoza Guzmán Damaris"
 institucion: "Municipalidad de Pérez Zeledón"
 materia: "Planificación y participación ciudadana"

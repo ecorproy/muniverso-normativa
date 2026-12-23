@@ -1,7 +1,7 @@
 ---
 numero: "C-155-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/04/2020"
+fecha: "2020-04-28"
 consultante: "Arce Astorga Daniel Fco."
 institucion: "Municipalidad de Goicoechea"
 materia: "Empleo público municipal"

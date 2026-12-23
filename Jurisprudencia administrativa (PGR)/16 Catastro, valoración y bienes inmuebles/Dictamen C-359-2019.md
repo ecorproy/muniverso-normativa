@@ -1,7 +1,7 @@
 ---
 numero: "C-359-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/12/2019"
+fecha: "2019-12-03"
 consultante: "Madrigal Ledezma Randall"
 institucion: "Municipalidad de Santo Domingo de Heredia"
 materia: "Catastro, valoración y bienes inmuebles"

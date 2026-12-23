@@ -1,7 +1,7 @@
 ---
 numero: "C-114-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/04/2021"
+fecha: "2021-04-27"
 consultante: "Chacón Martínez Lorna"
 institucion: "Sistema Nacional de Radio y Televisión Cultural"
 materia: "Autonomía y régimen municipal"

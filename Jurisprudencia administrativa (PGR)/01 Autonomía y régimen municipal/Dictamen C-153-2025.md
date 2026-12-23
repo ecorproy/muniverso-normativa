@@ -1,7 +1,7 @@
 ---
 numero: "C-153-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/07/2025"
+fecha: "2025-07-14"
 consultante: "Araya Alpízar José Luis"
 institucion: "Ministerio de Hacienda"
 materia: "Autonomía y régimen municipal"

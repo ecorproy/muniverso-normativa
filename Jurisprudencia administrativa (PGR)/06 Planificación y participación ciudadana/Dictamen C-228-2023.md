@@ -1,7 +1,7 @@
 ---
 numero: "C-228-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/11/2023"
+fecha: "2023-11-22"
 consultante: "Araya Alpízar José Luis"
 institucion: "Ministerio de Hacienda"
 materia: "Planificación y participación ciudadana"

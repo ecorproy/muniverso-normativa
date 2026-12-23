@@ -1,7 +1,7 @@
 ---
 numero: "C-036-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/02/2025"
+fecha: "2025-02-24"
 consultante: "Bravo Castro Cindy"
 institucion: "Instituto de Desarrollo Rural"
 materia: "Licencias comerciales y desarrollo económico"

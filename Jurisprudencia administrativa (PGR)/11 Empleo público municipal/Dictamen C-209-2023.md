@@ -1,7 +1,7 @@
 ---
 numero: "C-209-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/11/2023"
+fecha: "2023-11-15"
 consultante: "Navarro Romero Marianela"
 institucion: "Instituto Mixto de Ayuda Social"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-225-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/09/2018"
+fecha: "2018-09-10"
 consultante: "Cascante Duarte Carlos"
 institucion: "Municipalidad de Tibás"
 materia: "Licencias comerciales y desarrollo económico"

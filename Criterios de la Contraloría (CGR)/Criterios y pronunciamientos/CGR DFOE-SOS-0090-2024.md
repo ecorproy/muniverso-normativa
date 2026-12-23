@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-SOS-0090-2024"
 tipo: "Criterios y pronunciamientos"
-fecha: "21/02/2024"
+fecha: "2024-02-21"
 publicacion: "26/02/2024"
 emisor: "Contraloría General de la República, Área de Fiscalización para el Desarrollo Sostenible"
 institucion: "INSTITUTO DEL CAFE DE COSTA RICA"
@@ -10,6 +10,7 @@ asunto: "EMISION DE CRITERIO SOLICITADO SOBRE LA TRANSFERENCIA DE FONDOS PUBLICO
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2024/SIGYD_D/SIGYD_D_2024002581.pdf"
 sigyd: "SIGYD_D_2024002581"
 corriente: "criterio general"
+clase: "criterio"
 descargado: "2026-12-23"
 ---
 # Criterios y pronunciamientos DFOE-SOS-0090-2024 de la Contraloría General de la República

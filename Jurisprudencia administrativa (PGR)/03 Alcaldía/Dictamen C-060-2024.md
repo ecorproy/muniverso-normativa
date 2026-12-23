@@ -1,7 +1,7 @@
 ---
 numero: "C-060-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/04/2024"
+fecha: "2024-04-02"
 consultante: "Segnini Saballo Enrique"
 institucion: "Municipalidad de Puerto Jiménez"
 materia: "Alcaldía"

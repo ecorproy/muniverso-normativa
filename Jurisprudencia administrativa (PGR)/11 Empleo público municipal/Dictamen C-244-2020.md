@@ -1,7 +1,7 @@
 ---
 numero: "C-244-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/06/2020"
+fecha: "2020-06-26"
 consultante: "Sánchez Jiménez María Isabel"
 institucion: "Colegio de Profesionales en Orientación"
 materia: "Empleo público municipal"

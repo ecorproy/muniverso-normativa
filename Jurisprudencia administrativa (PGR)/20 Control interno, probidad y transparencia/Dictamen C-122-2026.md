@@ -1,7 +1,7 @@
 ---
 numero: "C-122-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/07/2026"
+fecha: "2026-07-27"
 consultante: "Alfaro Castellón Lilliana"
 institucion: "Programa Integral de Mercadeo Agropecuario"
 materia: "Control interno, probidad y transparencia"

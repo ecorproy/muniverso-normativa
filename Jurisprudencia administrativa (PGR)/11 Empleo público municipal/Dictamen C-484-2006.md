@@ -1,7 +1,7 @@
 ---
 numero: "C-484-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/12/2006"
+fecha: "2006-12-07"
 consultante: "Marjorie Monge Muñoz"
 institucion: "Ministerio de Trabajo y Seguridad Social"
 materia: "Empleo público municipal"

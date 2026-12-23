@@ -1,7 +1,7 @@
 ---
 numero: "C-099-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/06/2026"
+fecha: "2026-06-22"
 consultante: "Chavarría Chávez Adrián"
 institucion: "Colegio de Optometristas de Costa Rica"
 materia: "Infraestructura vial y obra pública"

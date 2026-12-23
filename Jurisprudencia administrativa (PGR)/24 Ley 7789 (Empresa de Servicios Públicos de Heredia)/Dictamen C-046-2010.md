@@ -1,7 +1,7 @@
 ---
 numero: "C-046-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/03/2010"
+fecha: "2010-03-19"
 materia: "Empresa de Servicios Públicos de Heredia (Ley 7789)"
 norma: "Ley 7789, Transformación de la Empresa de Servicios Públicos de Heredia ESPH"
 articulos_ley_7789: "Artículo: 5; Artículo: 6"

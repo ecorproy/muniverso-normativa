@@ -1,7 +1,7 @@
 ---
 numero: "C-188-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/07/2015"
+fecha: "2015-07-21"
 consultante: "Pedro Rojas Guzmán"
 institucion: "Municipalidad de Sarapiquí"
 materia: "Licencias comerciales y desarrollo económico"

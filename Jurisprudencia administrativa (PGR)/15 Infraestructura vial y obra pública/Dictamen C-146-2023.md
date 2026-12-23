@@ -1,7 +1,7 @@
 ---
 numero: "C-146-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/07/2023"
+fecha: "2023-07-31"
 consultante: "Campos Víquez Edith"
 institucion: "Municipalidad de Poás"
 materia: "Infraestructura vial y obra pública"

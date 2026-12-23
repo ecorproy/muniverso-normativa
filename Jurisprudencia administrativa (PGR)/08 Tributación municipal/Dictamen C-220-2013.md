@@ -1,7 +1,7 @@
 ---
 numero: "C-220-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/10/2013"
+fecha: "2013-10-14"
 consultante: "Mercedes Moya Araya"
 institucion: "Municipalidad de San Ramón"
 materia: "Tributación municipal"

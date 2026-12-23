@@ -1,7 +1,7 @@
 ---
 numero: "C-090-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/06/2026"
+fecha: "2026-06-03"
 consultante: "Chen Cheang Doris María"
 institucion: "Junta de Protección Social"
 materia: "Gobierno digital y gestión documental"

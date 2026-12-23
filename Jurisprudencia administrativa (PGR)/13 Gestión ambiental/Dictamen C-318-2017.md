@@ -1,7 +1,7 @@
 ---
 numero: "C-318-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/12/2017"
+fecha: "2017-12-19"
 consultante: "Luis Madrigal Hidalgo"
 institucion: "Municipalidad de Puriscal"
 materia: "Gestión ambiental"

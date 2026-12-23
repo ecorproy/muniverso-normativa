@@ -1,7 +1,7 @@
 ---
 numero: "C-199-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/05/2020"
+fecha: "2020-05-29"
 consultante: "Calderón Umaña Geiner"
 institucion: "Municipalidad de Parrita"
 materia: "Empleo público municipal"

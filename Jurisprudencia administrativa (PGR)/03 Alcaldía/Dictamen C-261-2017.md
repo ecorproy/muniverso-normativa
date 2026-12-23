@@ -1,7 +1,7 @@
 ---
 numero: "C-261-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/11/2017"
+fecha: "2017-11-09"
 consultante: "Umaña Navarro Rafael Ángel"
 institucion: "Municipalidad de Coto Brus"
 materia: "Alcaldía"

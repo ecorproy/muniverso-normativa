@@ -1,7 +1,7 @@
 ---
 numero: "C-237-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/09/2015"
+fecha: "2015-09-07"
 consultante: "Pérez Arguedas Deynis"
 institucion: "Municipalidad de Coto Brus"
 materia: "Contratación pública"

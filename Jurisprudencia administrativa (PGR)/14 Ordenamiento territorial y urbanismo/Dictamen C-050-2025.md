@@ -1,7 +1,7 @@
 ---
 numero: "C-050-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/03/2025"
+fecha: "2025-03-17"
 consultante: "Navarro Umaña Rafael Ángel"
 institucion: "Municipalidad de Coto Brus"
 materia: "Ordenamiento territorial y urbanismo"

@@ -1,7 +1,7 @@
 ---
 numero: "MH-DCoP-OF-0235-2026"
 tipo: "Oficio de la Dirección de Contratación Pública (criterio técnico consultivo)"
-fecha: "14/04/2026"
+fecha: "2026-04-14"
 emisor: "Ministerio de Hacienda, Dirección de Contratación Pública"
 consultante: "Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica"
 materia: "Contratación pública (Régimen sancionatorio)"

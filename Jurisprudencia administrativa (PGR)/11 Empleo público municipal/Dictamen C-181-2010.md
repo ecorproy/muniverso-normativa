@@ -1,7 +1,7 @@
 ---
 numero: "C-181-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/08/2010"
+fecha: "2010-08-23"
 consultante: "Hannia A. Campos Campos"
 institucion: "Municipalidad de Coto Brus"
 materia: "Empleo público municipal"

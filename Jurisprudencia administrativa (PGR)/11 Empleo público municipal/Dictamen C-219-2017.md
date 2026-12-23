@@ -1,7 +1,7 @@
 ---
 numero: "C-219-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/09/2017"
+fecha: "2017-09-26"
 consultante: "Sánchez Romero Cecilia"
 institucion: "Ministerio de Justicia y Paz"
 materia: "Empleo público municipal"

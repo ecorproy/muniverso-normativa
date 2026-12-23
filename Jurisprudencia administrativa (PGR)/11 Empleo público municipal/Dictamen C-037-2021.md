@@ -1,7 +1,7 @@
 ---
 numero: "C-037-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/02/2021"
+fecha: "2021-02-16"
 consultante: "Cruz Jiménez Jimmy"
 institucion: "Municipalidad de Curridabat"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-054-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/03/2022"
+fecha: "2022-03-10"
 consultante: "Mattis Williams Néstor Reinaldo"
 institucion: "Municipalidad de Limón"
 materia: "Organización administrativa"

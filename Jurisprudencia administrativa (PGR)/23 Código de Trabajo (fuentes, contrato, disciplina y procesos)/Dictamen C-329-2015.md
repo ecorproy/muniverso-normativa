@@ -1,7 +1,7 @@
 ---
 numero: "C-329-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/12/2015"
+fecha: "2015-12-02"
 consultante: "Agüero Arias Juan Manuel"
 institucion: "Consejo Nacional de Rectores"
 materia: "Código de Trabajo"

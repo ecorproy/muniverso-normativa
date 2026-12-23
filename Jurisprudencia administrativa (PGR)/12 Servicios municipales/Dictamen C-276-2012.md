@@ -1,7 +1,7 @@
 ---
 numero: "C-276-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/11/2012"
+fecha: "2012-11-22"
 consultante: "Alfredo Jones León"
 institucion: "Poder Judicial"
 materia: "Servicios municipales"

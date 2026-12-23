@@ -1,7 +1,7 @@
 ---
 numero: "C-137-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/05/2021"
+fecha: "2021-05-20"
 consultante: "Guzmán Soto Jairo Emilio"
 institucion: "Municipalidad de San Mateo"
 materia: "Empleo público municipal"

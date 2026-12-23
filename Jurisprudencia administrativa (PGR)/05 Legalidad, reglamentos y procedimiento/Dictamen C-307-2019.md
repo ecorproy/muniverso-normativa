@@ -1,7 +1,7 @@
 ---
 numero: "C-307-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/10/2019"
+fecha: "2019-10-22"
 consultante: "Barrantes Rivera Jorge Arturo"
 institucion: "Junta de Desarrollo Regional de la Zona Sur"
 materia: "Legalidad, reglamentos y procedimiento"

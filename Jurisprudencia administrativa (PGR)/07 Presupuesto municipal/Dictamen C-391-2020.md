@@ -1,7 +1,7 @@
 ---
 numero: "C-391-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/10/2020"
+fecha: "2020-10-08"
 consultante: "Araya Alpízar José Luis"
 institucion: "Ministerio de Hacienda"
 materia: "Presupuesto municipal"

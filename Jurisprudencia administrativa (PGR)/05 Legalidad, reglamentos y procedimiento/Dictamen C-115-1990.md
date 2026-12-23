@@ -1,7 +1,7 @@
 ---
 numero: "C-115-1990"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/07/1990"
+fecha: "1990-07-23"
 consultante: "Ortiz Rodríguez Lorena"
 institucion: "Instituto Costarricense de Turismo"
 materia: "Legalidad, reglamentos y procedimiento"

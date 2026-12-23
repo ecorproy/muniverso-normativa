@@ -1,7 +1,7 @@
 ---
 numero: "C-196-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/09/2025"
+fecha: "2025-09-22"
 consultante: "Rivas Mejías Juan J."
 institucion: "Municipalidad de Buenos Aires"
 materia: "Legalidad, reglamentos y procedimiento"

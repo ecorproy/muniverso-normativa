@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-00172-2026"
 tipo: "Resolución de la División de Contratación Pública (recursos de apelación)"
-fecha: "29/01/2026"
+fecha: "2026-01-29"
 hora: "11:45"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Instituto Nacional de Seguros"

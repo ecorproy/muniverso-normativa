@@ -1,7 +1,7 @@
 ---
 numero: "C-251-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/11/2023"
+fecha: "2023-11-29"
 consultante: "Araya Esquivel Mónica"
 institucion: "Instituto Nacional de Seguros"
 materia: "Organización administrativa"

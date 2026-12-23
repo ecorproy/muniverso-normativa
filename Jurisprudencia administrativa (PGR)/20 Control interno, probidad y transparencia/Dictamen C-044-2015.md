@@ -1,7 +1,7 @@
 ---
 numero: "C-044-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/03/2015"
+fecha: "2015-03-04"
 consultante: "Helio Fallas"
 institucion: "Ministerio de Hacienda"
 materia: "Control interno, probidad y transparencia"

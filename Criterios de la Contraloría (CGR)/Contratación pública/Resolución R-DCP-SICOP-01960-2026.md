@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-01960-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de objeción)"
-fecha: "28/10/2026"
+fecha: "2026-10-28"
 hora: "10:27"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Instituto de Desarrollo Profesional Uladislao Gámez Solano"

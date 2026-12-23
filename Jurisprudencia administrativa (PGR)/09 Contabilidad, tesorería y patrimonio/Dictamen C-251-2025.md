@@ -1,7 +1,7 @@
 ---
 numero: "C-251-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/12/2025"
+fecha: "2025-12-17"
 consultante: "Jiménez Barrantes Luis Mariano"
 institucion: "Dirección Nacional de Notariado"
 materia: "Contabilidad, tesorería y patrimonio"

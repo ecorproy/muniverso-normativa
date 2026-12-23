@@ -1,7 +1,7 @@
 ---
 numero: "MH-DCoP-OF-0069-2026"
 tipo: "Oficio de la Dirección de Contratación Pública (criterio técnico consultivo)"
-fecha: "09/02/2026"
+fecha: "2026-02-09"
 emisor: "Ministerio de Hacienda, Dirección de Contratación Pública"
 consultante: "Caja Costarricense de Seguro Social"
 materia: "Contratación pública (Recursos)"

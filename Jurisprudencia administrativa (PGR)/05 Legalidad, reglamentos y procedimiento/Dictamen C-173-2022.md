@@ -1,7 +1,7 @@
 ---
 numero: "C-173-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/08/2022"
+fecha: "2022-08-17"
 consultante: "Córdoba Fallas Yanci"
 institucion: "Municipalidad de Coto Brus"
 materia: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-130-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/06/2022"
+fecha: "2022-06-16"
 consultante: "Calvo Chaves Asdrúbal"
 institucion: "Municipalidad de Esparza"
 materia: "Catastro, valoración y bienes inmuebles"

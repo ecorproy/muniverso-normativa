@@ -1,7 +1,7 @@
 ---
 numero: "C-366-2004"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/12/2004"
+fecha: "2004-12-03"
 consultante: "Alvaro Román Morales"
 institucion: "Colegio Universitario de Cartago"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-050-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/02/2012"
+fecha: "2012-02-23"
 consultante: "Carlos Guillermo Mora Mora"
 institucion: "Asamblea Legislativa"
 materia: "Empleo público municipal"

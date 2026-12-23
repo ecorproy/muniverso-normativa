@@ -1,7 +1,7 @@
 ---
 numero: "C-049-1994"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/03/1994"
+fecha: "1994-03-18"
 consultante: "Gómez Vargas José Luis"
 institucion: "Empresa de Servicios Públicos de Heredia"
 materia: "Tributación municipal"

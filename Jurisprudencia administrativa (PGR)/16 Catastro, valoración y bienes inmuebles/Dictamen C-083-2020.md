@@ -1,7 +1,7 @@
 ---
 numero: "C-083-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/03/2020"
+fecha: "2020-03-13"
 consultante: "Quesada Esquivel Luis Oscar"
 institucion: "Municipalidad de Valverde Vega"
 materia: "Catastro, valoración y bienes inmuebles"

@@ -1,7 +1,7 @@
 ---
 numero: "C-237-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/09/2018"
+fecha: "2018-09-19"
 consultante: "Gómez Vargas Irma"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Empleo público municipal"

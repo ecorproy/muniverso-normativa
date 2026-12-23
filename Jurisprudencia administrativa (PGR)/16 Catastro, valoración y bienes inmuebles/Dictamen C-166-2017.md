@@ -1,7 +1,7 @@
 ---
 numero: "C-166-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/07/2017"
+fecha: "2017-07-17"
 consultante: "Cinthya Rodríguez Quesada"
 institucion: "Concejo Municipal de Distrito de Cóbano"
 materia: "Catastro, valoración y bienes inmuebles"

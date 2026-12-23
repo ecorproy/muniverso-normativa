@@ -1,7 +1,7 @@
 ---
 numero: "C-249-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/07/2020"
+fecha: "2020-07-02"
 consultante: "Rodríguez Brenes Rolando"
 institucion: "Municipalidad de Cartago"
 materia: "Contabilidad, tesorería y patrimonio"

@@ -1,7 +1,7 @@
 ---
 numero: "C-167-1986"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/07/1986"
+fecha: "1986-07-01"
 consultante: "Dora Wedel Poltronieri"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Legalidad, reglamentos y procedimiento"

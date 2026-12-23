@@ -1,7 +1,7 @@
 ---
 numero: "C-461-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/12/2014"
+fecha: "2014-12-12"
 consultante: "Alvarado Bogantes Horacio"
 institucion: "Municipalidad de Belén"
 materia: "Licencias comerciales y desarrollo económico"

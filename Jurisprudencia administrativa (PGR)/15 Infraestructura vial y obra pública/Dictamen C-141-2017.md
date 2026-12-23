@@ -1,7 +1,7 @@
 ---
 numero: "C-141-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/06/2017"
+fecha: "2017-06-23"
 consultante: "Carmiol Torres Laura"
 institucion: "Municipalidad de Santa Ana"
 materia: "Infraestructura vial y obra pública"

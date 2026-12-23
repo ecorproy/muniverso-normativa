@@ -1,7 +1,7 @@
 ---
 numero: "C-001-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/01/2022"
+fecha: "2022-01-05"
 consultante: "Centeno Rodríguez Andrea"
 institucion: "Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

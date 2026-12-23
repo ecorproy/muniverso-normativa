@@ -1,7 +1,7 @@
 ---
 numero: "MH-DCoP-OF-0665-2026"
 tipo: "Oficio de la Dirección de Contratación Pública (criterio técnico consultivo)"
-fecha: "17/11/2026"
+fecha: "2026-11-17"
 emisor: "Ministerio de Hacienda, Dirección de Contratación Pública"
 consultante: "Ministerio de Agricultura y Ganadería"
 materia: "Contratación pública (Convenios marco)"

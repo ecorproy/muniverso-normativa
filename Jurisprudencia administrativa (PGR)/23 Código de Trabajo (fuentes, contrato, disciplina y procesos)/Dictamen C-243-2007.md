@@ -1,7 +1,7 @@
 ---
 numero: "C-243-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/07/2007"
+fecha: "2007-07-20"
 consultante: "Marco Vinicio Ruiz"
 institucion: "Ministerio de Comercio Exterior"
 materia: "Código de Trabajo"

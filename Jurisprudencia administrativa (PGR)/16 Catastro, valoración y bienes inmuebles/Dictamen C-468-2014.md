@@ -1,7 +1,7 @@
 ---
 numero: "C-468-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/12/2014"
+fecha: "2014-12-15"
 consultante: "Alejandro Salas Blanco"
 institucion: "Municipalidad de Zarcero"
 materia: "Catastro, valoración y bienes inmuebles"

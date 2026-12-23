@@ -1,7 +1,7 @@
 ---
 numero: "C-271-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/11/2000"
+fecha: "2000-11-08"
 consultante: "Alejandro Sáenz Naranjo"
 institucion: "Municipalidad de Heredia"
 materia: "Licencias comerciales y desarrollo económico"

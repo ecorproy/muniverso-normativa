@@ -1,7 +1,7 @@
 ---
 numero: "C-062-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/04/2026"
+fecha: "2026-04-13"
 consultante: "Donald Quesada Rodríguez"
 institucion: "Municipalidad de Grecia"
 materia: "Control interno, probidad y transparencia"

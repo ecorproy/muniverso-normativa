@@ -1,7 +1,7 @@
 ---
 numero: "C-338-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/10/2014"
+fecha: "2014-10-14"
 consultante: "German Rojas Hidalgo"
 institucion: "Colegio de Médicos Veterinarios"
 materia: "Empleo público municipal"

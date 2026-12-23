@@ -1,7 +1,7 @@
 ---
 numero: "C-027-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/02/2023"
+fecha: "2023-02-17"
 consultante: "Zamora Estrada Javier"
 institucion: "Colegio de Médicos Veterinarios"
 materia: "Concejo Municipal"

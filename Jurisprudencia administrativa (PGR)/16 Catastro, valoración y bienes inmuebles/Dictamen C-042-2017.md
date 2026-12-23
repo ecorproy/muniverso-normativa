@@ -1,7 +1,7 @@
 ---
 numero: "C-042-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/03/2017"
+fecha: "2017-03-06"
 consultante: "Sonia Montero Díaz"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Catastro, valoración y bienes inmuebles"

@@ -1,7 +1,7 @@
 ---
 numero: "R-DCA-SICOP-00533-2023"
 tipo: "Resolución de la División de Contratación Administrativa (recurso de apelación)"
-fecha: "09/05/2023"
+fecha: "2023-05-09"
 hora: "15:03"
 emisor: "Contraloría General de la República, División de Contratación Administrativa"
 institucion: "Caja Costarricense de Seguro Social"

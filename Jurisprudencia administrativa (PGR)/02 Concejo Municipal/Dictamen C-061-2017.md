@@ -1,7 +1,7 @@
 ---
 numero: "C-061-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/03/2017"
+fecha: "2017-03-30"
 consultante: "Vargas Aguilar Gabriela"
 institucion: "Municipalidad de Santo Domingo"
 materia: "Concejo Municipal"

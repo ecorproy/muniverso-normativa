@@ -1,7 +1,7 @@
 ---
 numero: "C-302-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/10/2021"
+fecha: "2021-10-28"
 consultante: "Ugalde Rojas Ronald"
 institucion: "Municipalidad de Poás"
 materia: "Empleo público municipal"

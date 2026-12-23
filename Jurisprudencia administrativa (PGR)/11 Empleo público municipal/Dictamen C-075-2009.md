@@ -1,7 +1,7 @@
 ---
 numero: "C-075-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/03/2009"
+fecha: "2009-03-18"
 consultante: "Juan Ricardo Wong Ruiz"
 institucion: "Ministerio de Agricultura y Ganadería"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-162-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/09/2026"
+fecha: "2026-09-21"
 consultante: "Bonilla Cervantes Edivaldo"
 institucion: "Comité Cantonal de Deportes de Paraíso"
 materia: "Autonomía y régimen municipal"

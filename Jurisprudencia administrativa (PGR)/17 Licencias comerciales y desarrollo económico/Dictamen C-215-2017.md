@@ -1,7 +1,7 @@
 ---
 numero: "C-215-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/09/2017"
+fecha: "2017-09-21"
 consultante: "Alfaro Alfaro Leticia"
 institucion: "Municipalidad de Grecia"
 materia: "Licencias comerciales y desarrollo económico"

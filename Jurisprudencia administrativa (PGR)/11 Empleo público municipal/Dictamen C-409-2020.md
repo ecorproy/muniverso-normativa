@@ -1,7 +1,7 @@
 ---
 numero: "C-409-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/10/2020"
+fecha: "2020-10-19"
 consultante: "Irola Bonilla Bernardita"
 institucion: "Ministerio de Salud"
 materia: "Empleo público municipal"

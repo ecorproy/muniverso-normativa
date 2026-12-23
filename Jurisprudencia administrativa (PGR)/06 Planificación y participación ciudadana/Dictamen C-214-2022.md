@@ -1,7 +1,7 @@
 ---
 numero: "C-214-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/10/2022"
+fecha: "2022-10-03"
 consultante: "Brenes Serrano Arturo"
 institucion: "INS Red de Servicios de Salud S.A."
 materia: "Planificación y participación ciudadana"

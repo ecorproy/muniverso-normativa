@@ -1,7 +1,7 @@
 ---
 numero: "C-097-1999"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/05/1999"
+fecha: "1999-05-21"
 consultante: "Marcell Taylor Brown"
 institucion: "Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica"
 materia: "Autonomía y régimen municipal"

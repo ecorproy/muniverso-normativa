@@ -1,7 +1,7 @@
 ---
 numero: "C-119-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/03/2006"
+fecha: "2006-03-20"
 consultante: "María Estela Fallas Mejia"
 institucion: "Municipalidad de Jiménez"
 materia: "Legalidad, reglamentos y procedimiento"

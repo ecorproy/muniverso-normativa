@@ -1,7 +1,7 @@
 ---
 numero: "C-148-O-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/06/2015"
+fecha: "2015-06-12"
 consultante: "Salas Eduarte Aracelly"
 institucion: "Municipalidad de San Pablo"
 materia: "Presupuesto municipal"

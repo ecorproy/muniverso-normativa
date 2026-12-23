@@ -1,7 +1,7 @@
 ---
 numero: "C-055-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/02/2021"
+fecha: "2021-02-25"
 consultante: "Chaves Quirós Xinia"
 institucion: "Instituto del Café"
 materia: "Ordenamiento territorial y urbanismo"

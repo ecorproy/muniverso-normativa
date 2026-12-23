@@ -1,7 +1,7 @@
 ---
 numero: "C-337-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/11/2019"
+fecha: "2019-11-11"
 consultante: "Regidor Barboza Harys"
 institucion: "Instituto de Desarrollo Rural"
 materia: "Planificación y participación ciudadana"

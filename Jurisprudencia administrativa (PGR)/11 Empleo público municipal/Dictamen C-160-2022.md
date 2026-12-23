@@ -1,7 +1,7 @@
 ---
 numero: "C-160-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/08/2022"
+fecha: "2022-08-04"
 consultante: "Wing Ching Sucy Yesenia"
 institucion: "Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica"
 materia: "Empleo público municipal"

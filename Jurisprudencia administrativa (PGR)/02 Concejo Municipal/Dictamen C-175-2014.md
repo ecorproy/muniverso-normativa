@@ -1,7 +1,7 @@
 ---
 numero: "C-175-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/06/2014"
+fecha: "2014-06-02"
 consultante: "Ivonne G. Campos"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Concejo Municipal"

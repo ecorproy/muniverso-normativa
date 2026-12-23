@@ -1,7 +1,7 @@
 ---
 numero: "C-172-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/08/2025"
+fecha: "2025-08-08"
 consultante: "Sequeira Orozco Carlos Alberto"
 institucion: "Municipalidad de Guatuso"
 materia: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-003-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/01/2010"
+fecha: "2010-01-11"
 consultante: "Marco A. Vargas Díaz"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Legalidad, reglamentos y procedimiento"

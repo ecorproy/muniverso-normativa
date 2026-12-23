@@ -1,7 +1,7 @@
 ---
 numero: "Oficio 4742-2020"
 tipo: "Criterios y pronunciamientos"
-fecha: "31/03/2020"
+fecha: "2020-03-31"
 publicacion: "03/04/2020"
 emisor: "Contraloría General de la República, DIVISION JURIDICA"
 institucion: "JUNTA DE PROTECCION A LA NIÑEZ Y LA ADOLESCENCIA DEL CANTON CENTRAL DE SAN JOSE"
@@ -10,6 +10,7 @@ asunto: "ATENCION DE CONSULTA RELACIONADA CON LA APLICACION DE LAS NORMAS PARA E
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2020/SIGYD_D/SIGYD_D_2020005562.pdf"
 sigyd: "SIGYD_D_2020005562"
 corriente: "criterio general"
+clase: "criterio"
 descargado: "2026-12-22"
 ---
 # Criterios y pronunciamientos Oficio 4742-2020 de la Contraloría General de la República

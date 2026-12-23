@@ -1,7 +1,7 @@
 ---
 numero: "C-114-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/05/2022"
+fecha: "2022-05-23"
 consultante: "Vargas Aguilar Gabriela"
 institucion: "Municipalidad de Santo Domingo de Heredia"
 materia: "Concejo Municipal"

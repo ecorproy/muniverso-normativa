@@ -1,7 +1,7 @@
 ---
 numero: "C-118-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/05/2021"
+fecha: "2021-05-05"
 consultante: "Soto Maffioli Sofía"
 institucion: "Museo de Arte Costarricense"
 materia: "Autonomía y régimen municipal"

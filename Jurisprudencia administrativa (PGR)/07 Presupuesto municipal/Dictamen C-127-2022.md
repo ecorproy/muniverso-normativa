@@ -1,7 +1,7 @@
 ---
 numero: "C-127-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/06/2022"
+fecha: "2022-06-08"
 consultante: "Amuy Jiménez María Elena"
 institucion: "Sistema de Emergencias 911"
 materia: "Presupuesto municipal"

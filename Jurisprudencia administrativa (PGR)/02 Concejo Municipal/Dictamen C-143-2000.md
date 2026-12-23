@@ -1,7 +1,7 @@
 ---
 numero: "C-143-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/06/2000"
+fecha: "2000-06-28"
 consultante: "Manuel Sandí Solís."
 institucion: "Municipalidad de Escazú"
 materia: "Concejo Municipal"

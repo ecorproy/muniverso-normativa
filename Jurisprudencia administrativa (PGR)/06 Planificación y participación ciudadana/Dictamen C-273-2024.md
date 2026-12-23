@@ -1,7 +1,7 @@
 ---
 numero: "C-273-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/11/2024"
+fecha: "2024-11-26"
 consultante: "Araya Alpízar José Luis"
 institucion: "Ministerio de Hacienda"
 materia: "Planificación y participación ciudadana"

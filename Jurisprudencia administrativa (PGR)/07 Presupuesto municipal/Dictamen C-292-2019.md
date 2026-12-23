@@ -1,7 +1,7 @@
 ---
 numero: "C-292-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/10/2019"
+fecha: "2019-10-08"
 consultante: "Araya Alpízar José Luis"
 institucion: "Ministerio de Hacienda"
 materia: "Presupuesto municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-075-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/04/2025"
+fecha: "2025-04-07"
 consultante: "Sánchez Hernández José Leonardo"
 institucion: "Ministerio de Educación Pública"
 materia: "Empleo público municipal"

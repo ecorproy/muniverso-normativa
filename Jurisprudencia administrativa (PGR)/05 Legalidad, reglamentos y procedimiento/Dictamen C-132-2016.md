@@ -1,7 +1,7 @@
 ---
 numero: "C-132-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/06/2016"
+fecha: "2016-06-07"
 consultante: "Carolina Zúñiga Retana"
 institucion: "Municipalidad de Aserrí"
 materia: "Legalidad, reglamentos y procedimiento"

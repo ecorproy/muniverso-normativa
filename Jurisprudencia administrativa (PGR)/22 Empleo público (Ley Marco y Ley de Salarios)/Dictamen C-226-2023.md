@@ -1,7 +1,7 @@
 ---
 numero: "C-226-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/11/2023"
+fecha: "2023-11-20"
 consultante: "Jiménez Cascante Alfonso"
 institucion: "Municipalidad de Mora"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

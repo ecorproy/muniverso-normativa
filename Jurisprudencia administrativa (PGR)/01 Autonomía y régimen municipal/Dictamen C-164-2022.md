@@ -1,7 +1,7 @@
 ---
 numero: "C-164-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/08/2022"
+fecha: "2022-08-11"
 consultante: "Leiva Castillo Fernando"
 institucion: "Instituto de Fomento y Asesoría Municipal"
 materia: "Autonomía y régimen municipal"

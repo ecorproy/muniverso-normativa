@@ -1,7 +1,7 @@
 ---
 numero: "C-409-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/11/2014"
+fecha: "2014-11-19"
 consultante: "Varela Brenes Oscar Enrique"
 institucion: "Ciudadano particular"
 materia: "Autonomía y régimen municipal"

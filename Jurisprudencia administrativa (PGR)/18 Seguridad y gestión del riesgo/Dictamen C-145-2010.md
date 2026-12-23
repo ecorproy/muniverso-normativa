@@ -1,7 +1,7 @@
 ---
 numero: "C-145-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/07/2010"
+fecha: "2010-07-19"
 consultante: "César Quirós Mora"
 institucion: "Consejo de Seguridad Vial"
 materia: "Seguridad y gestión del riesgo"

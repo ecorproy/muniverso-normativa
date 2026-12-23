@@ -1,7 +1,7 @@
 ---
 numero: "C-337-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/12/2015"
+fecha: "2015-12-07"
 consultante: "García Pérez Sandra"
 institucion: "Municipalidad de San José"
 materia: "Catastro, valoración y bienes inmuebles"

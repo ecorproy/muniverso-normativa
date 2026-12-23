@@ -1,7 +1,7 @@
 ---
 numero: "C-074-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/03/2012"
+fecha: "2012-03-16"
 consultante: "Hannia Alejandra Campos Campos"
 institucion: "Municipalidad de Coto Brus"
 materia: "Contabilidad, tesorería y patrimonio"

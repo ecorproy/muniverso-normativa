@@ -1,7 +1,7 @@
 ---
 numero: "C-229-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/10/2022"
+fecha: "2022-10-26"
 consultante: "Salguero Moya Karina"
 institucion: "Teatro Nacional"
 materia: "Legalidad, reglamentos y procedimiento"

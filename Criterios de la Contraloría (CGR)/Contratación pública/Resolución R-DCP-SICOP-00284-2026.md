@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-00284-2026"
 tipo: "Resolución de la División de Contratación Pública (recursos de apelación)"
-fecha: "16/02/2026"
+fecha: "2026-02-16"
 hora: "15:08"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"

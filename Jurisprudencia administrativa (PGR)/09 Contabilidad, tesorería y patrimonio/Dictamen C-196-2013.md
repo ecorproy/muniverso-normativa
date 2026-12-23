@@ -1,7 +1,7 @@
 ---
 numero: "C-196-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/09/2013"
+fecha: "2013-09-23"
 consultante: "Salas Castro Félix Ángel"
 institucion: "Colegio de Licenciados y Profesores en Letras, Filosofía, Ciencias y Artes"
 materia: "Contabilidad, tesorería y patrimonio"

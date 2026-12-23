@@ -1,7 +1,7 @@
 ---
 numero: "C-008-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/01/2020"
+fecha: "2020-01-10"
 consultante: "Gutiérrez Víquez Leonidas Alberto"
 institucion: "Municipalidad de Aserrí"
 materia: "Autonomía y régimen municipal"

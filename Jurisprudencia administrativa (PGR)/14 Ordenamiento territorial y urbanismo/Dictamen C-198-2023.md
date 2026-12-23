@@ -1,7 +1,7 @@
 ---
 numero: "C-198-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/10/2023"
+fecha: "2023-10-31"
 consultante: "Amador Jiménez Luis"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Ordenamiento territorial y urbanismo"

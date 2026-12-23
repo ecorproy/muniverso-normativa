@@ -1,7 +1,7 @@
 ---
 numero: "C-051-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/02/2020"
+fecha: "2020-02-14"
 consultante: "Cruz Maduro Giselle"
 institucion: "Ministerio de Educación Pública"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

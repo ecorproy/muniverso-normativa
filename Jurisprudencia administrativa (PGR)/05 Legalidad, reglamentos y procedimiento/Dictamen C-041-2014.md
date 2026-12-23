@@ -1,7 +1,7 @@
 ---
 numero: "C-041-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/02/2014"
+fecha: "2014-02-11"
 consultante: "Murillo Delgado Ana Patricia"
 institucion: "Municipalidad de Belén"
 materia: "Legalidad, reglamentos y procedimiento"

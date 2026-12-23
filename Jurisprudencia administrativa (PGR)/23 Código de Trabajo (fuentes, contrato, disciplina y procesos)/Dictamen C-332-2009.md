@@ -1,7 +1,7 @@
 ---
 numero: "C-332-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/12/2009"
+fecha: "2009-12-02"
 consultante: "José Abraham Madrigal Saborío"
 institucion: "Instituto Costarricense de Electricidad"
 materia: "Código de Trabajo"

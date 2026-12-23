@@ -1,7 +1,7 @@
 ---
 numero: "C-285-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/08/2008"
+fecha: "2008-08-18"
 consultante: "Giovanni Masis Masis"
 institucion: "Corporación Hortícola Nacional"
 materia: "Legalidad, reglamentos y procedimiento"

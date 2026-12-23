@@ -1,7 +1,7 @@
 ---
 numero: "C-160-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/04/2020"
+fecha: "2020-04-30"
 consultante: "Sobrado Barquero Alejandra"
 institucion: "Defensoría de los Habitantes de la República"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-086-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/05/2017"
+fecha: "2017-05-02"
 consultante: "Chaves León Héctor"
 institucion: "Cuerpo de Bomberos de Costa Rica"
 materia: "Seguridad y gestión del riesgo"

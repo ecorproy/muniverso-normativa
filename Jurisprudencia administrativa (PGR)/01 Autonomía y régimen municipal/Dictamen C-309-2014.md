@@ -1,7 +1,7 @@
 ---
 numero: "C-309-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/09/2014"
+fecha: "2014-09-26"
 consultante: "Jiménez Cruz Álvaro"
 institucion: "Municipalidad de Montes de Oro"
 materia: "Autonomía y régimen municipal"

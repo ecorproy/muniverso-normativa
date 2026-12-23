@@ -1,7 +1,7 @@
 ---
 numero: "C-250-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/07/2008"
+fecha: "2008-07-16"
 consultante: "Carlos Bolaños Céspedes"
 institucion: "Instituto de Desarrollo Agrario"
 materia: "Ordenamiento territorial y urbanismo"

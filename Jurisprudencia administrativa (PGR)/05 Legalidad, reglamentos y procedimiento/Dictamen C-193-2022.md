@@ -1,7 +1,7 @@
 ---
 numero: "C-193-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/09/2022"
+fecha: "2022-09-09"
 consultante: "Jiménez Barrantes Luis Mariano"
 institucion: "Dirección Nacional de Notariado"
 materia: "Legalidad, reglamentos y procedimiento"

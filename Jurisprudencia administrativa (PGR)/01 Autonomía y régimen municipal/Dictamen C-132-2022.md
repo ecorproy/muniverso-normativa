@@ -1,7 +1,7 @@
 ---
 numero: "C-132-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/06/2022"
+fecha: "2022-06-17"
 consultante: "Navarro Salas María Fernanda"
 institucion: "Colegio de Terapeutas de Costa Rica"
 materia: "Autonomía y régimen municipal"

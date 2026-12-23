@@ -1,7 +1,7 @@
 ---
 numero: "C-106-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/07/2026"
+fecha: "2026-07-08"
 consultante: "Solano Araya Alex"
 institucion: "Asociación Administradora del Acueducto y Alcantar"
 materia: "Ordenamiento territorial y urbanismo"

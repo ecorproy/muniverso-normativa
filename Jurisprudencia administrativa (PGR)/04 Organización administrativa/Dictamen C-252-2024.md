@@ -1,7 +1,7 @@
 ---
 numero: "C-252-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/10/2024"
+fecha: "2024-10-31"
 consultante: "Argüello Castro Ángelo"
 institucion: "Colegio de Profesionales en Psicología de Costa Rica"
 materia: "Organización administrativa"

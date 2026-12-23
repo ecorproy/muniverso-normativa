@@ -1,7 +1,7 @@
 ---
 numero: "C-137-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/06/2015"
+fecha: "2015-06-04"
 consultante: "Jiménez Godínez Ricardo"
 institucion: "Consejo de Transporte Público"
 materia: "Concejo Municipal"

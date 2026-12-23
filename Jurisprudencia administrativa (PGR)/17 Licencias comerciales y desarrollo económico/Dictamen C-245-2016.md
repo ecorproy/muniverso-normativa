@@ -1,7 +1,7 @@
 ---
 numero: "C-245-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/11/2016"
+fecha: "2016-11-14"
 consultante: "Espinoza Alvarado Marcela"
 institucion: "Municipalidad de San Pablo"
 materia: "Licencias comerciales y desarrollo económico"

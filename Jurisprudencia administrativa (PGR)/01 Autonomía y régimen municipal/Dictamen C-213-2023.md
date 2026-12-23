@@ -1,7 +1,7 @@
 ---
 numero: "C-213-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/11/2023"
+fecha: "2023-11-14"
 consultante: "Henry Arley P."
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Autonomía y régimen municipal"

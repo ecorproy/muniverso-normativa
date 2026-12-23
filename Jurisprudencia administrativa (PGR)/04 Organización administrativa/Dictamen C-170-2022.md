@@ -1,7 +1,7 @@
 ---
 numero: "C-170-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/08/2022"
+fecha: "2022-08-12"
 consultante: "Chacón Madrigal Joselyn María"
 institucion: "Ministerio de Salud"
 materia: "Organización administrativa"

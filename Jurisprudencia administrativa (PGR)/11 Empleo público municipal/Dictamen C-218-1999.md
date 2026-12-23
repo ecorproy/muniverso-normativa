@@ -1,7 +1,7 @@
 ---
 numero: "C-218-1999"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/11/1999"
+fecha: "1999-11-02"
 consultante: "Julio Canales Guillén"
 institucion: "Instituto Mixto de Ayuda Social"
 materia: "Empleo público municipal"

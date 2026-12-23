@@ -1,7 +1,7 @@
 ---
 numero: "C-061-1996"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/04/1996"
+fecha: "1996-04-30"
 consultante: "Castro Fernández Juan Diego"
 institucion: "Ministerio de Seguridad Pública"
 materia: "Tributación municipal"

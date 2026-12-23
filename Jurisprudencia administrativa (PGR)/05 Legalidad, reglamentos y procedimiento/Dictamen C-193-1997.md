@@ -1,7 +1,7 @@
 ---
 numero: "C-193-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/10/1997"
+fecha: "1997-10-13"
 consultante: "Alfaro Rojas Liliana"
 institucion: "Registro de Propiedad Industrial"
 materia: "Legalidad, reglamentos y procedimiento"

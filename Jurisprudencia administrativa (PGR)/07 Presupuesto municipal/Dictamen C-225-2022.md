@@ -1,7 +1,7 @@
 ---
 numero: "C-225-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/10/2022"
+fecha: "2022-10-14"
 consultante: "González Jiménez Luis Antonio"
 institucion: "Consejo de la Persona Joven"
 materia: "Presupuesto municipal"

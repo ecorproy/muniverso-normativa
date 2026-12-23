@@ -1,7 +1,7 @@
 ---
 numero: "C-347-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/09/2008"
+fecha: "2008-09-24"
 consultante: "Grethel Hidalgo Zamora"
 institucion: "Municipalidad de Valverde Vega"
 materia: "Tributación municipal"

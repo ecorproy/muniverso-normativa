@@ -1,7 +1,7 @@
 ---
 numero: "C-006-1985"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/01/1985"
+fecha: "1985-01-08"
 consultante: "Jorge Avendaño Machado"
 institucion: "Catastro Nacional"
 materia: "Catastro, valoración y bienes inmuebles"

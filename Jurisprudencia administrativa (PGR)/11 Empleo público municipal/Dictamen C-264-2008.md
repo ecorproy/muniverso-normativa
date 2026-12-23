@@ -1,7 +1,7 @@
 ---
 numero: "C-264-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/07/2008"
+fecha: "2008-07-30"
 consultante: "Karla González Carvajal"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Empleo público municipal"

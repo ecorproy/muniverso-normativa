@@ -1,7 +1,7 @@
 ---
 numero: "C-008-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/01/2013"
+fecha: "2013-01-28"
 consultante: "Zahyra Artavia Blanco"
 institucion: "Municipalidad de Goicoechea"
 materia: "Infraestructura vial y obra pública"

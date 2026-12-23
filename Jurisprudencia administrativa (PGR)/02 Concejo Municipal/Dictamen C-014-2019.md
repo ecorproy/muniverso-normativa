@@ -1,7 +1,7 @@
 ---
 numero: "C-014-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/01/2019"
+fecha: "2019-01-21"
 consultante: "Liseth Vega López"
 institucion: "Municipalidad de Upala"
 materia: "Concejo Municipal"

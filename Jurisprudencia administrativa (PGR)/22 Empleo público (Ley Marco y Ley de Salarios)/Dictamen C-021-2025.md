@@ -1,7 +1,7 @@
 ---
 numero: "C-021-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/01/2025"
+fecha: "2025-01-29"
 consultante: "Porras López Bernardo"
 institucion: "Municipalidad de San Pablo"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-FIP-0477-2022"
 tipo: "Criterios y pronunciamientos"
-fecha: "16/12/2022"
+fecha: "2022-12-16"
 publicacion: "21/12/2022"
 emisor: "Contraloría General de la República, Área de Fiscalización para el Desarrollo de las Finanzas Públicas"
 institucion: "MUNICIPALIDAD DE CAÑAS"
@@ -10,6 +10,7 @@ asunto: "ATENCION DE SOLICITUD DE CRITERIO SOBRE EL PAGO DE VIATICOS DE TRANSPOR
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2022/SIGYD_D/SIGYD_D_2022025233.pdf"
 sigyd: "SIGYD_D_2022025233"
 corriente: "criterio general"
+clase: "por revisar"
 descargado: "2026-12-22"
 ---
 # Criterios y pronunciamientos DFOE-FIP-0477-2022 de la Contraloría General de la República

@@ -1,7 +1,7 @@
 ---
 numero: "Resolución R-DCA-0274-2017"
 tipo: "Resolución de la Contraloría General de la República (recurso de objeción al cartel)"
-fecha: "03/05/2017"
+fecha: "2017-05-03"
 emisor: "División de Contratación Administrativa"
 consultante: "Consultoría y Diseños S.A. (objetante)"
 institucion: "Instituto Nacional de Aprendizaje"

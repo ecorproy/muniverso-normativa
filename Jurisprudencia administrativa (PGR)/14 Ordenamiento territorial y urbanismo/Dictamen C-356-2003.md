@@ -1,7 +1,7 @@
 ---
 numero: "C-356-2003"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/11/2003"
+fecha: "2003-11-13"
 consultante: "Barrantes Benavides Freddy"
 institucion: "Municipalidad de Grecia"
 materia: "Ordenamiento territorial y urbanismo"

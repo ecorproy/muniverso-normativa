@@ -1,7 +1,7 @@
 ---
 numero: "C-306-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/11/2015"
+fecha: "2015-11-11"
 consultante: "Marcelo Jenkins Coronas"
 institucion: "Ministerio de Ciencia, Tecnología y Telecomunicaciones"
 materia: "Legalidad, reglamentos y procedimiento"

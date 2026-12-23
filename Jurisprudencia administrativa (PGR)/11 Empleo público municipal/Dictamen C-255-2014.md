@@ -1,7 +1,7 @@
 ---
 numero: "C-255-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/08/2014"
+fecha: "2014-08-19"
 consultante: "Rodriguez Rodriguez Minor"
 institucion: "Instituto Nacional de Aprendizaje"
 materia: "Empleo público municipal"

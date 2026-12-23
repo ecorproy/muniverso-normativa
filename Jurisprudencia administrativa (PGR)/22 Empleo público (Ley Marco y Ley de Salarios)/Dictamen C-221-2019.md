@@ -1,7 +1,7 @@
 ---
 numero: "C-221-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/08/2019"
+fecha: "2019-08-08"
 consultante: "Araya Porras Ana Miriam"
 institucion: "Secretaria Técnica de la Autoridad Presupuestaria"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

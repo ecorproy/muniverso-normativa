@@ -1,7 +1,7 @@
 ---
 numero: "C-209-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/07/2019"
+fecha: "2019-07-22"
 consultante: "Jiménez Siles Gilberth"
 institucion: "Municipalidad de Desamparados"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

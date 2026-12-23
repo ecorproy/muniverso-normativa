@@ -1,7 +1,7 @@
 ---
 numero: "C-097-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/03/2020"
+fecha: "2020-03-18"
 consultante: "Carlos Manuel Rodríguez"
 institucion: "Ministerio de Ambiente y Energía"
 materia: "Gestión ambiental"

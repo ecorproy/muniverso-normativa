@@ -1,7 +1,7 @@
 ---
 numero: "C-070-2004"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/02/2004"
+fecha: "2004-02-26"
 consultante: "Alberto Dent Zeledón"
 institucion: "Ministerio de Hacienda"
 materia: "Contratación pública"

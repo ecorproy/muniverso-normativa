@@ -1,7 +1,7 @@
 ---
 numero: "C-267-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/12/2023"
+fecha: "2023-12-15"
 consultante: "Blanco Barboza Viviana"
 institucion: "Comisión para Promover la Competencia, MEIC"
 materia: "Presupuesto municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-255-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/12/2023"
+fecha: "2023-12-04"
 consultante: "Urbina Jiménez Marvin"
 institucion: "Municipalidad de Golfito"
 materia: "Licencias comerciales y desarrollo económico"

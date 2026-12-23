@@ -1,7 +1,7 @@
 ---
 numero: "C-065-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/04/2015"
+fecha: "2015-04-08"
 consultante: "Córdoba Soro Alfredo"
 institucion: "Municipalidad de San Carlos"
 materia: "Autonomía y régimen municipal"

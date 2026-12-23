@@ -1,7 +1,7 @@
 ---
 numero: "C-249-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/08/2021"
+fecha: "2021-08-30"
 consultante: "Mejías Villegas Marjorie"
 institucion: "Municipalidad de Atenas"
 materia: "Control interno, probidad y transparencia"

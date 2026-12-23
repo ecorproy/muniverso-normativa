@@ -1,7 +1,7 @@
 ---
 numero: "C-130-1999"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/06/1999"
+fecha: "1999-06-24"
 consultante: "Tatiana Salgado Loaiza"
 institucion: "Patronato Nacional de la Infancia"
 materia: "Seguridad y gestión del riesgo"

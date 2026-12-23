@@ -1,7 +1,7 @@
 ---
 numero: "C-161-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/07/2017"
+fecha: "2017-07-06"
 consultante: "Barquero Sánchez Juan Pablo"
 institucion: "Municipalidad de Tilarán"
 materia: "Infraestructura vial y obra pública"

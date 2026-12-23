@@ -1,7 +1,7 @@
 ---
 numero: "C-169-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/08/2016"
+fecha: "2016-08-12"
 consultante: "Pérez Ruiz Dalia"
 institucion: "Municipalidad de Zarcero"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-019-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/01/2014"
+fecha: "2014-01-17"
 consultante: "Castañeda Díaz Luis Gerardo"
 institucion: "Municipalidad de Liberia"
 materia: "Ordenamiento territorial y urbanismo"

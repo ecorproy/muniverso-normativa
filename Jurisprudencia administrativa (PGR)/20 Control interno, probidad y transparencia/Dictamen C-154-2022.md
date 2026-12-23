@@ -1,7 +1,7 @@
 ---
 numero: "C-154-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/07/2022"
+fecha: "2022-07-22"
 consultante: "Campos Valverde Gerald"
 institucion: "Ministerio de Justicia y Paz"
 materia: "Control interno, probidad y transparencia"

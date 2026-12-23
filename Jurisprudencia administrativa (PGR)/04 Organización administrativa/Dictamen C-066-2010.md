@@ -1,7 +1,7 @@
 ---
 numero: "C-066-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/04/2010"
+fecha: "2010-04-12"
 consultante: "Leonardo Herrera Sánchez"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Organización administrativa"

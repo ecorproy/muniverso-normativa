@@ -1,7 +1,7 @@
 ---
 numero: "C-023-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/01/2026"
+fecha: "2026-01-28"
 consultante: "Hernández Segura Mónica"
 institucion: "Municipalidad de Barva"
 materia: "Organización administrativa"

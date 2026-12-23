@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-00025-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de objeción)"
-fecha: "07/01/2026"
+fecha: "2026-01-07"
 hora: "15:14"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Universidad Técnica Nacional"

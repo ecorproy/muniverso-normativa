@@ -1,7 +1,7 @@
 ---
 numero: "C-247-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/12/2025"
+fecha: "2025-12-17"
 consultante: "López Zúñiga María Yajaira"
 institucion: "Municipalidad de Puntarenas"
 materia: "Autonomía y régimen municipal"

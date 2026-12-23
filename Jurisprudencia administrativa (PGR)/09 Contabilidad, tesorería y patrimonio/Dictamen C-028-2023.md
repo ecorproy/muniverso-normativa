@@ -1,7 +1,7 @@
 ---
 numero: "C-028-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/02/2023"
+fecha: "2023-02-17"
 consultante: "Porras Fernández Christian Emanuel"
 institucion: "Fondo de Apoyo para la Educación Superior y Técnica del Puntarenense"
 materia: "Contabilidad, tesorería y patrimonio"

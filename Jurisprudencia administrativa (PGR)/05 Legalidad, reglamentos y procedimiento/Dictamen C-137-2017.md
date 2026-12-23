@@ -1,7 +1,7 @@
 ---
 numero: "C-137-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/06/2017"
+fecha: "2017-06-16"
 consultante: "López Villalobos Víctor"
 institucion: "Municipalidad de Tilarán"
 materia: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-301-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/09/2008"
+fecha: "2008-09-03"
 consultante: "Wenceslao Bejarano Romero"
 institucion: "Consejo Nacional de Producción"
 materia: "Empleo público municipal"

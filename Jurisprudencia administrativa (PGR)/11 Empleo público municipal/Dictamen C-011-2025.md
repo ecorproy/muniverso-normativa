@@ -1,7 +1,7 @@
 ---
 numero: "C-011-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/01/2025"
+fecha: "2025-01-27"
 consultante: "Thompson Chacón Roberto Hernán"
 institucion: "Municipalidad de Alajuela"
 materia: "Empleo público municipal"

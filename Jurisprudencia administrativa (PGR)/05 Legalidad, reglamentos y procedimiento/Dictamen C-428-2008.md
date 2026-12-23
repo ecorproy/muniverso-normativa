@@ -1,7 +1,7 @@
 ---
 numero: "C-428-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/11/2008"
+fecha: "2008-11-05"
 consultante: "Marcelina Morales Fonseca"
 institucion: "Junta Administrativa del Liceo de Calle Fallas"
 materia: "Legalidad, reglamentos y procedimiento"

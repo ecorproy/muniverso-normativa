@@ -1,7 +1,7 @@
 ---
 numero: "C-156-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/07/2025"
+fecha: "2025-07-16"
 consultante: "Rodríguez López William"
 institucion: "Ministerio de Turismo"
 materia: "Ordenamiento territorial y urbanismo"

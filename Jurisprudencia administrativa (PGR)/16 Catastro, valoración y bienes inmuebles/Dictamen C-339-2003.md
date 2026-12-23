@@ -1,7 +1,7 @@
 ---
 numero: "C-339-2003"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/10/2003"
+fecha: "2003-10-31"
 consultante: "Eliecer Leitón C."
 institucion: "Municipalidad de Belén"
 materia: "Catastro, valoración y bienes inmuebles"

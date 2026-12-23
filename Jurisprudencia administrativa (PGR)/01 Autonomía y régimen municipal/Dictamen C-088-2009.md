@@ -1,7 +1,7 @@
 ---
 numero: "C-088-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/03/2009"
+fecha: "2009-03-25"
 consultante: "Luis Alberto Gamboa Cabezas"
 institucion: "Municipalidad de Puntarenas"
 materia: "Autonomía y régimen municipal"

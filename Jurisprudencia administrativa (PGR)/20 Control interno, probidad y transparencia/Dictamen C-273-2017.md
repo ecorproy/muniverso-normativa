@@ -1,7 +1,7 @@
 ---
 numero: "C-273-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/11/2017"
+fecha: "2017-11-20"
 consultante: "Herrera Morera Edson"
 institucion: "Municipalidad de Esparza"
 materia: "Control interno, probidad y transparencia"

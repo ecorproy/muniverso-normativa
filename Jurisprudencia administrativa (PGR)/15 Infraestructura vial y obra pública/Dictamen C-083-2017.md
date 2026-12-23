@@ -1,7 +1,7 @@
 ---
 numero: "C-083-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/04/2017"
+fecha: "2017-04-27"
 consultante: "Gamboa Flores Roger"
 institucion: "Municipalidad de Abangares"
 materia: "Infraestructura vial y obra pública"

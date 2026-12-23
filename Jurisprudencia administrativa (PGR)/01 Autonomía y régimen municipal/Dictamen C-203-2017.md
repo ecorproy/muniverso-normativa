@@ -1,7 +1,7 @@
 ---
 numero: "C-203-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/09/2017"
+fecha: "2017-09-11"
 consultante: "Gutiérrez Vásquez Leonidas Alberto"
 institucion: "Municipalidad de Aserrí"
 materia: "Autonomía y régimen municipal"

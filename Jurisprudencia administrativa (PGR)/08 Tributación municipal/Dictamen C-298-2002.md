@@ -1,7 +1,7 @@
 ---
 numero: "C-298-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/11/2002"
+fecha: "2002-11-06"
 consultante: "Olman Montero Salazar"
 institucion: "Colegio de Cirujanos Dentistas"
 materia: "Tributación municipal"

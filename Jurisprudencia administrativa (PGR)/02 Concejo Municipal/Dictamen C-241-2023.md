@@ -1,7 +1,7 @@
 ---
 numero: "C-241-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/11/2023"
+fecha: "2023-11-24"
 consultante: "Oviedo Chavarría Gioconda"
 institucion: "Concejo Municipal de Distrito de Paquera"
 materia: "Concejo Municipal"

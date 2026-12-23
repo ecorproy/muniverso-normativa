@@ -1,7 +1,7 @@
 ---
 numero: "C-144-1996"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/09/1996"
+fecha: "1996-09-02"
 consultante: "Silva Vargas Rodolfo"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Infraestructura vial y obra pública"

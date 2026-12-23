@@ -1,7 +1,7 @@
 ---
 numero: "C-116-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/06/2025"
+fecha: "2025-06-10"
 consultante: "Cubillo González José Andrés"
 institucion: "Municipalidad de Carrillo"
 materia: "Autonomía y régimen municipal"

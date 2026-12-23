@@ -1,7 +1,7 @@
 ---
 numero: "C-197-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/06/2008"
+fecha: "2008-06-09"
 consultante: "Alberto Aguilar Escobedo"
 institucion: "Teatro Nacional"
 materia: "Licencias comerciales y desarrollo económico"

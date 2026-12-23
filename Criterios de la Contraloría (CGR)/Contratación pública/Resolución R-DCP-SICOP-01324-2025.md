@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-01324-2025"
 tipo: "Resolución de la División de Contratación Pública (recursos de apelación)"
-fecha: "17/07/2025"
+fecha: "2025-07-17"
 hora: "23:12"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Caja Costarricense de Seguro Social"

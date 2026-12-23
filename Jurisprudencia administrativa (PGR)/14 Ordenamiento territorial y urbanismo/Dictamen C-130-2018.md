@@ -1,7 +1,7 @@
 ---
 numero: "C-130-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/06/2018"
+fecha: "2018-06-12"
 consultante: "Marcel Soler Rubio"
 institucion: "Municipalidad de Montes de Oca"
 materia: "Ordenamiento territorial y urbanismo"

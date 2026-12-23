@@ -1,7 +1,7 @@
 ---
 numero: "C-351-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/11/2019"
+fecha: "2019-11-25"
 consultante: "Vargas Aguilar Gabriela"
 institucion: "Municipalidad de Santo Domingo"
 materia: "Licencias comerciales y desarrollo económico"

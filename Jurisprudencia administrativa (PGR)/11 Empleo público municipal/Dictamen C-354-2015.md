@@ -1,7 +1,7 @@
 ---
 numero: "C-354-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/12/2015"
+fecha: "2015-12-17"
 consultante: "Mario Zárate Sánchez"
 institucion: "Consejo de Transporte Público"
 materia: "Empleo público municipal"

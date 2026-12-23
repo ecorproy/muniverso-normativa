@@ -1,7 +1,7 @@
 ---
 numero: "C-472-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/11/2006"
+fecha: "2006-11-23"
 consultante: "Beana Cubero Castro"
 institucion: "Municipalidad de Santa Bárbara"
 materia: "Ordenamiento territorial y urbanismo"

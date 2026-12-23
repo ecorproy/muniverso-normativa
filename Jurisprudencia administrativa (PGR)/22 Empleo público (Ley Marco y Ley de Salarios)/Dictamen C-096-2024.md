@@ -1,7 +1,7 @@
 ---
 numero: "C-096-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/05/2024"
+fecha: "2024-05-29"
 consultante: "Vargas Fallas Juan José"
 institucion: "Municipalidad de Santa Ana"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

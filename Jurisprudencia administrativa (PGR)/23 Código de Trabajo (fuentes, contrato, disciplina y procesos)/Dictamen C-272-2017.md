@@ -1,7 +1,7 @@
 ---
 numero: "C-272-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/11/2017"
+fecha: "2017-11-16"
 consultante: "Irma Delgado Umaña"
 institucion: "Servicio Nacional de Aguas Subterráneas Riego y Avenamiento"
 materia: "Código de Trabajo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-307-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/11/2021"
+fecha: "2021-11-08"
 consultante: "Hidalgo Zúñiga Marco"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Ordenamiento territorial y urbanismo"

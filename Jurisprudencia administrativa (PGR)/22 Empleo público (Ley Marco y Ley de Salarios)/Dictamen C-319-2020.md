@@ -1,7 +1,7 @@
 ---
 numero: "C-319-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/08/2020"
+fecha: "2020-08-13"
 consultante: "Fernández Mora Víctor Manuel"
 institucion: "Concejo Municipal de Distrito de Colorado de Abangares"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

@@ -1,7 +1,7 @@
 ---
 numero: "C-049-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/02/2020"
+fecha: "2020-02-14"
 consultante: "Ureña Guillén Nixon"
 institucion: "Municipalidad de San Ramón"
 materia: "Empleo público municipal"

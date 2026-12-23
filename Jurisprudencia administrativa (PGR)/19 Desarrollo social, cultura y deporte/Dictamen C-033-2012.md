@@ -1,7 +1,7 @@
 ---
 numero: "C-033-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/01/2012"
+fecha: "2012-01-31"
 consultante: "Patricia Orozco Carballo"
 institucion: "Instituto sobre Alcoholismo y Farmacodependencia"
 materia: "Desarrollo social, cultura y deporte"

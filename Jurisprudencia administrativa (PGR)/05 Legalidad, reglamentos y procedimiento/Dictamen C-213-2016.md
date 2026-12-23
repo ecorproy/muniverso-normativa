@@ -1,7 +1,7 @@
 ---
 numero: "C-213-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/10/2016"
+fecha: "2016-10-25"
 consultante: "Marchena Hernández Marielos"
 institucion: "Municipalidad de Puntarenas"
 materia: "Legalidad, reglamentos y procedimiento"

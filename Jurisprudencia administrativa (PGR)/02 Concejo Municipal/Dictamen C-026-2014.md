@@ -1,7 +1,7 @@
 ---
 numero: "C-026-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/01/2014"
+fecha: "2014-01-28"
 consultante: "Ivonne G. Campos R."
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Concejo Municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-073-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/05/2026"
+fecha: "2026-05-12"
 consultante: "Vargas Soto Reynaldo"
 institucion: "Consejo de Seguridad Vial"
 materia: "Control interno, probidad y transparencia"

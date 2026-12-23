@@ -1,7 +1,7 @@
 ---
 numero: "C-267-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/10/2009"
+fecha: "2009-10-02"
 consultante: "Diego Rodríguez Ramírez"
 institucion: "Consejo de Salud Ocupacional"
 materia: "Empleo público municipal"

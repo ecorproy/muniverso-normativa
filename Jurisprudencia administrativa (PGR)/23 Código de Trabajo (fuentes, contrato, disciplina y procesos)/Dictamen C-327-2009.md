@@ -1,7 +1,7 @@
 ---
 numero: "C-327-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/11/2009"
+fecha: "2009-11-30"
 consultante: "Fernando Trejos Ballestero"
 institucion: "Municipalidad de Montes de Oca"
 materia: "Código de Trabajo"

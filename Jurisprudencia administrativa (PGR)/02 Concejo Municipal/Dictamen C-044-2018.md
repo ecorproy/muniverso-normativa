@@ -1,7 +1,7 @@
 ---
 numero: "C-044-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/03/2018"
+fecha: "2018-03-05"
 consultante: "Alfredo Araya Leandro"
 institucion: "Municipalidad de Cartago"
 materia: "Concejo Municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-172-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/07/2017"
+fecha: "2017-07-18"
 consultante: "Minor Molina Murillo"
 institucion: "Municipalidad de Grecia"
 materia: "Ordenamiento territorial y urbanismo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-041-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/03/2010"
+fecha: "2010-03-18"
 consultante: "Sonia Calderón Villalobos"
 institucion: "Ministerio de Educación Pública"
 materia: "Organización administrativa"

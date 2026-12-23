@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-02138-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de objeción)"
-fecha: "23/11/2026"
+fecha: "2026-11-23"
 hora: "09:21"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Banco de Costa Rica"

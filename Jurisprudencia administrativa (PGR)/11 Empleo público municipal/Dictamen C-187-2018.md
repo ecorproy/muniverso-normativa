@@ -1,7 +1,7 @@
 ---
 numero: "C-187-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/08/2018"
+fecha: "2018-08-08"
 consultante: "Quesada Barrantes Arcadio"
 institucion: "Instituto Costarricense del Deporte y la Recreación"
 materia: "Empleo público municipal"

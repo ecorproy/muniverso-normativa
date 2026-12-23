@@ -1,7 +1,7 @@
 ---
 numero: "C-066-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/03/2022"
+fecha: "2022-03-24"
 consultante: "Murillo Pizarro Renán"
 institucion: "Banco de Costa Rica"
 materia: "Empleo público municipal"

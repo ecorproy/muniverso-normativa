@@ -1,7 +1,7 @@
 ---
 numero: "C-264-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/09/2021"
+fecha: "2021-09-10"
 consultante: "Hidalgo Méndez Eithel"
 institucion: "Municipalidad de Palmares"
 materia: "Legalidad, reglamentos y procedimiento"

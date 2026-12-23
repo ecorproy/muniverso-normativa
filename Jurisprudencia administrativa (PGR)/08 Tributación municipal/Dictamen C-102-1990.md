@@ -1,7 +1,7 @@
 ---
 numero: "C-102-1990"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/06/1990"
+fecha: "1990-06-26"
 consultante: "Cordero Araya Luis"
 institucion: "Corporación de la Zona Franca de Exportación"
 materia: "Tributación municipal"

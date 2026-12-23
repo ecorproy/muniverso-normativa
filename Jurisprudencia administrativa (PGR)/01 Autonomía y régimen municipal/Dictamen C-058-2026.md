@@ -1,7 +1,7 @@
 ---
 numero: "C-058-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/04/2026"
+fecha: "2026-04-06"
 consultante: "Ferrer Venegas Emmanuel"
 institucion: "Municipalidad de Mora"
 materia: "Autonomía y régimen municipal"

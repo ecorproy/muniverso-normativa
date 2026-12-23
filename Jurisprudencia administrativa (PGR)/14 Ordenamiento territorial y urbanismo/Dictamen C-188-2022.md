@@ -1,7 +1,7 @@
 ---
 numero: "C-188-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/09/2022"
+fecha: "2022-09-07"
 consultante: "Álvarez Calderón Olivier"
 institucion: "Colegio de Ingenieros Químicos y Profesionales Afines y Colegio de Químicos de Costa Rica"
 materia: "Ordenamiento territorial y urbanismo"

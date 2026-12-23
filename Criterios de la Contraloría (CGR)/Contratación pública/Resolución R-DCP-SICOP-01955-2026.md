@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-01955-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de apelación)"
-fecha: "27/10/2026"
+fecha: "2026-10-27"
 hora: "14:53"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Servicio Nacional de Aguas Subterráneas, Riego y Avenamiento"

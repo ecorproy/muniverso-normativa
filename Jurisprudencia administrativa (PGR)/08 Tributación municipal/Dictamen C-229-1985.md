@@ -1,7 +1,7 @@
 ---
 numero: "C-229-1985"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/09/1985"
+fecha: "1985-09-19"
 consultante: "Gerardo Cruz Zurchini"
 institucion: "Programa Integral Mercado Agropecuario"
 materia: "Tributación municipal"

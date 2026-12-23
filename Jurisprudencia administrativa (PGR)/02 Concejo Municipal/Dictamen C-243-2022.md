@@ -1,7 +1,7 @@
 ---
 numero: "C-243-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/11/2022"
+fecha: "2022-11-09"
 consultante: "Jiménez Cascante Alfonso"
 institucion: "Municipalidad de Mora"
 materia: "Concejo Municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-291-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/07/2020"
+fecha: "2020-07-17"
 consultante: "Artavia González Lineth"
 institucion: "Municipalidad de San Pablo"
 materia: "Ordenamiento territorial y urbanismo"

@@ -1,7 +1,7 @@
 ---
 numero: "MH-DCoP-OF-0281-2026"
 tipo: "Oficio de la Dirección de Contratación Pública (criterio técnico consultivo)"
-fecha: "29/04/2026"
+fecha: "2026-04-29"
 emisor: "Ministerio de Hacienda, Dirección de Contratación Pública"
 consultante: "Sistema Nacional de Acreditación de la Educación Superior"
 materia: "Contratación pública (Procedimientos)"

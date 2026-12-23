@@ -1,7 +1,7 @@
 ---
 numero: "C-112-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/05/2023"
+fecha: "2023-05-24"
 consultante: "Barrantes Castro Luis Antonio"
 institucion: "Federación Occidental de Municipalidades de Alajuela"
 materia: "Legalidad, reglamentos y procedimiento"

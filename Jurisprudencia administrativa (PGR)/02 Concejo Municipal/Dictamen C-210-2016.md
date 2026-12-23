@@ -1,7 +1,7 @@
 ---
 numero: "C-210-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/10/2016"
+fecha: "2016-10-24"
 consultante: "Roxana Lobo Granados"
 institucion: "Municipalidad de Cóbano"
 materia: "Concejo Municipal"

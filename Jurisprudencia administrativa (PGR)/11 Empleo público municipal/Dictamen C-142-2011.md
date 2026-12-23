@@ -1,7 +1,7 @@
 ---
 numero: "C-142-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/06/2011"
+fecha: "2011-06-27"
 consultante: "Thelvin Cabezas G."
 institucion: "Puesto de Bolsa INS Bancrédito Valores S.A."
 materia: "Empleo público municipal"

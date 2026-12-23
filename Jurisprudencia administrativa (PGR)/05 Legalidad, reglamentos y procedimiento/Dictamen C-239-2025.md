@@ -1,7 +1,7 @@
 ---
 numero: "C-239-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/12/2025"
+fecha: "2025-12-08"
 consultante: "Ramírez Solano Fernando"
 institucion: "Instituto Costarricense sobre Drogas"
 materia: "Legalidad, reglamentos y procedimiento"

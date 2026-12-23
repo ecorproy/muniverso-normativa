@@ -1,7 +1,7 @@
 ---
 numero: "C-114-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/05/2018"
+fecha: "2018-05-24"
 consultante: "Gilberth Jiménez Siles"
 institucion: "Municipalidad de Desamparados"
 materia: "Ordenamiento territorial y urbanismo"

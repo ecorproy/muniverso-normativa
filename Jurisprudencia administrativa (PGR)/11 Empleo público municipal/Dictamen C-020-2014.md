@@ -1,7 +1,7 @@
 ---
 numero: "C-020-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/01/2014"
+fecha: "2014-01-17"
 consultante: "Dalia María Pérez Ruiz"
 institucion: "Municipalidad de Zarcero"
 materia: "Empleo público municipal"

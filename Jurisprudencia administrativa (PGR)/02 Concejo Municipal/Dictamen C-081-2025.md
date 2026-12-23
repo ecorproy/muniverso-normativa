@@ -1,7 +1,7 @@
 ---
 numero: "C-081-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/04/2025"
+fecha: "2025-04-28"
 consultante: "Brenes Jaubert Ana Cristina"
 institucion: "Municipalidad de Heredia"
 materia: "Concejo Municipal"

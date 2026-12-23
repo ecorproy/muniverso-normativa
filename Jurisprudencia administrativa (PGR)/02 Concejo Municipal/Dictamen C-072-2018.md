@@ -1,7 +1,7 @@
 ---
 numero: "C-072-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/04/2018"
+fecha: "2018-04-18"
 consultante: "Guisella Zuñiga Hernández"
 institucion: "Municipalidad de Cartago"
 materia: "Concejo Municipal"

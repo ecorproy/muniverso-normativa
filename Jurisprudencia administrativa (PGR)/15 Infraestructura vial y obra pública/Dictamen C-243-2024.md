@@ -1,7 +1,7 @@
 ---
 numero: "C-243-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/10/2024"
+fecha: "2024-10-24"
 consultante: "Elizondo Duarte Alexander"
 institucion: "Municipalidad de Cañas"
 materia: "Infraestructura vial y obra pública"

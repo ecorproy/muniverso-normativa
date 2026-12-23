@@ -1,7 +1,7 @@
 ---
 numero: "C-111-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/07/2026"
+fecha: "2026-07-13"
 consultante: "Guzmán Meza Beatriz"
 institucion: "Caja Costarricense de Seguro Social"
 materia: "Legalidad, reglamentos y procedimiento"

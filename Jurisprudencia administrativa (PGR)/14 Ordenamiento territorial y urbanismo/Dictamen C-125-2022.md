@@ -1,7 +1,7 @@
 ---
 numero: "C-125-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/06/2022"
+fecha: "2022-06-03"
 consultante: "Hernández Mora María de los Ángeles y otro"
 institucion: "Municipalidad de Moravia"
 materia: "Ordenamiento territorial y urbanismo"

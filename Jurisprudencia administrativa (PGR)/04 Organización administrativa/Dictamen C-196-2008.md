@@ -1,7 +1,7 @@
 ---
 numero: "C-196-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/06/2008"
+fecha: "2008-06-09"
 consultante: "María del Carmen Redondo Solís"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Organización administrativa"

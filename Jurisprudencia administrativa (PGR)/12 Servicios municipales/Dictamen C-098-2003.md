@@ -1,7 +1,7 @@
 ---
 numero: "C-098-2003"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/04/2003"
+fecha: "2003-04-07"
 consultante: "Lineth Saborío Chaverri"
 institucion: "Ministerio de Planificación Nacional y Política Económica"
 materia: "Servicios municipales"

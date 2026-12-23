@@ -1,7 +1,7 @@
 ---
 numero: "C-123-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/07/1997"
+fecha: "1997-07-08"
 consultante: "Humberto Soto Herrera"
 institucion: "Municipalidad de Alajuela"
 materia: "Concejo Municipal"

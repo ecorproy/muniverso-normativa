@@ -1,7 +1,7 @@
 ---
 numero: "C-092-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/05/2013"
+fecha: "2013-05-30"
 consultante: "Ángel Erick Bonilla Ch."
 institucion: "Sindicato Nacional de Trabajadores de la Salud y la Seguridad Social"
 materia: "Empleo público municipal"

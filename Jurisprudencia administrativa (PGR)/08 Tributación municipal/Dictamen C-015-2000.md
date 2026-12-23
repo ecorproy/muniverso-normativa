@@ -1,7 +1,7 @@
 ---
 numero: "C-015-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/01/2000"
+fecha: "2000-01-27"
 consultante: "Gabriel Zamora Marquéz"
 institucion: "Municipalidad de Montes de Oca"
 materia: "Tributación municipal"

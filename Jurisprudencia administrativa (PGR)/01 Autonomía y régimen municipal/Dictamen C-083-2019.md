@@ -1,7 +1,7 @@
 ---
 numero: "C-083-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/04/2019"
+fecha: "2019-04-02"
 consultante: "Acosta Gutiérrez María Wilman"
 institucion: "Concejo Municipal de Distrito de Colorado de Abangares"
 materia: "Autonomía y régimen municipal"

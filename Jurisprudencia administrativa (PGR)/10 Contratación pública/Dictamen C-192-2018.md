@@ -1,7 +1,7 @@
 ---
 numero: "C-192-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/08/2018"
+fecha: "2018-08-09"
 consultante: "Héctor Monge León"
 institucion: "Banco Popular y Desarrollo Comunal"
 materia: "Contratación pública"

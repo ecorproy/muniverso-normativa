@@ -1,7 +1,7 @@
 ---
 numero: "C-037-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/02/2016"
+fecha: "2016-02-24"
 consultante: "Mora Delgado Alexander y otro"
 institucion: "Ministerio de Comercio Exterior"
 materia: "Catastro, valoración y bienes inmuebles"

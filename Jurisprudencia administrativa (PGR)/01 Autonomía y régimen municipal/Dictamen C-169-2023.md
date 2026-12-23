@@ -1,7 +1,7 @@
 ---
 numero: "C-169-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/09/2023"
+fecha: "2023-09-04"
 consultante: "Acuña Jarquín Ileana"
 institucion: "Municipalidad de San José"
 materia: "Autonomía y régimen municipal"

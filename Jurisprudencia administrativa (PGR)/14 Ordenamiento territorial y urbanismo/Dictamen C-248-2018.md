@@ -1,7 +1,7 @@
 ---
 numero: "C-248-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/09/2018"
+fecha: "2018-09-24"
 consultante: "Fabio Vargas Navarro"
 institucion: "Municipalidad de Tarrazú"
 materia: "Ordenamiento territorial y urbanismo"

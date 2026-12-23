@@ -1,7 +1,7 @@
 ---
 numero: "C-078-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/04/2022"
+fecha: "2022-04-07"
 consultante: "Calvo Sánchez Marisol"
 institucion: "Municipalidad de Moravia"
 materia: "Catastro, valoración y bienes inmuebles"

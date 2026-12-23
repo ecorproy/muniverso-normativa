@@ -1,7 +1,7 @@
 ---
 numero: "C-077-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/03/2014"
+fecha: "2014-03-13"
 consultante: "Torres Chavarría Jessica"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Concejo Municipal"

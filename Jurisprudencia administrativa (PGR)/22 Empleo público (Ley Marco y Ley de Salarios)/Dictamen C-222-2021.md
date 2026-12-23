@@ -1,7 +1,7 @@
 ---
 numero: "C-222-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/08/2021"
+fecha: "2021-08-06"
 consultante: "Molina Marcial Tamara"
 institucion: "Colegio de Enfermeras de Costa Rica"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-SOS-0038-2022"
 tipo: "Criterios y pronunciamientos"
-fecha: "19/01/2022"
+fecha: "2022-01-19"
 publicacion: "21/01/2022"
 emisor: "Contraloría General de la República, Área de Fiscalización para el Desarrollo Sostenible"
 institucion: "ASAMBLEA LEGISLATIVA"
@@ -10,6 +10,7 @@ asunto: "CRITERIO SOBRE PROYECTO DE LEY DENOMINADO LEY PARA EL ESTABLECIMIENTO D
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2022/SIGYD_D/SIGYD_D_2022001067.pdf"
 sigyd: "SIGYD_D_2022001067"
 corriente: "criterio general"
+clase: "opinión sobre proyecto de ley"
 descargado: "2026-12-23"
 ---
 # Criterios y pronunciamientos DFOE-SOS-0038-2022 de la Contraloría General de la República

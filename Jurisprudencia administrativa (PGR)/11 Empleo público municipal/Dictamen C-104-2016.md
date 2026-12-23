@@ -1,7 +1,7 @@
 ---
 numero: "C-104-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/05/2016"
+fecha: "2016-05-02"
 consultante: "Sandra García Pérez"
 institucion: "Municipalidad de San José"
 materia: "Empleo público municipal"

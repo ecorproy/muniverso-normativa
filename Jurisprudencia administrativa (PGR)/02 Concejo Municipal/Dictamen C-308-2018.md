@@ -1,7 +1,7 @@
 ---
 numero: "C-308-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/12/2018"
+fecha: "2018-12-12"
 consultante: "Ana Cristina Brenes Jaubert"
 institucion: "Municipalidad de San Rafael de Heredia"
 materia: "Concejo Municipal"

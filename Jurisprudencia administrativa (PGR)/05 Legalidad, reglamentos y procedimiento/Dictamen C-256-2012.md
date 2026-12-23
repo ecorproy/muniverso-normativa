@@ -1,7 +1,7 @@
 ---
 numero: "C-256-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/10/2012"
+fecha: "2012-10-26"
 consultante: "Manuel Obregón López"
 institucion: "Ministerio de Cultura y Juventud"
 materia: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-351-2004"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/11/2004"
+fecha: "2004-11-25"
 consultante: "Ramón Ulate Montero"
 institucion: "Fondo Nacional de Estabilización Cafetalera"
 materia: "Contabilidad, tesorería y patrimonio"

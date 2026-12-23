@@ -1,7 +1,7 @@
 ---
 numero: "C-292-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/11/2018"
+fecha: "2018-11-20"
 consultante: "Karleny Salas Solano"
 institucion: "Municipalidad de Turrialba"
 materia: "Legalidad, reglamentos y procedimiento"

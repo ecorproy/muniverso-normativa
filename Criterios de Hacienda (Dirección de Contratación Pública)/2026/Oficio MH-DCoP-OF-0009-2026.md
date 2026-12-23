@@ -1,7 +1,7 @@
 ---
 numero: "MH-DCoP-OF-0009-2026"
 tipo: "Oficio de la Dirección de Contratación Pública (criterio técnico consultivo)"
-fecha: "09/01/2026"
+fecha: "2026-01-09"
 emisor: "Ministerio de Hacienda, Dirección de Contratación Pública"
 consultante: "Ministerio de Gobernación y Policía"
 materia: "Contratación pública (Ámbito de aplicación)"

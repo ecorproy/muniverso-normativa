@@ -1,7 +1,7 @@
 ---
 numero: "C-040-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/02/2015"
+fecha: "2015-02-27"
 consultante: "Daniela Fallas Porras"
 institucion: "Municipalidad de Tarrazú"
 materia: "Empleo público municipal"

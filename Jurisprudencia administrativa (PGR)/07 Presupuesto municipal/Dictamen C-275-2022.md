@@ -1,7 +1,7 @@
 ---
 numero: "C-275-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/12/2022"
+fecha: "2022-12-14"
 consultante: "Osejo Villegas Mike"
 institucion: "Instituto de Fomento y Asesoría Municipal"
 materia: "Presupuesto municipal"

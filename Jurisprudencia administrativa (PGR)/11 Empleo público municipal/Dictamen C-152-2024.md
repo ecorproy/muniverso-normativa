@@ -1,7 +1,7 @@
 ---
 numero: "C-152-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/07/2024"
+fecha: "2024-07-22"
 consultante: "Alvarado Vega José Alejandro"
 institucion: "Municipalidad de Tibás"
 materia: "Empleo público municipal"

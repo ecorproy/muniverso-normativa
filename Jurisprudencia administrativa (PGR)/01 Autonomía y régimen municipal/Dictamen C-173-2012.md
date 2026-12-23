@@ -1,7 +1,7 @@
 ---
 numero: "C-173-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/07/2012"
+fecha: "2012-07-09"
 consultante: "Quesada Rodríguez Alba"
 institucion: "Instituto Costarricense del Deporte y la Recreación"
 materia: "Autonomía y régimen municipal"

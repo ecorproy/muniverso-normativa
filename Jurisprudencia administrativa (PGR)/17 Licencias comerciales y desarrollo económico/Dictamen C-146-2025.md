@@ -1,7 +1,7 @@
 ---
 numero: "C-146-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/07/2025"
+fecha: "2025-07-07"
 consultante: "Tovar Rivera Manuel y otro"
 institucion: "Ministerio de Comercio Exterior"
 materia: "Licencias comerciales y desarrollo económico"

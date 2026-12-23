@@ -1,7 +1,7 @@
 ---
 numero: "C-226-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/08/2019"
+fecha: "2019-08-12"
 consultante: "María del Rosario Muñoz González"
 institucion: "Municipalidad de Alajuela"
 materia: "Empleo público municipal"

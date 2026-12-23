@@ -1,7 +1,7 @@
 ---
 numero: "C-235-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/10/2024"
+fecha: "2024-10-16"
 consultante: "Jiménez Zuñiga Emiyer y otro"
 institucion: "Ministerio de Gobernación y Policía"
 materia: "Control interno, probidad y transparencia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-069-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/04/2017"
+fecha: "2017-04-03"
 consultante: "Lizano Arias Karino Alberto"
 institucion: "Universidad Estatal a Distancia"
 materia: "Control interno, probidad y transparencia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-069-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/03/2022"
+fecha: "2022-03-30"
 consultante: "Muñoz Quesada Deyanid"
 institucion: "Municipalidad de Flores"
 materia: "Licencias comerciales y desarrollo económico"

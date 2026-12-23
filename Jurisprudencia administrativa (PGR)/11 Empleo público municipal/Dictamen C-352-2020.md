@@ -1,7 +1,7 @@
 ---
 numero: "C-352-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/09/2020"
+fecha: "2020-09-04"
 consultante: "Sobrado Barquero Alejandra"
 institucion: "Defensoría de los Habitantes de la República"
 materia: "Empleo público municipal"

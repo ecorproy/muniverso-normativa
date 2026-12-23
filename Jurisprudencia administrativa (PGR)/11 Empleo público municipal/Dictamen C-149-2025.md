@@ -1,7 +1,7 @@
 ---
 numero: "C-149-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/07/2025"
+fecha: "2025-07-07"
 consultante: "Bogantes Cabezas Eric"
 institucion: "Autoridad Reguladora de los Servicios Públicos"
 materia: "Empleo público municipal"

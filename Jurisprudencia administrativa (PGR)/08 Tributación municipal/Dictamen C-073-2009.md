@@ -1,7 +1,7 @@
 ---
 numero: "C-073-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/03/2009"
+fecha: "2009-03-16"
 consultante: "Hannia Campos Campos"
 institucion: "Municipalidad de Coto Brus"
 materia: "Tributación municipal"

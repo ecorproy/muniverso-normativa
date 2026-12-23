@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-CIU-0293-2024"
 tipo: "Criterios y pronunciamientos"
-fecha: "10/07/2024"
+fecha: "2024-07-10"
 publicacion: "15/07/2024"
 emisor: "Contraloría General de la República, Área de Fiscalización para el Desarrollo de las Ciudades"
 institucion: "DEFENSORIA DE LOS HABITANTES DE LA REPUBLICA"
@@ -10,6 +10,7 @@ asunto: "SE DETERMINA LA INADMISIBILIDAD DE LA CONSULTA SOBRE UN ACUERDO CONCILI
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2024/SIGYD_D/SIGYD_D_2024013472.pdf"
 sigyd: "SIGYD_D_2024013472"
 corriente: "criterio general"
+clase: "rechazo o prevención"
 descargado: "2026-12-23"
 ---
 # Criterios y pronunciamientos DFOE-CIU-0293-2024 de la Contraloría General de la República

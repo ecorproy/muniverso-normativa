@@ -1,7 +1,7 @@
 ---
 numero: "C-165-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/05/2020"
+fecha: "2020-05-06"
 consultante: "Eduardo Prado Z"
 institucion: "Banco Central de Costa Rica"
 materia: "Tributación municipal"

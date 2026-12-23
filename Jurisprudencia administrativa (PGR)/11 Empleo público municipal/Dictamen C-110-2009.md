@@ -1,7 +1,7 @@
 ---
 numero: "C-110-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/04/2009"
+fecha: "2009-04-23"
 consultante: "Patricia Allen Flores"
 institucion: "Instituto Costarricense de Investigación y Enseñanza en Nutrición y Salud"
 materia: "Empleo público municipal"

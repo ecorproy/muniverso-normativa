@@ -1,7 +1,7 @@
 ---
 numero: "C-036-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/01/2012"
+fecha: "2012-01-31"
 consultante: "Ivonne G. Campos R."
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Empleo público municipal"

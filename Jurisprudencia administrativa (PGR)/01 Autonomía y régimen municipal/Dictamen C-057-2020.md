@@ -1,7 +1,7 @@
 ---
 numero: "C-057-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/02/2020"
+fecha: "2020-02-18"
 consultante: "Porras Arguedas Karen Patricia"
 institucion: "Unión Nacional de Gobiernos Locales"
 materia: "Autonomía y régimen municipal"

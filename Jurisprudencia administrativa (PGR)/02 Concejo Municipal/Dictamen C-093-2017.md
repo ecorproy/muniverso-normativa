@@ -1,7 +1,7 @@
 ---
 numero: "C-093-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/05/2017"
+fecha: "2017-05-03"
 consultante: "Gamboa Flores Róger"
 institucion: "Municipalidad de Abangares"
 materia: "Concejo Municipal"

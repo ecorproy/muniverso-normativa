@@ -1,7 +1,7 @@
 ---
 numero: "C-252-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/09/2021"
+fecha: "2021-09-02"
 consultante: "Araya Monge Johnny"
 institucion: "Municipalidad de San José"
 materia: "Catastro, valoración y bienes inmuebles"

@@ -1,7 +1,7 @@
 ---
 numero: "C-112-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/04/2019"
+fecha: "2019-04-26"
 consultante: "Alberto Salom Echeverría"
 institucion: "Universidad Nacional"
 materia: "Seguridad y gestión del riesgo"

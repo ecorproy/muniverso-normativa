@@ -1,7 +1,7 @@
 ---
 numero: "C-068-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/04/2023"
+fecha: "2023-04-05"
 consultante: "Salas Marksman Tino Arnoldo"
 institucion: "Colegio de Profesionales en Criminología de Costa Rica"
 materia: "Seguridad y gestión del riesgo"

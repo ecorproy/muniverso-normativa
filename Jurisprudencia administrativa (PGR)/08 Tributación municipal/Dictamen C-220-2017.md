@@ -1,7 +1,7 @@
 ---
 numero: "C-220-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/09/2017"
+fecha: "2017-09-27"
 consultante: "Wilson Céspedes Sibaja"
 institucion: "Dirección General de Aduanas"
 materia: "Tributación municipal"

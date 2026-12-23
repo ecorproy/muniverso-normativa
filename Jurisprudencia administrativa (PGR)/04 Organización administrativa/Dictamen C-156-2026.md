@@ -1,7 +1,7 @@
 ---
 numero: "C-156-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/09/2026"
+fecha: "2026-09-18"
 consultante: "Pérez Rosales José Mauricio"
 institucion: "Instituto Tecnológico de Costa Rica"
 materia: "Organización administrativa"

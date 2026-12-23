@@ -1,7 +1,7 @@
 ---
 numero: "C-250-1999"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/12/1999"
+fecha: "1999-12-21"
 consultante: "Leonel Fonseca Cubillo"
 institucion: "Autoridad Reguladora de los Servicios Públicos"
 materia: "Sector eléctrico"

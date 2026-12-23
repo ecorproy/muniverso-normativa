@@ -1,7 +1,7 @@
 ---
 numero: "C-282-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/11/2018"
+fecha: "2018-11-12"
 consultante: "Rodolfo Piña Contreras"
 institucion: "Consejo Nacional de Supervisión del Sistema Financiero"
 materia: "Contabilidad, tesorería y patrimonio"

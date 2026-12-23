@@ -1,7 +1,7 @@
 ---
 numero: "C-093-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/03/2005"
+fecha: "2005-03-03"
 consultante: "María del Rocío Sáenz Madrigal"
 institucion: "Ministerio de Salud"
 materia: "Desarrollo social, cultura y deporte"

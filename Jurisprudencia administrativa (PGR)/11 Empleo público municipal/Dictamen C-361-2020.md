@@ -1,7 +1,7 @@
 ---
 numero: "C-361-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/09/2020"
+fecha: "2020-09-09"
 consultante: "Solís Bonilla Néstor"
 institucion: "Banco de Costa Rica"
 materia: "Empleo público municipal"

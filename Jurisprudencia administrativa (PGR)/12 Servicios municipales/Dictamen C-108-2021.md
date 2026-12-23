@@ -1,7 +1,7 @@
 ---
 numero: "C-108-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/04/2021"
+fecha: "2021-04-21"
 consultante: "Jiménez Cascante Alfonso"
 institucion: "Municipalidad de Mora"
 materia: "Servicios municipales"

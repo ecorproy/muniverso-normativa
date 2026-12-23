@@ -1,7 +1,7 @@
 ---
 numero: "C-262-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/09/2019"
+fecha: "2019-09-16"
 consultante: "Chow Reynolds Alicia"
 institucion: "Municipalidad de Talamanca"
 materia: "Empleo público municipal"

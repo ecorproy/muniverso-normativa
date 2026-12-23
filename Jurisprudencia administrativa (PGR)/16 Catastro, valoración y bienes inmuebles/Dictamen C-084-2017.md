@@ -1,7 +1,7 @@
 ---
 numero: "C-084-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/04/2017"
+fecha: "2017-04-28"
 consultante: "Alvarado Bogantes Horacio"
 institucion: "Municipalidad de Belén"
 materia: "Catastro, valoración y bienes inmuebles"

@@ -1,7 +1,7 @@
 ---
 numero: "C-218-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/08/2015"
+fecha: "2015-08-13"
 consultante: "Gomez Vargas Irma"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Empleo público municipal"

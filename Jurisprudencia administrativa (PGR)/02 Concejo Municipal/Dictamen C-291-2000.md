@@ -1,7 +1,7 @@
 ---
 numero: "C-291-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/11/2000"
+fecha: "2000-11-22"
 consultante: "Bernardo Portuguez Calderón"
 institucion: "Municipalidad de Cartago"
 materia: "Concejo Municipal"

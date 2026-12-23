@@ -1,7 +1,7 @@
 ---
 numero: "C-102-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/05/2018"
+fecha: "2018-05-15"
 consultante: "Carlos Cascante Duarte"
 institucion: "Municipalidad de Tibás"
 materia: "Infraestructura vial y obra pública"

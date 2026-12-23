@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-01323-2025"
 tipo: "Resolución de la División de Contratación Pública (recurso de apelación, SICOP)"
-fecha: "17/07/2025"
+fecha: "2025-07-17"
 hora: "21:15"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Caja Costarricense de Seguro Social (Área de Salud Puerto Viejo de Sarapiquí)"

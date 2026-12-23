@@ -1,7 +1,7 @@
 ---
 numero: "OJ-004-2025"
 tipo: "Opinión jurídica de la Procuraduría General de la República"
-fecha: "08/01/2025"
+fecha: "2025-01-08"
 consultante: "Comisiones Legislativas V"
 institucion: "Asamblea Legislativa"
 materia: "Proyecto de ley 23006, «Ley para el cierre de la brecha digital e impulso al desarrollo económico y social de Costa Rica»"

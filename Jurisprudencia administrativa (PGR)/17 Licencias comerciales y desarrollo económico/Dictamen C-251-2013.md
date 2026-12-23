@@ -1,7 +1,7 @@
 ---
 numero: "C-251-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/11/2013"
+fecha: "2013-11-19"
 consultante: "Borbón Marks Juan Carlos"
 institucion: "Instituto Costarricense de Turismo"
 materia: "Licencias comerciales y desarrollo económico"

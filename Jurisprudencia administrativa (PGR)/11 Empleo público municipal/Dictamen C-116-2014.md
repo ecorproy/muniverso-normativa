@@ -1,7 +1,7 @@
 ---
 numero: "C-116-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/04/2014"
+fecha: "2014-04-04"
 consultante: "Beana Cubero Castro"
 institucion: "Municipalidad de Santa Bárbara"
 materia: "Empleo público municipal"

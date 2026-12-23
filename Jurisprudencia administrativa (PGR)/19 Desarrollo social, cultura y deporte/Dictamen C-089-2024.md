@@ -1,7 +1,7 @@
 ---
 numero: "C-089-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/05/2024"
+fecha: "2024-05-20"
 consultante: "Redondo Poveda Mario (Alcalde)"
 institucion: "Municipalidad de Cartago"
 materia: "Desarrollo social, cultura y deporte"

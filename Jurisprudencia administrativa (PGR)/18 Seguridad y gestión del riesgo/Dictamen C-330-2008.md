@@ -1,7 +1,7 @@
 ---
 numero: "C-330-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/09/2008"
+fecha: "2008-09-17"
 consultante: "Manuel H. Rodríguez"
 institucion: "Unión Costarricense de Cámaras y Asociaciones del Sector Empresarial Privado"
 materia: "Seguridad y gestión del riesgo"

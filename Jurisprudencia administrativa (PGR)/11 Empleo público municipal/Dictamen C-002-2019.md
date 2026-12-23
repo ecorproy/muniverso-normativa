@@ -1,7 +1,7 @@
 ---
 numero: "C-002-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/01/2019"
+fecha: "2019-01-08"
 consultante: "Roberto Sancho Álvarez"
 institucion: "Patronato Nacional de Ciegos"
 materia: "Empleo público municipal"

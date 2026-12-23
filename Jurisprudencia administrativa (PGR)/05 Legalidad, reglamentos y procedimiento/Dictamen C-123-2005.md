@@ -1,7 +1,7 @@
 ---
 numero: "C-123-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/04/2005"
+fecha: "2005-04-04"
 consultante: "Federico Carrillo Zürcher."
 institucion: "Ministerio de Hacienda"
 materia: "Legalidad, reglamentos y procedimiento"

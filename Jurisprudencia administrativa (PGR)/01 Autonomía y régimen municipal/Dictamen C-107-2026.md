@@ -1,7 +1,7 @@
 ---
 numero: "C-107-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/07/2026"
+fecha: "2026-07-08"
 consultante: "Bogantes Zamora Paula"
 institucion: "Ministerio de Ciencia, Tecnología y Telecomunicaciones"
 materia: "Autonomía y régimen municipal"

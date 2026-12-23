@@ -1,7 +1,7 @@
 ---
 numero: "C-160-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/08/2016"
+fecha: "2016-08-01"
 consultante: "Karla Rojas Pérez"
 institucion: "Unión Nacional de Gobiernos Locales"
 materia: "Gobierno digital y gestión documental"

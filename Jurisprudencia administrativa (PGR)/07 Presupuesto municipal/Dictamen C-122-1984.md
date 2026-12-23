@@ -1,7 +1,7 @@
 ---
 numero: "C-122-1984"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/04/1984"
+fecha: "1984-04-03"
 consultante: "Secretaria Comisión Especial"
 institucion: "Asamblea Legislativa"
 materia: "Presupuesto municipal"

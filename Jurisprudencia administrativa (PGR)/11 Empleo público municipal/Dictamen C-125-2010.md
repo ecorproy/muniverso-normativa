@@ -1,7 +1,7 @@
 ---
 numero: "C-125-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/06/2010"
+fecha: "2010-06-11"
 consultante: "Edgar Hernández Matamoros"
 institucion: "Municipalidad de Corredores"
 materia: "Empleo público municipal"

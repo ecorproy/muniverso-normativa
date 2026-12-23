@@ -1,7 +1,7 @@
 ---
 numero: "C-163-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/07/2017"
+fecha: "2017-07-14"
 consultante: "Cruz Fallas Yadira"
 institucion: "Municipalidad de Aserrí"
 materia: "Licencias comerciales y desarrollo económico"

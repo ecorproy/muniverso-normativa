@@ -1,7 +1,7 @@
 ---
 numero: "C-215-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/07/2021"
+fecha: "2021-07-29"
 consultante: "Moya García Luis Fernando"
 institucion: "Municipalidad de Desamparados"
 materia: "Concejo Municipal"

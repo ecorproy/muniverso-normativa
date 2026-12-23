@@ -1,7 +1,7 @@
 ---
 numero: "C-042-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/03/2025"
+fecha: "2025-03-06"
 consultante: "Vargas Murillo Oscar"
 institucion: "Consejo Nacional de Concesiones"
 materia: "Empleo público municipal"

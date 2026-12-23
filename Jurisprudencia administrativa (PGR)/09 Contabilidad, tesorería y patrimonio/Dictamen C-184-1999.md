@@ -1,7 +1,7 @@
 ---
 numero: "C-184-1999"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/09/1999"
+fecha: "1999-09-17"
 consultante: "Leonel Baruch"
 institucion: "Ministerio de Hacienda"
 materia: "Contabilidad, tesorería y patrimonio"

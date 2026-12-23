@@ -1,7 +1,7 @@
 ---
 numero: "C-263-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/12/2023"
+fecha: "2023-12-12"
 consultante: "Osejo Villegas Mike"
 institucion: "Instituto de Fomento y Asesoría Municipal"
 materia: "Tributación municipal"

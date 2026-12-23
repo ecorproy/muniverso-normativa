@@ -1,7 +1,7 @@
 ---
 numero: "C-190-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/09/2013"
+fecha: "2013-09-18"
 consultante: "Monge Salas Luis Fernando"
 institucion: "INS Valores Puesto de Bolsa S.A."
 materia: "Empleo público municipal"

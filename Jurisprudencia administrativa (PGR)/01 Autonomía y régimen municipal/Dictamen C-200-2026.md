@@ -1,7 +1,7 @@
 ---
 numero: "C-200-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/11/2026"
+fecha: "2026-11-03"
 consultante: "Peraza Contreras William José"
 institucion: "Instituto Costarricense de Puertos del Pacífico"
 materia: "Autonomía y régimen municipal"

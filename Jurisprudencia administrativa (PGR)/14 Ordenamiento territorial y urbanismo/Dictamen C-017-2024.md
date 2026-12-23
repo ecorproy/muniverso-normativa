@@ -1,7 +1,7 @@
 ---
 numero: "C-017-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/02/2024"
+fecha: "2024-02-12"
 consultante: "Hidalgo Zúñiga Marco"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Ordenamiento territorial y urbanismo"

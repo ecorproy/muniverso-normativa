@@ -1,7 +1,7 @@
 ---
 numero: "C-269-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/11/2017"
+fecha: "2017-11-16"
 consultante: "Helio Fallas V."
 institucion: "Ministerio de Hacienda"
 materia: "Tributación municipal"

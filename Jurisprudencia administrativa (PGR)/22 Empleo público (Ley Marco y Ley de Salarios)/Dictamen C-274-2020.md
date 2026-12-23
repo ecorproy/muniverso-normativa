@@ -1,7 +1,7 @@
 ---
 numero: "C-274-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/07/2020"
+fecha: "2020-07-10"
 consultante: "Arias Richmond Víctor Luis"
 institucion: "Municipalidad de El Guarco"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

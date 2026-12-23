@@ -1,7 +1,7 @@
 ---
 numero: "C-166-2013"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/08/2013"
+fecha: "2013-08-26"
 consultante: "Grace Chinchilla Villegas"
 institucion: "Municipalidad de Pococí"
 materia: "Empleo público municipal"

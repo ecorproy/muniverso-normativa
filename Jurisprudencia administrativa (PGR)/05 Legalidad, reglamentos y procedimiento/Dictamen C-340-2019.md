@@ -1,7 +1,7 @@
 ---
 numero: "C-340-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/11/2019"
+fecha: "2019-11-15"
 consultante: "María de los Ángeles Ulate Alfaro"
 institucion: "Municipalidad de Flores"
 materia: "Legalidad, reglamentos y procedimiento"

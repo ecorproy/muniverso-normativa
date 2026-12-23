@@ -1,7 +1,7 @@
 ---
 numero: "C-082-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/05/2024"
+fecha: "2024-05-02"
 consultante: "Guerrero Calderón Evelyn"
 institucion: "Municipalidad de Puerto Jiménez"
 materia: "Autonomía y régimen municipal"

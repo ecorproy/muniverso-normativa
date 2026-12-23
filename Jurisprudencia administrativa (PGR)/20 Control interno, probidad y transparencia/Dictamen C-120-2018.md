@@ -1,7 +1,7 @@
 ---
 numero: "C-120-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/05/2018"
+fecha: "2018-05-31"
 consultante: "Marta Eugenia Solano Zapata, MAFF"
 institucion: "Editorial Costa Rica"
 materia: "Control interno, probidad y transparencia"

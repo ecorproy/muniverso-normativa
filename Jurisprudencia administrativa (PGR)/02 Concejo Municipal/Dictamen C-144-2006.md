@@ -1,7 +1,7 @@
 ---
 numero: "C-144-2006"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/04/2006"
+fecha: "2006-04-07"
 consultante: "Félix Miranda Quesada"
 institucion: "Municipalidad de Golfito"
 materia: "Concejo Municipal"

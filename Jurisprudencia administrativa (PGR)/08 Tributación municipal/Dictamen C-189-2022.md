@@ -1,7 +1,7 @@
 ---
 numero: "C-189-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/09/2022"
+fecha: "2022-09-07"
 consultante: "Fonseca González Lidiette"
 institucion: "Colegio de Farmacéuticos de Costa Rica"
 materia: "Tributación municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-243-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/09/2002"
+fecha: "2002-09-19"
 consultante: "Moisés Sanabria Barquero"
 institucion: "Federación de Municipalidades de Cantones Productores de Banano de Costa Rica (CAPROBA)"
 materia: "Autonomía y régimen municipal"

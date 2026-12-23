@@ -1,7 +1,7 @@
 ---
 numero: "C-054-1987"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/03/1987"
+fecha: "1987-03-09"
 consultante: "Roberto Gourzong Cerdas"
 institucion: "Ministerio de Seguridad Pública"
 materia: "Organización administrativa"

@@ -1,7 +1,7 @@
 ---
 numero: "C-099-1985"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/05/1985"
+fecha: "1985-05-13"
 consultante: "Monge Román Luis Antonio"
 institucion: "Instituto de Fomento y Asesoría Municipal"
 materia: "Empleo público municipal"

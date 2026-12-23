@@ -1,7 +1,7 @@
 ---
 numero: "C-430-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/11/2020"
+fecha: "2020-11-02"
 consultante: "Martínez Brenes Juan Felipe"
 institucion: "Municipalidad de Alvarado"
 materia: "Alcaldía"

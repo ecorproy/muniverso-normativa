@@ -1,7 +1,7 @@
 ---
 numero: "C-048-1998"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/03/1998"
+fecha: "1998-03-19"
 consultante: "Obando Vega Angela"
 institucion: "Junta de Educación de San José"
 materia: "Concejo Municipal"

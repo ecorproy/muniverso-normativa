@@ -1,7 +1,7 @@
 ---
 numero: "C-236-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/11/2016"
+fecha: "2016-11-08"
 consultante: "Fernando Alberto Muñoz Barrantes"
 institucion: "Junta Administrativa Camposanto de San Antonio de Desamparados"
 materia: "Autonomía y régimen municipal"

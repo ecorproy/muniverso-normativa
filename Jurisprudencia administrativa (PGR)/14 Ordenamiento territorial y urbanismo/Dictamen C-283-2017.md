@@ -1,7 +1,7 @@
 ---
 numero: "C-283-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/11/2017"
+fecha: "2017-11-28"
 consultante: "Calvo Chaves Asdrubal"
 institucion: "Municipalidad de Esparza"
 materia: "Ordenamiento territorial y urbanismo"

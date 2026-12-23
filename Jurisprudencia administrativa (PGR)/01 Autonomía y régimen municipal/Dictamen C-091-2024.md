@@ -1,7 +1,7 @@
 ---
 numero: "C-091-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/05/2024"
+fecha: "2024-05-27"
 consultante: "Víquez Oreamuno Ana Isabel"
 institucion: "Colegio Universitario de Cartago"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-088-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/05/2018"
+fecha: "2018-05-02"
 consultante: "Helio Fallas V."
 institucion: "Ministerio de Hacienda"
 materia: "Empleo público municipal"

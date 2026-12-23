@@ -1,7 +1,7 @@
 ---
 numero: "MH-DCoP-OF-0058-2026"
 tipo: "Oficio de la Dirección de Contratación Pública (criterio técnico consultivo)"
-fecha: "03/02/2026"
+fecha: "2026-02-03"
 emisor: "Ministerio de Hacienda, Dirección de Contratación Pública"
 consultante: "Ministerio de Justicia y Paz"
 materia: "Contratación pública (Régimen de prohibiciones)"

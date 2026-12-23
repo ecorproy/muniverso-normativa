@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-01583-2024"
 tipo: "Resolución de la División de Contratación Pública (recurso de apelación)"
-fecha: "14/10/2024"
+fecha: "2024-10-14"
 hora: "16:07"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Caja Costarricense de Seguro Social"

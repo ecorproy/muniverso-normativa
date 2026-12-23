@@ -1,7 +1,7 @@
 ---
 numero: "C-150-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/07/2024"
+fecha: "2024-07-22"
 consultante: "Chang Vargas Francisco"
 institucion: "Dirección General de Servicio Civil"
 materia: "Empleo público municipal"

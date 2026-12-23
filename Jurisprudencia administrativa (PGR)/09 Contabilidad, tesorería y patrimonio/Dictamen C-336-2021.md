@@ -1,7 +1,7 @@
 ---
 numero: "C-336-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/12/2021"
+fecha: "2021-12-08"
 consultante: "Villegas Valverde Elian"
 institucion: "Ministerio de Hacienda"
 materia: "Contabilidad, tesorería y patrimonio"

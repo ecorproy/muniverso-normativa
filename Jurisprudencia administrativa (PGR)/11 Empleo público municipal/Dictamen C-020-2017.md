@@ -1,7 +1,7 @@
 ---
 numero: "C-020-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/01/2017"
+fecha: "2017-01-26"
 consultante: "Sr. Gerardo Rojas Barrantes"
 institucion: "Municipalidad de Flores"
 materia: "Empleo público municipal"

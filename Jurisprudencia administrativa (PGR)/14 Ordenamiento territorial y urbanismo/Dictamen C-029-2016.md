@@ -1,7 +1,7 @@
 ---
 numero: "C-029-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/02/2016"
+fecha: "2016-02-11"
 consultante: "Fallas Moreno Jorge A."
 institucion: "Municipalidad de Santa Ana"
 materia: "Ordenamiento territorial y urbanismo"

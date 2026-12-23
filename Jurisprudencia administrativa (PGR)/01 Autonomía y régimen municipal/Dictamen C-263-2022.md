@@ -1,7 +1,7 @@
 ---
 numero: "C-263-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/11/2022"
+fecha: "2022-11-29"
 consultante: "Acosta Gutiérrez María Wilman"
 institucion: "Consejo Municipal distrito de Colorado"
 materia: "Autonomía y régimen municipal"

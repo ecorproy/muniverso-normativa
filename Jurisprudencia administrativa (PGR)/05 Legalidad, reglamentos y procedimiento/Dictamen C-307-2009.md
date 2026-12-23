@@ -1,7 +1,7 @@
 ---
 numero: "C-307-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/11/2009"
+fecha: "2009-11-02"
 consultante: "Adriana Retana Salazar"
 institucion: "Consejo Nacional de Rehabilitación y Educación Especial"
 materia: "Legalidad, reglamentos y procedimiento"

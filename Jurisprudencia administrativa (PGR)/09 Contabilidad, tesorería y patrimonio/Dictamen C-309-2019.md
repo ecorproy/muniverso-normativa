@@ -1,7 +1,7 @@
 ---
 numero: "C-309-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/10/2019"
+fecha: "2019-10-23"
 consultante: "Fernández Garita María Lucía"
 institucion: "Superintendencia General de Valores"
 materia: "Contabilidad, tesorería y patrimonio"

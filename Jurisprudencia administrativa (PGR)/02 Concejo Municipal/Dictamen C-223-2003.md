@@ -1,7 +1,7 @@
 ---
 numero: "C-223-2003"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/07/2003"
+fecha: "2003-07-23"
 consultante: "Félix Miranda Quesada"
 institucion: "Municipalidad de Golfito"
 materia: "Concejo Municipal"

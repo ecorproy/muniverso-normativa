@@ -1,7 +1,7 @@
 ---
 numero: "C-218-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/06/2008"
+fecha: "2008-06-25"
 consultante: "Alcides Vargas Pacheco"
 institucion: "Instituto Costarricense de Acueductos y Alcantarillados"
 materia: "Ordenamiento territorial y urbanismo"

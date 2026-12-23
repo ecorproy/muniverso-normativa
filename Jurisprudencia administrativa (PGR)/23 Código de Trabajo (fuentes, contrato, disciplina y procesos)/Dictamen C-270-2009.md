@@ -1,7 +1,7 @@
 ---
 numero: "C-270-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/10/2009"
+fecha: "2009-10-02"
 consultante: "Leonardo Garnier Rímolo"
 institucion: "Ministerio de Educación Pública"
 materia: "Código de Trabajo"

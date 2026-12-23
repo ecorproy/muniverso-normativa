@@ -1,7 +1,7 @@
 ---
 numero: "C-010-1993"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/01/1993"
+fecha: "1993-01-18"
 consultante: "Castro Charpentier Carlos"
 institucion: "Ministerio de Salud"
 materia: "Código de Trabajo"

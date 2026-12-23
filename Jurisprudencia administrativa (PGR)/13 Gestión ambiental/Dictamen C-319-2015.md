@@ -1,7 +1,7 @@
 ---
 numero: "C-319-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/11/2015"
+fecha: "2015-11-23"
 consultante: "Barahona Cortés Arnoldo"
 institucion: "Municipalidad de Escazú"
 materia: "Gestión ambiental"

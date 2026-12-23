@@ -1,7 +1,7 @@
 ---
 numero: "C-141-2008"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/05/2008"
+fecha: "2008-05-05"
 consultante: "María Teresa Marín Coto"
 institucion: "Municipalidad de Oreamuno"
 materia: "Legalidad, reglamentos y procedimiento"

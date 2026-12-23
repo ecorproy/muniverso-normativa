@@ -1,7 +1,7 @@
 ---
 numero: "C-027-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/02/2021"
+fecha: "2021-02-03"
 consultante: "Garrido Gonzalo Pilar"
 institucion: "Ministerio de Planificación Nacional y Política Económica"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

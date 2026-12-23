@@ -1,7 +1,7 @@
 ---
 numero: "C-094-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/05/2025"
+fecha: "2025-05-19"
 consultante: "Rojas Cartín Gerardo Mauricio"
 institucion: "Correos de Costa Rica S. A."
 materia: "Presupuesto municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-245-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/08/2021"
+fecha: "2021-08-24"
 consultante: "Acosta Aguirre María Wilman"
 institucion: "Concejo Municipal del Distrito de Colorado"
 materia: "Autonomía y régimen municipal"

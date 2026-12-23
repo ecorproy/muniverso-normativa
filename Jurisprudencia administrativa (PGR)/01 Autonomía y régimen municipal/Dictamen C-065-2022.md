@@ -1,7 +1,7 @@
 ---
 numero: "C-065-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/03/2022"
+fecha: "2022-03-23"
 consultante: "Porras Arguedas Karen"
 institucion: "Unión Nacional de Gobiernos Locales"
 materia: "Autonomía y régimen municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-280-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/11/2000"
+fecha: "2000-11-13"
 consultante: "Rafael Angel Vargas Brenes"
 institucion: "Municipalidad de Goicoechea"
 materia: "Tributación municipal"

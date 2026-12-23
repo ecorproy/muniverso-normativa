@@ -1,7 +1,7 @@
 ---
 numero: "C-179-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/06/2021"
+fecha: "2021-06-21"
 consultante: "Crespo Sancho Catalina"
 institucion: "Defensoría de los Habitantes de la República"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

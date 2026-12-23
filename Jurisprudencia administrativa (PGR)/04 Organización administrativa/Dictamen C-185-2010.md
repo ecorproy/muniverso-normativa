@@ -1,7 +1,7 @@
 ---
 numero: "C-185-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/08/2010"
+fecha: "2010-08-30"
 consultante: "Ana Virginia Guzmán Sibaja"
 institucion: "Municipalidad de Santa Ana"
 materia: "Organización administrativa"

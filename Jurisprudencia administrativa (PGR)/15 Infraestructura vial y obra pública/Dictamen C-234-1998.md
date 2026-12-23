@@ -1,7 +1,7 @@
 ---
 numero: "C-234-1998"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/11/1998"
+fecha: "1998-11-10"
 consultante: "Méndez Mata Rodolfo"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Infraestructura vial y obra pública"

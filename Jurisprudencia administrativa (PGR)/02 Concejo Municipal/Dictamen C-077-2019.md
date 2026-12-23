@@ -1,7 +1,7 @@
 ---
 numero: "C-077-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/03/2019"
+fecha: "2019-03-25"
 consultante: "Chinchilla Sánchez Geovanny"
 institucion: "Municipalidad de Flores"
 materia: "Concejo Municipal"

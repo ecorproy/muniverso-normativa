@@ -1,7 +1,7 @@
 ---
 numero: "C-221-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/06/2020"
+fecha: "2020-06-15"
 consultante: "Meza Rojas Norma"
 institucion: "Colegio de profesionales en Nutrición de Costa Rica"
 materia: "Empleo público municipal"

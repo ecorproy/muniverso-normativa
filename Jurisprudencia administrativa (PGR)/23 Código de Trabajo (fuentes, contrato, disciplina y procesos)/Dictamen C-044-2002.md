@@ -1,7 +1,7 @@
 ---
 numero: "C-044-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/02/2002"
+fecha: "2002-02-15"
 consultante: "Luis Eduardo Madrigal Hidalgo"
 institucion: "Ministerio de Educación Pública"
 materia: "Código de Trabajo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-476-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/12/2020"
+fecha: "2020-12-15"
 consultante: "Donato Sancho Mauricio"
 institucion: "Fondo Nacional de Becas"
 materia: "Empleo público municipal"

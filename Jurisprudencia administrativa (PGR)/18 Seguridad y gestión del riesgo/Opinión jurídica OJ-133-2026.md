@@ -1,7 +1,7 @@
 ---
 numero: "OJ-133-2026"
 tipo: "Opinión jurídica de la Procuraduría General de la República"
-fecha: "12/10/2026"
+fecha: "2026-10-12"
 consultante: "Hernández Aguilar Guiselle"
 institucion: "Asamblea Legislativa"
 materia: "Seguridad y gestión del riesgo"

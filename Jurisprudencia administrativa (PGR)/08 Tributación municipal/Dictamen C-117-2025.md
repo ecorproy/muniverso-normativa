@@ -1,7 +1,7 @@
 ---
 numero: "C-117-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/06/2025"
+fecha: "2025-06-10"
 consultante: "Alvarado Astúa Roberto"
 institucion: "Dirección Nacional de Desarrollo Comunal"
 materia: "Tributación municipal"

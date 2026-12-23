@@ -1,7 +1,7 @@
 ---
 numero: "C-089-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/05/2017"
+fecha: "2017-05-02"
 consultante: "Calvo Sánchez Marisol"
 institucion: "Municipalidad de Moravia"
 materia: "Organización administrativa"

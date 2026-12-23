@@ -1,7 +1,7 @@
 ---
 numero: "C-284-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/11/2018"
+fecha: "2018-11-12"
 consultante: "Bernal Jiménez Moraga"
 institucion: "Concejo Municipal de Distrito de Paquera"
 materia: "Autonomía y régimen municipal"

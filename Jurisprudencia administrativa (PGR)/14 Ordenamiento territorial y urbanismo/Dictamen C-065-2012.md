@@ -1,7 +1,7 @@
 ---
 numero: "C-065-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/03/2012"
+fecha: "2012-03-12"
 consultante: "Lidieth Angulo Fernández"
 institucion: "Concejo Municipal de Distrito de Paquera"
 materia: "Ordenamiento territorial y urbanismo"

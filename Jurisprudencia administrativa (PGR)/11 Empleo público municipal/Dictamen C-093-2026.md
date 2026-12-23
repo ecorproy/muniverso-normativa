@@ -1,7 +1,7 @@
 ---
 numero: "C-093-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/06/2026"
+fecha: "2026-06-08"
 consultante: "Cordero Cordero Adrián"
 institucion: "Municipalidad de Dota"
 materia: "Empleo público municipal"

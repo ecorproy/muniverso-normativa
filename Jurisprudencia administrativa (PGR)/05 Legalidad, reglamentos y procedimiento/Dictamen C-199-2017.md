@@ -1,7 +1,7 @@
 ---
 numero: "C-199-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/09/2017"
+fecha: "2017-09-08"
 consultante: "Valerín Sandino Henry"
 institucion: "Servicio Fitosanitario del Estado"
 materia: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-029-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/02/2025"
+fecha: "2025-02-10"
 consultante: "Herrera García Rafael Alberto"
 institucion: "Consejo de Transporte Público"
 materia: "Infraestructura vial y obra pública"

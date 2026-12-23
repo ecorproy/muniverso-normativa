@@ -1,7 +1,7 @@
 ---
 numero: "C-054-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/02/2014"
+fecha: "2014-02-24"
 consultante: "Hernández Valverde Edgar"
 institucion: "Consejo Nacional de Producción"
 materia: "Código de Trabajo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-137-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/06/2022"
+fecha: "2022-06-27"
 consultante: "Rodríguez Bogle Jorge"
 institucion: "Dirección General de Servicio Civil"
 materia: "Empleo público municipal"

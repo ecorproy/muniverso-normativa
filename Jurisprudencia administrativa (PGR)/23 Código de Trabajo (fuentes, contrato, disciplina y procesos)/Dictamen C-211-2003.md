@@ -1,7 +1,7 @@
 ---
 numero: "C-211-2003"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/07/2003"
+fecha: "2003-07-10"
 consultante: "Edwin Méndez Mata y Horacio Solano Montero"
 institucion: "Caja Costarricense de Seguro Social"
 materia: "Código de Trabajo"

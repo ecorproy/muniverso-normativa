@@ -1,7 +1,7 @@
 ---
 numero: "C-159-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/06/2019"
+fecha: "2019-06-07"
 consultante: "Córdoba Soro Alfredo"
 institucion: "Municipalidad de San Carlos"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

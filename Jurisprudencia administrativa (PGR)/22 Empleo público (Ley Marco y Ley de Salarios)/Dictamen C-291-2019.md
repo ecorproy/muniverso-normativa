@@ -1,7 +1,7 @@
 ---
 numero: "C-291-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/10/2019"
+fecha: "2019-10-07"
 consultante: "Bolaños Arguedas Ginneth"
 institucion: "Municipalidad de Palmares"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

@@ -1,7 +1,7 @@
 ---
 numero: "Circular 03-11-82"
 tipo: "Circular de la Contraloría General de la República"
-fecha: "03/11/1982"
+fecha: "1982-11-03"
 publicacion: "La Gaceta N.° 232 del 2 de diciembre de 1982"
 emisor: "Departamento de Licitaciones"
 firmante: "Hermann Rodríguez Arce, Director del Departamento de Licitaciones"

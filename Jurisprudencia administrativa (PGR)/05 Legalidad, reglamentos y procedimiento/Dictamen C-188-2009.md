@@ -1,7 +1,7 @@
 ---
 numero: "C-188-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/07/2009"
+fecha: "2009-07-03"
 consultante: "Javier González Fernández"
 institucion: "Fondo Nacional de Becas"
 materia: "Legalidad, reglamentos y procedimiento"

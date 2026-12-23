@@ -1,7 +1,7 @@
 ---
 numero: "C-043-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/02/2021"
+fecha: "2021-02-17"
 consultante: "Mejía Chavarría Guiselle"
 institucion: "Sistema de Emergencias 911"
 materia: "Empleo público municipal"

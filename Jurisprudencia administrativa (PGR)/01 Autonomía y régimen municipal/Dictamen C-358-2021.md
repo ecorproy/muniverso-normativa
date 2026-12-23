@@ -1,7 +1,7 @@
 ---
 numero: "C-358-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/12/2021"
+fecha: "2021-12-14"
 consultante: "Vargas Guillén Juan Antonio"
 institucion: "Federación Metropolitana de Municipalidades de San José"
 materia: "Autonomía y régimen municipal"

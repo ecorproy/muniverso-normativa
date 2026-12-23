@@ -1,7 +1,7 @@
 ---
 numero: "C-282-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/12/2024"
+fecha: "2024-12-02"
 consultante: "Ávila Bolaños Laura"
 institucion: "Caja Costarricense de Seguro Social"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-218-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/10/2016"
+fecha: "2016-10-27"
 consultante: "Licda. Natalia Camacho Monge"
 institucion: "Ministerio de Cultura y Juventud"
 materia: "Legalidad, reglamentos y procedimiento"

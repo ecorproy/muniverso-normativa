@@ -1,7 +1,7 @@
 ---
 numero: "C-220-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/08/2015"
+fecha: "2015-08-13"
 consultante: "Lic. Geovanny Chinchilla Sánchez"
 institucion: "Municipalidad de Flores"
 materia: "Desarrollo social, cultura y deporte"

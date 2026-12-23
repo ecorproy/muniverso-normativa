@@ -1,7 +1,7 @@
 ---
 numero: "C-021-1999"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/01/1999"
+fecha: "1999-01-27"
 consultante: "Mario A. Quintana M. y Ana Masis Ortiz"
 institucion: "Junta Liquidadora de Transportes Metropolitanos S.A."
 materia: "Código de Trabajo"

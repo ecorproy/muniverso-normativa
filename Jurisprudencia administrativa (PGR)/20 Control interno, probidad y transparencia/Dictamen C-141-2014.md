@@ -1,7 +1,7 @@
 ---
 numero: "C-141-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/05/2014"
+fecha: "2014-05-06"
 consultante: "Moreira Gonzalez Edgardo"
 institucion: "Instituto Nacional de Transferencia en Tecnología Agropecuaria"
 materia: "Control interno, probidad y transparencia"

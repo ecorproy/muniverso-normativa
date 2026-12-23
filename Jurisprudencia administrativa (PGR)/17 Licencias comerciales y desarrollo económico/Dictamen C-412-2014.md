@@ -1,7 +1,7 @@
 ---
 numero: "C-412-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/11/2014"
+fecha: "2014-11-24"
 consultante: "Asdrúbal Calvo Chaves"
 institucion: "Municipalidad de Esparza"
 materia: "Licencias comerciales y desarrollo económico"

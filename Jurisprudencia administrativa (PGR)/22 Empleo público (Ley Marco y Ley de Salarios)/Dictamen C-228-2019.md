@@ -1,7 +1,7 @@
 ---
 numero: "C-228-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/08/2019"
+fecha: "2019-08-12"
 consultante: "Elizabeth Castillo Cerdas"
 institucion: "Comisión Nacional de Prevención de Riesgos y Atención de Emergencias"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

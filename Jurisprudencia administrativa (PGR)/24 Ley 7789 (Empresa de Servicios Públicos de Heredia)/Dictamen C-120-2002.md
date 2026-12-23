@@ -1,7 +1,7 @@
 ---
 numero: "C-120-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/05/2002"
+fecha: "2002-05-14"
 materia: "Empresa de Servicios Públicos de Heredia (Ley 7789)"
 norma: "Ley 7789, Transformación de la Empresa de Servicios Públicos de Heredia ESPH"
 articulos_ley_7789: "Artículo: 8"

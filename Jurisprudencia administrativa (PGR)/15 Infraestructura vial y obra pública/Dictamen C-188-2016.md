@@ -1,7 +1,7 @@
 ---
 numero: "C-188-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/09/2016"
+fecha: "2016-09-08"
 consultante: "Bach. Asdrúbal Calvo Chaves"
 institucion: "Municipalidad de Esparza"
 materia: "Infraestructura vial y obra pública"

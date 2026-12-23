@@ -1,7 +1,7 @@
 ---
 numero: "C-010-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/01/2014"
+fecha: "2014-01-14"
 consultante: "Murillo Delgado Ana Patricia"
 institucion: "Municipalidad de Belén"
 materia: "Desarrollo social, cultura y deporte"

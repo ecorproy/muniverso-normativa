@@ -1,7 +1,7 @@
 ---
 numero: "C-201-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/09/2025"
+fecha: "2025-09-29"
 consultante: "Montero Víquez Karla Patricia"
 institucion: "Refinadora Costarricense de Petróleo"
 materia: "Empleo público municipal"

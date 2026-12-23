@@ -1,7 +1,7 @@
 ---
 numero: "C-193-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/08/2011"
+fecha: "2011-08-16"
 consultante: "Silvia Navarro Romanini"
 institucion: "Corte Suprema de Justicia"
 materia: "Gobierno digital y gestión documental"

@@ -1,7 +1,7 @@
 ---
 numero: "C-127-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/06/2010"
+fecha: "2010-06-28"
 consultante: "Leonardo Garnier Rímolo"
 institucion: "Ministerio de Educación Pública"
 materia: "Legalidad, reglamentos y procedimiento"

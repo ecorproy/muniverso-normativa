@@ -1,7 +1,7 @@
 ---
 numero: "C-216-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/09/2024"
+fecha: "2024-09-30"
 consultante: "Alfaro Espinoza Kattia"
 institucion: "Consejo Nacional de la Persona Adulta Mayor"
 materia: "Control interno, probidad y transparencia"

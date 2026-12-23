@@ -1,7 +1,7 @@
 ---
 numero: "C-474-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/12/2014"
+fecha: "2014-12-19"
 consultante: "Arce Abarca Rosiris"
 institucion: "Federación Occidental de Municipalidades de Alajuela"
 materia: "Alcaldía"

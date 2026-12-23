@@ -1,7 +1,7 @@
 ---
 numero: "C-156-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/06/2021"
+fecha: "2021-06-01"
 consultante: "Vega Villalobos Manuel"
 institucion: "Consejo de Transporte Público"
 materia: "Empleo público municipal"

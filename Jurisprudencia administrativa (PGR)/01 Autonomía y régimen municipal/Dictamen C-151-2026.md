@@ -1,7 +1,7 @@
 ---
 numero: "C-151-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/09/2026"
+fecha: "2026-09-16"
 consultante: "Morales Quirós Juan Carlos y otros"
 institucion: "Dirección General de Migración y Extranjería"
 materia: "Autonomía y régimen municipal"

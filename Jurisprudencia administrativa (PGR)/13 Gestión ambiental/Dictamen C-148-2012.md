@@ -1,7 +1,7 @@
 ---
 numero: "C-148-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/06/2012"
+fecha: "2012-06-12"
 consultante: "Señores"
 institucion: "Municipalidad de Alajuela"
 materia: "Gestión ambiental"

@@ -1,7 +1,7 @@
 ---
 numero: "C-284-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/12/2022"
+fecha: "2022-12-16"
 consultante: "Alfaro Araya Bernardo"
 institucion: "Banco Nacional de Costa Rica"
 materia: "Tributación municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-021-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/02/1997"
+fecha: "1997-02-03"
 consultante: "Chinchilla Miranda Laura"
 institucion: "Ministerio de Gobernación y Policía"
 materia: "Licencias comerciales y desarrollo económico"

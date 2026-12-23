@@ -1,7 +1,7 @@
 ---
 numero: "C-199-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/11/2023"
+fecha: "2023-11-02"
 consultante: "Bogantes Zamora Paula"
 institucion: "Ministerio de Ciencia, Tecnología y Telecomunicaciones"
 materia: "Gobierno digital y gestión documental"

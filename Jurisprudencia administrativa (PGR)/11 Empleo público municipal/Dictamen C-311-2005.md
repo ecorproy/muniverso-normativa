@@ -1,7 +1,7 @@
 ---
 numero: "C-311-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/08/2005"
+fecha: "2005-08-30"
 consultante: "Maryorie Monge Múñoz"
 institucion: "Consejo de Salud Ocupacional"
 materia: "Empleo público municipal"

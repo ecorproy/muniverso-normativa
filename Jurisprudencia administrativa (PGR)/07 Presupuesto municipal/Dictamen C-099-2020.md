@@ -1,7 +1,7 @@
 ---
 numero: "C-099-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/03/2020"
+fecha: "2020-03-23"
 consultante: "Mejía Chavarría Guiselle"
 institucion: "Sistema de Emergencias 911"
 materia: "Presupuesto municipal"

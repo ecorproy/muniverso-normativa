@@ -1,7 +1,7 @@
 ---
 numero: "C-173-2003"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/06/2003"
+fecha: "2003-06-13"
 consultante: "Manuel Enrique Durán Carvajal"
 institucion: "Municipalidad de Alfaro Ruiz"
 materia: "Alcaldía"

@@ -1,7 +1,7 @@
 ---
 numero: "C-015-1996"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/01/1996"
+fecha: "1996-01-30"
 consultante: "Ramírez Abarca Edgar"
 institucion: "Municipalidad de La Unión"
 materia: "Legalidad, reglamentos y procedimiento"

@@ -1,7 +1,7 @@
 ---
 numero: "C-053-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/03/2023"
+fecha: "2023-03-17"
 consultante: "Cortés Araya Manuel Adolfo"
 institucion: "Asamblea Legislativa"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

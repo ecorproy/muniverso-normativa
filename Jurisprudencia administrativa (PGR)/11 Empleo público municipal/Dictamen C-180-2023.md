@@ -1,7 +1,7 @@
 ---
 numero: "C-180-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/10/2023"
+fecha: "2023-10-02"
 consultante: "Barquero Sánchez Juan Pablo"
 institucion: "Municipalidad de Tilarán"
 materia: "Empleo público municipal"

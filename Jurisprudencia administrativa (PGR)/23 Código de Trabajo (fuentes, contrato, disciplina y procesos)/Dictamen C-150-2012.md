@@ -1,7 +1,7 @@
 ---
 numero: "C-150-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/06/2012"
+fecha: "2012-06-18"
 consultante: "Pío Alejandro Coto Avendaño"
 institucion: "Comisión Nacional de Asuntos Indígenas"
 materia: "Código de Trabajo"

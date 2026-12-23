@@ -1,7 +1,7 @@
 ---
 numero: "C-135-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/06/2024"
+fecha: "2024-06-24"
 consultante: "Ceciliano Alfaro Emmanuel"
 institucion: "Municipalidad de Pérez Zeledón"
 materia: "Empleo público municipal"

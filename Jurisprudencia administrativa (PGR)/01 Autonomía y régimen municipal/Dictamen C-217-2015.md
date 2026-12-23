@@ -1,7 +1,7 @@
 ---
 numero: "C-217-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "13/08/2015"
+fecha: "2015-08-13"
 consultante: "Castro Alfaro Juan Manuel"
 institucion: "Junta Administradora del Cementerio General y Las Rosas de Alajuela"
 materia: "Autonomía y régimen municipal"

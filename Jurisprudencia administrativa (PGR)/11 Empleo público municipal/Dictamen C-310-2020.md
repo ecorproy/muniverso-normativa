@@ -1,7 +1,7 @@
 ---
 numero: "C-310-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/08/2020"
+fecha: "2020-08-04"
 consultante: "Villegas Valverde Elián"
 institucion: "Ministerio de Hacienda"
 materia: "Empleo público municipal"

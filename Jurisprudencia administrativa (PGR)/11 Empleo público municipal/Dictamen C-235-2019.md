@@ -1,7 +1,7 @@
 ---
 numero: "C-235-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/08/2019"
+fecha: "2019-08-20"
 consultante: "Porras López Bernardo"
 institucion: "Municipalidad de San Pablo"
 materia: "Empleo público municipal"

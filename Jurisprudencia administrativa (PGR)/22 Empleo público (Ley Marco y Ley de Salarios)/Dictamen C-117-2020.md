@@ -1,7 +1,7 @@
 ---
 numero: "C-117-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/04/2020"
+fecha: "2020-04-02"
 consultante: "González Cabezas Manuel"
 institucion: "Banco Popular y Desarrollo Comunal"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

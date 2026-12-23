@@ -1,7 +1,7 @@
 ---
 numero: "C-050-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/02/2009"
+fecha: "2009-02-18"
 consultante: "Raúl Isidro Bolaños Arce"
 institucion: "Municipalidad de Santo Domingo"
 materia: "Organización administrativa"

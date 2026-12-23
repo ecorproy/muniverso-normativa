@@ -1,7 +1,7 @@
 ---
 numero: "C-056-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/03/2023"
+fecha: "2023-03-22"
 consultante: "Osejo Villegas Mike"
 institucion: "Instituto de Fomento y Asesoría Municipal"
 materia: "Autonomía y régimen municipal"

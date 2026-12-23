@@ -1,7 +1,7 @@
 ---
 numero: "C-202-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/07/2021"
+fecha: "2021-07-14"
 consultante: "Arroyo Herrera Iris Cristina"
 institucion: "Municipalidad de Puriscal"
 materia: "Tributación municipal"

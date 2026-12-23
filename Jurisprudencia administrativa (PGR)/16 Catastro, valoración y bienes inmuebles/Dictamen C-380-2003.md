@@ -1,7 +1,7 @@
 ---
 numero: "C-380-2003"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/12/2003"
+fecha: "2003-12-02"
 consultante: "Angelo Altamura Carriero"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Catastro, valoración y bienes inmuebles"

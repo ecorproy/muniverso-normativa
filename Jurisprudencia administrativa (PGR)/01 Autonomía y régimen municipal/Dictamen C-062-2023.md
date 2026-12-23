@@ -1,7 +1,7 @@
 ---
 numero: "C-062-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/03/2023"
+fecha: "2023-03-30"
 consultante: "Aguilar Montoya Rocío"
 institucion: "Superintendencia de Pensiones"
 materia: "Autonomía y régimen municipal"

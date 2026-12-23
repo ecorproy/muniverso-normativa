@@ -1,7 +1,7 @@
 ---
 numero: "C-167-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/05/2014"
+fecha: "2014-05-28"
 consultante: "Vargas Jiménez Gonzalo"
 institucion: "Municipalidad de Tibás"
 materia: "Empleo público municipal"

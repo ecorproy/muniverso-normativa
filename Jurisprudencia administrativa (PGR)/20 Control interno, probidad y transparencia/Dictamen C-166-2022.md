@@ -1,7 +1,7 @@
 ---
 numero: "C-166-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/08/2022"
+fecha: "2022-08-10"
 consultante: "Zamora Chavarría María Eugenia"
 institucion: "Tribunal Supremo de Elecciones"
 materia: "Control interno, probidad y transparencia"

@@ -1,7 +1,7 @@
 ---
 numero: "C-161-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/09/2023"
+fecha: "2023-09-01"
 consultante: "Porras Morales Maikol"
 institucion: "Municipalidad de Sarchí"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

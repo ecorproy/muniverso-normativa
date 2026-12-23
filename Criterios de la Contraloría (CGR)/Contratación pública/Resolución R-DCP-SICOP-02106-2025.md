@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-02106-2025"
 tipo: "Resolución de la División de Contratación Pública (recurso de apelación, SICOP)"
-fecha: "10/11/2025"
+fecha: "2025-11-10"
 hora: "15:28"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Municipalidad de Mora"

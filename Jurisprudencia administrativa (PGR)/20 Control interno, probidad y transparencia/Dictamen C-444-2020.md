@@ -1,7 +1,7 @@
 ---
 numero: "C-444-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/11/2020"
+fecha: "2020-11-17"
 consultante: "Loría Álvarez Manfred"
 institucion: "Banco de Costa Rica"
 materia: "Control interno, probidad y transparencia"

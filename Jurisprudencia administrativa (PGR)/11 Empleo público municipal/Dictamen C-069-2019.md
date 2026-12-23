@@ -1,7 +1,7 @@
 ---
 numero: "C-069-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/03/2019"
+fecha: "2019-03-19"
 consultante: "Castillo Cerdas Elizabeth"
 institucion: "Comisión Nacional de Prevención de Riesgos y Atención de Emergencias"
 materia: "Empleo público municipal"

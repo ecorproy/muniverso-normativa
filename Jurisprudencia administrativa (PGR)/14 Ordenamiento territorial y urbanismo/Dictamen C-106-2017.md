@@ -1,7 +1,7 @@
 ---
 numero: "C-106-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/05/2017"
+fecha: "2017-05-29"
 consultante: "Lidieth Angulo Fernández"
 institucion: "Concejo Municipal de Distrito de Paquera"
 materia: "Ordenamiento territorial y urbanismo"

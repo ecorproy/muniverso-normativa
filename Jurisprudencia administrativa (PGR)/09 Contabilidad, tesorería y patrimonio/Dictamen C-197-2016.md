@@ -1,7 +1,7 @@
 ---
 numero: "C-197-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/09/2016"
+fecha: "2016-09-20"
 consultante: "Rojas Carrera Adolfo"
 institucion: "Ministerio de Vivienda y Asentamientos Humanos"
 materia: "Contabilidad, tesorería y patrimonio"

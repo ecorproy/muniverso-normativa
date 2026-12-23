@@ -1,7 +1,7 @@
 ---
 numero: "C-219-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/06/2020"
+fecha: "2020-06-12"
 consultante: "Villegas Valverde Elian"
 institucion: "Ministerio de Hacienda"
 materia: "Legalidad, reglamentos y procedimiento"

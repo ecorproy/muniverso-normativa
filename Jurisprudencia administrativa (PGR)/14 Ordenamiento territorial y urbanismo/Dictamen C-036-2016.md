@@ -1,7 +1,7 @@
 ---
 numero: "C-036-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/02/2016"
+fecha: "2016-02-23"
 consultante: "MBA. José Manuel Ulate Avendaño"
 institucion: "Municipalidad de Heredia"
 materia: "Ordenamiento territorial y urbanismo"

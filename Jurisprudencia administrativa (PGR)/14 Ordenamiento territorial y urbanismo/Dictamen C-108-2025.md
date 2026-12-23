@@ -1,7 +1,7 @@
 ---
 numero: "C-108-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/06/2025"
+fecha: "2025-06-05"
 consultante: "Rodríguez Vives Jorge"
 institucion: "Ministerio de Cultura y Juventud"
 materia: "Ordenamiento territorial y urbanismo"

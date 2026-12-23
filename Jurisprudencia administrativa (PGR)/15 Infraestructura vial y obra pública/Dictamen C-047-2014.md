@@ -1,7 +1,7 @@
 ---
 numero: "C-047-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/02/2014"
+fecha: "2014-02-20"
 consultante: "Arias Ortega Jovel"
 institucion: "Municipalidad de Tilarán"
 materia: "Infraestructura vial y obra pública"

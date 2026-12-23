@@ -1,7 +1,7 @@
 ---
 numero: "DFOE-PG-0114-2017"
 tipo: "Criterios y pronunciamientos"
-fecha: "24/03/2017"
+fecha: "2017-03-24"
 publicacion: "27/03/2017"
 emisor: "Contraloría General de la República, AREA FISC. SERVICIOS PUBLICOS GENERALES"
 institucion: "SISTEMA NACIONAL DE RADIO Y TELEVISION CULTURAL (SINART)"
@@ -10,6 +10,7 @@ asunto: "SE ATIENDE CONSULTA SOBRE LOS ALCANCES DEL INCISO C DEL ARTICULO 19, DE
 enlace: "https://objectstorage.us-ashburn-1.oraclecloud.com/n/idgw2meh0jqi/b/cgr_docs_pub_pro/o/2017/SIGYD_D/SIGYD_D_2017004491.pdf"
 sigyd: "SIGYD_D_2017004491"
 corriente: "criterio general"
+clase: "criterio"
 descargado: "2026-12-21"
 ---
 # Criterios y pronunciamientos DFOE-PG-0114-2017 de la Contraloría General de la República

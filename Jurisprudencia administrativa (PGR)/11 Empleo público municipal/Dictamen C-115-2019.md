@@ -1,7 +1,7 @@
 ---
 numero: "C-115-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/04/2019"
+fecha: "2019-04-29"
 consultante: "Ulate Avendaño José Manuel"
 institucion: "Municipalidad de Heredia"
 materia: "Empleo público municipal"

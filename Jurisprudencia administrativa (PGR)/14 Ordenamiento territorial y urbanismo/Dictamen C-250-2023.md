@@ -1,7 +1,7 @@
 ---
 numero: "C-250-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/11/2023"
+fecha: "2023-11-29"
 consultante: "Ramírez Porras Eilyn"
 institucion: "Municipalidad de San Rafael de Heredia"
 materia: "Ordenamiento territorial y urbanismo"

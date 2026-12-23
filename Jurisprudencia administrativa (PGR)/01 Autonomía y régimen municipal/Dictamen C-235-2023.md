@@ -1,7 +1,7 @@
 ---
 numero: "C-235-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/11/2023"
+fecha: "2023-11-23"
 consultante: "Arias Richmond Víctor Luis"
 institucion: "Municipalidad de El Guarco"
 materia: "Autonomía y régimen municipal"

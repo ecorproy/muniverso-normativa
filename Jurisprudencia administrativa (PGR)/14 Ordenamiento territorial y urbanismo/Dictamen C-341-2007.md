@@ -1,7 +1,7 @@
 ---
 numero: "C-341-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/09/2007"
+fecha: "2007-09-26"
 consultante: "Fernando Trejos Ballestero"
 institucion: "Municipalidad de Montes de Oca"
 materia: "Ordenamiento territorial y urbanismo"

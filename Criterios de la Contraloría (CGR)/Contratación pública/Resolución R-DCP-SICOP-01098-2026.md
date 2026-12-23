@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-01098-2026"
 tipo: "Resolución de la División de Contratación Pública (recurso de objeción)"
-fecha: "23/06/2026"
+fecha: "2026-06-23"
 hora: "09:47"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Ministerio de Obras Públicas y Transportes"

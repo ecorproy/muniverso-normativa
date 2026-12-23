@@ -1,7 +1,7 @@
 ---
 numero: "C-126-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/05/2015"
+fecha: "2015-05-27"
 consultante: "Lidia Garita Rodríguez"
 institucion: "Municipalidad de La Unión"
 materia: "Ordenamiento territorial y urbanismo"

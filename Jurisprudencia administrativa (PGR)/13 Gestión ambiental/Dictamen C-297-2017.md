@@ -1,7 +1,7 @@
 ---
 numero: "C-297-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/12/2017"
+fecha: "2017-12-12"
 consultante: "Minor Molina Murillo"
 institucion: "Municipalidad de Grecia"
 materia: "Gestión ambiental"

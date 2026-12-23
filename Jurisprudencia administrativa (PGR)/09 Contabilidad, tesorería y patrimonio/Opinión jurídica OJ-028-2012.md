@@ -1,7 +1,7 @@
 ---
 numero: "OJ-028-2012"
 tipo: "Opinión jurídica de la Procuraduría General de la República"
-fecha: "04/06/2012"
+fecha: "2012-06-04"
 consultante: "Silma Bolaños Cerdas"
 institucion: "Asamblea Legislativa (Comisión Permanente de Asuntos Económicos)"
 materia: "Contabilidad, tesorería y patrimonio"

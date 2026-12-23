@@ -1,7 +1,7 @@
 ---
 numero: "C-074-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/04/2024"
+fecha: "2024-04-29"
 consultante: "Ugalde Rojas Ronald"
 institucion: "Municipalidad de Poás"
 materia: "Autonomía y régimen municipal"

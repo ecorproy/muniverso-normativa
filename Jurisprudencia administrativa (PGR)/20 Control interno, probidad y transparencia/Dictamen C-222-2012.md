@@ -1,7 +1,7 @@
 ---
 numero: "C-222-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/09/2012"
+fecha: "2012-09-20"
 consultante: "Carlos Rodrigo Chaves Jiménez"
 institucion: "Corporación Arrocera Nacional"
 materia: "Control interno, probidad y transparencia"

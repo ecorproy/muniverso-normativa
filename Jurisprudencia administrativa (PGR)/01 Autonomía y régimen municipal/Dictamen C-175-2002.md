@@ -1,7 +1,7 @@
 ---
 numero: "C-175-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/07/2002"
+fecha: "2002-07-04"
 consultante: "Óscar Meneses Quesada"
 institucion: "Junta Administrativa del Servicio Eléctrico Municipal de Cartago"
 materia: "Autonomía y régimen municipal"

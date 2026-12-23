@@ -1,7 +1,7 @@
 ---
 numero: "C-147-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/06/2016"
+fecha: "2016-06-27"
 consultante: "Madriz Mora Idriabel"
 institucion: "Municipalidad de Osa"
 materia: "Tributación municipal"

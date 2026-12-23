@@ -1,7 +1,7 @@
 ---
 numero: "C-176-2005"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "11/05/2005"
+fecha: "2005-05-11"
 consultante: "Rolando Barrantes Múñoz"
 institucion: "Instituto Nacional de Fomento Cooperativo"
 materia: "Presupuesto municipal"

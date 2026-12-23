@@ -1,7 +1,7 @@
 ---
 numero: "C-240-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/12/2025"
+fecha: "2025-12-08"
 consultante: "González Matamoros Mario"
 institucion: "Colegio San Luis Gonzaga de Cartago"
 materia: "Empleo público municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-229-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/11/2016"
+fecha: "2016-11-03"
 consultante: "Castillo Cerdas Elizabeth"
 institucion: "Municipalidad de Esparza"
 materia: "Ordenamiento territorial y urbanismo"

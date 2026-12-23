@@ -1,7 +1,7 @@
 ---
 numero: "C-449-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/11/2020"
+fecha: "2020-11-17"
 consultante: "Soto Leitón Douglas"
 institucion: "Banco de Costa Rica"
 materia: "Legalidad, reglamentos y procedimiento"

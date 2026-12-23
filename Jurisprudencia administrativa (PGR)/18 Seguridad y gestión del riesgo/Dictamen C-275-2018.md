@@ -1,7 +1,7 @@
 ---
 numero: "C-275-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/11/2018"
+fecha: "2018-11-05"
 consultante: "Quirós Mora Cesar Enrique"
 institucion: "Consejo de Seguridad Vial"
 materia: "Seguridad y gestión del riesgo"

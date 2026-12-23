@@ -1,7 +1,7 @@
 ---
 numero: "C-238-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/08/2019"
+fecha: "2019-08-29"
 consultante: "Chinchilla Sánchez Geovanny"
 institucion: "Municipalidad de Flores"
 materia: "Legalidad, reglamentos y procedimiento"

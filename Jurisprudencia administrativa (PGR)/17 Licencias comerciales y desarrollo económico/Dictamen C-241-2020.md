@@ -1,7 +1,7 @@
 ---
 numero: "C-241-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/06/2020"
+fecha: "2020-06-24"
 consultante: "Mangell Mc Lean"
 institucion: "Municipalidad de Siquirres"
 materia: "Licencias comerciales y desarrollo económico"

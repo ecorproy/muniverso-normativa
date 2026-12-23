@@ -1,7 +1,7 @@
 ---
 numero: "C-107-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/05/2011"
+fecha: "2011-05-18"
 consultante: "Carmen Dennys Agüero V."
 institucion: "Municipalidad de Turrubares"
 materia: "Catastro, valoración y bienes inmuebles"

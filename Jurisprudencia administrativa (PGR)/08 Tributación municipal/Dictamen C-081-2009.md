@@ -1,7 +1,7 @@
 ---
 numero: "C-081-2009"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/03/2009"
+fecha: "2009-03-20"
 consultante: "Carmen D. Sequeira Gamboa"
 institucion: "Municipalidad de Guácimo"
 materia: "Tributación municipal"

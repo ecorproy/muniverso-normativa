@@ -1,7 +1,7 @@
 ---
 numero: "C-139-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "27/06/2011"
+fecha: "2011-06-27"
 consultante: "Marianela Lobo Cabezas"
 institucion: "Municipalidad de Santa Ana"
 materia: "Concejo Municipal"

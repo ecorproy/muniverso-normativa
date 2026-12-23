@@ -1,7 +1,7 @@
 ---
 numero: "C-366-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/09/2020"
+fecha: "2020-09-16"
 consultante: "Jiménez Gómez Roberto"
 institucion: "Autoridad Reguladora de los Servicios Públicos"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

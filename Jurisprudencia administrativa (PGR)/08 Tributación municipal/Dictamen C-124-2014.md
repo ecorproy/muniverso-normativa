@@ -1,7 +1,7 @@
 ---
 numero: "C-124-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/04/2014"
+fecha: "2014-04-09"
 consultante: "Ronald Peters Seevers"
 institucion: "Instituto del Café"
 materia: "Tributación municipal"

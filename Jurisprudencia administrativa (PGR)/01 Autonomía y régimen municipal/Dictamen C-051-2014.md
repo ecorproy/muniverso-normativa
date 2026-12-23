@@ -1,7 +1,7 @@
 ---
 numero: "C-051-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/02/2014"
+fecha: "2014-02-20"
 consultante: "Arce León Ana Virginia"
 institucion: "Municipalidad de Heredia"
 materia: "Autonomía y régimen municipal"

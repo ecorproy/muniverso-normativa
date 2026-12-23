@@ -1,7 +1,7 @@
 ---
 numero: "C-204-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/06/2020"
+fecha: "2020-06-01"
 consultante: "Cruz Maduro Guiselle"
 institucion: "Ministerio de Educación Pública"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

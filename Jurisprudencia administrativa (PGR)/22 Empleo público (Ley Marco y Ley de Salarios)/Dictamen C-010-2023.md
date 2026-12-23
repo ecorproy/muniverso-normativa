@@ -1,7 +1,7 @@
 ---
 numero: "C-010-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/01/2023"
+fecha: "2023-01-30"
 consultante: "Córdoba Fallas Yansy"
 institucion: "Municipalidad de Coto Brus"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

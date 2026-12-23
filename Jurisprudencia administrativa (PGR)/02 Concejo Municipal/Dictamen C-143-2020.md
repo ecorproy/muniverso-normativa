@@ -1,7 +1,7 @@
 ---
 numero: "C-143-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/04/2020"
+fecha: "2020-04-20"
 consultante: "Fallas Moreno Sergio A."
 institucion: "Concejo Municipal de Santa Ana"
 materia: "Concejo Municipal"

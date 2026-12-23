@@ -1,7 +1,7 @@
 ---
 numero: "C-240-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/10/2024"
+fecha: "2024-10-23"
 consultante: "Tattenbach Capra Franz"
 institucion: "Ministerio de Ambiente y Energía"
 materia: "Ordenamiento territorial y urbanismo"

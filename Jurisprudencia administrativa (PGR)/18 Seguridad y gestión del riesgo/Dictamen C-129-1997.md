@@ -1,7 +1,7 @@
 ---
 numero: "C-129-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/07/1997"
+fecha: "1997-07-14"
 consultante: "Castro Víquez Rómulo"
 institucion: "Ministerio de Seguridad Pública"
 materia: "Seguridad y gestión del riesgo"

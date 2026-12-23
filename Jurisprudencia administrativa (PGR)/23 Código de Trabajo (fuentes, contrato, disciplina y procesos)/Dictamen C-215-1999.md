@@ -1,7 +1,7 @@
 ---
 numero: "C-215-1999"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/11/1999"
+fecha: "1999-11-01"
 consultante: "Alexander Salas Araya"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
 materia: "Código de Trabajo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-038-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/02/2014"
+fecha: "2014-02-10"
 consultante: "Ramírez Brenes Milena"
 institucion: "Concejo Municipal de Distrito de Monteverde"
 materia: "Autonomía y régimen municipal"

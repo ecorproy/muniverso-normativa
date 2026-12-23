@@ -1,7 +1,7 @@
 ---
 numero: "OJ-090-2026"
 tipo: "Opinión jurídica de la Procuraduría General de la República"
-fecha: "08/06/2026"
+fecha: "2026-06-08"
 consultante: "Yara Jiménez Fallas"
 institucion: "Asamblea Legislativa"
 materia: "Tributación municipal"

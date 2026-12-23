@@ -1,7 +1,7 @@
 ---
 numero: "C-179-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/07/2018"
+fecha: "2018-07-26"
 consultante: "Ulate Avendaño José Manuel"
 institucion: "Municipalidad de Heredia"
 materia: "Autonomía y régimen municipal"

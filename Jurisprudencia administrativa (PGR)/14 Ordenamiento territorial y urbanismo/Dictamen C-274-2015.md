@@ -1,7 +1,7 @@
 ---
 numero: "C-274-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/09/2015"
+fecha: "2015-09-24"
 consultante: "Cecilia Sánchez Romero"
 institucion: "Ministerio de Justicia y Paz"
 materia: "Ordenamiento territorial y urbanismo"

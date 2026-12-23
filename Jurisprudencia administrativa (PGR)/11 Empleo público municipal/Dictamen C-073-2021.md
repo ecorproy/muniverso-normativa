@@ -1,7 +1,7 @@
 ---
 numero: "C-073-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/03/2021"
+fecha: "2021-03-12"
 consultante: "Valenciano Yamuni Andrés"
 institucion: "Instituto Nacional de Aprendizaje"
 materia: "Empleo público municipal"

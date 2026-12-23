@@ -1,7 +1,7 @@
 ---
 numero: "C-200-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/07/2019"
+fecha: "2019-07-08"
 consultante: "Alfaro López Juan Gerardo"
 institucion: "Instituto Costarricense sobre Drogas"
 materia: "Desarrollo social, cultura y deporte"

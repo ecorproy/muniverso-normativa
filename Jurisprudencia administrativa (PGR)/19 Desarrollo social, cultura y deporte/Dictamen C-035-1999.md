@@ -1,7 +1,7 @@
 ---
 numero: "C-035-1999"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/02/1999"
+fecha: "1999-02-05"
 consultante: "Eduardo Córdoba Herrera"
 institucion: "Junta de Protección Social"
 materia: "Desarrollo social, cultura y deporte"

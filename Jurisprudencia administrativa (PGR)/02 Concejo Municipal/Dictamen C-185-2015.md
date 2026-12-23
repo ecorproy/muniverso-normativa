@@ -1,7 +1,7 @@
 ---
 numero: "C-185-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "21/07/2015"
+fecha: "2015-07-21"
 consultante: "Natalia Camacho"
 institucion: "Consejo Nacional de Política Pública de la Persona Joven"
 materia: "Concejo Municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-317-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/12/2017"
+fecha: "2017-12-18"
 consultante: "José Gilberto Hernández Matarrita"
 institucion: "Municipalidad de Nandayure"
 materia: "Autonomía y régimen municipal"

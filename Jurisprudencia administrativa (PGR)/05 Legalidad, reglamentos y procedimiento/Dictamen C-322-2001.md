@@ -1,7 +1,7 @@
 ---
 numero: "C-322-2001"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/11/2001"
+fecha: "2001-11-26"
 consultante: "Luis Fernando Sequeira Solís"
 institucion: "Autoridad Reguladora de los Servicios Públicos"
 materia: "Legalidad, reglamentos y procedimiento"

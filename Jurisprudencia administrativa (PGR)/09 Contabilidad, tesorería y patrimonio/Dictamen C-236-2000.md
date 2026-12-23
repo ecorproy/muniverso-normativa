@@ -1,7 +1,7 @@
 ---
 numero: "C-236-2000"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/09/2000"
+fecha: "2000-09-28"
 consultante: "Carlos Pereira Esteban"
 institucion: "Consejo de Seguridad Vial"
 materia: "Contabilidad, tesorería y patrimonio"

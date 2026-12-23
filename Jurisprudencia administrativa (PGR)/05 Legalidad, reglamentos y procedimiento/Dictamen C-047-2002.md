@@ -1,7 +1,7 @@
 ---
 numero: "C-047-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/02/2002"
+fecha: "2002-02-18"
 consultante: "Guillermo Vargas Salazar"
 institucion: "Ministerio de Educación Pública"
 materia: "Legalidad, reglamentos y procedimiento"

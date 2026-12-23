@@ -1,7 +1,7 @@
 ---
 numero: "C-224-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/11/2010"
+fecha: "2010-11-10"
 consultante: "Juan Luis Bolaños Alvarado"
 institucion: "Municipalidad de Puntarenas"
 materia: "Empleo público municipal"

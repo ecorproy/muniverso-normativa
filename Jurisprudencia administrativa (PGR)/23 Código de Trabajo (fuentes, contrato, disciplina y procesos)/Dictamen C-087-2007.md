@@ -1,7 +1,7 @@
 ---
 numero: "C-087-2007"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/03/2007"
+fecha: "2007-03-23"
 consultante: "Adolfo Lizano González"
 institucion: "Instituto del Café"
 materia: "Código de Trabajo"

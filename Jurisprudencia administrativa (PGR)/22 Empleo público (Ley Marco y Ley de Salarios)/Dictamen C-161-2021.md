@@ -1,7 +1,7 @@
 ---
 numero: "C-161-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/06/2021"
+fecha: "2021-06-08"
 consultante: "Varela Mata Fabiola"
 institucion: "Registro Nacional"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

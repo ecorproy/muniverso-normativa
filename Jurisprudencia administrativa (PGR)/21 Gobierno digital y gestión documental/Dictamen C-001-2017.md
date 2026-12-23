@@ -1,7 +1,7 @@
 ---
 numero: "C-001-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "06/01/2017"
+fecha: "2017-01-06"
 consultante: "Chacón Arias Virginia"
 institucion: "Archivo Nacional"
 materia: "Gobierno digital y gestión documental"

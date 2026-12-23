@@ -1,7 +1,7 @@
 ---
 numero: "C-100-2011"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/05/2011"
+fecha: "2011-05-03"
 consultante: "Alberto Dent"
 institucion: "Consejo Nacional de Supervisión del Sistema Financiero"
 materia: "Organización administrativa"

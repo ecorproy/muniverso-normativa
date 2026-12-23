@@ -1,7 +1,7 @@
 ---
 numero: "C-179-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/08/2016"
+fecha: "2016-08-29"
 consultante: "Montero Jiménez Ana Lucrecia"
 institucion: "Municipalidad de San Mateo"
 materia: "Ordenamiento territorial y urbanismo"

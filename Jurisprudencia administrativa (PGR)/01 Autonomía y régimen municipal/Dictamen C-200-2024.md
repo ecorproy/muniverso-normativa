@@ -1,7 +1,7 @@
 ---
 numero: "C-200-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/09/2024"
+fecha: "2024-09-10"
 consultante: "Monge Corrales Juan Bautista"
 institucion: "Comité Cantonal de Deportes y Recreación de Desamparados"
 materia: "Autonomía y régimen municipal"

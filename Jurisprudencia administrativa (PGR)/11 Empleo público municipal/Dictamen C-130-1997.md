@@ -1,7 +1,7 @@
 ---
 numero: "C-130-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/07/1997"
+fecha: "1997-07-16"
 consultante: "Monge Roman Luis Antonio"
 institucion: "Instituto Nacional de Fomento Cooperativo"
 materia: "Empleo público municipal"

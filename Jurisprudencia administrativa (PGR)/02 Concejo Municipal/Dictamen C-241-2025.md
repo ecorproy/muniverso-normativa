@@ -1,7 +1,7 @@
 ---
 numero: "C-241-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "15/12/2025"
+fecha: "2025-12-15"
 consultante: "Zamora Chavarría Eugenia María"
 institucion: "Tribunal Supremo de Elecciones"
 materia: "Concejo Municipal"

@@ -1,7 +1,7 @@
 ---
 numero: "C-220-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/09/2018"
+fecha: "2018-09-07"
 consultante: "Geovanny Chinchilla Sánchez"
 institucion: "Municipalidad de Flores"
 materia: "Empleo público municipal"

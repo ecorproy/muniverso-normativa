@@ -1,7 +1,7 @@
 ---
 numero: "C-254-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/12/2025"
+fecha: "2025-12-18"
 consultante: "Romero Rodríguez Andrés"
 institucion: "Ministerio de Trabajo y Seguridad Social"
 materia: "Empleo público municipal"

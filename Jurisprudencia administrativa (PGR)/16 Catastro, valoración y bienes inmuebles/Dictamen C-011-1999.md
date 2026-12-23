@@ -1,7 +1,7 @@
 ---
 numero: "C-011-1999"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/01/1999"
+fecha: "1999-01-12"
 consultante: "Cecilia Sánchez Ma"
 institucion: "Instituto Costarricense de Turismo"
 materia: "Catastro, valoración y bienes inmuebles"

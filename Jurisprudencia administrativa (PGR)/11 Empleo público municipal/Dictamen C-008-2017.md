@@ -1,7 +1,7 @@
 ---
 numero: "C-008-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/01/2017"
+fecha: "2017-01-19"
 consultante: "Gledys Delgado Cárdenas"
 institucion: "Municipalidad de La Cruz"
 materia: "Empleo público municipal"

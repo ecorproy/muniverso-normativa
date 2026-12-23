@@ -1,7 +1,7 @@
 ---
 numero: "C-181-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "25/06/2019"
+fecha: "2019-06-25"
 consultante: "Castañeda Avellán Donaldo"
 institucion: "Municipalidad de Liberia"
 materia: "Licencias comerciales y desarrollo económico"

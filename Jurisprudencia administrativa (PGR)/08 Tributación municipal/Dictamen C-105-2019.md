@@ -1,7 +1,7 @@
 ---
 numero: "C-105-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/04/2019"
+fecha: "2019-04-08"
 consultante: "Jiménez Siles Gilberth"
 institucion: "Municipalidad de Desamparados"
 materia: "Tributación municipal"

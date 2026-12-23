@@ -1,7 +1,7 @@
 ---
 numero: "C-040-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/02/2014"
+fecha: "2014-02-10"
 consultante: "Arce Abarca Rosiris"
 institucion: "Federación Occidental de Municipalidades de Alajuela"
 materia: "Seguridad y gestión del riesgo"

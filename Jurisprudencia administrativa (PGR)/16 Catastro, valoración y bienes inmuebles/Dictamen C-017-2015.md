@@ -1,7 +1,7 @@
 ---
 numero: "C-017-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "05/02/2015"
+fecha: "2015-02-05"
 consultante: "Montoya Piedra María Elena"
 institucion: "Municipalidad de Turrialba"
 materia: "Catastro, valoración y bienes inmuebles"

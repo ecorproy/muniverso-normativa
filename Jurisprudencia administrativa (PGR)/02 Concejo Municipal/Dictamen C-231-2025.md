@@ -1,7 +1,7 @@
 ---
 numero: "C-231-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/12/2025"
+fecha: "2025-12-08"
 consultante: "Zúñiga Hernández Guissella"
 institucion: "Concejo Municipal de Cartago"
 materia: "Concejo Municipal"

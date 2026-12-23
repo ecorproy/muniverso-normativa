@@ -1,7 +1,7 @@
 ---
 numero: "C-029-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/02/2018"
+fecha: "2018-02-02"
 consultante: "Salas Solano Karleny"
 institucion: "Municipalidad de Turrialba"
 materia: "Tributación municipal"

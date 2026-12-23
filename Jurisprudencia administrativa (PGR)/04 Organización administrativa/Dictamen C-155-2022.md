@@ -1,7 +1,7 @@
 ---
 numero: "C-155-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "22/07/2022"
+fecha: "2022-07-22"
 consultante: "Araya Esquivel Mónica"
 institucion: "Instituto Nacional de Seguros"
 materia: "Organización administrativa"

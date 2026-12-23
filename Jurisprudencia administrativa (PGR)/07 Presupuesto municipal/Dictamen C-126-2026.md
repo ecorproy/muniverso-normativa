@@ -1,7 +1,7 @@
 ---
 numero: "C-126-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/07/2026"
+fecha: "2026-07-30"
 consultante: "Araya Alpízar José Luis"
 institucion: "Ministerio de Hacienda"
 materia: "Presupuesto municipal"

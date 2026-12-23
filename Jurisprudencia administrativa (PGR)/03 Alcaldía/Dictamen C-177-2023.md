@@ -1,7 +1,7 @@
 ---
 numero: "C-177-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "18/09/2023"
+fecha: "2023-09-18"
 consultante: "Acuña Mora Marco Vinicio"
 institucion: "Instituto Costarricense de Electricidad"
 materia: "Alcaldía"

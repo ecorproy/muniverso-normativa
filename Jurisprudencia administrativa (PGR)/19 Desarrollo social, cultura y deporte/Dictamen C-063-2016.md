@@ -1,7 +1,7 @@
 ---
 numero: "C-063-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "01/04/2016"
+fecha: "2016-04-01"
 consultante: "Villalta Villegas Carlos"
 institucion: "Ministerio de Obras Públicas y Transportes"
 materia: "Desarrollo social, cultura y deporte"

@@ -1,7 +1,7 @@
 ---
 numero: "C-176-1997"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/09/1997"
+fecha: "1997-09-19"
 consultante: "Ramírez Jiménez Oscar Samuel"
 institucion: "Municipalidad de Dota"
 materia: "Infraestructura vial y obra pública"

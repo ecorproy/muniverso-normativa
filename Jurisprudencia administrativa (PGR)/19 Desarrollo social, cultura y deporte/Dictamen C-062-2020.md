@@ -1,7 +1,7 @@
 ---
 numero: "C-062-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/02/2020"
+fecha: "2020-02-20"
 consultante: "Bermúdez Madriz Juan Luis (Presidente Ejecutivo)"
 institucion: "Instituto Mixto de Ayuda Social"
 materia: "Desarrollo social, cultura y deporte"

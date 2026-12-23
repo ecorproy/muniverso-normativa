@@ -1,7 +1,7 @@
 ---
 numero: "C-101-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/05/2025"
+fecha: "2025-05-26"
 consultante: "Arroyo Herrera Iris"
 institucion: "Municipalidad de Puriscal"
 materia: "Autonomía y régimen municipal"

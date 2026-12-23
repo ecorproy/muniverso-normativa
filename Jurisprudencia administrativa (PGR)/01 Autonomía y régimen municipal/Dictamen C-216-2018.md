@@ -1,7 +1,7 @@
 ---
 numero: "C-216-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/09/2018"
+fecha: "2018-09-04"
 consultante: "J. Gilberto Hernández M."
 institucion: "Municipalidad de Nandayure"
 materia: "Autonomía y régimen municipal"

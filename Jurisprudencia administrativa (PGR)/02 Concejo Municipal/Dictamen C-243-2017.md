@@ -1,7 +1,7 @@
 ---
 numero: "C-243-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/10/2017"
+fecha: "2017-10-23"
 consultante: "Arce Arroyo Yessi"
 institucion: "Municipalidad de Cartago"
 materia: "Concejo Municipal"

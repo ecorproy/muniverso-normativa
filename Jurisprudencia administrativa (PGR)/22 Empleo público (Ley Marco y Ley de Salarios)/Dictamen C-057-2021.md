@@ -1,7 +1,7 @@
 ---
 numero: "C-057-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/02/2021"
+fecha: "2021-02-26"
 consultante: "Calvo Solano Luis Francisco"
 institucion: "Junta Administrativa del Servicio Eléctrico Municipal de Cartago"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

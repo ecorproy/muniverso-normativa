@@ -1,7 +1,7 @@
 ---
 numero: "C-134-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "19/05/2021"
+fecha: "2021-05-19"
 consultante: "Duarte Delgado Edwin Omar"
 institucion: "Junta de Desarrollo Regional de la Zona Sur"
 materia: "Empleo público municipal"

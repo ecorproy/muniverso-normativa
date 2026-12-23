@@ -1,7 +1,7 @@
 ---
 numero: "C-085-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/04/2017"
+fecha: "2017-04-28"
 consultante: "Rodríguez Ramírez Claudio"
 institucion: "Municipalidad de Naranjo"
 materia: "Ordenamiento territorial y urbanismo"

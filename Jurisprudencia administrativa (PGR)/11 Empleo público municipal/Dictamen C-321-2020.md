@@ -1,7 +1,7 @@
 ---
 numero: "C-321-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "20/08/2020"
+fecha: "2020-08-20"
 consultante: "Navarro Romanini Silvia"
 institucion: "Corte Suprema de Justicia"
 materia: "Empleo público municipal"

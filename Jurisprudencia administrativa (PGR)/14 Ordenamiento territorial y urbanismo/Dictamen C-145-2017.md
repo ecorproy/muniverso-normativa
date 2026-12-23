@@ -1,7 +1,7 @@
 ---
 numero: "C-145-2017"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "23/06/2017"
+fecha: "2017-06-23"
 consultante: "Calvo Chaves Asdrúbal"
 institucion: "Municipalidad de Esparza"
 materia: "Ordenamiento territorial y urbanismo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-237-2012"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/10/2012"
+fecha: "2012-10-08"
 consultante: "Fonseca Pacheco Marielos"
 institucion: "Teatro Melico Salazar"
 materia: "Tributación municipal"

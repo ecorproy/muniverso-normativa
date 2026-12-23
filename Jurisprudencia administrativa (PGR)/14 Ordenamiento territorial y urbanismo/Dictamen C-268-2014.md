@@ -1,7 +1,7 @@
 ---
 numero: "C-268-2014"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/09/2014"
+fecha: "2014-09-04"
 consultante: "Geovanny Chinchilla Sánchez"
 institucion: "Municipalidad de Flores"
 materia: "Ordenamiento territorial y urbanismo"

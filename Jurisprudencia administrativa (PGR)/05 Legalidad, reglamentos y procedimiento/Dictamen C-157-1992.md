@@ -1,7 +1,7 @@
 ---
 numero: "C-157-1992"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "24/09/1992"
+fecha: "1992-09-24"
 consultante: "Sergio Regidor Mattey"
 institucion: "Banco Nacional de Costa Rica"
 materia: "Legalidad, reglamentos y procedimiento"

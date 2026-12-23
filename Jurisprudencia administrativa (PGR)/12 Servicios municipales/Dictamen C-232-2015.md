@@ -1,7 +1,7 @@
 ---
 numero: "C-232-2015"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/08/2015"
+fecha: "2015-08-28"
 consultante: "García Pérez Sandra"
 institucion: "Municipalidad de San José"
 materia: "Servicios municipales"

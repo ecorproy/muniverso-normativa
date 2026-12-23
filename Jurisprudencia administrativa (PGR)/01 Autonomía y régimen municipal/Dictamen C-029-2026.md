@@ -1,7 +1,7 @@
 ---
 numero: "C-029-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/02/2026"
+fecha: "2026-02-09"
 consultante: "Oviedo Chavarría Gioconda"
 institucion: "Concejo Municipal de Distrito de Paquera"
 materia: "Autonomía y régimen municipal"

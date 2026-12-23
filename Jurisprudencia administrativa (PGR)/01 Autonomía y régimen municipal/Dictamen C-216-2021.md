@@ -1,7 +1,7 @@
 ---
 numero: "C-216-2021"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/07/2021"
+fecha: "2021-07-29"
 consultante: "Quirós González Oldin y otros"
 institucion: "Municipalidad de Pérez Zeledón"
 materia: "Autonomía y régimen municipal"

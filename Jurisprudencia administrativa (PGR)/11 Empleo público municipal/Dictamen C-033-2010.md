@@ -1,7 +1,7 @@
 ---
 numero: "C-033-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/03/2010"
+fecha: "2010-03-09"
 consultante: "Omar Villalobos Hernández"
 institucion: "Municipalidad de Orotina"
 materia: "Empleo público municipal"

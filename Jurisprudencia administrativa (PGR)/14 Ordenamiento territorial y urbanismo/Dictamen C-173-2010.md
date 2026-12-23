@@ -1,7 +1,7 @@
 ---
 numero: "C-173-2010"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "16/08/2010"
+fecha: "2010-08-16"
 consultante: "Rolando Hidalgo Villegas"
 institucion: "Municipalidad de Santa Bárbara"
 materia: "Ordenamiento territorial y urbanismo"

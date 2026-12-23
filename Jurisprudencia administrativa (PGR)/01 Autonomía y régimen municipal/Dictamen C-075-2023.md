@@ -1,7 +1,7 @@
 ---
 numero: "C-075-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/04/2023"
+fecha: "2023-04-17"
 consultante: "Moreira Gómez Jorge"
 institucion: "Dirección General del Registro Nacional"
 materia: "Autonomía y régimen municipal"

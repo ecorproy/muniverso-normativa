@@ -1,7 +1,7 @@
 ---
 numero: "C-245-2025"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "17/12/2025"
+fecha: "2025-12-17"
 consultante: "Arce Castro Juan Luis"
 institucion: "Concejo Municipal de Distrito de Lepanto"
 materia: "Autonomía y régimen municipal"

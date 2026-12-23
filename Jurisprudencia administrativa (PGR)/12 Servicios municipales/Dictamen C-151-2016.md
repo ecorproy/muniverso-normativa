@@ -1,7 +1,7 @@
 ---
 numero: "C-151-2016"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/07/2016"
+fecha: "2016-07-04"
 consultante: "León Alvarado Luis Fernando"
 institucion: "Municipalidad de Turrialba"
 materia: "Servicios municipales"

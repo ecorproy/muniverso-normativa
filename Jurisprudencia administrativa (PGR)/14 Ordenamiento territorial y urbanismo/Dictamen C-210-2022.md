@@ -1,7 +1,7 @@
 ---
 numero: "C-210-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "28/09/2022"
+fecha: "2022-09-28"
 consultante: "Ramírez González Katerine Mayela"
 institucion: "Municipalidad de Palmares"
 materia: "Ordenamiento territorial y urbanismo"

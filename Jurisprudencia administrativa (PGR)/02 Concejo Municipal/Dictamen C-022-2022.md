@@ -1,7 +1,7 @@
 ---
 numero: "C-022-2022"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "07/02/2022"
+fecha: "2022-02-07"
 consultante: "Gutiérrez Sánchez Ilse María"
 institucion: "Municipalidad de Guatuso"
 materia: "Concejo Municipal"

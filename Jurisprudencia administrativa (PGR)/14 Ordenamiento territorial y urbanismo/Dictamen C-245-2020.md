@@ -1,7 +1,7 @@
 ---
 numero: "C-245-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "26/06/2020"
+fecha: "2020-06-26"
 consultante: "Rojas Araya Laura"
 institucion: "Municipalidad de Oreamuno"
 materia: "Ordenamiento territorial y urbanismo"

@@ -1,7 +1,7 @@
 ---
 numero: "C-010-2018"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "12/01/2018"
+fecha: "2018-01-12"
 consultante: "Ivonne G. Campos Romero"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Alcaldía"

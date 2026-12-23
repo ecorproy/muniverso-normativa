@@ -1,7 +1,7 @@
 ---
 numero: "C-096-2019"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "03/04/2019"
+fecha: "2019-04-03"
 consultante: "Alfredo Córdoba Soro"
 institucion: "Municipalidad de San Carlos"
 materia: "Empleo público municipal"

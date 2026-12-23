@@ -1,7 +1,7 @@
 ---
 numero: "C-203-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "29/05/2020"
+fecha: "2020-05-29"
 consultante: "Barrantes Sánchez Israel"
 institucion: "Municipalidad de San José"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

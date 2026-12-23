@@ -1,7 +1,7 @@
 ---
 numero: "C-104-2026"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "08/07/2026"
+fecha: "2026-07-08"
 consultante: "Oviedo Blanco Edgar"
 institucion: "Instituto Nacional de Aprendizaje"
 materia: "Empleo público municipal"

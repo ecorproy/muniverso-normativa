@@ -1,7 +1,7 @@
 ---
 numero: "C-271-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "09/07/2020"
+fecha: "2020-07-09"
 consultante: "Barrantes Rivera Jorge"
 institucion: "Junta de Desarrollo Regional de la Zona Sur"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

@@ -1,7 +1,7 @@
 ---
 numero: "C-206-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "02/06/2020"
+fecha: "2020-06-02"
 consultante: "Campos Montes Luis Fernando"
 institucion: "Superintendencia General de Seguros"
 materia: "Empleo público municipal"

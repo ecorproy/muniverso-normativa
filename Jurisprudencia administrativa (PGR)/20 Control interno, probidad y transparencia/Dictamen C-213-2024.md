@@ -1,7 +1,7 @@
 ---
 numero: "C-213-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "30/09/2024"
+fecha: "2024-09-30"
 consultante: "Quesada Zúñiga Yamileth"
 institucion: "Municipalidad de Vázquez de Coronado"
 materia: "Control interno, probidad y transparencia"

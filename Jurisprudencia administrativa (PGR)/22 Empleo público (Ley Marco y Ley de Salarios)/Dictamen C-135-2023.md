@@ -1,7 +1,7 @@
 ---
 numero: "C-135-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "10/07/2023"
+fecha: "2023-07-10"
 consultante: "Fernández Delgado Laura"
 institucion: "Ministerio de Planificación Nacional y Política Económica"
 materia: "Empleo público (Ley Marco y Ley de Salarios)"

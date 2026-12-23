@@ -1,7 +1,7 @@
 ---
 numero: "C-033-2020"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "31/01/2020"
+fecha: "2020-01-31"
 consultante: "Vega Villalobos Manuel"
 institucion: "Consejo de Transporte Público"
 materia: "Contratación pública"
