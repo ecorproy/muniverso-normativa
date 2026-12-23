@@ -1,11 +1,43 @@
-(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia constitucional (Sala Constitucional)/Armas, paz y potestad reglamentaria/Sala Constitucional 9220-2019.md
-- Jurisprudencia constitucional (Sala Constitucional)/Armas, paz y potestad reglamentaria/Sala Constitucional 3472-2013.md
-(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia constitucional (Sala Constitucional)/Armas, paz y potestad reglamentaria/Sala Constitucional 19110-2022.md
-(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia constitucional (Sala Constitucional)/Armas, paz y potestad reglamentaria/Sala Constitucional 31-1995.md
-- Jurisprudencia de casación (Sala Primera)/Armas, paz y potestad reglamentaria/Sala Primera de la Corte 393-2024.md
-(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
-(salto «"2001-00192"» por: search: respondió 404)
+- Jurisprudencia constitucional (Sala Constitucional)/Armas, paz y potestad reglamentaria/Sala Constitucional 14193-2008.md
+- Jurisprudencia constitucional (Sala Constitucional)/Potestad disciplinaria en el empleo público/Sala Constitucional 192-2001.md
+- Jurisprudencia judicial (NexusPJ)/Potestad disciplinaria en el empleo público/Sala Segunda de la Corte 192-2001.md
+- Jurisprudencia judicial (NexusPJ)/Potestad disciplinaria en el empleo público/Sala Segunda de la Corte 192-2001.md
+- Jurisprudencia constitucional (Sala Constitucional)/Potestad disciplinaria en el empleo público/Sala Constitucional 391-2000.md
+- Jurisprudencia judicial (NexusPJ)/Potestad disciplinaria en el empleo público/Sala Segunda de la Corte 391-2000.md
+- Jurisprudencia judicial (NexusPJ)/Potestad disciplinaria en el empleo público/Sala Segunda de la Corte 391-2000.md
+- Jurisprudencia constitucional (Sala Constitucional)/Potestad disciplinaria en el empleo público/Sala Constitucional 4059-1994.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 5181-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 3833-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 2747-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 5760-2023.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 5711-2023.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 5585-2023.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 294-2023.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 120-2023.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 50-2023.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 209-2022.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 605-2020.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 548-2020.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 547-2020.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 376-2020.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 375-2020.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 350-2020.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 349-2020.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 58-2020.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 491-2017.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 371-2017.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 72-2017.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 71-2017.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 526-2016.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 359-2012.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 342-2012.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 318-2012.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 306-2012.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 41-2012.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 31-2012.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 429-2011.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 388-2011.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 339-2011.md
+
+Sentencias nuevas: 40
+Fin: límite de la tanda

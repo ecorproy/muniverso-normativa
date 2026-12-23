@@ -16,7 +16,7 @@ descriptores: "Recurso per saltum, Municipalidad, Poder de policía, Bien demani
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-619303"
 descargado: "2026-12-05"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Infraestructura vial y obra pública; Alcaldía; Legalidad, reglamentos y procedimiento; Catastro, valoración y bienes inmuebles"
+fondo: "Veto y recursos contra acuerdos; Infraestructura vial y obra pública; Legalidad, reglamentos y procedimiento; Alcaldía; Catastro, valoración y bienes inmuebles"
 
 ---
 # Resolución N.° 501-2014 — Tribunal Contencioso Administrativo Sección III
