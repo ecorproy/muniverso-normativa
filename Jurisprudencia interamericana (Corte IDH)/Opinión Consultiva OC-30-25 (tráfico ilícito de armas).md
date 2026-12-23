@@ -8,7 +8,7 @@ materia: "Derechos humanos; armas de fuego"
 serie: "Corte IDH, Serie A"
 resultado: "Los Estados deben ejercer debida diligencia al regular, supervisar y fiscalizar la comercialización de armas de fuego, sus arsenales y las armas decomisadas"
 descriptores: "tráfico ilícito de armas; debida diligencia; empresas y derechos humanos; CADH 1, 2, 4, 5, 8 y 25"
-enlace: ""
+enlace: "https://corteidh.or.cr/docs/opiniones/seriea_30_es.pdf"
 descargado: "2026-12-23"
 fuente: "Corte Interamericana de Derechos Humanos, documento aportado por Edward Cortés García"
 ---
