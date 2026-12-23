@@ -5,7 +5,7 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 2070 · actualizado 2026-12-23
+Total: 2071 · actualizado 2026-12-23
 
 ### Veto municipal (454)
 
@@ -1036,7 +1036,7 @@ Total: 2070 · actualizado 2026-12-23
 | [TCA Sección III 4518-1995](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%204518-1995.md) | 1995-10-27 | Montes de Oca | Con lugar (se acoge) | 940006570161CA |
 | [TCA Sección III 4449-1995](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%204449-1995.md) | 1995-10-09 |  | Otro | 940015090161CA |
 
-### Apelación contra actos del alcalde (54)
+### Apelación contra actos del alcalde (55)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
@@ -1046,6 +1046,7 @@ Total: 2070 · actualizado 2026-12-23
 | [TCA 5803-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%205803-2026.md) | 2026-08-21 | Alajuela | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del I Circuito Judicial de Alajuela | 260044551027CA |
 | [TCA 5767-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%205767-2026.md) | 2026-08-20 | Alajuela | Inadmisible | 24-001979-1027-CA |
 | [TCA 2314-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%202314-2026.md) | 2026-04-16 | San José | Inadmisible | 26-001577-1027-CA |
+| [TCA 1674-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%201674-2026.md) | 2026-03-16 | Hojancha | Se anulan las dos resoluciones de la Alcaldía y se ordena resolver todos los agravios | 20-003885-1027-CA |
 | [TCA 4820-2025](Apelación%20contra%20actos%20del%20alcalde/TCA%204820-2025.md) | 2025-05-22 | Los Chiles | Mal elevado | 220007481027CA |
 | [TCA 7996-2024](Apelación%20contra%20actos%20del%20alcalde/TCA%207996-2024.md) | 2024-11-07 | Santa Cruz | Rechazo de plano | 240043951027CA |
 | [TCA 1423-2024](Apelación%20contra%20actos%20del%20alcalde/TCA%201423-2024.md) | 2024-03-07 | San Rafael | Otro | 220016001027CA |
