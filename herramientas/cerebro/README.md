@@ -4,11 +4,11 @@
 
 ## Estado (23 de diciembre de 2026)
 
-- **`cerebro_docs`** (17.128 documentos): metadatos, índice de palabras en español (`tsv`) y vector `emb2` (EmbeddingGemma 2, 256 dimensiones).
+- **`cerebro_docs`** (17.128 documentos): metadatos, palabras en español (`palabras`: lexemas de `es_muni`, uno por línea, comprimidos; se consultan con `array_to_tsvector(string_to_array(palabras, E'\n')) @@ consulta`, que usa `cerebro_docs_palabras_idx`) y vector `emb2` (EmbeddingGemma 2, 256 dimensiones).
 - **`cerebro_frag`** (174.139 pasajes): posición y vector. El índice `cerebro_frag_ivf128` (IVFFlat, 400 listas, 50 sondas; 49 MB) elige candidatos con las primeras 128 dimensiones y `cerebro_buscar_v5` los ordena con las 256.
 - **`cerebro_terminos`**: en cuántos documentos aparece cada palabra, solo si está en 2 o más; las demás las cuenta `cerebro_buscar_v5` en el momento. Se refresca los domingos con `cerebro_refrescar_terminos()`.
 - **Memoria:** la tarea `cerebro-en-memoria` (pg_cron, cada 20 minutos) mantiene cargados el índice y los pasajes. En frío una búsqueda tardaba cerca de 1 segundo; en caliente, 0,2.
-- **Espacio:** 395 MB de los 500 del plan gratuito. Los reglamentos municipales no tienen pasajes.
+- **Espacio:** 334 MB de los 500 del plan gratuito. Los reglamentos municipales no tienen pasajes.
 
 ## Consultar
 
