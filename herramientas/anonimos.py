@@ -15,7 +15,7 @@ PEDIDOS = RAIZ / "herramientas" / "pedidos_anonimos.json"
 
 M = r"[A-ZÁÉÍÓÚÜÑ]"
 PAL = rf"{M}[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+"
-NOMBRE = rf"{PAL}(?:\s+(?:(?:de|del|la|las|los|De|Del|La|DE|DEL|LA|LOS|y)\s+)*{PAL}){{1,5}}"
+NOMBRE = rf"{PAL}(?:\s+(?:(?:de|del|la|las|los|De|Del|La|DE|DEL|LA|LOS)\s+)*{PAL}){{1,5}}"
 # Palabras que delatan que la secuencia es una institución, una empresa, un lugar o un cargo, no una persona.
 NO_PERSONA = set("""sala corte suprema justicia tribunal juzgado contencioso administrativo hacienda civil penal primera segunda tercera
 costa rica estado procuraduria general republica consejo transporte publico publica autoridad reguladora servicios publicos ministerio obras
@@ -24,6 +24,7 @@ proceso ordinario conocimiento circuito judicial cartago heredia alajuela guanac
 licitacion mayor operador cuido desarrollo infantil palmares resolucion recurso apelacion codigo procesal ley reglamento registro nacional instituto
 notario licenciado licenciada magistrado magistrada redacta resultando considerando exp res por tanto junta directiva banco caja seguro social
 direccion ingenieria transito oficina area seccion sesion acuerdo articulo consorcio la el los las del rutas ruta grupo corporacion inversiones
+ltda sa director directora ejecutivo ejecutiva gerente secretario secretaria presidente presidenta regulador reguladora ente organo carta
 asociacion fundacion camara comision nacional regional tribunales anexo zona barrio distrito canton provincia finca partido""".split())
 # Nombres de pila corrientes: sirven para hallar a las personas mencionadas en el cuerpo (testigos, peritos, representantes).
 DE_PILA = set("""adrian alberto alejandra alejandro alexander alfonso alfredo allan alonso alvaro ana andrea andres angel antonio ariel armando arturo
@@ -69,6 +70,8 @@ def personas(t, solo_formulas=False):
         fin = t.rfind("POR TANTO")
         for m in re.finditer(NOMBRE, t[:fin] if fin > 0 else t):
             antes = plano(t[max(0, m.start() - 30):m.start()])
+            if re.search(r"\b(jueces|juezas|integrad[oa] por)\b[^.;]*$", plano(t[max(0, m.start() - 160):m.start()])):
+                continue   # integración de un tribunal
             if plano(m.group(0)).split()[0] in DE_PILA and not re.search(r"(magistrad[oa]|juez|jueza|jueces|redacta)\W*$", antes):
                 hallados.append(m.group(0))
     lista = []
@@ -104,6 +107,7 @@ def anonimizar(t, solo_formulas=False):
         ws = n.split()
         for w in {ws[-2], ws[-1]} if len(ws) > 2 else {ws[-1]}:
             t = re.sub(rf"(?i)\b(se[ñn]ora?|don|do[ñn]a)\s+{flexible(w)}\b", rf"\1 [Nombre{i}]", t)
+    t = re.sub(rf"\b({PAL})\s+(\[Nombre\d+\])", lambda m: m.group(2) if plano(m.group(1)) in DE_PILA else m.group(0), t)
     num = r"(?:\w+cient[oa]s|quinient[oa]s|cero|un[oa]?(?!\\s+vez)|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|dieci\w+|once|doce|trece|catorce|quince|veint\w*|treinta|cuarenta|cincuenta|sesenta|setenta|ochenta|noventa|cien(?:to)?|mil|y|raya|gui[oó]n)\b"
     t = re.sub(rf"(?i)(c[eé]dula(?:\s+de\s+(?:identidad|residencia))?(?:\s+(?:jur[ií]dica))?(?:\s+n[uú]mero|\s+n[°º.]*)?)[\s:]+(?:\d[\d\s-]{{6,}}\d|{num}(?:[\s-]+{num}){{2,}})", r"\1 [Cédula]", t)
     t = re.sub(rf"(?i)(matr[ií]cula(?:\s+de\s+folio\s+real)?(?:\s+n[uú]mero)?)[\s:]+(?:\d[\d.-]{{3,}}|{num}(?:[\s-]+{num}){{2,}})", r"\1 [Matrícula]", t)
@@ -162,6 +166,9 @@ def de_nexus(p):
         h = re.sub(r"(?i)</?(?:span|font|b|i|u|em|strong|a|sup|sub|small|big|o:p|st1:\w+)(?:\s[^>]*)?/?>", "", doc["html"])
         t, ps = anonimizar(N.texto_de(h))
         control(t, ps)
+        ls = sorted(len(l) for l in t.split("\n") if l.strip())
+        if ls and ls[len(ls) * 3 // 4] < 110:   # texto cortado a un ancho fijo: se unen los renglones de cada párrafo
+            t = re.sub(r"(?<=\S)[ \t]*\n[ \t]*(?=\S)", " ", t)
         f = {"numero": f'{p["anno"]}-{p["numero"]:06d}', "nombre": f'Sala Primera de la Corte, N.° {p["numero"]}-{p["anno"]}', "ente_emisor": doc.get("despacho", ""), "tipo": "Sentencia",
              "fecha": doc.get("fecha", ""), "hora": doc.get("hora", ""), "expediente": doc.get("expediente", ""), "redactor": doc.get("redactor", ""), **p["ficha"],
              "enlace": f"https://nexuspj.poder-judicial.go.cr/document/{i}", "descargado": datetime.date.today().isoformat(),
