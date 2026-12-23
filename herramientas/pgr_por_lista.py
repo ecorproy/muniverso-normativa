@@ -16,7 +16,7 @@ import time
 from datetime import date
 
 sys.path.insert(0, os.path.dirname(__file__))
-from pgr_por_norma import PGR, RAIZ, texto, tiempo, ya_en_biblioteca  # noqa: E402
+from pgr_por_norma import PGR, RAIZ, iso, texto, tiempo, ya_en_biblioteca  # noqa: E402
 
 PEDIDO = os.path.join(RAIZ, "herramientas", "pedido_pgr_lista.json")
 ESTADO = os.path.join(RAIZ, "herramientas", "pgr_lista_estado.json")
@@ -92,7 +92,7 @@ def main():
                 continue
             cuerpo = re.sub(r"\n{3,}", "\n\n", re.sub(r"[ \t ]+\n", "\n", c))
             q = lambda s: str(s or "").replace('"', "'")
-            fm = ["---", f'numero: "{num}"', f'tipo: "{TIPOS[pref][1]}"', f'fecha: "{fecha}"',
+            fm = ["---", f'numero: "{num}"', f'tipo: "{TIPOS[pref][1]}"', f'fecha: "{iso(fecha)}"',
                   f'consultante: "{q(meta["consultante"])}"', f'institucion: "{q(meta["institucion"])}"', f'materia: "{q(d["materia"])}"',
                   f'temas: "{q(d.get("temas", ""))}"', f'enlace: "{url}"', f'descargado: "{date.today().isoformat()}"', "---", ""]
             carpeta = os.path.join(PGR, d["carpeta"])

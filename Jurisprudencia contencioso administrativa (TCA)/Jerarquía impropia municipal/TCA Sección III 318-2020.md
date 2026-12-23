@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-978903"
 descargado: "2026-12-21"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Alcaldía; Legalidad, reglamentos y procedimiento"
 
 ---
 # Resolución N.° 318-2020 — Tribunal Contencioso Administrativo Sección III

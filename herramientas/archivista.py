@@ -5,7 +5,8 @@ Cuadro de clasificación (TSE):
   Serie (tipo de asunto) → Subserie (cargo) · y en cada ficha: causal, resultado, municipalidad, órgano, fecha y hora.
 Cuadro de clasificación (NexusPJ, Tribunal Contencioso Administrativo como jerarca impropio):
   Serie (veto, apelación contra acuerdos del Concejo, apelación contra actos del alcalde, otros asuntos de jerarquía
-  impropia) · y en cada ficha: resultado, municipalidad, sección.
+  impropia y, para lo que no es jerarquía impropia, otros procesos contencioso-administrativos) · y en cada ficha:
+  resultado, municipalidad, sección.
 
 Todo sale del texto de la resolución (encabezado, asunto, «Por tanto»); nada se inventa: lo que no consta queda vacío.
 Uso: archivista.py              reclasifica todo y rehace los catálogos (README.md de cada colección)
@@ -51,6 +52,72 @@ def reparar(t, vocab=None):
     if ftfy:
         t = ftfy.fix_text(t, unescape_html=False, fix_line_breaks=False)
     return t.replace("\u00c2\u00a0", " ").replace("Â°", "°").replace("Âº", "º")
+
+
+# ---------------------------------------------------------------- tildes separadas de la palabra
+# Nexus entrega a veces la letra acentuada separada de su palabra («San Jos é», «resoluci ó n», «artí culo»). Solo se une
+# cuando la palabra unida existe en el vocabulario de las sentencias limpias del acervo; lo dudoso se deja igual. El cambio
+# únicamente quita espacios.
+_ACC = "áéíóúñüÁÉÍÓÚÑÜ"
+_LET = "A-Za-zÁÉÍÓÚÑÜáéíóúñü"
+_SUELTA = re.compile(rf"(?<![{_LET}])([{_LET}]+) ([{_ACC}])(?: ([{_LET}]+))?(?![{_LET}])")
+_PEGADA = re.compile(rf"(?<![{_LET}])([{_LET}]+[{_ACC}]) ([{_LET}]+)(?![{_LET}])")
+_VOCAB = None
+
+
+def vocabulario_sentencias(tope=1500):
+    """Frecuencia de las palabras de las sentencias del acervo que no tienen ninguna tilde separada."""
+    global _VOCAB
+    if _VOCAB is None:
+        v = collections.Counter(); n = 0
+        for p in sorted(TCA.rglob("*.md")) + sorted(TSE.rglob("*.md")):
+            if p.name in ("README.md", "Índice temático.md"):
+                continue
+            t = p.read_text(encoding="utf-8").partition("\n---\n")[2]
+            if re.search(rf"[{_LET}] [{_ACC}] [{_LET}]", t):
+                continue
+            v.update(w.lower() for w in re.findall(rf"[{_LET}]+", t)); n += 1
+            if n >= tope:
+                break
+        _VOCAB = collections.Counter({k: c for k, c in v.items() if c >= 3})
+    return _VOCAB
+
+
+def unir_tildes(cuerpo, vocab=None):
+    """Une las tildes separadas de un texto; devuelve el texto igual si no tiene el defecto de forma sistemática."""
+    sueltas = len(re.findall(rf"[{_LET}] [{_ACC}] [{_LET}]", cuerpo))
+    pegadas = len(_PEGADA.findall(cuerpo))
+    if sueltas < 10 and pegadas < 10:
+        return cuerpo
+    V = vocab if vocab is not None else vocabulario_sentencias()
+    original = cuerpo
+
+    def suelta(m):
+        izq, a, der = m.group(1), m.group(2), m.group(3)
+        if der and V.get((izq + a + der).lower(), 0) >= 3:
+            return izq + a + der
+        fin = (izq + a).lower()
+        if V.get(fin, 0) >= 5 and V.get(izq.lower(), 0) * 20 < V[fin] and a.lower() != "ñ":
+            return izq + a + (" " + der if der else "")
+        if der:
+            ini = (a + der).lower()
+            if V.get(ini, 0) >= 5 and V.get(der.lower(), 0) * 20 < V[ini] and V.get(izq.lower(), 0) >= 3:
+                return izq + " " + a + der
+        return m.group(0)
+
+    if sueltas >= 10:
+        previo = None
+        while previo != cuerpo:
+            previo = cuerpo
+            cuerpo = _SUELTA.sub(suelta, cuerpo)
+
+    def pegada(m):
+        izq, der = m.group(1), m.group(2)
+        return izq + der if V.get((izq + der).lower(), 0) >= 5 and V.get(izq.lower(), 0) < 3 else m.group(0)
+
+    if sum(1 for m in _PEGADA.finditer(cuerpo) if pegada(m) != m.group(0)) >= 10:
+        cuerpo = _PEGADA.sub(pegada, cuerpo)
+    return cuerpo if cuerpo.replace(" ", "") == original.replace(" ", "") else original
 
 
 # ---------------------------------------------------------------- números y fechas en letras
@@ -285,7 +352,19 @@ def archivar_tse(codigo, enlace, cuerpo, descargado=None):
 
 # ---------------------------------------------------------------- NexusPJ (TCA)
 SERIES_TCA = ["Veto municipal", "Apelación contra acuerdos del Concejo", "Apelación contra actos del alcalde",
-              "Apelación contra actos de funcionarios municipales", "Apelación por inadmisión", "Jerarquía impropia municipal"]
+              "Apelación contra actos de funcionarios municipales", "Apelación por inadmisión", "Jerarquía impropia municipal",
+              "Otros procesos contencioso-administrativos"]
+
+# La serie «Jerarquía impropia municipal» no es un cajón por defecto: solo recibe lo que el propio documento identifica como
+# jerarquía impropia (por la clase del asunto o por el texto). Lo demás (procesos de conocimiento, amparos de legalidad,
+# medidas cautelares, ejecuciones de sentencia…) va a «Otros procesos contencioso-administrativos».
+JERARQUIA = re.compile(r"jerarqu\s*[ií]\s*a\s+impropia|jerarca\s+impropi|contralor\w*\s+no\s+jer\s*[aá]\s*rquic|control\s+no\s+jer\s*[aá]\s*rquic|impropi[oa]", re.I)
+CLASES_JERARQUIA = {"jerarquía impropia", "jerarquía impropia (municipal)", "recurso jerárquico impropio", "apelación municipal",
+                    "recurso de apelación", "veto", ""}
+
+
+def es_jerarquia_impropia(clase, cuerpo):
+    return clase.strip().lower() in CLASES_JERARQUIA or bool(JERARQUIA.search(clase) or JERARQUIA.search(cuerpo))
 
 
 def serie_tca(clase, cuerpo):
@@ -301,7 +380,7 @@ def serie_tca(clase, cuerpo):
         return "Apelación contra acuerdos del Concejo"
     if re.search(r"apelaci", inicio + c) and re.search(r"(?:funcionari[oa]|servidor[a]?|trabajador[a]?)\s+municipal|departamento\s+de\s+|jefatura\s+de\s+|direcci[oó]n\s+de\s+", inicio):
         return "Apelación contra actos de funcionarios municipales"
-    return "Jerarquía impropia municipal"
+    return "Jerarquía impropia municipal" if es_jerarquia_impropia(clase, cuerpo) else "Otros procesos contencioso-administrativos"
 
 
 def resultado_tca(pt):
@@ -321,7 +400,7 @@ def archivar_tca(ruta):
     serie = serie_tca(clase, cuerpo)
     pt = por_tanto(cuerpo)
     extra = {"serie": serie, "resultado": resultado_tca(pt), "municipalidad": municipalidad(cuerpo[:6000], cuerpo),
-             "materia": f"Municipal ({serie})"}
+             "materia": f"Contencioso administrativo ({serie})" if serie == SERIES_TCA[-1] else f"Municipal ({serie})"}
     lineas = [l for l in cab.strip("\n").split("\n") if not re.match(r"^(serie|resultado|municipalidad|materia):", l)]
     pos = next((i for i, l in enumerate(lineas) if l.startswith("descriptores:")), len(lineas))
     for k in ("materia", "serie", "resultado", "municipalidad"):
@@ -341,7 +420,7 @@ def leer_ficha(p):
 
 
 def catalogo_tse():
-    fichas = [(p, leer_ficha(p)) for p in TSE.rglob("*.md") if p.name != "README.md"]
+    fichas = [(p, leer_ficha(p)) for p in TSE.rglob("*.md") if p.name not in ("README.md", "Índice temático.md")]
     out = ["# Jurisprudencia electoral municipal del Tribunal Supremo de Elecciones", "",
            "Catálogo de las resoluciones del TSE sobre cargos municipales de elección popular, clasificadas por serie (tipo de asunto) y,",
            "en cancelación de credenciales y amparo electoral, por cargo. Cada ficha indica causal, resultado, municipalidad, órgano y fecha,",

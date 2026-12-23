@@ -6,7 +6,7 @@ y la acción programada lo retoma. Resultado en herramientas/ultimo_pedido_regla
 import json, os, sys, time
 from datetime import date
 sys.path.insert(0, os.path.dirname(__file__))
-from descargar_normas import descargar, limpiar  # noqa: E402
+from descargar_normas import descargar, limpiar, sin_texto, corresponde  # noqa: E402
 from reglamentos_comun import REFORMA, RAIZ, inventario, archivo  # noqa: E402
 
 PEDIDOS = os.path.join(RAIZ, "herramientas", "pedidos_reglamentos.json")
@@ -18,7 +18,9 @@ def bajar(pg, p, ids):
     if p["norma"] in ids: return None, "ya estaba en el repositorio"
     if REFORMA.match(p["nombre"]) and "integral" not in p["nombre"].lower(): return None, "descartada: es una reforma (solo se guardan textos consolidados)"
     d = descargar(pg, {"norma": p["norma"], "derogada": False})
-    if len(d["vista"]) < 300: return False, "texto vacío"
+    if sin_texto(d["vista"]): return False, "texto vacío"
+    # SINALEVI devuelve a veces otra norma por ese identificador: no se guarda con la ficha de la pedida.
+    if not corresponde(p["nombre"], d["vista"]): return False, "el texto descargado no corresponde al nombre pedido"
     if d["derogada"]: return None, "descartada: SINALEVI la marca derogada"
     q = lambda s: str(s or "").replace('"', "'")
     ruta = archivo(p["nombre"], p["fecha"], p["provincia"], p["carpeta"])

@@ -201,14 +201,71 @@ def q(s):
     return str(s or "").replace('"', "'").replace("\n", " ").strip()
 
 
+RAMAS = ("Penal", "Laboral", "Familia", "Civil", "Comercial", "Procesal Civil")
+
+
+def materia_de(tema):
+    """Materia de la ficha según el tema de la búsqueda: no todo lo que se baja es municipal."""
+    if tema == "Reajuste de precios":
+        return "Contratación pública (Reajuste de precios)"
+    if tema == "Colegios profesionales":
+        return tema
+    rama, sep, resto = tema.partition(" - ")
+    if sep and rama in RAMAS:
+        return f"{rama} ({resto})"
+    return f"Municipal ({tema})"
+
+
+_YA = None
+
+
+def _exp(e):
+    return re.sub(r"[^0-9A-Za-z]", "", e or "").upper()
+
+
+def ya_guardada(numero, expediente):
+    """Ruta de la misma resolución (mismo número y mismo expediente) si ya está en otra serie del acervo."""
+    global _YA
+    if _YA is None:
+        _YA = {}
+        for base in [r for _, r in RAICES] + [OTROS]:
+            for p in (RAIZ / base).rglob("*.md"):
+                if p.name in ("README.md", "Índice temático.md"):
+                    continue
+                cab = p.read_text(encoding="utf-8")[:2500].split("\n---\n", 1)[0]
+                num, exp = ((re.search(rf'^{c}: "(.*)"', cab, re.M) or [None, ""])[1] for c in ("numero", "expediente"))
+                if num and len(_exp(exp)) >= 10 and set(_exp(exp)) != {"0"}:
+                    _YA.setdefault((num, _exp(exp)), p)
+    return _YA.get((numero, _exp(expediente)))
+
+
+def anotar_serie(ruta, serie):
+    """Agrega la serie al campo «otras_series» de una ficha que ya existe, sin escribir un segundo archivo."""
+    t = ruta.read_text(encoding="utf-8")
+    cab, sep, cuerpo = t.partition("\n---\n")
+    m = re.search(r'^otras_series: "(.*)"$', cab, re.M)
+    if m:
+        if serie in m.group(1).split("; "):
+            return
+        cab = cab.replace(m.group(0), f'otras_series: "{m.group(1)}; {q(serie)}"')
+    else:
+        cab += f'\notras_series: "{q(serie)}"'
+    ruta.write_text(cab + sep + cuerpo, encoding="utf-8")
+
+
 def guardar(doc, tema):
     despacho = doc.get("despacho", "")
     numero, anno = str(doc.get("numeroDocumento", "")).lstrip("0") or "0", str(doc.get("anno", ""))
     nombre_archivo = re.sub(r'[\\/:*?"<>|]', "-", f"{corto(despacho)} {numero}-{anno}.md")
     carpeta = RAIZ / raiz(despacho) / tema
     carpeta.mkdir(parents=True, exist_ok=True)
-    cuerpo = texto_de(doc.get("html", ""))
+    cuerpo = A.unir_tildes(texto_de(doc.get("html", "")))   # «San Jos é» → «San José», solo si la palabra unida existe
     if len(cuerpo) < 400:
+        return None
+    numero_ficha = f'{anno}-{str(doc.get("numeroDocumento", "")).zfill(6)}'
+    previa = ya_guardada(numero_ficha, q(doc.get("expediente")))
+    if previa is not None and previa.exists() and previa.parent.name != tema:
+        anotar_serie(previa, tema)   # la misma resolución salió en otra búsqueda: se anota la serie, no se duplica
         return None
     descriptores = []
     for c in doc.get("contenidosInteres") or []:
@@ -226,7 +283,7 @@ def guardar(doc, tema):
         f'clase: "{q(doc.get("claseAsunto"))}"',
         f'resultado: "{q(doc.get("tipoResolucion"))}"',
         f'redactor: "{q(doc.get("redactor"))}"',
-        f'materia: "{"Contratación pública" if tema == "Reajuste de precios" else "Municipal"} ({tema})"',
+        f'materia: "{materia_de(tema)}"',
         *([f'municipalidad: "{FILTROS[tema]["municipalidad"]}"'] if FILTROS.get(tema, {}).get("municipalidad") else []),
         f'descriptores: "{q(", ".join(dict.fromkeys(descriptores)))}"',
         f'enlace: "https://nexuspj.poder-judicial.go.cr/document/{doc.get("id")}"',

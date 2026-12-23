@@ -406,7 +406,7 @@ Deno.serve(async (req) => {
   // Norma base del método Muniverso: en preguntas de impugnación municipal, el texto vigente de los artículos que rigen la vía.
   const base: { ruta: string; titulo: string; desde: number; hasta: number }[] = [];
   if (/recurs|apela|revocatoria|impugn|nulidad|veto|revisi[oó]n|jerarca impropio|agotamiento/i.test(pregunta)) {
-    base.push({ ruta: "Leyes y decretos nacionales/Municipal/Ley 7794.md.md", titulo: "Código Municipal (Ley 7794), arts. 162 a 172", desde: 162, hasta: 172 });
+    base.push({ ruta: "Leyes y decretos nacionales/Municipal/Ley 7794.md", titulo: "Código Municipal (Ley 7794), arts. 162 a 172", desde: 162, hasta: 172 });
     if (/nulidad|175|173|lesividad/i.test(pregunta)) base.push({ ruta: "Leyes y decretos nacionales/Administrativo/Ley 6227.md", titulo: "Ley General de la Administración Pública (Ley 6227), arts. 173 a 175", desde: 173, hasta: 175 });
   }
   const bases = await Promise.all(base.map(async (x) => {

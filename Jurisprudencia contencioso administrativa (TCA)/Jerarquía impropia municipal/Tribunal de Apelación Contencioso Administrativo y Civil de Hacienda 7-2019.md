@@ -16,7 +16,7 @@ descriptores: "Recurso de revisión en sede administrativa, Revisión de acuerdo
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-905257"
 descargado: "2026-12-14"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos"
+fondo: "Veto y recursos contra acuerdos; Alcaldía"
 
 ---
 # Resolución N.° 7-2019 — Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda

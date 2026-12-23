@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-648726"
 descargado: "2026-12-14"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Contratación pública; Desarrollo social, cultura y deporte; Concejo Municipal; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Desarrollo social, cultura y deporte; Contratación pública; Concejo Municipal; Alcaldía"
 
 ---
 # Resolución N.° 408-2015 — Tribunal Contencioso Administrativo Sección III

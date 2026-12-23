@@ -16,7 +16,7 @@ descriptores: "Rebajo de sumas por «depósito anticipado» en la liquidación d
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-910821"
 descargado: "2026-12-20"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Código de Trabajo; Alcaldía; Empleo público municipal"
+fondo: "Veto y recursos contra acuerdos; Código de Trabajo; Alcaldía"
 
 ---
 # Resolución N.° 155-2019 — Tribunal Contencioso Administrativo Sección III

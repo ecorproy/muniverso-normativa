@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1232532"
 descargado: "2026-12-08"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Infraestructura vial y obra pública; Catastro, valoración y bienes inmuebles; Ordenamiento territorial y urbanismo; Desarrollo social, cultura y deporte"
+fondo: "Veto y recursos contra acuerdos; Infraestructura vial y obra pública; Catastro, valoración y bienes inmuebles"
 
 ---
 # Resolución N.° 3461-2024 — Tribunal Contencioso Administrativo Sección IV

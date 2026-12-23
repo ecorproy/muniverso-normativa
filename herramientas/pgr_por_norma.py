@@ -103,6 +103,12 @@ def busqueda(pg, q, anio, diag):
     return None, None, 0
 
 
+def iso(fecha):
+    """SINALEVI da la fecha como DD/MM/AAAA; la ficha la guarda como AAAA-MM-DD, igual que el resto del acervo."""
+    m = re.fullmatch(r"(\d{2})/(\d{2})/(\d{4})", fecha or "")
+    return f"{m.group(3)}-{m.group(2)}-{m.group(1)}" if m else (fecha or "")
+
+
 def texto(pg, i):
     url = f"https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1={i}&param2=0"
     pg.goto(url, timeout=120000, wait_until="domcontentloaded")
@@ -114,7 +120,8 @@ def texto(pg, i):
     t = pg.evaluate("()=>document.body.innerText")
     a = t.rfind("Texto del pronunciamiento")
     b = t.rfind("Poder Judicial\nHacienda")
-    return url, t[a + len("Texto del pronunciamiento"): b if b > a else None].strip()
+    cuerpo = t[a + len("Texto del pronunciamiento"): b if b > a else None].strip()
+    return url, re.sub(r"\n+[ \t]*Ir al menú de pronunciamientos[ \t]*$", "", cuerpo)   # resto de navegación del sitio
 
 
 def ya_en_biblioteca():
@@ -193,7 +200,7 @@ def main():
                 continue
             cuerpo = re.sub(r"\n{3,}", "\n\n", re.sub(r"[ \t\u00a0]+\n", "\n", c))
             q = lambda s: str(s or "").replace('"', "'")
-            fm = ["---", f'numero: "{v["numero"]}"', 'tipo: "Dictamen de la Procuraduría General de la República"', f'fecha: "{v["fecha"]}"',
+            fm = ["---", f'numero: "{v["numero"]}"', 'tipo: "Dictamen de la Procuraduría General de la República"', f'fecha: "{iso(v["fecha"])}"',
                   f'consultante: "{q(v["consultante"])}"', f'institucion: "{q(v["institucion"])}"', f'materia: "{pedido["materia"]}"',
                   f'temas: "{q("; ".join(v["consultas"]))}"', f'enlace: "{url}"', f'descargado: "{date.today().isoformat()}"', "---", ""]
             open(os.path.join(carpeta, f"Dictamen {v['numero']}.md"), "w", encoding="utf-8").write("\n".join(fm) + f"# Dictamen {v['numero']}\n\n" + cuerpo + "\n")

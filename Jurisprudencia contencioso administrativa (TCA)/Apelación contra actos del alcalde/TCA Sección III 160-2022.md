@@ -16,7 +16,7 @@ descriptores: "Amonestación escrita impuesta por el alcalde a un servidor; es m
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1108828"
 descargado: "2026-12-21"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Alcaldía; Empleo público municipal"
+fondo: "Veto y recursos contra acuerdos; Alcaldía"
 
 ---
 # Resolución N.° 160-2022 — Tribunal Contencioso Administrativo Sección III

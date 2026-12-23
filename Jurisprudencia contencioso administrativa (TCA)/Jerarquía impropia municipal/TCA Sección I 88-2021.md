@@ -16,7 +16,7 @@ descriptores: "Proceso contencioso administrativo, Carreteras y caminos público
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1127539"
 descargado: "2026-12-08"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo; Alcaldía; Infraestructura vial y obra pública"
+fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo; Infraestructura vial y obra pública; Alcaldía; Control interno, probidad y transparencia"
 
 ---
 # Resolución N.° 88-2021 — Tribunal Contencioso Administrativo Sección I

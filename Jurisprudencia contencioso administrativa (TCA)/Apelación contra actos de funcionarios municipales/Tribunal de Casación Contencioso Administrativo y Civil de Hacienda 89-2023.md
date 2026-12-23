@@ -16,7 +16,7 @@ descriptores: "Despido, Servidor público, Prescripción, Responsabilidad del se
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1199503"
 descargado: "2026-12-07"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Control interno, probidad y transparencia; Legalidad, reglamentos y procedimiento; Empleo público municipal; Código de Trabajo"
+fondo: "Veto y recursos contra acuerdos; Control interno, probidad y transparencia; Código de Trabajo"
 
 ---
 # Resolución N.° 89-2023 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda

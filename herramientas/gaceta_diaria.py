@@ -15,7 +15,7 @@ import io, json, os, re, sys, time, unicodedata, urllib.request
 from datetime import date, datetime
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from descargar_normas import buscar_numero, descargar, limpiar, ultima_reforma  # noqa: E402
+from descargar_normas import buscar_numero, descargar, limpiar, sin_texto, ultima_reforma  # noqa: E402
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NACIONALES = os.path.join(RAIZ, "Leyes y decretos nacionales")
@@ -132,7 +132,7 @@ def actualizar(pg, numero):
     if not elegido:
         return "pendiente", "SINALEVI aún no la incorpora"
     d = descargar(pg, elegido)
-    if len(d["vista"]) < 300: return "pendiente", "texto vacío"
+    if sin_texto(d["vista"]): return "pendiente", "texto vacío"
     ruta = archivo_existente(numero)
     previo = front(ruta) if ruta else {}
     if previo.get("version_sinalevi") and previo["version_sinalevi"] == d["version"]:

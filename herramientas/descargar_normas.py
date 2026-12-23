@@ -146,6 +146,28 @@ JS_NOTAS = r"""() => { const t = (document.querySelector('#divVista')||document.
  return out; }"""
 
 
+AVISO_SIN_TEXTO = re.compile(r"No hay art[ií]culos disponibles para mostrar\.?|Texto no disponible", re.I)
+
+
+def sin_texto(vista):
+    """SINALEVI tiene la ficha de la norma, pero no su texto: quedan el título y el aviso. Eso no es un documento."""
+    if len(vista) < 300:
+        return True
+    if not AVISO_SIN_TEXTO.search(vista):
+        return False
+    return len(AVISO_SIN_TEXTO.sub(" ", vista).split()) < 60
+
+
+def corresponde(nombre, vista):
+    """El texto descargado es el de la norma pedida: las palabras del nombre aparecen en su encabezado.
+    (Medido sobre el acervo: no rechaza ninguno de los reglamentos correctos y detecta 14 de los 17 textos ajenos.)"""
+    palabras = [w for w in norm(nombre).split() if len(w) > 3 and w not in VACIAS]
+    if len(palabras) < 2:
+        return True
+    cabeza = norm(vista[:1500])
+    return sum(1 for w in palabras if w in cabeza) / len(palabras) >= 0.6
+
+
 def limpiar(texto):
     lineas, out = texto.replace("\xa0", " ").splitlines(), []
     for l in lineas:

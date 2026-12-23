@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-963127"
 descargado: "2026-12-15"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Control interno, probidad y transparencia"
+fondo: "Veto y recursos contra acuerdos; Organización administrativa; Control interno, probidad y transparencia"
 
 ---
 # Resolución N.° 31-2020 — Tribunal Contencioso Administrativo Sección III

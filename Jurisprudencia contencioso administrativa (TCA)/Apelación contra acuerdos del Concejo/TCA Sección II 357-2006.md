@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-350200"
 descargado: "2026-12-15"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Alcaldía; Concejo Municipal"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Alcaldía"
 
 ---
 # Resolución N.° 357-2006 — Tribunal Contencioso Administrativo Sección II

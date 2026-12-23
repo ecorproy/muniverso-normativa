@@ -16,7 +16,7 @@ descriptores: "Impugnación sindical del cambio de la modalidad de pago de seman
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-930189"
 descargado: "2026-12-21"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Alcaldía; Empleo público municipal"
+fondo: "Veto y recursos contra acuerdos; Alcaldía; Empleo público municipal"
 
 ---
 # Resolución N.° 316-2019 — Tribunal Contencioso Administrativo Sección III

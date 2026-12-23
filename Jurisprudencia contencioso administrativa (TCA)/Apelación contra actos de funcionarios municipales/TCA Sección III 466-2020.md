@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-989262"
 descargado: "2026-12-21"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento; Catastro, valoración y bienes inmuebles; Tributación municipal; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Catastro, valoración y bienes inmuebles; Legalidad, reglamentos y procedimiento; Tributación municipal; Alcaldía"
 
 ---
 # Resolución N.° 466-2020 — Tribunal Contencioso Administrativo Sección III

@@ -4,7 +4,7 @@
 Cada pedido: {"tipo": "Ley" | "Decreto Ejecutivo" | ..., "numero": "7130", "carpeta": "Civil",
               "estado": (opcional, sustituye al de la ficha), "articulos_vigentes": (opcional, p. ej. "709-818,825-870"),
               "nombre_contiene": (opcional: elige entre normas del mismo número, p. ej. «Código Fiscal» frente a la Ley 8 de 1937),
-              "archivo": (opcional: nombre del archivo cuando el número ya lo usa otra norma, p. ej. "Ley 8 (Código Fiscal)")}
+              "archivo": (opcional: nombre del archivo cuando el número ya lo usa otra norma, p. ej. "Ley 8 (1885) Código Fiscal")}
 Una norma a la vez y con pausas, igual que la descarga diaria. Los pedidos resueltos salen de la lista;
 los que fallan quedan con el motivo para el siguiente intento. Resultado en herramientas/ultimo_pedido.md.
 """
@@ -13,7 +13,7 @@ from datetime import date
 
 sys.path.insert(0, os.path.dirname(__file__))
 from reglamentos_comun import REFORMA  # noqa: E402
-from descargar_normas import BASE, JS_AMPLIAR, JS_TARJETAS, buscar_numero, descargar, esperar, limpiar, norm, tarjeta, ultima_reforma  # noqa: E402
+from descargar_normas import BASE, JS_AMPLIAR, JS_TARJETAS, buscar_numero, descargar, esperar, limpiar, norm, sin_texto, tarjeta, ultima_reforma  # noqa: E402
 from urllib.parse import quote  # noqa: E402
 
 
@@ -37,6 +37,10 @@ INFORME = os.path.join(RAIZ, "herramientas", "ultimo_pedido.md")
 
 
 def existente(etiqueta):
+    # Hay leyes distintas con el mismo número (Ley 2 de 1887 y de 1943; Ley 8 de 1885 y de 1937): el archivo «Ley N.md»
+    # es el de la norma principal y tiene preferencia; las homónimas antiguas llevan el año en el nombre.
+    for carpeta, _, archivos in os.walk(NACIONALES):
+        if f"{etiqueta}.md" in archivos: return os.path.join(carpeta, f"{etiqueta}.md")
     for carpeta, _, archivos in os.walk(NACIONALES):
         for a in archivos:
             if a.endswith(".md"):
@@ -56,7 +60,7 @@ def bajar(pg, p):
     if REFORMA.match(elegido["nombre"]) and "integral" not in elegido["nombre"].lower() and not p.get("aceptar_reforma"):
         return None, f"descartada: es una reforma; vale el texto consolidado de la norma reformada ({elegido['nombre']})"
     d = descargar(pg, elegido)
-    if len(d["vista"]) < 300: return False, "texto vacío"
+    if sin_texto(d["vista"]): return False, "texto vacío"
     if p.get("solo_vigentes") and d["derogada"]:
         return None, f"descartada: SINALEVI la marca derogada ({elegido['nombre']})"
     if not p.get("carpeta"): p["carpeta"] = materia(elegido["nombre"])

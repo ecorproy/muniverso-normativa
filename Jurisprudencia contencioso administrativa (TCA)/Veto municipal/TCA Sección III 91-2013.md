@@ -16,7 +16,7 @@ descriptores: "Impuesto sobre licencia municipal, Patente municipal, Principio d
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-597427"
 descargado: "2026-12-08"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Tributación municipal; Alcaldía; Desarrollo social, cultura y deporte"
+fondo: "Veto y recursos contra acuerdos; Tributación municipal; Desarrollo social, cultura y deporte; Alcaldía"
 
 ---
 # Resolución N.° 91-2013 — Tribunal Contencioso Administrativo Sección III

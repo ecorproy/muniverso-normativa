@@ -16,7 +16,7 @@ descriptores: "Procedimiento administrativo disciplinario, Despido justificado"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1163236"
 descargado: "2026-12-07"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento; Empleo público municipal; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento; Empleo público municipal; Código de Trabajo; Alcaldía"
 
 ---
 # Resolución N.° 43-2023 — Tribunal Contencioso Administrativo Sección VIII

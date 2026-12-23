@@ -16,7 +16,7 @@ descriptores: "Ascenso directo con valoración interna para un puesto de operado
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-930187"
 descargado: "2026-12-20"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Alcaldía; Empleo público municipal"
+fondo: "Veto y recursos contra acuerdos; Alcaldía"
 
 ---
 # Resolución N.° 314-2019 — Tribunal Contencioso Administrativo Sección III

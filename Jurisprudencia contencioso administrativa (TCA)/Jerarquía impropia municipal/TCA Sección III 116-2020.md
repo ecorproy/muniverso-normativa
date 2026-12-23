@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-968501"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento"
+fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento; Contratación pública; Alcaldía"
 
 ---
 # Resolución N.° 116-2020 — Tribunal Contencioso Administrativo Sección III

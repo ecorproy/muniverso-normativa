@@ -16,7 +16,7 @@ descriptores: "Traslado temporal de un servidor a otra sede de trabajo; es mater
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-930133"
 descargado: "2026-12-21"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Alcaldía; Empleo público municipal"
+fondo: "Veto y recursos contra acuerdos; Alcaldía"
 
 ---
 # Resolución N.° 252-2019 — Tribunal Contencioso Administrativo Sección III

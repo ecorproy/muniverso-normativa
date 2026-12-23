@@ -16,7 +16,7 @@ descriptores: "Certificación de contador público, Licencia y autorización mun
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1155229"
 descargado: "2026-12-08"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Tributación municipal"
+fondo: "Veto y recursos contra acuerdos; Tributación municipal; Alcaldía"
 
 ---
 # Resolución N.° 32-2023 — Tribunal Contencioso Administrativo Sección III

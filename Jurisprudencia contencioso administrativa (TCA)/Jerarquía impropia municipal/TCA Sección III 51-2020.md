@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-966336"
 descargado: "2026-12-10"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos"
+fondo: "Veto y recursos contra acuerdos; Contratación pública"
 
 ---
 # Resolución N.° 51-2020 — Tribunal Contencioso Administrativo Sección III

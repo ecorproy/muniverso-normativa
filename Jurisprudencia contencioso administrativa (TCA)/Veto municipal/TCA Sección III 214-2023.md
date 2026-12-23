@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1163176"
 descargado: "2026-12-08"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Ordenamiento territorial y urbanismo; Catastro, valoración y bienes inmuebles"
+fondo: "Veto y recursos contra acuerdos; Infraestructura vial y obra pública; Concejo Municipal; Ordenamiento territorial y urbanismo; Catastro, valoración y bienes inmuebles"
 
 ---
 # Resolución N.° 214-2023 — Tribunal Contencioso Administrativo Sección III

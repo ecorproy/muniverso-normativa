@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1188234"
 descargado: "2026-12-14"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento"
+fondo: "Veto y recursos contra acuerdos; Alcaldía; Legalidad, reglamentos y procedimiento"
 
 ---
 # Resolución N.° 316-2023 — Tribunal Contencioso Administrativo Sección III

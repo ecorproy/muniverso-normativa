@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-968496"
 descargado: "2026-12-05"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Legalidad, reglamentos y procedimiento"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal"
 
 ---
 # Resolución N.° 111-2020 — Tribunal Contencioso Administrativo Sección III

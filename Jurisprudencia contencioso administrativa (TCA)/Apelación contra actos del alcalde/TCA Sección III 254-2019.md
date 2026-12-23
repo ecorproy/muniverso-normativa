@@ -16,7 +16,7 @@ descriptores: "Solicitud de nulidad de un concurso interno y de un nombramiento,
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-930135"
 descargado: "2026-12-20"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Empleo público municipal; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Empleo público municipal; Alcaldía"
 
 ---
 # Resolución N.° 254-2019 — Tribunal Contencioso Administrativo Sección III

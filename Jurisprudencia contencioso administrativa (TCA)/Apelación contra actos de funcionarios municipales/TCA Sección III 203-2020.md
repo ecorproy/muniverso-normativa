@@ -16,7 +16,7 @@ descriptores: "Recurso jerárquico impropio, Permiso de construcción, Municipal
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-970307"
 descargado: "2026-12-21"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo; Catastro, valoración y bienes inmuebles; Alcaldía; Gestión ambiental"
+fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo; Catastro, valoración y bienes inmuebles; Gestión ambiental; Alcaldía"
 
 ---
 # Resolución N.° 203-2020 — Tribunal Contencioso Administrativo Sección III

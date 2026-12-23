@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-968499"
 descargado: "2026-12-16"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Control interno, probidad y transparencia"
+fondo: "Veto y recursos contra acuerdos; Organización administrativa; Control interno, probidad y transparencia"
 
 ---
 # Resolución N.° 114-2020 — Tribunal Contencioso Administrativo Sección III

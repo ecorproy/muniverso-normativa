@@ -14,7 +14,7 @@ APOYO = dict(REGLAS)
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 NAC = RAIZ / "Leyes y decretos nacionales"
-FIJAS = {"Municipal/Ley 7794.md.md", "Municipal/Ley 7794.md", "Laboral/Ley 10159.md", "Laboral/Ley 2166.md", "Laboral/Ley 2.md", "Administrativo/Ley 6227.md",
+FIJAS = {"Municipal/Ley 7794.md", "Laboral/Ley 10159.md", "Laboral/Ley 2166.md", "Laboral/Ley 2.md", "Administrativo/Ley 6227.md",
          "Constitucional/Constitución Política.md"}
 aplicar = "--aplicar" in sys.argv
 mov = []

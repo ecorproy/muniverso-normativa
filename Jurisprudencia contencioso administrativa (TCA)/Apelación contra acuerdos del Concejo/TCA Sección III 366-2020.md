@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-982217"
 descargado: "2026-12-14"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Concejo Municipal"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Legalidad, reglamentos y procedimiento"
 
 ---
 # Resolución N.° 366-2020 — Tribunal Contencioso Administrativo Sección III

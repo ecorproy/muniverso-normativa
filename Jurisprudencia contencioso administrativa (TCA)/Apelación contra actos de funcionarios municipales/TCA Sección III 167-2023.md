@@ -16,7 +16,7 @@ descriptores: "Recurso jerárquico impropio, Recurso de apelación en materia co
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1153544"
 descargado: "2026-12-21"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Tributación municipal; Licencias comerciales y desarrollo económico; Catastro, valoración y bienes inmuebles"
+fondo: "Veto y recursos contra acuerdos; Tributación municipal"
 
 ---
 # Resolución N.° 167-2023 — Tribunal Contencioso Administrativo Sección III

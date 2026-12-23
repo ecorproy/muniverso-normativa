@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-966355"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Alcaldía; Control interno, probidad y transparencia"
 
 ---
 # Resolución N.° 74-2020 — Tribunal Contencioso Administrativo Sección III
