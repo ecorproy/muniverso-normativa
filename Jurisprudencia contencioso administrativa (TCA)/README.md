@@ -5,7 +5,7 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 2062 · actualizado 2026-12-23
+Total: 2063 · actualizado 2026-12-23
 
 ### Veto municipal (454)
 
@@ -466,14 +466,12 @@ Total: 2062 · actualizado 2026-12-23
 | [TCA Sección III 6732-1997](Veto%20municipal/TCA%20Sección%20III%206732-1997.md) | 1997-07-04 | Montes de Oca | Con lugar (se acoge) | 970001610015CA |
 | [TCA Sección III 5550-1996](Veto%20municipal/TCA%20Sección%20III%205550-1996.md) | 1996-07-04 | Cartago | Con lugar (se acoge) | 950008320161CA |
 
-### Apelación contra acuerdos del Concejo (562)
+### Apelación contra acuerdos del Concejo (560)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
 | [TCA 8919-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%208919-2026.md) | 2026-12-08 | Coto Brus | Inadmisible por improcedente; medida cautelar sin lugar | 26-006549-1027-CA |
-| [TCA 5805-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%205805-2026.md) | 2026-08-21 | Matina | Otro | 260040871027CA |
 | [TCA 5804-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%205804-2026.md) | 2026-08-21 | Mora | Archivo | 260029631027CA |
-| [TCA 5803-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%205803-2026.md) | 2026-08-21 | Alajuela | Otro | 260044551027CA |
 | [TCA 5532-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%205532-2026.md) | 2026-08-12 | Nicoya | Otro | 260038821027CA |
 | [TCA 5319-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%205319-2026.md) | 2026-08-05 | Carrillo | Otro | 260023591027CA |
 | [TCA 4406-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%204406-2026.md) | 2026-07-03 |  | Sin lugar (se rechaza o confirma) | 220055711027CA |
@@ -1033,12 +1031,15 @@ Total: 2062 · actualizado 2026-12-23
 | [TCA Sección III 4518-1995](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%204518-1995.md) | 1995-10-27 | Montes de Oca | Con lugar (se acoge) | 940006570161CA |
 | [TCA Sección III 4449-1995](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%204449-1995.md) | 1995-10-09 |  | Otro | 940015090161CA |
 
-### Apelación contra actos del alcalde (50)
+### Apelación contra actos del alcalde (53)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
 | [TCA 6964-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%206964-2026.md) | 2026-09-30 | Desamparados | Sin lugar (se confirma la resolución de la Alcaldía) | 22-001138-1027-CA |
 | [TCA 5934-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%205934-2026.md) | 2026-08-26 | Escazú | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del Primer Circuito Judicial de San José | 260041751027CA |
+| [TCA 5805-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%205805-2026.md) | 2026-08-21 | Monteverde | Incompetencia por materia laboral; remisión al Juzgado Contravencional de Monteverde | 260040871027CA |
+| [TCA 5803-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%205803-2026.md) | 2026-08-21 | Alajuela | Incompetencia por materia laboral; remisión al Juzgado de Trabajo del I Circuito Judicial de Alajuela | 260044551027CA |
+| [TCA 5767-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%205767-2026.md) | 2026-08-20 | Alajuela | Inadmisible | 24-001979-1027-CA |
 | [TCA 4820-2025](Apelación%20contra%20actos%20del%20alcalde/TCA%204820-2025.md) | 2025-05-22 | Los Chiles | Mal elevado | 220007481027CA |
 | [TCA 7996-2024](Apelación%20contra%20actos%20del%20alcalde/TCA%207996-2024.md) | 2024-11-07 | Santa Cruz | Rechazo de plano | 240043951027CA |
 | [TCA 1423-2024](Apelación%20contra%20actos%20del%20alcalde/TCA%201423-2024.md) | 2024-03-07 | San Rafael | Otro | 220016001027CA |
