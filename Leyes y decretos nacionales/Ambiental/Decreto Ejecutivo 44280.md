@@ -10,6 +10,7 @@ ente_emisor: "Poder Ejecutivo (Ministerio de Salud, MAG y MINAE)"
 fecha_norma: "24/10/2023"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=100894&param2=-1"
 descargado: "2026-12-17"
+nota: "Exceptuado parcialmente, por un año, por el Decreto Ejecutivo 46042-S-MAG-MINAE (Alcance 171 a La Gaceta 240 del 18/12/2026), para banano de exportación en ocho cantones"
 ---
 Decreto Ejecutivo 44280
 Se prohíbe el registro, la importación, la exportación, la fabricación, la formulación, el almacenamiento, la distribución, el transporte, el reempaque, el reenvase, la manipulación, la venta, la mezcla y el uso de materia prima o productos formulados que
