@@ -4,11 +4,13 @@
 
 ## Estado (23 de diciembre de 2026)
 
-- **`cerebro_docs`** (17.128 documentos): metadatos, palabras en español (`palabras`: lexemas de `es_muni`, uno por línea, comprimidos; se consultan con `array_to_tsvector(string_to_array(palabras, E'\n')) @@ consulta`, que usa `cerebro_docs_palabras_idx`) y vector `emb2` (EmbeddingGemma 2, 256 dimensiones).
-- **`cerebro_frag`** (174.139 pasajes): posición y vector. El índice `cerebro_frag_ivf128` (IVFFlat, 400 listas, 50 sondas; 49 MB) elige candidatos con las primeras 128 dimensiones y `cerebro_buscar_v5` los ordena con las 256.
+- **`cerebro_docs`** (17.128 documentos): metadatos, extracto y vector `emb2` (EmbeddingGemma 2, 256 dimensiones).
+- **`cerebro_palabras`**: lexemas de cada documento (`es_muni`), uno por línea y comprimidos. Se consultan con `array_to_tsvector(string_to_array(palabras, E'\n')) @@ consulta`, que usa `cerebro_palabras_idx`.
+- **`cerebro_frag`** (174.139 pasajes): posición, vector y `celda` (vecindario). No tiene índice de vectores: la tabla está ordenada por vecindarios. `cerebro_buscar_v5` revisa los 40 más próximos a la pregunta y mide la distancia exacta con las 256 dimensiones.
+- **`cerebro_centros`**: los 400 centros de esos vecindarios. `cerebro_poner_emb2` asigna la celda de cada pasaje nuevo.
 - **`cerebro_terminos`**: en cuántos documentos aparece cada palabra, solo si está en 2 o más; las demás las cuenta `cerebro_buscar_v5` en el momento. Se refresca los domingos con `cerebro_refrescar_terminos()`.
-- **Memoria:** la tarea `cerebro-en-memoria` (pg_cron, cada 20 minutos) mantiene cargados el índice y los pasajes. En frío una búsqueda tardaba cerca de 1 segundo; en caliente, 0,2.
-- **Espacio:** 334 MB de los 500 del plan gratuito. Los reglamentos municipales no tienen pasajes.
+- **Memoria:** la tarea `cerebro-en-memoria` (pg_cron, cada 20 minutos) mantiene cargados los pasajes y sus centros. En frío una búsqueda tardaba cerca de 1 segundo; en caliente, 0,2.
+- **Espacio:** unos 280 MB de los 500 del plan gratuito. Los reglamentos municipales no tienen pasajes.
 
 ## Consultar
 
@@ -27,7 +29,7 @@ La función calcula el vector de la consulta. Cada resultado trae `enlace` (fuen
 2. Cargar `nuevos_docs.jsonl` y `nuevos_emb.jsonl` por `cerebro-vectores` (cabecera `x-prueba`), o activando por un rato `cerebro-ingesta-temporal` con una clave nueva: en el código va solo su huella SHA-256 y una hora de vencimiento. Desactivarla al terminar.
 3. Correr `select cerebro_refrescar_terminos()`.
 4. Si una ficha cambió de carpeta, actualizar su `ruta` en `cerebro_docs` y en `cerebro_subtemas.rutas`: `actualizar.py` no detecta las rutas viejas.
-5. Tras cargas grandes (más de un 20 % de pasajes nuevos), reconstruir `cerebro_frag_ivf128` con `maintenance_work_mem` de 64 MB.
+5. Tras cargas grandes (más de un 20 % de pasajes nuevos), reordenar la tabla: `cluster cerebro_frag using cerebro_frag_celda_idx`. Necesita espacio libre para una copia temporal de la tabla. Si el contenido nuevo es de otra materia, conviene recalcular los centros.
 
 ## Capa 2: responder con citas verificadas
 
