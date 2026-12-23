@@ -5,7 +5,7 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 2064 · actualizado 2026-12-23
+Total: 2065 · actualizado 2026-12-23
 
 ### Veto municipal (454)
 
@@ -466,7 +466,7 @@ Total: 2064 · actualizado 2026-12-23
 | [TCA Sección III 6732-1997](Veto%20municipal/TCA%20Sección%20III%206732-1997.md) | 1997-07-04 | Montes de Oca | Con lugar (se acoge) | 970001610015CA |
 | [TCA Sección III 5550-1996](Veto%20municipal/TCA%20Sección%20III%205550-1996.md) | 1996-07-04 | Cartago | Con lugar (se acoge) | 950008320161CA |
 
-### Apelación contra acuerdos del Concejo (561)
+### Apelación contra acuerdos del Concejo (562)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
@@ -479,6 +479,7 @@ Total: 2064 · actualizado 2026-12-23
 | [TCA 3494-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%203494-2026.md) | 2026-05-29 | Limón | Rechazo de plano | 260023291027CA |
 | [TCA 3418-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%203418-2026.md) | 2026-05-27 | Limón | Inadmisible | 26-002329-1027-CA |
 | [TCA 3359-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%203359-2026.md) | 2026-05-26 | Garabito | Otro | 260023261027CA |
+| [TCA 2371-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%202371-2026.md) | 2026-04-17 | Nicoya | Sin lugar (se rechaza la medida cautelar) | 26-001297-1027-CA |
 | [TCA 2356-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%202356-2026.md) | 2026-04-16 |  | Otro | 250085081027CA |
 | [TCA 2232-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%202232-2026.md) | 2026-04-09 |  | Inadmisible | 250032441027CA |
 | [TCA 1983-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%201983-2026.md) | 2026-03-26 |  | Rechazo de plano | 250043591027CA |
