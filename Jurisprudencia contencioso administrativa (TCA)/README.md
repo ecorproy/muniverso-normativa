@@ -5,7 +5,7 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 2072 · actualizado 2026-12-23
+Total: 2073 · actualizado 2026-12-23
 
 ### Veto municipal (454)
 
@@ -466,7 +466,7 @@ Total: 2072 · actualizado 2026-12-23
 | [TCA Sección III 6732-1997](Veto%20municipal/TCA%20Sección%20III%206732-1997.md) | 1997-07-04 | Montes de Oca | Con lugar (se acoge) | 970001610015CA |
 | [TCA Sección III 5550-1996](Veto%20municipal/TCA%20Sección%20III%205550-1996.md) | 1996-07-04 | Cartago | Con lugar (se acoge) | 950008320161CA |
 
-### Apelación contra acuerdos del Concejo (564)
+### Apelación contra acuerdos del Concejo (565)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
@@ -489,6 +489,7 @@ Total: 2072 · actualizado 2026-12-23
 | [TCA 519-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20519-2026.md) | 2026-01-26 | Mora | Otro | 250084701027CA |
 | [TCA 459-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20459-2026.md) | 2026-01-22 | Barva | Otro | 250079391027CA |
 | [TCA 410-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20410-2026.md) | 2026-01-20 |  | Otro | 250081961027CA |
+| [TCA 11371-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%2011371-2025.md) | 2025-12-17 | San Ramón | Sin lugar (se rechaza la medida cautelar) | 25-007835-1027-CA |
 | [TCA 11323-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%2011323-2025.md) | 2025-12-15 | Grecia | Con lugar (se acoge) | 240080181027CA |
 | [TCA 10028-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%2010028-2025.md) | 2025-10-21 |  | Con lugar (se acoge) | 190061831027CA |
 | [TCA 9007-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%209007-2025.md) | 2025-09-09 | Moravia | Rechazo de plano | 220055951027CA |
