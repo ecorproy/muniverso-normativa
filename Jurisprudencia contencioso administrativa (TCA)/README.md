@@ -5,7 +5,7 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 2071 · actualizado 2026-12-23
+Total: 2072 · actualizado 2026-12-23
 
 ### Veto municipal (454)
 
@@ -466,7 +466,7 @@ Total: 2071 · actualizado 2026-12-23
 | [TCA Sección III 6732-1997](Veto%20municipal/TCA%20Sección%20III%206732-1997.md) | 1997-07-04 | Montes de Oca | Con lugar (se acoge) | 970001610015CA |
 | [TCA Sección III 5550-1996](Veto%20municipal/TCA%20Sección%20III%205550-1996.md) | 1996-07-04 | Cartago | Con lugar (se acoge) | 950008320161CA |
 
-### Apelación contra acuerdos del Concejo (565)
+### Apelación contra acuerdos del Concejo (564)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
@@ -488,7 +488,6 @@ Total: 2071 · actualizado 2026-12-23
 | [TCA 1659-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%201659-2026.md) | 2026-03-16 | Osa | Sin lugar (se rechaza la medida cautelar) | 26-001026-1027-CA |
 | [TCA 519-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20519-2026.md) | 2026-01-26 | Mora | Otro | 250084701027CA |
 | [TCA 459-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20459-2026.md) | 2026-01-22 | Barva | Otro | 250079391027CA |
-| [TCA 419-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20419-2026.md) | 2026-01-21 | Santa Ana | Inadmisible | 230017921027CA |
 | [TCA 410-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20410-2026.md) | 2026-01-20 |  | Otro | 250081961027CA |
 | [TCA 11323-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%2011323-2025.md) | 2025-12-15 | Grecia | Con lugar (se acoge) | 240080181027CA |
 | [TCA 10028-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%2010028-2025.md) | 2025-10-21 |  | Con lugar (se acoge) | 190061831027CA |
@@ -1036,7 +1035,7 @@ Total: 2071 · actualizado 2026-12-23
 | [TCA Sección III 4518-1995](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%204518-1995.md) | 1995-10-27 | Montes de Oca | Con lugar (se acoge) | 940006570161CA |
 | [TCA Sección III 4449-1995](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%204449-1995.md) | 1995-10-09 |  | Otro | 940015090161CA |
 
-### Apelación contra actos del alcalde (55)
+### Apelación contra actos del alcalde (56)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
@@ -1047,6 +1046,7 @@ Total: 2071 · actualizado 2026-12-23
 | [TCA 5767-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%205767-2026.md) | 2026-08-20 | Alajuela | Inadmisible | 24-001979-1027-CA |
 | [TCA 2314-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%202314-2026.md) | 2026-04-16 | San José | Inadmisible | 26-001577-1027-CA |
 | [TCA 1674-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%201674-2026.md) | 2026-03-16 | Hojancha | Se anulan las dos resoluciones de la Alcaldía y se ordena resolver todos los agravios | 20-003885-1027-CA |
+| [TCA 342-2026](Apelación%20contra%20actos%20del%20alcalde/TCA%20342-2026.md) | 2026-01-16 | La Cruz | Inadmisible | 25-007585-1027-CA |
 | [TCA 4820-2025](Apelación%20contra%20actos%20del%20alcalde/TCA%204820-2025.md) | 2025-05-22 | Los Chiles | Mal elevado | 220007481027CA |
 | [TCA 7996-2024](Apelación%20contra%20actos%20del%20alcalde/TCA%207996-2024.md) | 2024-11-07 | Santa Cruz | Rechazo de plano | 240043951027CA |
 | [TCA 1423-2024](Apelación%20contra%20actos%20del%20alcalde/TCA%201423-2024.md) | 2024-03-07 | San Rafael | Otro | 220016001027CA |
@@ -1239,10 +1239,11 @@ Total: 2071 · actualizado 2026-12-23
 | [TCA Sección I 305-2005](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%20Sección%20I%20305-2005.md) | 2005-07-29 | Alajuela | Sin lugar (se rechaza o confirma) | 040003930161CA |
 | [TCA Sección II 144-1999](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%20Sección%20II%20144-1999.md) | 1999-04-29 | Limón | Con lugar (se acoge) | 950003960179CA |
 
-### Apelación por inadmisión (398)
+### Apelación por inadmisión (399)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
+| [TCA 419-2026](Apelación%20por%20inadmisión/TCA%20419-2026.md) | 2026-01-21 | Santa Ana | Inadmisible | 230017921027CA |
 | [TCA 2797-2024](Apelación%20por%20inadmisión/TCA%202797-2024.md) | 2024-04-29 | Carrillo | Otro | 220046681027CA |
 | [TCA Sección III 274-2023](Apelación%20por%20inadmisión/TCA%20Sección%20III%20274-2023.md) | 2023-06-29 | Heredia | Inadmisible | 210049101027CA |
 | [TCA Sección III 360-2022](Apelación%20por%20inadmisión/TCA%20Sección%20III%20360-2022.md) | 2022-08-08 | Tibás | Inadmisible | 200030161027CA |
