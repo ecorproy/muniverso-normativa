@@ -16,6 +16,8 @@ descriptores: "Medida cautelar dictada en jerarquía impropia municipal: es func
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1444213"
 descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+fondo: "Veto y recursos contra acuerdos"
+
 ---
 # Resolución N.° 424-2026 — Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda
 
