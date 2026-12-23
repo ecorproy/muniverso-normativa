@@ -262,6 +262,10 @@ def guardar(doc, tema):
         cuerpo,
         "",
     ])
+    # Nexus tiene a veces dos copias de la misma sentencia, una anonimizada y otra con los nombres: no se pisa la anonimizada.
+    previo = carpeta / nombre_archivo
+    if previo.exists() and re.search(r"\[?Nombre\s?\d", previo.read_text(encoding="utf-8")) and not re.search(r"\[?Nombre\s?\d", cuerpo):
+        return None
     (carpeta / nombre_archivo).write_text(md, encoding="utf-8")
     if raiz(despacho).startswith("Jurisprudencia contencioso"):   # el archivista la pone en su serie con su ficha
         return A.archivar_tca(carpeta / nombre_archivo).relative_to(RAIZ)
