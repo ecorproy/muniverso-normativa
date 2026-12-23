@@ -1,96 +1,239 @@
-# Muniverso — Normativa costarricense
+# Muniverso — Normativa y jurisprudencia costarricense
 
-Repositorio de normas y dictámenes en Markdown, cada uno con su ficha (número, nombre, estado, versión de SINALEVI, fecha y enlace oficial). Lo usa la app Muniverso.
+Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
+
+**17.124 documentos en 17 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
-- **Leyes y decretos nacionales/** (460 documentos): leyes, códigos, decretos ejecutivos y tratados, por materia.
-- **Leyes locales/** (108 documentos): leyes de patentes, impuestos municipales y licencias comerciales, por provincia y cantón.
-- **Reglamentos municipales/** (4311 documentos): reglamentos de cada municipalidad y concejo municipal de distrito, por provincia y cantón; los de federaciones, UNGL e IFAM van en «Entes intermunicipales».
-- **Jurisprudencia constitucional (Sala Constitucional)/**: sentencias de la Sala Constitucional bajadas de NexusPJ (texto anonimizado por el Poder Judicial), por tema.
-- **Jurisprudencia administrativa (PGR)/** (1945 documentos): dictámenes de la Procuraduría General de la República, por área temática.
+| Carpeta | Documentos | Contenido y criterio de orden |
+|---|---|---|
+| **Leyes y decretos nacionales/** | 692 | Leyes, códigos, decretos ejecutivos y tratados, por materia (18 carpetas). Fuente: SINALEVI. |
+| **Leyes locales/** | 99 | Leyes de patentes, impuestos municipales y licencias de un cantón, por provincia y cantón. Fuente: SINALEVI. |
+| **Reglamentos municipales/** | 4.945 | Reglamentos de cada municipalidad y concejo municipal de distrito, por provincia y cantón; los de federaciones, UNGL e IFAM van en «Entes intermunicipales». Fuente: SINALEVI. |
+| **Jurisprudencia administrativa (PGR)/** | 2.751 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Fuente: SINALEVI. |
+| **Criterios de la Contraloría (CGR)/** | 3.416 | Oficios y resoluciones de la Contraloría General de la República, por tipo documental. En «Criterios y pronunciamientos» la ficha trae el campo `clase` (criterio, rechazo o prevención, opinión sobre proyecto de ley, por revisar). |
+| **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
+| **Jurisprudencia contencioso administrativa (TCA)/** | 2.186 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), por serie. Las del jerarca impropio municipal van en seis series; lo que no es jerarquía impropia, en «Otros procesos contencioso-administrativos». Fuente: NexusPJ. |
+| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.424 | Sentencias de la Sala Constitucional, por tema de búsqueda o por proyecto. Fuente: NexusPJ. |
+| **Jurisprudencia de casación (Sala Primera)/** | 204 | Sentencias de la Sala Primera, por tema. Fuente: NexusPJ. |
+| **Jurisprudencia judicial (NexusPJ)/** | 480 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), por tema. Fuente: NexusPJ. |
+| **Jurisprudencia electoral (TSE)/** | 515 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, por serie y cargo. |
+| **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo. |
+| **Jurisprudencia penal juvenil (Tribunal de Apelación)/** | 1 | Una sentencia reunida para un proyecto de trabajo. |
+| **Jurisprudencia comparada/** | 20 | Sentencias de otros países, por país. |
+| **Práctica administrativa (Municipalidad de Escazú)/** | 329 | Criterios y proyectos de la Asesoría Jurídica de Escazú, anonimizados; no entran al índice de búsqueda. |
+| **Índices de precios para reajuste (2018-2026)/** | 22 | Series de índices oficiales (tablas y CSV) para el reajuste y la revisión de precios. |
+| **Documentos de contexto/** | 9 | Circulares, mociones y otros documentos de apoyo. |
 
-## Contenido
+`herramientas/` contiene los programas de descarga y clasificación, sus archivos de estado y pedidos, el catálogo de la app (`herramientas/app/catalogo.tsv.gz`) y el código del índice de búsqueda (`herramientas/cerebro/`).
+
+## Contenido por carpeta
 
 ### Leyes y decretos nacionales
 
-- Administrativo: 64
-- Agrario: 1
-- Ambiental: 30
-- Civil: 4
-- Comercial: 1
-- Constitucional: 45
-- Derechos humanos: 1
-- Electoral: 4
-- Familia: 3
-- Hacienda pública: 21
-- Internacional: 14
-- Laboral: 41
-- Municipal: 152
-- Penal: 14
-- Seguridad social: 9
-- Servicios públicos: 31
-- Social: 12
-- Tributario: 13
+- Administrativo: 166
+- Agrario: 13
+- Ambiental: 48
+- Civil: 9
+- Comercial: 27
+- Constitucional: 25
+- Derechos humanos: 14
+- Electoral: 8
+- Familia: 12
+- Hacienda pública: 22
+- Internacional: 31
+- Laboral: 47
+- Municipal: 61
+- Penal: 28
+- Seguridad social: 12
+- Servicios públicos: 67
+- Social: 67
+- Tributario: 35
 
 ### Leyes locales
 
-- Alajuela: 21
-- Cartago: 10
-- Guanacaste: 17
-- Heredia: 14
+- Alajuela: 18
+- Cartago: 9
+- Guanacaste: 14
+- Heredia: 13
 - Limón: 6
 - Puntarenas: 16
-- San José: 24
+- San José: 23
 
 ### Reglamentos municipales
 
-- Alajuela: 554
-- Cartago: 524
-- Entes intermunicipales: 113
-- Guanacaste: 375
-- Heredia: 575
-- Limón: 341
-- Puntarenas: 723
-- San José: 1106
+- Alajuela: 773
+- Cartago: 560
+- Entes intermunicipales: 114
+- Guanacaste: 527
+- Heredia: 604
+- Limón: 359
+- Puntarenas: 757
+- San José: 1.251
 
 ### Jurisprudencia administrativa (PGR)
 
-- 01 Autonomía y régimen municipal: 224
-- 02 Concejo Municipal: 99
-- 03 Alcaldía: 30
-- 04 Organización administrativa: 77
-- 05 Legalidad, reglamentos y procedimiento: 216
-- 06 Planificación y participación ciudadana: 39
-- 07 Presupuesto municipal: 62
-- 08 Tributación municipal: 127
-- 09 Contabilidad, tesorería y patrimonio: 61
-- 10 Contratación pública: 29
-- 11 Empleo público municipal: 430
-- 12 Servicios municipales: 37
-- 13 Gestión ambiental: 27
-- 14 Ordenamiento territorial y urbanismo: 144
-- 15 Infraestructura vial y obra pública: 51
-- 16 Catastro, valoración y bienes inmuebles: 29
-- 17 Licencias comerciales y desarrollo económico: 53
-- 18 Seguridad y gestión del riesgo: 24
-- 19 Desarrollo social, cultura y deporte: 43
-- 20 Control interno, probidad y transparencia: 105
-- 21 Gobierno digital y gestión documental: 38
+- 01 Autonomía y régimen municipal: 263
+- 02 Concejo Municipal: 182
+- 03 Alcaldía: 64
+- 04 Organización administrativa: 90
+- 05 Legalidad, reglamentos y procedimiento: 241
+- 06 Planificación y participación ciudadana: 38
+- 07 Presupuesto municipal: 67
+- 08 Tributación municipal: 152
+- 09 Contabilidad, tesorería y patrimonio: 74
+- 10 Contratación pública: 31
+- 11 Empleo público municipal: 504
+- 12 Servicios municipales: 43
+- 13 Gestión ambiental: 28
+- 14 Ordenamiento territorial y urbanismo: 208
+- 15 Infraestructura vial y obra pública: 70
+- 16 Catastro, valoración y bienes inmuebles: 52
+- 17 Licencias comerciales y desarrollo económico: 84
+- 18 Seguridad y gestión del riesgo: 36
+- 19 Desarrollo social, cultura y deporte: 65
+- 20 Control interno, probidad y transparencia: 119
+- 21 Gobierno digital y gestión documental: 40
+- 22 Empleo público (Ley Marco y Ley de Salarios): 196
+- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 74
+- 24 Ley 7789 (Empresa de Servicios Públicos de Heredia): 25
+- 25 Sector eléctrico: 5
+
+### Criterios de la Contraloría (CGR)
+
+- 07 Presupuesto municipal: 5
+- 11 Empleo público municipal: 1
+- 15 Infraestructura vial y obra pública: 1
+- 25 Sector eléctrico: 7
+- Contratación pública: 207
+- Criterios y pronunciamientos: 3.195
+
+### Jurisprudencia contencioso administrativa (TCA)
+
+- Apelación contra actos de funcionarios municipales: 138
+- Apelación contra actos del alcalde: 102
+- Apelación contra acuerdos del Concejo: 514
+- Apelación por inadmisión: 398
+- Contratación pública: 5
+- Empleo público (nombramiento, estabilidad y cese): 2
+- Jerarquía impropia municipal: 322
+- Medidas cautelares y competencia funcional: 1
+- Municipal: 32
+- Otros procesos contencioso-administrativos: 138
+- Potestad disciplinaria en el empleo público: 22
+- Reajuste de precios: 52
+- Responsabilidad administrativa en la Hacienda Pública: 3
+- Responsabilidad patrimonial del Estado: 2
+- Sistema eléctrico (expediente 25.942): 3
+- Veto municipal: 452
+
+### Jurisprudencia constitucional (Sala Constitucional)
+
+- Apelación contra actos de funcionarios municipales: 98
+- Apelación contra actos del alcalde: 84
+- Apelación contra acuerdos del Concejo: 69
+- Apelación por inadmisión: 30
+- Clorotalonil (Zona Norte de Cartago): 3
+- Colegios profesionales: 215
+- Debido proceso: 2
+- Educación: 3
+- Empleo público: 9
+- Honorarios profesionales: 1
+- Hábeas corpus: 2
+- Libertades públicas: 2
+- Municipal: 252
+- Municipalidad de Escazú: 99
+- Organización del Estado: 11
+- Paridad de género municipal: 69
+- Presupuesto 2027: 4
+- Reajuste de precios: 431
+- Referéndum: 3
+- Sistema eléctrico (expediente 25.942): 25
+- Veto municipal: 12
+
+### Jurisprudencia de casación (Sala Primera)
+
+- Apelación contra actos de funcionarios municipales: 18
+- Apelación contra actos del alcalde: 18
+- Apelación contra acuerdos del Concejo: 2
+- Apelación por inadmisión: 3
+- Cesión de créditos: 1
+- Contratación pública: 4
+- Jerarquía impropia municipal: 1
+- Laterales: 13
+- Municipal: 6
+- Municipalidad de Escazú: 10
+- Procedimiento administrativo sancionador: 17
+- Reajuste de precios: 104
+- Veto municipal: 7
+
+### Jurisprudencia judicial (NexusPJ)
+
+- Apelación contra actos de funcionarios municipales: 162
+- Apelación contra actos del alcalde: 15
+- Apelación contra acuerdos del Concejo: 5
+- Apelación por inadmisión: 72
+- Casación laboral: 6
+- Cesión de créditos: 4
+- Municipalidad de Escazú: 4
+- Penal - comunicabilidad de circunstancias: 1
+- Penal - concurso ideal: 30
+- Penal - concurso material: 14
+- Penal - dolo eventual: 3
+- Penal - error de tipo: 18
+- Penal - ne bis in idem: 7
+- Penal - prescripción de la acción: 18
+- Penal - prisión preventiva: 4
+- Potestad disciplinaria en el empleo público: 13
+- Reajuste de precios: 93
+- Relación laboral y servicios profesionales: 10
+- Veto municipal: 1
+
+### Jurisprudencia electoral (TSE)
+
+- Alcaldías: 2
+- Cancelación de credenciales: 329
+- Consultas e interpretaciones: 11
+- Declaratorias y sustituciones: 1
+- Demandas de nulidad: 1
+- Otros asuntos municipales: 11
+- Paridad de género: 67
+- Recursos contra resoluciones del TSE: 33
+- Recursos de amparo electoral: 31
+- Recursos de apelación electoral: 24
+- Violencia política: 5
 
 ## Criterios
 
-- Normas: última versión publicada en SINALEVI al momento de la descarga; se excluyen las derogadas y las reformas sueltas (cada norma base ya las incorpora).
-- Reglamentos municipales: cuando un cantón tiene dos reglamentos de la misma materia sin derogatoria expresa, rige el más reciente.
-- Dictámenes: texto completo tomado del SCIJ/SINALEVI; la ficha indica número, fecha, institución consultante y temas.
+- **Normas.** Se guarda la última versión publicada en SINALEVI al momento de la descarga; las reformas sueltas no se guardan porque cada norma base ya las incorpora. El campo `estado` reproduce lo que indica SINALEVI. De las 692 leyes y decretos nacionales, 633 figuran vigentes, 26 derogadas (se conservan como referencia histórica, marcadas en su ficha) y 33 no traen estado.
+- **Reglamentos municipales y leyes locales.** «Vigente» en la ficha significa que SINALEVI no marca la norma como derogada; no garantiza que sea la que rige. Cuando un cantón tiene dos reglamentos de la misma materia sin derogatoria expresa, rige el más reciente, y hay reglamentos cuya nota de encabezado avisa que fueron sustituidos: antes de citar uno, conviene leer esa nota.
+- **Un documento sin texto no se guarda.** Si SINALEVI solo ofrece el aviso «No hay artículos disponibles para mostrar» o «Texto no disponible», o devuelve el texto de otra norma, el pedido queda pendiente; nunca se rellena.
+- **Leyes con el mismo número.** `Ley N.md` es la norma principal; la homónima antigua lleva el año en el nombre («Ley 8 (1885) Código Fiscal»).
+- **Dictámenes y criterios.** Texto completo tomado de la fuente oficial; la ficha indica número, fecha (AAAA-MM-DD), consultante o institución y temas.
+- **Sentencias.** La subcarpeta es la serie o el tema de la búsqueda que trajo la sentencia. Una sentencia tiene un solo archivo; si sirve a otra serie, esta se anota en el campo `otras_series` de su ficha. El campo `fondo` y los archivos «Índice temático.md» indican los temas que la resolución desarrolla.
+- **Fechas.** El campo `fecha` va como AAAA-MM-DD. Los campos `fecha_norma` y `fecha_version` de las normas conservan el formato de SINALEVI (DD/MM/AAAA).
 
-## Actualización automática desde La Gaceta
+## Automatizaciones
 
-Todos los días a las 06:00 (hora de Costa Rica) el proceso `.github/workflows/gaceta-diaria.yml` lee La Gaceta y sus Alcances en el sitio de la Imprenta Nacional. Detecta las leyes sancionadas (`DECRETO LEGISLATIVO N.º …`) y las leyes que esas leyes reforman, adicionan o derogan, y baja de SINALEVI la versión vigente de cada una.
+Trece procesos de GitHub Actions (`.github/workflows/`) mantienen el acervo y escriben en `main`:
 
-- Si la ley ya está en el repositorio y SINALEVI tiene una versión más reciente, reemplaza el archivo.
-- Si no está, la agrega en `Leyes y decretos nacionales/<Materia>/Ley N.md`.
-- Si SINALEVI todavía no incorpora la ley o la reforma, la deja en `herramientas/leyes_pendientes.json` y la reintenta cada día, hasta por 15 días.
-- `herramientas/ultimo_informe.md` resume la última actualización.
+| Proceso | Cuándo corre | Qué trae |
+|---|---|---|
+| La Gaceta diaria | todos los días, 06:00 de Costa Rica | leyes nuevas o reformadas, desde SINALEVI |
+| Descargar normas pedidas | al cambiar `herramientas/pedidos_descarga.json` | leyes y decretos pedidos por número |
+| Descargar reglamentos municipales pedidos | al cambiar `herramientas/pedidos_reglamentos.json` | reglamentos municipales |
+| Explorar SINALEVI · Explorar reglamentos municipales | al cambiar sus archivos de exploración | listas de candidatos (no bajan documentos) |
+| Completar fechas de normas | al cambiar `herramientas/completar_fechas.json` | la fecha de normas que no la tienen |
+| Dictámenes de la PGR por norma · por lista | lunes y al cambiar sus pedidos | dictámenes de la PGR |
+| Documentos de la CGR | todos los días | oficios y resoluciones de la CGR |
+| Sentencias de NexusPJ por tema · Examen de Excelencia | cada hora | sentencias del Poder Judicial |
+| Resoluciones del TSE por tema · Aportes del TSE | todos los días · cada hora | resoluciones del TSE |
 
-También se puede ejecutar a mano desde la pestaña **Actions → La Gaceta diaria → Run workflow**. Las apps de Muniverso reciben los cambios con la sincronización normal de la biblioteca.
+La Gaceta diaria lee La Gaceta y sus Alcances en el sitio de la Imprenta Nacional, detecta las leyes sancionadas y las que esas leyes reforman, y baja de SINALEVI la versión vigente de cada una. Si la ley ya está y hay versión más reciente, reemplaza el archivo; si no está, la agrega en `Leyes y decretos nacionales/<Materia>/Ley N.md`; si SINALEVI aún no la incorpora, la deja en `herramientas/leyes_pendientes.json` y la reintenta hasta por 15 días. `herramientas/ultimo_informe.md` resume la última corrida.
+
+Los archivos de pedidos y de exploración de `herramientas/` disparan su proceso al subirse, en cualquier rama: no deben editarse en una rama de trabajo.
+
+## Catálogo de la app
+
+`herramientas/app/catalogo.tsv.gz` lista los documentos que la app puede abrir (todos menos la práctica administrativa interna). Se regenera con `python herramientas/app/generar_catalogo.py`, a partir de las fichas.
