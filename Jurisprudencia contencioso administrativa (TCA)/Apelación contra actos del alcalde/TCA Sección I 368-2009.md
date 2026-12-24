@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-449053"
 descargado: "2026-12-16"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Alcaldía; Concejo Municipal; Legalidad, reglamentos y procedimiento"
+fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Alcaldía; Legalidad, reglamentos y procedimiento"
 
 ---
 # Resolución N.° 368-2009 — Tribunal Contencioso Administrativo Sección I

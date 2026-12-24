@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1155226"
 descargado: "2026-12-08"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento; Alcaldía; Concejo Municipal"
+fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento; Concejo Municipal; Alcaldía"
 
 ---
 # Resolución N.° 27-2023 — Tribunal Contencioso Administrativo Sección III
