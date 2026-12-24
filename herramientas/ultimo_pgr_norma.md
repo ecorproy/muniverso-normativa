@@ -1,4 +1,4 @@
-# Dictámenes de la PGR por norma · 2026-12-21
+# Dictámenes de la PGR por norma · 2026-12-24
 
 Inventario: 1960 dictámenes. Bajados nuevos: 261. Ya estaban: 385. Descartados (no citan la norma): 1314. Pendientes: 0.
 
