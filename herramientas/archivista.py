@@ -411,7 +411,8 @@ def resultado_tca(pt):
 # Series ya ordenadas por ratio decidendi: la búsqueda no decide la carpeta. Lo nuevo entra a «Por clasificar» y se ubica
 # después de leerlo (ver «clasificacion» y «ratio» en la ficha).
 POR_CLASIFICAR = "Por clasificar"
-TCA_POR_RATIO = {"Apelación contra acuerdos del Concejo", "Veto municipal", "Jerarquía impropia municipal"}
+TCA_POR_RATIO = {"Apelación contra acuerdos del Concejo", "Veto municipal", "Jerarquía impropia municipal",
+                 "Apelación contra actos del alcalde", "Apelación contra actos de funcionarios municipales"}
 
 
 def carpeta_tca(serie):

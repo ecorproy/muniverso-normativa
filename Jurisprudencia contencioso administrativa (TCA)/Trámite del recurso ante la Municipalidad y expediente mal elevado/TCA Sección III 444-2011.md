@@ -1,0 +1,43 @@
+---
+numero: "2011-000444"
+nombre: "Tribunal Contencioso Administrativo Sección III, N.° 444-2011"
+ente_emisor: "Tribunal Contencioso Administrativo Sección III"
+tipo: "Sentencia"
+fecha: "2011-11-18"
+hora: "14:50"
+expediente: "110031931027CA"
+clase: "Recurso de apelación directa"
+redactor: "No indica redactor"
+materia: "Municipal (Apelación contra actos de funcionarios municipales)"
+serie: "Trámite del recurso ante la Municipalidad y expediente mal elevado"
+resultado: "Inadmisible"
+municipalidad: "Pérez Zeledón"
+descriptores: ""
+enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-528040"
+descargado: "2026-12-14"
+fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo; Alcaldía"
+sentido_del_fallo: "Inadmisible"
+ratio: "La apelación se presenta ante la Municipalidad, no directamente ante el Tribunal."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
+clasificacion_duda: "También podría ir a actos de trámite."
+---
+# Resolución N.° 444-2011 — Tribunal Contencioso Administrativo Sección III
+
+Exp.11-00 3193 -1027-CA.
+No. 444 -2011.-
+TRIBUNAL DE LO CONTENCIOSO ADMINISTRATIVO Y CIVIL DE HACIENDA. SECCIÓN TERCERA. II CIRCUITO JUDICIAL DE SAN JOSÉ. ANEXO A. Goicoechea, a las catorce horas cincuenta minutos del dieciocho de noviembre del dos mil once.
+Conoce este Tribuna, como jerarca impropio, del recurso de apelación directa , interpuest o por el señor Nombre102215 , mayor, ingeniero Nombre17783, soltero , vecino de Dirección11516 , , cédula de identidad número CED78119 , contra la resolución número RES-027-11-SPU, de las diez horas del ocho de abril del dos mil once , dictada por el Departamento de Planificación Urbana y Control Constructivo de la Municipalidad de Pérez Zeledón , se resuelve, y;
+CONSIDERANDO:
+I.- DE LOS HECHOS PROBADOS.- Para resolver, se tiene por acreditado lo siguiente: 1.) Que el señor Nombre102215 , realiza ante el órgano municipal la solicitud visado de fraccionamiento (folio s 29 al 32 ); 2.) Que el Departamento de Planificación Urbana y Control Constructivo de la Municipalidad de Pérez Zeledón, mediante resolución número RES-027-11-SPU, de las diez horas del ocho de abril del dos mil once, le rechaza la solicitud de pre-visado de planos (folios 33 al 36) ; 3.) Que ante tal denegatoria el señor Nombre102215 , formula los recursos de revocatoria y apelación (folios 37 al 41 ); 4.) Que el Departamento de Planificación Urbana y Control Constructivo, mediante resolución número RES-034-11-SPU, de las once horas ocho minutos del trece de mayo del dos mil once, rechaza el recurso de revocatoria y eleva el recurso de apelación ante el Alcalde Municipal (folios 42 al 52) ; y 5 .) Que el administrado interpone ante este Tribunal, mediante escrito de fecha cinco de junio del dos mil once, recurso de apelación directa contra la resolución número RES-027-11-SPU, de las diez horas del ocho de abril del dos mil once, dictada por el Departamento de Planificación Urbana y Control Constructivo de la Municipalidad de Pérez Zeledón (folios 13 al 16) .
+II.- DE LOS HECHOS NO PROBADOS.- De importancia para la resolución de este asunto, se tiene como no acreditado lo siguiente: 1.) Que el Alcalde Municipal de la Municipalidad de Pérez Zeledón, haya resuelto el recurso de apelación elevado por el Departamento de Planificación Urbana y Control Constructivo, interpuesto por el señor Nombre102215 contra la resolución número RES-027-11-SPU, de las diez horas del ocho de abril del dos mil once . No hay prueba al respecto.
+III.- DE LOS MOTIVOS DE LA APELACIÓN.- Los motivos de impugnación de l aquí recurrente, radican en: a) Que en fecha veinticuatro de marzo del dos mil once, me presenté ante la unidad de visado, Planificación Urbana y Control Constructivo, solicitud para que se concediera visado al plano a catastrar con número de recibido en el Catastro Nacional 1-2604359. b) Que el día siete de abril volví a presentarme con la colilla de recibido, y del cual indica la fecha de entrega para hacer el retiro de dicho plano y aun no estaba. c) En el día veintisiete de abril del dos mil once, dirijo carta al Lic. Luis Mendieta Escudero, Alcalde Municipal, para exigir respuesta y es hasta el día siguiente, veintiocho de este año, que me comunicaron, por medio del correo electrónico de la internet, del rechazo mediante la resolución administrativa RES-027-11-SPU. d) Que los entes estatales no tienen facultad para exigir requisitos fuera de los que estan establecidos por ley. En el caso de marras, aún cuando no se discute que las Municipalidades ostenten la potestad de dictar disposiciones relacionadas con la planificación urbana, lo cierto es que dicha facultad no es irrestricta, pues debe estar en armonía con el resto del ordenamiento jurídico vigente, en especial de las leyes de la República; y e) Nótese que el visado municipal básicamente constituye un "visto bueno", por medio del cual se analiza de forma muy general lo que se pretende hacer y no el fondo del asunto. La Municipalidad con base en esa información general lo otorgará o lo denegará. (Folio s 13 al 16 .)
+I V.- DE LA IMPROCEDENCIA DE LA APELACIÓN PLANTEADA.- La impugnación que se conoce no puede ser conocida por este Tribunal, en tanto se hace de manera directa y no ante el Alcalde, según lo ordenan los numerales 156 del Código Municipal y 190 inciso 2 del Código Procesal Contencioso Administrativo. Esa norma establece que: “ Una vez interpuesto el recurso de apelación, la municipalidad elevará los autos al conocimiento del Tribunal, previo emplazamiento a las partes y demás interesados, por el plazo de cinco días, quienes deberán señalar medio, lugar o forma para oir notificaciones, dentro del perímetro judicial respectivo. “ Por ello, resulta claro que no es posible eludir el trámite ante el municipio y acudir directamente a esta sede. La entidad local, antes de proceder al envío de los autos, debe verificar que la gestión cumpla con los requisitos mínimos -vgr., que se interpuso en tiempo y que cuestiona un acuerdo susceptible de impugnación-, y debe emplazar a las partes ante este órgano, con el objeto de que puedan ejercer una defensa plena de sus derechos e intereses, así como señalar lugar o medio para atender a las comunicaciones respectivas. Por otra parte, el artículo 161 del Código Municipal, establece el principio de que cuando la parte interesada opta por presentar sólo apelación y no la revocatoria -que es renunciable-, la Municipalidad siempre puede revocar su decisión, si es que estima procedentes las razones en que se funda el recurso. En criterio de este Juzgador, esa posibilidad la tienen tanto los órganos inferiores como el propio Concejo, así como el Alcalde en sus resoluciones, no obstante, de permitirse la interposición directa del recurso en este Tribunal, se le estaría vedando a la municipalidad la oportunidad de corregir su actuación, sin necesidad de acudir al jerarca impropio, lo que atenta incluso, contra los principios de celeridad y eficiencia de la actuación administrativa.- En este caso, la gestión se hizo directamente ante este Tribunal, por lo que en virtud de que en autos no consta que el órgano municipal haya hecho pronunciamiento sobre el recurso de apelación elevado por el Departamento de Planificación Urbana y Control Constructivo ante el Alcalde, lo procedente es devolver el legajo a la Municipalidad de Pérez Zeledón para que resuelva conforme a derecho, por los motivos expuestos, no queda más alternativa que rechazar la gestión y así se dispone. Remítase el legajo a la Municipalidad de origen, para que proceda según corresponda.
+V .- ACTO DE TRAMITE.- Analizada la documentación presentada ente este Tribunal el día veintiséis de setiembre del dos mil once, la cual se le asignó el expediente número 11-005457-1027-ca, de Nombre102215 contra la Municipalidad de Pérez Zeledón, nota este Juzgador que le corresponde a la solicitada bajo el expediente número 11-003193-1027-ca, de Nombre102215 contra la Municipalidad de Pérez Zeledón, ante tal situación, se procede a unir el expediente numero 11-005457-1027-ca al 11-003193-1027-ca, se ordena la refoliatura y su cancelación en el Sistema Informático de Gestión del expediente 11-005457-1027-ca.
+VI . - CONCLUSIONES.- En virtud de todo lo expuesto, estima este juzgador que la apelación formulada , es sustancialmente disconforme con el ordenamiento jurídico, por lo que se debe de rechaza r y así se dispone .
+POR TANTO:
+Se declara inadmisible la apelación directa formulada ante este Tribunal . Devuélvase el legajo a la Municipalidad de Origen, para que resuelva conforme a derecho. -
+
+Nombre102209
+Juez.-
