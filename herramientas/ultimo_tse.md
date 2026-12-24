@@ -1,2 +1,2 @@
 Pedidas 0 páginas · 0 resoluciones nuevas · en cola 0 · vistas 1677
-Guardadas por tema: {"Cancelación de credenciales": 327, "Recursos de amparo electoral": 28, "Otros asuntos municipales": 12, "Recursos contra resoluciones del TSE": 33, "Paridad de género": 64, "Violencia política": 5, "Consultas e interpretaciones": 8, "Recursos de apelación electoral": 27, "Alcaldías": 3, "Declaratorias y sustituciones": 1}
+Guardadas por tema: {"Cancelación de credenciales": 329, "Recursos de amparo electoral": 28, "Recursos contra resoluciones del TSE": 33, "Otros asuntos municipales": 11, "Paridad de género": 67, "Violencia política": 5, "Consultas e interpretaciones": 8, "Recursos de apelación electoral": 24, "Declaratorias y sustituciones": 1, "Alcaldías": 2}
