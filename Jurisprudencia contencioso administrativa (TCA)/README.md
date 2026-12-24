@@ -9,7 +9,7 @@ Total: 0 · actualizado 2026-12-24
 
 ## Sentencias ordenadas por ratio decidendi
 
-2434 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
+2462 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
 
 ### Acceso a la información pública (2)
 
@@ -2143,6 +2143,39 @@ Total: 0 · actualizado 2026-12-24
 | [TCA Sección III 7902-1998](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%207902-1998.md) | 1998-05-29 | Heredia | Sin lugar | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 5000-1996](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%205000-1996.md) | 1996-03-08 | Matina | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 4328-1995](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%204328-1995.md) | 1995-09-22 | Belén | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
+
+### Por clasificar (28)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [TCA 5578-2024](Por%20clasificar/TCA%205578-2024.md) | 2024-08-29 | Los Chiles | Rechazo de plano |  |
+| [TCA 5348-2024](Por%20clasificar/TCA%205348-2024.md) | 2024-08-20 | San José | Otro |  |
+| [TCA 4554-2024](Por%20clasificar/TCA%204554-2024.md) | 2024-07-15 | Acosta | Rechazo de plano |  |
+| [TCA 4516-2024](Por%20clasificar/TCA%204516-2024.md) | 2024-07-12 | Grecia | Inadmisible |  |
+| [TCA 4287-2024](Por%20clasificar/TCA%204287-2024.md) | 2024-07-03 | Abangares | Rechazo de plano |  |
+| [TCA 3642-2024](Por%20clasificar/TCA%203642-2024.md) | 2024-06-07 | Montes de Oro | Rechazo de plano |  |
+| [TCA 3333-2024](Por%20clasificar/TCA%203333-2024.md) | 2024-05-24 | Montes de Oro | Rechazo de plano |  |
+| [TCA 3067-2024](Por%20clasificar/TCA%203067-2024.md) | 2024-05-10 | La Cruz | Con lugar (se acoge) |  |
+| [TCA 2271-2024](Por%20clasificar/TCA%202271-2024.md) | 2024-04-08 | Quepos | Con lugar (se acoge) |  |
+| [TCA 1765-2024](Por%20clasificar/TCA%201765-2024.md) | 2024-03-21 | Quepos | Rechazo de plano |  |
+| [TCA 1263-2024](Por%20clasificar/TCA%201263-2024.md) | 2024-02-29 | Montes de Oca | Sin lugar (se rechaza o confirma) |  |
+| [TCA 1145-2024](Por%20clasificar/TCA%201145-2024.md) | 2024-02-23 | Los Chiles | Con lugar (se acoge) |  |
+| [TCA 326-2024](Por%20clasificar/TCA%20326-2024.md) | 2024-01-17 | Palmares | Rechazo de plano |  |
+| [TCA 5496-2023](Por%20clasificar/TCA%205496-2023.md) | 2023-11-17 | Vázquez de Coronado | Rechazo de plano |  |
+| [TCA 4411-2023](Por%20clasificar/TCA%204411-2023.md) | 2023-10-16 | Alajuela | Sin lugar (se rechaza o confirma) |  |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 342-2023](Por%20clasificar/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20342-2023.md) | 2023-08-10 | Cartago | Rechazo de plano |  |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 331-2023](Por%20clasificar/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20331-2023.md) | 2023-08-03 | Montes de Oca | Rechazo de plano |  |
+| [TCA Sección III 312-2022](Por%20clasificar/TCA%20Sección%20III%20312-2022.md) | 2022-07-12 | San José | Inadmisible |  |
+| [TCA Sección III 311-2022](Por%20clasificar/TCA%20Sección%20III%20311-2022.md) | 2022-07-12 | Desamparados | Inadmisible |  |
+| [TCA Sección III 301-2022](Por%20clasificar/TCA%20Sección%20III%20301-2022.md) | 2022-07-01 | Cartago | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 278-2022](Por%20clasificar/TCA%20Sección%20III%20278-2022.md) | 2022-06-21 | Talamanca | Otro |  |
+| [TCA Sección III 277-2022](Por%20clasificar/TCA%20Sección%20III%20277-2022.md) | 2022-06-21 | Osa | Inadmisible |  |
+| [TCA Sección III 263-2022](Por%20clasificar/TCA%20Sección%20III%20263-2022.md) | 2022-06-03 | Flores | Inadmisible |  |
+| [TCA Sección III 257-2022](Por%20clasificar/TCA%20Sección%20III%20257-2022.md) | 2022-06-02 | San Pablo | Otro |  |
+| [TCA Sección III 222-2022](Por%20clasificar/TCA%20Sección%20III%20222-2022.md) | 2022-05-23 | Desamparados | Inadmisible |  |
+| [TCA Sección III 216-2022](Por%20clasificar/TCA%20Sección%20III%20216-2022.md) | 2022-05-16 | La Unión | Inadmisible |  |
+| [TCA Sección III 212-2022](Por%20clasificar/TCA%20Sección%20III%20212-2022.md) | 2022-05-10 | Alajuela | Inadmisible |  |
+| [TCA Sección III 217-2022](Por%20clasificar/TCA%20Sección%20III%20217-2022.md) | 2022-03-16 | San Ramón | Inadmisible |  |
 
 ### Potestad disciplinaria en el empleo público (30)
 

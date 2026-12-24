@@ -1,28 +1,34 @@
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 7538-2025.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 5786-2025.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 5486-2025.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA 5578-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA 5348-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA 4554-2024.md
 (pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 6011-2026.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 4235-2026.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 4206-2026.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 4071-2026.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA 3274-2026.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA 4516-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA 4287-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA 3642-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA 3333-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA 3067-2024.md
 (pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 2358-2026.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 2218-2026.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 579-2026.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 453-2026.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 284-2026.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 11144-2025.md
-(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
-(salto «"jerarquía impropia municipal"» por: search: respondió 404)
-(salto «"jerarca impropio" AND municipal» por: search: no devolvió datos (posible verificación del sitio))
-(salto «"jerarca impropio" AND municipalidad» por: search: no devolvió datos (posible verificación del sitio))
-(salto «"jerarquía impropia" AND municipalidad» por: search: no devolvió datos (posible verificación del sitio))
-(salto «"jerárquico impropio" AND municipal» por: search: no devolvió datos (posible verificación del sitio))
-(salto «"concurso ideal"» por: search: no devolvió datos (posible verificación del sitio))
-(salto «"concurso ideal" AND "una sola acción"» por: search: no devolvió datos (posible verificación del sitio))
-(salto «"unidad de acción" AND "varios delitos"» por: search: no devolvió datos (posible verificación del sitio))
-
-Sentencias nuevas: 14
-Fin: el sitio no responde tras varios intentos: search: no devolvió datos (posible verificación del sitio)
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA 2271-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA 1765-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA 1263-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA 1145-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA 326-2024.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA 5496-2023.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA 4411-2023.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 342-2023.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 331-2023.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 312-2022.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 311-2022.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 301-2022.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 278-2022.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 277-2022.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 263-2022.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 257-2022.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 222-2022.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 216-2022.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 212-2022.md
+- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 217-2022.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
