@@ -133,21 +133,27 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ### Jurisprudencia constitucional (Sala Constitucional)
 
-La carpeta de lo que antes estaba en «Reajuste de precios» y en las seis de trámite municipal (apelaciones, veto y jerarquía impropia), «Municipalidad de Escazú», «Paridad de género municipal» y «Municipal» sigue la razón que decidió el caso; el campo `ratio` de la ficha la resume y `materia` conserva el trámite o el tema de búsqueda. Las sentencias en que la Municipalidad de Escazú es recurrida se reúnen por el campo `municipalidad: "Escazú"`.
+La carpeta de lo que antes estaba en «Reajuste de precios» y en las seis de trámite municipal (apelaciones, veto y jerarquía impropia), «Municipalidad de Escazú», «Paridad de género municipal», «Municipal» y «Colegios profesionales» sigue la razón que decidió el caso; el campo `ratio` de la ficha la resume y `materia` conserva el trámite o el tema de búsqueda. Las sentencias en que la Municipalidad de Escazú es recurrida se reúnen por el campo `municipalidad: "Escazú"`.
 
-- Admisibilidad del amparo - prevención incumplida: 4
-- Admisibilidad del amparo - reclamo abstracto sin lesión concreta: 1
+- Admisibilidad del amparo - acto consentido: 1
+- Admisibilidad del amparo - prevención incumplida: 5
+- Admisibilidad del amparo - reclamo abstracto sin lesión concreta: 6
 - Agua potable: 6
 - Ambiente y patrimonio: 14
-- Amparo contra resoluciones judiciales: 10
+- Amparo contra resoluciones judiciales: 11
 - Amparo prematuro o sin gestión previa ante la Administración: 6
-- Amparo suspendido por acción de inconstitucionalidad pendiente: 275
+- Amparo suspendido por acción de inconstitucionalidad pendiente: 277
 - Armas, paz y potestad reglamentaria: 5
 - Arrendamientos urbanos y suburbanos: 5
 - Autonomía municipal: 2
+- Autonomía universitaria: 1
 - Clorotalonil (Zona Norte de Cartago): 5
-- Colegios profesionales: 215
-- Competencia de la Sala - asuntos de legalidad ordinaria: 110
+- Colegios profesionales - colegiatura obligatoria: 20
+- Colegios profesionales - cuotas, timbres y fondos: 9
+- Colegios profesionales - potestad disciplinaria: 13
+- Colegios profesionales - requisitos y examen de incorporación: 13
+- Colegios profesionales - retiro de los agremiados: 5
+- Competencia de la Sala - asuntos de legalidad ordinaria: 173
 - Competencia de la Sala - cumplimiento y trámite ante el jerarca impropio: 19
 - Competencia de la Sala - demora administrativa ante la jurisdicción contencioso administrativa: 32
 - Competencia de la Sala - materia electoral ante el Tribunal Supremo de Elecciones: 5
@@ -155,18 +161,18 @@ La carpeta de lo que antes estaba en «Reajuste de precios» y en las seis de tr
 - Competencias constitucionales de los entes públicos: 2
 - Consulta previa a pueblos indígenas y tribales: 2
 - Contratación pública - equilibrio económico y reajuste de precios: 9
-- Contratación pública - principios y procedimientos: 5
-- Control de constitucionalidad - admisibilidad: 21
+- Contratación pública - principios y procedimientos: 7
+- Control de constitucionalidad - admisibilidad: 41
 - Convenciones colectivas: 6
-- Cosa juzgada y reiteración de gestiones: 10
-- Cumplimiento de sentencias y gestiones posteriores: 39
-- Debido proceso: 70
+- Cosa juzgada y reiteración de gestiones: 12
+- Cumplimiento de sentencias y gestiones posteriores: 43
+- Debido proceso: 73
 - Declaratoria de persona non grata: 2
-- Derecho a la educación: 4
+- Derecho a la educación: 5
 - Derecho a la salud: 6
 - Derecho a relacionarse por medios electrónicos con la Administración: 1
 - Derecho a un ambiente sano: 69
-- Derecho de petición y acceso a la información: 87
+- Derecho de petición y acceso a la información: 98
 - Derecho de rectificación o respuesta: 2
 - Derechos de las personas con discapacidad - accesibilidad: 5
 - Educación: 3
@@ -175,33 +181,37 @@ La carpeta de lo que antes estaba en «Reajuste de precios» y en las seis de tr
 - Elección popular - constitucionalidad: 7
 - Empleo público: 11
 - Empleo público - nombramiento, estabilidad y salario: 11
+- Función pública - probidad y prohibiciones: 2
 - Hábeas corpus: 3
-- Honorarios profesionales: 1
-- Igualdad y no discriminación: 3
+- Honorarios profesionales: 8
+- Igualdad y no discriminación: 4
 - Intangibilidad de los actos propios: 2
 - Jerarquía impropia municipal: 1
-- Justicia administrativa pronta y cumplida (demora en resolver): 118
+- Justicia administrativa pronta y cumplida (demora en resolver): 126
 - Justicia pronta y cumplida en sede judicial: 1
 - Legitimación del Alcalde ante la Sala: 2
-- Libertad de expresión e información: 3
-- Libertad de trabajo y de comercio: 2
+- Libertad de expresión e información: 6
+- Libertad de trabajo y de comercio: 6
 - Libertad personal: 4
 - Libertad religiosa y de culto: 1
 - Libertades públicas: 3
-- Licencias y actividades comerciales - potestad municipal: 4
+- Licencias y actividades comerciales - potestad municipal: 6
 - Normas atípicas en leyes de presupuesto: 1
+- Notariado - requisitos de la función: 2
 - Obras y servicios públicos - deber de actuar: 67
 - Organización del Estado: 18
 - Órganos colegiados - privacidad de las sesiones: 2
 - Paridad de género municipal: 19
+- Participación ciudadana en órganos municipales: 1
 - Participación ciudadana en planes reguladores y asuntos ambientales: 3
 - Patrimonio cultural: 7
 - Pensiones y jubilaciones: 1
+- Peritos judiciales - régimen y sanciones: 1
 - Planificación urbana y derecho de propiedad: 11
 - Policía municipal - creación y competencias: 2
 - Potestad disciplinaria en el empleo público: 1
 - Presupuesto 2027: 4
-- Procedimiento legislativo - consultas de constitucionalidad: 4
+- Procedimiento legislativo - consultas de constitucionalidad: 5
 - Propiedad intelectual: 4
 - Protección social de personas en condición de vulnerabilidad: 2
 - Publicidad de las sesiones municipales: 16
@@ -209,7 +219,9 @@ La carpeta de lo que antes estaba en «Reajuste de precios» y en las seis de tr
 - Referéndum: 3
 - Sistema eléctrico (expediente 25.942): 25
 - Terminación anticipada del amparo: 4
-- Tributos municipales - constitucionalidad: 5
+- Tributos municipales - constitucionalidad: 7
+- Tributos y contribuciones nacionales - constitucionalidad: 3
+- Tutela judicial - cobro y títulos ejecutivos: 1
 - Zona marítimo terrestre y dominio público: 4
 
 ### Jurisprudencia de casación (Sala Primera)

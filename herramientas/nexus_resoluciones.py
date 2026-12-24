@@ -290,7 +290,7 @@ POR_CLASIFICAR = "Por clasificar"
 POR_RATIO = {("Jurisprudencia constitucional (Sala Constitucional)", t) for t in (
     "Reajuste de precios", "Apelación contra actos de funcionarios municipales", "Apelación contra actos del alcalde",
     "Apelación contra acuerdos del Concejo", "Apelación por inadmisión", "Veto municipal", "Jerarquía impropia municipal",
-    "Municipalidad de Escazú", "Paridad de género municipal")}
+    "Municipalidad de Escazú", "Paridad de género municipal", "Colegios profesionales")}
 
 
 def carpeta_de(base, tema):
