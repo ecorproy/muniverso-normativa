@@ -14,6 +14,10 @@ descriptores: "047- Propiedad intelectual, TRIBUTARIO"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-81382"
 descargado: "2026-12-24"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Rechazo por el fondo"
+ratio: "El artículo 17 de la Ley 6683 solo indica quién fija la retribución por el uso de la obra: el titular del derecho; no roza los artículos 7, 33, 38, 39, 45, 47 ni 121."
+considerando_ratio: "II a V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 172-1995 — Sala Constitucional
 

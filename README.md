@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**19.114 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**19.141 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -14,8 +14,8 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Jurisprudencia administrativa (PGR)/** | 2.755 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Fuente: SINALEVI. |
 | **Criterios de la Contraloría (CGR)/** | 5.016 | Oficios y resoluciones de la Contraloría General de la República, por tipo documental. En «Criterios y pronunciamientos» la ficha trae el campo `clase` (criterio, rechazo o prevención, opinión sobre proyecto de ley, por revisar). |
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
-| **Jurisprudencia contencioso administrativa (TCA)/** | 2.377 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), por serie. Las del jerarca impropio municipal van en seis series; lo que no es jerarquía impropia, en «Otros procesos contencioso-administrativos». Fuente: NexusPJ. |
-| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.456 | Sentencias de la Sala Constitucional, por tema de búsqueda o por proyecto. Fuente: NexusPJ. |
+| **Jurisprudencia contencioso administrativa (TCA)/** | 2.396 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), por serie. Las del jerarca impropio municipal van en seis series; lo que no es jerarquía impropia, en «Otros procesos contencioso-administrativos». Fuente: NexusPJ. |
+| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.464 | Sentencias de la Sala Constitucional, por tema de búsqueda o por proyecto. Fuente: NexusPJ. |
 | **Jurisprudencia de casación (Sala Primera)/** | 207 | Sentencias de la Sala Primera, por tema. Fuente: NexusPJ. |
 | **Jurisprudencia judicial (NexusPJ)/** | 587 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), por tema. Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, por serie y cargo. |
@@ -116,11 +116,11 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 - Apelación contra actos de funcionarios municipales: 162
 - Apelación contra actos del alcalde: 104
-- Apelación contra acuerdos del Concejo: 568
+- Apelación contra acuerdos del Concejo: 583
 - Apelación por inadmisión: 400
 - Contratación pública: 5
 - Empleo público (nombramiento, estabilidad y cese): 2
-- Jerarquía impropia municipal: 398
+- Jerarquía impropia municipal: 425
 - Medidas cautelares y competencia funcional: 1
 - Municipal: 32
 - Otros procesos contencioso-administrativos: 138
@@ -129,7 +129,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Responsabilidad administrativa en la Hacienda Pública: 3
 - Responsabilidad patrimonial del Estado: 2
 - Sistema eléctrico (expediente 25.942): 3
-- Veto municipal: 461
+- Veto municipal: 462
 
 ### Jurisprudencia constitucional (Sala Constitucional)
 
@@ -155,7 +155,7 @@ La carpeta de lo que antes estaba en «Reajuste de precios» y en las seis de tr
 - Cumplimiento de sentencias y gestiones posteriores: 15
 - Debido proceso: 59
 - Declaratoria de persona non grata: 2
-- Derecho a la salud: 1
+- Derecho a la salud: 2
 - Derecho a un ambiente sano: 6
 - Derecho de petición y acceso a la información: 43
 - Educación: 3
@@ -170,19 +170,19 @@ La carpeta de lo que antes estaba en «Reajuste de precios» y en las seis de tr
 - Justicia administrativa pronta y cumplida (demora en resolver): 111
 - Justicia pronta y cumplida en sede judicial: 1
 - Legitimación del Alcalde ante la Sala: 2
-- Libertades públicas: 2
+- Libertades públicas: 3
 - Licencias y actividades comerciales - potestad municipal: 3
 - Municipal: 252
 - Municipalidad de Escazú: 99
 - Normas atípicas en leyes de presupuesto: 1
 - Obras y servicios públicos - deber de actuar: 5
-- Organización del Estado: 15
+- Organización del Estado: 18
 - Paridad de género municipal: 69
 - Pensiones y jubilaciones: 1
 - Planificación urbana y derecho de propiedad: 4
 - Potestad disciplinaria en el empleo público: 1
 - Presupuesto 2027: 4
-- Propiedad intelectual: 1
+- Propiedad intelectual: 4
 - Referéndum: 3
 - Sistema eléctrico (expediente 25.942): 25
 - Terminación anticipada del amparo: 3

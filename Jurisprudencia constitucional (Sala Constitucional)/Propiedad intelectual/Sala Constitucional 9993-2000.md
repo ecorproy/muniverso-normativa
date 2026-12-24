@@ -14,6 +14,10 @@ descriptores: "ASOCIACIÓN"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-132897"
 descargado: "2026-12-24"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Rechazo por el fondo"
+ratio: "La Ley 7686 es una interpretación auténtica válida: las asociaciones, y no solo las sociedades, pueden representar a los autores y recaudar sus derechos patrimoniales."
+considerando_ratio: "III y IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 9993-2000 — Sala Constitucional
 
