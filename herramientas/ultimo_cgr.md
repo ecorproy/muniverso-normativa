@@ -2,524 +2,527 @@
 
 Origen: Buscador de documentos de la CGR (https://cgrbuscador.cgr.go.cr/BuscadorWebCGR/buscar), exportación CSV.
 
-Bajados nuevos: 800. Total en el acervo (por SIGYD): 4216. Sin texto (escaneados): 16. Fallas: 1.
+Bajados nuevos: 800. Total en el acervo (por SIGYD): 5016. Sin texto (escaneados): 24. Fallas: 1.
 
 ## Búsquedas
 
 Facetas municipales en el buscador: 88
-- tipodocumento:CRITERIOS Y PRONUNCIAMIENTOS: 3705 en el buscador, 475 por bajar
-- tipodocumento:OFICIOS DE CARACTER PREVENTIVO: 3 en el buscador, 1 por bajar
-- tipodocumento:OPINIONES Y SUGESTIONES: 26 en el buscador, 25 por bajar
-- tipodocumento:NORMATIVA PARA ENTES FISCALIZADOS: 2 en el buscador, 1 por bajar
-- tipodocumento:GUIAS TECNICAS: 17 en el buscador, 16 por bajar
-- tipodocumento:OFICIO DE ASESORIA DE LA HACIENDA PUBLICA: 20 en el buscador, 19 por bajar
-- tipodocumento:DICTAMENES: 6 en el buscador, 3 por bajar
-- institucion:COMITE CANTONAL DE DEPORTE Y RECREACION DE CARTAGO: 65 en el buscador, 47 por bajar
-- institucion:COMITE CANTONAL DE DEPORTE Y RECREACION DE ESCAZU: 39 en el buscador, 14 por bajar
-- institucion:FEDERACION METROPOLITANA DE MUNICIPALIDADES DE SAN JOSE: 42 en el buscador, 41 por bajar
-- institucion:FEDERACION OCCIDENTAL DE MUNICIPALIDADES DE ALAJUELA: 29 en el buscador, 22 por bajar
-- institucion:INSTITUTO DE FOMENTO Y ASESORIA MUNICIPAL (IFAM): 129 en el buscador, 100 por bajar
-- institucion:MUNICIPALIDAD DE ABANGARES: 366 en el buscador, 338 por bajar
+- tipodocumento:CRITERIOS Y PRONUNCIAMIENTOS: 3705 en el buscador, 1 por bajar
+- tipodocumento:OFICIOS DE CARACTER PREVENTIVO: 3 en el buscador, 0 por bajar
+- tipodocumento:OPINIONES Y SUGESTIONES: 26 en el buscador, 0 por bajar
+- tipodocumento:NORMATIVA PARA ENTES FISCALIZADOS: 2 en el buscador, 0 por bajar
+- tipodocumento:GUIAS TECNICAS: 17 en el buscador, 0 por bajar
+- tipodocumento:OFICIO DE ASESORIA DE LA HACIENDA PUBLICA: 20 en el buscador, 0 por bajar
+- tipodocumento:DICTAMENES: 6 en el buscador, 0 por bajar
+- institucion:COMITE CANTONAL DE DEPORTE Y RECREACION DE CARTAGO: 65 en el buscador, 0 por bajar
+- institucion:COMITE CANTONAL DE DEPORTE Y RECREACION DE ESCAZU: 39 en el buscador, 0 por bajar
+- institucion:FEDERACION METROPOLITANA DE MUNICIPALIDADES DE SAN JOSE: 42 en el buscador, 0 por bajar
+- institucion:FEDERACION OCCIDENTAL DE MUNICIPALIDADES DE ALAJUELA: 29 en el buscador, 0 por bajar
+- institucion:INSTITUTO DE FOMENTO Y ASESORIA MUNICIPAL (IFAM): 129 en el buscador, 0 por bajar
+- institucion:MUNICIPALIDAD DE ABANGARES: 366 en el buscador, 296 por bajar
+- institucion:MUNICIPALIDAD DE ACOSTA: 97 en el buscador, 74 por bajar
+- institucion:MUNICIPALIDAD DE ALAJUELA: 346 en el buscador, 270 por bajar
+- institucion:MUNICIPALIDAD DE ALAJUELITA: 222 en el buscador, 212 por bajar
 
 ## Nuevos
 
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1435 (13853)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0398 (13455)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1319 (13452)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-DEC-4995-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1395 (13401)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR SIGYD_D_2025016208.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1386 (13353)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1307 (13338)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-GOB-0341 (13266)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1293 (13220)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1339 (13068)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CIU-0296 (12577)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-IAF-0185-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1269 (12680)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1333 (12652)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1267 (12640)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1304 (12484)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DCP-0175 (12413)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1299 (12410)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR R-DC-083-2018.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1251 (12187)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1228 (12063)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1219 (11939)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CAP-1098 (11935)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CAP-1092 (11712)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0333 (11689)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1179 (11606)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1085 (11507)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1154 (11420)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1142 (11354)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR SIGYD_D_2025013644.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DCP-0156 (11293)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1049 (11227)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1095 (11014)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0290 (10888)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1068 (10864)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-BIS-0343 (10760)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1045 (10742)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1041 (10713)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1033 (10673)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1021 (10615)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-BIS-0329 (10482)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0938 (10418)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0967 (10254)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0966 (10251)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0960 (10228)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0956 (10207)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0945 (10090)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0940 (10062)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0934 (10049)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CAP-0934 (09880)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0916 (9875)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0223 (09836)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0864 (09820)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0905 (9831)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0875 (9594)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0855 (09559)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0857 (9492)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0855 (09483)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CIU-0186 (09445)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0842 (9424)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0839 (9409)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0837 (09403)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0828 (09363)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-GOB-0259 (09364)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0207 (09307)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0831 (09299)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0818 (9279)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0206 (09277)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0205 (09269)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0806 (9198)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0816 (09203)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0800 (9180)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CAP-0885 (08991)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0184 (08908)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0718 (08905)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0183 (08898)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0182 (08891)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-BIS-0246 (08813)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-BIS-0244 (08773)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0176 (08750)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0750 (08725)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0745 (8617)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CIU-0159 (08608)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0743 (008606)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0742 (8603)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0173 (08570)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0671-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0169-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0665 (08507)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0723 (8457)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0655 (08421)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0163-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0658 (8076)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0650 (8015)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CAP-0818 (07874)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0609 (07861)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0153 (07678)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-BIS-0212 (20830)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-BIS-0211 (07638)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0583 (7561)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0582 (7557)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0590 (07604)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0586 (07532)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0562 (07465)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0578 (07410)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0545 (07320)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0538 (07272)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0138 (07125)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-GOB-0168 (07064)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0505 (07027)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0498 (7006)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0488 (06912)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0485 (6884)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DC-0197 (6872)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0475 (6851)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0473 (6847)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0125 (03999)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0519 (03987)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0512 (03930)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DCP-0056 (03897)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0422 (3769)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CIU-0096 (03699)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CAP-0712 (03436)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0366 (03300)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0348 (3122)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-IAF-0073-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0335 (3068)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-GOB-0107 (02936)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0308 (02823)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0354 (02723)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0285 (002604)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0083 (02571)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-GOB-0086 (02494)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0258 (2325)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0256 (2288)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0249 (02277)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CAP-0654 (02200)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0234 (02123)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0235 (02124)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-DEC-0296-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0227 (2092)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0224 (2086)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0193 (1880)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0219 (01840)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0217 (01835)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0050 (01766)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0049 (01765)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0158 (1678)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0206 (01640)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0019 (00658)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DCP-0020 (00657)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CIU-0009 (00403)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0042 (318)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0035 (0178)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0034 (171)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DC-0197 (122)-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-2212 (18212)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-2211 (18206)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-2208 (18186)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-2205 (18169)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-2203 (18160)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-DEC-5248 (18123)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-2198 (18007)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-2196 (18003)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-2153 (17470)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-IAF-0218 (17424)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1835 (17376)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-2114 (17247)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0681 (17071)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-2091 (17067)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-2090 (17066)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-2089 (17065)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-IAF-0209 (16972)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-IAF-0208 (16958)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-2078 (16893)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1792 (16517)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1788 (16477)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1780 (16402)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-2045 (16394)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-2029 (16289)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-2028 (16288)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1757 (16251)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0649 (16195)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1992 (15975)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1713 (15951)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1986 (15934)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1972 (15814)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CIU-0492 (15532)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1936 (15478)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1928 (15417)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1922 (15380)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1924 (15397)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1625 (15327)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0624 (15288)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1914 (15238)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1610 (15237)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-FIP-0461 (15123)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-IAF-0182 (15064)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-IAF-0181 (15054)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1886 (14980)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1863 (14853)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1851 (14804)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1534 (14057)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1828 (14009)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-FIP-0431 (13890)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1822 (13877)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1816 (13805)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1815 (13804)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0605 (13761)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1799-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CAP-1641 (13586)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1803 (13624)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1785 (13504)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1784 (13484)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1399 (13358)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CAP-1638 (13343)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-DEC-3456-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-IAF-0168 (13234)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1766 (13363)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DCP-0202 (13110)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1727 (13055)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-GOB-0422 (12946)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1363 (12892)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1703 (12799)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-IAF-0163 (12778)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1694 (12737)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1692 (12719)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1669 (12562)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR Oficio 12515-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-GOB-0405 (12498)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1294 (12450)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-GOB-0403 (12431)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CAP-1592 (12410)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1285 (12422)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1649 (12332)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1270 (12323)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1645 (12128)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1644 (12125)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1641-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1626 (11920)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-BIS-0542 (11802)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1607 (11712)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1594 (11580)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR R-DC-00023-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1566 (11372)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1556 (11279)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1553 (11276)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1552 (11272)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1543 (11210)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1542 (11207)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1524 (11074)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DCP-0176 (11051)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-IAF-0147 (10989)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1492 (10886)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1489 (10886)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1483 (10834)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1480 (10830)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1479 (10826)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-BIS-0515-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1477 (10823)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1475 (10811)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1097 (10775)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1473 (10792)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-IAF-0145 (10687)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1455 (10677)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1451 (10666)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-GOB-0366 (10469)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1429 (10145)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-IAF-0141 (10093)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CIU-0310 (0020)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CAP-1132 (10091)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1422 (10081)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1419 (10059)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1411 (9992)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1410 (9985)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DCP-0167 (03305)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1395 (9879)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-GOB-0358 (09844)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CIU-0299 (09753)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-GOB-0356 (09763)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1380 (9821)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1379 (9796)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1368 (9742)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1046 (09744)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1367 (9741)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1365 (9737)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1364 (9732)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1359 (9702)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DCP-0159 (9665)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1354 (9655)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR R-OFIC-1504-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0979 (09323)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0980 (09344)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-IAF-0129 (09724)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1323 (9248)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1397 (9206)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1308 (9165)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1310 (9178)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR R-OFIC-1504-2026 SIGYD_D_2026011365.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1285 (9027)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1272 (8933)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1265 (08889)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CAP-1053 (08814)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR Oficio 8771-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1247 (8769)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-BIS-0344 (08691)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1242 (8680)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1240 (08678)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-IAF-0124 (08617)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-IAF-0123 (08607)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1226 (08590)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1201 (8414)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-GOB-0292 (08391)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0877 (08355)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1187 (8319)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1175 (8221)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CAP-0981 (08181)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1152 (7965)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1149 (7957)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0851 (07951)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1146 (07949)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR R-DC-00023-2026 SIGYD_D_2026009933.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1137 (7885)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1131 (07858)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1129 (07849)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1128 (07845)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1122 (7775)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1118 (7766)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0294 (07765)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0823 (07703)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1104 (07675)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DCP-0131 (07269)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1093 (7253)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1089 (7231)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1086 (7216)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-BIS-0298 (07211)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-DEC-1953 (06912)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1064 (7051)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0729 (06962)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0703 (06662)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1029 (6780)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1024 (6742)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1025 (6747)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1021 (6720)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1020 (6704)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-1018 (6689)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0699 (06634)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0997 (6508)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0689 (06440)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0986 (6422)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0961 (6228)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0959 (6225)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0957 (6222)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-IAF-0095 (06183)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0949 (6162)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0943 (6097)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR R-DC-0197-2011.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0933 (6038)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0932 (6036)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0929 (6014)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0604 (05885)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0598 (05876)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0595 (05833)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CAP-0592 (05828)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0895 (5790)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0888 (5762)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DCP-0111 (05760)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0878 (5685)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-IAF-0088 (5694)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0866 (5596)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0867 (5597)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0857 (5537)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0566 (05526)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0848 (5476)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0842 (5423)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0839 (5404)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0556 (05390)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0827 (5301)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0814 (5176)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0840 (05147)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0792 (5091)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0533 (05079)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0771 (4928)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0761 (4866)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0752 (4829)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0751 (4823)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0746 (4801)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0745 (4799)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0738 (4762)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0519 (04756)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DCP-0089 (04708)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0716 (03439)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0693 (4543)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-FIP-0136 (04541)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0485 (04492)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DCP-0076 (04431)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-GOB-0154 (04426)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0671 (4419)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0670 (4418)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0451 (04286)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0134 (04275)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0647 (03933)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0637 (03848)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0608 (3713)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0431 (03696)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0427 (03652)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0589 (3623)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0560 (3449)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0557 (03439)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR R-DC-0123-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0551 (3381)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0539 (3330)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0534 (3308)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0519 (3109)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-IAF-0073-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0473 (2793)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-IAF-0071 (02781)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0306 (02751)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0465 (02758)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0463 (02752)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0453 (2705)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0084 (02692)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0443 (2662)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0426 (02587)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0425 (02585)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0424 (2582)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0294 (02542)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0416 (2522)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CIU-0101 (02443)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0289 (02469)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0394 (2358)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0391 (02259)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0278 (02245)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0383 (2233)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0376 (2193)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-IAF-0063 (02106)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0270 (02020)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0265 (01908)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CAP-0112 (01904)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0259 (01840)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0306 (1790)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0249 (01717)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-GOB-0058 (01616)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0239 (01557)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0274 (01582)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0270 (1573)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0056 (01419)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0248 (1386)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0240 (1297)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0239 (1290)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0227 (1221)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0214 (1082)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CAP-0069 (01068)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0198 (01027)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0190 (986)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0182 (00953)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0180 (00950)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0097 (00783)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0128 (752)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0120 (711)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0091 (00714)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR R-DC-0197-2011 SIGYD_D_2026000875.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0098 (00572)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0097 (00563)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOS-0038 (00521)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0091 (00512)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0875 (403)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0056 (00287)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0018 (00282)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0047 (238)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0014 (00240)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0030 (00149)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DJ-0002 (00009)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-1574 (14970)-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-BIS-OS-00001-2026.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CAP-OS-00001-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-GOB-OS-00001-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-FIP-OS-00001-2025.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CAP-OS-00001-2024.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-OS-00001-2024.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-FIP-OS-00001-2023.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-OS-00001-2023.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-CAP-OS-00001-2023.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-FIP-OS-00002-2022.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-FIP-OS-00003-2022.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-FIP-OS-00001-2022.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR Oficio 2008-2021.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-AE-OS-00002-2021.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-AE-OS-00001-2021.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SOC-OS-00001 (2018)-2020.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-PG-OS-00001-2020.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR SIGYD_D_2020002009.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR SIGYD_D_2020002010.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SAF-OS-00001 (2000)-2019.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR SIGYD_D_2019006060.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR SIGYD_D_2019001730.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR SIGYD_D_2018021500.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-SAF-OS-00001-2018.md
-- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR SIGYD_D_2017015617.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-CAP-3146 (18704)-2022.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-2111 (18215)-2022.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-2103 (18114)-2022.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-CAP-1873 (10116)-2022.md
+- Criterios de la Contraloría (CGR)/Auditoría interna/CGR DFOE-LOC-0138 (01246)-2022.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1549 (22840)-2021.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-CAP-1039 (21303)-2021.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-0851 (14460)-2021.md
+- Criterios de la Contraloría (CGR)/Auditoría interna/CGR DFOE-LOC-0358 (08950)-2021.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-00635-2021.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-SGP-00001-2021.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-00512-2021.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR DCA-1652 (06085)-2021.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-0514 (05400)-2021.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-2337 (19197)-2020.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-1876 (15370)-2020.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1445 (11579)-2020.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-SGP-00002-2020.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1444 (11578)-2020.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1443 (11577)-2020.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1442 (11576)-2020.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1441 (11575)-2020.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1440 (11574)-2020.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1439 (11573)-2020.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1438 (11572)-2020.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1437 (11571)-2020.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1436 (11570)-2020.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1435 (11569)-2020.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1434 (11568)-2020.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1433 (11567)-2020.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1431 (11565)-2020.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1432 (11566)-2020.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-0606 (05616)-2020.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-0383 (03876)-2020.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-2234 (19855)-2019.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-1896 (16558)-2019.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-1556 (13042)-2019.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR DCA-2594 (10457)-2019.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR DCA-2547 (10285)-2019.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-0651-2019.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-0385-2019.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-0466 (05450)-2019.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-1736 (17422)-2018.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-1524 (14545)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-IF-00006-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0910 (10594)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0911 (10595)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0912 (10596)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0909 (10593)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0913 (10597)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0908 (10592)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0915 (10599)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0907 (10591)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0916 (10600)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0917 (10602)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0906 (10589)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0905 (10588)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0921 (10606)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0920 (10605)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0919 (10604)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0918 (10603)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0904 (10587)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0903 (10586)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0902 (10585)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0901 (10584)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0900 (10583)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0899 (10582)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0898 (10581)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0897 (10580)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0896 (10579)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0895 (10578)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0894 (10577)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0893 (10576)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0892 (10575)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0891 (10574)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0890 (10573)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0889 (10572)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0888 (10571)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0887 (10570)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0886 (10569)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0885 (10568)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0884 (10567)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0883 (10566)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0882 (10565)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0881 (10564)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0880 (10563)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0879 (10562)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0878 (10561)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0877 (10560)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0876 (10559)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0875 (10558)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0874 (10557)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0873 (10556)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0872 (10555)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0871 (10554)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0870 (10553)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0869 (10552)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0868 (10551)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0867 (10550)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0866 (10549)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0865 (10548)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0864 (10547)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0863 (10546)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0914 (10598)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0860 (10543)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0861 (10544)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0862 (10545)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0954 (10664)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0955 (10665)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0956 (10666)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0957 (10667)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0958 (10668)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0959 (10669)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0960 (10670)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0961 (10671)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0962 (10672)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0963 (10673)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0964 (10674)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0965 (10675)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0966 (10676)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0967 (10677)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0968 (10678)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0969 (10679)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0970 (10680)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0971 (10681)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0972 (10682)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0973 (10683)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0974 (10684)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0975 (10685)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0976 (10686)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0977 (10687)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0978 (10688)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0979 (10689)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0980 (10690)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0981 (10691)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0982 (10692)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0983 (10693)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0984 (10694)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0985 (10695)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0986 (10696)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0987 (10697)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0988 (10698)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0989 (10699)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0990 (10700)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0991 (10701)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0992 (10702)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0993 (10703)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0994 (10704)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0995 (10705)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0996 (10706)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0997 (10707)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0998 (10708)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0999 (10709)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0953 (10663)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1000 (10710)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0952 (10662)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1021 (10731)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1001 (10711)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1002 (10712)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1003 (10713)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1004 (10714)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1005 (10715)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1006 (10716)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1007 (10717)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0951 (10661)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1008 (10718)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1009 (10719)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1010 (10720)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1011 (10721)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0950 (10660)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1012 (10722)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1013 (10723)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0949 (10659)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1014 (10724)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1015 (10725)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1016 (10726)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0948 (10658)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1017 (10727)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1018 (10728)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0947 (10657)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1019 (10729)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-1020 (10730)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01022 (10732)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01023 (10733)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01024 (10734)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0946 (10656)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01025 (10735)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01026 (10736)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01027 (10737)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0945 (10655)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01028 (10738)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01029 (10739)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01030 (10740)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01031 (10741)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01032 (10742)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0944 (10654)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01033 (10743)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01034 (10744)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01035 (10745)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0943 (10653)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01036 (10746)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01037 (10747)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0942 (10652)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01038 (10748)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0941 (10651)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01039 (10749)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01040 (10750)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01041 (10751)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01042 (10752)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01045 (10755)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01047 (10757)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01043 (10753)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01044 (10754)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01046 (10756)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01048 (10758)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01049 (10759)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01050 (10760)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01052 (10762)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01055 (10765)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01051 (10761)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01053 (10763)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01054 (10764)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01056 (10766)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01057 (10767)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01058 (10768)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01059 (10769)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01060 (10770)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01061 (10771)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01062 (10772)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01062 (10772)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01064 (10774)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01065 (10775)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0927 (10612)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01066 (10776)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01067 (10777)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01068 (10778)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01071 (10781)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01073 (10783)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01074 (10784)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01075 (10785)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01077 (10787)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01078 (10788)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01080 (10790)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0928 (10613)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01076 (10786)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01079 (10789)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01081 (10791)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01082 (10792)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01083 (10793)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01084 (10794)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0930 (10616)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01085 (10795)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01086 (10796)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01087 (10797)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01088 (10798)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01089 (10799)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01090 (10800)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01091 (10801)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01092 (10802)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01093 (10803)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01094 (10804)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01095 (10805)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01096 (10806)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01097 (10807)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0931 (10617)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0932 (10640)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0933 (10641)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01069 (10779)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0934 (10643)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01070 (10780)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-01072 (10782)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0935 (10644)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0936 (10645)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0937 (10646)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0938 (10647)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0939 (10648)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0940 (10650)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0926 (10611)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0925 (10610)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0929 (10615)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0924 (10609)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0922 (10607)-2018.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0923 (10608)-2018.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-0468 (06282)-2018.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-1215 (15977)-2017.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-0930 (13582)-2017.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR DCA-2082 (10718)-2017.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-0397-2017.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-0406 (05597)-2017.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1651 (15541)-2026.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1274 (12331)-2026.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1273 (12330)-2026.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-2298 (23817)-2025.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1899 (17880)-2025.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1303 (13285)-2025.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-00156-2025.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-CAP-0554 (1480)-2025.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1917 (21118)-2024.md
+- Criterios de la Contraloría (CGR)/Auditoría interna/CGR DFOE-LOC-1895 (20982)-2024.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1695 (19484)-2024.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1638 (18973)-2024.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1584-2024.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-SEM-1891 (1709)-2024.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1222 (14040)-2024.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-1191 (13718)-2024.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-1190 (13716)-2024.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-IAD-00020-2024.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-CAP-1392 (10409)-2024.md
+- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0534 (07095)-2024.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-CAP-0501 (3116)-2024.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-0223 (01996)-2024.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-SICOP-01599-2023.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-CAP-3116 (18123)-2023.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-2037 (15400)-2023.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-SEM-1884 (15097)-2023.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1745 (13614)-2023.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-1546 (12196)-2023.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1382 (10306)-2023.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-CAP-0701 (4479)-2023.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-2353 (22303)-2022.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-CAP-3167 (18725)-2022.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-1858 (15771)-2022.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-1859 (15772)-2022.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-1857 (15770)-2022.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-IF-00021 (2022)-2022.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-IF-00020 (2022)-2022.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1822 (15522)-2022.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1154 (11721)-2022.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-CAP-1972 (10215)-2022.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-0657 (08058)-2022.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-0691 (08099)-2022.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-CAP-1216 (5830)-2022.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR DFOE-LOC-0127-2022.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1525 (22656)-2021.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-CAP-1040 (21304)-2021.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-SOS-0452 (18483)-2021.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1026 (15772)-2021.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-SGP-00003 (2021)-2021.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-0931 (15172)-2021.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-0169 (07577)-2021.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR Oficio 2020-2021.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-DL-0517 (5422)-2021.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-2425 (19817)-2020.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-2021 (16495)-2020.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-0915 (07795)-2020.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR DCA-1298 (05381)-2020.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR DCA-0805 (03489)-2020.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR DCA-4824 (20340)-2019.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR DFOE-DL-2120 (19270)-2019.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-2102 (18894)-2019.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-1695 (14594)-2019.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-0827 (08303)-2019.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-0100-2019.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-1212-2018.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-1762 (17750)-2018.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-1756 (17608)-2018.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-1591 (15136)-2018.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-0635 (07761)-2018.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-1253 (16429)-2017.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-1226 (16092)-2017.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-1023 (14433)-2017.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-0871-2017.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-DL-0372 (05182)-2017.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1972 (18119)-2026.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1845 (17512)-2026.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-02204-2026.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1698 (15871)-2026.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-01972-2026.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-01966-2026.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-01931-2026.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1601 (15175)-2026.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1591 (15077)-2026.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1589 (15068)-2026.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1587 (15063)-2026.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1586 (15062)-2026.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1585 (15084)-2026.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-01836-2026.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1275 (12391)-2026.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-01637-2026.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-01513-2026.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1159 (11364)-2026.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-01477-2026.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-01418-2026.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-01364-2026.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-SGP-00001-2026.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-01212-2026.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-00910-2026.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-00891-2026.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-00840-2026.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-00794-2026.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-2364 (24295)-2025.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-2363 (24293)-2025.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-02333-2025.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-02309-2025.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-2164 (22764)-2025.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-02120-2025.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-02118-2025.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-02079-2025.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-01995-2025.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1908 (17956)-2025.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1907 (17954)-2025.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-SGP-00003-2025.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-01452-2025.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-CIU-0334 (13415)-2025.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-1070 (11343)-2025.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-1069 (11341)-2025.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-1068 (11340)-2025.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-IAD-00004-2025.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-0908 (10259)-2025.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-0890 (10046)-2025.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-00606-2025.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-00596-2025.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-00583-2025.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-00440-2025.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-CAP-0468 (1394)-2025.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-00145-2025.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-00120-2025.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-00140-2025.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-00060-2025.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1971 (21432)-2024.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1883 (20943)-2024.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1886 (20947)-2024.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1831 (20628)-2024.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-01950-2024.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-FIP-0911 (19571)-2024.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-FIP-0910 (19570)-2024.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-FIP-0912 (19572)-2024.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-01809-2024.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-01699-2024.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-SOS-0702 (17888)-2024.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-SEM-1890 (1710)-2024.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-GOB-0507 (17682)-2024.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-01571-2024.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-01528-2024.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1307 (14977)-2024.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1303 (14950)-2024.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-01309-2024.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-01171-2024.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-1075 (12278)-2024.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-1074 (12275)-2024.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-1073 (12273)-2024.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-IAD-00017-2024.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-01055-2024.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-00988-2024.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-00811-2024.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-0692 (08326)-2024.md
+- Criterios de la Contraloría (CGR)/Criterios y pronunciamientos/CGR DFOE-LOC-0535 (07096)-2024.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-CAP-0502 (3117)-2024.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-00558-2024.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCP-SICOP-00262-2024.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-2482 (18674)-2023.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-CAP-3117 (18124)-2023.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-SICOP-01495-2023.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-SICOP-01319-2023.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-2002 (15019)-2023.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-1547 (12197)-2023.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-IAD-00014-2023.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-IAD-00013-2023.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-1406 (10553)-2023.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-1407 (10554)-2023.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-1403 (10549)-2023.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1350 (09991)-2023.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-SICOP-00795-2023.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-SICOP-00601-2023.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR DCA-0277 (05169)-2023.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-CAP-0842 (4620)-2023.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-SICOP-00412-2023.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-SICOP-00338-2023.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-SICOP-00129-2023.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-SICOP-00106-2023.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-SICOP-00078-2023.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-SICOP-00046-2023.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-SICOP-00650-2022.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-2380 (22474)-2022.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-2372 (22459)-2022.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-CAP-3272 (18834)-2022.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-SICOP-00433-2022.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-SICOP-00372-2022.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1818 (15504)-2022.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-SICOP-00340-2022.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-00724-2022.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-SICOP-00290-2022.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-00696-2022.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-00694-2022.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-00680-2022.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR DCA-2204 (12617)-2022.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-IF-00013 (2022)-2022.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-1162 (11757)-2022.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-1160 (11755)-2022.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-1161 (11756)-2022.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1099 (11297)-2022.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-CAP-1973 (10216)-2022.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-00511-2022.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-0794 (08385)-2022.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-0692 (08100)-2022.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-LOC-0688 (08089)-2022.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR DCA-1133 (06173)-2022.md
+- Criterios de la Contraloría (CGR)/Fiscalización e informes/CGR DFOE-CAP-1217 (5831)-2022.md
+- Criterios de la Contraloría (CGR)/Contratación pública/CGR R-DCA-00080-2022.md
+- Criterios de la Contraloría (CGR)/07 Presupuesto municipal/CGR DFOE-LOC-1535 (22749)-2021.md
