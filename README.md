@@ -14,10 +14,10 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Jurisprudencia administrativa (PGR)/** | 2.755 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Fuente: SINALEVI. |
 | **Criterios de la Contraloría (CGR)/** | 5.016 | Oficios y resoluciones de la Contraloría General de la República, por tipo documental. En «Criterios y pronunciamientos» la ficha trae el campo `clase` (criterio, rechazo o prevención, opinión sobre proyecto de ley, por revisar). |
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
-| **Jurisprudencia contencioso administrativa (TCA)/** | 2.434 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia contencioso administrativa (TCA)/** | 2.462 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia constitucional (Sala Constitucional)/** | 1.465 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
 | **Jurisprudencia de casación (Sala Primera)/** | 207 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
-| **Jurisprudencia judicial (NexusPJ)/** | 587 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), por tema. Fuente: NexusPJ. |
+| **Jurisprudencia judicial (NexusPJ)/** | 591 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación). Las de trámite municipal ya están en la carpeta de su ratio decidendi, resumida en `ratio`; las demás siguen por tema mientras se leen. Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, por serie y cargo. |
 | **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo. |
 | **Jurisprudencia penal juvenil (Tribunal de Apelación)/** | 1 | Una sentencia reunida para un proyecto de trabajo. |
@@ -349,28 +349,51 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 
 ### Jurisprudencia judicial (NexusPJ)
 
-- Apelación contra actos de funcionarios municipales: 162
-- Apelación contra actos del alcalde: 15
-- Apelación contra acuerdos del Concejo: 5
+- Acoso laboral y cambio abusivo de condiciones: 2
+- Agotamiento de la vía administrativa y caducidad de la acción: 2
 - Apelación por inadmisión: 72
 - Casación laboral: 6
 - Cesión de créditos: 4
-- Laboral - convención colectiva: 36
-- Municipalidad de Escazú: 4
+- Competencia del jerarca impropio - materia laboral: 19
+- Competencia entre tribunales: 3
+- Convenciones colectivas en el sector público: 7
+- Cosa juzgada: 1
+- Costas del proceso: 2
+- Ejecución de sentencias: 2
+- Empleo público (jornada y horas extra): 9
+- Empleo público (nombramiento, estabilidad y cese): 13
+- Empleo público (salarios y equiparaciones): 47
+- Familia: 5
+- Laboral - abandono de trabajo: 19
+- Laboral - convención colectiva: 43
+- Laboral - huelga: 5
+- Medidas cautelares en procesos judiciales: 1
+- Notariado - requisitos de la función: 1
 - Penal - comunicabilidad de circunstancias: 14
 - Penal - concurso ideal: 30
 - Penal - concurso material: 14
 - Penal - desistimiento de la querella: 7
 - Penal - dolo eventual: 16
+- Penal - error de prohibición: 1
 - Penal - error de tipo: 18
+- Penal - fundamentación de la sentencia: 1
 - Penal - ne bis in idem: 7
 - Penal - prescripción de la acción: 18
 - Penal - prisión preventiva: 4
 - Penal - suspensión del proceso a prueba: 9
-- Potestad disciplinaria en el empleo público: 15
+- Penal - tipicidad de los delitos patrimoniales: 1
+- Potestad disciplinaria en el empleo público: 54
+- Prescripción de derechos laborales: 1
+- Procesos judiciales - nulidad y apelación de sentencias: 4
+- Propiedad, contratos y obligaciones civiles y comerciales: 1
 - Reajuste de precios: 93
-- Relación laboral y servicios profesionales: 10
-- Veto municipal: 1
+- Recurso de casación - admisibilidad y técnica: 3
+- Recursos en los procesos judiciales - procedencia y requisitos: 9
+- Relación laboral y servicios profesionales: 11
+- Resoluciones del jerarca impropio - adición, aclaración e impugnación: 6
+- Responsabilidad patrimonial del Estado: 1
+- Riesgos del trabajo: 1
+- Suspensión del proceso por acción de inconstitucionalidad pendiente: 4
 
 ### Jurisprudencia electoral (TSE)
 
