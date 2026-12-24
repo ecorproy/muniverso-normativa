@@ -17,7 +17,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Jurisprudencia contencioso administrativa (TCA)/** | 2.462 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia constitucional (Sala Constitucional)/** | 1.465 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
 | **Jurisprudencia de casación (Sala Primera)/** | 207 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
-| **Jurisprudencia judicial (NexusPJ)/** | 591 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación). Las de trámite municipal ya están en la carpeta de su ratio decidendi, resumida en `ratio`; las demás siguen por tema mientras se leen. Fuente: NexusPJ. |
+| **Jurisprudencia judicial (NexusPJ)/** | 591 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación). Las de trámite municipal, apelación por inadmisión, cesión de créditos y reajuste ya están en la carpeta de su ratio decidendi, resumida en `ratio`; las laborales y penales siguen por tema mientras se leen. Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, por serie y cargo. |
 | **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo. |
 | **Jurisprudencia penal juvenil (Tribunal de Apelación)/** | 1 | Una sentencia reunida para un proyecto de trabajo. |
@@ -350,24 +350,33 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 ### Jurisprudencia judicial (NexusPJ)
 
 - Acoso laboral y cambio abusivo de condiciones: 2
+- Adición y aclaración de resoluciones judiciales: 3
 - Agotamiento de la vía administrativa y caducidad de la acción: 2
-- Apelación por inadmisión: 72
+- Apelación en procesos judiciales - agravios precluidos o ajenos a lo resuelto: 12
+- Apelación en procesos judiciales - plazo: 4
+- Apelación en procesos judiciales - resoluciones apelables: 9
+- Apelación en procesos judiciales - resoluciones no apelables: 27
+- Apelación por inadmisión en procesos judiciales - requisitos: 12
+- Arrendamiento de inmuebles - precio y reajuste: 5
 - Casación laboral: 6
 - Cesión de créditos: 4
 - Competencia del jerarca impropio - materia laboral: 19
 - Competencia entre tribunales: 3
-- Convenciones colectivas en el sector público: 7
+- Convenciones colectivas en el sector público: 8
 - Cosa juzgada: 1
-- Costas del proceso: 2
+- Costas del proceso: 7
 - Ejecución de sentencias: 2
 - Empleo público (jornada y horas extra): 9
-- Empleo público (nombramiento, estabilidad y cese): 13
-- Empleo público (salarios y equiparaciones): 47
+- Empleo público (nombramiento, estabilidad y cese): 14
+- Empleo público (reajuste salarial de profesionales, DG-078-89): 66
+- Empleo público (salarios y equiparaciones): 50
 - Familia: 5
+- Honorarios profesionales - cobro: 1
 - Laboral - abandono de trabajo: 19
 - Laboral - convención colectiva: 43
 - Laboral - huelga: 5
 - Medidas cautelares en procesos judiciales: 1
+- Notariado - régimen disciplinario: 3
 - Notariado - requisitos de la función: 1
 - Penal - comunicabilidad de circunstancias: 14
 - Penal - concurso ideal: 30
@@ -382,15 +391,16 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Penal - prisión preventiva: 4
 - Penal - suspensión del proceso a prueba: 9
 - Penal - tipicidad de los delitos patrimoniales: 1
+- Pensiones y jubilaciones: 2
 - Potestad disciplinaria en el empleo público: 54
 - Prescripción de derechos laborales: 1
-- Procesos judiciales - nulidad y apelación de sentencias: 4
+- Procesos judiciales - nulidad y apelación de sentencias: 5
 - Propiedad, contratos y obligaciones civiles y comerciales: 1
-- Reajuste de precios: 93
-- Recurso de casación - admisibilidad y técnica: 3
+- Recurso de casación - admisibilidad y técnica: 4
 - Recursos en los procesos judiciales - procedencia y requisitos: 9
-- Relación laboral y servicios profesionales: 11
-- Resoluciones del jerarca impropio - adición, aclaración e impugnación: 6
+- Relación laboral y servicios profesionales: 12
+- Resoluciones del jerarca impropio - adición, aclaración e impugnación: 13
+- Responsabilidad civil de los jueces: 1
 - Responsabilidad patrimonial del Estado: 1
 - Riesgos del trabajo: 1
 - Suspensión del proceso por acción de inconstitucionalidad pendiente: 4

@@ -299,7 +299,8 @@ POR_RATIO |= {("Jurisprudencia de casación (Sala Primera)", t) for t in (
     "Laterales", "Municipal")}
 POR_RATIO |= {("Jurisprudencia judicial (NexusPJ)", t) for t in (
     "Apelación contra actos de funcionarios municipales", "Apelación contra actos del alcalde",
-    "Apelación contra acuerdos del Concejo", "Veto municipal", "Municipalidad de Escazú")}
+    "Apelación contra acuerdos del Concejo", "Veto municipal", "Municipalidad de Escazú",
+    "Apelación por inadmisión", "Reajuste de precios", "Cesión de créditos")}
 
 
 def carpeta_de(base, tema):

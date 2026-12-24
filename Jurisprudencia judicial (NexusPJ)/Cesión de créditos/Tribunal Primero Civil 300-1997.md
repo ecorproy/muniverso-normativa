@@ -15,6 +15,11 @@ descriptores: "Mayoría: la notificación de la demanda equivale a la notificaci
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-161079"
 descargado: "2026-12-22"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+sentido_del_fallo: "Con lugar"
+ratio: "Notificar la demanda equivale a notificar la cesión: sin prueba de un pago al acreedor original, el deudor debe pagar al cesionario."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
+clasificacion_duda: "También podría ir a Decisión de mayoría, con voto salvado.."
 ---
 # Resolución N.° 300-1997 — Tribunal Primero Civil
 

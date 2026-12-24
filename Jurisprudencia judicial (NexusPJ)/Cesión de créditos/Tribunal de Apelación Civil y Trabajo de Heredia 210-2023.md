@@ -15,6 +15,10 @@ descriptores: "La notificación de la cesión debe ser anterior a la demanda (C.
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1151924"
 descargado: "2026-12-22"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García; nombres y cédulas de personas físicas sustituidos"
+sentido_del_fallo: "Sin lugar"
+ratio: "La cesión del crédito solo vale frente al deudor desde que se le notifica: notificar la demanda no suple ese requisito de legitimación."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 210-2023 — Tribunal de Apelación Civil y Trabajo de Heredia
 
