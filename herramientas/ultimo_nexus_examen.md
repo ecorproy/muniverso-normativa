@@ -1,27 +1,5 @@
-- Jurisprudencia judicial (NexusPJ)/Laboral - convención colectiva/Tribunal de Apelación Civil y Trabajo Zona Atlántica Sede Limón Materia Laboral 282-2023.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - convención colectiva/Tribunal de Apelación Civil y Trabajo Zona Atlántica Sede Limón Materia Laboral 286-2023.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - convención colectiva/Tribunal de Apelación Civil y Trabajo Zona Atlántica Sede Limón Materia Laboral 172-2023.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - convención colectiva/Tribunal de Apelación de Trabajo del I Circuito Judicial de San José 655-2022.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - convención colectiva/Sala Segunda de la Corte 679-2009.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - convención colectiva/Sala Segunda de la Corte 642-2002.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - convención colectiva/Tribunal de Apelación de Trabajo del I Circuito Judicial de San José 34-2018.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - huelga/Tribunal de Apelación de Trabajo del I Circuito Judicial de San José 463-2019.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - huelga/Tribunal de Apelación de Trabajo del II Circuito Judicial de San José 39-2019.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - huelga/Tribunal de Apelación de Trabajo del I Circuito Judicial de San José 251-2018.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - huelga/Tribunal de Apelación de Trabajo del II Circuito Judicial de San José 146-2020.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - huelga/Sala Segunda de la Corte 176-2006.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - abandono de trabajo/Sala Segunda de la Corte 158-2010.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - abandono de trabajo/Sala Segunda de la Corte 792-2003.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - abandono de trabajo/Sala Segunda de la Corte 961-2013.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - abandono de trabajo/Sala Segunda de la Corte 1060-2010.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - abandono de trabajo/Sala Segunda de la Corte 701-2008.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - abandono de trabajo/Sala Segunda de la Corte 305-2008.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - abandono de trabajo/Sala Segunda de la Corte 857-2007.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - abandono de trabajo/Sala Segunda de la Corte 805-2007.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - abandono de trabajo/Sala Segunda de la Corte 555-2007.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - abandono de trabajo/Sala Segunda de la Corte 883-2006.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - abandono de trabajo/Sala Segunda de la Corte 518-2006.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - abandono de trabajo/Sala Segunda de la Corte 123-2005.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - abandono de trabajo/Sala Segunda de la Corte 939-2004.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - abandono de trabajo/Sala Segunda de la Corte 814-2004.md
-- Jurisprudencia judicial (NexusPJ)/Laboral - abandono de trabajo/Sala Segunda de la Corte 501-2004.md
+- Jurisprudencia judicial (NexusPJ)/Laboral - abandono de trabajo/Sala Segunda de la Corte 572-2003.md
+- Jurisprudencia judicial (NexusPJ)/Laboral - abandono de trabajo/Sala Segunda de la Corte 521-2003.md
+- Jurisprudencia judicial (NexusPJ)/Laboral - abandono de trabajo/Sala Segunda de la Corte 514-2002.md
+- Jurisprudencia judicial (NexusPJ)/Laboral - abandono de trabajo/Sala Segunda de la Corte 513-2002.md
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
