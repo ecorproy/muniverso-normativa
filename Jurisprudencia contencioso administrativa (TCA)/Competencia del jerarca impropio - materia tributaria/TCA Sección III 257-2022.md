@@ -9,7 +9,7 @@ expediente: "210033661027CA"
 clase: "Recurso jerárquico impropio"
 redactor: "Victoria Andrea Fallas García"
 materia: "Municipal (Apelación contra actos de funcionarios municipales)"
-serie: "Por clasificar"
+serie: "Competencia del jerarca impropio - materia tributaria"
 resultado: "Otro"
 municipalidad: "San Pablo"
 descriptores: ""
@@ -17,7 +17,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1132830"
 descargado: "2026-12-24"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Catastro, valoración y bienes inmuebles; Tributación municipal"
-
+sentido_del_fallo: "Incompetencia: remite el asunto"
+ratio: "La valoración de bienes inmuebles la revisa el Tribunal Fiscal Administrativo, no el jerarca impropio municipal."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 257-2022 — Tribunal Contencioso Administrativo Sección III
 

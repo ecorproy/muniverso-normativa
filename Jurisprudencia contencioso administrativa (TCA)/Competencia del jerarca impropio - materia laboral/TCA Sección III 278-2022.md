@@ -9,7 +9,7 @@ expediente: "200021361027CA"
 clase: "Recurso jerárquico impropio"
 redactor: "Victoria Andrea Fallas García"
 materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Por clasificar"
+serie: "Competencia del jerarca impropio - materia laboral"
 resultado: "Otro"
 municipalidad: "Talamanca"
 descriptores: ""
@@ -17,7 +17,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1132845"
 descargado: "2026-12-24"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Gestión ambiental; Alcaldía"
-
+sentido_del_fallo: "Incompetencia: remite el asunto"
+ratio: "La impugnación de un concurso interno de personal es materia laboral: corresponde al juzgado de trabajo."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 278-2022 — Tribunal Contencioso Administrativo Sección III
 

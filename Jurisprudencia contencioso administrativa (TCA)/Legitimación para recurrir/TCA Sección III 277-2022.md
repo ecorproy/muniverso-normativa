@@ -9,7 +9,7 @@ expediente: "210010131027CA"
 clase: "Recurso jerárquico impropio"
 redactor: "Victoria Andrea Fallas García"
 materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Por clasificar"
+serie: "Legitimación para recurrir"
 resultado: "Inadmisible"
 municipalidad: "Osa"
 descriptores: ""
@@ -17,7 +17,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1132844"
 descargado: "2026-12-24"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos"
-
+sentido_del_fallo: "Inadmisible"
+ratio: "Quien apela en nombre de una sociedad no aportó el poder pese a dos prevenciones: el recurso es inadmisible."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 277-2022 — Tribunal Contencioso Administrativo Sección III
 

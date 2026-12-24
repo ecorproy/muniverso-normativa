@@ -9,7 +9,7 @@ expediente: "210017491027CA"
 clase: "Jerarquía Impropia"
 redactor: "Victoria Andrea Fallas García"
 materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Por clasificar"
+serie: "Plazo para recurrir - cómputo y extemporaneidad"
 resultado: "Inadmisible"
 municipalidad: "Alajuela"
 descriptores: ""
@@ -17,7 +17,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1093548"
 descargado: "2026-12-24"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Alcaldía"
-
+sentido_del_fallo: "Inadmisible"
+ratio: "La revocatoria con apelación contra lo resuelto por la Alcaldía se presentó después de los cinco días hábiles: es extemporánea."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 212-2022 — Tribunal Contencioso Administrativo Sección III
 

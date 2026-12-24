@@ -116,26 +116,26 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 - Acceso a la información pública: 2
 - Actos no recurribles - confirmatorios, ineficaces o que resuelven recursos: 25
-- Actos no recurribles - de trámite, preparatorios o de ejecución: 253
+- Actos no recurribles - de trámite, preparatorios o de ejecución: 260
 - Actos no recurribles - presupuestarios: 16
-- Actos no recurribles - reglamentarios o de alcance general: 33
+- Actos no recurribles - reglamentarios o de alcance general: 35
 - Agotamiento de la vía administrativa y caducidad de la acción: 17
 - Amparo de legalidad - demora en resolver: 19
 - Anulación de actos favorables - lesividad y artículo 173 de la LGAP: 13
-- Apelación per saltum - requisitos: 33
+- Apelación per saltum - requisitos: 34
 - Apelación por inadmisión - procedencia: 149
 - Auditoría interna municipal: 9
 - Autonomía municipal - límites frente a la competencia nacional: 1
-- Bienes municipales - permisos de uso y arrendamiento: 24
+- Bienes municipales - permisos de uso y arrendamiento: 25
 - Calles y caminos públicos: 25
 - Comités cantonales de deportes - competencias y bienes: 5
 - Comités cantonales de deportes - elección: 2
 - Competencia del jerarca impropio - contratación pública: 40
 - Competencia del jerarca impropio - materia electoral: 2
-- Competencia del jerarca impropio - materia laboral: 262
-- Competencia del jerarca impropio - materia tributaria: 80
-- Competencia del jerarca impropio - otras materias y límites del control: 105
-- Competencia del jerarca impropio - reclamos de daños: 29
+- Competencia del jerarca impropio - materia laboral: 264
+- Competencia del jerarca impropio - materia tributaria: 81
+- Competencia del jerarca impropio - otras materias y límites del control: 106
+- Competencia del jerarca impropio - reclamos de daños: 31
 - Competencia entre tribunales: 5
 - Competencias municipales y de otros entes - salud y construcciones: 1
 - Concejo Municipal - federaciones y uniones de municipalidades: 9
@@ -148,28 +148,28 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Costas del proceso: 4
 - Cumplimiento de sentencias firmes: 2
 - Debido proceso en sede municipal: 24
-- Desistimiento, falta de interés actual y archivo: 138
+- Desistimiento, falta de interés actual y archivo: 140
 - Ejecución de sentencias: 11
 - Empleo público (nombramiento, estabilidad y cese): 12
 - Empleo público (salarios y equiparaciones): 3
 - Estacionómetros: 2
 - Expropiación - justiprecio: 6
 - Fraccionamiento, urbanizaciones y visado de planos: 12
-- Fundamentación del recurso - agravios y prueba: 37
+- Fundamentación del recurso - agravios y prueba: 40
 - Honorarios profesionales - cobro: 2
 - Inhibitoria y recusación de jueces: 2
 - Junta Vial Cantonal - integración y dictamen previo: 4
 - Juntas de educación y administrativas - destitución: 2
 - Legitimación en procesos judiciales: 1
-- Legitimación para recurrir: 37
+- Legitimación para recurrir: 38
 - Licencias comerciales: 23
 - Licencias de licores: 18
 - Litisconsorcio, integración de partes y acumulación: 8
 - Medidas cautelares en la jerarquía impropia: 41
 - Medidas cautelares en procesos judiciales: 12
 - Mercados municipales - arrendamiento y tarifas: 19
-- Motivación del acto administrativo: 29
-- Plazo para recurrir - cómputo y extemporaneidad: 54
+- Motivación del acto administrativo: 30
+- Plazo para recurrir - cómputo y extemporaneidad: 56
 - Potestad disciplinaria en el empleo público: 30
 - Presupuesto municipal - elaboración, modificación y ejecución: 11
 - Procesos judiciales - nulidad y apelación de sentencias: 27
@@ -181,7 +181,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Recurso de casación - admisibilidad y técnica: 6
 - Recurso extraordinario de revisión: 60
 - Rendición de cuentas del alcalde: 3
-- Resoluciones del jerarca impropio - adición, aclaración e impugnación: 21
+- Resoluciones del jerarca impropio - adición, aclaración e impugnación: 23
 - Responsabilidad administrativa en la Hacienda Pública: 6
 - Responsabilidad patrimonial del Estado: 9
 - Servicios públicos - tarifas y concesiones: 24
@@ -198,7 +198,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Veto municipal - trámite ante el Concejo y expediente mal elevado: 23
 - Zona marítimo terrestre - concesiones y permisos: 27
 
-Las 2.174 sentencias que venían de las búsquedas «Apelación contra acuerdos del Concejo» (599), «Veto municipal» (464), «Jerarquía impropia municipal» (445), «Apelación por inadmisión» (400), «Apelación contra actos de funcionarios municipales» (162) y «Apelación contra actos del alcalde» (104) están en la carpeta de su ratio decidendi: el campo `ratio` de la ficha la resume y `materia` conserva la búsqueda. Las otras 260 (procesos judiciales, reajuste de precios, la colección «Municipal» y colecciones pequeñas) también están ya por ratio decidendi; la colección «Municipal» conserva su índice en `Municipal/README.md`. Lo nuevo entra a «Por clasificar».
+Las 2.174 sentencias que venían de las búsquedas «Apelación contra acuerdos del Concejo» (599), «Veto municipal» (464), «Jerarquía impropia municipal» (445), «Apelación por inadmisión» (400), «Apelación contra actos de funcionarios municipales» (162) y «Apelación contra actos del alcalde» (104) están en la carpeta de su ratio decidendi: el campo `ratio` de la ficha la resume y `materia` conserva la búsqueda. Las otras 260 (procesos judiciales, reajuste de precios, la colección «Municipal» y colecciones pequeñas) también están ya por ratio decidendi; la colección «Municipal» conserva su índice en `Municipal/README.md`. Las 28 que entraron el 24 de diciembre de 2026 ya se leyeron y están en su carpeta. Lo nuevo entra a «Por clasificar».
 
 ### Jurisprudencia constitucional (Sala Constitucional)
 

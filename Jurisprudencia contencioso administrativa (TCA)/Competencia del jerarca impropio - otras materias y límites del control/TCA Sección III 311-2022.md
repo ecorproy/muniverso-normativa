@@ -9,7 +9,7 @@ expediente: "210000651027CA"
 clase: "Recurso jerárquico impropio"
 redactor: "Victoria Andrea Fallas García"
 materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+serie: "Competencia del jerarca impropio - otras materias y límites del control"
 resultado: "Inadmisible"
 municipalidad: "Desamparados"
 descriptores: ""
@@ -17,7 +17,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1118559"
 descargado: "2026-12-24"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Infraestructura vial y obra pública"
-
+sentido_del_fallo: "Inadmisible"
+ratio: "El jerarca impropio no puede imponer a la Municipalidad obligaciones de hacer sobre permisos y ancho de vías: solo revisa actos."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 311-2022 — Tribunal Contencioso Administrativo Sección III
 

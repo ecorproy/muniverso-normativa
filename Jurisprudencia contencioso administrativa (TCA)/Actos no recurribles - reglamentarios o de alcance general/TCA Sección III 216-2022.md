@@ -9,7 +9,7 @@ expediente: "200050251027CA"
 clase: "Jerarquía Impropia"
 redactor: "Victoria Andrea Fallas García"
 materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Por clasificar"
+serie: "Actos no recurribles - reglamentarios o de alcance general"
 resultado: "Inadmisible"
 municipalidad: "La Unión"
 descriptores: ""
@@ -17,7 +17,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1093551"
 descargado: "2026-12-24"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos"
-
+sentido_del_fallo: "Inadmisible"
+ratio: "El Reglamento del Comité Cantonal de Deportes tiene contenido normativo: no admite apelación ante el jerarca impropio."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 216-2022 — Tribunal Contencioso Administrativo Sección III
 

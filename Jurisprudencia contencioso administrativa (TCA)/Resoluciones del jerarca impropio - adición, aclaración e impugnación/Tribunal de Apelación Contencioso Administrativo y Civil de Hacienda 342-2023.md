@@ -9,7 +9,7 @@ expediente: "230031911027CA"
 clase: "Jerarquía Impropia"
 redactor: "Otto González Vilchez"
 materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+serie: "Resoluciones del jerarca impropio - adición, aclaración e impugnación"
 resultado: "Rechazo de plano"
 municipalidad: "Cartago"
 descriptores: ""
@@ -17,7 +17,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1181170"
 descargado: "2026-12-24"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos"
-
+sentido_del_fallo: "Rechazo de plano"
+ratio: "La apelación del Código Procesal Contencioso Administrativo es para procesos judiciales: no cabe contra lo resuelto por el jerarca impropio."
+considerando_ratio: "Único"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 342-2023 — Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda
 

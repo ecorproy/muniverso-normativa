@@ -9,7 +9,7 @@ expediente: "220032971027CA"
 clase: "Jerarquía Impropia"
 redactor: "Victoria Andrea Fallas García"
 materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+serie: "Desistimiento, falta de interés actual y archivo"
 resultado: "Sin lugar (se rechaza o confirma)"
 municipalidad: "Cartago"
 descriptores: ""
@@ -17,7 +17,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1136109"
 descargado: "2026-12-24"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Autonomía y régimen municipal"
-
+sentido_del_fallo: "Archivo o rechazo por falta de interés actual"
+ratio: "La Alcaldía revocó la orden de cierre del depósito de desechos que se apelaba: el recurso y la medida cautelar pierden interés."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 301-2022 — Tribunal Contencioso Administrativo Sección III
 

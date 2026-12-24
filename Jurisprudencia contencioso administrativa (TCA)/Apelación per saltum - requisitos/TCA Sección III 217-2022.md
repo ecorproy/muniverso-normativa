@@ -9,7 +9,7 @@ expediente: "200048711027CA"
 clase: "Jerarquía Impropia"
 redactor: "Victoria Andrea Fallas García"
 materia: "Municipal (Apelación contra actos del alcalde)"
-serie: "Por clasificar"
+serie: "Apelación per saltum - requisitos"
 resultado: "Inadmisible"
 municipalidad: "San Ramón"
 descriptores: ""
@@ -17,7 +17,11 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1093552"
 descargado: "2026-12-24"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Alcaldía"
-
+sentido_del_fallo: "Inadmisible"
+ratio: "El oficio de un departamento municipal se apela primero ante la Alcaldía, no ante el Tribunal; además, el recurso fue extemporáneo."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
+clasificacion_duda: "Podría ir en «Plazo para recurrir - cómputo y extemporaneidad»."
 ---
 # Resolución N.° 217-2022 — Tribunal Contencioso Administrativo Sección III
 

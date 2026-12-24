@@ -9,7 +9,7 @@ expediente: "210000681027CA"
 clase: "Recurso jerárquico impropio"
 redactor: "Victoria Andrea Fallas García"
 materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Por clasificar"
+serie: "Competencia del jerarca impropio - reclamos de daños"
 resultado: "Inadmisible"
 municipalidad: "San José"
 descriptores: ""
@@ -17,7 +17,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1118560"
 descargado: "2026-12-24"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Autonomía y régimen municipal"
-
+sentido_del_fallo: "Inadmisible"
+ratio: "La indemnización por daños a un vehículo durante la chapea municipal excede el control de legalidad del jerarca impropio."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 312-2022 — Tribunal Contencioso Administrativo Sección III
 

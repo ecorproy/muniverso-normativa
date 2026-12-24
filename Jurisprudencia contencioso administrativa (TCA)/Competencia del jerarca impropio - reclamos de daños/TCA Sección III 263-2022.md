@@ -9,7 +9,7 @@ expediente: "220001151027CA"
 clase: "Recurso jerárquico impropio"
 redactor: "Victoria Andrea Fallas García"
 materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+serie: "Competencia del jerarca impropio - reclamos de daños"
 resultado: "Inadmisible"
 municipalidad: "Flores"
 descriptores: ""
@@ -17,7 +17,11 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1132832"
 descargado: "2026-12-24"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos"
-
+sentido_del_fallo: "Inadmisible"
+ratio: "Cobrar a una servidora sumas pagadas de más por prohibición es materia civil de hacienda, ajena al jerarca impropio."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
+clasificacion_duda: "Podría ir en «Competencia del jerarca impropio - otras materias y límites del control»."
 ---
 # Resolución N.° 263-2022 — Tribunal Contencioso Administrativo Sección III
 
