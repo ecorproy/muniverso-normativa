@@ -14,7 +14,7 @@ descriptores: "ACCIÓN DE INCONSTITUCIONALIDAD, ELECTORAL, MUNICIPALIDAD., 075- 
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1156497"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Paridad y participación política; Alcaldía; Autonomía y régimen municipal; Concejo Municipal; Amparo electoral y derechos políticos"
+fondo: "Paridad y participación política; Autonomía y régimen municipal; Alcaldía; Amparo electoral y derechos políticos; Credenciales y cargos de elección popular"
 
 ---
 # Resolución N.° 29648-2022 — Sala Constitucional

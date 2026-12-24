@@ -14,7 +14,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-700040"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Paridad y participación política; Autonomía y régimen municipal; Alcaldía; Concejo Municipal"
+fondo: "Paridad y participación política; Autonomía y régimen municipal; Concejo Municipal; Alcaldía"
 
 ---
 # Resolución N.° 2672-2015 — Sala Constitucional

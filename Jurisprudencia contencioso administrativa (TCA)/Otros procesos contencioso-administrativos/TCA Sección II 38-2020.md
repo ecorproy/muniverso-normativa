@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-978853"
 descargado: "2026-12-11"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Contratación pública; Control interno, probidad y transparencia; Concejo Municipal; Gestión ambiental; Legalidad, reglamentos y procedimiento"
+fondo: "Contratación pública; Control interno, probidad y transparencia; Gestión ambiental; Concejo Municipal; Legalidad, reglamentos y procedimiento"
 
 ---
 # Resolución N.° 38-2020 — Tribunal Contencioso Administrativo Sección II

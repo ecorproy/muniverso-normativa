@@ -4,7 +4,7 @@ Catálogo de las resoluciones del TSE sobre cargos municipales de elección popu
 en cancelación de credenciales y amparo electoral, por cargo. Cada ficha indica causal, resultado, municipalidad, órgano y fecha,
 tomados del encabezado, el asunto y el «Por tanto» de cada resolución.
 
-Total: 515 resoluciones · actualizado 2026-12-23
+Total: 515 resoluciones · actualizado 2026-12-24
 
 | Serie | Resoluciones |
 |---|---|

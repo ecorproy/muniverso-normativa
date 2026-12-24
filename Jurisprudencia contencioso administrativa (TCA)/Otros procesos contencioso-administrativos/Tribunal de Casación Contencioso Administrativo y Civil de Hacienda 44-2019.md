@@ -16,7 +16,7 @@ descriptores: "Potestad sancionatoria, Jurisdicción contencioso-administrativa,
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-921908"
 descargado: "2026-12-17"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Concejo Municipal; Credenciales y cargos de elección popular; Control interno, probidad y transparencia; Alcaldía; Autonomía y régimen municipal"
+fondo: "Concejo Municipal; Control interno, probidad y transparencia; Credenciales y cargos de elección popular; Alcaldía; Autonomía y régimen municipal"
 
 ---
 # Resolución N.° 44-2019 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda

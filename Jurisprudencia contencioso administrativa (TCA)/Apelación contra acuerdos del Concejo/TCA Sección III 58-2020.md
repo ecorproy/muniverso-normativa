@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-966341"
 descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Catastro, valoración y bienes inmuebles; Concejo Municipal"
+fondo: "Veto y recursos contra acuerdos; Catastro, valoración y bienes inmuebles"
 
 ---
 # Resolución N.° 58-2020 — Tribunal Contencioso Administrativo Sección III

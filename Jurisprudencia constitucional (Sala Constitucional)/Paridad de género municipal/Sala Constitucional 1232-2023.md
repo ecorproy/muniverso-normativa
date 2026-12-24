@@ -14,7 +14,7 @@ descriptores: "INFORMACIÓN, MUNICIPALIDAD"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1135799"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Paridad y participación política; Desarrollo social, cultura y deporte; Concejo Municipal; Gobierno digital y gestión documental; Control interno, probidad y transparencia"
+fondo: "Paridad y participación política; Desarrollo social, cultura y deporte; Concejo Municipal; Control interno, probidad y transparencia; Gobierno digital y gestión documental"
 
 ---
 # Resolución N.° 1232-2023 — Sala Constitucional

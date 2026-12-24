@@ -2,27 +2,28 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**17.124 documentos en 17 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**17.272 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
 | Carpeta | Documentos | Contenido y criterio de orden |
 |---|---|---|
-| **Leyes y decretos nacionales/** | 692 | Leyes, códigos, decretos ejecutivos y tratados, por materia (18 carpetas). Fuente: SINALEVI. |
+| **Leyes y decretos nacionales/** | 697 | Leyes, códigos, decretos ejecutivos y tratados, por materia (18 carpetas). Fuente: SINALEVI. |
 | **Leyes locales/** | 99 | Leyes de patentes, impuestos municipales y licencias de un cantón, por provincia y cantón. Fuente: SINALEVI. |
 | **Reglamentos municipales/** | 4.945 | Reglamentos de cada municipalidad y concejo municipal de distrito, por provincia y cantón; los de federaciones, UNGL e IFAM van en «Entes intermunicipales». Fuente: SINALEVI. |
-| **Jurisprudencia administrativa (PGR)/** | 2.751 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Fuente: SINALEVI. |
-| **Criterios de la Contraloría (CGR)/** | 3.416 | Oficios y resoluciones de la Contraloría General de la República, por tipo documental. En «Criterios y pronunciamientos» la ficha trae el campo `clase` (criterio, rechazo o prevención, opinión sobre proyecto de ley, por revisar). |
+| **Jurisprudencia administrativa (PGR)/** | 2.754 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Fuente: SINALEVI. |
+| **Criterios de la Contraloría (CGR)/** | 3.417 | Oficios y resoluciones de la Contraloría General de la República, por tipo documental. En «Criterios y pronunciamientos» la ficha trae el campo `clase` (criterio, rechazo o prevención, opinión sobre proyecto de ley, por revisar). |
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
-| **Jurisprudencia contencioso administrativa (TCA)/** | 2.186 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), por serie. Las del jerarca impropio municipal van en seis series; lo que no es jerarquía impropia, en «Otros procesos contencioso-administrativos». Fuente: NexusPJ. |
-| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.424 | Sentencias de la Sala Constitucional, por tema de búsqueda o por proyecto. Fuente: NexusPJ. |
-| **Jurisprudencia de casación (Sala Primera)/** | 204 | Sentencias de la Sala Primera, por tema. Fuente: NexusPJ. |
-| **Jurisprudencia judicial (NexusPJ)/** | 480 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), por tema. Fuente: NexusPJ. |
+| **Jurisprudencia contencioso administrativa (TCA)/** | 2.258 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), por serie. Las del jerarca impropio municipal van en seis series; lo que no es jerarquía impropia, en «Otros procesos contencioso-administrativos». Fuente: NexusPJ. |
+| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.454 | Sentencias de la Sala Constitucional, por tema de búsqueda o por proyecto. Fuente: NexusPJ. |
+| **Jurisprudencia de casación (Sala Primera)/** | 207 | Sentencias de la Sala Primera, por tema. Fuente: NexusPJ. |
+| **Jurisprudencia judicial (NexusPJ)/** | 508 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), por tema. Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 515 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, por serie y cargo. |
 | **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo. |
 | **Jurisprudencia penal juvenil (Tribunal de Apelación)/** | 1 | Una sentencia reunida para un proyecto de trabajo. |
-| **Jurisprudencia comparada/** | 20 | Sentencias de otros países, por país. |
-| **Práctica administrativa (Municipalidad de Escazú)/** | 329 | Criterios y proyectos de la Asesoría Jurídica de Escazú, anonimizados; no entran al índice de búsqueda. |
+| **Jurisprudencia interamericana (Corte IDH)/** | 2 | Sentencias y opiniones consultivas de la Corte Interamericana de Derechos Humanos. |
+| **Jurisprudencia comparada/** | 24 | Sentencias de otros países, por país. |
+| **Práctica administrativa (Municipalidad de Escazú)/** | 329 | Criterios y proyectos de la Asesoría Jurídica de Escazú, anonimizados; no entran al catálogo de la app. |
 | **Índices de precios para reajuste (2018-2026)/** | 22 | Series de índices oficiales (tablas y CSV) para el reajuste y la revisión de precios. |
 | **Documentos de contexto/** | 9 | Circulares, mociones y otros documentos de apoyo. |
 
@@ -34,7 +35,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 - Administrativo: 166
 - Agrario: 13
-- Ambiental: 48
+- Ambiental: 50
 - Civil: 9
 - Comercial: 27
 - Constitucional: 25
@@ -42,10 +43,10 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Electoral: 8
 - Familia: 12
 - Hacienda pública: 22
-- Internacional: 31
+- Internacional: 32
 - Laboral: 47
 - Municipal: 61
-- Penal: 28
+- Penal: 30
 - Seguridad social: 12
 - Servicios públicos: 67
 - Social: 67
@@ -76,9 +77,9 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 - 01 Autonomía y régimen municipal: 263
 - 02 Concejo Municipal: 182
-- 03 Alcaldía: 64
+- 03 Alcaldía: 65
 - 04 Organización administrativa: 90
-- 05 Legalidad, reglamentos y procedimiento: 241
+- 05 Legalidad, reglamentos y procedimiento: 243
 - 06 Planificación y participación ciudadana: 38
 - 07 Presupuesto municipal: 67
 - 08 Tributación municipal: 152
@@ -106,18 +107,18 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - 11 Empleo público municipal: 1
 - 15 Infraestructura vial y obra pública: 1
 - 25 Sector eléctrico: 7
-- Contratación pública: 207
+- Contratación pública: 208
 - Criterios y pronunciamientos: 3.195
 
 ### Jurisprudencia contencioso administrativa (TCA)
 
-- Apelación contra actos de funcionarios municipales: 138
+- Apelación contra actos de funcionarios municipales: 151
 - Apelación contra actos del alcalde: 102
-- Apelación contra acuerdos del Concejo: 514
+- Apelación contra acuerdos del Concejo: 543
 - Apelación por inadmisión: 398
 - Contratación pública: 5
 - Empleo público (nombramiento, estabilidad y cese): 2
-- Jerarquía impropia municipal: 322
+- Jerarquía impropia municipal: 347
 - Medidas cautelares y competencia funcional: 1
 - Municipal: 32
 - Otros procesos contencioso-administrativos: 138
@@ -126,26 +127,30 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Responsabilidad administrativa en la Hacienda Pública: 3
 - Responsabilidad patrimonial del Estado: 2
 - Sistema eléctrico (expediente 25.942): 3
-- Veto municipal: 452
+- Veto municipal: 457
 
 ### Jurisprudencia constitucional (Sala Constitucional)
 
+- Ambiente y patrimonio: 14
 - Apelación contra actos de funcionarios municipales: 98
 - Apelación contra actos del alcalde: 84
 - Apelación contra acuerdos del Concejo: 69
 - Apelación por inadmisión: 30
-- Clorotalonil (Zona Norte de Cartago): 3
+- Armas, paz y potestad reglamentaria: 5
+- Clorotalonil (Zona Norte de Cartago): 5
 - Colegios profesionales: 215
 - Debido proceso: 2
 - Educación: 3
-- Empleo público: 9
+- Empleo público: 11
 - Honorarios profesionales: 1
 - Hábeas corpus: 2
+- Jerarquía impropia municipal: 1
 - Libertades públicas: 2
-- Municipal: 252
+- Municipal: 253
 - Municipalidad de Escazú: 99
-- Organización del Estado: 11
+- Organización del Estado: 15
 - Paridad de género municipal: 69
+- Potestad disciplinaria en el empleo público: 1
 - Presupuesto 2027: 4
 - Reajuste de precios: 431
 - Referéndum: 3
@@ -161,7 +166,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Cesión de créditos: 1
 - Contratación pública: 4
 - Jerarquía impropia municipal: 1
-- Laterales: 13
+- Laterales: 16
 - Municipal: 6
 - Municipalidad de Escazú: 10
 - Procedimiento administrativo sancionador: 17
@@ -177,15 +182,15 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Casación laboral: 6
 - Cesión de créditos: 4
 - Municipalidad de Escazú: 4
-- Penal - comunicabilidad de circunstancias: 1
+- Penal - comunicabilidad de circunstancias: 14
 - Penal - concurso ideal: 30
 - Penal - concurso material: 14
-- Penal - dolo eventual: 3
+- Penal - dolo eventual: 16
 - Penal - error de tipo: 18
 - Penal - ne bis in idem: 7
 - Penal - prescripción de la acción: 18
 - Penal - prisión preventiva: 4
-- Potestad disciplinaria en el empleo público: 13
+- Potestad disciplinaria en el empleo público: 15
 - Reajuste de precios: 93
 - Relación laboral y servicios profesionales: 10
 - Veto municipal: 1
@@ -206,7 +211,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ## Criterios
 
-- **Normas.** Se guarda la última versión publicada en SINALEVI al momento de la descarga; las reformas sueltas no se guardan porque cada norma base ya las incorpora. El campo `estado` reproduce lo que indica SINALEVI. De las 692 leyes y decretos nacionales, 633 figuran vigentes, 26 derogadas (se conservan como referencia histórica, marcadas en su ficha) y 33 no traen estado.
+- **Normas.** Se guarda la última versión publicada en SINALEVI al momento de la descarga; las reformas sueltas no se guardan porque cada norma base ya las incorpora. El campo `estado` reproduce lo que indica SINALEVI. De las 697 leyes y decretos nacionales, 637 figuran vigentes, 26 derogadas (se conservan como referencia histórica, marcadas en su ficha) y 34 no traen estado.
 - **Reglamentos municipales y leyes locales.** «Vigente» en la ficha significa que SINALEVI no marca la norma como derogada; no garantiza que sea la que rige. Cuando un cantón tiene dos reglamentos de la misma materia sin derogatoria expresa, rige el más reciente, y hay reglamentos cuya nota de encabezado avisa que fueron sustituidos: antes de citar uno, conviene leer esa nota.
 - **Un documento sin texto no se guarda.** Si SINALEVI solo ofrece el aviso «No hay artículos disponibles para mostrar» o «Texto no disponible», o devuelve el texto de otra norma, el pedido queda pendiente; nunca se rellena.
 - **Leyes con el mismo número.** `Ley N.md` es la norma principal; la homónima antigua lleva el año en el nombre («Ley 8 (1885) Código Fiscal»).
@@ -216,7 +221,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ## Automatizaciones
 
-Trece procesos de GitHub Actions (`.github/workflows/`) mantienen el acervo y escriben en `main`:
+Catorce procesos de GitHub Actions (`.github/workflows/`) mantienen el acervo y escriben en `main`:
 
 | Proceso | Cuándo corre | Qué trae |
 |---|---|---|
@@ -228,6 +233,7 @@ Trece procesos de GitHub Actions (`.github/workflows/`) mantienen el acervo y es
 | Dictámenes de la PGR por norma · por lista | lunes y al cambiar sus pedidos | dictámenes de la PGR |
 | Documentos de la CGR | todos los días | oficios y resoluciones de la CGR |
 | Sentencias de NexusPJ por tema · Examen de Excelencia | cada hora | sentencias del Poder Judicial |
+| Resoluciones pedidas, sin nombres de particulares | al cambiar `herramientas/pedidos_anonimos.json` | resoluciones pedidas, con los nombres de particulares sustituidos |
 | Resoluciones del TSE por tema · Aportes del TSE | todos los días · cada hora | resoluciones del TSE |
 
 La Gaceta diaria lee La Gaceta y sus Alcances en el sitio de la Imprenta Nacional, detecta las leyes sancionadas y las que esas leyes reforman, y baja de SINALEVI la versión vigente de cada una. Si la ley ya está y hay versión más reciente, reemplaza el archivo; si no está, la agrega en `Leyes y decretos nacionales/<Materia>/Ley N.md`; si SINALEVI aún no la incorpora, la deja en `herramientas/leyes_pendientes.json` y la reintenta hasta por 15 días. `herramientas/ultimo_informe.md` resume la última corrida.
