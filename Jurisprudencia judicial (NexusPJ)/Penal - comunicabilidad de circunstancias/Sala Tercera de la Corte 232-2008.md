@@ -10,9 +10,9 @@ clase: ""
 resultado: "De Fondo"
 redactor: "No indica redactor"
 materia: "Municipal (Penal - comunicabilidad de circunstancias)"
-descriptores: "Comunicabilidad de las circunstancias"
-enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-780735"
-descargado: "2026-12-23"
+descriptores: "Peculado"
+enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-779515"
+descargado: "2026-12-24"
 fuente: "NexusPJ (Poder Judicial)"
 ---
 # Resolución N.° 232-2008 — Sala Tercera de la Corte

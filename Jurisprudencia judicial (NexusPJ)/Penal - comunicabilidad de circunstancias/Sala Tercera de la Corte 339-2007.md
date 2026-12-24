@@ -10,9 +10,9 @@ clase: ""
 resultado: "De Fondo"
 redactor: "No indica redactor"
 materia: "Municipal (Penal - comunicabilidad de circunstancias)"
-descriptores: "Comunicabilidad de las circunstancias"
-enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-779512"
-descargado: "2026-12-23"
+descriptores: ""
+enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-780734"
+descargado: "2026-12-24"
 fuente: "NexusPJ (Poder Judicial)"
 ---
 # Resolución N.° 339-2007 — Sala Tercera de la Corte

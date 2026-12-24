@@ -10,9 +10,9 @@ clase: ""
 resultado: "De Fondo"
 redactor: "Magda Pereira Villalobos"
 materia: "Municipal (Penal - comunicabilidad de circunstancias)"
-descriptores: ""
-enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-779524"
-descargado: "2026-12-23"
+descriptores: "Fraude de simulación sobre bienes susceptibles de ser gananciales"
+enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-779525"
+descargado: "2026-12-24"
 fuente: "NexusPJ (Poder Judicial)"
 ---
 # Resolución N.° 713-2009 — Sala Tercera de la Corte

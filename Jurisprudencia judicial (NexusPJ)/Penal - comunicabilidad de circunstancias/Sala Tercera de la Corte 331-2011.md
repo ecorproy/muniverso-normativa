@@ -10,9 +10,9 @@ clase: ""
 resultado: "De Fondo"
 redactor: "Carlos Alberto Chinchilla Sandí"
 materia: "Municipal (Penal - comunicabilidad de circunstancias)"
-descriptores: "Comunicabilidad de las circunstancias"
-enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-780726"
-descargado: "2026-12-23"
+descriptores: "Coautoría"
+enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-780725"
+descargado: "2026-12-24"
 fuente: "NexusPJ (Poder Judicial)"
 ---
 # Resolución N.° 331-2011 — Sala Tercera de la Corte
