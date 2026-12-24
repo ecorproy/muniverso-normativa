@@ -22,7 +22,7 @@ assert A.serie_tca("", "Conoce este Tribunal como contralor no jer á rquico de 
 assert A.serie_tca("Veto", "x") == "Veto municipal"
 assert A.serie_tca("Apelación por inadmisión", "x") == "Apelación por inadmisión"
 assert A.serie_tca("Apelación Municipal", "apelación contra el acuerdo del Concejo Municipal") == "Apelación contra acuerdos del Concejo"
-assert A.carpeta_tca("Apelación contra acuerdos del Concejo") == A.POR_CLASIFICAR and A.carpeta_tca("Veto municipal") == "Veto municipal"
+assert A.carpeta_tca("Apelación contra acuerdos del Concejo") == A.POR_CLASIFICAR and A.carpeta_tca("Veto municipal") == A.POR_CLASIFICAR and A.carpeta_tca("Apelación por inadmisión") == "Apelación por inadmisión"
 
 # 3. Tildes separadas: solo se unen palabras conocidas y solo se quitan espacios.
 V = collections.Counter({"josé": 50, "resolución": 90, "artículo": 80, "jerárquico": 30, "órgano": 40, "indicó": 30, "así": 60, "como": 99,
