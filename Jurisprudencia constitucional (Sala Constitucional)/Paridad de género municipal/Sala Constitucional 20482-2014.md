@@ -15,7 +15,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-626056"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Paridad y participación política; Empleo público municipal; Desarrollo social, cultura y deporte"
-
+sentido_del_fallo: "Sin lugar"
+ratio: "El Poder Ejecutivo nombró mujeres y hombres en la JASEC: respetó la igualdad."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 20482-2014 — Sala Constitucional
 

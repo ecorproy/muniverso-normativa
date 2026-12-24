@@ -15,7 +15,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-984368"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Paridad y participación política; Concejo Municipal"
-
+sentido_del_fallo: "Con lugar"
+ratio: "Las comisiones permanentes del Concejo deben integrar mujeres en todas, si es posible distribuirlas."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 12419-2020 — Sala Constitucional
 

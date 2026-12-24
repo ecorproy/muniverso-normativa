@@ -15,7 +15,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-621424"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Paridad y participación política; Empleo público municipal; Concejo Municipal; Desarrollo social, cultura y deporte"
-
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "El Concejo de Cartago debió nombrar mujeres entre sus representantes en la JASEC."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 19373-2014 — Sala Constitucional
 

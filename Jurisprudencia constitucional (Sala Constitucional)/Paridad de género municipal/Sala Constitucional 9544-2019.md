@@ -15,7 +15,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-932218"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Paridad y participación política; Desarrollo social, cultura y deporte; Empleo público municipal"
-
+sentido_del_fallo: "Sin lugar"
+ratio: "Seis hombres y cuatro mujeres, con un puesto por llenar con una mujer, cumplen razonablemente la paridad en JUDESUR."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 9544-2019 — Sala Constitucional
 

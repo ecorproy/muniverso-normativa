@@ -15,7 +15,11 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1080098"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Paridad y participación política; Concejo Municipal"
-
+sentido_del_fallo: "Sin lugar"
+ratio: "Se reitera la 15949-2021: las comisiones de Turrialba respetan la representación y la equidad."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
+clasificacion_duda: "Dos razones: representación política y paridad."
 ---
 # Resolución N.° 6121-2022 — Sala Constitucional
 

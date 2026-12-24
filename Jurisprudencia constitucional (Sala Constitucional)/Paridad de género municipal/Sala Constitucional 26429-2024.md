@@ -15,7 +15,11 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1250088"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Paridad y participación política; Ley 7789 (ESPH)"
-
+sentido_del_fallo: "Sin lugar"
+ratio: "Excluir a un hombre de la terna para incluir mujeres, entre personas de igual nota, no lesiona la igualdad."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
+clasificacion_duda: "También podría ir a legalidad ordinaria."
 ---
 # Resolución N.° 26429-2024 — Sala Constitucional
 

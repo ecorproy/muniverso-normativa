@@ -1,0 +1,69 @@
+---
+numero: "2026-021228"
+nombre: "Sala Constitucional, N.° 21228-2026"
+ente_emisor: "Sala Constitucional"
+tipo: "Sentencia"
+fecha: "2026-06-12"
+hora: "09:30"
+expediente: "260139010007CO"
+clase: "Recurso de amparo"
+resultado: "Desconocido"
+redactor: "Ingrid Hess Herrera"
+materia: "Municipal (Municipalidad de Escazú)"
+municipalidad: "Escazú"
+descriptores: ""
+enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1405496"
+descargado: "2026-12-13"
+fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Gestión sin lugar"
+ratio: "La Municipalidad atendió la gestión como lo ordenó la sentencia; la disconformidad con la respuesta es otro asunto."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
+---
+# Resolución N.° 21228-2026 — Sala Constitucional
+
+
+Exp: 26-013901-0007-CO
+Res. Nº 2026021228
+
+SALA CONSTITUCIONAL DE LA CORTE SUPREMA DE JUSTICIA. San José, a las nueve horas treinta minutos del doce de junio de dos mil veintiseis .
+Gestión posterior planteada por Nombre01, cédula de identidad CED01, en relación con la sentencia nro. 2026019244 de las 9:30 horas del 29 de mayo de 2025.
+Resultando:
+1.- Por escrito incorporado al expediente digital el 5 de junio de 2026, se apersona Orlando Umaña Umaña, en su condición de alcalde de Escazú y afirma que a la tutelada se le dio respuesta por oficio notificado el 4 de junio de 2026.
+2.- Por escrito incorporado al expediente digital el 8 de junio de 2026, la recurrente expone: “I.- TESIS FÁCTICA Y LEGAL Este análisis jurídico se aborda desde la perspectiva de la Sana Crítica, un método de valoración que, si bien nace en el derecho procesal, es perfectamente aplicable al control de legalidad y coherencia de las actuaciones administrativas de la parte recurrida. La Sana Crítica nos obliga a contrastar las pruebas y las conductas utilizando las reglas de la lógica, la razón, el correcto entendimiento humano y la experiencia común. Al confrontar el oficio de respuesta de la Municipalidad de Escazú (COR-RHM-708-2026) con el expediente y la sentencia de la Sala Constitucional (N.º Telf05), saltan a la vista graves inconsistencias lógicas y procedimentales que desmantelan la aparente regularidad del actuar municipal y sus funcionarios recurridos. 1. Cronología de una Contradicción Lógica (Fractura de la Verdad Procesal) Para aplicar la Sana Crítica, el primer paso es analizar la coherencia temporal de los hechos. La Municipalidad incurre en una contradicción insalvable entre lo que le alegó a los Magistrados de esta Sala Constitucional y lo que finalmente le notificó a la amparada. 5 de marzo de 2026: La funcionaria Keilyn Sandí solicita saber si ya se realizó el estudio de puesto ordenado desde agosto de 2024 (bajo la resolución RES-DAME-223-2024) y cuál fue su resultado. • 11 de marzo de 2026: Según el oficio definitivo de Recursos Humanos, en esta fecha se emitió el informe técnico INF-RHM-034-2026 que resolvía la consulta. • 21 de abril de 2026: Ante el silencio municipal, la afectada interpone el Recurso de Amparo. • Mediados de mayo de 2026 (Informe de Defensa de la Municipalidad ante la Sala IV): El alcalde y el director de RR.HH. justifican formalmente ante la Sala IV que no han respondido porque el asunto es de "alta complejidad", demanda tiempo y aducen textualmente que "dicho estudio aún no ha concluido", por lo que consideraban "prematuro haberle informado a la recurrente". • 29 de mayo de 2026: La Sala IV declara con lugar el recurso por violación al derecho de petición y les ordena responder en 5 días. • 3 de junio de 2026: La Municipalidad emite el oficio COR-RHM-708-2026 donde dice que la respuesta a la nota de marzo ya estaba lista desde el 11 de marzo de 2026. El veredicto de la lógica: Desde la razón y el común entendimiento, ambas afirmaciones no pueden ser verdaderas al mismo tiempo. Si el informe técnico finalizó el 11 de marzo, la Municipalidad LE FALTÓ A LA VERDAD a la Sala Constitucional en mayo al asegurarle bajo juramento que el estudio "aún no había concluido" y que por eso no podían informarle a la recurrente. Si, por el contrario, lo dicho a esta Cámara era cierto y en mayo el estudio seguía inconcluso, el informe INF-RHM-034-2026 fue antedatado o guardado de forma negligente, lo que demuestra un nulo respeto a la buena fe procesal (lealtad procesal) y por paridad de razón a sus altas Autoridades. 2. La Falacia de la "Alta Complejidad" vs. La Inacción Administrativa La experiencia común y las reglas de la eficiencia administrativa dictan que un estudio de reasignación o traslado de personal, aunque requiera análisis jurídico y técnico, no puede justificar un limbo de casi DOS AÑOS. • El traslado definitivo y el estudio técnico fueron ordenados mediante la resolución RES-DAME-223- 2024 en agosto de 2024. • Al responder el 3 de junio de 2026 (casi 22 meses después), la recomendación número 2 transcrita en el oficio dice: “Autorizar a la Gestión de Recursos Humanos y Materiales, con la finalidad de iniciar el estudio de reasignación correspondiente…”. • El veredicto de la razón: Resulta un absurdo lógico y un insulto al principio de celeridad que tras casi dos años de espera desde la orden original del alcalde (2024), el resultado del "complejo informe" de marzo de 2026 sea simplemente recomendar que se "inicie" el estudio. La Sana Crítica permite advertir que los recurridos utilizaron el argumento de la "complejidad técnica" ante este alto Tribunal de lo Constitucional como una cortina de humo para encubrir una evidente e injustificada parálisis burocrática. 3. Cumplimiento Formalista vs. Cumplimiento Sustancial (Eficacia del Acto) El mandato de esta Sala Constitucional fue claro: atender “como en derecho corresponda la gestión planteada”. La funcionaria no estaba pidiendo que le transcribieran recomendaciones internas; solicitaba saber cuál era su situación laboral y salarial definitiva tras el traslado. Al analizar el oficio COR-RHM-708-2026, observamos lo siguiente: • La Dirección de Recursos Humanos se limita a realizar una transcripción parcial de las recomendaciones de su propio informe. • Le dice que se recomendó su traslado permanente (atendiendo la recomendación médica), pero inmediatamente condiciona su realidad salarial y laboral a un estudio que apenas se va a “iniciar”. Derivación de la Sana Crítica: El documento notificado a la amparada NO resuelve de manera clara, completa y definitiva la situación jurídica de la suscrita. Administrativamente, la Municipalidad ejecutó un "cumplimiento formal" (enviar una nota dentro de los 5 días para evitar las sanciones de prisión del artículo 71 de la Ley de la Jurisdicción Constitucional), pero dejó a la amparada exactamente en el mismo estado de incertidumbre en el que se encontraba en el año 2024. • Conclusiones del Análisis 1. Vulneración Continuada del Principio de Buena Fe: Bajo las reglas del correcto entendimiento, la conducta de la parte recurrida denota una actitud evasiva. Ocultar la existencia de un informe (o confeccionarlo de forma tardía simulando una fecha anterior) para justificar un silencio administrativo ante los tribunales constitucionales rompe toda presunción de legalidad y lealtad. 2. Desobediencia Sutil de la Sentencia: Aunque técnicamente emitieron un oficio bajo el apercibimiento dictado por esta Sala Constitucional, el contenido material del oficio N.º CORRHM- 708-2026 demuestra que el derecho de petición de la funcionaria sigue insatisfecho en el fondo. Decirle a un empleado que tras dos años se va a "iniciar" el proceso para determinar su situación salarial NO es una respuesta definitiva; es la notificación de una futura dilación. 3. Habilitación de la Vía de Ejecución de Sentencia: Este oficio es la prueba reina que le permite a la amparada acudir a la Jurisdicción Contencioso-Administrativa para la liquidación de las costas, daños y perjuicios ordenados por esta Cámara, demostrando fehacientemente que la afectación a sus derechos laborales, salariales y a su estabilidad emocional (con antecedentes de presunto acoso laboral) (vis Daño Moral Subjetivo y Objetivo) continúa debido a la negligencia institucional. III.- PETITORIA Solicitud: Con fundamento en los agravios expuestos, solicito respetuosamente a sus Magistraturas que se proceda conforme a Derecho y que se adopten las medidas necesarias para asegurar el efectivo cumplimiento de la sentencia N.º 2026019244, dictada a las nueve horas treinta minutos del veintinueve de mayo de dos mil veintiséis”.
+3. - En los procedimientos seguidos se han observado las prescripciones legales.
+Redacta la Magistrada Hess Herrera ; y,
+Considerando:
+I.- En la sentencia nro. 2026019244 de las 9:30 horas del 29 de mayo de 2025 se dispuso:
+“ Por tanto: Se declara con lugar el recurso. Se les ordena a Orlando Umaña Umaña e Isidro Céspedes Torres, cada uno en su condición de alcalde y director de Gestión de Recursos Humanos y Materiales, ambos de la Municipalidad de Escazú, o a quienes en su lugar ocupen esos cargos, que dispongan todas las medidas necesarias y coordinen lo pertinente, dentro del ámbito de sus competencias respectivas, a fin de que, en el plazo de CINCO DÍAS, contado a partir de la notificación de esta sentencia, se atienda como en derecho corresponda la gestión planteada por la parte recurrente el 5 de marzo de 2026 y se le notifique lo correspondiente al medio señalado para tales efectos. Se advierte a la autoridad recurrida, que de acuerdo con lo establecido por el artículo 71 de la Ley de la Jurisdicción Constitucional se impondrá prisión de tres meses a dos años o de veinte a sesenta días multa, a quien recibiere una orden que deba cumplir o hacer cumplir, dictada dentro de un recurso de amparo y no la cumpliere o no la hiciere cumplir, siempre que el delito no esté más gravemente penado. Se condena a la Municipalidad de Escazú al pago de las costas, daños y perjuicios causados con los hechos que sirven de base a esta declaratoria, los que se liquidarán en ejecución de sentencia de lo contencioso administrativo. Notifíquese” .
+II.- SOBRE LA GESTIÓN PLANTEADA. En el sub iudice , la recurrente
+Visto lo anterior, recuérdese que en la supracitada sentencia se les ordenó a las autoridades recurridas “ que dispongan todas las medidas necesarias y coordinen lo pertinente, dentro del ámbito de sus competencias respectivas, a fin de que, en el plazo de CINCO DÍAS, contado a partir de la notificación de esta sentencia, se atienda como en derecho corresponda la gestión planteada por la parte recurrente el 5 de marzo de 2026 y se le notifique lo correspondiente al medio señalado para tales efectos ”.
+Acerca de eso, en la gestión en cuestión se solicitó “ se me indique si ya se realizó el estudio correspondiente y cual (sic) fue el resultado ”. En respuesta, mediante oficio COR-RHM-708-2026 del 3 de junio de 2026, la Municipalidad de Escazú comunicó a la tutelada: “1. Se efectuó el informe indicado en la Resolución RES-DAME-223-2024, el cual corresponde al No. INF-RHM-O34-2026 de fecha 11/03/2026. 2. Se transcribe parcialmente el informe indicado en lo correspondiente a las preguntas por usted formuladas: 10. Recomendaciones: De acuerdo con el análisis realizado anteriormente y de acuerdo con los elemento normativos (sic) Realizar el traslado permanente de la Sra. Nombre02 al Subproceso de Formación para el desarrollo Local, en atención a las recomendación médica contenida en la certificación número CEM-O352-2024. 2. Autorizar a la Gestión de Recursos Humanos y Materiales, con la finalidad de iniciar el estudio de reasignación correspondiente con la finalidad de determinar la situación salarial y laboral de la persona trabajadora municipal”.
+De ahí que, contrario a lo acusado por la recurrente, de la prueba se colige que el gobierno local recurrido sí atendió la gestión de marras en los términos ordenados por este Cámara, de ahí que no se acredite el incumplimiento reclamado. Por el contrario, de la lectura integral de la gestión posterior bajo estudio se colige que en el fondo lo planteado por la gestionante es una disconformidad con lo indicado por la corporación local; sin embargo, ello no corresponde ser dilucidado en esta Cámara especializada. De ahí que, en caso de que la accionante persista en su inconformidad, si a bien lo tiene, formule el reclamo ante la propia autoridad recurrida o en la vía jurisdiccional ordinaria.
+En consecuencia, no se acoge la gestión formulada.
+III.- DOCUMENTACIÓN APORTADA AL EXPEDIENTE. Se previene a las partes que, de haber aportado algún documento en papel u objetos o pruebas contenidos en algún dispositivo adicional de carácter electrónico, informático, magnético, óptico, telemático o producido por nuevas tecnologías, estos deberán ser retirados en un plazo máximo de 30 días hábiles, contado a partir de la notificación de esta sentencia. Se advierte que será destruido todo material que no sea recogido dentro de ese lapso, con base en el "Reglamento sobre Expediente Electrónico ante el Poder Judicial" (aprobado por la Corte Plena en el artículo XXVI de la sesión nro. 27-11 de 22 de agosto de 2011 y publicado en el Boletín Judicial nro. 19 del 26 de enero de 2012) y en el artículo LXXXI de la sesión del Consejo Superior del Poder Judicial nro. 43-12 de 3 de mayo de 2012.
+Por tanto:
+No ha lugar a la gestión formulada.
+
+Fernando Castillo V.
+Presidente
+
+Fernando Cruz C.
+
+Paul Rueda L.
+
+Luis Fdo. Salazar A.
+
+Jorge Araya G.
+
+Anamari Garro V.
+
+Ingrid Hess H.
+
+Documento Firmado Digitalmente
+-- Código verificador --
+
+IIEW47F3BE1861
+EXPEDIENTE N° 26-013901-0007-CO
+
+Teléfonos: Telf01/ ALA-4TA (Telf02). Fax: Telf03 / Telf04. Dirección electrónica: www.poder-judicial.go.cr/salaconstitucional. Dirección: (Dirección01, Dirección02, 100 mts. Sur de la iglesia del Perpetuo Socorro).

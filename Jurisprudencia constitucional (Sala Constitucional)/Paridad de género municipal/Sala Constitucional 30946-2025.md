@@ -15,7 +15,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1340846"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Paridad y participación política; Concejo Municipal"
-
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "La presidencia y la vicepresidencia del Concejo no pueden recaer ambas en hombres; no hubo censura a la recurrente."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 30946-2025 — Sala Constitucional
 

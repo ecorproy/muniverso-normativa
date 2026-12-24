@@ -15,7 +15,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1124824"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Paridad y participación política; Desarrollo social, cultura y deporte"
-
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "La representación de la Unión Nacional de Gobiernos Locales en el Consejo de Transporte Público debía recaer en una mujer."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 26097-2022 — Sala Constitucional
 

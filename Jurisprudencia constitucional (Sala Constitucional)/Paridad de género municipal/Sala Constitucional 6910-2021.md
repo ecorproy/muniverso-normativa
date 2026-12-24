@@ -15,7 +15,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1024137"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Paridad y participación política; Concejo Municipal; Desarrollo social, cultura y deporte; Empleo público municipal; Organización administrativa"
-
+sentido_del_fallo: "Con lugar"
+ratio: "La paridad se aplica directamente, aunque ninguna norma la exija para el comité de deportes."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 6910-2021 — Sala Constitucional
 

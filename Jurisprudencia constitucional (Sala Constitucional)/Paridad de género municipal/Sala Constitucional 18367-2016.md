@@ -15,7 +15,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-689219"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Paridad y participación política; Desarrollo social, cultura y deporte; Empleo público municipal; Concejo Municipal"
-
+sentido_del_fallo: "Sin lugar"
+ratio: "El comité de deportes de Sarapiquí tuvo dos mujeres y tres hombres: no hay lesión."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 18367-2016 — Sala Constitucional
 

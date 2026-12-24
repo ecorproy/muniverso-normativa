@@ -15,7 +15,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1407518"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Paridad y participación política; Ley 7789 (ESPH); Desarrollo social, cultura y deporte; Empleo público municipal"
-
+sentido_del_fallo: "Rechazo de plano"
+ratio: "Limitar la terna a mujeres para lograr una junta paritaria en la ESPH tiene sustento constitucional."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 23370-2026 — Sala Constitucional
 

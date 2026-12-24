@@ -15,7 +15,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1024126"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Paridad y participación política; Concejo Municipal"
-
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "Las comisiones permanentes de Santa Bárbara sin mujeres lesionan la paridad; la exclusión de la regidora se desestima."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 6884-2021 — Sala Constitucional
 

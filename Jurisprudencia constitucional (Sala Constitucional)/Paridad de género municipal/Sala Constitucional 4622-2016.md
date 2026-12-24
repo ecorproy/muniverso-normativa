@@ -15,7 +15,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-666625"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Paridad y participación política; Desarrollo social, cultura y deporte; Empleo público municipal; Concejo Municipal"
-
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "No basta alegar que solo una mujer se postuló: debe probarse una convocatoria que asegure la participación equitativa."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 4622-2016 — Sala Constitucional
 

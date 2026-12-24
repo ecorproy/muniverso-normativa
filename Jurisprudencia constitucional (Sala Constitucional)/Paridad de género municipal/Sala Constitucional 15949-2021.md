@@ -15,7 +15,11 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1048623"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Paridad y participación política; Concejo Municipal"
-
+sentido_del_fallo: "Sin lugar"
+ratio: "Las comisiones de Turrialba no vulneran la representación política ni la equidad de género."
+considerando_ratio: "VII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
+clasificacion_duda: "Dos razones: representación política y paridad."
 ---
 # Resolución N.° 15949-2021 — Sala Constitucional
 

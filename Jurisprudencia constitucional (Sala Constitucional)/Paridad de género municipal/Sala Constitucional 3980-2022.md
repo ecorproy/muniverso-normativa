@@ -15,7 +15,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1074260"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Paridad y participación política; Concejo Municipal; Empleo público municipal"
-
+sentido_del_fallo: "Con lugar"
+ratio: "Las ternas y la junta de educación debían respetar la paridad, también a favor de los hombres."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 3980-2022 — Sala Constitucional
 

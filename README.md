@@ -15,7 +15,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Criterios de la Contraloría (CGR)/** | 5.016 | Oficios y resoluciones de la Contraloría General de la República, por tipo documental. En «Criterios y pronunciamientos» la ficha trae el campo `clase` (criterio, rechazo o prevención, opinión sobre proyecto de ley, por revisar). |
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
 | **Jurisprudencia contencioso administrativa (TCA)/** | 2.396 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), por serie. Las del jerarca impropio municipal van en seis series; lo que no es jerarquía impropia, en «Otros procesos contencioso-administrativos». Fuente: NexusPJ. |
-| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.464 | Sentencias de la Sala Constitucional, por tema de búsqueda o por proyecto. Fuente: NexusPJ. |
+| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.465 | Sentencias de la Sala Constitucional, por tema de búsqueda o por proyecto. Fuente: NexusPJ. |
 | **Jurisprudencia de casación (Sala Primera)/** | 207 | Sentencias de la Sala Primera, por tema. Fuente: NexusPJ. |
 | **Jurisprudencia judicial (NexusPJ)/** | 587 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), por tema. Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, por serie y cargo. |
@@ -133,60 +133,67 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ### Jurisprudencia constitucional (Sala Constitucional)
 
-La carpeta de lo que antes estaba en «Reajuste de precios» y en las seis de trámite municipal (apelaciones, veto y jerarquía impropia) sigue la razón que decidió el caso; el campo `ratio` de la ficha la resume y `materia` conserva el trámite.
+La carpeta de lo que antes estaba en «Reajuste de precios» y en las seis de trámite municipal (apelaciones, veto y jerarquía impropia), «Municipalidad de Escazú» y «Paridad de género municipal» sigue la razón que decidió el caso; el campo `ratio` de la ficha la resume y `materia` conserva el trámite o el tema de búsqueda. Las sentencias en que la Municipalidad de Escazú es recurrida se reúnen por el campo `municipalidad: "Escazú"`.
 
-- Agua potable: 3
+- Admisibilidad del amparo - prevención incumplida: 3
+- Agua potable: 5
 - Ambiente y patrimonio: 14
-- Amparo contra resoluciones judiciales: 4
-- Amparo suspendido por acción de inconstitucionalidad pendiente: 272
+- Amparo contra resoluciones judiciales: 8
+- Amparo prematuro o sin gestión previa ante la Administración: 3
+- Amparo suspendido por acción de inconstitucionalidad pendiente: 274
 - Armas, paz y potestad reglamentaria: 5
 - Arrendamientos urbanos y suburbanos: 5
 - Clorotalonil (Zona Norte de Cartago): 5
 - Colegios profesionales: 215
-- Competencia de la Sala - asuntos de legalidad ordinaria: 72
-- Competencia de la Sala - cumplimiento y trámite ante el jerarca impropio: 17
-- Competencia de la Sala - demora administrativa ante la jurisdicción contencioso administrativa: 27
+- Competencia de la Sala - asuntos de legalidad ordinaria: 101
+- Competencia de la Sala - cumplimiento y trámite ante el jerarca impropio: 19
+- Competencia de la Sala - demora administrativa ante la jurisdicción contencioso administrativa: 31
+- Competencia de la Sala - materia electoral ante el Tribunal Supremo de Elecciones: 5
 - Competencia de la Sala - sanciones municipales ante la jurisdicción laboral: 10
 - Contratación pública - equilibrio económico y reajuste de precios: 9
 - Contratación pública - principios y procedimientos: 5
-- Control de constitucionalidad - admisibilidad: 15
-- Convenciones colectivas: 3
-- Cosa juzgada y reiteración de gestiones: 9
-- Cumplimiento de sentencias y gestiones posteriores: 15
-- Debido proceso: 59
+- Control de constitucionalidad - admisibilidad: 19
+- Convenciones colectivas: 6
+- Cosa juzgada y reiteración de gestiones: 10
+- Cumplimiento de sentencias y gestiones posteriores: 29
+- Debido proceso: 62
 - Declaratoria de persona non grata: 2
 - Derecho a la salud: 2
-- Derecho a un ambiente sano: 6
-- Derecho de petición y acceso a la información: 43
+- Derecho a un ambiente sano: 11
+- Derecho de petición y acceso a la información: 77
+- Derecho de rectificación o respuesta: 2
 - Educación: 3
 - Ejecución del acto recurrido y efecto suspensivo: 11
-- Elección popular - constitucionalidad: 1
+- Ejercicio de la regiduría y funcionamiento del Concejo: 2
+- Elección popular - constitucionalidad: 7
 - Empleo público: 11
-- Empleo público - nombramiento, estabilidad y salario: 5
-- Hábeas corpus: 2
+- Empleo público - nombramiento, estabilidad y salario: 6
+- Hábeas corpus: 3
 - Honorarios profesionales: 1
 - Intangibilidad de los actos propios: 2
 - Jerarquía impropia municipal: 1
-- Justicia administrativa pronta y cumplida (demora en resolver): 111
+- Justicia administrativa pronta y cumplida (demora en resolver): 113
 - Justicia pronta y cumplida en sede judicial: 1
 - Legitimación del Alcalde ante la Sala: 2
+- Libertad personal: 2
 - Libertades públicas: 3
 - Licencias y actividades comerciales - potestad municipal: 3
 - Municipal: 252
-- Municipalidad de Escazú: 99
 - Normas atípicas en leyes de presupuesto: 1
-- Obras y servicios públicos - deber de actuar: 5
+- Obras y servicios públicos - deber de actuar: 12
 - Organización del Estado: 18
-- Paridad de género municipal: 69
+- Paridad de género municipal: 19
 - Pensiones y jubilaciones: 1
-- Planificación urbana y derecho de propiedad: 4
+- Planificación urbana y derecho de propiedad: 6
 - Potestad disciplinaria en el empleo público: 1
 - Presupuesto 2027: 4
+- Procedimiento legislativo - consultas de constitucionalidad: 1
 - Propiedad intelectual: 4
+- Publicidad de las sesiones municipales: 4
 - Referéndum: 3
 - Sistema eléctrico (expediente 25.942): 25
-- Terminación anticipada del amparo: 3
-- Tributos municipales - constitucionalidad: 1
+- Terminación anticipada del amparo: 4
+- Tributos municipales - constitucionalidad: 2
 
 ### Jurisprudencia de casación (Sala Primera)
 

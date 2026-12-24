@@ -15,7 +15,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-672368"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Paridad y participación política; Ley 7789 (ESPH); Empleo público municipal"
-
+sentido_del_fallo: "Sin lugar"
+ratio: "La terna fue solo de hombres por inopia y la interesada se postuló tarde."
+considerando_ratio: "VI"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 7552-2016 — Sala Constitucional
 

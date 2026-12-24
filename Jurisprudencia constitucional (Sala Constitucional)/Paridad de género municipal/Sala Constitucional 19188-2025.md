@@ -15,7 +15,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1315368"
 descargado: "2026-12-04"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Paridad y participación política"
-
+sentido_del_fallo: "Rechazo de plano"
+ratio: "La paridad no se reclama en abstracto: debe identificarse a la persona afectada."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 19188-2025 — Sala Constitucional
 
