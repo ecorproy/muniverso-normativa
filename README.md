@@ -133,48 +133,51 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ### Jurisprudencia constitucional (Sala Constitucional)
 
-La carpeta de lo que antes estaba en «Reajuste de precios» y en las seis de trámite municipal (apelaciones, veto y jerarquía impropia), «Municipalidad de Escazú», «Paridad de género municipal» y «Municipal» (salvo «Citadas en otros votos») sigue la razón que decidió el caso; el campo `ratio` de la ficha la resume y `materia` conserva el trámite o el tema de búsqueda. Las sentencias en que la Municipalidad de Escazú es recurrida se reúnen por el campo `municipalidad: "Escazú"`.
+La carpeta de lo que antes estaba en «Reajuste de precios» y en las seis de trámite municipal (apelaciones, veto y jerarquía impropia), «Municipalidad de Escazú», «Paridad de género municipal» y «Municipal» sigue la razón que decidió el caso; el campo `ratio` de la ficha la resume y `materia` conserva el trámite o el tema de búsqueda. Las sentencias en que la Municipalidad de Escazú es recurrida se reúnen por el campo `municipalidad: "Escazú"`.
 
-- Admisibilidad del amparo - prevención incumplida: 3
+- Admisibilidad del amparo - prevención incumplida: 4
 - Admisibilidad del amparo - reclamo abstracto sin lesión concreta: 1
 - Agua potable: 6
 - Ambiente y patrimonio: 14
 - Amparo contra resoluciones judiciales: 10
-- Amparo prematuro o sin gestión previa ante la Administración: 5
-- Amparo suspendido por acción de inconstitucionalidad pendiente: 274
+- Amparo prematuro o sin gestión previa ante la Administración: 6
+- Amparo suspendido por acción de inconstitucionalidad pendiente: 275
 - Armas, paz y potestad reglamentaria: 5
 - Arrendamientos urbanos y suburbanos: 5
+- Autonomía municipal: 2
 - Clorotalonil (Zona Norte de Cartago): 5
 - Colegios profesionales: 215
-- Competencia de la Sala - asuntos de legalidad ordinaria: 108
+- Competencia de la Sala - asuntos de legalidad ordinaria: 110
 - Competencia de la Sala - cumplimiento y trámite ante el jerarca impropio: 19
-- Competencia de la Sala - demora administrativa ante la jurisdicción contencioso administrativa: 31
+- Competencia de la Sala - demora administrativa ante la jurisdicción contencioso administrativa: 32
 - Competencia de la Sala - materia electoral ante el Tribunal Supremo de Elecciones: 5
 - Competencia de la Sala - sanciones municipales ante la jurisdicción laboral: 10
-- Consulta previa a pueblos indígenas y tribales: 1
+- Competencias constitucionales de los entes públicos: 2
+- Consulta previa a pueblos indígenas y tribales: 2
 - Contratación pública - equilibrio económico y reajuste de precios: 9
 - Contratación pública - principios y procedimientos: 5
-- Control de constitucionalidad - admisibilidad: 20
+- Control de constitucionalidad - admisibilidad: 21
 - Convenciones colectivas: 6
 - Cosa juzgada y reiteración de gestiones: 10
-- Cumplimiento de sentencias y gestiones posteriores: 36
-- Debido proceso: 67
+- Cumplimiento de sentencias y gestiones posteriores: 39
+- Debido proceso: 70
 - Declaratoria de persona non grata: 2
-- Derecho a la educación: 1
-- Derecho a la salud: 5
-- Derecho a un ambiente sano: 53
-- Derecho de petición y acceso a la información: 85
+- Derecho a la educación: 4
+- Derecho a la salud: 6
+- Derecho a relacionarse por medios electrónicos con la Administración: 1
+- Derecho a un ambiente sano: 69
+- Derecho de petición y acceso a la información: 87
 - Derecho de rectificación o respuesta: 2
-- Derechos de las personas con discapacidad - accesibilidad: 4
+- Derechos de las personas con discapacidad - accesibilidad: 5
 - Educación: 3
 - Ejecución del acto recurrido y efecto suspensivo: 11
 - Ejercicio de la regiduría y funcionamiento del Concejo: 2
 - Elección popular - constitucionalidad: 7
 - Empleo público: 11
-- Empleo público - nombramiento, estabilidad y salario: 10
+- Empleo público - nombramiento, estabilidad y salario: 11
 - Hábeas corpus: 3
 - Honorarios profesionales: 1
-- Igualdad y no discriminación: 2
+- Igualdad y no discriminación: 3
 - Intangibilidad de los actos propios: 2
 - Jerarquía impropia municipal: 1
 - Justicia administrativa pronta y cumplida (demora en resolver): 118
@@ -185,27 +188,29 @@ La carpeta de lo que antes estaba en «Reajuste de precios» y en las seis de tr
 - Libertad personal: 4
 - Libertad religiosa y de culto: 1
 - Libertades públicas: 3
-- Licencias y actividades comerciales - potestad municipal: 3
-- Municipal: 100
+- Licencias y actividades comerciales - potestad municipal: 4
 - Normas atípicas en leyes de presupuesto: 1
-- Obras y servicios públicos - deber de actuar: 45
+- Obras y servicios públicos - deber de actuar: 67
 - Organización del Estado: 18
+- Órganos colegiados - privacidad de las sesiones: 2
 - Paridad de género municipal: 19
-- Patrimonio cultural: 1
+- Participación ciudadana en planes reguladores y asuntos ambientales: 3
+- Patrimonio cultural: 7
 - Pensiones y jubilaciones: 1
-- Planificación urbana y derecho de propiedad: 7
+- Planificación urbana y derecho de propiedad: 11
 - Policía municipal - creación y competencias: 2
 - Potestad disciplinaria en el empleo público: 1
 - Presupuesto 2027: 4
-- Procedimiento legislativo - consultas de constitucionalidad: 1
+- Procedimiento legislativo - consultas de constitucionalidad: 4
 - Propiedad intelectual: 4
 - Protección social de personas en condición de vulnerabilidad: 2
-- Publicidad de las sesiones municipales: 9
+- Publicidad de las sesiones municipales: 16
+- Pueblos indígenas - territorio, identidad y autogobierno: 5
 - Referéndum: 3
 - Sistema eléctrico (expediente 25.942): 25
 - Terminación anticipada del amparo: 4
-- Tributos municipales - constitucionalidad: 4
-- Zona marítimo terrestre y dominio público: 2
+- Tributos municipales - constitucionalidad: 5
+- Zona marítimo terrestre y dominio público: 4
 
 ### Jurisprudencia de casación (Sala Primera)
 

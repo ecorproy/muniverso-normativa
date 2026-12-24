@@ -4,7 +4,7 @@ Texto íntegro de las sentencias que analiza la capa de jurisprudencia constituc
 
 Fuente: NexusPJ (Poder Judicial), descargadas el 21 de noviembre de 2026 por su API pública. Cada archivo trae en el encabezado la fecha, la hora, el expediente, el resultado, el redactor y el enlace al original. Los nombres de personas privadas vienen anonimizados por el Poder Judicial.
 
-Desde el 24 de diciembre de 2026, las 152 sentencias que estaban directamente en esta carpeta se guardan en la carpeta de la razón que decidió cada caso; los enlaces de abajo llevan a su lugar actual. Aquí solo queda la subcarpeta «Citadas en otros votos».
+Desde el 24 de diciembre de 2026, las 252 sentencias de esta carpeta (152 directas y 100 de «Citadas en otros votos») se guardan en la carpeta de la razón que decidió cada caso; los enlaces de abajo llevan a su lugar actual. Aquí solo quedan estas listas.
 
 ## Leídas en la capa
 
@@ -112,111 +112,111 @@ Votos que la capa analiza en su propia ficha.
 
 ## Citadas en otros votos
 
-Votos que la capa conoce solo porque otro voto los transcribe o los cita, o porque los cita el dictamen PGR-C-049-2026. El texto íntegro ya está aquí; la capa todavía no los analiza en ficha propia.
+Votos que la capa conoce solo porque otro voto los transcribe o los cita, o porque los cita el dictamen PGR-C-049-2026. El texto íntegro ya está en el acervo; la capa todavía no los analiza en ficha propia.
 
 | Voto | Fecha | Expediente | Contra | Resultado |
 |---|---|---|---|---|
-| [1991-002306](Citadas%20en%20otros%20votos/Sentencia%201991-002306.md) | 1991-11-06 | 91-001540-0007-CO | MINISTERIO DE OBRAS PUBLICAS Y TRANSPORTES y la MUNICIPALIDAD DE SAN JOSE |  |
-| [1993-002153](Citadas%20en%20otros%20votos/Sentencia%201993-002153.md) | 1993-05-21 | 92-000186-0007-CO | Municipalidad de Nicoya y la Sociedad Munikoncha S |  |
-| [1993-003705](Citadas%20en%20otros%20votos/Sentencia%201993-003705.md) | 1993-07-30 | 92-001754-0007-CO | Ministerio de Salud y la Municipalidad de Santa Ana | Con lugar |
-| [1993-005305](Citadas%20en%20otros%20votos/Sentencia%201993-005305.md) | 1993-10-22 | 93-001387-0007-CO | Instituto Nacional de Vivienda y Urbanismo, el Servicio Nacional de Aguas Subterráneas Rie |  |
+| [1991-002306](../Debido%20proceso/Sentencia%201991-002306.md) | 1991-11-06 | 91-001540-0007-CO | MINISTERIO DE OBRAS PUBLICAS Y TRANSPORTES y la MUNICIPALIDAD DE SAN JOSE |  |
+| [1993-002153](../Planificaci%C3%B3n%20urbana%20y%20derecho%20de%20propiedad/Sentencia%201993-002153.md) | 1993-05-21 | 92-000186-0007-CO | Municipalidad de Nicoya y la Sociedad Munikoncha S |  |
+| [1993-003705](../Derecho%20a%20un%20ambiente%20sano/Sentencia%201993-003705.md) | 1993-07-30 | 92-001754-0007-CO | Ministerio de Salud y la Municipalidad de Santa Ana | Con lugar |
+| [1993-005305](../Planificaci%C3%B3n%20urbana%20y%20derecho%20de%20propiedad/Sentencia%201993-005305.md) | 1993-10-22 | 93-001387-0007-CO | Instituto Nacional de Vivienda y Urbanismo, el Servicio Nacional de Aguas Subterráneas Rie |  |
 | [1993-006706](../Planificaci%C3%B3n%20urbana%20y%20derecho%20de%20propiedad/Sala%20Constitucional%206706-1993.md) | 1993-12-21 | 89-000219-0007-CO |  | Con lugar parcialmente |
-| [1994-003494](Citadas%20en%20otros%20votos/Sentencia%201994-003494.md) | 1994-07-12 | 93-004974-0007-CO | Municipalidad de Carrillo de Guanacaste | Sin lugar |
-| [1994-006624](Citadas%20en%20otros%20votos/Sentencia%201994-006624.md) | 1994-11-11 | 94-005162-0007-CO |  | Sin lugar |
-| [1994-007418](Citadas%20en%20otros%20votos/Sentencia%201994-007418.md) | 1994-12-16 | 94-001247-0007-CO | Instituto Costarricense de Electricidad, el Ministerio de Recursos Naturales, Energía y Mi |  |
-| [1995-002706](Citadas%20en%20otros%20votos/Sentencia%201995-002706.md) | 1995-03-26 | 95-003189-0007-CO | EL MINISTRO DE TURISMO, EL DIRECTOR EJECUTIVO DE LA OFICINA EJECUTORA DEL PROYECTO POLO TU |  |
-| [1996-000729](Citadas%20en%20otros%20votos/Sentencia%201996-000729.md) | 1996-02-09 | 95-001165-0007-CO | Ministro de Turismo, el Director Ejecutivo de la Oficina Ejecutora del Proyecto Polo Turís |  |
-| [1996-004205](Citadas%20en%20otros%20votos/Sentencia%201996-004205.md) | 1996-08-20 | 92-000282-0007-CO |  | Con lugar parcialmente |
-| [1997-004350](Citadas%20en%20otros%20votos/Sentencia%201997-004350.md) | 1997-07-24 | 94-001452-0007-CO | Ley N  | Sin lugar |
-| [1997-006469](Citadas%20en%20otros%20votos/Sentencia%201997-006469.md) | 1997-10-08 | 96-006578-0007-CO |  | Con lugar |
-| [1999-005445](Citadas%20en%20otros%20votos/Sentencia%201999-005445.md) | 1999-07-14 | 94-000757-0007-CO | Estado | Con lugar |
-| [2000-006653](Citadas%20en%20otros%20votos/Sentencia%202000-006653.md) | 2000-07-28 | 00-004266-0007-CO | Municipalidad de Santa Cruz |  |
-| [2001-005737](Citadas%20en%20otros%20votos/Sentencia%202001-005737.md) | 2001-06-27 | 00-009882-0007-CO |  | Sin lugar |
-| [2002-005245](Citadas%20en%20otros%20votos/Sentencia%202002-005245.md) | 2002-05-29 | 99-007926-0007-CO |  | Con lugar parcialmente |
-| [2003-003656](Citadas%20en%20otros%20votos/Sentencia%202003-003656.md) | 2003-05-07 | 99-001540-0007-CO | Ley de Patrimonio Histórico-Arquitectónico de Costa Rica, número 7555, de cuatro de octubr | Conflicto competencia sin lugar |
-| [2003-011382](Citadas%20en%20otros%20votos/Sentencia%202003-011382.md) | 2003-10-07 | 03-006926-0007-CO | DIRECTOR MEDICO DEL |  |
-| [2004-012242](Citadas%20en%20otros%20votos/Sentencia%202004-012242.md) | 2004-10-29 | 03-012701-0007-CO | MUNICIPALIDAD DE ESPARZA |  |
-| [2005-007158](Citadas%20en%20otros%20votos/Sentencia%202005-007158.md) | 2005-06-08 | 04-000904-0007-CO |  | Con lugar |
-| [2005-010382](Citadas%20en%20otros%20votos/Sentencia%202005-010382.md) | 2005-08-10 | 05-003324-0007-CO |  | Sin lugar |
-| [2005-013491](Citadas%20en%20otros%20votos/Sentencia%202005-013491.md) | 2005-09-30 | 03-012553-0007-CO | MUNICIPALIDAD DE ESPARZA |  |
-| [2006-007994](Citadas%20en%20otros%20votos/Sentencia%202006-007994.md) | 2006-06-02 | 06-004765-0007-CO | Concejo Municipal de La Unión |  |
-| [2007-013583](Citadas%20en%20otros%20votos/Sentencia%202007-013583.md) | 2007-09-19 | 06-009174-0007-CO | Explotación Sexual Comercial de Niños, Niñas y Adolescentes, cuyo nombre puede abreviarse  | Sin lugar |
-| [2008-002545](Citadas%20en%20otros%20votos/Sentencia%202008-002545.md) | 2008-02-22 | 08-003496-0007-CO | CONSEJO DE TRANSPORTE PUBLICO |  |
-| [2008-011739](Citadas%20en%20otros%20votos/Sentencia%202008-011739.md) | 2008-07-25 | 08-008259-0007-CO | Municipalidad de Escazú y el Área Rectora del Ministerio de Salud de Escazú |  |
-| [2009-002247](Citadas%20en%20otros%20votos/Sentencia%202009-002247.md) | 2009-02-13 | 08-013026-0007-CO | Presidente de la Comisión Nacional de Prevención de Riesgos y Atención de Emergencias |  |
-| [2009-003113](Citadas%20en%20otros%20votos/Sentencia%202009-003113.md) | 2009-02-25 | 05-016470-0007-CO |  | Con lugar |
-| [2009-005270](Citadas%20en%20otros%20votos/Sentencia%202009-005270.md) | 2009-03-27 | 09-003138-0007-CO | Viceministro Académica del Ministerio de Educación Pública |  |
-| [2009-008031](Citadas%20en%20otros%20votos/Sentencia%202009-008031.md) | 2009-05-13 | 09-003789-0007-CO | LA MUNICIPALIDAD DE PUNTARENAS, LA DIRECCIÓN REGIONAL DE LA RECTORÍA DE SALUD PACÍFICO CEN |  |
-| [2010-006922](Citadas%20en%20otros%20votos/Sentencia%202010-006922.md) | 2010-04-16 | 08-014068-0007-CO | Ministerio de la Presidencia; el Ministerio de Ambiente, EnergÃƒÂ ­ a y Telecomunicaciones |  |
-| [2010-010224](Citadas%20en%20otros%20votos/Sentencia%202010-010224.md) | 2010-06-11 | 09-016480-0007-CO | LA DIRECCIÓN NACIONAL DE DESARROLLO COMUNAL Y LA ASOCICIÓN DE DESARROLLO INTEGRAL INDÍGENA |  |
-| [2011-010339](Citadas%20en%20otros%20votos/Sentencia%202011-010339.md) | 2011-08-05 | 11-005710-0007-CO | Ministerio de Obras Públicas y Transportes y otros |  |
-| [2011-012886](Citadas%20en%20otros%20votos/Sentencia%202011-012886.md) | 2011-09-23 | 11-009615-0007-CO | Municipalidad de Limón, el Instituto Costarricense de Ferrocarriles |  |
-| [2012-002021](Citadas%20en%20otros%20votos/Sentencia%202012-002021.md) | 2012-02-17 | 11-016140-0007-CO | Ministerio de Educación Publica, Ministerio de Cultura, Ministerio de Salud y la Municipal |  |
-| [2012-008000](Citadas%20en%20otros%20votos/Sentencia%202012-008000.md) | 2012-06-19 | 12-005737-0007-CO | DIRECTOR REGIONAL DE PUNTARENAS DEL MINISTERIO DE EDUCACIÓN PÚBLICA Y LA SUPERVISORA DEL C |  |
-| [2012-008915](Citadas%20en%20otros%20votos/Sentencia%202012-008915.md) | 2012-06-29 | 12-004308-0007-CO | COMISIÓN NACIONAL DE PREVENCIÓN DE RIESGOS Y ATENCIÓN DE EMERGENCIAS, y el MINISTERIO DE E |  |
-| [2012-012430](Citadas%20en%20otros%20votos/Sentencia%202012-012430.md) | 2012-09-07 | 12-009093-0007-CO | MINISTERIO DE EDUCACIÓN PÚBLICA |  |
-| [2014-008108](Citadas%20en%20otros%20votos/Sentencia%202014-008108.md) | 2014-06-06 | 14-004940-0007-CO | CONSEJO DE SEGURIDAD VIAL |  |
-| [2014-020143](Citadas%20en%20otros%20votos/Sentencia%202014-020143.md) | 2014-12-11 | 14-016257-0007-CO | Municipalidad de Golfito |  |
-| [2015-007175](Citadas%20en%20otros%20votos/Sentencia%202015-007175.md) | 2015-05-19 | 15-006566-0007-CO |  |  |
-| [2015-010541](Citadas%20en%20otros%20votos/Sentencia%202015-010541.md) | 2015-07-17 | 15-007677-0007-CO | LA MUNICIPALIDAD DE NARANJO |  |
-| [2015-010900](Citadas%20en%20otros%20votos/Sentencia%202015-010900.md) | 2015-07-17 | 15-008336-0007-CO | Alcalde y el Presidente del Concejo de la Municipalidad de Belén |  |
-| [2015-012020](Citadas%20en%20otros%20votos/Sentencia%202015-012020.md) | 2015-08-07 | 15-007761-0007-CO | LA MUNICIPALIDAD DE HEREDIA |  |
-| [2016-000427](Citadas%20en%20otros%20votos/Sentencia%202016-000427.md) | 2016-01-15 | 15-015549-0007-CO | EL CONSEJO NACIONAL DE VIALIDAD (CONAVI) |  |
-| [2016-001150](Citadas%20en%20otros%20votos/Sentencia%202016-001150.md) | 2016-01-26 | 16-000764-0007-CO | LA MUNICIPALIDAD DE SAN ANTONIO DE BELÉN |  |
-| [2016-006368](Citadas%20en%20otros%20votos/Sentencia%202016-006368.md) | 2016-05-13 | 16-002436-0007-CO | EVANS LEIVA BADILLA, CÉDULA 5-03290201, EN SU CONDICIÓN DE ADMINISTRADOR DEL RESIDENCIAL E |  |
-| [2017-016787](Citadas%20en%20otros%20votos/Sentencia%202017-016787.md) | 2017-10-20 | 17-015682-0007-CO |  |  |
-| [2017-019233](Citadas%20en%20otros%20votos/Sentencia%202017-019233.md) | 2017-12-01 | 17-015799-0007-CO | UNIVERSIDAD DE COSTA RICA (UCR) |  |
-| [2018-008599](Citadas%20en%20otros%20votos/Sentencia%202018-008599.md) | 2018-06-01 | 18-006056-0007-CO | Municipalidad de Puntarenas y el Ministerio de Salud, ampliado al Instituto Costarricense  |  |
-| [2018-011704](Citadas%20en%20otros%20votos/Sentencia%202018-011704.md) | 2018-07-20 | 18-007407-0007-CO | MUNICIPALIDAD DE SANTA CRUZ |  |
-| [2018-012095](Citadas%20en%20otros%20votos/Sentencia%202018-012095.md) | 2018-07-24 | 17-019057-0007-CO | Violencia Doméstica |  |
-| [2019-004166](Citadas%20en%20otros%20votos/Sentencia%202019-004166.md) | 2019-03-08 | 19-002401-0007-CO | INSTITUTO DE FOMENTO Y ASESORÍA MUNICIPAL (IFAM) |  |
-| [2019-012270](Citadas%20en%20otros%20votos/Sentencia%202019-012270.md) | 2019-07-05 | 19-009226-0007-CO | EL CONCEJO MUNICIPAL DE DISTRITO DE PAQUERA DIRECTOR EJECUTIVO DEL CONSEJO NACIONAL DE VIA |  |
-| [2019-012745](Citadas%20en%20otros%20votos/Sentencia%202019-012745.md) | 2019-07-10 | 14-019174-0007-CO | Mujer, el numeral 27 de la Convención sobre los Derechos del Niño y el 8 de la Declaración | Con lugar |
-| [2019-012783](Citadas%20en%20otros%20votos/Sentencia%202019-012783.md) | 2019-07-12 | 19-009370-0007-CO | MUNICIPALIDAD DE PURISCAL Y LA COMISIÓN NACIONAL DE PREVENCIÓN DE RIESGOS Y ATENCIÓN DE EM |  |
-| [2019-020994](Citadas%20en%20otros%20votos/Sentencia%202019-020994.md) | 2019-10-29 | 19-019423-0007-CO | MUNICIPALIDAD DE CARTAGO |  |
-| [2019-022487](Citadas%20en%20otros%20votos/Sentencia%202019-022487.md) | 2019-11-15 | 19-015715-0007-CO | MUNICIPALIDAD DE PUNTARENAS, el INSTITUTO COSTARRICENSE DE ACUEDUCTOS Y ALCANTARILLADOS (I |  |
-| [2020-010630](Citadas%20en%20otros%20votos/Sentencia%202020-010630.md) | 2020-06-12 | 20-006642-0007-CO |  |  |
-| [2020-014753](Citadas%20en%20otros%20votos/Sentencia%202020-014753.md) | 2020-08-07 | 20-012604-0007-CO | MUNICIPALIDAD DE SAN CARLOS |  |
-| [2020-016680](Citadas%20en%20otros%20votos/Sentencia%202020-016680.md) | 2020-09-04 | 20-011994-0007-CO | MUNICIPALIDAD DE UPALA | Con lugar parcialmente |
-| [2020-018269](Citadas%20en%20otros%20votos/Sentencia%202020-018269.md) | 2020-09-25 | 20-014722-0007-CO | CONCEJO DEL DISTRITO DE PAQUERA |  |
-| [2021-008776](Citadas%20en%20otros%20votos/Sentencia%202021-008776.md) | 2021-04-30 | 21-006997-0007-CO | CONCEJO MUNICIPAL DE GRECIA |  |
-| [2021-024807](Citadas%20en%20otros%20votos/Sentencia%202021-024807.md) | 2021-11-05 | 21-016578-0007-CO | MINISTERIO DE AGRICULTURA Y GANADERÍA (MAG) , el MINISTERIO DE SALUD y el MINISTERIO DE AM |  |
-| [2021-026563](Citadas%20en%20otros%20votos/Sentencia%202021-026563.md) | 2021-11-26 | 21-020715-0007-CO | MUNICIPALIDAD DE SAN JOSÉ y el MINISTERIO DE EDUCACIÓN PÚBLICA |  |
-| [2021-028022](Citadas%20en%20otros%20votos/Sentencia%202021-028022.md) | 2021-12-15 | 20-011425-0007-CO | Ley General de la Administración Pública en su artículo 308 | Con lugar parcialmente |
-| [2022-010613](Citadas%20en%20otros%20votos/Sentencia%202022-010613.md) | 2022-05-13 | 22-004536-0007-CO | MINISTERIO DE SALUD |  |
-| [2022-014253](Citadas%20en%20otros%20votos/Sentencia%202022-014253.md) | 2022-06-24 | 22-011453-0007-CO | MUNICIPALIDAD DE ALAJUELA |  |
-| [2022-017550](Citadas%20en%20otros%20votos/Sentencia%202022-017550.md) | 2022-07-29 | 22-011974-0007-CO | Ministerio de Obras Públicas y Transportes y otros |  |
-| [2022-019128](Citadas%20en%20otros%20votos/Sentencia%202022-019128.md) | 2022-08-19 | 22-012040-0007-CO | MINISTERIO DE OBRAS PÚBLICAS Y TRANSPORTES (MOPT) y el CONSEJO NACIONAL DE VIALIDAD (CONAV |  |
-| [2022-021511](Citadas%20en%20otros%20votos/Sentencia%202022-021511.md) | 2022-09-16 | 22-014178-0007-CO | COMITÉ CANTONAL DE DEPORTES Y RECREACIÓN DE GRECIA y la MUNICIPALIDAD DE GRECIA |  |
-| [2022-022677](Citadas%20en%20otros%20votos/Sentencia%202022-022677.md) | 2022-09-30 | 22-018453-0007-CO | MUNICIPALIDAD DE PARAÍSO Y LA COMISIÓN NACIONAL DE PREVENCIÓN DE RIESGOS Y ATENCIÓN DE EME |  |
-| [2022-024725](Citadas%20en%20otros%20votos/Sentencia%202022-024725.md) | 2022-10-19 | 21-017138-0007-CO | Estado | Sin lugar |
-| [2022-026087](Citadas%20en%20otros%20votos/Sentencia%202022-026087.md) | 2022-11-04 | 22-019358-0007-CO | COMISIÓN NACIONAL DE ASUNTOS INDÍGENAS (CONAI) |  |
-| [2022-028653](Citadas%20en%20otros%20votos/Sentencia%202022-028653.md) | 2022-12-02 | 22-019839-0007-CO | MUNICIPALIDAD DE PARAÍSO |  |
-| [2023-000495](Citadas%20en%20otros%20votos/Sentencia%202023-000495.md) | 2023-01-13 | 22-024403-0007-CO | MUNICIPALIDAD DE UPALA |  |
-| [2023-000535](Citadas%20en%20otros%20votos/Sentencia%202023-000535.md) | 2023-01-13 | 22-026340-0007-CO | DIRECCI Ó N NACIONAL DE DESARROLLO DE LA COMUNIDAD (DINADECO) |  |
-| [2023-006943](Citadas%20en%20otros%20votos/Sentencia%202023-006943.md) | 2023-03-24 | 23-002825-0007-CO | MUNICIPALIDAD DE PÉREZ ZELEDÓN |  |
-| [2023-008276](Citadas%20en%20otros%20votos/Sentencia%202023-008276.md) | 2023-04-14 | 23-005039-0007-CO | MUNICIPALIDAD DE TURRUBARES |  |
-| [2023-011483](Citadas%20en%20otros%20votos/Sentencia%202023-011483.md) | 2023-05-19 | 22-018200-0007-CO | MUNICIPALIDAD DE COTO BRUS |  |
-| [2023-018320](Citadas%20en%20otros%20votos/Sentencia%202023-018320.md) | 2023-07-28 | 23-006056-0007-CO | CONSEJO NACIONAL DE VIABILIDAD (CONAVI) y la MUNICIPALIDAD DE SAN JOSÉ (MSJ) |  |
-| [2023-018910](Citadas%20en%20otros%20votos/Sentencia%202023-018910.md) | 2023-08-04 | 23-009081-0007-CO | MUNICIPALIDAD DE ALAJUELA y el CONSEJO NACIONAL DE VIALIDAD (CONAVI) |  |
-| [2023-018966](Citadas%20en%20otros%20votos/Sentencia%202023-018966.md) | 2023-08-04 | 23-014766-0007-CO | Ministerio de Salud, carece de interés, debido a que se ha actuado según lo establecido po |  |
-| [2023-031756](Citadas%20en%20otros%20votos/Sentencia%202023-031756.md) | 2023-12-07 | 23-016445-0007-CO | MUNICIPALIDAD DE TALAMANCA |  |
-| [2023-033635](Citadas%20en%20otros%20votos/Sentencia%202023-033635.md) | 2023-12-22 | 23-007675-0007-CO | MUNICIPALIDAD DE Nombre20770 , el MINISTERIO DE OBRAS PÚBLICAS Y TRANSPORTES (MOPT) y la C |  |
-| [2024-000324](Citadas%20en%20otros%20votos/Sentencia%202024-000324.md) | 2024-01-10 | 23-030219-0007-CO |  |  |
-| [2024-002486](Citadas%20en%20otros%20votos/Sentencia%202024-002486.md) | 2024-02-02 | 23-028118-0007-CO | CONSEJO NACIONAL DE VIABILIDAD -CONAVI-, el MINISTRIO DE OBRAS PÚBLICAS Y TRANSPORTES -MOP |  |
-| [2024-003959](Citadas%20en%20otros%20votos/Sentencia%202024-003959.md) | 2024-02-16 | 23-014549-0007-CO | SISTEMA NACIONAL DE ÁREAS DE CONSERVACIÓN, el INSTITUTO NACIONAL DE VIVIENDA Y URBANISMO y |  |
-| [2024-010951](Citadas%20en%20otros%20votos/Sentencia%202024-010951.md) | 2024-04-26 | 24-005929-0007-CO | ÁREA DE CONSERVACIÓN LA AMISTAD CARIBE (Aclac) |  |
-| [2024-017568](Citadas%20en%20otros%20votos/Sentencia%202024-017568.md) | 2024-06-25 | 24-007095-0007-CO | INSTITUTO COSTARRICENSE DE FERROCARRILES y el SISTEMA NACIONAL DE AREAS DE CONSERVACION |  |
-| [2024-017911](Citadas%20en%20otros%20votos/Sentencia%202024-017911.md) | 2024-06-28 | 24-008574-0007-CO | MUNICIPALIDAD DE MONTES DE ORO |  |
-| [2024-026300](Citadas%20en%20otros%20votos/Sentencia%202024-026300.md) | 2024-09-10 | 14-019174-0007-CO | Plan de Manejo, el Plan Regulador Costero Talamanca y la Directriz 09-2023 del Ministerio  | Se acoge |
-| [2024-035187](Citadas%20en%20otros%20votos/Sentencia%202024-035187.md) | 2024-11-26 | 23-016445-0007-CO | Colegio de Profesionales en Criminologí a, en los siguientes té rminos: “ (… ) Se declara  |  |
-| [2025-000577](Citadas%20en%20otros%20votos/Sentencia%202025-000577.md) | 2025-01-10 | 24-033215-0007-CO | MUNICIPALIDAD DE LIMON |  |
-| [2025-006205](Citadas%20en%20otros%20votos/Sentencia%202025-006205.md) | 2025-02-28 | 25-002705-0007-CO | MINISTERIO DE OBRAS PUBLICAS Y TRANSPORTES |  |
-| [2025-015728](Citadas%20en%20otros%20votos/Sentencia%202025-015728.md) | 2025-05-27 | 25-008508-0007-CO | MUNICIPALIDAD DE SARAPIQUÍ |  |
-| [2025-022181](Citadas%20en%20otros%20votos/Sentencia%202025-022181.md) | 2025-07-16 | 24-001899-0007-CO | Plan General de Manejo del Refugio Nacional de Vida Nombre02 2017-2026, publicado mediante | Con lugar |
-| [2025-037513](Citadas%20en%20otros%20votos/Sentencia%202025-037513.md) | 2025-11-14 | 25-006266-0007-CO | CONSEJO DE ANCIANOS DE LA ETNIA DE TÉRRABA y el TRIBUNAL SUPREMO DE ELECCIONES -TSE- |  |
-| [2025-041952](Citadas%20en%20otros%20votos/Sentencia%202025-041952.md) | 2025-12-19 | 25-031795-0007-CO | ASOCIACIÓN DE DESARROLLO INTEGRAL INDÍGENA (ADI) DE TÉRRABA, MUNICIPALIDAD DE BUENOS AIRES |  |
-| [2026-006223](Citadas%20en%20otros%20votos/Sentencia%202026-006223.md) | 2026-02-20 | 26-000049-0007-CO | Municipalidad de Quepos |  |
+| [1994-003494](../Tributos%20municipales%20-%20constitucionalidad/Sentencia%201994-003494.md) | 1994-07-12 | 93-004974-0007-CO | Municipalidad de Carrillo de Guanacaste | Sin lugar |
+| [1994-006624](../Procedimiento%20legislativo%20-%20consultas%20de%20constitucionalidad/Sentencia%201994-006624.md) | 1994-11-11 | 94-005162-0007-CO |  | Sin lugar |
+| [1994-007418](../Planificaci%C3%B3n%20urbana%20y%20derecho%20de%20propiedad/Sentencia%201994-007418.md) | 1994-12-16 | 94-001247-0007-CO | Instituto Costarricense de Electricidad, el Ministerio de Recursos Naturales, Energía y Mi |  |
+| [1995-002706](../Patrimonio%20cultural/Sentencia%201995-002706.md) | 1995-03-26 | 95-003189-0007-CO | EL MINISTRO DE TURISMO, EL DIRECTOR EJECUTIVO DE LA OFICINA EJECUTORA DEL PROYECTO POLO TU |  |
+| [1996-000729](../Patrimonio%20cultural/Sentencia%201996-000729.md) | 1996-02-09 | 95-001165-0007-CO | Ministro de Turismo, el Director Ejecutivo de la Oficina Ejecutora del Proyecto Polo Turís |  |
+| [1996-004205](../Planificaci%C3%B3n%20urbana%20y%20derecho%20de%20propiedad/Sentencia%201996-004205.md) | 1996-08-20 | 92-000282-0007-CO |  | Con lugar parcialmente |
+| [1997-004350](../Patrimonio%20cultural/Sentencia%201997-004350.md) | 1997-07-24 | 94-001452-0007-CO | Ley N  | Sin lugar |
+| [1997-006469](../Licencias%20y%20actividades%20comerciales%20-%20potestad%20municipal/Sentencia%201997-006469.md) | 1997-10-08 | 96-006578-0007-CO |  | Con lugar |
+| [1999-005445](../Autonom%C3%ADa%20municipal/Sentencia%201999-005445.md) | 1999-07-14 | 94-000757-0007-CO | Estado | Con lugar |
+| [2000-006653](../Participaci%C3%B3n%20ciudadana%20en%20planes%20reguladores%20y%20asuntos%20ambientales/Sentencia%202000-006653.md) | 2000-07-28 | 00-004266-0007-CO | Municipalidad de Santa Cruz |  |
+| [2001-005737](../Competencias%20constitucionales%20de%20los%20entes%20p%C3%BAblicos/Sentencia%202001-005737.md) | 2001-06-27 | 00-009882-0007-CO |  | Sin lugar |
+| [2002-005245](../Patrimonio%20cultural/Sentencia%202002-005245.md) | 2002-05-29 | 99-007926-0007-CO |  | Con lugar parcialmente |
+| [2003-003656](../Patrimonio%20cultural/Sentencia%202003-003656.md) | 2003-05-07 | 99-001540-0007-CO | Ley de Patrimonio Histórico-Arquitectónico de Costa Rica, número 7555, de cuatro de octubr | Conflicto competencia sin lugar |
+| [2003-011382](../Derecho%20a%20la%20salud/Sentencia%202003-011382.md) | 2003-10-07 | 03-006926-0007-CO | DIRECTOR MEDICO DEL |  |
+| [2004-012242](../Participaci%C3%B3n%20ciudadana%20en%20planes%20reguladores%20y%20asuntos%20ambientales/Sentencia%202004-012242.md) | 2004-10-29 | 03-012701-0007-CO | MUNICIPALIDAD DE ESPARZA |  |
+| [2005-007158](../Patrimonio%20cultural/Sentencia%202005-007158.md) | 2005-06-08 | 04-000904-0007-CO |  | Con lugar |
+| [2005-010382](../Autonom%C3%ADa%20municipal/Sentencia%202005-010382.md) | 2005-08-10 | 05-003324-0007-CO |  | Sin lugar |
+| [2005-013491](../Derecho%20a%20un%20ambiente%20sano/Sentencia%202005-013491.md) | 2005-09-30 | 03-012553-0007-CO | MUNICIPALIDAD DE ESPARZA |  |
+| [2006-007994](../Participaci%C3%B3n%20ciudadana%20en%20planes%20reguladores%20y%20asuntos%20ambientales/Sentencia%202006-007994.md) | 2006-06-02 | 06-004765-0007-CO | Concejo Municipal de La Unión |  |
+| [2007-013583](../Competencias%20constitucionales%20de%20los%20entes%20p%C3%BAblicos/Sentencia%202007-013583.md) | 2007-09-19 | 06-009174-0007-CO | Explotación Sexual Comercial de Niños, Niñas y Adolescentes, cuyo nombre puede abreviarse  | Sin lugar |
+| [2008-002545](../Competencia%20de%20la%20Sala%20-%20demora%20administrativa%20ante%20la%20jurisdicci%C3%B3n%20contencioso%20administrativa/Sentencia%202008-002545.md) | 2008-02-22 | 08-003496-0007-CO | CONSEJO DE TRANSPORTE PUBLICO |  |
+| [2008-011739](../Derecho%20a%20un%20ambiente%20sano/Sentencia%202008-011739.md) | 2008-07-25 | 08-008259-0007-CO | Municipalidad de Escazú y el Área Rectora del Ministerio de Salud de Escazú |  |
+| [2009-002247](../Obras%20y%20servicios%20p%C3%BAblicos%20-%20deber%20de%20actuar/Sentencia%202009-002247.md) | 2009-02-13 | 08-013026-0007-CO | Presidente de la Comisión Nacional de Prevención de Riesgos y Atención de Emergencias |  |
+| [2009-003113](../Zona%20mar%C3%ADtimo%20terrestre%20y%20dominio%20p%C3%BAblico/Sentencia%202009-003113.md) | 2009-02-25 | 05-016470-0007-CO |  | Con lugar |
+| [2009-005270](../Empleo%20p%C3%BAblico%20-%20nombramiento%2C%20estabilidad%20y%20salario/Sentencia%202009-005270.md) | 2009-03-27 | 09-003138-0007-CO | Viceministro Académica del Ministerio de Educación Pública |  |
+| [2009-008031](../Obras%20y%20servicios%20p%C3%BAblicos%20-%20deber%20de%20actuar/Sentencia%202009-008031.md) | 2009-05-13 | 09-003789-0007-CO | LA MUNICIPALIDAD DE PUNTARENAS, LA DIRECCIÓN REGIONAL DE LA RECTORÍA DE SALUD PACÍFICO CEN |  |
+| [2010-006922](../Derecho%20a%20un%20ambiente%20sano/Sentencia%202010-006922.md) | 2010-04-16 | 08-014068-0007-CO | Ministerio de la Presidencia; el Ministerio de Ambiente, EnergÃƒÂ ­ a y Telecomunicaciones |  |
+| [2010-010224](../Pueblos%20ind%C3%ADgenas%20-%20territorio%2C%20identidad%20y%20autogobierno/Sentencia%202010-010224.md) | 2010-06-11 | 09-016480-0007-CO | LA DIRECCIÓN NACIONAL DE DESARROLLO COMUNAL Y LA ASOCICIÓN DE DESARROLLO INTEGRAL INDÍGENA |  |
+| [2011-010339](../Obras%20y%20servicios%20p%C3%BAblicos%20-%20deber%20de%20actuar/Sentencia%202011-010339.md) | 2011-08-05 | 11-005710-0007-CO | Ministerio de Obras Públicas y Transportes y otros |  |
+| [2011-012886](../Obras%20y%20servicios%20p%C3%BAblicos%20-%20deber%20de%20actuar/Sentencia%202011-012886.md) | 2011-09-23 | 11-009615-0007-CO | Municipalidad de Limón, el Instituto Costarricense de Ferrocarriles |  |
+| [2012-002021](../Derecho%20a%20la%20educaci%C3%B3n/Sentencia%202012-002021.md) | 2012-02-17 | 11-016140-0007-CO | Ministerio de Educación Publica, Ministerio de Cultura, Ministerio de Salud y la Municipal |  |
+| [2012-008000](../Debido%20proceso/Sentencia%202012-008000.md) | 2012-06-19 | 12-005737-0007-CO | DIRECTOR REGIONAL DE PUNTARENAS DEL MINISTERIO DE EDUCACIÓN PÚBLICA Y LA SUPERVISORA DEL C |  |
+| [2012-008915](../Derecho%20a%20la%20educaci%C3%B3n/Sentencia%202012-008915.md) | 2012-06-29 | 12-004308-0007-CO | COMISIÓN NACIONAL DE PREVENCIÓN DE RIESGOS Y ATENCIÓN DE EMERGENCIAS, y el MINISTERIO DE E |  |
+| [2012-012430](../Derecho%20a%20la%20educaci%C3%B3n/Sentencia%202012-012430.md) | 2012-09-07 | 12-009093-0007-CO | MINISTERIO DE EDUCACIÓN PÚBLICA |  |
+| [2014-008108](../Derecho%20a%20relacionarse%20por%20medios%20electr%C3%B3nicos%20con%20la%20Administraci%C3%B3n/Sentencia%202014-008108.md) | 2014-06-06 | 14-004940-0007-CO | CONSEJO DE SEGURIDAD VIAL |  |
+| [2014-020143](../Obras%20y%20servicios%20p%C3%BAblicos%20-%20deber%20de%20actuar/Sentencia%202014-020143.md) | 2014-12-11 | 14-016257-0007-CO | Municipalidad de Golfito |  |
+| [2015-007175](../Procedimiento%20legislativo%20-%20consultas%20de%20constitucionalidad/Sentencia%202015-007175.md) | 2015-05-19 | 15-006566-0007-CO |  |  |
+| [2015-010541](../Obras%20y%20servicios%20p%C3%BAblicos%20-%20deber%20de%20actuar/Sentencia%202015-010541.md) | 2015-07-17 | 15-007677-0007-CO | LA MUNICIPALIDAD DE NARANJO |  |
+| [2015-010900](../Zona%20mar%C3%ADtimo%20terrestre%20y%20dominio%20p%C3%BAblico/Sentencia%202015-010900.md) | 2015-07-17 | 15-008336-0007-CO | Alcalde y el Presidente del Concejo de la Municipalidad de Belén |  |
+| [2015-012020](../Derechos%20de%20las%20personas%20con%20discapacidad%20-%20accesibilidad/Sentencia%202015-012020.md) | 2015-08-07 | 15-007761-0007-CO | LA MUNICIPALIDAD DE HEREDIA |  |
+| [2016-000427](../Obras%20y%20servicios%20p%C3%BAblicos%20-%20deber%20de%20actuar/Sentencia%202016-000427.md) | 2016-01-15 | 15-015549-0007-CO | EL CONSEJO NACIONAL DE VIALIDAD (CONAVI) |  |
+| [2016-001150](../Admisibilidad%20del%20amparo%20-%20prevenci%C3%B3n%20incumplida/Sentencia%202016-001150.md) | 2016-01-26 | 16-000764-0007-CO | LA MUNICIPALIDAD DE SAN ANTONIO DE BELÉN |  |
+| [2016-006368](../Derecho%20a%20un%20ambiente%20sano/Sentencia%202016-006368.md) | 2016-05-13 | 16-002436-0007-CO | EVANS LEIVA BADILLA, CÉDULA 5-03290201, EN SU CONDICIÓN DE ADMINISTRADOR DEL RESIDENCIAL E |  |
+| [2017-016787](../Procedimiento%20legislativo%20-%20consultas%20de%20constitucionalidad/Sentencia%202017-016787.md) | 2017-10-20 | 17-015682-0007-CO |  |  |
+| [2017-019233](../%C3%93rganos%20colegiados%20-%20privacidad%20de%20las%20sesiones/Sentencia%202017-019233.md) | 2017-12-01 | 17-015799-0007-CO | UNIVERSIDAD DE COSTA RICA (UCR) |  |
+| [2018-008599](../Derecho%20a%20un%20ambiente%20sano/Sentencia%202018-008599.md) | 2018-06-01 | 18-006056-0007-CO | Municipalidad de Puntarenas y el Ministerio de Salud, ampliado al Instituto Costarricense  |  |
+| [2018-011704](../Obras%20y%20servicios%20p%C3%BAblicos%20-%20deber%20de%20actuar/Sentencia%202018-011704.md) | 2018-07-20 | 18-007407-0007-CO | MUNICIPALIDAD DE SANTA CRUZ |  |
+| [2018-012095](../Igualdad%20y%20no%20discriminaci%C3%B3n/Sentencia%202018-012095.md) | 2018-07-24 | 17-019057-0007-CO | Violencia Doméstica |  |
+| [2019-004166](../%C3%93rganos%20colegiados%20-%20privacidad%20de%20las%20sesiones/Sentencia%202019-004166.md) | 2019-03-08 | 19-002401-0007-CO | INSTITUTO DE FOMENTO Y ASESORÍA MUNICIPAL (IFAM) |  |
+| [2019-012270](../Obras%20y%20servicios%20p%C3%BAblicos%20-%20deber%20de%20actuar/Sentencia%202019-012270.md) | 2019-07-05 | 19-009226-0007-CO | EL CONCEJO MUNICIPAL DE DISTRITO DE PAQUERA DIRECTOR EJECUTIVO DEL CONSEJO NACIONAL DE VIA |  |
+| [2019-012745](../Derecho%20a%20un%20ambiente%20sano/Sentencia%202019-012745.md) | 2019-07-10 | 14-019174-0007-CO | Mujer, el numeral 27 de la Convención sobre los Derechos del Niño y el 8 de la Declaración | Con lugar |
+| [2019-012783](../Obras%20y%20servicios%20p%C3%BAblicos%20-%20deber%20de%20actuar/Sentencia%202019-012783.md) | 2019-07-12 | 19-009370-0007-CO | MUNICIPALIDAD DE PURISCAL Y LA COMISIÓN NACIONAL DE PREVENCIÓN DE RIESGOS Y ATENCIÓN DE EM |  |
+| [2019-020994](../Amparo%20prematuro%20o%20sin%20gesti%C3%B3n%20previa%20ante%20la%20Administraci%C3%B3n/Sentencia%202019-020994.md) | 2019-10-29 | 19-019423-0007-CO | MUNICIPALIDAD DE CARTAGO |  |
+| [2019-022487](../Derecho%20a%20un%20ambiente%20sano/Sentencia%202019-022487.md) | 2019-11-15 | 19-015715-0007-CO | MUNICIPALIDAD DE PUNTARENAS, el INSTITUTO COSTARRICENSE DE ACUEDUCTOS Y ALCANTARILLADOS (I |  |
+| [2020-010630](../Derecho%20a%20un%20ambiente%20sano/Sentencia%202020-010630.md) | 2020-06-12 | 20-006642-0007-CO |  |  |
+| [2020-014753](../Derecho%20a%20un%20ambiente%20sano/Sentencia%202020-014753.md) | 2020-08-07 | 20-012604-0007-CO | MUNICIPALIDAD DE SAN CARLOS |  |
+| [2020-016680](../Publicidad%20de%20las%20sesiones%20municipales/Sentencia%202020-016680.md) | 2020-09-04 | 20-011994-0007-CO | MUNICIPALIDAD DE UPALA | Con lugar parcialmente |
+| [2020-018269](../Publicidad%20de%20las%20sesiones%20municipales/Sentencia%202020-018269.md) | 2020-09-25 | 20-014722-0007-CO | CONCEJO DEL DISTRITO DE PAQUERA |  |
+| [2021-008776](../Publicidad%20de%20las%20sesiones%20municipales/Sentencia%202021-008776.md) | 2021-04-30 | 21-006997-0007-CO | CONCEJO MUNICIPAL DE GRECIA |  |
+| [2021-024807](../Derecho%20a%20un%20ambiente%20sano/Sentencia%202021-024807.md) | 2021-11-05 | 21-016578-0007-CO | MINISTERIO DE AGRICULTURA Y GANADERÍA (MAG) , el MINISTERIO DE SALUD y el MINISTERIO DE AM |  |
+| [2021-026563](../Amparo%20suspendido%20por%20acci%C3%B3n%20de%20inconstitucionalidad%20pendiente/Sentencia%202021-026563.md) | 2021-11-26 | 21-020715-0007-CO | MUNICIPALIDAD DE SAN JOSÉ y el MINISTERIO DE EDUCACIÓN PÚBLICA |  |
+| [2021-028022](../Debido%20proceso/Sentencia%202021-028022.md) | 2021-12-15 | 20-011425-0007-CO | Ley General de la Administración Pública en su artículo 308 | Con lugar parcialmente |
+| [2022-010613](../Derecho%20a%20un%20ambiente%20sano/Sentencia%202022-010613.md) | 2022-05-13 | 22-004536-0007-CO | MINISTERIO DE SALUD |  |
+| [2022-014253](../Obras%20y%20servicios%20p%C3%BAblicos%20-%20deber%20de%20actuar/Sentencia%202022-014253.md) | 2022-06-24 | 22-011453-0007-CO | MUNICIPALIDAD DE ALAJUELA |  |
+| [2022-017550](../Obras%20y%20servicios%20p%C3%BAblicos%20-%20deber%20de%20actuar/Sentencia%202022-017550.md) | 2022-07-29 | 22-011974-0007-CO | Ministerio de Obras Públicas y Transportes y otros |  |
+| [2022-019128](../Obras%20y%20servicios%20p%C3%BAblicos%20-%20deber%20de%20actuar/Sentencia%202022-019128.md) | 2022-08-19 | 22-012040-0007-CO | MINISTERIO DE OBRAS PÚBLICAS Y TRANSPORTES (MOPT) y el CONSEJO NACIONAL DE VIALIDAD (CONAV |  |
+| [2022-021511](../Publicidad%20de%20las%20sesiones%20municipales/Sentencia%202022-021511.md) | 2022-09-16 | 22-014178-0007-CO | COMITÉ CANTONAL DE DEPORTES Y RECREACIÓN DE GRECIA y la MUNICIPALIDAD DE GRECIA |  |
+| [2022-022677](../Obras%20y%20servicios%20p%C3%BAblicos%20-%20deber%20de%20actuar/Sentencia%202022-022677.md) | 2022-09-30 | 22-018453-0007-CO | MUNICIPALIDAD DE PARAÍSO Y LA COMISIÓN NACIONAL DE PREVENCIÓN DE RIESGOS Y ATENCIÓN DE EME |  |
+| [2022-024725](../Pueblos%20ind%C3%ADgenas%20-%20territorio%2C%20identidad%20y%20autogobierno/Sentencia%202022-024725.md) | 2022-10-19 | 21-017138-0007-CO | Estado | Sin lugar |
+| [2022-026087](../Pueblos%20ind%C3%ADgenas%20-%20territorio%2C%20identidad%20y%20autogobierno/Sentencia%202022-026087.md) | 2022-11-04 | 22-019358-0007-CO | COMISIÓN NACIONAL DE ASUNTOS INDÍGENAS (CONAI) |  |
+| [2022-028653](../Publicidad%20de%20las%20sesiones%20municipales/Sentencia%202022-028653.md) | 2022-12-02 | 22-019839-0007-CO | MUNICIPALIDAD DE PARAÍSO |  |
+| [2023-000495](../Obras%20y%20servicios%20p%C3%BAblicos%20-%20deber%20de%20actuar/Sentencia%202023-000495.md) | 2023-01-13 | 22-024403-0007-CO | MUNICIPALIDAD DE UPALA |  |
+| [2023-000535](../Pueblos%20ind%C3%ADgenas%20-%20territorio%2C%20identidad%20y%20autogobierno/Sentencia%202023-000535.md) | 2023-01-13 | 22-026340-0007-CO | DIRECCI Ó N NACIONAL DE DESARROLLO DE LA COMUNIDAD (DINADECO) |  |
+| [2023-006943](../Publicidad%20de%20las%20sesiones%20municipales/Sentencia%202023-006943.md) | 2023-03-24 | 23-002825-0007-CO | MUNICIPALIDAD DE PÉREZ ZELEDÓN |  |
+| [2023-008276](../Obras%20y%20servicios%20p%C3%BAblicos%20-%20deber%20de%20actuar/Sentencia%202023-008276.md) | 2023-04-14 | 23-005039-0007-CO | MUNICIPALIDAD DE TURRUBARES |  |
+| [2023-011483](../Obras%20y%20servicios%20p%C3%BAblicos%20-%20deber%20de%20actuar/Sentencia%202023-011483.md) | 2023-05-19 | 22-018200-0007-CO | MUNICIPALIDAD DE COTO BRUS |  |
+| [2023-018320](../Obras%20y%20servicios%20p%C3%BAblicos%20-%20deber%20de%20actuar/Sentencia%202023-018320.md) | 2023-07-28 | 23-006056-0007-CO | CONSEJO NACIONAL DE VIABILIDAD (CONAVI) y la MUNICIPALIDAD DE SAN JOSÉ (MSJ) |  |
+| [2023-018910](../Obras%20y%20servicios%20p%C3%BAblicos%20-%20deber%20de%20actuar/Sentencia%202023-018910.md) | 2023-08-04 | 23-009081-0007-CO | MUNICIPALIDAD DE ALAJUELA y el CONSEJO NACIONAL DE VIALIDAD (CONAVI) |  |
+| [2023-018966](../Obras%20y%20servicios%20p%C3%BAblicos%20-%20deber%20de%20actuar/Sentencia%202023-018966.md) | 2023-08-04 | 23-014766-0007-CO | Ministerio de Salud, carece de interés, debido a que se ha actuado según lo establecido po |  |
+| [2023-031756](../Consulta%20previa%20a%20pueblos%20ind%C3%ADgenas%20y%20tribales/Sentencia%202023-031756.md) | 2023-12-07 | 23-016445-0007-CO | MUNICIPALIDAD DE TALAMANCA |  |
+| [2023-033635](../Obras%20y%20servicios%20p%C3%BAblicos%20-%20deber%20de%20actuar/Sentencia%202023-033635.md) | 2023-12-22 | 23-007675-0007-CO | MUNICIPALIDAD DE Nombre20770 , el MINISTERIO DE OBRAS PÚBLICAS Y TRANSPORTES (MOPT) y la C |  |
+| [2024-000324](../Control%20de%20constitucionalidad%20-%20admisibilidad/Sentencia%202024-000324.md) | 2024-01-10 | 23-030219-0007-CO |  |  |
+| [2024-002486](../Obras%20y%20servicios%20p%C3%BAblicos%20-%20deber%20de%20actuar/Sentencia%202024-002486.md) | 2024-02-02 | 23-028118-0007-CO | CONSEJO NACIONAL DE VIABILIDAD -CONAVI-, el MINISTRIO DE OBRAS PÚBLICAS Y TRANSPORTES -MOP |  |
+| [2024-003959](../Derecho%20a%20un%20ambiente%20sano/Sentencia%202024-003959.md) | 2024-02-16 | 23-014549-0007-CO | SISTEMA NACIONAL DE ÁREAS DE CONSERVACIÓN, el INSTITUTO NACIONAL DE VIVIENDA Y URBANISMO y |  |
+| [2024-010951](../Derecho%20a%20un%20ambiente%20sano/Sentencia%202024-010951.md) | 2024-04-26 | 24-005929-0007-CO | ÁREA DE CONSERVACIÓN LA AMISTAD CARIBE (Aclac) |  |
+| [2024-017568](../Derecho%20a%20un%20ambiente%20sano/Sentencia%202024-017568.md) | 2024-06-25 | 24-007095-0007-CO | INSTITUTO COSTARRICENSE DE FERROCARRILES y el SISTEMA NACIONAL DE AREAS DE CONSERVACION |  |
+| [2024-017911](../Publicidad%20de%20las%20sesiones%20municipales/Sentencia%202024-017911.md) | 2024-06-28 | 24-008574-0007-CO | MUNICIPALIDAD DE MONTES DE ORO |  |
+| [2024-026300](../Cumplimiento%20de%20sentencias%20y%20gestiones%20posteriores/Sentencia%202024-026300.md) | 2024-09-10 | 14-019174-0007-CO | Plan de Manejo, el Plan Regulador Costero Talamanca y la Directriz 09-2023 del Ministerio  | Se acoge |
+| [2024-035187](../Cumplimiento%20de%20sentencias%20y%20gestiones%20posteriores/Sentencia%202024-035187.md) | 2024-11-26 | 23-016445-0007-CO | Colegio de Profesionales en Criminologí a, en los siguientes té rminos: “ (… ) Se declara  |  |
+| [2025-000577](../Derecho%20de%20petici%C3%B3n%20y%20acceso%20a%20la%20informaci%C3%B3n/Sentencia%202025-000577.md) | 2025-01-10 | 24-033215-0007-CO | MUNICIPALIDAD DE LIMON |  |
+| [2025-006205](../Derecho%20de%20petici%C3%B3n%20y%20acceso%20a%20la%20informaci%C3%B3n/Sentencia%202025-006205.md) | 2025-02-28 | 25-002705-0007-CO | MINISTERIO DE OBRAS PUBLICAS Y TRANSPORTES |  |
+| [2025-015728](../Cumplimiento%20de%20sentencias%20y%20gestiones%20posteriores/Sentencia%202025-015728.md) | 2025-05-27 | 25-008508-0007-CO | MUNICIPALIDAD DE SARAPIQUÍ |  |
+| [2025-022181](../Derecho%20a%20un%20ambiente%20sano/Sentencia%202025-022181.md) | 2025-07-16 | 24-001899-0007-CO | Plan General de Manejo del Refugio Nacional de Vida Nombre02 2017-2026, publicado mediante | Con lugar |
+| [2025-037513](../Pueblos%20ind%C3%ADgenas%20-%20territorio%2C%20identidad%20y%20autogobierno/Sentencia%202025-037513.md) | 2025-11-14 | 25-006266-0007-CO | CONSEJO DE ANCIANOS DE LA ETNIA DE TÉRRABA y el TRIBUNAL SUPREMO DE ELECCIONES -TSE- |  |
+| [2025-041952](../Competencia%20de%20la%20Sala%20-%20asuntos%20de%20legalidad%20ordinaria/Sentencia%202025-041952.md) | 2025-12-19 | 25-031795-0007-CO | ASOCIACIÓN DE DESARROLLO INTEGRAL INDÍGENA (ADI) DE TÉRRABA, MUNICIPALIDAD DE BUENOS AIRES |  |
+| [2026-006223](../Competencia%20de%20la%20Sala%20-%20asuntos%20de%20legalidad%20ordinaria/Sentencia%202026-006223.md) | 2026-02-20 | 26-000049-0007-CO | Municipalidad de Quepos |  |
 | [2026-008044](../Derecho%20a%20un%20ambiente%20sano/Sentencia%202026-008044.md) | 2026-03-06 | 25-037393-0007-CO | MUNICIPALIDAD DE SAN RAM Ó N, el INSTITUTO COSTARRICENSE DE ELECTRICIDAD y la SUPERINTENDE |  |
 
 No se encontró en NexusPJ con ese número el voto 2000-009197 (citado en el voto 2025-014445); hay que verificar el número.
