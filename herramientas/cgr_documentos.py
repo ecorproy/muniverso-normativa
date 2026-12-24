@@ -13,7 +13,7 @@ Reanudable: lleva la cuenta en herramientas/cgr_estado.json y se detiene al agot
 MINUTOS. No evade protecciones: si el sitio responde con una verificación antibots,
 un 403 o un 429, se detiene y lo deja escrito en el reporte.
 """
-import csv, datetime as dt, io, json, os, pathlib, re, subprocess, sys, tempfile, time
+import csv, datetime as dt, io, json, os, pathlib, re, subprocess, sys, tempfile, time, unicodedata
 import urllib.parse, urllib.request
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
@@ -192,7 +192,12 @@ def a_texto(pdf):
         r = subprocess.run(["pdftotext", "-enc", "UTF-8", f.name, "-"], capture_output=True, timeout=180)
     t = r.stdout.decode("utf-8", "replace")
     t = re.sub(r"[\u200b\u200c\u200d\ufeff\u00ad]", "", t)
+    t = t.replace("\x0c", "")   # salto de página de pdftotext
     t = re.sub(r"[ \t]+\n", "\n", t)
+    # Pie de página que la CGR repite en cada hoja.
+    t = re.sub(r"(?m)^Contraloría General de la República\n"
+               r"T: \(506\) 2501-8000, F: \(506\) 2501-8100 C: contraloria\.general@cgr(?:cr)?\.go\.cr\n"
+               r"http://www\.cgr\.go\.cr/ Apdo\. 1179-1000, San José, Costa Rica(?:\n|\Z)", "", t)
     t = re.sub(r"\n{3,}", "\n\n", t)
     # Cédulas de identidad o jurídicas sueltas en el texto: se omiten.
     t = re.sub(r"\b\d-\d{3,4}-\d{3,4}\b", "[cédula omitida]", t)
@@ -225,18 +230,48 @@ def titulo(s):
     return s[:1] + s[1:].lower() if s.isupper() else s
 
 
+def fecha_iso(f):
+    """DD/MM/AAAA → AAAA-MM-DD, el formato del campo «fecha» en todo el acervo."""
+    return "-".join(reversed(f.split("/"))) if re.fullmatch(r"\d{2}/\d{2}/\d{4}", f) else f
+
+
+# Clase de los «Criterios y pronunciamientos» (reglas explicadas en el README de la carpeta).
+def _plano(s):
+    s = unicodedata.normalize("NFKD", s.lower())
+    return re.sub(r"[^a-z0-9]+", " ", "".join(c for c in s if not unicodedata.combining(c))).strip()
+
+
+_ASUNTO = re.compile(r"\brechaz|\bprevenci|\bpreviene|\binadmis|archivo (?:sin|de la (?:consulta|gestion|solicitud))|se archiva (?:la )?(?:consulta|gestion|solicitud)")
+_PROYECTO = re.compile(r"proyecto de ley|expediente (?:legislativo )?n? ?\d\d \d{3}\b")
+_ALGUNA = re.compile(r"\brechaz|\bprevien|\bprevenci|archivo sin mas tramite|se archiva")
+
+
+def clase(fila, texto):
+    a, t = _plano(fila["asunto"]), _plano(texto)
+    if _plano(fila["proceso"]) == "atencion de proyectos de ley" or _PROYECTO.search(a):
+        return "opinión sobre proyecto de ley"
+    m = re.search(r"\basunto (.{0,260})", t[:3000])
+    encabezado = re.split(r"\bse refiere\b|\bnos referimos\b|\ben atencion\b|\bme refiero\b", m.group(1))[0] if m else ""
+    if _ASUNTO.search(a) or _ASUNTO.search(encabezado):
+        return "rechazo o prevención"
+    return "por revisar" if _ALGUNA.search(t) else "criterio"
+
+
 def guardar(fila, texto, corriente):
     carpeta = CARPETA[fila["tipo"]]
     num = numero(fila, texto)
     destino = BASE / carpeta / f"CGR {limpio(num)}.md"
     if destino.exists() and sigyd(fila["url"]) not in destino.read_text(encoding="utf-8", errors="ignore")[:1500]:
+        previo = destino.read_text(encoding="utf-8", errors="ignore").partition("\n---\n")[2]
+        if re.sub(r"\W+", "", previo.split("\n", 1)[-1]) == re.sub(r"\W+", "", texto):
+            return destino   # mismo número y mismo texto: la CGR lo publica con dos códigos; no se duplica
         destino = BASE / carpeta / f"CGR {limpio(num)} {sigyd(fila['url'])}.md"
     esc = lambda s: s.replace("\\", "/").replace('"', "'")
     ficha = [
         "---",
         f'numero: "{esc(num)}"',
         f'tipo: "{esc(titulo(fila["tipo"]))}"',
-        f'fecha: "{fila["fecha"]}"',
+        f'fecha: "{fecha_iso(fila["fecha"])}"',
         f'publicacion: "{fila["publicacion"]}"',
         f'emisor: "Contraloría General de la República, {esc(fila["emite"])}"',
         f'institucion: "{esc(fila["institucion"])}"',
@@ -245,6 +280,7 @@ def guardar(fila, texto, corriente):
         f'enlace: "{fila["url"]}"',
         f'sigyd: "{sigyd(fila["url"])}"',
         f'corriente: "{corriente}"',
+        *([f'clase: "{clase(fila, texto)}"'] if carpeta == "Criterios y pronunciamientos" else []),
         f'descargado: "{dt.date.today().isoformat()}"',
         "---",
         f"# {titulo(fila['tipo'])} {num} de la Contraloría General de la República",

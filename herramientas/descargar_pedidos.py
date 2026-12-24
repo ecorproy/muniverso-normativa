@@ -4,6 +4,7 @@
 Cada pedido: {"tipo": "Ley" | "Decreto Ejecutivo" | ..., "numero": "7130", "carpeta": "Civil",
               "estado": (opcional, sustituye al de la ficha), "articulos_vigentes": (opcional, p. ej. "709-818,825-870"),
               "nombre_contiene": (opcional: elige entre normas del mismo número, p. ej. «Código Fiscal» frente a la Ley 8 de 1937),
+              "anio": (opcional: año de la norma, para elegir entre normas del mismo número),
               "archivo": (opcional: nombre del archivo cuando el número ya lo usa otra norma, p. ej. "Ley 8 (1885) Código Fiscal")}
 Una norma a la vez y con pausas, igual que la descarga diaria. Los pedidos resueltos salen de la lista;
 los que fallan quedan con el motivo para el siguiente intento. Resultado en herramientas/ultimo_pedido.md.
@@ -49,14 +50,21 @@ def existente(etiqueta):
     return None
 
 
+def por_anio(cands, tipo, numero, anio):
+    """Varias normas con el mismo tipo y número: el año de la norma las distingue."""
+    ok = [c for c in cands if norm(c.get("tipo", "")).startswith(norm(tipo)) and c.get("numero", "").split("-")[0] == numero and str(c.get("fecha", ""))[-4:] == str(anio)]
+    return ok[0] if len(ok) == 1 else None
+
+
 def bajar(pg, p):
     tipo, numero = p["tipo"], p["numero"]
     etiqueta = f"{tipo} {numero}"
     # Varias normas comparten número (la Ley 8 de 1885 es el Código Fiscal; la Ley 8 de 1937, la Orgánica del Poder Judicial).
     if p.get("nombre_contiene"): elegido, cands = buscar_numero_y_nombre(pg, tipo, numero, p["nombre_contiene"])
     else: elegido, cands, _ = buscar_numero(pg, tipo, numero)
+    if not elegido and p.get("anio"): elegido = por_anio(cands, tipo, numero, p["anio"])
     if not elegido:
-        return False, "sin coincidencia única en SINALEVI: " + "; ".join(f"{c.get('tipo')} {c.get('numero')} {c.get('nombre', '')[:60]}" for c in cands[:6])
+        return False, "sin coincidencia única en SINALEVI: " + "; ".join(f"{c.get('tipo')} {c.get('numero')} {c.get('nombre', '')[:60]} ({c.get('fecha')})" for c in cands[:6])
     if REFORMA.match(elegido["nombre"]) and "integral" not in elegido["nombre"].lower() and not p.get("aceptar_reforma"):
         return None, f"descartada: es una reforma; vale el texto consolidado de la norma reformada ({elegido['nombre']})"
     d = descargar(pg, elegido)
