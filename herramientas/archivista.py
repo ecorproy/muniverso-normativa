@@ -412,7 +412,8 @@ def resultado_tca(pt):
 # después de leerlo (ver «clasificacion» y «ratio» en la ficha).
 POR_CLASIFICAR = "Por clasificar"
 TCA_POR_RATIO = {"Apelación contra acuerdos del Concejo", "Veto municipal", "Jerarquía impropia municipal",
-                 "Apelación contra actos del alcalde", "Apelación contra actos de funcionarios municipales"}
+                 "Apelación contra actos del alcalde", "Apelación contra actos de funcionarios municipales",
+                 "Apelación por inadmisión"}
 
 
 def carpeta_tca(serie):
