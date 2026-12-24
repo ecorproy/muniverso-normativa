@@ -1,0 +1,53 @@
+---
+numero: "2021-000224"
+nombre: "Tribunal Contencioso Administrativo Sección III, N.° 224-2021"
+ente_emisor: "Tribunal Contencioso Administrativo Sección III"
+tipo: "Sentencia"
+fecha: "2021-05-27"
+hora: "09:40"
+expediente: "190074881027CA"
+clase: "Recurso jerárquico impropio"
+redactor: "Evelyn de los Ángeles Solano Ulloa"
+materia: "Municipal (Apelación contra acuerdos del Concejo)"
+serie: "Bienes municipales - permisos de uso y arrendamiento"
+resultado: "Sin lugar (se rechaza o confirma)"
+municipalidad: "San José"
+descriptores: "Recurso jerárquico impropio, Municipalidad"
+enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1032037"
+descargado: "2026-12-15"
+fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos; Infraestructura vial y obra pública; Gestión ambiental; Concejo Municipal"
+sentido_del_fallo: "Sin lugar"
+ratio: "La ley no permite la caseta de vigilancia en la acera, aunque los vecinos la consientan y haya funcionado por años."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
+---
+# Resolución N.° 224-2021 — Tribunal Contencioso Administrativo Sección III
+
+Expediente 19-007488-1027-CA
+Apelación en jerarquía impropia municipal
+Nombre106659 y otros/ Municipalidad de San José
+N° 224-2021
+TRIBUNAL CONTENCIOSO ADMINISTRATIVO. SECCIÓN TERCERA. ANEXO A DEL II CIRCUITO JUDICIAL DE SAN JOSÉ. Dirección01 , Goicoechea, a las nueve horas cuarenta minutos del veintisiete de mayo del dos mil veintiuno.
+Conoce este Tribunal, como jerarca impropio, recurso de apelación interpuesto por Nombre106660 , cédula CED83901, Nombre106661 , cédula CED83902, José Adrián García Duarte, cédula CED83903, Danny Cascante Alvarez, cédula CED83904, Vilma Avila Díaz, cédula CED83905, Liliana Elizondo Hernández, cédula CED83906, Carlos Mc Adam, cédula CED83907, Stephany Abarca, cédula CED83908, María José Núñez Rodríguez, cédula CED83909, Priscilla Chacón Chacón, cédula CED83910, Verónica Mc Adam León, cédula CED83911, Nombre106662 , cédula CED83912, Walter Umaña Jiménez, cédula CED83913, Ronald Barahona Hernández, cédula CED83914, Nombre106663 , cédula CED83915, Diego García Duarte, cédula CED83916, Nombre106664 , cédua CED83917, Juan Carlos Jaramillo Arguedas, cédula CED83918, Jackeline Díaz Cordero, cédula CED83919, Nombre106665 , cédula CED83920, Marta Víctor, cédula CED83921, Henry Porras Fernández, cédula CED83922, Nombre106666 , , cédula CED83923, Nombre106667 , cédula CED83924, Nombre106668 , cédula CED83925, Ileana Ly Chen, cédula CED83926, Jorge Ramírez Espinoza, cédula CED83927, Nombre106669 , cédula CED83928, Nombre106670 , cédula CED83929, Luis Masís Artavia, cédula CED83930, Nombre106671 , cédula CED83931, Rodrigo Alvarado Bonilla, cédula CED83932, Nombre106672 , cédula CED83933, Nombre106673 , cédula CED83934, Kevin Flores R., cédula CED83935, Jorge José Flores R., cédula CED83936, Nombre106674 , cédula CED83937, Nombre106675 , cédula CED83938, Nombre106676 , cédula CED83939, Nombre106677 , cédula CED83940, Julio Maradiaga Hutchinson, cédula CED83941, Andrea Núñez Chaves, cédula CED83942, Emilce Avila Díaz, cédula CED83943, Nombre106678 , cédula CED83944, Nombre106679 , cédula CED83945, Nombre106680 , cédula CED83946, Nombre106681 , cédula CED83947, Nombre106682 , cédula CED83948, Nombre15758 , cédula CED83949, en contra del acuerdo 6.3, Artículo IV, adoptado en Sesión Ordinaria 121 celebrada el 21 de agosto del 2018, por el Concejo Municipal de San José.
+Redacta la Juez Solano Ulloa, y:
+CONSIDERANDO:
+I.- Antecedentes: Con vista en el expediente administrativo, se tiene como antecedentes de interés, los siguientes: 1) El 12 de julio del 2018, los vecinos de la Urbanización Llanos del Sol en Pavas, solicitaron se les permitiera mantener la caseta de seguridad ubicada en Dirección12643 , Dirección12644 , , que está colocada hace 35 años (imagen 4). 2) Mediante Oficio SPC-OInsp-0973-2018 de la Sección de Permisos de Construcción, se rindió informe sobre la inspección llevada a cabo en el lugar, concluyendo que no se recomendaba autorizar la caseta, puesto que la acera mide 1,20 metros y la caseta se encuentra sobre la acera impidiendo completamente el libre tránsito peatonal, en aplicación de la Ley 8892 artículo 3 y el Reglamento a la Ley de Igualdad de Oportunidades para Personas con Discapacidad, DE 26831-MP, artículo 25, normas que establecen que las aceras deben tener un ancho mínimo de 1,20 m (imagen 10). 3) En acuerdo 6.3, Artículo IV adoptado en Sesión Ordinaria 121 celebrada el 21 de agosto del 2018, el Concejo Municipal de San José aprueba en definitiva el Dictamen de la Comisión de Obras No. Placa18913, que reitera el oficio indicado en el hecho anterior, denegando la solicitud para mantener la caseta. 4) Inconformes, los vecinos de las Urbanizaciones Llanos del Sol y la Conquista plantearon sendos recursos ordinarios, resultando rechazada la revocatoria en acuerdo del Concejo Municipal, No, 9, Artículo IV, de la Sesión Ordinaria No. 177, celebrada el 17 de setiembre del 2019.
+II.- Motivos del recurso. Acusan los apelantes que el servicio de vigilancia ha dado buenos resultados a lo largo de los años, manteniendo la paz y tranquilidad de las familias que habitan en la urbanización, además está ubicada en una calle sin salida.
+III.- Sobre el fondo. En la Ley 8892 del 10 de noviembre del 2010, denominada “Regulación de mecanismos de vigilancia del acceso a barrios residenciales con el fin de garantizar el derecho fundamental a la libertad de tránsito” se establecieron las condiciones para que, previo cumplimiento de los requisitos allí indicados, los vecinos organizados de las comunidades puedan construir y operar sus mecanismos de seguridad con casetas de guardas y demás dispositivos. Dicha normativa es de orden público y aspira a resguardar el derecho de los habitantes de los vecindarios a implementar mecanismos de seguridad que entorpezcan al hampa violentar sus viviendas y su área residencial. Precisamente, el ordinal 3 dispone que “La organización vecinal de una comunidad podrá instalar casetas de seguridad sobre áreas públicas, tales como aceras, parques, franjas verdes u otras, o áreas privadas, con el aval del propietario, para lo cual deberán cumplir lo prescrito en esta normativa y en la Ley N.º 8395, Servicios de seguridad privada. En el caso de las aceras, la instalación de la caseta debe hacerse dejándose un espacio libre peatonal cuando menos de un metro y veinte centímetros ”. Como se aprecia, las casetas se pueden instalar sobre las aceras, siempre y cuando se asegure el paso de peatones, para lo cual se exige que exista un espacio que no sea menor a 1,20 metros. Tal disposición obedece a la necesidad de dar resguardo de los bienes jurídicos que están en juego: se permite la instalación de sistemas de seguridad sobre bienes destinados al uso público, mediante su adecuado aprovechamiento para dotar de tranquilidad y seguridad de los vecinos, asegurando simultáneamente el libre tránsito de peatones por las aceras. La norma en tal sentido, concuerda con el Reglamento a la Ley de Igualdad de Oportunidades para Personas con Discapacidad, DE 26831-MP, artículo 25, que, con la finalidad de garantizar el uso universal de las vías públicas, dispone idéntico ancho para las aceras, con lo cual se asegura que toda persona en silla de ruedas pueda también circular con facilidad. En tales condiciones, conviven dos bienes jurídicos de relevancia: la seguridad vecinal y el derecho de protegerse contra el hampa y la libertad de tránsito de los peatones. Según se aprecia de los autos y lo cual se verifica en el registro fotográfico que al efecto fue levantado por las autoridades locales, en la presente causa la caseta de seguridad que se ha pedido remover, cubre la totalidad de la acera, la cual es bastante angosta, pues mide 1,20m y no tiene franja de zona verde. Ello obliga a toda persona que camine por ahí, a tener que salirse a la calle, pues la caseta obstruye totalmente el paso de transeúntes. Conforme a las normas de cita, permitir la permanencia de esa caseta sería desaplicar abiertamente la legislación de rito, lo cual no puede sostener esta Cámara. Por ello, aún y cuando los vecinos estén de acuerdo en mantenerla y principalmente el uso de dicha acera sea aprovechado por los vecinos de esa calle sin salida, aceptar su pretensión sería contrariar las dos leyes indicadas, lo cual está prohibido según el ordinal 13 de la Ley General de la Administración Pública. Por ello, a pesar que la caseta ha funcionado por tantos años y los residentes de la zona están conformes, lamentablemente su permanencia carece de asidero legal, teniéndose por bien resuelto lo que dispuso el Concejo Municipal de San José al rechazar la solicitud en tal sentido. Por ello, se deberá declarar sin lugar el recurso de apelación y confirmar el acuerdo venido en alzada y, al no haber ulterior recurso, se ha de dar por agotada la vía administrativa. No obstante, esta Cámara está en el deber de aclarar a los apelantes que dicha caseta podría ser removida y trasladada a algún otro espacio donde se alcance la finalidad de la norma, lo cual podrían gestionar nuevamente ante las autoridades municipales.
+IV.- Al haberse sustanciado esta sede en forma electrónica, queda a disposición de las partes obtener una copia integral que contiene tanto el expediente administrativo remitido por la Corporación Municipal así como la totalidad de las piezas que conforman la presente alzada, para lo cual deberá aportar el dispositivo electrónico de almacenamiento (llave maya o disco compacto). Asimismo, en caso que hubiere ingresado documentación física o electrónica (planos, fotografías, informes, etc) que permanezca aún en custodia el Despacho, podrá retirarla quien la aportó en un plazo de 30 días hábiles, de conformidad con lo dispuesto en el artículo 12 del Reglamento sobre Expediente Electrónico ante el Poder Judicial, aprobado por la Corte Plena en sesión n.° 27-11 del 22 de agosto del 2011, artículo XXVI y publicado en el Boletín Judicial n.° 19 del 26 de enero del 2012, así como en el acuerdo aprobado por el Consejo Superior del Poder Judicial, en la sesión n.° 43-12 celebrada el 3 de mayo del 2012, artículo LXXXI.
+POR TANTO
+Se declara sin lugar el recurso de apelación, se confirma el acto impugnado y se da por agotada la vía administrativa.
+
+Evelyn Solano Ulloa
+Francisco José Chaves Torres Rodolfo Marenco Ortiz
+
+- Código Verificador -
+*Y8OTWHVFDQI61*
+Y8OTWHVFDQI61
+
+Documento firmado por:
+
+EVELYN SOLANO ULLOA, JUEZ/A DECISOR/A
+FRANCISCO CHAVES TORRES, JUEZ/A DECISOR/A
+Nombre23354 , JUEZ/A DECISOR/A

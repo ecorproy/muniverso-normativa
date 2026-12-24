@@ -12,7 +12,7 @@ Todo sale del texto de la resolución (encabezado, asunto, «Por tanto»); nada 
 Uso: archivista.py              reclasifica todo y rehace los catálogos (README.md de cada colección)
      archivista.py --catalogos  solo rehace los catálogos
 """
-import collections, datetime, json, pathlib, re, sys
+import collections, datetime, json, pathlib, re, sys, unicodedata
 
 try:
     import ftfy
@@ -408,19 +408,31 @@ def resultado_tca(pt):
     return "Otro"
 
 
+# Series ya ordenadas por ratio decidendi: la búsqueda no decide la carpeta. Lo nuevo entra a «Por clasificar» y se ubica
+# después de leerlo (ver «clasificacion» y «ratio» en la ficha).
+POR_CLASIFICAR = "Por clasificar"
+TCA_POR_RATIO = {"Apelación contra acuerdos del Concejo"}
+
+
+def carpeta_tca(serie):
+    return POR_CLASIFICAR if serie in TCA_POR_RATIO else serie
+
+
 def archivar_tca(ruta):
     t = ruta.read_text(encoding="utf-8")
     cab, _, cuerpo = t[3:].partition("\n---\n")
+    if campo(cab, "clasificacion").startswith("Por ratio"):
+        return ruta   # ya se leyó y se ubicó por su ratio: la descarga no la mueve
     clase = campo(cab, "clase")
     serie = serie_tca(clase, cuerpo)
     pt = por_tanto(cuerpo)
-    extra = {"serie": serie, "resultado": resultado_tca(pt), "municipalidad": municipalidad(cuerpo[:6000], cuerpo),
+    extra = {"serie": carpeta_tca(serie), "resultado": resultado_tca(pt), "municipalidad": municipalidad(cuerpo[:6000], cuerpo),
              "materia": f"Contencioso administrativo ({serie})" if serie == SERIES_TCA[-1] else f"Municipal ({serie})"}
     lineas = [l for l in cab.strip("\n").split("\n") if not re.match(r"^(serie|resultado|municipalidad|materia):", l)]
     pos = next((i for i, l in enumerate(lineas) if l.startswith("descriptores:")), len(lineas))
     for k in ("materia", "serie", "resultado", "municipalidad"):
         lineas.insert(pos, f'{k}: "{q(extra[k])}"'); pos += 1
-    destino = TCA / serie / ruta.name
+    destino = TCA / carpeta_tca(serie) / ruta.name
     destino.parent.mkdir(parents=True, exist_ok=True)
     destino.write_text("---\n" + "\n".join(lineas) + "\n---\n" + cuerpo, encoding="utf-8")
     if destino != ruta:
@@ -431,7 +443,8 @@ def archivar_tca(ruta):
 # ---------------------------------------------------------------- catálogos
 def leer_ficha(p):
     cab = p.read_text(encoding="utf-8").split("\n---\n", 1)[0]
-    return {k: campo(cab, k) for k in ("codigo", "numero", "fecha", "serie", "cargo", "causal", "resultado", "municipalidad", "organo", "expediente", "nombre", "ente_emisor")}
+    return {k: campo(cab, k) for k in ("codigo", "numero", "fecha", "serie", "cargo", "causal", "resultado", "municipalidad", "organo", "expediente", "nombre", "ente_emisor",
+                                       "sentido_del_fallo", "ratio", "clasificacion")}
 
 
 def catalogo_tse():
@@ -478,6 +491,21 @@ def catalogo_tca():
             rel = p.relative_to(TCA).as_posix().replace(" ", "%20")
             out.append(f"| [{p.stem}]({rel}) | {f['fecha']} | {f['municipalidad']} | {f['resultado']} | {f['expediente']} |")
         out.append("")
+    ratio = collections.defaultdict(list)
+    for p in TCA.glob("*/*.md"):
+        f = leer_ficha(p)
+        if f["clasificacion"].startswith("Por ratio") or p.parent.name == POR_CLASIFICAR:
+            ratio[p.parent.name].append((p, f))
+    if ratio:
+        n = sum(map(len, ratio.values()))
+        out += ["## Sentencias ordenadas por ratio decidendi", "",
+                f"{n} sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.", ""]
+        for s in sorted(ratio, key=lambda x: unicodedata.normalize("NFD", x).encode("ascii", "ignore").lower()):
+            out += [f"### {s} ({len(ratio[s])})", "", "| Sentencia | Fecha | Municipalidad | Resultado | Ratio |", "|---|---|---|---|---|"]
+            for p, f in sorted(ratio[s], key=lambda x: (x[1]["fecha"], x[0].name), reverse=True):
+                rel = p.relative_to(TCA).as_posix().replace(" ", "%20").replace("(", "%28").replace(")", "%29")
+                out.append(f"| [{p.stem}]({rel}) | {f['fecha']} | {f['municipalidad']} | {f['sentido_del_fallo'] or f['resultado']} | {f['ratio'].replace('|', '/')} |")
+            out.append("")
     (TCA / "README.md").write_text("\n".join(out), encoding="utf-8")
     return len(fichas)
 

@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**19.141 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**19.180 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -14,8 +14,8 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Jurisprudencia administrativa (PGR)/** | 2.755 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Fuente: SINALEVI. |
 | **Criterios de la Contraloría (CGR)/** | 5.016 | Oficios y resoluciones de la Contraloría General de la República, por tipo documental. En «Criterios y pronunciamientos» la ficha trae el campo `clase` (criterio, rechazo o prevención, opinión sobre proyecto de ley, por revisar). |
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
-| **Jurisprudencia contencioso administrativa (TCA)/** | 2.396 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), por serie. Las del jerarca impropio municipal van en seis series; lo que no es jerarquía impropia, en «Otros procesos contencioso-administrativos». Fuente: NexusPJ. |
-| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.465 | Sentencias de la Sala Constitucional, por tema de búsqueda o por proyecto. Fuente: NexusPJ. |
+| **Jurisprudencia contencioso administrativa (TCA)/** | 2.434 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), por serie. Las apelaciones contra acuerdos del Concejo van por ratio decidendi; las demás del jerarca impropio municipal, en cinco series; lo que no es jerarquía impropia, en «Otros procesos contencioso-administrativos». Fuente: NexusPJ. |
+| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.465 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
 | **Jurisprudencia de casación (Sala Primera)/** | 207 | Sentencias de la Sala Primera, por tema. Fuente: NexusPJ. |
 | **Jurisprudencia judicial (NexusPJ)/** | 587 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), por tema. Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, por serie y cargo. |
@@ -114,22 +114,68 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ### Jurisprudencia contencioso administrativa (TCA)
 
+- Actos no recurribles - confirmatorios, ineficaces o que resuelven recursos: 4
+- Actos no recurribles - de trámite, preparatorios o de ejecución: 90
+- Actos no recurribles - presupuestarios: 6
+- Actos no recurribles - reglamentarios o de alcance general: 25
+- Agotamiento de la vía administrativa y caducidad de la acción: 6
+- Amparo de legalidad - demora en resolver: 2
+- Anulación de actos favorables - lesividad y artículo 173 de la LGAP: 9
 - Apelación contra actos de funcionarios municipales: 162
 - Apelación contra actos del alcalde: 104
-- Apelación contra acuerdos del Concejo: 583
+- Apelación per saltum - requisitos: 21
 - Apelación por inadmisión: 400
-- Contratación pública: 5
-- Empleo público (nombramiento, estabilidad y cese): 2
-- Jerarquía impropia municipal: 425
+- Apelación por inadmisión - procedencia: 5
+- Auditoría interna municipal: 3
+- Bienes municipales - permisos de uso y arrendamiento: 10
+- Calles y caminos públicos: 7
+- Comités cantonales de deportes - elección: 1
+- Competencia del jerarca impropio - contratación pública: 11
+- Competencia del jerarca impropio - materia laboral: 12
+- Competencia del jerarca impropio - materia tributaria: 37
+- Competencia del jerarca impropio - otras materias y límites del control: 26
+- Competencia del jerarca impropio - reclamos de daños: 6
+- Concejo Municipal - federaciones y uniones de municipalidades: 4
+- Concejo Municipal - integración, funcionamiento y acuerdos: 12
+- Concejo y Alcaldía - distribución de competencias: 9
+- Contratación pública: 9
+- Costas del proceso: 1
+- Debido proceso en sede municipal: 12
+- Desistimiento, falta de interés actual y archivo: 37
+- Empleo público (nombramiento, estabilidad y cese): 9
+- Estacionómetros: 1
+- Expropiación - justiprecio: 2
+- Fraccionamiento, urbanizaciones y visado de planos: 5
+- Fundamentación del recurso - agravios y prueba: 11
+- Jerarquía impropia municipal: 445
+- Juntas de educación y administrativas - destitución: 2
+- Legitimación para recurrir: 22
+- Licencias comerciales: 9
+- Licencias de licores: 7
+- Medidas cautelares en la jerarquía impropia: 13
 - Medidas cautelares y competencia funcional: 1
+- Mercados municipales - arrendamiento y tarifas: 15
+- Motivación del acto administrativo: 9
 - Municipal: 32
 - Otros procesos contencioso-administrativos: 138
-- Potestad disciplinaria en el empleo público: 22
-- Reajuste de precios: 52
+- Plazo para recurrir - cómputo y extemporaneidad: 13
+- Potestad disciplinaria en el empleo público: 23
+- Procesos judiciales - nulidad y apelación de sentencias: 3
+- Prueba para mejor resolver: 5
+- Reajuste de precios: 55
+- Recurso extraordinario de revisión: 27
+- Resoluciones del jerarca impropio - adición, aclaración e impugnación: 2
 - Responsabilidad administrativa en la Hacienda Pública: 3
-- Responsabilidad patrimonial del Estado: 2
+- Responsabilidad patrimonial del Estado: 3
+- Servicios públicos - tarifas y concesiones: 4
 - Sistema eléctrico (expediente 25.942): 3
-- Veto municipal: 462
+- Trámite del recurso ante la Municipalidad y expediente mal elevado: 45
+- Tributos municipales - cobro, prescripción y sanciones: 6
+- Uso del suelo, planes reguladores y construcciones: 10
+- Veto municipal: 464
+- Zona marítimo terrestre - concesiones y permisos: 16
+
+Las 599 sentencias que venían de la búsqueda «Apelación contra acuerdos del Concejo» están en la carpeta de su ratio decidendi: el campo `ratio` de la ficha la resume y `materia` conserva la búsqueda. Lo nuevo de esa búsqueda entra a «Por clasificar».
 
 ### Jurisprudencia constitucional (Sala Constitucional)
 

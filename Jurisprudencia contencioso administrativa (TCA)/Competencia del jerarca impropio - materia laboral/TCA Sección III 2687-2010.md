@@ -1,0 +1,50 @@
+---
+numero: "2010-002687"
+nombre: "Tribunal Contencioso Administrativo Sección III, N.° 2687-2010"
+ente_emisor: "Tribunal Contencioso Administrativo Sección III"
+tipo: "Sentencia"
+fecha: "2010-07-22"
+hora: "15:50"
+expediente: "100011531027CA"
+clase: "Apelación Municipal"
+redactor: "No indica redactor"
+materia: "Municipal (Apelación contra acuerdos del Concejo)"
+serie: "Competencia del jerarca impropio - materia laboral"
+resultado: "Sin lugar (se rechaza o confirma)"
+municipalidad: "Naranjo"
+descriptores: ""
+enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-486578"
+descargado: "2026-12-21"
+fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos; Alcaldía"
+sentido_del_fallo: "Sin lugar"
+ratio: "Lo resuelto por el alcalde en materia laboral se apela ante la jurisdicción laboral, no por la vía per saltum."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
+---
+# Resolución N.° 2687-2010 — Tribunal Contencioso Administrativo Sección III
+
+Exp 10-001153-1027-CA
+N° 2687-2010
+TRIBUNAL DE LO CONTENCIOSO ADMINISTRATIVO Y CIVIL DE HACIENDA. SECCIÓN TERCERA. II CIRCUITO JUDICIAL DE SAN JOSÉ. ANEXO A. Goicoechea, a las quince horas cincuenta minutos del veintidós de julio del dos mil diez.
+Apelación Municipal interpuesta por Nombre101582 , Mayor, Soltero, Abogado, portador de la cédula de identidad número CED77567, Asesor Legal de la Municipalidad de Naranjo contra el oficio ALC-MN-EPB-0418-2010 el Alcalde Municipal de Naranjo.
+Vistos los autos, y;
+CONSIDERANDO:
+I.- D HECHOS PROBADOS.- De importancia para la resolución de este asunto, se tienen como debidamente acreditados los siguientes hechos: 1) El Alcalde Municipal de Naranjo, mediante oficio ALC-MN-EPB-0412-2010, del 26 de marzo del 2010, le solicita al Licenciado Nombre101582 , Abogado del Departamento Legal de la Municipalidad de Naranjo, que rinda un informe detallado de los expedientes a su cargo. Además le informa que se ha decidido que la Licenciada Karina Montoya Cubero funja como Abogada, bajo la dirección de la Alcaldía (folio 541); 2) El señor Nombre101582 mediante oficio DL-MN-ACA-041-2010, del 26 de marzo del 2010, se refiere a lo mencionado por el Alcalde Municipal en el oficio ALC-MN-EPB-0412-2010, e indica que la plaza interina que ostenta la Abogada Karina Montoya Cubero, le pertenece al Departamento Legal y no al Despacho del Alcalde, además le solicita el cese de lo dispuesto lo que estima es acoso laboral (folios 435-437); 3) Mediante oficio ALC-MN-EPB-0418-2010, del 09 de abril del 2010, el Alcalde Municipal se refiere a lo mencionado por el señor Nombre101582 en el oficio DL-MN-ACA-041-2010, y le recuerda que el Alcalde es el Administrador General de la municipalidad, por lo tanto puede disponer de la distribución del personal administrativo y del patrimonio municipal (folios 542-544); 4) El señor Nombre101582 en memorial razonado, con fecha de recibido por la Alcaldía de Naranjo del 13 de abril del 2010, interpone recurso de Apelación rotulado como Per-Saltum, contra el oficio ALC-MN-EPB-0418-2010, del 09 de abril del 2010 emanado por la Alcaldía Municipal; además indica expresamente que renuncia al recurso de Revocatoria (folios 478-518); 5) La Alcaldía Municipal mediante oficio ALC-MN-EPB-0480-2010, del 15 de abril del 2010 eleva los autos al Tribunal Contencioso Administrativo para que resuelva la apelación planteada (folio 520). 6) El señor Nombre101582 , se apersono al proceso ratificando en todos sus extremos el recurso de apelación planteado (folio 535).
+II.- ARGUMENTOS DEL RECURSO: Señala el articulante que el traslado dispuesto por el Alcalde de una funcionaria del departamento, constituye una persecución laboral en tanto deja sin recursos a ese departamento; ello a pesar de que la plaza pertenece a ese departamento, lo que afecta su servicio, en tanto tiene una gran carga de trabajo. Señala que existe desorden institucional y que sus funciones no están adecuadamente definidas como asesor legal y discute aspectos relacionados con las vacaciones que le corresponde. Pide que este Tribunal acoja el recurso, ordene al Alcalde dejar sin efecto el traslado, se le prevenga no continuar la persecución laboral en su contra y que cautelarmente se ordene poner a disposición del departamento legal la plaza de la licenciada Karina Montoya Cubero.
+III.- El Tribunal estima importante señalar que, el instituto del " per saltum " está previsto en nuestro ordenamiento jurídico, en los artículos 156, párrafo tercero y 162 párrafo final del Código Municipal y 191 del Código Procesal Contencioso Administrativo, como respuesta al silencio de las autoridades municipales en resolver los recursos de apelación formulados por los administrados, ya sea contra la decisión del Alcalde o contra el acuerdo del Concejo, de manera que la autoridad municipal correspondiente, no eleva el asunto ante este Tribunal dentro del plazo de ocho días previsto en los artículos 156 párrafos 2) y 3) y 162 del Código Municipal, según reciente reformas dadas por Ley número 8773, del primero de setiembre del dos mil nueve, vigentes a partir del siete de octubre de ese año. Se trata así, de un recurso " externo ", previsto en favor del administrado en situaciones de omisión o silencio de la Municipalidad, para procurar la debida resolución del asunto planteado, en este caso, por el Tribunal Contencioso Administrativo, actuando como jerarca impropio, según se deriva de los numerales 173 constitucional; 156 y 162 del Código Municipal y 189 y siguientes del Código Procesal Contencioso Administrativo. En el caso concreto, el señor Nombre101582 presenta un Recurso de Apelación indicando que se trata de un Per-Saltum, contra un oficio emanado directamente del Alcalde, por lo tanto es claro que en la especie, no se está frente a la figura del "Per-Saltum" , en los términos previstos por el ordenamiento, como se explicó anteriormente. En el presente caso el Alcalde elevó los autos al Tribunal mediante oficio ALC-MN-EPB-0480-2010, del 15 de abril del 2010, sin embargo, es evidente que no se cumplen los presupuestos indicados del "Per-Saltum" . No obstante lo anterior, con base del principio de informalidad que reviste las actuaciones de esta Jerarquía Impropia, aún cuando este Tribunal estima que no se cumplen con los presupuestos para la tramitación de un proceso por apelación en per-saltum, si es posible tramitar el recurso planteado como una apelación Mmunicipal ordinaria en los términos previstos por el artículo 162 del Código Municipal.
+III. DE LA IMPROCEDENCIA DEL RECURSO- El recurso interpuesto es improcedente al ser de mero trámite , al tenor de lo dispuesto en el numeral 154 inciso b) del Código Municipal. En efecto, el oficio ALC-MN-EPB-0418-2010, se trata de un oficio que ratifica uno anterior como lo es el oficio ALC-MN-EPB-0412-2010; no se trata de un acto final sino que lo que pretende es que el señor Nombre101583 cumpla con lo solicitado en el oficio ALC-MN-EPB-0412-2010 y la gestión que ahora nuevamente plantea, es en realidad una réplica de los reclamos ya planteados contra la misma actuación administrastiva. Adicionalmente, el Tribunal debe señalar que el recurso planteado es improcedente, en tanto la articulación del Licenciado Nombre101582 vulnera un principio general de Derecho Procesal Administrativo (artículo 6 de la Ley General de la Administración Pública), según el cual un órgano interno de la administración como es el caso del jefe de un departamento, no puede utilizar la jerarquía impropia para cuestionar actuaciones institucionales de otro órgano de la misma administración ( doctrina del artículo 10 inciso 5) de la Ley Reguladora de la Jurisdicción Contenciosa Administrativa). Para este Tribunal es claro que el señor Nombre101582 , actúa en su condición de miembro del Departamento Legal de la Municipalidad de Naranjo y por lo tanto no es posible que siendo el Departamento Legal un órrgano de la Municipalidad de Naranjo pretenda entrabar preceso recurivo en contra de la Alcaldía local. Los recursos institucionales previstos por el ordenamiento municipal se limitan a la revisión interna por parte de los regisdores y al veto por parte del Alcalde. Ahora bien, en el hipotético caso que el señor Nombre101582 pretendiera actuar en su condición personal, para oponerse de la forma como el Alcalde Municipal distribuye los recursos es lo cierto que, el recurso también sería improcedente en el tanto, aquél funcionario actúa en el ejercicio de sus competencias legales como jerarca admistrativo y su actuación es conforme a derecho.
+IV. INADMISIBILIDAD DE LOS EXTREMOS LABORALES: En cuanto a los aspectos laborales que se esgrimen en el recurso, debe señalarse que, de conformidad con el numeral 161 del Código Municipal en el párrafo quinto, "(...) Las decisiones relativas a la materia laboral confiada al alcalde o alcaldesa municipal estarán sujetas a los recursos regulados en el título V de este código." Dentro del título V, supra citado se encuentra el artículo 150, el cual dispone que el Alcalde debe remitir a la jurisdicción Laboral, los recursos de apelación planteados dentro del tercer día para ser resueltos por esa jurisdicción y a través de la jerarquía impropia planteada.
+
+V. DE LA IMPROCEDENCIA DE LA MEDIDA CAUTELAR REQUERIDA.- Finalmente, al ser improcedente la gestión formulada en esta instancia, también resulta improcedente la medida cautelar solicitada, toda vez que, es característica esencial de la justicia cautelar, la de ser accesoria de un proceso o procedimiento principal , que en este caso, debe ser rechazado tal y como se ha indicado en esta resolución.Como corolario de lo expuesto debe rechazarse rechazarse la gestión cautelar formulada.
+
+POR TANTO:
+Se rechaza el recurso interpuesto y la medida cautelar solicitada. Remítase de manera inmediata el expediente a la Municipalidad de origen.
+
+Iris Rocío Rojas Morales
+
+Evelyn Solano Ulloa Claudia Bolaños Salazar
+
+Exp. 10-1153-1027-CA
+Nombre101582 C/
+MUNICIPALIDAD DE NARANJO
