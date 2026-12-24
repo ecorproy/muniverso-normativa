@@ -746,6 +746,7 @@
   "sen-1-0007-1325188",
   "sen-1-0007-1327283",
   "sen-1-0007-1328572",
+  "sen-1-0007-132897",
   "sen-1-0007-1331151",
   "sen-1-0007-1337979",
   "sen-1-0007-1339316",
@@ -1390,8 +1391,10 @@
   "sen-1-0007-80859",
   "sen-1-0007-80905",
   "sen-1-0007-81116",
+  "sen-1-0007-81382",
   "sen-1-0007-81561",
   "sen-1-0007-81571",
+  "sen-1-0007-81698",
   "sen-1-0007-81758",
   "sen-1-0007-81769",
   "sen-1-0007-81780",
@@ -4814,7 +4817,7 @@
   "\"veto\" AND alcaldía": 21,
   "\"veto\" AND \"acuerdo municipal\"": 21,
   "\"Municipalidad de Escazú\"": 61,
-  "\"Municipalidad del Cantón de Escazú\"": 57,
+  "\"Municipalidad del Cantón de Escazú\"": 58,
   "\"Concejo Municipal de Escazú\"": 61,
   "\"Alcaldía de Escazú\"": 56,
   "\"Alcalde de Escazú\"": 61,
@@ -4900,6 +4903,9 @@
   "\"00391 - 2000\"": 2,
   "\"1994004059\"": 2,
   "\"4059-94\"": 2,
-  "\"jerarquía impropia municipal\"": 6
+  "\"jerarquía impropia municipal\"": 6,
+  "\"4642-95\"": 2,
+  "\"172-95\"": 2,
+  "\"2000-09993\"": 2
  }
 }
