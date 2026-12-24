@@ -32,6 +32,9 @@ TEMAS = {
         '"14193-08"', '"14193-2008"', '"derecho a la paz" AND uranio', '"derecho a la paz" AND armas', '"16492-07"', '"16492-2007"',
         '"Reglamento a la Ley de Armas y Explosivos"', '"11155-07"', '"11155-2007"', '"interdicción de la arbitrariedad" AND "potestad reglamentaria"',
         '"23502-2026"', '"quemas agrícolas"', '"26872-2024"', '"8239-01"', '"8239-2001"', '"9992-04"', '"9992-2004"'],
+    # Derecho de autor y artículo 47 constitucional, por número: votos citados en el dictamen C-276-2007 y en la línea sobre
+    # autorización de repertorio musical para licencias municipales. Pedido de Edward Cortés García, 24-12-2026.
+    "Propiedad intelectual": ['"4642-95"', '"172-95"', '"2000-09993"'],
     "Potestad disciplinaria en el empleo público": ['"2001-00192"', '"00192 - 2001"', '"2000-00391"', '"00391 - 2000"',
         '"1994004059"', '"4059-94"'],
     # Colegios profesionales: votos que cita el análisis del proyecto de ley 25.950 (tarifas mínimas, timbres, exámenes de
@@ -99,6 +102,8 @@ TEMAS = {
 FILTROS = {
     "Armas, paz y potestad reglamentaria": {"desde": 1990, "paginas": 1, "despachos": ["Sala Constitucional", "Sala Primera"],
         "numeros": {(14193, 2008), (16492, 2007), (11155, 2007), (9220, 2019), (3472, 2013), (23502, 2026), (26872, 2024), (19110, 2022), (8239, 2001), (9992, 2004), (31, 1995), (393, 2024)}},
+    "Propiedad intelectual": {"desde": 1990, "paginas": 1, "despachos": ["Sala Constitucional"],
+        "numeros": {(4642, 1995), (172, 1995), (9993, 2000)}},
     "Potestad disciplinaria en el empleo público": {"desde": 1990, "paginas": 1, "despachos": ["Sala Segunda", "Sala Constitucional"],
         "numeros": {(192, 2001), (391, 2000), (4059, 1994)}},
     "Colegios profesionales": {"desde": 1990, "paginas": 4, "despachos": ["Sala Constitucional"]},
@@ -234,6 +239,8 @@ def materia_de(tema):
         return "Contratación pública (Reajuste de precios)"
     if tema == "Colegios profesionales":
         return tema
+    if tema == "Propiedad intelectual":
+        return "Constitucional (propiedad intelectual)"
     rama, sep, resto = tema.partition(" - ")
     if sep and rama in RAMAS:
         return f"{rama} ({resto})"

@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**19.109 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**19.114 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -11,18 +11,18 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Leyes y decretos nacionales/** | 698 | Leyes, códigos, decretos ejecutivos y tratados, por materia (18 carpetas). Fuente: SINALEVI. |
 | **Leyes locales/** | 99 | Leyes de patentes, impuestos municipales y licencias de un cantón, por provincia y cantón. Fuente: SINALEVI. |
 | **Reglamentos municipales/** | 4.945 | Reglamentos de cada municipalidad y concejo municipal de distrito, por provincia y cantón; los de federaciones, UNGL e IFAM van en «Entes intermunicipales». Fuente: SINALEVI. |
-| **Jurisprudencia administrativa (PGR)/** | 2.754 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Fuente: SINALEVI. |
+| **Jurisprudencia administrativa (PGR)/** | 2.755 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Fuente: SINALEVI. |
 | **Criterios de la Contraloría (CGR)/** | 5.016 | Oficios y resoluciones de la Contraloría General de la República, por tipo documental. En «Criterios y pronunciamientos» la ficha trae el campo `clase` (criterio, rechazo o prevención, opinión sobre proyecto de ley, por revisar). |
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
 | **Jurisprudencia contencioso administrativa (TCA)/** | 2.377 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), por serie. Las del jerarca impropio municipal van en seis series; lo que no es jerarquía impropia, en «Otros procesos contencioso-administrativos». Fuente: NexusPJ. |
-| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.455 | Sentencias de la Sala Constitucional, por tema de búsqueda o por proyecto. Fuente: NexusPJ. |
+| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.456 | Sentencias de la Sala Constitucional, por tema de búsqueda o por proyecto. Fuente: NexusPJ. |
 | **Jurisprudencia de casación (Sala Primera)/** | 207 | Sentencias de la Sala Primera, por tema. Fuente: NexusPJ. |
 | **Jurisprudencia judicial (NexusPJ)/** | 587 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), por tema. Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, por serie y cargo. |
 | **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo. |
 | **Jurisprudencia penal juvenil (Tribunal de Apelación)/** | 1 | Una sentencia reunida para un proyecto de trabajo. |
 | **Jurisprudencia interamericana (Corte IDH)/** | 2 | Sentencias y opiniones consultivas de la Corte Interamericana de Derechos Humanos. |
-| **Jurisprudencia comparada/** | 24 | Sentencias de otros países, por país. |
+| **Jurisprudencia comparada/** | 27 | Sentencias de otros países, por país. |
 | **Práctica administrativa (Municipalidad de Escazú)/** | 329 | Criterios y proyectos de la Asesoría Jurídica de Escazú, anonimizados; no entran al catálogo de la app. |
 | **Índices de precios para reajuste (2018-2026)/** | 22 | Series de índices oficiales (tablas y CSV) para el reajuste y la revisión de precios. |
 | **Documentos de contexto/** | 9 | Circulares, mociones y otros documentos de apoyo. |
@@ -95,7 +95,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - 18 Seguridad y gestión del riesgo: 36
 - 19 Desarrollo social, cultura y deporte: 65
 - 20 Control interno, probidad y transparencia: 119
-- 21 Gobierno digital y gestión documental: 40
+- 21 Gobierno digital y gestión documental: 41
 - 22 Empleo público (Ley Marco y Ley de Salarios): 196
 - 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 74
 - 24 Ley 7789 (Empresa de Servicios Públicos de Heredia): 25
@@ -182,6 +182,7 @@ La carpeta de lo que antes estaba en «Reajuste de precios» y en las seis de tr
 - Planificación urbana y derecho de propiedad: 4
 - Potestad disciplinaria en el empleo público: 1
 - Presupuesto 2027: 4
+- Propiedad intelectual: 1
 - Referéndum: 3
 - Sistema eléctrico (expediente 25.942): 25
 - Terminación anticipada del amparo: 3
