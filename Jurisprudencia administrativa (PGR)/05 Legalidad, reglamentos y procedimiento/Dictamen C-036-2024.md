@@ -1,7 +1,7 @@
 ---
 numero: "C-036-2024"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/03/2024"
+fecha: "2024-03-04"
 consultante: "Corrales Hernández Andrea"
 institucion: "Concejo Municipal de Coto Brus"
 materia: "Legalidad, reglamentos y procedimiento"
@@ -112,5 +112,3 @@ Atentamente,
         Procuradora
 
 SPC/cpb
-
-Ir al menú de pronunciamientos

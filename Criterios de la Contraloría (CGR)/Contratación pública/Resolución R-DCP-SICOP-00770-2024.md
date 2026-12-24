@@ -1,7 +1,7 @@
 ---
 numero: "R-DCP-SICOP-00770-2024"
 tipo: "Resolución de la División de Contratación Pública (recurso de apelación)"
-fecha: "31/05/2024"
+fecha: "2024-05-31"
 hora: "15:54"
 emisor: "Contraloría General de la República, División de Contratación Pública"
 institucion: "Municipalidad de Palmares"

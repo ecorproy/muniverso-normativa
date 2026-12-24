@@ -1,7 +1,7 @@
 ---
 numero: "C-329-2002"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "04/12/2002"
+fecha: "2002-12-04"
 consultante: "Hess Araya Hermann"
 institucion: "Autoridad Reguladora de los Servicios Públicos"
 materia: "Legalidad, reglamentos y procedimiento"

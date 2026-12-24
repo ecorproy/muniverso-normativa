@@ -1,7 +1,7 @@
 ---
 numero: "C-024-2023"
 tipo: "Dictamen de la Procuraduría General de la República"
-fecha: "14/02/2023"
+fecha: "2023-02-14"
 consultante: "Solis Rojas Ana Patricia"
 institucion: "Municipalidad de San Carlos"
 materia: "Alcaldía"
@@ -102,5 +102,3 @@ Jorge Andrés Oviedo Alvarez
                                            Procurador Director, Derecho Público
 
 JOA/bba
-
-Ir al menú de pronunciamientos
