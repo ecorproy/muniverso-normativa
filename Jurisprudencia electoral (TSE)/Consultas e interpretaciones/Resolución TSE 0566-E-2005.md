@@ -17,7 +17,7 @@ temas: "Consultas e interpretaciones"
 enlace: "https://www.tse.go.cr/juris/relevantes/0566-E-2005.HTM"
 descargado: "2026-12-03"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Alcaldía; Credenciales y cargos de elección popular; Concejo Municipal; Código de Trabajo; Planificación y participación ciudadana"
+fondo: "Alcaldía; Credenciales y cargos de elección popular; Concejo Municipal; Planificación y participación ciudadana; Código de Trabajo"
 
 ---
 # Resolución N.° 0566-E-2005 del Tribunal Supremo de Elecciones
