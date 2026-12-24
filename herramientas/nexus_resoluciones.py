@@ -291,6 +291,8 @@ def guardar(doc, tema):
     if previa is not None and previa.exists() and previa.parent.name != tema:
         anotar_serie(previa, tema)   # la misma resolución salió en otra búsqueda: se anota la serie, no se duplica
         return None
+    if previa is not None and previa.exists() and "aportad" in previa.read_text(encoding="utf-8")[:3000].split("\n---\n", 1)[0].lower():
+        return None   # aportada a mano, con ficha revisada: la descarga automática no la pisa
     descriptores = []
     for c in doc.get("contenidosInteres") or []:
         d = (c.get("doc") or {}).get("descriptores")

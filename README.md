@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**17.272 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**18.949 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -12,12 +12,12 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Leyes locales/** | 99 | Leyes de patentes, impuestos municipales y licencias de un cantón, por provincia y cantón. Fuente: SINALEVI. |
 | **Reglamentos municipales/** | 4.945 | Reglamentos de cada municipalidad y concejo municipal de distrito, por provincia y cantón; los de federaciones, UNGL e IFAM van en «Entes intermunicipales». Fuente: SINALEVI. |
 | **Jurisprudencia administrativa (PGR)/** | 2.754 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Fuente: SINALEVI. |
-| **Criterios de la Contraloría (CGR)/** | 3.417 | Oficios y resoluciones de la Contraloría General de la República, por tipo documental. En «Criterios y pronunciamientos» la ficha trae el campo `clase` (criterio, rechazo o prevención, opinión sobre proyecto de ley, por revisar). |
+| **Criterios de la Contraloría (CGR)/** | 5.016 | Oficios y resoluciones de la Contraloría General de la República, por tipo documental. En «Criterios y pronunciamientos» la ficha trae el campo `clase` (criterio, rechazo o prevención, opinión sobre proyecto de ley, por revisar). |
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
-| **Jurisprudencia contencioso administrativa (TCA)/** | 2.258 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), por serie. Las del jerarca impropio municipal van en seis series; lo que no es jerarquía impropia, en «Otros procesos contencioso-administrativos». Fuente: NexusPJ. |
-| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.453 | Sentencias de la Sala Constitucional, por tema de búsqueda o por proyecto. Fuente: NexusPJ. |
+| **Jurisprudencia contencioso administrativa (TCA)/** | 2.313 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), por serie. Las del jerarca impropio municipal van en seis series; lo que no es jerarquía impropia, en «Otros procesos contencioso-administrativos». Fuente: NexusPJ. |
+| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.455 | Sentencias de la Sala Constitucional, por tema de búsqueda o por proyecto. Fuente: NexusPJ. |
 | **Jurisprudencia de casación (Sala Primera)/** | 207 | Sentencias de la Sala Primera, por tema. Fuente: NexusPJ. |
-| **Jurisprudencia judicial (NexusPJ)/** | 508 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), por tema. Fuente: NexusPJ. |
+| **Jurisprudencia judicial (NexusPJ)/** | 529 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), por tema. Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 515 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, por serie y cargo. |
 | **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo. |
 | **Jurisprudencia penal juvenil (Tribunal de Apelación)/** | 1 | Una sentencia reunida para un proyecto de trabajo. |
@@ -103,22 +103,24 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ### Criterios de la Contraloría (CGR)
 
-- 07 Presupuesto municipal: 5
+- 07 Presupuesto municipal: 237
 - 11 Empleo público municipal: 1
 - 15 Infraestructura vial y obra pública: 1
 - 25 Sector eléctrico: 7
-- Contratación pública: 208
-- Criterios y pronunciamientos: 3.195
+- Auditoría interna: 12
+- Contratación pública: 413
+- Criterios y pronunciamientos: 3.738
+- Fiscalización e informes: 607
 
 ### Jurisprudencia contencioso administrativa (TCA)
 
-- Apelación contra actos de funcionarios municipales: 151
-- Apelación contra actos del alcalde: 102
-- Apelación contra acuerdos del Concejo: 543
-- Apelación por inadmisión: 398
+- Apelación contra actos de funcionarios municipales: 162
+- Apelación contra actos del alcalde: 104
+- Apelación contra acuerdos del Concejo: 564
+- Apelación por inadmisión: 400
 - Contratación pública: 5
 - Empleo público (nombramiento, estabilidad y cese): 2
-- Jerarquía impropia municipal: 347
+- Jerarquía impropia municipal: 362
 - Medidas cautelares y competencia funcional: 1
 - Municipal: 32
 - Otros procesos contencioso-administrativos: 138
@@ -127,7 +129,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Responsabilidad administrativa en la Hacienda Pública: 3
 - Responsabilidad patrimonial del Estado: 2
 - Sistema eléctrico (expediente 25.942): 3
-- Veto municipal: 457
+- Veto municipal: 461
 
 ### Jurisprudencia constitucional (Sala Constitucional)
 
@@ -144,7 +146,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Empleo público: 11
 - Honorarios profesionales: 1
 - Hábeas corpus: 2
-- Jerarquía impropia municipal: 1
+- Jerarquía impropia municipal: 3
 - Libertades públicas: 2
 - Municipal: 252
 - Municipalidad de Escazú: 99
@@ -181,15 +183,18 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Apelación por inadmisión: 72
 - Casación laboral: 6
 - Cesión de créditos: 4
+- Laboral - convención colectiva: 5
 - Municipalidad de Escazú: 4
 - Penal - comunicabilidad de circunstancias: 14
 - Penal - concurso ideal: 30
 - Penal - concurso material: 14
+- Penal - desistimiento de la querella: 7
 - Penal - dolo eventual: 16
 - Penal - error de tipo: 18
 - Penal - ne bis in idem: 7
 - Penal - prescripción de la acción: 18
 - Penal - prisión preventiva: 4
+- Penal - suspensión del proceso a prueba: 9
 - Potestad disciplinaria en el empleo público: 15
 - Reajuste de precios: 93
 - Relación laboral y servicios profesionales: 10
