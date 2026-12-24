@@ -1,6 +1,6 @@
 # Jurisprudencia contencioso administrativa — contratación pública
 
-Sentencias del Tribunal Contencioso Administrativo sobre contratación pública que no son de reajuste de precios (las de reajuste están en [Reajuste de precios](../Reajuste%20de%20precios/)). Texto íntegro de NexusPJ, con nombres de personas físicas privadas y cédulas de personas físicas suprimidos.
+Sentencias del Tribunal Contencioso Administrativo sobre contratación pública que no son de reajuste de precios (las de reajuste están en las carpetas «Reajuste de precios - …»). Texto íntegro de NexusPJ, con nombres de personas físicas privadas y cédulas de personas físicas suprimidos.
 
 | Sentencia | Sección | Fecha | Partes | Resultado | Tema |
 |---|---|---|---|---|---|
