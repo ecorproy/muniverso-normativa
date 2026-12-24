@@ -17,7 +17,7 @@ temas: "Recursos contra resoluciones del TSE"
 enlace: "https://www.tse.go.cr/juris/municipales/0379-M-2007.HTM"
 descargado: "2026-12-04"
 fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"
-fondo: "Credenciales y cargos de elección popular; Control interno, probidad y transparencia; Alcaldía"
+fondo: "Credenciales y cargos de elección popular; Control interno, probidad y transparencia"
 
 ---
 # Resolución N.° 0379-M-2007 del Tribunal Supremo de Elecciones

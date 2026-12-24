@@ -20,6 +20,20 @@ AGENTE = "Muniverso/1.0 (normativa municipal de Costa Rica; github.com/ecorproy/
 
 # Tema → consultas (sintaxis del buscador de Nexus). El orden importa: una sentencia queda en el primer tema que la halla.
 TEMAS = {
+    # Resoluciones sobre control de armas, derecho a la paz y límites de la potestad reglamentaria, por número. Pedido de
+    # Edward Cortés García, 23-12-2026. Con «numeros» en FILTROS solo se guardan esas resoluciones, no las que las citan.
+    "Armas, paz y potestad reglamentaria": [
+        '"2008014193"', '"2008-014193"', '"2007016492"', '"2007-016492"',
+        '"2007011155"', '"2007-011155"', '"2019009220"', '"2019-009220"',
+        '"2013003472"', '"2013-003472"', '"2026023502"', '"2026-023502"',
+        '"2024026872"', '"2024-026872"', '"2022019110"', '"2022-019110"',
+        '"2001008239"', '"2001-008239"', '"2004009992"', '"2004-009992"',
+        '"1995000031"', '"0031-95"', '"000393-F-S1-2024"', '"00393-2024"',
+        '"14193-08"', '"14193-2008"', '"derecho a la paz" AND uranio', '"derecho a la paz" AND armas', '"16492-07"', '"16492-2007"',
+        '"Reglamento a la Ley de Armas y Explosivos"', '"11155-07"', '"11155-2007"', '"interdicción de la arbitrariedad" AND "potestad reglamentaria"',
+        '"23502-2026"', '"quemas agrícolas"', '"26872-2024"', '"8239-01"', '"8239-2001"', '"9992-04"', '"9992-2004"'],
+    "Potestad disciplinaria en el empleo público": ['"2001-00192"', '"00192 - 2001"', '"2000-00391"', '"00391 - 2000"',
+        '"1994004059"', '"4059-94"'],
     # Colegios profesionales: votos que cita el análisis del proyecto de ley 25.950 (tarifas mínimas, timbres, exámenes de
     # incorporación, reserva de ley). Pedido de Edward Cortés García, 18-12-2026. Solo Sala Constitucional.
     "Colegios profesionales": ['"tarifas mínimas" AND colegio', '"aranceles" AND "colegios profesionales"', '"honorarios mínimos" AND colegio',
@@ -83,6 +97,10 @@ TEMAS = {
 
 # Filtros por tema: año mínimo, despachos admitidos (por fragmento del nombre) y páginas por consulta.
 FILTROS = {
+    "Armas, paz y potestad reglamentaria": {"desde": 1990, "paginas": 1, "despachos": ["Sala Constitucional", "Sala Primera"],
+        "numeros": {(14193, 2008), (16492, 2007), (11155, 2007), (9220, 2019), (3472, 2013), (23502, 2026), (26872, 2024), (19110, 2022), (8239, 2001), (9992, 2004), (31, 1995), (393, 2024)}},
+    "Potestad disciplinaria en el empleo público": {"desde": 1990, "paginas": 1, "despachos": ["Sala Segunda", "Sala Constitucional"],
+        "numeros": {(192, 2001), (391, 2000), (4059, 1994)}},
     "Colegios profesionales": {"desde": 1990, "paginas": 4, "despachos": ["Sala Constitucional"]},
     "Reajuste de precios": {"desde": 1990, "paginas": 40,
                             "despachos": ["Sala Primera", "Contencioso", "Sala Constitucional", "Tribunal de Apelación", "Sala Segunda", "Civil de Hacienda"]},
@@ -121,6 +139,12 @@ def admitido(tema, x):
     if despacho and not any(d.lower() in despacho for d in f["despachos"]):
         return False
     a = anno_de(x)
+    if f.get("numeros"):   # pedido por número: se descarta lo que con certeza es otra resolución
+        n = str(x.get("numeroDocumento") or "").strip()
+        if n.isdigit() and int(n) not in {k[0] for k in f["numeros"]}:
+            return False
+        if n.isdigit() and a is not None and (int(n), a) not in f["numeros"]:
+            return False
     return a is None or a >= f["desde"]
 
 # Temas que solo se buscan en un despacho: los resultados de otros despachos se ignoran.
@@ -295,6 +319,10 @@ def guardar(doc, tema):
         cuerpo,
         "",
     ])
+    # Nexus tiene a veces dos copias de la misma sentencia, una anonimizada y otra con los nombres: no se pisa la anonimizada.
+    previo = carpeta / nombre_archivo
+    if previo.exists() and re.search(r"\[?Nombre\s?\d", previo.read_text(encoding="utf-8")) and not re.search(r"\[?Nombre\s?\d", cuerpo):
+        return None
     (carpeta / nombre_archivo).write_text(md, encoding="utf-8")
     if raiz(despacho).startswith("Jurisprudencia contencioso"):   # el archivista la pone en su serie con su ficha
         return A.archivar_tca(carpeta / nombre_archivo).relative_to(RAIZ)
@@ -365,6 +393,8 @@ def main():
                                 corte = True   # fallo de red: se corta la consulta, el id queda para la próxima tanda
                                 break
                         time.sleep(a.pausa)
+                        if FILTROS.get(tema, {}).get("numeros") and doc and not admitido(tema, doc):
+                            continue   # no es la pedida: no se marca vista, para que otro tema pueda guardarla
                         hechos.add(i)
                         if str(doc.get("esProtegida", "0")) == "1" or not doc.get("html") or not admitido(tema, doc):
                             continue

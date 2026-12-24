@@ -7,7 +7,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 |---|---|
 | Credenciales y cargos de elección popular | 363 |
 | Concejo Municipal | 236 |
-| Alcaldía | 133 |
+| Alcaldía | 131 |
 | Control interno, probidad y transparencia | 104 |
 | Partidos y procesos internos | 89 |
 | Paridad y participación política | 82 |
@@ -635,7 +635,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0006-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200006-M-2001.md)
 - [Resolución TSE 0001-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200001-M-2001.md)
 
-## Alcaldía (133)
+## Alcaldía (131)
 
 - [Resolución TSE 9746-E1-2026](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%209746-E1-2026.md)
 - [Resolución TSE 9049-E1-2019](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%209049-E1-2019.md)
@@ -645,7 +645,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 8371-M-2016](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%208371-M-2016.md)
 - [Resolución TSE 8255-E1-2026](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%208255-E1-2026.md)
 - [Resolución TSE 8252-M-2026](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%208252-M-2026.md)
-- [Resolución TSE 8197-M-2015](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%208197-M-2015.md)
 - [Resolución TSE 8184-M-2011](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%208184-M-2011.md)
 - [Resolución TSE 7939-E1-2026](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%207939-E1-2026.md)
 - [Resolución TSE 7560-M-SE-2024](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%207560-M-SE-2024.md)
@@ -758,7 +757,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0437-E1-2023](Violencia%20política/Resolución%20TSE%200437-E1-2023.md)
 - [Resolución TSE 0430-M-2007](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200430-M-2007.md)
 - [Resolución TSE 0401-M-2012](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200401-M-2012.md)
-- [Resolución TSE 0379-M-2007](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%200379-M-2007.md)
 - [Resolución TSE 0358-M-2006](Otros%20asuntos%20municipales/Resolución%20TSE%200358-M-2006.md)
 - [Resolución TSE 0342-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200342-M-2005.md)
 - [Resolución TSE 0337-M-2006](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200337-M-2006.md)
