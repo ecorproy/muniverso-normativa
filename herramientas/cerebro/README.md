@@ -6,12 +6,15 @@
 
 - **`cerebro_docs`** (18.658 documentos): metadatos y extracto.
 - **`cerebro_docs_vec`**: el vector de cada documento (EmbeddingGemma 2, 256 dimensiones) en 1 byte por dimensión (`q`) y su signo en 1 bit (`b`).
-- **`cerebro_palabras`**: las palabras de cada documento (`es_muni`) como números. `comunes` lleva los números de `cerebro_terminos.n`, comprimidos: guarda la diferencia de cada uno con el anterior en 1 a 3 bytes (`cerebro_cerrar` comprime y `cerebro_abrir` recupera la lista exacta; el índice usa `cerebro_abrir(comunes)`); `raras`, el `hashtextextended(palabra, 0)` de las que no tienen número. Se consultan con `cerebro_docs_con(array[...])`, que usa `cerebro_palabras_idx`. La columna `relleno` obliga a guardar las listas aparte y mantiene pequeño el índice: no quitarla.
+- **`cerebro_terminos`**: las 65.536 palabras más frecuentes (`es_muni`), con su número `n` (fijo, no cambiarlo), en cuántos documentos están (`ndoc`) y en cuáles: `docs` es una lista (`id` del documento menos 32.768, en 2 bytes) y `mapa`, para las muy frecuentes, un bit por documento. Cada palabra usa una de las dos formas.
+- **`cerebro_raras`**: las palabras sin número, por su `hashtextextended(palabra, 0)`, en 1.024 cajones (`hash & 1023`): `h` el hash y `d` el documento.
+- **`cerebro_palabras`**: solo lo recién cargado, hasta que `cerebro_consolidar()` lo pasa a las dos anteriores. Normalmente está vacía. `comunes` va comprimido (`cerebro_cerrar` y `cerebro_abrir`). La búsqueda la consulta siempre, así que lo recién cargado aparece de inmediato.
+- `cerebro_docs_con(array[...])` devuelve los documentos que tienen todas las palabras. `cerebro_quitar(ids)` saca documentos de las listas: lo llaman solos la carga, al repetir un documento, y un disparador, al borrarlo de `cerebro_docs`.
+- El `id` de un documento no puede pasar de 65.535 (va por 22.770); `cerebro_consolidar()` avisa si ocurre.
 - **`cerebro_frag`** (189.903 pasajes): posición, `celda` (vecindario) y el vector guardado como diferencia con el centro de su vecindario: `radio` (tamaño por 20.000, en 2 bytes), `q` (1 byte por dimensión) y `b` (signos). La distancia es `1 + (centro <#> v) - radio / 20000 * (1 - (q <=> v))`, con `v` de norma 1. `cerebro_buscar_v5` revisa los 40 vecindarios más próximos, filtra 1.500 pasajes con `b` y mide esos con `q`.
 - **`cerebro_centros`**: los 400 centros. `cerebro_poner_emb2` asigna la celda y comprime cada pasaje nuevo. No modificar un centro: los pasajes de su vecindario dependen de él. `cerebro_frag` no tiene índice único por (`doc_id`, `orden`), para ahorrar espacio: los repetidos los evita `cerebro_poner_emb2`; no insertar pasajes por otra vía.
-- **`cerebro_terminos`**: las 65.536 palabras más frecuentes, con su número `n` (fijo, no cambiarlo) y en cuántos documentos están. `cerebro_refrescar_terminos()` recuenta los domingos; las demás palabras se cuentan en el momento.
 - **Memoria:** la tarea `cerebro-en-memoria` (pg_cron, cada 20 minutos) mantiene cargados los pasajes y sus centros. En frío una búsqueda tardaba cerca de 1 segundo; en caliente, 0,2.
-- **Espacio:** 194 MB de los 500 del plan gratuito. Tope fijado por Edward: 196 MB. El índice `cerebro_palabras_idx` conviene construirlo con `maintenance_work_mem = '64MB'` (tarda un minuto; con 128 MB queda más grande). Los reglamentos municipales no tienen pasajes: serían 79.450 y unos 32 MB más.
+- **Espacio:** tope fijado por Edward: 196 MB (el plan gratuito da 500). El 24 de diciembre las palabras bajaron de 50 a unos 15 MB, con resultados idénticos en 65.536 palabras y en los 173 subtemas. Los reglamentos municipales no tienen pasajes: serían 79.450 y unos 32 MB más.
 
 ## Consultar
 
@@ -28,7 +31,7 @@ La función calcula el vector de la consulta. Cada resultado trae `enlace` (fuen
 
 1. Sacar la lista de rutas indexadas (`select ruta from cerebro_docs`) y correr `python3 actualizar.py rutas.txt carpeta`.
 2. Cargar `nuevos_docs.jsonl` y `nuevos_emb.jsonl` por `cerebro-vectores` (cabecera `x-prueba`), o activando por un rato `cerebro-ingesta-temporal` con una clave nueva: en el código va solo su huella SHA-256 y una hora de vencimiento. Desactivarla al terminar.
-3. Correr `select cerebro_refrescar_terminos()`.
+3. Correr `select cerebro_consolidar()`, después `select cerebro_refrescar_terminos()` y, tras cargas grandes, `vacuum full cerebro_terminos` y `vacuum full cerebro_raras`.
 4. Si una ficha cambió de carpeta, actualizar su `ruta` en `cerebro_docs` y en `cerebro_subtemas.rutas`: `actualizar.py` no detecta las rutas viejas.
 5. Tras cargas grandes (más de un 20 % de pasajes nuevos), reordenar la tabla: `cluster cerebro_frag using cerebro_frag_celda_idx`. Necesita espacio libre para una copia temporal de la tabla. Recalcular los centros exige generar de nuevo los vectores de los pasajes.
 
