@@ -56,7 +56,7 @@ Así, de conformidad con lo dispuesto en el inciso b) del artículo 25 del Códi
 
 IV.- Sobre las causas que habilitan al Tribunal Supremo de Elecciones para cancelar las credenciales de los regidores municipales. El Código Municipal establece, en su artículo 24, como causas válidas para la pérdida de las credenciales de regidor las siguientes:
 
-"ARTÁCULO 24.- Serán causas de pérdida de la credencial de regidor:
+"ARTÍCULO 24.- Serán causas de pérdida de la credencial de regidor:
 
 a) La pérdida de un requisito o adolecer de un impedimento, según lo dispuesto en los artículos 22 y 23 de este código.
 

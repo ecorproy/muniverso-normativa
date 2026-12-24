@@ -36,6 +36,7 @@ def main():
             if c not in rastreo["vistos"] and c not in rastreo["cola"]:
                 rastreo["cola"].insert(0, c)
     nuevas = rechazadas = 0
+    vocab = None        # palabras del acervo: deciden si una vocal perdida era «Á» o «Í»
     while True:
         req = urllib.request.Request(f"{BANDEJA}?desde={est['desde']}", headers={"User-Agent": "Muniverso (aportes del TSE)"})
         lote = json.loads(urllib.request.urlopen(req, timeout=60).read()).get("aportes", [])
@@ -50,7 +51,8 @@ def main():
             if not (enlace and codigo and 'Tribunal Supremo de Elecciones' in cab and "TRIBUNAL SUPREMO DE ELECCIONES" in cuerpo.upper()):
                 rechazadas += 1
                 continue
-            texto = A.reparar(cuerpo.strip())
+            vocab = vocab or A.vocabulario()
+            texto = A.reparar(cuerpo.strip(), vocab)
             asu = T.asunto(texto)
             temas = T.clasificar(texto, asu)
             if codigo in rastreo["cola"]:

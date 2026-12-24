@@ -52,7 +52,7 @@ CONSIDERANDO
 
 I.- Admisibilidad de la gestión consultiva: El artículo 102 inciso 3) de la Constitución Política concede al Tribunal Supremo de Elecciones la potestad de interpretar, en forma exclusiva y obligatoria, las disposiciones constitucionales y legales referidas a la materia electoral. A nivel legal el desarrollo del mandato constitucional preceptúa en el inciso d) del numeral 12 del Código Electoral, lo siguiente:
 
-"ARTÁCULO 12.- Atribuciones del Tribunal Supremo de Elecciones.
+"ARTÍCULO 12.- Atribuciones del Tribunal Supremo de Elecciones.
 
 Al TSE le corresponde, además de las atribuciones que le confieren la Constitución, este Código y demás leyes, lo siguiente: (…)
 
@@ -66,7 +66,7 @@ Por otra parte, en las preguntas 5) y 7) se verifica la presencia de dudas que t
 
 II. Sobre las consultas planteadas. Resulta fundamental señalar que la opinión consultiva no es un mecanismo previsto para el abordaje de temáticas en términos concretos o específicos toda vez que lo planteado podría ser eventualmente conocido en sede electoral. De conformidad con esa premisa, debe entenderse que el pronunciamiento que se emite en este caso lo es en abstracto y de manera genérica, en los términos que se dirá:
 
-"5) QUE PROCEDE SI ALGUNO DE LOS DOS, TANTO EL ALCALDE MUNICIPAL Y/O LA PRIMERA VICE ALCALDESA SE AUSENTAN SIN PRESENTAR JUSTIFICACIÓN ALGUNA ANTE SU RESPECTIVO SUPERIOR, VIOLENTANDO LO TIPIFICADO EN EL ARTÁCULO 81 DEL CÓDIGO DE TRABAJO Y LEGISLACIÓN CONEXA, INCISO G) Y/O LA NORMATIVA VIGENTE?".
+"5) QUE PROCEDE SI ALGUNO DE LOS DOS, TANTO EL ALCALDE MUNICIPAL Y/O LA PRIMERA VICE ALCALDESA SE AUSENTAN SIN PRESENTAR JUSTIFICACIÓN ALGUNA ANTE SU RESPECTIVO SUPERIOR, VIOLENTANDO LO TIPIFICADO EN EL ARTÍCULO 81 DEL CÓDIGO DE TRABAJO Y LEGISLACIÓN CONEXA, INCISO G) Y/O LA NORMATIVA VIGENTE?".
 
 Sobre este tópico importa resaltar que los artículos 253 y siguientes del Código Electoral y 25 del Código Municipal habilitan a este Tribunal para cancelar las credenciales de los alcaldes y vicealcaldes municipales por motivos expresamente establecidos en la ley, entre los que se contempla -al tenor de lo dispuesto en el inciso b) del artículo 18 del último cuerpo normativo y previa acreditación de la falta producida- la ausencia injustificada a sus labores por más de ocho días.
 

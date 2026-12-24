@@ -72,11 +72,11 @@ Ambas normas resultan aplicables a los recursos de amparo electoral, conforme a 
 
 Cabe señalar que los ordinales 284 y 285 del Código Electoral (en asocio al numeral 314 del Código Penal) establecen la consecuencia a la que se expone quien incurra en el desacato a las órdenes impartidas por este Colegiado, en los siguientes términos:
 
-"ARTÁCULO 284.- Desobediencia
+"ARTÍCULO 284.- Desobediencia
 
 La desobediencia o el incumplimiento, total o parcial, de las resoluciones, las órdenes o los acuerdos que los contengan y que, con fundamento en sus atribuciones constitucionales y legales, emita el TSE en materia electoral, constituye el delito de desobediencia previsto en el Código Penal, sin perjuicio de las medidas que se tomen para hacerlos cumplir".
 
-"ARTÁCULO 285.- Tribunales competentes.
+"ARTÍCULO 285.- Tribunales competentes.
 
 Las autoridades competentes para conocer de los delitos señalados en los artículos anteriores, serán los tribunales penales respectivos".
 

@@ -484,10 +484,11 @@ def catalogo_tca():
 
 def vocabulario():
     v = set()
-    for p in list(TSE.rglob("*.md"))[:400]:
+    for p in TSE.rglob("*.md"):
         t = p.read_text(encoding="utf-8")
         if "Ã" not in t:
-            v.update(w.lower() for w in re.findall(r"\w+", t))
+            # Sin las palabras todas en mayúscula: ahí es donde una «Í» perdida pudo quedar como «Á» («ARTÁCULO»).
+            v.update(w.lower() for w in re.findall(r"\w+", t) if not w.isupper())
     return v
 
 

@@ -42,7 +42,7 @@ II.- Sobre la improcedencia de la gestión de amparo. En diversas oportunidades,
 
 En este sentido, el artículo 225 del Código Electoral dispone, sobre el recurso de amparo electoral, lo siguiente:
 
-"ARTÁCULO 225.- Derechos tutelados por el amparo electoral
+"ARTÍCULO 225.- Derechos tutelados por el amparo electoral
 
 El recurso de amparo electoral constituye, además de un derecho fundamental en sí mismo, un mecanismo procesal para la tutela efectiva de los derechos y las libertades de carácter político-electoral.
 

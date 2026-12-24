@@ -46,7 +46,7 @@ II.- HECHOS PROBADOS.  Para la solución de este asunto son de importancia los 
 
 III.- HECHO NO PROBADO. No se ha tenido por demostrado que la autoridad recurrida, de forma sistemática o tendenciosa haya menoscabado el libre ejercicio, goce y desempeño del cargo de elección popular del recurrente en la sesión de mérito, impidiéndole específicamente votar los asuntos u obstaculizándole o negándole el uso de la palabra como regidor propietario de la Municipalidad de Orotina.
 
-IV.- DIMENSIÓN GENERAL SOBRE LAS REGIDURÁAS MUNICIPALES. En lo que aquí interesa, el artículo 169 de la Constitución Política indica que "La administración de los intereses y servicios locales en cada cantón, estará a cargo del Gobierno Municipal formado de un cuerpo deliberante, integrado por regidores municipales de elección popular (…).".
+IV.- DIMENSIÓN GENERAL SOBRE LAS REGIDURÍAS MUNICIPALES. En lo que aquí interesa, el artículo 169 de la Constitución Política indica que "La administración de los intereses y servicios locales en cada cantón, estará a cargo del Gobierno Municipal formado de un cuerpo deliberante, integrado por regidores municipales de elección popular (…).".
 
 También, en lo conducente, el artículo 170 de la Constitución Política señala que las corporaciones municipales son autónomas y que la ley determinará las competencias que se trasladarán del Poder Ejecutivo a estas corporaciones municipales, así como los recursos asignados en el Presupuesto Ordinario de la República.
 

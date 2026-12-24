@@ -486,7 +486,7 @@ Eugenia María Zamora Chavarría                                  Max Alberto Es
 
 VOTO SALVADO PARCIAL DE LA
 
-MAGISTRADA ZAMORA CHAVARRÁA
+MAGISTRADA ZAMORA CHAVARRÍA
 
 I. Consideraciones preliminares. Decidir sobre la paridad horizontal, por razón de sexo, en las listas para cargos municipales, no es un tema sencillo; de hecho, debo reconocer que es uno de los asuntos más complejos que, como Jueza Electoral, me ha correspondido fallar. La dificultad no estriba en el convencimiento de si debe potenciarse o no la participación política de la mujer, pues de eso no hay duda: esa mitad de la población de la que orgullosamente soy parte ha tenido que luchar contra cotas estructurales y obstáculos sociales para salir de lo privado y hacerse sitio en las estructuras de toma de decisiones y de administración de la cosa pública.
 

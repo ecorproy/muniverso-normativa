@@ -52,4 +52,6 @@ for nombre, codigo in {"0464-1998.HTM": "0464-1998", "0744-BIS-1998.HTM": "0744-
                        "0927-M%20-2008.HTM": "0927-M-2008", "1475-M-2008l.html": "1475-M-2008", "2363-E11-2026.html": "2363-E11-2026",
                        "7114-M-SE-2026.html": "7114-M-SE-2026", "SSC-13270-2019.html": None, "SSC%2000817-2016.html": None}.items():
     assert T.codigo_de_enlace(B + nombre) == codigo, nombre
+# 6. Vocal perdida al leer mal el texto: la decide el vocabulario.
+assert A.reparar("ARTÃ\ufffdCULO y Ã\ufffdngeles, JosÃ©", {"artículo", "ángeles"}) == "ARTÍCULO y Ángeles, José"
 print("prueba_archivista: todo bien")

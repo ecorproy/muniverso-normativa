@@ -60,7 +60,7 @@ Es importante traer a colación en este momento que, en la resolución n.° 0208
 
 A la luz del contenido del numeral 43 del Estatuto del PLN, queda claro que la representación de los movimientos es un órgano partidario más, conformado por 5 personas, una por cada movimiento, y que esta se encuentra organizada a nivel cantonal, provincial y nacional. La norma interna invocada dispone:
 
-ARTÁCULO 43. El partido apoyará y atenderá la organización de los siguientes movimientos:
+ARTÍCULO 43. El partido apoyará y atenderá la organización de los siguientes movimientos:
 
 a) Juventud Liberacionista;
 
@@ -78,7 +78,7 @@ Los movimientos serán de carácter cantonal, provincial y nacional. Y a nivel n
 
 Tomando en consideración lo dispuesto por el propio Estatuto del PLN, conviene recordar que los numerales 2 y 61 del Código Electoral disponen:
 
-ARTÁCULO 2.- Principios de participación política por género.
+ARTÍCULO 2.- Principios de participación política por género.
 
 La participación política de hombres y mujeres es un derecho humano reconocido en una sociedad democrática, representativa, participativa e inclusiva, al amparo de los principios de igualdad y no discriminación.
 
@@ -86,7 +86,7 @@ La participación se regirá por el principio de paridad que implica que todas l
 
 Todas las nóminas de elección utilizarán el mecanismo de alternancia por sexo (mujer-hombre u hombre-mujer), en forma tal que dos personas del mismo sexo no puedan estar en forma consecutiva en la nómina. (El destacado se suple).
 
-ARTÁCULO 61.- Conformación de instancias partidarias.
+ARTÍCULO 61.- Conformación de instancias partidarias.
 
 Todas las delegaciones de las asambleas cantonales, provinciales y nacionales de los partidos políticos y todos los órganos de dirección y representación política estarán conformados en forma paritaria, de conformidad con los principios, mecanismos y criterios establecidos en este Código.
 

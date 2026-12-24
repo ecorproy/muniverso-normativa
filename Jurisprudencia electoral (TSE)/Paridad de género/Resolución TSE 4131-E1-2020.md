@@ -128,7 +128,7 @@ Luis Antonio Sobrado González
 
 Eugenia María Zamora Chavarría                         Max Alberto Esquivel Faerron
 
-VOTO SALVADO DE LA MAGISTRADA ZAMORA CHAVARRÁA
+VOTO SALVADO DE LA MAGISTRADA ZAMORA CHAVARRÍA
 
 Considero que la decisión de la Asamblea Provincial del PAC en Cartago, adoptada el 4 de mayo de 2019, en cuanto a que la candidatura a la Alcaldía Municipal de El Guarco fuera encabezada por una mujer para los comicios municipales del 2020, no lesiona el derecho de participación política del recurrente, quien pretendía postularse como candidato para dicho puesto.
 

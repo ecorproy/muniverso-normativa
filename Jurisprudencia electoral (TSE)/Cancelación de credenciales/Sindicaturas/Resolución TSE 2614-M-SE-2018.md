@@ -68,7 +68,7 @@ e) Cometer cualquier acción sancionada por la ley con la pérdida del cargo par
 
 f) Renunciar voluntariamente a su puesto.".
 
-"ARTÁCULO 24.- Serán causas de pérdida de la credencial de regidor:
+"ARTÍCULO 24.- Serán causas de pérdida de la credencial de regidor:
 
 a) La pérdida de un requisito o adolecer de un impedimento, según lo dispuesto en los artículos 22 y 23 de este código.
 
