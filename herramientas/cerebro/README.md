@@ -4,7 +4,8 @@
 
 ## Estado (24 de diciembre de 2026)
 
-- **`cerebro_docs`** (18.658 documentos): metadatos y extracto.
+- **`cerebro_docs`** (18.658 documentos): metadatos.
+- **`cerebro_extractos`**: los extractos (primeros 700 caracteres), en bloques de 64 para que se compriman juntos. `cerebro_docs.ext` = bloque × 64 + posición. Se siguen pidiendo como `extracto` (`select=ruta,extracto` o `d.extracto`): lo resuelve la función `extracto(cerebro_docs)`. Los recién cargados quedan en `extracto_nuevo` hasta `cerebro_consolidar()`.
 - **`cerebro_docs_vec`**: el vector de cada documento (EmbeddingGemma 2, 256 dimensiones) en 1 byte por dimensión (`q`) y su signo en 1 bit (`b`).
 - **`cerebro_terminos`**: las 65.536 palabras más frecuentes (`es_muni`), con su número `n` (fijo, no cambiarlo), en cuántos documentos están (`ndoc`) y en cuáles: `docs` es una lista (`id` del documento menos 32.768, en 2 bytes) y `mapa`, para las muy frecuentes, un bit por documento. Cada palabra usa una de las dos formas.
 - **`cerebro_raras`**: las palabras sin número, por su `hashtextextended(palabra, 0)`, en 1.024 cajones (`hash & 1023`): `h` el hash y `d` el documento.
@@ -14,7 +15,7 @@
 - **`cerebro_frag`** (189.903 pasajes): posición, `celda` (vecindario) y el vector guardado como diferencia con el centro de su vecindario: `radio` (tamaño por 20.000, en 2 bytes), `q` (1 byte por dimensión) y `b` (signos). La distancia es `1 + (centro <#> v) - radio / 20000 * (1 - (q <=> v))`, con `v` de norma 1. `cerebro_buscar_v5` revisa los 40 vecindarios más próximos, filtra 1.500 pasajes con `b` y mide esos con `q`.
 - **`cerebro_centros`**: los 400 centros. `cerebro_poner_emb2` asigna la celda y comprime cada pasaje nuevo. No modificar un centro: los pasajes de su vecindario dependen de él. `cerebro_frag` no tiene índice único por (`doc_id`, `orden`), para ahorrar espacio: los repetidos los evita `cerebro_poner_emb2`; no insertar pasajes por otra vía.
 - **Memoria:** la tarea `cerebro-en-memoria` (pg_cron, cada 20 minutos) mantiene cargados los pasajes y sus centros. En frío una búsqueda tardaba cerca de 1 segundo; en caliente, 0,2.
-- **Espacio:** 157,6 MB (24 de diciembre). Tope fijado por Edward: 196 MB; el plan gratuito da 500. El 24 de diciembre las palabras bajaron de 50 a unos 15 MB, con resultados idénticos en 65.536 palabras y en los 173 subtemas. Los reglamentos municipales no tienen pasajes: serían 79.450 y unos 32 MB más.
+- **Espacio:** 149 MB (24 de diciembre). Medido y descartado: menos bits por vector (con 4 bits se pierde el 13 % de los 24 mejores pasajes; con 6, el 4 %) y agrupar los pasajes de 26 en 26 (ahorra unos 11 MB, pero esa parte de la búsqueda pasa de 31 a 150 ms). Tope fijado por Edward: 196 MB; el plan gratuito da 500. El 24 de diciembre las palabras bajaron de 50 a unos 15 MB, con resultados idénticos en 65.536 palabras y en los 173 subtemas. Los reglamentos municipales no tienen pasajes: serían 79.450 y unos 32 MB más.
 
 ## Consultar
 
