@@ -2,16 +2,16 @@
 
 Índice de búsqueda del acervo en Supabase. No guarda el texto completo: guarda metadatos, un extracto, el índice de palabras y los vectores. El texto se lee en GitHub con la ruta.
 
-## Estado (23 de diciembre de 2026)
+## Estado (24 de diciembre de 2026)
 
 - **`cerebro_docs`** (18.658 documentos): metadatos y extracto.
 - **`cerebro_docs_vec`**: el vector de cada documento (EmbeddingGemma 2, 256 dimensiones) en 1 byte por dimensión (`q`) y su signo en 1 bit (`b`).
-- **`cerebro_palabras`**: las palabras de cada documento (`es_muni`) como números. `comunes` lleva el número de `cerebro_terminos.n`; `raras`, el `hashtextextended(palabra, 0)` de las que no tienen número. Se consultan con `cerebro_docs_con(array[...])`, que usa `cerebro_palabras_idx`. La columna `relleno` obliga a guardar las listas aparte y mantiene pequeño el índice: no quitarla.
+- **`cerebro_palabras`**: las palabras de cada documento (`es_muni`) como números. `comunes` lleva los números de `cerebro_terminos.n`, comprimidos: guarda la diferencia de cada uno con el anterior en 1 a 3 bytes (`cerebro_cerrar` comprime y `cerebro_abrir` recupera la lista exacta; el índice usa `cerebro_abrir(comunes)`); `raras`, el `hashtextextended(palabra, 0)` de las que no tienen número. Se consultan con `cerebro_docs_con(array[...])`, que usa `cerebro_palabras_idx`. La columna `relleno` obliga a guardar las listas aparte y mantiene pequeño el índice: no quitarla.
 - **`cerebro_frag`** (189.903 pasajes): posición, `celda` (vecindario) y el vector guardado como diferencia con el centro de su vecindario: `radio` (tamaño por 20.000, en 2 bytes), `q` (1 byte por dimensión) y `b` (signos). La distancia es `1 + (centro <#> v) - radio / 20000 * (1 - (q <=> v))`, con `v` de norma 1. `cerebro_buscar_v5` revisa los 40 vecindarios más próximos, filtra 1.500 pasajes con `b` y mide esos con `q`.
-- **`cerebro_centros`**: los 400 centros. `cerebro_poner_emb2` asigna la celda y comprime cada pasaje nuevo. No modificar un centro: los pasajes de su vecindario dependen de él.
+- **`cerebro_centros`**: los 400 centros. `cerebro_poner_emb2` asigna la celda y comprime cada pasaje nuevo. No modificar un centro: los pasajes de su vecindario dependen de él. `cerebro_frag` no tiene índice único por (`doc_id`, `orden`), para ahorrar espacio: los repetidos los evita `cerebro_poner_emb2`; no insertar pasajes por otra vía.
 - **`cerebro_terminos`**: las 65.536 palabras más frecuentes, con su número `n` (fijo, no cambiarlo) y en cuántos documentos están. `cerebro_refrescar_terminos()` recuenta los domingos; las demás palabras se cuentan en el momento.
 - **Memoria:** la tarea `cerebro-en-memoria` (pg_cron, cada 20 minutos) mantiene cargados los pasajes y sus centros. En frío una búsqueda tardaba cerca de 1 segundo; en caliente, 0,2.
-- **Espacio:** 211 MB de los 500 del plan gratuito (tablas compactadas el 23 de diciembre). Los reglamentos municipales no tienen pasajes: serían 79.450 y unos 32 MB más.
+- **Espacio:** 194 MB de los 500 del plan gratuito. Tope fijado por Edward: 196 MB. El índice `cerebro_palabras_idx` conviene construirlo con `maintenance_work_mem = '64MB'` (tarda un minuto; con 128 MB queda más grande). Los reglamentos municipales no tienen pasajes: serían 79.450 y unos 32 MB más.
 
 ## Consultar
 
