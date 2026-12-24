@@ -1,0 +1,65 @@
+---
+numero: "2017-000502"
+nombre: "Tribunal Contencioso Administrativo Sección III, N.° 502-2017"
+ente_emisor: "Tribunal Contencioso Administrativo Sección III"
+tipo: "Sentencia"
+fecha: "2017-11-29"
+hora: "09:55"
+expediente: "160037851027CA"
+clase: "Apelación Municipal"
+redactor: "Jorge Leiva Poveda"
+materia: "Municipal (Jerarquía impropia municipal)"
+serie: "Licencias comerciales"
+resultado: "Sin lugar (se rechaza o confirma)"
+municipalidad: "San José"
+descriptores: ""
+enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-730978"
+descargado: "2026-12-16"
+fuente: "NexusPJ (Poder Judicial)"
+fondo: "Veto y recursos contra acuerdos; Alcaldía; Legalidad, reglamentos y procedimiento"
+sentido_del_fallo: "Sin lugar"
+ratio: "La Sala Constitucional ya avaló la cancelación de la patente estacionaria y no hay alegatos nuevos de legalidad."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
+---
+# Resolución N.° 502-2017 — Tribunal Contencioso Administrativo Sección III
+
+Tribunal Contencioso Administrativo,
+II Circuito Judicial de San José, Dirección04
+Central 2545-00-03 Fax 2545-00-33
+Correo Electrónico ...01
+__________________________________________________________________
+EXPEDIENTE: 16-003785-1027-CA.
+ASUNTO: Apelación Municipal.
+RECURRENTE: Nombre16034 .
+RECURRIDO: Municipalidad de San José.
+
+No. 502-2017
+TRIBUNAL CONTENCIOSO ADMINISTRATIVO. SECCIÓN TERCERA, ANEXO A DEL II CIRCUITO JUDICIAL DE SAN JOSÉ. Goicoechea, a las nueve horas cincuenta y cinco minutos del veintinueve de noviembre de dos mil diecisiete.-
+Conoce este Tribunal en condición de contralor no jerárquico de legalidad, del recurso de apelación presentado por Nombre16034 , portador de la cédula CED82280, en contra del oficio ALCALDÍA-01224-2016, de fecha 20 de abril de 2016, emitido por parte de la Alcaldía Municipal de San José.
+Redacta el juez Leiva Poveda.
+Considerando.
+I.- Hechos probados: Para una correcta resolución del presente asunto, se tiene por demostrado lo siguiente: 1) Que mediante oficio DSCPM-PCNM-254-2016, de fecha 17 de febrero de 2016, el Proceso de Control de la Normativa Municipal notificó a la recurrente: " identifican claramente la participación activa del señor Nombre16035 , cédula Placa18582, en un escándalo en el sector de Dirección12515 , faltando claramente a lo dispuesto en el artículo 5 inciso D, del Reglamento de la Ley 6587, por lo tanto se le indica que a partir del recibido del presente oficio el permiso concedido al señor Nombre16035 bajo el CSCPM-PCNM-242-2016, queda sin efecto por lo que el señor Nombre16035 ya no cuenta con autorización para atender su puesto de venta " (ver folio 17 del expediente); 2) Que mediante oficio DSCPM-PCNM-255-2016, de fecha 17 de febrero de 2016, el Proceso de Control de la Normativa Municipal notificó a la recurrente:
+" Segundo: Que en el mismo acto las señora Nombre105533 , Gina Martínez Pineda y Nombre16038 a viva voz delante de todos los presentes en el lugar y según detalla en el Parte Policial 82762 las mismas indicaron tener alquilado el puesto de venta, por lo que con dicha actitud su persona infringe el artículo 5 inciso C del Reglamento de la Ley 6587, el cual cita: Artículo 5°- Las licencias municipales caducarán
+Cuando se compruebe que se ha transferido el derecho a otra persona en cualquier forma, o que el concesionario no atienda el puesto personalmente.
+Tercero Que según se desprende de la denuncia interpuesta por la señora Nombre105533 , su persona le tenía alquilado el puesto de venta e incluso manifiesta que el problema ocurrido el día 15 de febrero del presente año en su puesto de venta, se dio en razón de que solo le dio al señor Nombre16035 la suma de 10.000 colones de alquiler del puesto de venta y que por ese motivo su colaborador autorizado inició el escándalo y les gritó que desocuparan el chinamo, que si no podían pagar lo tenían que desocupar. " (ver folios 18 y 19 del expediente);
+3) Que inconforme con los oficios DSCPM-PCNM-254-2016 y DSCPM-PCNM-255-2016, ambos de fecha 17 de febrero de 2016, el recurrente interpuso recursos de revocatoria con apelación en subsidio (ver folio 63 del expediente); 4) Que mediante oficio DSCPM-PCNM-281-2016, de fecha 25 de febrero de 2016, el Proceso de Control de Normativa Municipal rechazó el recurso de revocatoria interpuesto (ver folio 70 del expediente); 5) Que el día 19 de abril de 2016 el recurrente presentó un escrito ante el Concejo Municipal de San José alegando la nulidad de los oficios DSCPM-PCNM-254-2016 y DSCPM-PCNM-255-2016, ambos de fecha 17 de febrero de 2016 (ver folio 144 del expediente); 6) Que mediante resolución 3958-2016 la Sala Constitucional de la Corte Suprema de Justicia, declaró sin lugar el recurso de amparo interpuesto por el impugnante en contra de los oficios DSCPM-PCNM-254 y DSCPM-PCNM-255-2016, ambos de fecha 17 de febrero de 2016; 7) Que mediante oficio ALCALDÍA-01224-2016, de fecha 20 de abril de 2016, la Alcaldía Municipal rechazó el recurso de apelación interpuesto indicando que el tema ya había sido objeto de análisis por parte de la Sala Constitucional en el voto 3958-2016 (ver folio 135 del expediente); 8) Que el día 29 de abril de 2016, el Concejo Municipal remitió a la Alcaldía Municipal el escrito de nulidad de los oficios DSCPM-PCNM-254-2016 y DSCPM-PCNM-255-2016, presentado por el aquí impugnante (ver folio 147 del expediente), y; 9) Que inconforme con lo resuelto por parte de la Alcaldía Municipal en el oficio ALCALDÍA-01224-2016, de fecha 20 de abril de 2016, el impugnante Nombre16034 interpuso recurso de apelación para ante este Tribunal (ver expediente digital en el sistema electrónico de este Despacho).
+II.- De la existencia de cosa juzgada constitucional en el caso concreto: Como ha quedado acreditado en el elenco de hechos ofrecido en el considerando anterior, se tiene que en contra de los oficios DSCPM-PCNM-254-2016, y DSCPM-PCNM-255-2016, ambos de fecha 17 de febrero de 2016, la parte recurrente interpuso un recurso de amparo el cual fue resuelto mediante voto 3958-2016 de la Sala Constitucional de la Corte Suprema de Justicia. En dicho voto la Sala Constitucional analizó y resolvió la existencia de violaciones al debido proceso, derecho que es la base de la violación que discute el recurrente ante esta Cámara. Sobre la lesión a este Derecho el Tribunal Constitucional consideró:
+"III.- Sobre el fondo. Después de analizar los elementos probatorios aportados, este Tribunal verifica que no ha existido violación al derecho de defensa de la recurrente o del amparado. Lo anterior, porque en el informe rendido por la representante de la autoridad recurrida -que se tiene por dado bajo fe de juramento con las consecuencias, incluso penales, previstas en el artículo 44 de la Ley que rige esta Jurisdicción- y la prueba aportada para la resolución del asunto, ha sido debidamente acreditado que a la recurrente así como a su hijo –el aquí amparado- sé les otorgó las garantías del debido proceso previo a la cancelación de su patente estacionario. Así, se constata que se le comunicó el parte policial correspondiente, en donde se mencionaban las denuncias realizadas ante el establecimiento comercial, además de que se le otorgó la resolución administrativa debidamente fundamentada en donde se revocó la patente, además de que se le dio la posibilidad de presentar los respectivos recursos, derecho que la recurrente ejerció al presente un recurso de revocatoria con apelación en subsidio. Por consiguiente, este Tribunal no encuentra violación alguna al debido proceso. Por ende, el presente asunto debe ser declarado sin lugar. Ahora bien, es menester indicar que corresponde a las Municipalidades —y no a este Tribunal— dar permisos de uso a las personas que tengan el deseo de dedicarse al comercio por medio de ventas ambulantes o estacionarias en aceras públicas, parques y otros espacios, en el entendido de que, para trabajar, los beneficiados deben respetar las disposiciones que regulan la actividad comercial a desarrollar, sin que las actuaciones de la Administración tendentes a poner a derecho cualquier irregularidad que se dé en su ejercicio coarte las libertades de comercio o de trabajo. En este sentido, el permiso de uso que se otorga respecto de un bien demanial —como ocurre en este caso— es un acto jurídico unilateral que dicta la Administración, en el ejercicio de sus funciones, y lo que se pone en manos del particular es el dominio útil del bien, reservándose siempre el Estado el dominio directo sobre la cosa. Por lo anterior, la precariedad de todo derecho o permiso de uso es consustancial a la figura y alude a la posibilidad de que la Administración, en cualquier momento, lo revoque o disponga la reubicación del lugar en que se ejerce el permiso ya sea por la necesidad del Estado de ocupar plenamente el bien, por construcción de una obra pública o por razones de seguridad, higiene o estética; todo ello en la medida que si llega a existir una contraposición de intereses entre el fin del bien y el permiso otorgado, debe prevalecer el uso natural de la cosa pública (véase sentencia número 2006-005431). En consecuencia, el hecho de la patente de la amparada fuera cancelada por razones que ésta no comparte, en sí mismo, no violenta sus derechos fundamentales. Por consiguiente, la inconformidad que ésta pueda albergar con esa decisión no puede ser discutida en esta sede por involucrar aspectos de legalidad ordinaria (véase sentencia número 04803-11). En virtud de lo expuesto, lo que corresponde es declarar sin lugar el recurso."
+Amén de los aspectos relativos al Derecho al Debido Proceso se debe destacar que en el recurso para ante este Tribunal la parte impugnante señaló que la Alcaldía Municipal omitió resolver reproches que le fueron traslados, y que fueron presentados ante el Concejo Municipal. En razón de lo anterior, este Tribunal entiende necesario hacer dos precisiones. En primer término de la revisión de los autos se tiene que el citado escrito fue recibido por la Alcaldía Municipal con posterioridad a la fecha en que fue emitido el oficio cuya impugnación aquí es revisada, razón por la cual no fue posible que estos alegatos fueran atendidos en el oficio recurrido. En segundo término se debe señalar que tanto en dicha impugnación como en el recurso de apelación presentado para ante este Tribunal, los alegatos esgrimidos son similares a los planteados respecto de los oficios DSCPM-PCNM-254-2016, y DSCPM-PCNM-255-2016, y que ya fueron atendidos por la Sala Constitucional, no existiendo aspecto novedosos de legalidad ordinaria que puedan ser considerados por este Tribunal. La única excepción a la afirmación anterior, radica en la existencia de un alegato que no fue presentado al recurrir los oficios recién mencionados, a saber, la existencia de una supuesta violación al Principio de Paralelismo de las Formas. Sobre este particular considera esta Cámara necesario recordar que la vía de supresión del permiso otorgado al apelante fue analizado y avalado por la Sala Constitucional, pronunciamiento que también resuelve este extremo del recurso. En consecuencia resulta indefectible para este Tribunal declarar sin lugar el recurso de apelación presentado.
+IV.- De la apertura de la sede judicial y del agotamiento de la vía: Respecto a la naturaleza del recurso ante esta Sección del Tribunal, esta Cámara ha señalado: “La Sección Tercera del Tribunal Contencioso Administrativo (en su condición de órgano del Estado), ejerce lo que la doctrina patria ha denominado Potestad de Control sobre actos, la cual es una de las diversas potestades que conforman la tutela administrativa, que el Estado como ente público mayor ejerce sobre las Municipalidades en su condición de entes públicos menores (En esta dirección a manera de ilustración ver Tratado de Derecho Administrativo, Jinesta Lobo, Nombre43, tomo I, 2 ed., 2009. pág.s 86 y 90). El ámbito de competencia de este Tribunal se limita a la revisión de la legalidad de actos administrativos emanados del gobierno municipal.” (Voto 292-2015). Con base en lo anterior, y sin entrar por el momento en la distinción de la “ Tutela Administrativa ” a cargo de esta Sección del Tribunal, respecto del instituto de la “ Autotutela Reduplicativa ” también conocida como “ Autotutela a la segunda potencia ”, se tiene que con la emisión de esta resolución queda abierta la sede contencioso administrativa, en caso de que alguna de las partes del procedimiento que se considere agraviada por lo resuelto, desee acudir a dicha jurisdicción.
+Por Tanto.
+Se declara sin lugar el recurso de apelación interpuesto y en consecuencia se confirma la resolución recurrida. Se da por agotada la vía administrativa.
+Evelyn Solano Ulloa
+Jorge Leiva Poveda Juan Luis Giusti Soto
+EXPEDIENTE: 16-003785-1027-CA.
+ASUNTO: Apelación Municipal.
+RECURRENTE: Nombre16034 .
+RECURRIDO: Municipalidad de San José.
+
+Documento firmado por:
+JORGE LEIVA POVEDA, JUEZ/A DECISOR/A
+EVELYN SOLANO ULLOA, JUEZ/A DECISOR/A
+JUAN LUIS GIUSTI SOTO, JUEZ/A DECISOR/A
+
+Exp. Placa18583 Voto 502-2017 Pág. 2 de 8.
