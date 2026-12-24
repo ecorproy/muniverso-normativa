@@ -1,0 +1,85 @@
+{
+ "0464-1998": {
+  "fecha": "1998-04-21",
+  "hora": "09:25"
+ },
+ "0487-1998": {
+  "serie": "Cancelación de credenciales",
+  "causal": "Faltas a la probidad (gestión de la Contraloría)"
+ },
+ "0633-1998": {
+  "serie": "Cancelación de credenciales",
+  "causal": "Faltas a la probidad (gestión de la Contraloría)",
+  "resultado": "Rechazada"
+ },
+ "0643-1999": {
+  "cargo": "Sindicaturas"
+ },
+ "0744-BIS-1998": {
+  "cargo": "Regidurías"
+ },
+ "0808-1997": {
+  "fecha": "",
+  "causal": "Cambio de domicilio"
+ },
+ "0838-1997": {
+  "causal": "Ausencias injustificadas"
+ },
+ "1304-1996": {
+  "fecha": "1996-11-29",
+  "hora": "09:50",
+  "causal": "Faltas a la probidad (gestión de la Contraloría)",
+  "resultado": "Se cancela la credencial"
+ },
+ "1335-1996": {
+  "serie": "Recursos contra resoluciones del TSE",
+  "cargo": "Regidurías",
+  "causal": "",
+  "municipalidad": "Montes de Oca"
+ },
+ "2629-1999": {
+  "resultado": "Remisión a otra autoridad"
+ },
+ "2253-E6-2011": {
+  "causal": "Incompatibilidad o prohibición"
+ },
+ "1475-M-2008": {
+  "causal": "Denuncia de parte por faltas en el cargo"
+ },
+ "5758-E6-SE-2017": {
+  "causal": "Denuncia de parte por faltas en el cargo"
+ },
+ "4012-E7-2015": {
+  "cargo": "Varios cargos",
+  "municipalidad": "",
+  "causal": "Faltas a la probidad (gestión de la Contraloría)"
+ },
+ "4497-E1-2018": {
+  "cargo": "Intendencias"
+ },
+ "2382-E-2002": {
+  "municipalidad": ""
+ },
+ "1810-E-2002": {
+  "cargo": "Alcaldías"
+ },
+ "1943-E-2002": {
+  "cargo": "Regidurías",
+  "municipalidad": "San José"
+ },
+ "10280-E3-2023": {
+  "municipalidad": "Alajuela"
+ },
+ "10128-E3-2023": {
+  "cargo": "Sindicaturas"
+ },
+ "10008-E3-2023": {
+  "cargo": "Sindicaturas"
+ },
+ "0668-E6-SE-2018": {
+  "municipalidad": "Grecia"
+ },
+ "1377-E6-2018": {
+  "organo": "Pleno"
+ }
+}

@@ -12,7 +12,7 @@ Todo sale del texto de la resolución (encabezado, asunto, «Por tanto»); nada 
 Uso: archivista.py              reclasifica todo y rehace los catálogos (README.md de cada colección)
      archivista.py --catalogos  solo rehace los catálogos
 """
-import collections, datetime, pathlib, re, sys
+import collections, datetime, json, pathlib, re, sys
 
 try:
     import ftfy
@@ -51,7 +51,8 @@ def reparar(t, vocab=None):
     t = re.sub(r"(\w*)Ã[\ufffd\x81\x8d\x8f\x90\x9d](\w*)", lambda m: m.group(1) + perdido(m) + m.group(2), t)
     if ftfy:
         t = ftfy.fix_text(t, unescape_html=False, fix_line_breaks=False)
-    return t.replace("\u00c2\u00a0", " ").replace("Â°", "°").replace("Âº", "º")
+    # «Â» suelta: resto de un espacio duro mal leído (no es letra del español).
+    return re.sub(r"Â(?=\s|$)", "", t.replace("\u00c2\u00a0", " ").replace("Â°", "°").replace("Âº", "º"))
 
 
 # ---------------------------------------------------------------- tildes separadas de la palabra
@@ -299,6 +300,18 @@ def resultado_tse(pt):
     return "Otro"
 
 
+def fichas_revisadas():
+    """Datos de ficha corregidos a mano tras leer la resolución; mandan sobre lo que deduce el programa."""
+    global _REVISADAS
+    if _REVISADAS is None:
+        p = RAIZ / "herramientas" / "tse_fichas_revisadas.json"
+        _REVISADAS = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+    return _REVISADAS
+
+
+_REVISADAS = None
+
+
 def ficha_tse(cuerpo, codigo):
     lineas = [l.strip() for l in cuerpo.split("\n") if l.strip() and not l.startswith("#")]
     asunto = ""
@@ -317,11 +330,13 @@ def ficha_tse(cuerpo, codigo):
         sub = cargo(asunto, pt[:300])
     fecha, hora = fecha_hora(cuerpo)
     organo = "Sección Especializada" if re.search(r"SECCI[OÓ]N ESPECIALIZADA", cuerpo[:600], re.I) else "Pleno"
-    return {
+    ficha = {
         "serie": serie, "cargo": sub or "Varios cargos", "causal": causal(serie, asunto, pt, cuerpo), "resultado": resultado_tse(pt),
         "municipalidad": municipalidad(asunto, pt, cuerpo[:5000]), "organo": organo, "fecha": fecha, "hora": hora,
         "asunto": asunto, "por_tanto": pt[:400],
     }
+    ficha.update(fichas_revisadas().get(codigo, {}))
+    return ficha
 
 
 def archivar_tse(codigo, enlace, cuerpo, descargado=None):

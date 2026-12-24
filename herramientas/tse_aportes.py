@@ -46,11 +46,10 @@ def main():
             md = a.get("contenido", "")
             cab, _, cuerpo = md.partition("\n---\n") if md.startswith("---") else ("", "", "")
             enlace = re.search(r'enlace:\s*"(https://(?:www\.)?tse\.go\.cr/juris/[^"]+)"', cab)
-            m = T.CODIGO.search(enlace.group(1)) if enlace else None
-            if not (enlace and m and 'Tribunal Supremo de Elecciones' in cab and "TRIBUNAL SUPREMO DE ELECCIONES" in cuerpo.upper()):
+            codigo = T.codigo_de_enlace(enlace.group(1)) if enlace else None
+            if not (enlace and codigo and 'Tribunal Supremo de Elecciones' in cab and "TRIBUNAL SUPREMO DE ELECCIONES" in cuerpo.upper()):
                 rechazadas += 1
                 continue
-            codigo = T.codigo_canonico(*m.groups())
             texto = A.reparar(cuerpo.strip())
             asu = T.asunto(texto)
             temas = T.clasificar(texto, asu)
@@ -59,7 +58,8 @@ def main():
             rastreo["intentos"].pop(codigo, None)
             # Ni municipal ni de los temas: no se publica ni se siguen sus citas. Las electorales que tratan de alcaldías,
             # concejos o municipalidades (veda publicitaria del art. 142, opiniones consultivas) sí son municipales.
-            if not temas and "-M" not in codigo and not re.search(r"(?i)municipal|alcald|concejo", texto[:4000]):
+            # Las E10 (liquidación de gastos de los partidos) nunca lo son.
+            if "-E10-" in codigo or (not temas and "-M" not in codigo and not re.search(r"(?i)municipal|alcald|concejo", texto[:4000])):
                 rastreo["vistos"][codigo] = "otro tema"
                 continue
             # El archivista la describe (serie, cargo, causal, resultado, municipalidad, fecha) y la pone en su lugar.

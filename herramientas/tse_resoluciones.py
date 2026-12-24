@@ -43,6 +43,9 @@ TEMAS = [
 DE_CARGO = re.compile(r"credencial|amparo|cancelaci|anulaci|ejercicio del cargo|renuncia|sustituci|consulta|interpretaci|nulidad")
 
 CODIGO = re.compile(r"\b(\d{1,5})-(M|E\d?)(-SE)?-((?:19|20)\d{2})\b")
+# Nombre del archivo en el sitio del TSE: admite también las de 1996 a 1999, sin letra («0464-1998»), las «bis», las E10 y E11
+# y nombres con descuidos («0927-M -2008», «1475-M-2008l»). Solo para enlaces: en el texto, «1234-1998» puede ser un oficio.
+ARCHIVO = re.compile(r"(\d{1,5})(?:-(BIS))?(?:-(M|E\d{0,2}))?(-SE)?-((?:19|20)\d{2})[a-z]?", re.I)
 
 
 def norm(s):
@@ -51,6 +54,20 @@ def norm(s):
 
 def codigo_canonico(n, letra, se, anio):
     return f"{int(n):04d}-{letra}{se or ''}-{anio}"
+
+
+def codigo_de_enlace(url):
+    """Código canónico de la resolución según el nombre de su archivo; None si no es una resolución del TSE
+    (p. ej. «SSC-13270-2019», que es de la Sala Constitucional)."""
+    nombre = urllib.parse.unquote(url.split("?")[0].rsplit("/", 1)[-1]).rsplit(".", 1)[0]
+    m = CODIGO.search(nombre)
+    if m:
+        return codigo_canonico(*m.groups())
+    m = ARCHIVO.fullmatch(re.sub(r"\s+", "", nombre))
+    if not m:
+        return None
+    n, bis, letra, se, anio = m.groups()
+    return "-".join([f"{int(n):04d}"] + [x.strip("-").upper() for x in (bis, letra, se) if x] + [anio])
 
 
 def urls(codigo, conocidas=None):
