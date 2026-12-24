@@ -5,7 +5,7 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 2274 · actualizado 2026-12-24
+Total: 2288 · actualizado 2026-12-24
 
 ### Veto municipal (462)
 
@@ -474,7 +474,7 @@ Total: 2274 · actualizado 2026-12-24
 | [TCA Sección III 6732-1997](Veto%20municipal/TCA%20Sección%20III%206732-1997.md) | 1997-07-04 | Montes de Oca | Con lugar (se acoge) | 970001610015CA |
 | [TCA Sección III 5550-1996](Veto%20municipal/TCA%20Sección%20III%205550-1996.md) | 1996-07-04 | Cartago | Con lugar (se acoge) | 950008320161CA |
 
-### Apelación contra acuerdos del Concejo (583)
+### Apelación contra acuerdos del Concejo (589)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
@@ -508,7 +508,9 @@ Total: 2274 · actualizado 2026-12-24
 | [TCA 6839-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%206839-2025.md) | 2025-07-09 | Grecia | Sin lugar (se rechaza o confirma) | 250029691027CA |
 | [TCA 6454-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%206454-2025.md) | 2025-06-30 | Goicoechea | Sin lugar (se rechaza o confirma) | 220045761027CA |
 | [TCA 6324-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%206324-2025.md) | 2025-06-26 |  | Rechazo de plano | 240068301027CA |
+| [TCA 5716-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%205716-2025.md) | 2025-06-11 | Alajuela | Con lugar (se acoge) | 250036971027CA |
 | [TCA 4085-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%204085-2025.md) | 2025-04-30 | Oreamuno | Rechazo de plano | 250000291027CA |
+| [TCA 4098-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%204098-2025.md) | 2025-04-30 | Moravia | Rechazo de plano | 240083381027CA |
 | [TCA 3101-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%203101-2025.md) | 2025-03-31 |  | Sin lugar (se rechaza o confirma) | 230060771027CA |
 | [TCA 1188-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%201188-2025.md) | 2025-02-13 |  | Otro | 210002870641LA |
 | [TCA 263-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20263-2025.md) | 2025-01-17 | Oreamuno | Sin lugar (se rechaza o confirma) | 250000291027CA |
@@ -516,12 +518,14 @@ Total: 2274 · actualizado 2026-12-24
 | [TCA 9590-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%209590-2024.md) | 2024-12-17 | Curridabat | Sin lugar (se rechaza o confirma) | 240020701027CA |
 | [TCA 8291-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%208291-2024.md) | 2024-11-14 |  | Sin lugar (se rechaza o confirma) | 220055621027CA |
 | [TCA 6994-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%206994-2024.md) | 2024-10-11 | Zarcero | Con lugar (se acoge) | 240063331027CA |
+| [TCA 6922-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%206922-2024.md) | 2024-10-10 | Desamparados | Con lugar (se acoge) | 240047831027CA |
 | [TCA 6951-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%206951-2024.md) | 2024-10-10 | Zarcero | Sin lugar (se rechaza o confirma) | 240063331027CA |
 | [TCA 6733-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%206733-2024.md) | 2024-10-04 | San Carlos | Otro | 240037451027CA |
 | [TCA 5892-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%205892-2024.md) | 2024-09-06 | Mora | Inadmisible | 230062621027CA |
 | [TCA 5181-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%205181-2024.md) | 2024-08-12 | Osa | Con lugar (se acoge) | 230037421027CA |
 | [TCA 4938-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%204938-2024.md) | 2024-08-01 |  | Otro | 240044781027CA |
 | [TCA 4419-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%204419-2024.md) | 2024-07-09 | Santo Domingo | Sin lugar (se rechaza o confirma) | 220069511027CA |
+| [TCA 4295-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%204295-2024.md) | 2024-07-03 | Paquera | Con lugar (se acoge) | 220012671027CA |
 | [TCA 3827-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%203827-2024.md) | 2024-06-14 | Limón | Con lugar (se acoge) | 240015621027CA |
 | [TCA 3069-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%203069-2024.md) | 2024-05-10 | Upala | Inadmisible | 230059411027CA |
 | [TCA 2155-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%202155-2024.md) | 2024-04-03 | Alajuela | Con lugar (se acoge) | 230024091027CA |
@@ -577,6 +581,7 @@ Total: 2274 · actualizado 2026-12-24
 | [TCA Sección III 307-2022](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20307-2022.md) | 2022-07-05 | Grecia | Con lugar (se acoge) | 200017581027CA |
 | [TCA Sección III 293-2022](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20293-2022.md) | 2022-06-30 | La Unión | Inadmisible | 180055221027CA |
 | [TCA Sección III 279-2022](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20279-2022.md) | 2022-06-30 | Alajuela | Con lugar (se acoge) | 210082121027CA |
+| [TCA Sección III 223-2022](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20223-2022.md) | 2022-05-24 | Grecia | Inadmisible | 220022011027CA |
 | [TCA Sección III 220-2022](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20220-2022.md) | 2022-05-20 | Oreamuno | Inadmisible | 210014011027CA |
 | [TCA Sección III 209-2022](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20209-2022.md) | 2022-05-09 | Parrita | Inadmisible | 210075931027CA |
 | [TCA Sección III 205-2022](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20205-2022.md) | 2022-05-05 | Parrita | Inadmisible | 210075921027CA |
@@ -827,6 +832,7 @@ Total: 2274 · actualizado 2026-12-24
 | [TCA Sección III 187-2013](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20187-2013.md) | 2013-05-09 | Esparza | Mal elevado | 130017021027CA |
 | [TCA Sección III 176-2013](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20176-2013.md) | 2013-04-30 | Osa | Otro | 120015271027CA |
 | [TCA Sección III 175-2013](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20175-2013.md) | 2013-04-30 | Coto Brus | Sin lugar (se rechaza o confirma) | 120002481027CA |
+| [TCA Sección III 135-2013](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20135-2013.md) | 2013-04-04 | Naranjo | Inadmisible | 120033201027CA |
 | [TCA Sección II 75-2013](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20II%2075-2013.md) | 2013-03-27 |  | Otro | 050003440163CA |
 | [TCA Sección II 53-2013](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20II%2053-2013.md) | 2013-03-15 |  | Con lugar (se acoge) | 040000100163CA |
 | [TCA Sección III 96-2013](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%2096-2013.md) | 2013-03-08 | Quepos | Con lugar (se acoge) | 110020411027CA |
@@ -1743,7 +1749,7 @@ Total: 2274 · actualizado 2026-12-24
 | [TCA Sección III 3151-1994](Apelación%20por%20inadmisión/TCA%20Sección%20III%203151-1994.md) | 1994-11-08 | Parrita | Con lugar (se acoge) | 940009590161CA |
 | [TCA Sección III 2667-1994](Apelación%20por%20inadmisión/TCA%20Sección%20III%202667-1994.md) | 1994-06-28 | San Pablo | Sin lugar (se rechaza o confirma) | 940005500161CA |
 
-### Jerarquía impropia municipal (425)
+### Jerarquía impropia municipal (433)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Expediente |
 |---|---|---|---|---|
@@ -1802,12 +1808,17 @@ Total: 2274 · actualizado 2026-12-24
 | [TCA 7707-2025](Jerarquía%20impropia%20municipal/TCA%207707-2025.md) | 2025-07-31 | Curridabat | Otro | 220022921027CA |
 | [TCA 6828-2025](Jerarquía%20impropia%20municipal/TCA%206828-2025.md) | 2025-07-09 | Alajuela | Otro | 250040601027CA |
 | [TCA 6696-2025](Jerarquía%20impropia%20municipal/TCA%206696-2025.md) | 2025-07-07 | Grecia | Otro | 250041181027CA |
+| [TCA 6079-2025](Jerarquía%20impropia%20municipal/TCA%206079-2025.md) | 2025-06-19 |  | Otro | 250037761027CA |
 | [TCA 6063-2025](Jerarquía%20impropia%20municipal/TCA%206063-2025.md) | 2025-06-19 |  | Otro | 250034711027CA |
 | [TCA 5749-2025](Jerarquía%20impropia%20municipal/TCA%205749-2025.md) | 2025-06-11 | San Pablo | Con lugar (se acoge) | 250001441027CA |
 | [TCA 5070-2025](Jerarquía%20impropia%20municipal/TCA%205070-2025.md) | 2025-05-28 | Escazú | Otro | 250032231027CA |
+| [TCA 5069-2025](Jerarquía%20impropia%20municipal/TCA%205069-2025.md) | 2025-05-28 | Heredia | Otro | 250031221027CA |
+| [TCA 5071-2025](Jerarquía%20impropia%20municipal/TCA%205071-2025.md) | 2025-05-28 | Escazú | Otro | 250032131027CA |
+| [TCA 4376-2025](Jerarquía%20impropia%20municipal/TCA%204376-2025.md) | 2025-05-09 | Heredia | Otro | 250028511027CA |
 | [TCA 3848-2025](Jerarquía%20impropia%20municipal/TCA%203848-2025.md) | 2025-04-24 |  | Otro | 230020941027CA |
 | [TCA 3579-2025](Jerarquía%20impropia%20municipal/TCA%203579-2025.md) | 2025-04-09 | Escazú | Otro | 250013591027CA |
 | [TCA 3505-2025](Jerarquía%20impropia%20municipal/TCA%203505-2025.md) | 2025-04-08 | Nicoya | Rechazo de plano | 250015571027CA |
+| [TCA 3102-2025](Jerarquía%20impropia%20municipal/TCA%203102-2025.md) | 2025-03-31 | Santo Domingo | Rechazo de plano | 250014511027CA |
 | [TCA 2848-2025](Jerarquía%20impropia%20municipal/TCA%202848-2025.md) | 2025-03-21 | Quepos | Con lugar (se acoge) | 230025691027CA |
 | [TCA 2513-2025](Jerarquía%20impropia%20municipal/TCA%202513-2025.md) | 2025-03-12 |  | Otro | 240029571027CA |
 | [TCA 2511-2025](Jerarquía%20impropia%20municipal/TCA%202511-2025.md) | 2025-03-12 |  | Otro | 240040141027CA |
@@ -1826,6 +1837,7 @@ Total: 2274 · actualizado 2026-12-24
 | [TCA 218-2025](Jerarquía%20impropia%20municipal/TCA%20218-2025.md) | 2025-01-16 | Alajuela | Otro | 220050151027CA |
 | [TCA 9678-2024](Jerarquía%20impropia%20municipal/TCA%209678-2024.md) | 2024-12-19 | Garabito | Sin lugar (se rechaza o confirma) | 240036381027CA |
 | [TCA 8901-2024](Jerarquía%20impropia%20municipal/TCA%208901-2024.md) | 2024-11-28 | Barva | Sin lugar (se rechaza o confirma) | 150045601027CA |
+| [TCA 8672-2024](Jerarquía%20impropia%20municipal/TCA%208672-2024.md) | 2024-11-22 |  | Rechazo de plano | 240084071027CA |
 | [TCA 8606-2024](Jerarquía%20impropia%20municipal/TCA%208606-2024.md) | 2024-11-21 |  | Otro | 240079721027CA |
 | [TCA 8553-2024](Jerarquía%20impropia%20municipal/TCA%208553-2024.md) | 2024-11-20 | Barva | Otro | 240079091027CA |
 | [TCA 8271-2024](Jerarquía%20impropia%20municipal/TCA%208271-2024.md) | 2024-11-14 | Barva | Otro | 240079011027CA |
@@ -1994,6 +2006,7 @@ Total: 2274 · actualizado 2026-12-24
 | [TCA Sección III 564-2019](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20564-2019.md) | 2019-08-30 | Santa Bárbara | Otro | 190031201027CA |
 | [TCA 399-2019](Jerarquía%20impropia%20municipal/TCA%20399-2019.md) | 2019-07-31 | Alajuela | Con lugar: se acoge la caducidad del procedimiento y se tiene como no seguido | 18-011101-1027-CA |
 | [TCA Sección III 365-2019](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20365-2019.md) | 2019-07-24 | Garabito | Inadmisible | 180080151027CA |
+| [TCA Sección III 359-2019](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20359-2019.md) | 2019-07-11 | Quepos | Inadmisible | 180055211027CA |
 | [TCA Sección III 318-2019](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20318-2019.md) | 2019-06-26 | Paquera | Inadmisible | 170113031027CA |
 | [TCA 1093-2019](Jerarquía%20impropia%20municipal/TCA%201093-2019.md) | 2019-06-26 | Carrillo | Inadmisible | 180002730775LA |
 | [TCA 330-2019](Jerarquía%20impropia%20municipal/TCA%20330-2019.md) | 2019-06-25 | San José | Sin lugar (se rechaza o confirma) | 190013601027CA |
@@ -2144,6 +2157,7 @@ Total: 2274 · actualizado 2026-12-24
 | [TCA Sección III 250-2013](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20250-2013.md) | 2013-06-20 | Nicoya | Con lugar (se acoge) | 130009651027CA |
 | [TCA Sección III 236-2013](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20236-2013.md) | 2013-06-13 | Cartago | Archivo | 120032181027CA |
 | [TCA Sección III 204-2013](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20204-2013.md) | 2013-05-23 | Orotina | Inadmisible | 130016681027CA |
+| [TCA Sección III 42-2013](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%2042-2013.md) | 2013-02-08 | Heredia | Otro | 110045151027CA |
 | [TCA Sección III 421-2012](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20421-2012.md) | 2012-10-11 | San José | Con lugar (se acoge) | 120010561027CA |
 | [TCA Sección III 359-2012](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20359-2012.md) | 2012-10-03 |  | Sin lugar (se rechaza o confirma) | 120035161027CA |
 | [TCA Sección IV 98-2012](Jerarquía%20impropia%20municipal/TCA%20Sección%20IV%2098-2012.md) | 2012-09-27 | San Pablo | Con lugar (se acoge) | 100045691027CA |

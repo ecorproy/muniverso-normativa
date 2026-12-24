@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-580892"
 descargado: "2026-12-08"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Organización administrativa; Control interno, probidad y transparencia; Concejo Municipal"
+fondo: "Veto y recursos contra acuerdos; Organización administrativa; Concejo Municipal; Control interno, probidad y transparencia"
 
 ---
 # Resolución N.° 98-2013 — Tribunal Contencioso Administrativo Sección III
