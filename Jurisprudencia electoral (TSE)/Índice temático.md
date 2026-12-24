@@ -7,7 +7,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 |---|---|
 | Credenciales y cargos de elección popular | 363 |
 | Concejo Municipal | 237 |
-| Alcaldía | 128 |
+| Alcaldía | 129 |
 | Control interno, probidad y transparencia | 104 |
 | Partidos y procesos internos | 89 |
 | Paridad y participación política | 82 |
@@ -24,12 +24,12 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Desarrollo social, cultura y deporte | 4 |
 | Veda publicitaria y beligerancia | 3 |
 | Contabilidad, tesorería y patrimonio | 2 |
-| Veto y recursos contra acuerdos | 2 |
 | Código de Trabajo | 1 |
 | Tributación municipal | 1 |
 | Infraestructura vial y obra pública | 1 |
 | Gobierno digital y gestión documental | 1 |
 | Catastro, valoración y bienes inmuebles | 1 |
+| Veto y recursos contra acuerdos | 1 |
 
 ## Credenciales y cargos de elección popular (363)
 
@@ -637,7 +637,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0006-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200006-M-2001.md)
 - [Resolución TSE 0001-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200001-M-2001.md)
 
-## Alcaldía (128)
+## Alcaldía (129)
 
 - [Resolución TSE 9746-E1-2026](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%209746-E1-2026.md)
 - [Resolución TSE 9049-E1-2019](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%209049-E1-2019.md)
@@ -661,6 +661,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 6259-M-SE-2017](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%206259-M-SE-2017.md)
 - [Resolución TSE 6179-M-2010](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%206179-M-2010.md)
 - [Resolución TSE 6061-M-2010](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%206061-M-2010.md)
+- [Resolución TSE 5810-M-2017](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%205810-M-2017.md)
 - [Resolución TSE 5702-M-SE-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%205702-M-SE-2026.md)
 - [Resolución TSE 5593-M-2009](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%205593-M-2009.md)
 - [Resolución TSE 4814-E1-2025](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%204814-E1-2025.md)
@@ -1285,11 +1286,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 5066-E3-2021](Paridad%20de%20género/Resolución%20TSE%205066-E3-2021.md)
 - [Resolución TSE 2704-E2-2021](Otros%20asuntos%20municipales/Resolución%20TSE%202704-E2-2021.md)
 
-## Veto y recursos contra acuerdos (2)
-
-- [Resolución TSE 5810-M-2017](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%205810-M-2017.md)
-- [Resolución TSE 2258-E-2002](Recursos%20de%20apelación%20electoral/Resolución%20TSE%202258-E-2002.md)
-
 ## Código de Trabajo (1)
 
 - [Resolución TSE 0342-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200342-M-2005.md)
@@ -1309,3 +1305,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 ## Catastro, valoración y bienes inmuebles (1)
 
 - [Resolución TSE 3803-E1-2017](Recursos%20de%20amparo%20electoral/Intendencias/Resolución%20TSE%203803-E1-2017.md)
+
+## Veto y recursos contra acuerdos (1)
+
+- [Resolución TSE 2258-E-2002](Recursos%20de%20apelación%20electoral/Resolución%20TSE%202258-E-2002.md)
