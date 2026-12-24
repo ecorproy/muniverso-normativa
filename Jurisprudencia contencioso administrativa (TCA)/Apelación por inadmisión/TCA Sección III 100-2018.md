@@ -16,7 +16,7 @@ descriptores: "Impuesto sobre bienes inmuebles"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-740888"
 descargado: "2026-12-05"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Tributación municipal; Alcaldía; Catastro, valoración y bienes inmuebles"
+fondo: "Veto y recursos contra acuerdos; Alcaldía; Tributación municipal; Catastro, valoración y bienes inmuebles"
 
 ---
 # Resolución N.° 100-2018 — Tribunal Contencioso Administrativo Sección III

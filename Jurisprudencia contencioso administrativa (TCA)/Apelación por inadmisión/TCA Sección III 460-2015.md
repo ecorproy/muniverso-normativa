@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-648877"
 descargado: "2026-12-05"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Tributación municipal"
+fondo: "Veto y recursos contra acuerdos; Tributación municipal; Alcaldía"
 
 ---
 # Resolución N.° 460-2015 — Tribunal Contencioso Administrativo Sección III

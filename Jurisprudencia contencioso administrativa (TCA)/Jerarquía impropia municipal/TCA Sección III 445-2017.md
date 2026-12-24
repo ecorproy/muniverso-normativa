@@ -16,7 +16,7 @@ descriptores: "Recurso de apelación en materia contencioso administrativa, Vent
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-730934"
 descargado: "2026-12-14"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Licencias comerciales y desarrollo económico; Alcaldía"
+fondo: "Veto y recursos contra acuerdos; Licencias comerciales y desarrollo económico"
 
 ---
 # Resolución N.° 445-2017 — Tribunal Contencioso Administrativo Sección III
