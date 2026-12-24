@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**17.272 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**17.271 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -15,7 +15,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Criterios de la Contraloría (CGR)/** | 3.417 | Oficios y resoluciones de la Contraloría General de la República, por tipo documental. En «Criterios y pronunciamientos» la ficha trae el campo `clase` (criterio, rechazo o prevención, opinión sobre proyecto de ley, por revisar). |
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
 | **Jurisprudencia contencioso administrativa (TCA)/** | 2.258 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), por serie. Las del jerarca impropio municipal van en seis series; lo que no es jerarquía impropia, en «Otros procesos contencioso-administrativos». Fuente: NexusPJ. |
-| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.454 | Sentencias de la Sala Constitucional, por tema de búsqueda o por proyecto. Fuente: NexusPJ. |
+| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.453 | Sentencias de la Sala Constitucional, por tema de búsqueda o por proyecto. Fuente: NexusPJ. |
 | **Jurisprudencia de casación (Sala Primera)/** | 207 | Sentencias de la Sala Primera, por tema. Fuente: NexusPJ. |
 | **Jurisprudencia judicial (NexusPJ)/** | 508 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), por tema. Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 515 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, por serie y cargo. |
@@ -146,7 +146,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Hábeas corpus: 2
 - Jerarquía impropia municipal: 1
 - Libertades públicas: 2
-- Municipal: 253
+- Municipal: 252
 - Municipalidad de Escazú: 99
 - Organización del Estado: 15
 - Paridad de género municipal: 69

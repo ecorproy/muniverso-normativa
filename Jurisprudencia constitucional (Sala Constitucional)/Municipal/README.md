@@ -215,7 +215,7 @@ Votos que la capa conoce solo porque otro voto los transcribe o los cita, o porq
 | [2025-037513](Citadas%20en%20otros%20votos/Sentencia%202025-037513.md) | 2025-11-14 | 25-006266-0007-CO | CONSEJO DE ANCIANOS DE LA ETNIA DE TÉRRABA y el TRIBUNAL SUPREMO DE ELECCIONES -TSE- |  |
 | [2025-041952](Citadas%20en%20otros%20votos/Sentencia%202025-041952.md) | 2025-12-19 | 25-031795-0007-CO | ASOCIACIÓN DE DESARROLLO INTEGRAL INDÍGENA (ADI) DE TÉRRABA, MUNICIPALIDAD DE BUENOS AIRES |  |
 | [2026-006223](Citadas%20en%20otros%20votos/Sentencia%202026-006223.md) | 2026-02-20 | 26-000049-0007-CO | Municipalidad de Quepos |  |
-| [2026-008044](Citadas%20en%20otros%20votos/Sentencia%202026-008044.md) | 2026-03-06 | 25-037393-0007-CO | MUNICIPALIDAD DE SAN RAM Ó N, el INSTITUTO COSTARRICENSE DE ELECTRICIDAD y la SUPERINTENDE |  |
+| [2026-008044](Sentencia%202026-008044.md) | 2026-03-06 | 25-037393-0007-CO | MUNICIPALIDAD DE SAN RAM Ó N, el INSTITUTO COSTARRICENSE DE ELECTRICIDAD y la SUPERINTENDE |  |
 
 No se encontró en NexusPJ con ese número el voto 2000-009197 (citado en el voto 2025-014445); hay que verificar el número.
 
