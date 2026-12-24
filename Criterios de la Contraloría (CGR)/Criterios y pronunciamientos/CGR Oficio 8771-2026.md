@@ -58,10 +58,6 @@ Heredia existe un grave problema en temas de salud que desde el siglo pasado no 
 logrado solucionar, no porque no existan los recursos o las oportunidades, sino porque no ha
 existido voluntad política necesaria para solucionarlo.
 
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
 División Jurídica
 
 Para resolver esta grave carencia de atención primaria, la Asociación de Desarrollo

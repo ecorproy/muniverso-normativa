@@ -76,10 +76,6 @@ DFOE-CAP-GT-00002-2024
 
 7
 
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
 
@@ -129,10 +125,6 @@ contaban con mecanismos de control para la prevención de riesgos en el proceso 
 
 Específicamente en el Desafío 4, pág. 29
 
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
 
@@ -175,10 +167,6 @@ auditorías de carácter especial sobre esta temática, verificando, de manera g
 las instituciones públicas ejecuten el reclutamiento y la selección de personas de
 conformidad con la normativa aplicable, así como identificar y prevenir riesgos que
 pueden materializarse en dicho proceso.
-
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
@@ -227,10 +215,6 @@ bien, si desea utilizar la herramienta en su formato original de hoja de cálcul
 en "Archivo" y "Hacer una copia".
 2
 
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
 
@@ -263,10 +247,6 @@ los elementos fundamentales del proceso de reclutamiento y selección de persona
 organizados según cada fase del proceso de auditoría. De este modo, cada UAI puede
 emplear las herramientas proporcionadas y adaptar la guía conforme a la normativa
 aplicable.
-
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
@@ -314,10 +294,6 @@ Marco de criterios: Contiene un conjunto de leyes, normativas y regulaciones
 relevantes para que las UAI puedan orientar las auditorías de carácter especial que
 ejecuten en la prevención de riesgos en el proceso de reclutamiento y selección de
 personal.
-
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
@@ -381,10 +357,6 @@ Herramienta, esto favorecerá en los equipos el desarrollo de habilidades de
 trazabilidad en sus procesos y generen insumos valiosos para futuras verificaciones,
 adaptándose a las características específicas de su normativa aplicable y del
 producto a generar.
-
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
@@ -475,6 +447,3 @@ Gerente de Área
 
 02/12/2024
 
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

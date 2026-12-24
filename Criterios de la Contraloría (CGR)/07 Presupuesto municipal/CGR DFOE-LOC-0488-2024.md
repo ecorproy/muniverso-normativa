@@ -55,10 +55,6 @@ información solicitada, se concede plazo improrrogable hasta el próximo 26 de 
 
 Identificado en el número de ingreso 8160 en la CGR.
 
-Contraloría General de la República
-T: (506) 2501-8000. C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Local
 

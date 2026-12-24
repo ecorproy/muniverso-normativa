@@ -72,10 +72,6 @@ CONTROL DE VERSIONES
 
 10
 
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de las Finanzas Públicas
 

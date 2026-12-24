@@ -15,10 +15,6 @@ descargado: "2026-12-24"
 ---
 # Guias tecnicas DFOE-LOC-GT-00001-2025 de la Contraloría General de la República
 
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
 División de Fiscalización Operativa y Evaluativa
 
 ÍNDICE
@@ -78,10 +74,6 @@ División de Fiscalización Operativa y Evaluativa
 5. Control de versiones
 
 12
-
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
 División de Fiscalización Operativa y Evaluativa
 

@@ -185,19 +185,22 @@ def ya_en_acervo():
     return vistos
 
 
+PIE = re.compile(r"(?m)^(?:- ?\d{1,3} ?)?Contraloría General de la República\n"
+                 r"T: \(506\) 2501-8000[,.]?(?: F: \(506\) 2501-8100)? ?C: contraloria\.general@cgr(?:cr)?\.go\.cr\n"
+                 r"(?:http://www\.cgr\.go\.cr/ )?Apdo\. 1179-1000, San José, ?Costa Ricaé?(?:\n|\Z)")
+
+
 def a_texto(pdf):
     with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
         f.write(pdf)
         f.flush()
         r = subprocess.run(["pdftotext", "-enc", "UTF-8", f.name, "-"], capture_output=True, timeout=180)
     t = r.stdout.decode("utf-8", "replace")
-    t = re.sub(r"[\u200b\u200c\u200d\ufeff\u00ad]", "", t)
+    t = re.sub(r"[\u200b\u200c\u200d\ufeff\u00ad\u202a-\u202e]", "", t)
     t = t.replace("\x0c", "")   # salto de página de pdftotext
     t = re.sub(r"[ \t]+\n", "\n", t)
-    # Pie de página que la CGR repite en cada hoja.
-    t = re.sub(r"(?m)^Contraloría General de la República\n"
-               r"T: \(506\) 2501-8000, F: \(506\) 2501-8100 C: contraloria\.general@cgr(?:cr)?\.go\.cr\n"
-               r"http://www\.cgr\.go\.cr/ Apdo\. 1179-1000, San José, Costa Rica(?:\n|\Z)", "", t)
+    # Pie de página que la CGR repite en cada hoja (con o sin número de fax; a veces pegado al número de página).
+    t = PIE.sub("", t)
     t = re.sub(r"\n{3,}", "\n\n", t)
     # Cédulas de identidad o jurídicas sueltas en el texto: se omiten.
     t = re.sub(r"\b\d-\d{3,4}-\d{3,4}\b", "[cédula omitida]", t)

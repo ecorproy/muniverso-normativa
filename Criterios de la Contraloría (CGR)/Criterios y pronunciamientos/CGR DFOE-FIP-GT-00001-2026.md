@@ -62,9 +62,6 @@ fundamenta en normas nacionales e internacionales relevantes en materia de
 auditoría, control interno y contabilidad pública, entre ellas las Normas Internacionales
 de Contabilidad para el Sector Público (NICSP) y la normativa emitida por el
 Ministerio de Hacienda.
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de las Finanzas Públicas

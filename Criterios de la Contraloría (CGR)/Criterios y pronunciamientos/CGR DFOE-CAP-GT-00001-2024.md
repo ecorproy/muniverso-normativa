@@ -54,10 +54,6 @@ DFOE-CAP-GT-00001-2024
 8
 8
 
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
 
@@ -113,10 +109,6 @@ experiencia ciudadana y en la calidad de los servicios públicos.
 
 Específicamente en el Desafío 3, pág. 26
 
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
 
@@ -148,10 +140,6 @@ creación de esta guía en colaboración con 10 unidades de auditoría interna d
 instituciones con distintas naturalezas jurídicas en una fase piloto de implementación. Esta
 fase brindó retroalimentación valiosa, permitiendo validar, enriquecer y perfeccionar la
 versión final de la guía, asegurando su eficacia y relevancia en el contexto público.
-
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
@@ -198,10 +186,6 @@ Para descargar la herramienta en el formato deseado, dar click en “Archivo” 
 desea utilizar la herramienta en su formato original de hoja de cálculo de Google, dar click en "Archivo" y
 "Hacer una copia".
 
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
 
@@ -246,10 +230,6 @@ Fuente: Elaboración CGR
 La herramienta generada guía a las UAI en la recopilación y evaluación de información
 relativa a las prácticas y elementos de la infraestructura digital. A nivel general, esta
 herramienta documenta las fuentes de criterios, los resultados de evaluación del
-
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
@@ -323,10 +303,6 @@ Mantener una interacción continua con áreas clave: Establecer comunicación
 frecuente con las áreas, unidades y/o departamentos involucrados en el tema sujeto a
 análisis permite resolver dudas y ajustar criterios.
 
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
 
@@ -395,6 +371,3 @@ Gerente de Área
 
 27/11/2024
 
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

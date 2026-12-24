@@ -52,9 +52,6 @@ promovidas por el Fondo Monetario Internacional (FMI), lo que ha implicado la
 creación y funcionamiento de instancias como el Comité de Auditoría y el Comité
 de Riesgos y Cumplimiento. En ese contexto, se solicita el criterio de esta
 Contraloría General respecto de las siguientes interrogantes:
-Contraloría General de la República
-T: (506) 2501-8000 C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
 División de Fiscalización Operativa y Evaluativa
 Área para la Innovación y el Aprendizaje en la Fiscalización

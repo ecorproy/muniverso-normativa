@@ -78,10 +78,6 @@ DFOE-CAP-GT-00003-2024
 
 10
 
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
 
@@ -135,10 +131,6 @@ salud, la educación, las ciudades sostenibles y la seguridad ciudadana en procu
 
 Específicamente en el Desafío 2, pág. 24
 
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
 
@@ -176,10 +168,6 @@ especial en sus respectivas instituciones sobre esta temática e identificar ár
 que le permitan a las administraciones asegurar el uso eficiente de los recursos y
 promover una cultura de transparencia y rendición de cuentas que impulse la generación
 de valor público y el cumplimiento efectivo de los objetivos planificados.
-
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
@@ -231,10 +219,6 @@ Interna (MARPAI) y los manuales de trabajo de cada UAI para este tipo de auditor
 
 46 UAI contempladas en el Seguimiento de la Gestión Pública DFOE-CAP-SGP-00002-2024; y 16
 que actualmente están ejecutando proyectos de auditoría sobre esta temática.
-
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
@@ -294,10 +278,6 @@ funcionarios en el cumplimiento de sus deberes. La ley señalará los medios par
 control de resultados y rendición de cuentas opere como un sistema que cubra todas las
 instituciones públicas.
 
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
 
@@ -340,10 +320,6 @@ integración práctica. Los documentos que complementan la guía son los siguien
 
 En el Marco conceptual y estratégico para el fortalecimiento de la Gestión para Resultados en el
 Desarrollo en Costa Rica.
-
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
@@ -396,10 +372,6 @@ enfoque conforme avanzan en el proceso, lo que facilita una mejora continua.
 Fortalecer conocimientos mediante capacitación continua: Aprovechar
 oportunidades de capacitación para mantener la actualización de mejores
 prácticas y criterios aplicables en el enfoque de gestión para resultados,
-
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
@@ -460,10 +432,6 @@ CONTACTO
 Para asistencia técnica, consultas, sugerencias o comentarios adicionales sobre la
 presente Guía Técnica, es posible contactar a:
 Área Responsable: Área de Fiscalización para el Desarrollo de Capacidades.
-
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
@@ -538,6 +506,3 @@ Gerente de Área
 
 17/12/2024
 
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

@@ -68,10 +68,6 @@ División de Fiscalización Operativa y Evaluativa
 
 12
 
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
 División de Fiscalización Operativa y Evaluativa
 Área de Seguimiento para la Mejora Pública
 

@@ -54,10 +54,6 @@ DFOE-CAP-GT-0004-2024
 8
 8
 
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
 
@@ -112,9 +108,6 @@ recursos públicos. Esto, por cuanto durante todas las etapas del ciclo de vida 
 fideicomiso, debe asegurarse que sea el instrumento acorde para alcanzar esos
 propósitos y que promueva un servicio público eficiente y eficaz en la atención de
 necesidades ciudadanas.
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
@@ -175,9 +168,6 @@ a este documento.
 Para descargar la herramienta en el formato deseado, dar clic en “Archivo” y “Descargar”. O bien, si desea
 utilizar la herramienta en su formato original de hoja de cálculo de Google, dar click en "Archivo" y "Hacer
 una copia".
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
@@ -231,9 +221,6 @@ c. Elaboración de la auditoría de carácter especial: incluye un papel de trab
 diseñado para aplicar en la etapa de planificación, que ofrece un panorama
 general del fideicomiso según su etapa de ejecución y define el enfoque para las
 etapas subsecuentes de la auditoría.
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
@@ -276,9 +263,6 @@ estados financieros, transacciones y fiscalización, además de la rendición de
 cuentas, manejo documental y acceso claro a la información.
 ● Control de los beneficios del fideicomiso: se asegura que el fideicomisario
 obtenga los beneficios del fideicomiso acordes con los objetivos establecidos.
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
@@ -334,10 +318,6 @@ Adaptar las actividades de auditoría: Ajustar las actividades y criterios norma
 sugeridos en la Herramienta según el tipo de fideicomiso, etapa del ciclo de vida en la
 que se encuentra ejecutándose el fideicomiso, para adecuar las auditorías a cada
 contexto institucional.
-
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
 
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo de Capacidades
@@ -420,6 +400,3 @@ Gerente de Área
 
 18/12/2024
 
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica

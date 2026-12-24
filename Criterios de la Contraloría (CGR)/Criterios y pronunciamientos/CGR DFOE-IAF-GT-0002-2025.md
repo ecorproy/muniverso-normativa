@@ -15,494 +15,494 @@ descargado: "2026-12-24"
 ---
 # Guias tecnicas DFOE-IAF-GT-0002-2025 de la Contraloría General de la República
 
-‭División de Fiscalización Operativa y Evaluativa‬
-‭Área para la Innovación y el Aprendizaje en la Fiscalización‬
+División de Fiscalización Operativa y Evaluativa
+Área para la Innovación y el Aprendizaje en la Fiscalización
 
-‭DFOE-IAF-GT-0002-2025‬
+DFOE-IAF-GT-0002-2025
 
-‭2‬
+2
 
-‭10 de julio, 2025‬
+10 de julio, 2025
 
-‭ÍNDICE‬
-‭INTRODUCCIÓN‬
+ÍNDICE
+INTRODUCCIÓN
 
-‭3‬
+3
 
-‭Objetivo‬
+Objetivo
 
-‭3‬
+3
 
-‭Alcance y aplicabilidad‬
+Alcance y aplicabilidad
 
-‭3‬
+3
 
-‭Marco normativo habilitador‬
+Marco normativo habilitador
 
-‭4‬
+4
 
-‭Partes involucradas‬
+Partes involucradas
 
-‭5‬
+5
 
-‭CONTENIDO‬
+CONTENIDO
 
-‭6‬
+6
 
-‭Conceptualización‬
+Conceptualización
 
-‭6‬
+6
 
-‭Condiciones esenciales para su aplicación efectiva‬
+Condiciones esenciales para su aplicación efectiva
 
-‭6‬
+6
 
-‭Herramientas técnicas y orientaciones metodológicas‬
+Herramientas técnicas y orientaciones metodológicas
 
-‭7‬
+7
 
-‭Escalabilidad y adaptación‬
+Escalabilidad y adaptación
 
-‭8‬
+8
 
-‭Prácticas y aprendizajes para una implementación sostenible‬
+Prácticas y aprendizajes para una implementación sostenible
 
-‭8‬
+8
 
-‭CONTACTO‬
+CONTACTO
 
-‭11‬
+11
 
-‭CONTROL DE VERSIONES‬
+CONTROL DE VERSIONES
 
-‭11‬
+11
 
-‭Figura 1:‬‭Aportes esperados‬
+Figura 1:Aportes esperados
 
-‭4‬
+4
 
-‭Figura 2:‬‭Prácticas identificadas‬
+Figura 2:Prácticas identificadas
 
-‭9‬
+9
 
-‭Figura 3:‬‭Riesgos identificados y prácticas de gestión‬‭recomendadas‬
+Figura 3:Riesgos identificados y prácticas de gestiónrecomendadas
 
-‭10‬
+10
 
-‭División de Fiscalización Operativa y Evaluativa‬
-‭Área para la Innovación y el Aprendizaje en la Fiscalización‬
+División de Fiscalización Operativa y Evaluativa
+Área para la Innovación y el Aprendizaje en la Fiscalización
 
-‭DFOE-IAF-GT-0002-2025‬
+DFOE-IAF-GT-0002-2025
 
-‭3‬
+3
 
-‭10 de julio, 2025‬
+10 de julio, 2025
 
-‭FUNDAMENTOS PARA LA ENTREGA DE VALOR TEMPRANA EN LOS‬
-‭SERVICIOS DE AUDITORÍA INTERNA‬
-‭INTRODUCCIÓN‬
-‭En‬ ‭un‬ ‭entorno‬ ‭público‬ ‭cada‬ ‭vez‬ ‭más‬ ‭dinámico,‬ ‭complejo‬ ‭y‬ ‭orientado‬ ‭a‬
-‭resultados,‬ l‭as‬ ‭auditorías‬ i‭nternas‬ ‭enfrentan‬ ‭el‬ ‭reto‬ ‭de‬ ‭que‬ ‭con‬ ‭sus‬ ‭servicios‬ ‭se‬
-‭conviertan‬ ‭en‬ ‭agentes‬ ‭de‬ ‭cambio‬ ‭y‬ ‭habilitadores‬ ‭de‬ ‭valor‬ ‭público‬ ‭de‬ ‭forma‬
-‭oportuna,‬ ‭útil‬ ‭y‬ ‭aplicable.‬ ‭Esta‬ ‭guía‬ i‭ntroduce‬ ‭el‬ ‭enfoque‬ ‭de‬ ‭entrega‬ ‭de‬ ‭valor‬
-‭temprana‬ ‭como‬ ‭una‬ ‭estrategia‬ ‭práctica‬ ‭que‬ ‭permite‬ ‭generar‬ ‭resultados‬ ‭de‬
-‭calidad,‬ ‭sin‬ ‭sacrificar‬‭la‬‭independencia‬‭ni‬‭la‬‭objetividad,‬‭y‬‭adaptarse‬‭mejor‬‭a‬‭las‬
-‭necesidades cambiantes de las instituciones.‬
-‭No‬ ‭se‬ ‭trata‬ ‭de‬ ‭sustituir‬ l‭os‬ ‭marcos‬ ‭vigentes,‬ ‭sino‬ ‭de‬ ‭complementarlos‬ ‭con‬
-‭herramientas‬ ‭ágiles,‬ i‭terativas‬ ‭y‬ ‭centradas‬ ‭en‬ ‭resultados‬ ‭concretos,‬ ‭validando‬
-‭permanentemente‬ ‭su‬ ‭utilidad‬ ‭con‬ l‭os‬ ‭usuarios‬ ‭de‬ l‭a‬ ‭auditoría.‬ ‭Esta‬ ‭guía‬ ‭ha‬ ‭sido‬
-‭elaborada‬ ‭con‬ ‭base‬ ‭en‬ ‭un‬ ‭proceso‬ ‭colaborativo‬ ‭con‬ ‭99‬ ‭Unidades‬ ‭de‬ ‭Auditoría‬
-I‭nterna‬‭(UAI),‬‭quienes‬‭aportaron‬‭sus‬‭experiencias,‬‭aprendizajes,‬‭consultas‬‭y‬‭ajustes.‬
-‭También‬ ‭se‬ ‭han‬ i‭dentificado‬ l‭imitaciones,‬ ‭condiciones‬ ‭habilitadoras‬ ‭y‬ ‭desafíos‬
-‭técnicos que han sido considerados para la elaboración de esta guía.‬
-‭Objetivo‬
-‭Ofrecer‬‭un‬‭marco‬‭metodológico‬‭flexible‬‭y‬‭adaptativo‬‭para‬‭que‬‭las‬‭UAI‬‭incorporen‬
-‭el‬‭enfoque‬‭de‬‭entrega‬‭de‬‭valor‬‭temprana‬‭en‬‭sus‬‭servicios.‬‭Este‬‭enfoque‬‭pretende‬
-‭fortalecer‬‭la‬‭agilidad‬‭de‬‭los‬‭equipos‬‭de‬‭auditoría‬‭sin‬‭perder‬‭rigor‬‭técnico;‬‭generar‬
-‭resultados‬ ‭más‬ ‭oportunos,‬ ‭útiles‬ ‭y‬ ‭medibles,‬ i‭ncluso‬ ‭desde‬ ‭fases‬ ‭tempranas,‬ ‭así‬
-‭como, promover una auditoría estratégica y orientada al valor público.‬
-‭Alcance y aplicabilidad‬
-‭Esta‬ ‭guía‬ ‭es‬ ‭un‬ i‭nstrumento‬ ‭orientador‬ ‭no‬ ‭vinculante.‬ ‭Puede‬ ‭ser‬ ‭utilizada‬ ‭por‬
-‭cualquier‬‭UAI‬‭del‬‭sector‬‭público‬‭que‬‭desee‬‭implementar‬‭metodologías‬‭más‬‭ágiles;‬
-‭fortalecer‬‭su‬‭aporte‬‭estratégico;‬‭mejorar‬‭la‬‭interacción‬‭con‬‭los‬‭usuarios;‬‭adaptarse‬
-‭a‬ ‭riesgos‬ ‭emergentes‬ ‭y‬‭cambios‬‭institucionales.‬‭La‬‭guía‬‭aplica‬‭con‬‭mayor‬‭énfasis‬
-‭en‬ ‭auditorías‬ ‭de‬ ‭carácter‬ ‭especial,‬ ‭pero‬ ‭puede‬ ‭extenderse‬ ‭a‬ ‭auditorías‬
-
-‭División de Fiscalización Operativa y Evaluativa‬
-‭Área para la Innovación y el Aprendizaje en la Fiscalización‬
-
-‭DFOE-IAF-GT-0002-2025‬
-
-‭4‬
-
-‭10 de julio, 2025‬
-
-‭operativas‬ ‭y‬ ‭financieras,‬ ‭siempre‬ ‭que‬ ‭se‬ ‭ajuste‬ ‭su‬ ‭diseño.‬ ‭Se‬ ‭proponen‬ ‭dos‬
-‭escenarios de implementación para UAI con diferentes niveles de madurez.‬
-‭Marco normativo habilitador‬
-‭El‬ ‭marco‬ j‭urídico‬ ‭costarricense‬ ‭que‬ ‭regula‬ l‭a‬ ‭auditoría‬ i‭nterna‬‭del‬‭sector‬‭público‬
-‭—Constitución‬ ‭Política,‬ l‭a‬ ‭Ley‬ ‭General‬ ‭de‬ ‭Control‬ I‭nterno,‬ l‭a‬ ‭Ley‬ ‭Orgánica‬‭de‬‭la‬
-‭Contraloría‬ ‭General‬ ‭de‬ l‭a‬ ‭República,‬ ‭y‬ ‭otras‬ ‭normativas‬ ‭complementarias—‬ ‭no‬
-‭sólo‬ ‭permite,‬ ‭sino‬ ‭que‬ ‭favorece‬ l‭a‬ ‭adopción‬ ‭responsable‬ ‭de‬ ‭enfoques‬
-‭metodológicos‬ i‭nnovadores,‬ ‭siempre‬ ‭que‬ ‭se‬ ‭mantengan‬ l‭os‬ ‭principios‬ ‭de‬
-l‭egalidad, transparencia, eficiencia, eficacia y control.‬
-‭En‬ ‭este‬ ‭marco,‬ l‭a‬ ‭CGR‬ ‭como‬ ‭ente‬ ‭rector‬ ‭del‬ ‭sistema‬ ‭de‬ ‭fiscalización,‬ ‭tiene‬ l‭a‬
-‭potestad‬ ‭de‬ ‭emitir‬ ‭metodologías‬ ‭orientadas‬ ‭a‬ ‭fortalecer‬ l‭a‬ ‭gestión‬ ‭de‬ l‭a‬
-‭Hacienda‬ ‭Pública.‬ ‭En‬ ‭ese‬ ‭sentido,‬ ‭el‬ ‭enfoque‬ ‭de‬ ‭entrega‬ ‭de‬ ‭valor‬ ‭temprana‬
-‭constituye‬ ‭uno‬ ‭de‬ ‭estos‬ ‭aportes‬ ‭metodológicos,‬ ‭promoviendo‬ l‭a‬ ‭aplicación‬ ‭de‬
-‭principios‬ ‭ágiles,‬ ‭como‬ l‭a‬ i‭teración,‬ l‭a‬ ‭entrega‬ ‭progresiva‬ ‭de‬ ‭resultados‬ ‭y‬ l‭a‬
-‭adaptación continua a contextos cambiantes.‬
-‭Este‬ ‭enfoque‬ ‭permite‬ ‭comunicar‬ ‭resultados‬ ‭parciales‬ ‭debidamente‬ ‭sustentados,‬
-‭facilita‬ l‭a‬ ‭toma‬ ‭de‬ ‭decisiones‬‭oportuna‬‭por‬‭parte‬‭de‬‭la‬‭administración,‬‭fortalece‬
-l‭a‬‭gestión‬‭del‬‭riesgo‬‭y‬‭la‬‭capacidad‬‭adaptativa‬‭de‬‭las‬‭instituciones‬‭públicas,‬‭entre‬
-‭otros aportes esperados. Ver Figura 1.‬
-‭Figura 1. Aportes esperados‬
-
-‭División de Fiscalización Operativa y Evaluativa‬
-‭Área para la Innovación y el Aprendizaje en la Fiscalización‬
-
-‭DFOE-IAF-GT-0002-2025‬
-
-‭5‬
-
-‭10 de julio, 2025‬
-
-‭El‬‭modelo‬‭considera‬‭las‬‭Normas‬‭Globales‬‭de‬‭Auditoría‬‭Interna‬‭(NOGAI‬‭2025),‬‭que‬
-‭enfatizan‬‭la‬‭necesidad‬‭de‬‭un‬‭auditor‬‭más‬‭estratégico,‬‭con‬‭enfoque‬‭prospectivo‬‭y‬
-l‭a‬ ‭visión‬ ‭“Auditoría‬ I‭nterna‬ ‭2035”‬ ‭del‬ I‭nstituto‬ I‭nternacional‬ ‭de‬ ‭Auditores‬ I‭nternos‬
-‭(IIA),‬ ‭que‬ ‭plantea‬ l‭a‬ ‭evolución‬ ‭del‬ ‭auditor‬ ‭como‬ ‭habilitador‬ ‭del‬ ‭valor‬
-‭organizacional.‬
-‭La‬ ‭aplicación‬ ‭piloto‬ ‭desarrollada‬ ‭permitió‬ ‭validar‬ ‭parcialmente‬ ‭el‬ ‭modelo‬ ‭en‬
-‭escenarios‬ i‭nstitucionales‬ ‭diversos.‬ ‭Esta‬ ‭experiencia‬ ‭confirmó‬ ‭que‬ ‭el‬ ‭enfoque‬
-‭fortalece‬ l‭a‬‭flexibilidad,‬‭adaptabilidad‬‭y‬‭orientación‬‭a‬‭resultados,‬‭pero‬‭evidenció‬
-‭desafíos‬ ‭asociados‬ ‭a‬ l‭a‬ ‭madurez‬ ‭cultural‬ ‭y‬ ‭técnica‬ ‭de‬ l‭os‬ ‭equipos,‬ l‭as‬
-‭capacidades‬ ‭organizacionales‬ ‭para‬ ‭sostener‬ ‭procesos‬ i‭terativos‬ ‭y‬ l‭a‬ ‭necesidad‬
-‭de‬ ‭ajustar‬ ‭herramientas‬ ‭y‬ ‭tiempos‬ ‭según‬ ‭cada‬ ‭contexto.‬ ‭Por‬ ‭ello,‬ l‭a‬ ‭entrega‬ ‭de‬
-‭valor‬ ‭temprana‬ ‭debe‬ ‭ser‬ ‭entendida‬ ‭como‬‭una‬‭práctica‬‭habilitada‬‭por‬‭el‬‭marco‬
-‭normativo,‬‭pero‬‭no‬‭obligatoria‬‭ni‬‭universal,‬‭cuya‬‭adopción‬‭responsable‬‭depende‬
-‭del‬ j‭uicio‬ ‭profesional‬ ‭de‬ ‭cada‬ ‭UAI,‬ ‭el‬ l‭iderazgo‬ ‭transformacional‬ ‭y‬ ‭de‬ l‭as‬
-‭condiciones institucionales que lo permitan.‬
-‭Partes involucradas‬
-‭La‬‭construcción‬‭y‬‭validación‬‭de‬‭esta‬‭guía‬‭fue‬‭un‬‭proceso‬‭colaborativo‬‭y‬‭abierto,‬
-‭que‬‭integró‬‭la‬‭participación‬‭activa‬‭de‬‭actores‬‭clave‬‭tanto‬‭internos‬‭como‬‭externos‬
-‭a‬ l‭a‬ ‭Contraloría‬ ‭General.‬ ‭Su‬ ‭experiencia‬ ‭práctica‬ ‭permitió‬ ‭enriquecer‬ ‭el‬
-‭contenido y adaptar el enfoque a realidades organizacionales diversas.‬
-‭Destaca‬ l‭a‬ ‭contribución‬ ‭de‬ l‭as‬ ‭99‬ ‭UAI‬ ‭que‬ ‭participaron‬ ‭en‬ ‭el‬ ‭proyecto‬ ‭piloto‬
-‭“Estrategia‬ ‭Potenciar:‬ ‭Entrega‬ ‭de‬ ‭Valor‬ ‭Temprana”,‬ ‭entre‬ ‭2023‬ ‭y‬ ‭2025.‬ ‭Estas‬ ‭UAI‬
-‭aplicaron‬ ‭el‬ ‭enfoque‬ ‭en‬ ‭distintos‬ ‭servicios‬ ‭de‬ ‭auditoría,‬ ‭aportando‬ ‭aprendizajes‬
-‭valiosos‬ ‭sobre‬ ‭su‬ ‭utilidad‬ ‭y‬ ‭sus‬ l‭ímites‬ ‭en‬ ‭contextos‬ ‭diferentes‬ ‭de‬ ‭madurez‬ ‭y‬
-‭complejidad‬ ‭operativa.‬ ‭Es‬ i‭mportante‬ ‭reconocer‬ ‭que‬‭la‬‭validación‬‭realizada‬‭fue‬
-‭piloto‬ ‭y‬ ‭parcial,‬ ‭por‬ l‭o‬ ‭que‬ ‭se‬ i‭nvita‬ ‭a‬ ‭otras‬ ‭UAI‬ ‭a‬ ‭enriquecer‬ ‭este‬ ‭marco‬
-‭metodológico‬ ‭con‬ ‭nuevas‬ ‭experiencias‬ ‭y‬‭ajustes,‬‭como‬‭parte‬‭de‬‭un‬‭aprendizaje‬
-‭colectivo‬ ‭en‬ ‭evolución.‬ ‭En‬ ‭consecuencia,‬ ‭esta‬ ‭guía‬ ‭debe‬ ‭entenderse‬ ‭como‬ ‭un‬
-i‭nstrumento‬ ‭vivo,‬ ‭abierto‬ ‭a‬ l‭a‬ ‭mejora‬ ‭continua‬ ‭a‬ ‭partir‬ ‭de‬ l‭a‬ ‭práctica‬ ‭y‬ l‭a‬
-‭colaboración.‬
-
-‭División de Fiscalización Operativa y Evaluativa‬
-‭Área para la Innovación y el Aprendizaje en la Fiscalización‬
-
-‭DFOE-IAF-GT-0002-2025‬
-
-‭6‬
-
-‭10 de julio, 2025‬
-
-‭CONTENIDO‬
-‭Esta‬‭guía‬‭desarrolla‬‭los‬‭fundamentos‬‭para‬‭el‬‭uso‬‭del‬‭enfoque‬‭de‬‭entrega‬‭de‬‭valor‬
-‭temprana‬‭en‬‭los‬‭diferentes‬‭servicios‬‭brindados‬‭por‬‭las‬‭auditorías‬‭internas‬‭del‬‭sector‬
-‭público,‬ ‭con‬ ‭especial‬ ‭énfasis‬ ‭en‬ l‭as‬ ‭auditorías‬ ‭de‬ ‭carácter‬ ‭especial.‬ ‭El‬ ‭enfoque‬
-‭promueve‬ l‭a‬ ‭aplicación‬ ‭práctica‬ ‭de‬ ‭principios‬ ‭y‬ ‭valores‬ ‭ágiles,‬ ‭favoreciendo‬ l‭a‬
-‭generación‬‭y‬‭comunicación‬‭progresiva‬‭de‬‭resultados‬‭útiles‬‭a‬‭lo‬‭largo‬‭del‬‭proceso‬
-‭de auditoría.‬
-‭La‬ ‭aplicación‬ ‭de‬ ‭este‬ ‭enfoque‬ ‭puede‬ ‭contribuir‬ ‭a‬ ‭un‬ ‭ciclo‬ ‭de‬‭mejora‬‭continua,‬
-‭en‬ ‭donde‬ ‭se‬ ‭fortalece‬ l‭a‬ ‭gestión‬ ‭de‬ l‭a‬ ‭UAI,‬ ‭se‬ ‭mejora‬ l‭a‬ i‭nteracción‬ ‭con‬ l‭os‬
-‭auditados‬‭y‬‭se‬‭aumenta‬‭la‬‭utilidad‬‭de‬‭sus‬‭productos.‬‭No‬‭obstante,‬‭su‬‭efectividad‬
-‭depende‬ ‭del‬ ‭contexto‬ ‭organizacional,‬ l‭a‬ ‭madurez‬ ‭de‬ l‭os‬ ‭equipos,‬ ‭el‬ l‭iderazgo‬
-‭transformacional‬ ‭y‬ l‭a‬ ‭apertura‬ ‭de‬ l‭a‬ ‭administración‬ ‭para‬ i‭ntegrar‬ ‭resultados‬
-i‭terativos.‬ ‭La‬ ‭guía‬ ‭ofrece‬ ‭orientaciones‬ ‭conceptuales‬ ‭y‬ ‭operativas‬ ‭para‬
-i‭mplementar‬ ‭el‬ ‭enfoque‬ ‭de‬ ‭forma‬ ‭estructurada,‬ ‭adaptable‬ ‭y‬ ‭progresiva,‬
-‭respetando la normativa técnica y jurídica vigente.‬
-‭Conceptualización‬
-‭La‬ ‭entrega‬ ‭de‬ ‭valor‬ ‭temprana‬ ‭es‬ ‭una‬ ‭capacidad‬ ‭que‬ i‭ntegra‬ ‭principios‬ ‭ágiles,‬
-‭herramientas‬ ‭adaptativas‬ ‭y‬ ‭prácticas‬ ‭de‬ ‭gestión‬ ‭del‬ ‭conocimiento‬ ‭para‬
-‭transformar‬ ‭el‬ ‭servicio‬‭de‬‭auditoría‬‭interna‬‭en‬‭un‬‭habilitador‬‭estratégico‬‭del‬‭valor‬
-‭público.‬ ‭Este‬ ‭enfoque‬ ‭busca‬ ‭trasladar‬ ‭a‬ l‭as‬ ‭UAI‬ ‭prácticas‬ ‭que‬ ‭permitan‬ ‭tomar‬
-‭decisiones‬ ‭mejor‬ i‭nformadas‬ ‭y‬ ‭en‬ ‭tiempo‬ ‭útil;‬ ‭anticipar‬ ‭y‬ ‭mitigar‬ ‭riesgos‬
-‭emergentes‬‭con‬‭mayor‬‭agilidad;‬‭y,‬‭contribuir‬‭de‬‭manera‬‭continua‬‭y‬‭progresiva‬‭a‬
-l‭a mejora de la gestión pública.‬
-‭La‬ ‭entrega‬‭de‬‭valor‬‭temprana‬‭no‬‭es‬‭una‬‭simple‬‭optimización‬‭operativa,‬‭sino‬‭una‬
-‭evolución‬ ‭en‬ l‭a‬ ‭cultura‬ ‭de‬ ‭servicio‬ ‭de‬ ‭auditoría,‬ ‭orientada‬ ‭a‬ ‭generar‬ i‭mpactos‬
-‭reales‬‭y‬‭medibles‬‭mediante‬‭ciclos‬‭iterativos‬‭que‬‭balancean‬‭oportunidad,‬‭calidad‬
-‭e independencia.‬
-‭Condiciones esenciales para su aplicación efectiva‬
-‭La‬ ‭experiencia‬ ‭piloto‬ ‭evidenció‬ ‭que‬ l‭a‬ i‭mplementación‬ ‭exitosa‬ ‭del‬ ‭enfoque‬
-‭requiere‬ ‭simultáneamente‬ ‭principios‬ ‭claros‬ ‭que‬ ‭guíen‬ l‭a‬ ‭toma‬ ‭de‬ ‭decisiones‬ ‭en‬
-‭contextos‬ ‭dinámicos‬ ‭(ej.,‬ ‭transparencia,‬ ‭enfoque‬ ‭en‬ ‭el‬ ‭valor,‬ ‭adaptación‬
+FUNDAMENTOS PARA LA ENTREGA DE VALOR TEMPRANA EN LOS
+SERVICIOS DE AUDITORÍA INTERNA
+INTRODUCCIÓN
+En un entorno público cada vez más dinámico, complejo y orientado a
+resultados, las auditorías internas enfrentan el reto de que con sus servicios se
+conviertan en agentes de cambio y habilitadores de valor público de forma
+oportuna, útil y aplicable. Esta guía introduce el enfoque de entrega de valor
+temprana como una estrategia práctica que permite generar resultados de
+calidad, sin sacrificarlaindependencianilaobjetividad,yadaptarsemejoralas
+necesidades cambiantes de las instituciones.
+No se trata de sustituir los marcos vigentes, sino de complementarlos con
+herramientas ágiles, iterativas y centradas en resultados concretos, validando
+permanentemente su utilidad con los usuarios de la auditoría. Esta guía ha sido
+elaborada con base en un proceso colaborativo con 99 Unidades de Auditoría
+Interna(UAI),quienesaportaronsusexperiencias,aprendizajes,consultasyajustes.
+También se han identificado limitaciones, condiciones habilitadoras y desafíos
+técnicos que han sido considerados para la elaboración de esta guía.
+Objetivo
+OfrecerunmarcometodológicoflexibleyadaptativoparaquelasUAIincorporen
+elenfoquedeentregadevalortempranaensusservicios.Esteenfoquepretende
+fortalecerlaagilidaddelosequiposdeauditoríasinperderrigortécnico;generar
+resultados más oportunos, útiles y medibles, incluso desde fases tempranas, así
+como, promover una auditoría estratégica y orientada al valor público.
+Alcance y aplicabilidad
+Esta guía es un instrumento orientador no vinculante. Puede ser utilizada por
+cualquierUAIdelsectorpúblicoquedeseeimplementarmetodologíasmáságiles;
+fortalecersuaporteestratégico;mejorarlainteracciónconlosusuarios;adaptarse
+a riesgos emergentes ycambiosinstitucionales.Laguíaaplicaconmayorénfasis
+en auditorías de carácter especial, pero puede extenderse a auditorías
+
+División de Fiscalización Operativa y Evaluativa
+Área para la Innovación y el Aprendizaje en la Fiscalización
+
+DFOE-IAF-GT-0002-2025
+
+4
+
+10 de julio, 2025
+
+operativas y financieras, siempre que se ajuste su diseño. Se proponen dos
+escenarios de implementación para UAI con diferentes niveles de madurez.
+Marco normativo habilitador
+El marco jurídico costarricense que regula la auditoría internadelsectorpúblico
+—Constitución Política, la Ley General de Control Interno, la Ley Orgánicadela
+Contraloría General de la República, y otras normativas complementarias— no
+sólo permite, sino que favorece la adopción responsable de enfoques
+metodológicos innovadores, siempre que se mantengan los principios de
+legalidad, transparencia, eficiencia, eficacia y control.
+En este marco, la CGR como ente rector del sistema de fiscalización, tiene la
+potestad de emitir metodologías orientadas a fortalecer la gestión de la
+Hacienda Pública. En ese sentido, el enfoque de entrega de valor temprana
+constituye uno de estos aportes metodológicos, promoviendo la aplicación de
+principios ágiles, como la iteración, la entrega progresiva de resultados y la
+adaptación continua a contextos cambiantes.
+Este enfoque permite comunicar resultados parciales debidamente sustentados,
+facilita la toma de decisionesoportunaporpartedelaadministración,fortalece
+lagestióndelriesgoylacapacidadadaptativadelasinstitucionespúblicas,entre
+otros aportes esperados. Ver Figura 1.
+Figura 1. Aportes esperados
+
+División de Fiscalización Operativa y Evaluativa
+Área para la Innovación y el Aprendizaje en la Fiscalización
+
+DFOE-IAF-GT-0002-2025
+
+5
+
+10 de julio, 2025
+
+ElmodeloconsideralasNormasGlobalesdeAuditoríaInterna(NOGAI2025),que
+enfatizanlanecesidaddeunauditormásestratégico,conenfoqueprospectivoy
+la visión “Auditoría Interna 2035” del Instituto Internacional de Auditores Internos
+(IIA), que plantea la evolución del auditor como habilitador del valor
+organizacional.
+La aplicación piloto desarrollada permitió validar parcialmente el modelo en
+escenarios institucionales diversos. Esta experiencia confirmó que el enfoque
+fortalece laflexibilidad,adaptabilidadyorientaciónaresultados,peroevidenció
+desafíos asociados a la madurez cultural y técnica de los equipos, las
+capacidades organizacionales para sostener procesos iterativos y la necesidad
+de ajustar herramientas y tiempos según cada contexto. Por ello, la entrega de
+valor temprana debe ser entendida comounaprácticahabilitadaporelmarco
+normativo,peronoobligatorianiuniversal,cuyaadopciónresponsabledepende
+del juicio profesional de cada UAI, el liderazgo transformacional y de las
+condiciones institucionales que lo permitan.
+Partes involucradas
+Laconstrucciónyvalidacióndeestaguíafueunprocesocolaborativoyabierto,
+queintegrólaparticipaciónactivadeactoresclavetantointernoscomoexternos
+a la Contraloría General. Su experiencia práctica permitió enriquecer el
+contenido y adaptar el enfoque a realidades organizacionales diversas.
+Destaca la contribución de las 99 UAI que participaron en el proyecto piloto
+“Estrategia Potenciar: Entrega de Valor Temprana”, entre 2023 y 2025. Estas UAI
+aplicaron el enfoque en distintos servicios de auditoría, aportando aprendizajes
+valiosos sobre su utilidad y sus límites en contextos diferentes de madurez y
+complejidad operativa. Es importante reconocer quelavalidaciónrealizadafue
+piloto y parcial, por lo que se invita a otras UAI a enriquecer este marco
+metodológico con nuevas experiencias yajustes,comopartedeunaprendizaje
+colectivo en evolución. En consecuencia, esta guía debe entenderse como un
+instrumento vivo, abierto a la mejora continua a partir de la práctica y la
+colaboración.
+
+División de Fiscalización Operativa y Evaluativa
+Área para la Innovación y el Aprendizaje en la Fiscalización
+
+DFOE-IAF-GT-0002-2025
+
+6
+
+10 de julio, 2025
+
+CONTENIDO
+Estaguíadesarrollalosfundamentosparaelusodelenfoquedeentregadevalor
+tempranaenlosdiferentesserviciosbrindadosporlasauditoríasinternasdelsector
+público, con especial énfasis en las auditorías de carácter especial. El enfoque
+promueve la aplicación práctica de principios y valores ágiles, favoreciendo la
+generaciónycomunicaciónprogresivaderesultadosútilesalolargodelproceso
+de auditoría.
+La aplicación de este enfoque puede contribuir a un ciclo demejoracontinua,
+en donde se fortalece la gestión de la UAI, se mejora la interacción con los
+auditadosyseaumentalautilidaddesusproductos.Noobstante,suefectividad
+depende del contexto organizacional, la madurez de los equipos, el liderazgo
+transformacional y la apertura de la administración para integrar resultados
+iterativos. La guía ofrece orientaciones conceptuales y operativas para
+implementar el enfoque de forma estructurada, adaptable y progresiva,
+respetando la normativa técnica y jurídica vigente.
+Conceptualización
+La entrega de valor temprana es una capacidad que integra principios ágiles,
+herramientas adaptativas y prácticas de gestión del conocimiento para
+transformar el serviciodeauditoríainternaenunhabilitadorestratégicodelvalor
+público. Este enfoque busca trasladar a las UAI prácticas que permitan tomar
+decisiones mejor informadas y en tiempo útil; anticipar y mitigar riesgos
+emergentesconmayoragilidad;y,contribuirdemaneracontinuayprogresivaa
+la mejora de la gestión pública.
+La entregadevalortemprananoesunasimpleoptimizaciónoperativa,sinouna
+evolución en la cultura de servicio de auditoría, orientada a generar impactos
+realesymediblesmedianteciclositerativosquebalanceanoportunidad,calidad
+e independencia.
+Condiciones esenciales para su aplicación efectiva
+La experiencia piloto evidenció que la implementación exitosa del enfoque
+requiere simultáneamente principios claros que guíen la toma de decisiones en
+contextos dinámicos (ej., transparencia, enfoque en el valor, adaptación
 
-‭División de Fiscalización Operativa y Evaluativa‬
-‭Área para la Innovación y el Aprendizaje en la Fiscalización‬
+División de Fiscalización Operativa y Evaluativa
+Área para la Innovación y el Aprendizaje en la Fiscalización
 
-‭DFOE-IAF-GT-0002-2025‬
+DFOE-IAF-GT-0002-2025
 
-‭7‬
+7
 
-‭10 de julio, 2025‬
+10 de julio, 2025
 
-‭continua);‬ ‭herramientas‬ ‭adaptadas‬ ‭que‬ ‭faciliten‬ l‭a‬ ‭planificación,‬ ‭ejecución‬ ‭y‬
-‭comunicación‬ i‭terativa‬ ‭sin‬ ‭fragmentar‬ ‭el‬ ‭rigor‬ ‭técnico,‬ ‭así‬ ‭como,‬ ‭condiciones‬
-‭habilitantes‬ ‭como‬ l‭iderazgo,‬ ‭apertura‬ ‭a‬ l‭a‬ ‭retroalimentación‬ ‭continua‬ ‭y‬
-‭capacidades‬‭básicas‬‭en‬‭metodologías‬‭ágiles.‬‭Por‬‭tanto,‬‭no‬‭es‬‭una‬‭receta‬‭única‬‭ni‬
-‭de‬ ‭aplicación‬ ‭automática.‬ ‭Su‬ ‭adopción‬ ‭debe‬ ‭considerar‬ l‭as‬ ‭particularidades‬
-‭culturales, organizativas y normativas de cada UAI.‬
-‭Herramientas técnicas y orientaciones metodológicas‬
-‭La‬ ‭guía‬ ‭proporciona‬ ‭un‬ ‭conjunto‬ ‭de‬ ‭herramientas‬ ‭validadas‬ ‭con‬ l‭as‬ ‭UAI,‬
-‭estructuradas‬ ‭para‬ ‭facilitar‬ l‭a‬ ‭transición‬ ‭desde‬ ‭modelos‬ ‭más‬ ‭tradicionales‬ ‭a‬
-‭esquemas‬ ‭ágiles,‬ ‭sin‬ ‭perder‬ ‭coherencia‬ ‭con‬ ‭el‬ ‭MARPAI‬ ‭y‬ l‭a‬ ‭normativa‬ ‭vigente.‬
-‭Estas‬‭herramientas‬‭permiten‬‭modular‬‭la‬‭aplicación‬‭del‬‭enfoque‬‭según‬‭el‬‭tamaño,‬
-‭madurez‬‭y‬‭contexto‬‭de‬‭cada‬‭UAI.‬‭El‬‭contenido‬‭práctico‬‭que‬‭acompaña‬‭esta‬‭guía‬
-i‭ncluye:‬
-‭●‬ ‭Instrucciones‬
+continua); herramientas adaptadas que faciliten la planificación, ejecución y
+comunicación iterativa sin fragmentar el rigor técnico, así como, condiciones
+habilitantes como liderazgo, apertura a la retroalimentación continua y
+capacidadesbásicasenmetodologíaságiles.Portanto,noesunarecetaúnicani
+de aplicación automática. Su adopción debe considerar las particularidades
+culturales, organizativas y normativas de cada UAI.
+Herramientas técnicas y orientaciones metodológicas
+La guía proporciona un conjunto de herramientas validadas con las UAI,
+estructuradas para facilitar la transición desde modelos más tradicionales a
+esquemas ágiles, sin perder coherencia con el MARPAI y la normativa vigente.
+Estasherramientaspermitenmodularlaaplicacióndelenfoquesegúneltamaño,
+madurezycontextodecadaUAI.Elcontenidoprácticoqueacompañaestaguía
+incluye:
+● Instrucciones
 
-‭generales:‬
+generales:
 
-‭●‬ ‭Instrumentos‬ ‭prácticos‬ ‭por‬ ‭fase:‬
+● Instrumentos prácticos por fase:
 
-‭Orientaciones‬ ‭metodológicas‬ ‭que‬
+Orientaciones metodológicas que
 
-‭para‬ ‭cada‬ ‭fase‬ ‭del‬ ‭proceso‬
+para cada fase del proceso
 
-‭describen‬
+describen
 
-‭(planificación,‬
+(planificación,
 
-‭cómo‬
+cómo
 
-i‭ntegrar‬
+integrar
 
-‭el‬
+el
 
-‭examen‬
+examen
 
-‭y‬
+y
 
-‭enfoque‬ ‭en‬ ‭el‬ ‭diseño,‬ ‭ejecución‬‭y‬
+enfoque en el diseño, ejecucióny
 
-‭comunicación),‬
+comunicación),
 
-‭seguimiento‬
+seguimiento
 
-‭versiones‬ ‭adaptadas‬ ‭al‬ ‭enfoque‬
+versiones adaptadas al enfoque
 
-‭del‬
+del
 
-‭servicio‬
+servicio
 
-‭de‬
+de
 
-‭auditoría.‬
+auditoría.
 
-i‭ncluyendo‬
+incluyendo
 
-i‭terativo.‬
+iterativo.
 
-‭●‬ ‭Herramienta‬ ‭de‬ ‭autoevaluación:‬
+● Herramienta de autoevaluación:
 
-‭●‬ ‭Marco‬ ‭de‬ ‭criterios:‬
+● Marco de criterios:
 
-‭permite‬ ‭a‬ ‭cada‬ ‭UAI‬ ‭diagnosticar‬
+permite a cada UAI diagnosticar
 
-‭normativo‬
+normativo
 
-‭su‬ ‭nivel‬ ‭de‬ ‭madurez‬ ‭frente‬ ‭al‬
+su nivel de madurez frente al
 
-i‭mplementación‬
+implementación
 
-‭enfoque‬
+enfoque
 
-‭conforme‬ ‭a‬ l‭os‬ ‭principios‬ ‭de‬
+conforme a los principios de
 
-‭y‬
+y
 
-‭definir‬
+definir
 
-‭rutas‬
+rutas
 
-‭de‬
+de
 
-‭que‬
+que
 
-‭compendio‬
+compendio
 
-‭respalda‬
-‭del‬
+respalda
+del
 
-l‭egalidad,‬
+legalidad,
 
-‭evolución progresiva.‬
-‭●‬ ‭Escenarios‬ ‭de‬ i‭mplementación:‬
-‭define‬‭dos‬‭rutas‬‭base‬‭(Escenario‬‭I‬‭y‬
+evolución progresiva.
+● Escenarios de implementación:
+definedosrutasbase(EscenarioIy
 
-l‭a‬
+la
 
-‭enfoque‬
+enfoque
 
-‭oportunidad,‬
+oportunidad,
 
-i‭ndependencia y calidad.‬
-‭●‬ ‭Generalidades‬
+independencia y calidad.
+● Generalidades
 
-‭y‬
+y
 
-‭definiciones:‬
+definiciones:
 
-‭Escenario‬‭II)‬‭que‬‭permiten‬‭adaptar‬
+EscenarioII)quepermitenadaptar
 
-‭glosario‬ ‭de‬ ‭conceptos‬ ‭clave‬ ‭para‬
+glosario de conceptos clave para
 
-l‭a‬ ‭aplicación‬ ‭del‬ ‭enfoque‬ ‭desde‬
+la aplicación del enfoque desde
 
-‭asegurar‬
+asegurar
 
-‭una‬ ‭adopción‬ i‭nicial‬ ‭hasta‬ ‭una‬
+una adopción inicial hasta una
 
-‭compartida‬ ‭del‬ ‭enfoque‬ ‭entre‬
+compartida del enfoque entre
 
-i‭ntegración‬
+integración
 
-‭todos los actores involucrados.‬
+todos los actores involucrados.
 
-‭transversal.‬
+transversal.
 
-‭más‬
+más
 
-‭madura‬
+madura
 
-‭y‬
+y
 
-‭una‬
+una
 
-‭comprensión‬
+comprensión
 
-‭División de Fiscalización Operativa y Evaluativa‬
-‭Área para la Innovación y el Aprendizaje en la Fiscalización‬
+División de Fiscalización Operativa y Evaluativa
+Área para la Innovación y el Aprendizaje en la Fiscalización
 
-‭DFOE-IAF-GT-0002-2025‬
+DFOE-IAF-GT-0002-2025
 
-‭8‬
+8
 
-‭10 de julio, 2025‬
+10 de julio, 2025
 
-‭Escalabilidad y adaptación‬
-‭Aunque‬ ‭el‬ ‭enfoque‬ ‭fue‬ ‭diseñado‬ ‭para‬ ‭equipos‬ ‭de‬ ‭auditoría‬ ‭con‬ ‭al‬ ‭menos‬ ‭tres‬
-‭personas,‬ ‭su‬ ‭aplicación‬ ‭también‬ ‭es‬ ‭posible‬ ‭—con‬ ‭ajustes‬ ‭metodológicos‬ ‭y‬ ‭de‬
-‭alcance—‬ ‭en‬ ‭UAI‬ ‭de‬ ‭menor‬ ‭tamaño,‬ ‭permitiendo‬ ‭mejor‬ ‭priorización‬ ‭de‬ ‭temas‬
-‭críticos,‬ ‭focalización‬ ‭de‬ ‭recursos,‬ ‭así‬ ‭como‬ ‭el‬ i‭ncremento‬ ‭progresivo‬ ‭en‬ l‭a‬
-‭cobertura‬ ‭temática‬ ‭de‬ ‭sus‬ ‭auditorías.‬ ‭Cada‬ ‭UAI‬ ‭es‬ ‭responsable‬ ‭de‬ ‭definir‬ ‭y‬
-‭documentar‬ ‭explícitamente‬ l‭os‬ ‭principios‬ ‭y‬ ‭valores‬ ‭que‬ ‭orientarán‬ ‭su‬ ‭adopción‬
-‭del enfoque, como parte de su maduración estratégica y cultural.‬
-‭Prácticas y aprendizajes para una implementación sostenible‬
-‭La‬‭implementación‬‭piloto‬‭del‬‭enfoque‬‭permitió‬‭identificar‬‭prácticas‬‭y‬‭aprendizajes‬
-‭para‬ ‭asegurar‬ ‭su‬ ‭aplicación‬ ‭sostenible‬ ‭y‬ ‭contextualizada.‬ ‭Estas‬ ‭prácticas‬
-‭fortalecen‬‭el‬‭rol‬‭estratégico‬‭de‬‭las‬‭UAI‬‭y‬‭orientan‬‭la‬‭implementación‬‭práctica‬‭del‬
-‭enfoque,‬‭reconociendo‬‭que‬‭su‬‭éxito‬‭depende‬‭de‬‭un‬‭equilibrio‬‭entre‬‭capacidades‬
-‭técnicas, culturales y organizacionales.‬
-‭La‬ ‭siguiente‬ ‭tabla‬ ‭resume‬ l‭as‬ ‭principales‬ ‭prácticas‬ i‭dentificadas‬ ‭durante‬ l‭a‬
-i‭mplementación‬ ‭piloto‬ ‭del‬ ‭enfoque,‬ ‭sus‬ ‭aportes‬ ‭a‬ l‭a‬ ‭función‬ ‭de‬ ‭auditoría,‬ l‭os‬
-‭desafíos‬‭que‬‭pueden‬‭surgir‬‭en‬‭su‬‭aplicación‬‭y‬‭las‬‭estrategias‬‭recomendadas‬‭para‬
-‭prevenir o minimizar dichos riesgos.‬
+Escalabilidad y adaptación
+Aunque el enfoque fue diseñado para equipos de auditoría con al menos tres
+personas, su aplicación también es posible —con ajustes metodológicos y de
+alcance— en UAI de menor tamaño, permitiendo mejor priorización de temas
+críticos, focalización de recursos, así como el incremento progresivo en la
+cobertura temática de sus auditorías. Cada UAI es responsable de definir y
+documentar explícitamente los principios y valores que orientarán su adopción
+del enfoque, como parte de su maduración estratégica y cultural.
+Prácticas y aprendizajes para una implementación sostenible
+Laimplementaciónpilotodelenfoquepermitióidentificarprácticasyaprendizajes
+para asegurar su aplicación sostenible y contextualizada. Estas prácticas
+fortalecenelrolestratégicodelasUAIyorientanlaimplementaciónprácticadel
+enfoque,reconociendoquesuéxitodependedeunequilibrioentrecapacidades
+técnicas, culturales y organizacionales.
+La siguiente tabla resume las principales prácticas identificadas durante la
+implementación piloto del enfoque, sus aportes a la función de auditoría, los
+desafíosquepuedensurgirensuaplicaciónylasestrategiasrecomendadaspara
+prevenir o minimizar dichos riesgos.
 
-‭División de Fiscalización Operativa y Evaluativa‬
-‭Área para la Innovación y el Aprendizaje en la Fiscalización‬
+División de Fiscalización Operativa y Evaluativa
+Área para la Innovación y el Aprendizaje en la Fiscalización
 
-‭DFOE-IAF-GT-0002-2025‬
+DFOE-IAF-GT-0002-2025
 
-‭9‬
+9
 
-‭10 de julio, 2025‬
+10 de julio, 2025
 
-‭Figura 2. Prácticas identificadas‬
+Figura 2. Prácticas identificadas
 
-‭Ahora‬ ‭bien,‬ l‭a‬ i‭mplementación‬ ‭del‬ ‭enfoque‬ ‭de‬ ‭entrega‬ ‭de‬ ‭valor‬ ‭temprana‬ ‭no‬
-‭está‬ ‭exenta‬ ‭de‬ ‭desafíos.‬ ‭Durante‬ ‭el‬ ‭proceso‬ ‭piloto‬‭y‬‭el‬‭análisis‬‭metodológico,‬‭se‬
-i‭dentificaron‬ ‭varios‬ ‭riesgos‬ ‭transversales‬ ‭que‬ ‭pueden‬ ‭afectar‬ ‭su‬ ‭efectividad‬‭si‬‭no‬
-‭son‬ ‭gestionados.‬ ‭Los‬ ‭riesgos‬ ‭no‬ ‭solo‬ i‭mpactan‬ ‭el‬ ‭proceso‬ ‭auditor,‬ ‭sino‬ ‭que‬
-‭también‬ ‭pueden‬ ‭comprometer‬ ‭el‬ i‭mpacto‬ ‭real‬ ‭del‬ ‭servicio‬ ‭sobre‬ l‭a‬ ‭gestión‬
-‭pública.‬
-‭Cada‬‭riesgo‬‭requiere‬‭ser‬‭anticipado‬‭mediante‬‭acciones‬‭de‬‭mitigación‬‭concretas,‬
-‭que‬ ‭refuercen‬ l‭a‬ ‭calidad‬ ‭del‬ ‭servicio,‬ l‭a‬ i‭ndependencia‬ ‭del‬ j‭uicio‬ ‭auditor‬ ‭y‬ l‭a‬
-‭orientación‬ ‭estratégica‬ ‭al‬ ‭valor‬ ‭público.‬ ‭La‬ ‭siguiente‬ ‭síntesis‬ ‭presenta‬ l‭os‬
-‭principales‬‭riesgos‬‭identificados‬‭y‬‭las‬‭respuestas‬‭prácticas‬‭recomendadas‬‭para‬‭su‬
-‭gestión.‬
+Ahora bien, la implementación del enfoque de entrega de valor temprana no
+está exenta de desafíos. Durante el proceso pilotoyelanálisismetodológico,se
+identificaron varios riesgos transversales que pueden afectar su efectividadsino
+son gestionados. Los riesgos no solo impactan el proceso auditor, sino que
+también pueden comprometer el impacto real del servicio sobre la gestión
+pública.
+Cadariesgorequiereseranticipadomedianteaccionesdemitigaciónconcretas,
+que refuercen la calidad del servicio, la independencia del juicio auditor y la
+orientación estratégica al valor público. La siguiente síntesis presenta los
+principalesriesgosidentificadosylasrespuestasprácticasrecomendadasparasu
+gestión.
 
-‭División de Fiscalización Operativa y Evaluativa‬
-‭Área para la Innovación y el Aprendizaje en la Fiscalización‬
+División de Fiscalización Operativa y Evaluativa
+Área para la Innovación y el Aprendizaje en la Fiscalización
 
-‭DFOE-IAF-GT-0002-2025‬
+DFOE-IAF-GT-0002-2025
 
-‭10‬
+10
 
-‭10 de julio, 2025‬
+10 de julio, 2025
 
-‭Figura 3. Riesgos identificados y prácticas de gestión recomendadas‬
+Figura 3. Riesgos identificados y prácticas de gestión recomendadas
 
-‭Es‬‭fundamental‬‭reconocer‬‭que‬‭las‬‭prácticas,‬‭herramientas‬‭y‬‭acciones‬‭propuestas‬
-‭no‬ ‭garantizan‬ ‭por‬ ‭sí‬ ‭mismas‬ ‭el‬ ‭éxito‬ ‭de‬ l‭a‬ ‭entrega‬ ‭de‬ ‭valor‬ ‭temprana.‬ ‭Su‬
-‭efectividad‬‭depende‬‭de‬‭ser‬‭sostenidas‬‭en‬‭el‬‭tiempo‬‭por‬‭condiciones‬‭habilitantes,‬
-‭como‬ ‭capacidades‬ ‭organizacionales‬ ‭sólidas,‬ ‭un‬ ‭entorno‬ ‭normativo‬ ‭flexible‬ ‭y‬
-‭recursos adecuados.‬
-‭Más‬ ‭aún,‬ ‭requieren‬ ‭del‬‭impulso‬‭de‬‭un‬‭liderazgo‬‭transformador,‬‭capaz‬‭de‬‭guiar‬‭a‬
-l‭as‬‭UAI‬‭hacia‬‭una‬‭función‬‭más‬‭estratégica,‬‭ágil‬‭y‬‭conectada‬‭con‬‭las‬‭necesidades‬
-‭reales‬ ‭de‬ l‭a‬ ‭gestión‬ ‭pública.‬ ‭Y,‬ ‭sobre‬ ‭todo,‬ ‭precisan‬ ‭de‬ ‭una‬ ‭cultura‬ ‭auditora‬
-‭orientada‬ ‭al‬ ‭aprendizaje‬ ‭continuo,‬ ‭a‬ l‭a‬ ‭mejora‬ ‭adaptativa‬ ‭y‬ ‭a‬ l‭a‬ ‭entrega‬
-‭progresiva‬‭de‬‭valor‬‭público.‬‭La‬‭entrega‬‭de‬‭valor‬‭temprana‬‭no‬‭es‬‭solo‬‭un‬‭método,‬
-‭sino‬‭una‬‭forma‬‭de‬‭pensar‬‭y‬‭actuar‬‭que‬‭sitúa‬‭a‬‭la‬‭auditoría‬‭interna‬‭como‬‭un‬‭actor‬
-‭clave‬ ‭en‬ l‭a‬ ‭construcción‬ ‭de‬ i‭nstituciones‬ ‭públicas‬ ‭más‬ ‭resilientes,‬ ‭relevantes‬ ‭y‬
-‭sostenibles.‬
+Esfundamentalreconocerquelasprácticas,herramientasyaccionespropuestas
+no garantizan por sí mismas el éxito de la entrega de valor temprana. Su
+efectividaddependedesersostenidaseneltiempoporcondicioneshabilitantes,
+como capacidades organizacionales sólidas, un entorno normativo flexible y
+recursos adecuados.
+Más aún, requieren delimpulsodeunliderazgotransformador,capazdeguiara
+lasUAIhaciaunafunciónmásestratégica,ágilyconectadaconlasnecesidades
+reales de la gestión pública. Y, sobre todo, precisan de una cultura auditora
+orientada al aprendizaje continuo, a la mejora adaptativa y a la entrega
+progresivadevalorpúblico.Laentregadevalortemprananoessolounmétodo,
+sinounaformadepensaryactuarquesitúaalaauditoríainternacomounactor
+clave en la construcción de instituciones públicas más resilientes, relevantes y
+sostenibles.
 
-‭División de Fiscalización Operativa y Evaluativa‬
-‭Área para la Innovación y el Aprendizaje en la Fiscalización‬
+División de Fiscalización Operativa y Evaluativa
+Área para la Innovación y el Aprendizaje en la Fiscalización
 
-‭DFOE-IAF-GT-0002-2025‬
+DFOE-IAF-GT-0002-2025
 
-‭11‬
+11
 
-‭10 de julio, 2025‬
+10 de julio, 2025
 
-‭CONTACTO‬
-‭El‬ ‭área‬ ‭responsable‬ ‭de‬ ‭brindar‬ ‭asistencia‬ ‭técnica‬ ‭y‬ ‭atender‬ ‭consultas‬
-‭relacionadas‬ ‭con‬ l‭a‬ ‭presente‬ ‭Guía‬ ‭Técnica‬ ‭es‬ ‭el‬ ‭Área‬ ‭para‬ l‭a‬ I‭nnovación‬ ‭y‬ ‭el‬
-‭Aprendizaje en la Fiscalización.‬
-‭Las‬ ‭UAI‬ ‭pueden‬ ‭realizar‬ ‭sus‬ ‭consultas,‬ ‭comentarios‬ ‭o‬ ‭sugerencias‬ ‭mediante‬ ‭el‬
-‭formulario‬ ‭habilitado.‬ ‭Las‬ ‭respuestas‬ ‭serán‬ ‭gestionadas‬ ‭y‬ ‭enviadas‬ ‭a‬ ‭través‬ ‭del‬
-‭correo electrónico indicado por la UAI.‬
-‭Asimismo,‬‭se‬‭solicita‬‭a‬‭las‬‭UAI‬‭informar‬‭sobre‬‭los‬‭productos‬‭generados‬‭a‬‭partir‬‭de‬‭la‬
-‭aplicación‬ ‭de‬ ‭esta‬ ‭guía‬ ‭(herramientas‬ ‭adaptadas,‬ ‭resultados‬ ‭parciales,‬ ‭buenas‬
-‭prácticas,‬ ‭entre‬ ‭otros),‬ ‭utilizando‬ ‭este‬ ‭formulario‬‭.‬ ‭Esto‬ ‭permitirá‬ ‭consolidar‬
-‭aprendizajes y fortalecer la mejora continua del modelo.‬
-‭CONTROL DE VERSIONES‬
-‭Versión‬
+CONTACTO
+El área responsable de brindar asistencia técnica y atender consultas
+relacionadas con la presente Guía Técnica es el Área para la Innovación y el
+Aprendizaje en la Fiscalización.
+Las UAI pueden realizar sus consultas, comentarios o sugerencias mediante el
+formulario habilitado. Las respuestas serán gestionadas y enviadas a través del
+correo electrónico indicado por la UAI.
+Asimismo,sesolicitaalasUAIinformarsobrelosproductosgeneradosapartirdela
+aplicación de esta guía (herramientas adaptadas, resultados parciales, buenas
+prácticas, entre otros), utilizando este formulario. Esto permitirá consolidar
+aprendizajes y fortalecer la mejora continua del modelo.
+CONTROL DE VERSIONES
+Versión
 
-‭Fecha‬
+Fecha
 
-‭Cambios realizados‬
+Cambios realizados
 
-‭Aprobado por‬
+Aprobado por
 
-‭v.1‬
+v.1
 
-‭10-07-2025‬
+10-07-2025
 
-‭Versión inicial‬
+Versión inicial
 
-‭Área para la Innovación y el Aprendizaje en la Fiscalización‬
+Área para la Innovación y el Aprendizaje en la Fiscalización
 
-‭Guía Técnica‬
+Guía Técnica
 
-‭DFOE-IAF-GT-00002-2025‬
+DFOE-IAF-GT-00002-2025
 
-‭Área que emite la Guía Técnica‬‭:‬
+Área que emite la Guía Técnica:
 
-‭Versión: v.1‬
+Versión: v.1
 
-‭Área para la Innovación y el Aprendizaje en la Fiscalización‬
-‭10 de julio de 2025‬
+Área para la Innovación y el Aprendizaje en la Fiscalización
+10 de julio de 2025

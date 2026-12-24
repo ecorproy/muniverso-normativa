@@ -52,10 +52,6 @@ Concretamente el artículo 8 de dicho reglamento contempla los requisitos
 necesarios para la presentación de una consulta ante la Contraloría General de la
 República, entre los que se citan, en lo de interés, lo siguiente:
 
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
 División de Fiscalización Operativa y Evaluativa
 Área de Fiscalización para el Desarrollo Sostenible
 

@@ -61,10 +61,6 @@ Auditoría Interna es que la responsabilidad primaria de identificar a las perso
 funcionarias sujetas al régimen de Declaración Jurada de Bienes, así como registrar y
 mantener actualizada la información correspondiente, recae específicamente en el
 
-Contraloría General de la República
-T: (506) 2501-8000, C: contraloria.general@cgrcr.go.cr
-http://www.cgr.go.cr/ Apdo. 1179-1000, San José, Costa Rica
-
 División de Fiscalización Operativa y Evaluativa
 Área de Investigación para la Denuncia Ciudadana
 
