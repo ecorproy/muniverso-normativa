@@ -1,4 +1,4 @@
-# Dictámenes de la PGR por lista · 2026-12-23
+# Dictámenes de la PGR por lista · 2026-12-24
 
 Origen: Listas anuales de dictámenes de la PGR 2014-2026 (https://www.pgr.go.cr/servicios/pronunciamientos/), filtradas por relación con el régimen municipal; 2019 revisada a mano, los demás años clasificados por descriptores
 
