@@ -17,6 +17,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1255184"
 descargado: "2026-12-09"
 fuente: "NexusPJ (Poder Judicial), copia aportada por Edward Cortés García, tomada el 09-12-2026"
 anonimizacion: "El texto de NexusPJ ya viene con datos protegidos ([Nombre 001], [Valor 001])."
+sentido_del_fallo: "Con lugar"
+ratio: "Volver optativas por decreto las tarifas de ingenieros y arquitectos invade materia reservada a la ley y contradice la que las hace obligatorias."
+considerando_ratio: "V a IX"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 27918-2024 — Sala Constitucional
 

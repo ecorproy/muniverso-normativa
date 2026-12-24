@@ -133,94 +133,103 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ### Jurisprudencia constitucional (Sala Constitucional)
 
-La carpeta de lo que antes estaba en «Reajuste de precios» y en las seis de trámite municipal (apelaciones, veto y jerarquía impropia), «Municipalidad de Escazú», «Paridad de género municipal», «Municipal» y «Colegios profesionales» sigue la razón que decidió el caso; el campo `ratio` de la ficha la resume y `materia` conserva el trámite o el tema de búsqueda. Las sentencias en que la Municipalidad de Escazú es recurrida se reúnen por el campo `municipalidad: "Escazú"`.
+En las 1.465 sentencias, la carpeta sigue la razón que decidió el caso; el campo `ratio` de la ficha la resume y `materia` conserva el trámite o el tema de búsqueda. Las sentencias en que la Municipalidad de Escazú es recurrida se reúnen por el campo `municipalidad: "Escazú"`.
 
 - Admisibilidad del amparo - acto consentido: 1
 - Admisibilidad del amparo - prevención incumplida: 5
 - Admisibilidad del amparo - reclamo abstracto sin lesión concreta: 6
-- Agua potable: 6
-- Ambiente y patrimonio: 14
+- Agua potable: 8
+- Aguas y fuerzas hidráulicas - concesiones: 2
 - Amparo contra resoluciones judiciales: 11
 - Amparo prematuro o sin gestión previa ante la Administración: 6
 - Amparo suspendido por acción de inconstitucionalidad pendiente: 277
-- Armas, paz y potestad reglamentaria: 5
+- Armas - control estatal y requisitos: 2
 - Arrendamientos urbanos y suburbanos: 5
+- Asamblea Legislativa - integración y publicidad: 2
 - Autonomía municipal: 2
-- Autonomía universitaria: 1
-- Clorotalonil (Zona Norte de Cartago): 5
+- Autonomía universitaria: 2
 - Colegios profesionales - colegiatura obligatoria: 20
 - Colegios profesionales - cuotas, timbres y fondos: 9
+- Colegios profesionales - gobierno y elecciones internas: 1
 - Colegios profesionales - potestad disciplinaria: 13
 - Colegios profesionales - requisitos y examen de incorporación: 13
 - Colegios profesionales - retiro de los agremiados: 5
-- Competencia de la Sala - asuntos de legalidad ordinaria: 173
+- Competencia de la Sala - asuntos de legalidad ordinaria: 176
 - Competencia de la Sala - cumplimiento y trámite ante el jerarca impropio: 19
 - Competencia de la Sala - demora administrativa ante la jurisdicción contencioso administrativa: 32
 - Competencia de la Sala - materia electoral ante el Tribunal Supremo de Elecciones: 5
 - Competencia de la Sala - sanciones municipales ante la jurisdicción laboral: 10
 - Competencias constitucionales de los entes públicos: 2
-- Consulta previa a pueblos indígenas y tribales: 2
+- Consulta previa a pueblos indígenas y tribales: 6
 - Contratación pública - equilibrio económico y reajuste de precios: 9
-- Contratación pública - principios y procedimientos: 7
-- Control de constitucionalidad - admisibilidad: 41
-- Convenciones colectivas: 6
-- Cosa juzgada y reiteración de gestiones: 12
-- Cumplimiento de sentencias y gestiones posteriores: 43
-- Debido proceso: 73
+- Contratación pública - principios y procedimientos: 9
+- Control de constitucionalidad - admisibilidad: 45
+- Control de constitucionalidad - efectos y medidas cautelares: 3
+- Convenciones colectivas: 9
+- Cosa juzgada y reiteración de gestiones: 13
+- Cumplimiento de sentencias y gestiones posteriores: 48
+- Debido proceso: 75
 - Declaratoria de persona non grata: 2
-- Derecho a la educación: 5
-- Derecho a la salud: 6
+- Derecho a la educación: 6
+- Derecho a la paz: 1
+- Derecho a la salud: 7
 - Derecho a relacionarse por medios electrónicos con la Administración: 1
-- Derecho a un ambiente sano: 69
-- Derecho de petición y acceso a la información: 98
+- Derecho a un ambiente sano: 76
+- Derecho de petición y acceso a la información: 99
 - Derecho de rectificación o respuesta: 2
 - Derechos de las personas con discapacidad - accesibilidad: 5
-- Educación: 3
 - Ejecución del acto recurrido y efecto suspensivo: 11
 - Ejercicio de la regiduría y funcionamiento del Concejo: 2
 - Elección popular - constitucionalidad: 7
-- Empleo público: 11
-- Empleo público - nombramiento, estabilidad y salario: 11
+- Empleo público - nombramiento, estabilidad y salario: 13
+- Estado de necesidad y emergencia: 1
 - Función pública - probidad y prohibiciones: 2
-- Hábeas corpus: 3
+- Hábeas corpus: 1
+- Hacienda Pública - competencias de la Contraloría: 1
 - Honorarios profesionales: 8
-- Igualdad y no discriminación: 4
+- Igualdad y no discriminación: 5
+- Independencia judicial: 2
 - Intangibilidad de los actos propios: 2
+- Intimidad, datos personales y secreto de las comunicaciones: 4
 - Jerarquía impropia municipal: 1
-- Justicia administrativa pronta y cumplida (demora en resolver): 126
-- Justicia pronta y cumplida en sede judicial: 1
+- Justicia administrativa pronta y cumplida (demora en resolver): 130
+- Justicia pronta y cumplida en sede judicial: 2
 - Legitimación del Alcalde ante la Sala: 2
+- Libertad de asociación: 1
 - Libertad de expresión e información: 6
 - Libertad de trabajo y de comercio: 6
 - Libertad personal: 4
-- Libertad religiosa y de culto: 1
-- Libertades públicas: 3
+- Libertad religiosa y de culto: 2
+- Libertades públicas: 1
 - Licencias y actividades comerciales - potestad municipal: 6
-- Normas atípicas en leyes de presupuesto: 1
+- Normas atípicas en leyes de presupuesto: 3
 - Notariado - requisitos de la función: 2
 - Obras y servicios públicos - deber de actuar: 67
-- Organización del Estado: 18
+- Organización del Estado: 3
 - Órganos colegiados - privacidad de las sesiones: 2
 - Paridad de género municipal: 19
 - Participación ciudadana en órganos municipales: 1
 - Participación ciudadana en planes reguladores y asuntos ambientales: 3
 - Patrimonio cultural: 7
-- Pensiones y jubilaciones: 1
+- Pensiones y jubilaciones: 3
 - Peritos judiciales - régimen y sanciones: 1
+- Personas privadas de libertad - condiciones y derechos: 3
 - Planificación urbana y derecho de propiedad: 11
+- Poder Ejecutivo - competencias y desconcentración: 2
 - Policía municipal - creación y competencias: 2
-- Potestad disciplinaria en el empleo público: 1
-- Presupuesto 2027: 4
-- Procedimiento legislativo - consultas de constitucionalidad: 5
+- Potestad reglamentaria - límites: 1
+- Potestad sancionadora administrativa - tipicidad y proporcionalidad: 3
+- Procedimiento legislativo - consultas de constitucionalidad: 7
 - Propiedad intelectual: 4
 - Protección social de personas en condición de vulnerabilidad: 2
 - Publicidad de las sesiones municipales: 16
 - Pueblos indígenas - territorio, identidad y autogobierno: 5
-- Referéndum: 3
-- Sistema eléctrico (expediente 25.942): 25
+- Referéndum: 2
+- Reforma constitucional - límites: 1
+- Servicios públicos - titularidad y concesión: 5
 - Terminación anticipada del amparo: 4
 - Tributos municipales - constitucionalidad: 7
-- Tributos y contribuciones nacionales - constitucionalidad: 3
+- Tributos y contribuciones nacionales - constitucionalidad: 4
 - Tutela judicial - cobro y títulos ejecutivos: 1
 - Zona marítimo terrestre y dominio público: 4
 
