@@ -2,13 +2,13 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**17.271 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**17.270 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
 | Carpeta | Documentos | Contenido y criterio de orden |
 |---|---|---|
-| **Leyes y decretos nacionales/** | 697 | Leyes, códigos, decretos ejecutivos y tratados, por materia (18 carpetas). Fuente: SINALEVI. |
+| **Leyes y decretos nacionales/** | 696 | Leyes, códigos, decretos ejecutivos y tratados, por materia (18 carpetas). Fuente: SINALEVI. |
 | **Leyes locales/** | 99 | Leyes de patentes, impuestos municipales y licencias de un cantón, por provincia y cantón. Fuente: SINALEVI. |
 | **Reglamentos municipales/** | 4.945 | Reglamentos de cada municipalidad y concejo municipal de distrito, por provincia y cantón; los de federaciones, UNGL e IFAM van en «Entes intermunicipales». Fuente: SINALEVI. |
 | **Jurisprudencia administrativa (PGR)/** | 2.754 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Fuente: SINALEVI. |
@@ -36,7 +36,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Administrativo: 166
 - Agrario: 13
 - Ambiental: 50
-- Civil: 9
+- Civil: 8
 - Comercial: 27
 - Constitucional: 25
 - Derechos humanos: 14
@@ -211,7 +211,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ## Criterios
 
-- **Normas.** Se guarda la última versión publicada en SINALEVI al momento de la descarga; las reformas sueltas no se guardan porque cada norma base ya las incorpora. El campo `estado` reproduce lo que indica SINALEVI. De las 697 leyes y decretos nacionales, 637 figuran vigentes, 26 derogadas (se conservan como referencia histórica, marcadas en su ficha) y 34 no traen estado.
+- **Normas.** Se guarda la última versión publicada en SINALEVI al momento de la descarga; las reformas sueltas no se guardan porque cada norma base ya las incorpora. El campo `estado` reproduce lo que indica SINALEVI. De las 696 leyes y decretos nacionales, 637 figuran vigentes, 26 derogadas (se conservan como referencia histórica, marcadas en su ficha) y 33 no traen estado.
 - **Reglamentos municipales y leyes locales.** «Vigente» en la ficha significa que SINALEVI no marca la norma como derogada; no garantiza que sea la que rige. Cuando un cantón tiene dos reglamentos de la misma materia sin derogatoria expresa, rige el más reciente, y hay reglamentos cuya nota de encabezado avisa que fueron sustituidos: antes de citar uno, conviene leer esa nota.
 - **Un documento sin texto no se guarda.** Si SINALEVI solo ofrece el aviso «No hay artículos disponibles para mostrar» o «Texto no disponible», o devuelve el texto de otra norma, el pedido queda pendiente; nunca se rellena.
 - **Leyes con el mismo número.** `Ley N.md` es la norma principal; la homónima antigua lleva el año en el nombre («Ley 8 (1885) Código Fiscal»).
@@ -238,7 +238,7 @@ Catorce procesos de GitHub Actions (`.github/workflows/`) mantienen el acervo y 
 
 La Gaceta diaria lee La Gaceta y sus Alcances en el sitio de la Imprenta Nacional, detecta las leyes sancionadas y las que esas leyes reforman, y baja de SINALEVI la versión vigente de cada una. Si la ley ya está y hay versión más reciente, reemplaza el archivo; si no está, la agrega en `Leyes y decretos nacionales/<Materia>/Ley N.md`; si SINALEVI aún no la incorpora, la deja en `herramientas/leyes_pendientes.json` y la reintenta hasta por 15 días. `herramientas/ultimo_informe.md` resume la última corrida.
 
-Los archivos de pedidos y de exploración de `herramientas/` disparan su proceso al subirse, en cualquier rama: no deben editarse en una rama de trabajo.
+Los archivos de pedidos y de exploración de `herramientas/` disparan su proceso al subirse a `main`; en una rama de trabajo no disparan nada.
 
 ## Catálogo de la app
 

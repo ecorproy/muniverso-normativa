@@ -3,7 +3,7 @@ numero: "Ley 30"
 nombre: "Código Civil"
 materia: "civil"
 version_sinalevi: "22 de 22"
-ultima_reforma: "Ley 10166 del 2022-03-30"
+ultima_reforma: "Ley 10813 del 2025-11-16"
 enlace: ""
 ---
 
@@ -6280,7 +6280,3 @@ Unico. .....................................................
 De la vigencia de este Código.
 
 ARTÍCULO final. ............................................
-
-© 2026 Procuraduría de la Republica. Todos los derechos reservados.
-
-1
