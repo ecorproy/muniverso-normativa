@@ -16,7 +16,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1039662"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
 fondo: "Empleo público municipal; Legalidad, reglamentos y procedimiento"
-
+sentido_del_fallo: "Sin lugar"
+ratio: "La prescripción corre desde que el órgano competente recibe el informe de los hechos, no desde la denuncia."
+considerando_ratio: "IX y X"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 239-F-TC-2020 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

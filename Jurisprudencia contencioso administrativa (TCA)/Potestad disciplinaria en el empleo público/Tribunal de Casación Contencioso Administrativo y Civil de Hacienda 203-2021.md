@@ -16,7 +16,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1073392"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
 fondo: "Legalidad, reglamentos y procedimiento"
-
+sentido_del_fallo: "Sin lugar"
+ratio: "Anulado el acto por incompetencia de quien lo dictó, la sentencia es congruente y no procede lo demás que pide el actor."
+considerando_ratio: "IX"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 203-F-TC-2021 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

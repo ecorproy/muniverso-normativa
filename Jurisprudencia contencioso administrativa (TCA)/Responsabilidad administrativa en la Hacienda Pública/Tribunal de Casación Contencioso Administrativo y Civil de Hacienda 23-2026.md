@@ -16,7 +16,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1372782"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
 fondo: "Presupuesto municipal; Control interno, probidad y transparencia; Catastro, valoración y bienes inmuebles; Contabilidad, tesorería y patrimonio"
-
+sentido_del_fallo: "Sin lugar"
+ratio: "El funcionario usó fondos para un fin distinto del que fijaba la ley: la sanción se mantiene."
+considerando_ratio: "Único"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 23-F-TC-2026 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

@@ -16,7 +16,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1424922"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
 fondo: "Legalidad, reglamentos y procedimiento; Código de Trabajo; Empleo público municipal; Control interno, probidad y transparencia"
-
+sentido_del_fallo: "Sin lugar"
+ratio: "El despido es proporcional a la falta, y el sobreseimiento penal no impide la sanción disciplinaria."
+considerando_ratio: "XVI"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 132-2026 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

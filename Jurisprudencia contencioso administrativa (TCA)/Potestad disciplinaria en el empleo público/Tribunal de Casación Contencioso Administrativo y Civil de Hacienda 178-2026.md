@@ -16,7 +16,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1431047"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
 fondo: "Legalidad, reglamentos y procedimiento; Catastro, valoración y bienes inmuebles; Empleo público municipal"
-
+sentido_del_fallo: "Sin lugar"
+ratio: "Las responsabilidades disciplinaria y penal son independientes: la absolución posterior no anula el despido."
+considerando_ratio: "XXIII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 178-F-TC-2026 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

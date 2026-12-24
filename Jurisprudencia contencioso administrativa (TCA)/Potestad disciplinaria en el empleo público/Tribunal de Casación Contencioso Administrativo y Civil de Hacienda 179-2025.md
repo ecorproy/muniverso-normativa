@@ -16,7 +16,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1362452"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
 fondo: "Legalidad, reglamentos y procedimiento; Código de Trabajo"
-
+sentido_del_fallo: "Con lugar"
+ratio: "La potestad disciplinaria había prescrito según la Reforma Procesal Laboral: los actos sancionatorios son nulos."
+considerando_ratio: "X"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 179-2025 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

@@ -5,154 +5,11 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 138 · actualizado 2026-12-24
-
-### Otros procesos contencioso-administrativos (138)
-
-| Sentencia | Fecha | Municipalidad | Resultado | Expediente |
-|---|---|---|---|---|
-| [TCA 6039-2026](Otros%20procesos%20contencioso-administrativos/TCA%206039-2026.md) | 2026-08-28 |  | Con lugar (se acoge) | 210016721027CA |
-| [TCA 3255-2026](Otros%20procesos%20contencioso-administrativos/TCA%203255-2026.md) | 2026-05-21 |  | Con lugar (se acoge) | 170018831027CA |
-| [TCA 11412-2025](Otros%20procesos%20contencioso-administrativos/TCA%2011412-2025.md) | 2025-12-18 |  | Con lugar (se acoge) | 230002941125LA |
-| [TCA 10991-2025](Otros%20procesos%20contencioso-administrativos/TCA%2010991-2025.md) | 2025-11-27 |  | Con lugar (se acoge) | 230012101027CA |
-| [TCA 9431-2025](Otros%20procesos%20contencioso-administrativos/TCA%209431-2025.md) | 2025-09-26 |  | Sin lugar (se rechaza o confirma) | 230059521027CA |
-| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 281-2025](Otros%20procesos%20contencioso-administrativos/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20281-2025.md) | 2025-07-21 |  | Inadmisible | 230018870173LA |
-| [TCA 6531-2025](Otros%20procesos%20contencioso-administrativos/TCA%206531-2025.md) | 2025-07-02 |  | Inadmisible | 220058591027CA |
-| [TCA 5746-2025](Otros%20procesos%20contencioso-administrativos/TCA%205746-2025.md) | 2025-06-11 |  | Con lugar (se acoge) | 180115651027CA |
-| [TCA Sección IV 4613-2025](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20IV%204613-2025.md) | 2025-05-16 |  | Sin lugar (se rechaza o confirma) | 110074061027CA |
-| [TCA 4182-2025](Otros%20procesos%20contencioso-administrativos/TCA%204182-2025.md) | 2025-05-04 | Garabito | Otro | 240073081027CA |
-| [TCA 4142-2025](Otros%20procesos%20contencioso-administrativos/TCA%204142-2025.md) | 2025-05-02 | Nandayure | Sin lugar (se rechaza o confirma) | 250018831027CA |
-| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 33-2025](Otros%20procesos%20contencioso-administrativos/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2033-2025.md) | 2025-01-29 | Escazú | Otro | 240068401027CA |
-| [TCA Sección II 9419-2024](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20II%209419-2024.md) | 2024-12-12 |  | Otro | 230076191027CA |
-| [TCA 8218-2024](Otros%20procesos%20contencioso-administrativos/TCA%208218-2024.md) | 2024-11-13 |  | Con lugar (se acoge) | 110070701027CA |
-| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 414-2024](Otros%20procesos%20contencioso-administrativos/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20414-2024.md) | 2024-10-16 |  | Sin lugar (se rechaza o confirma) | 240029951027CA |
-| [TCA 5624-2024](Otros%20procesos%20contencioso-administrativos/TCA%205624-2024.md) | 2024-08-30 | Garabito | Otro | 170090351027CA |
-| [TCA 4301-2024](Otros%20procesos%20contencioso-administrativos/TCA%204301-2024.md) | 2024-07-03 |  | Sin lugar (se rechaza o confirma) | 240029951027CA |
-| [TCA 3196-2024](Otros%20procesos%20contencioso-administrativos/TCA%203196-2024.md) | 2024-05-17 |  | Inadmisible | 240028671027CA |
-| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 173-2024](Otros%20procesos%20contencioso-administrativos/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20173-2024.md) | 2024-05-02 |  | Con lugar (se acoge) | 120016691027CA |
-| [TCA 2510-2024](Otros%20procesos%20contencioso-administrativos/TCA%202510-2024.md) | 2024-04-16 |  | Con lugar (se acoge) | 210038301027CA |
-| [TCA 1895-2024](Otros%20procesos%20contencioso-administrativos/TCA%201895-2024.md) | 2024-03-25 |  | Con lugar (se acoge) | 100039341027CA |
-| [TCA 175-2024](Otros%20procesos%20contencioso-administrativos/TCA%20175-2024.md) | 2024-01-11 | San Mateo | Sin lugar (se rechaza o confirma) | 210048451027CA |
-| [TCA 3918-2023](Otros%20procesos%20contencioso-administrativos/TCA%203918-2023.md) | 2023-09-28 |  | Con lugar (se acoge) | 170023361027CA |
-| [TCA 1394-2023](Otros%20procesos%20contencioso-administrativos/TCA%201394-2023.md) | 2023-06-14 |  | Archivo | 230009321027CA |
-| [TCA 792-2023](Otros%20procesos%20contencioso-administrativos/TCA%20792-2023.md) | 2023-06-06 |  | Sin lugar (se rechaza o confirma) | 230012651027CA |
-| [TCA 684-2023](Otros%20procesos%20contencioso-administrativos/TCA%20684-2023.md) | 2023-03-13 |  | Con lugar (se acoge) | 220029861027CA |
-| [TCA Sección IV 1-2023](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20IV%201-2023.md) | 2023-01-09 |  | Con lugar (se acoge) | 200030961027CA |
-| [TCA 128-2022](Otros%20procesos%20contencioso-administrativos/TCA%20128-2022.md) | 2022-12-19 |  | Con lugar (se acoge) | 170092231027CA |
-| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 116-2022](Otros%20procesos%20contencioso-administrativos/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20116-2022.md) | 2022-04-01 | Alajuela | Sin lugar (se rechaza o confirma) | 190081041027CA |
-| [TCA 15-2022](Otros%20procesos%20contencioso-administrativos/TCA%2015-2022.md) | 2022-01-06 |  | Otro | 200033761027CA |
-| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 248-2021](Otros%20procesos%20contencioso-administrativos/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20248-2021.md) | 2021-12-16 |  | Con lugar (se acoge) | 170114121027CA |
-| [TCA 1441-2021](Otros%20procesos%20contencioso-administrativos/TCA%201441-2021.md) | 2021-10-20 |  | Sin lugar (se rechaza o confirma) | 210055461027CA |
-| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 24-2021](Otros%20procesos%20contencioso-administrativos/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2024-2021.md) | 2021-01-20 | Escazú | Otro | 200037421027CA |
-| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 431-2020](Otros%20procesos%20contencioso-administrativos/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20431-2020.md) | 2020-09-07 | Golfito | Sin lugar (se rechaza o confirma) | 160012321027CA |
-| [TCA Sección II 59-2020](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20II%2059-2020.md) | 2020-07-31 |  | Con lugar (se acoge) | 170035571027CA |
-| [TCA Sección II 55-2020](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20II%2055-2020.md) | 2020-07-31 |  | Con lugar (se acoge) | 170023371027CA |
-| [TCA Sección IV 75-2020](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20IV%2075-2020.md) | 2020-07-29 |  | Con lugar (se acoge) | 170104491027CA |
-| [TCA 1092-2020](Otros%20procesos%20contencioso-administrativos/TCA%201092-2020.md) | 2020-06-26 |  | Otro | 160060091027CA |
-| [TCA 1022-2020](Otros%20procesos%20contencioso-administrativos/TCA%201022-2020.md) | 2020-06-15 | Escazú | Sin lugar (se rechaza o confirma) | 190034051027CA |
-| [TCA Sección VII 60-2020](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VII%2060-2020.md) | 2020-06-05 | Escazú | Otro | 180043931027CA |
-| [TCA 2459-2020](Otros%20procesos%20contencioso-administrativos/TCA%202459-2020.md) | 2020-06-02 | Escazú | Con lugar (se acoge) | 200009411027CA |
-| [TCA Sección VII 58-2020](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VII%2058-2020.md) | 2020-05-29 | Escazú | Otro | 180043421027CA |
-| [TCA Sección II 38-2020](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20II%2038-2020.md) | 2020-05-28 |  | Con lugar (se acoge) | 170014101027CA |
-| [TCA Sección II 34-2020](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20II%2034-2020.md) | 2020-04-29 |  | Con lugar (se acoge) | 170035581027CA |
-| [TCA 181-2020](Otros%20procesos%20contencioso-administrativos/TCA%20181-2020.md) | 2020-02-13 | Cartago | Con lugar (se acoge) | 180092351027CA |
-| [TCA 294-2020](Otros%20procesos%20contencioso-administrativos/TCA%20294-2020.md) | 2020-01-31 |  | Con lugar (se acoge) | 190013121027CA |
-| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 50-2020](Otros%20procesos%20contencioso-administrativos/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2050-2020.md) | 2020-01-28 |  | Otro | 190002490181CI |
-| [TCA 18-2020](Otros%20procesos%20contencioso-administrativos/TCA%2018-2020.md) | 2020-01-09 |  | Con lugar (se acoge) | 190025381027CA |
-| [TCA 17-2020](Otros%20procesos%20contencioso-administrativos/TCA%2017-2020.md) | 2020-01-09 |  | Con lugar (se acoge) | 180094101027CA |
-| [TCA 16-2020](Otros%20procesos%20contencioso-administrativos/TCA%2016-2020.md) | 2020-01-08 |  | Con lugar (se acoge) | 180094081027CA |
-| [TCA 584-2019](Otros%20procesos%20contencioso-administrativos/TCA%20584-2019.md) | 2019-11-11 |  | Sin lugar (se rechaza o confirma) | 190065251027CA |
-| [TCA 1930-2019](Otros%20procesos%20contencioso-administrativos/TCA%201930-2019.md) | 2019-10-22 | Curridabat | Inadmisible | 190025391027CA |
-| [TCA 2509-2019](Otros%20procesos%20contencioso-administrativos/TCA%202509-2019.md) | 2019-10-16 | Orotina | Archivo | 180110721027CA |
-| [TCA 1817-2019](Otros%20procesos%20contencioso-administrativos/TCA%201817-2019.md) | 2019-08-05 | Cartago | Con lugar (se acoge) | 180092351027CA |
-| [TCA 1718-2019](Otros%20procesos%20contencioso-administrativos/TCA%201718-2019.md) | 2019-07-23 |  | Archivo | 180094091027CA |
-| [TCA 56-2019](Otros%20procesos%20contencioso-administrativos/TCA%2056-2019.md) | 2019-06-14 |  | Con lugar (se acoge) | 180090211027CA |
-| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 44-2019](Otros%20procesos%20contencioso-administrativos/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2044-2019.md) | 2019-03-26 | Coto Brus | Con lugar (se acoge) | 120047461027CA |
-| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 13-2019](Otros%20procesos%20contencioso-administrativos/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2013-2019.md) | 2019-02-06 | Cartago | Sin lugar (se rechaza o confirma) | 110005440641LA |
-| [TCA 88-2019](Otros%20procesos%20contencioso-administrativos/TCA%2088-2019.md) | 2019-01-11 |  | Archivo | 180073251027CA |
-| [TCA 611-2018](Otros%20procesos%20contencioso-administrativos/TCA%20611-2018.md) | 2018-04-10 |  | Sin lugar (se rechaza o confirma) | 170026941027CA |
-| [TCA 63-2018](Otros%20procesos%20contencioso-administrativos/TCA%2063-2018.md) | 2018-03-07 | Tibás | Sin lugar (se rechaza o confirma) | 150003461027CA |
-| [TCA Sección IV 10-2018](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20IV%2010-2018.md) | 2018-02-14 |  | Otro | 150071991027CA |
-| [TCA Sección VIII 67-2017](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VIII%2067-2017.md) | 2017-07-13 | Jiménez | Con lugar (se acoge) | 10020891027CA |
-| [TCA Sección I 68-2016](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20I%2068-2016.md) | 2016-07-21 |  | Sin lugar (se rechaza o confirma) | 140095181027CA |
-| [TCA Sección VIII 70-2016](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VIII%2070-2016.md) | 2016-06-28 |  | Sin lugar (se rechaza o confirma) | 110039731027CA |
-| [TCA Sección VI 85-2016](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VI%2085-2016.md) | 2016-05-25 | Tibás | Otro | 150003461027CA |
-| [TCA Sección V 52-2016](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20V%2052-2016.md) | 2016-05-20 |  | Con lugar (se acoge) | 130083491027CA |
-| [TCA Sección IV 47-2016](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20IV%2047-2016.md) | 2016-05-18 |  | Con lugar (se acoge) | 130063671027CA |
-| [TCA 1196-2016](Otros%20procesos%20contencioso-administrativos/TCA%201196-2016.md) | 2016-05-16 | Liberia | Otro | 150097031027CA |
-| [TCA Sección VIII 93-2015](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VIII%2093-2015.md) | 2015-09-30 |  | Inadmisible | 110051451027CA |
-| [TCA Sección I 96-2015](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20I%2096-2015.md) | 2015-09-24 |  | Inadmisible | 120029451027CA |
-| [TCA Sección VIII 50-2015](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VIII%2050-2015.md) | 2015-05-28 |  | Con lugar (se acoge) | 100043701027CA |
-| [TCA Sección IV 1-2015](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20IV%201-2015.md) | 2015-01-08 |  | Con lugar (se acoge) | 100035221027CA |
-| [TCA Sección I 67-2014](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20I%2067-2014.md) | 2014-09-17 |  | Con lugar (se acoge) | 110074151027CA |
-| [TCA Sección II 95-2014](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20II%2095-2014.md) | 2014-07-30 |  | Con lugar (se acoge) | 010002890163CA |
-| [TCA Sección VI 113-2014](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VI%20113-2014.md) | 2014-07-23 |  | Con lugar (se acoge) | 110005471027CA |
-| [TCA Sección VI 66-2014](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VI%2066-2014.md) | 2014-05-22 | Paraíso | Con lugar (se acoge) | 110011631027CA |
-| [TCA Sección IV 31-2014](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20IV%2031-2014.md) | 2014-04-09 |  | Con lugar (se acoge) | 100036441027CA |
-| [TCA Sección V 24-2014](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20V%2024-2014.md) | 2014-04-04 |  | Otro | 120053101027CA |
-| [TCA Sección I 22-2014](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20I%2022-2014.md) | 2014-04-01 |  | Con lugar (se acoge) | 100040351027CA |
-| [TCA Sección I 19-2014](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20I%2019-2014.md) | 2014-03-27 | Palmares | Sin lugar (se rechaza o confirma) | 130030761027CA |
-| [TCA Sección II 2-2014](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20II%202-2014.md) | 2014-01-30 | Abangares | Sin lugar (se rechaza o confirma) | 071001630389CI |
-| [TCA Sección II 17-2014](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20II%2017-2014.md) | 2014-01-30 |  | Otro | 060010040163CA |
-| [TCA Sección II 273-2013](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20II%20273-2013.md) | 2013-10-30 |  | Sin lugar (se rechaza o confirma) | 060003400163CA |
-| [TCA Sección VII 73-2013](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VII%2073-2013.md) | 2013-10-29 |  | Con lugar (se acoge) | 120025401027CA |
-| [TCA Sección VII 60-2013](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VII%2060-2013.md) | 2013-09-09 |  | Con lugar (se acoge) | 120002721027CA |
-| [TCA Sección VI 76-2013](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VI%2076-2013.md) | 2013-05-24 |  | Con lugar (se acoge) | 110055431027CA |
-| [TCA Sección I 31-2013](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20I%2031-2013.md) | 2013-04-29 |  | Otro | 000001090163CA |
-| [TCA Sección IX 115-2013](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20IX%20115-2013.md) | 2013-01-30 |  | Archivo | 120044621027CA |
-| [TCA Sección IX 1808-2012](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20IX%201808-2012.md) | 2012-11-21 |  | Archivo | 120041211027CA |
-| [TCA Sección IX 1809-2012](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20IX%201809-2012.md) | 2012-11-21 |  | Archivo | 120044571027CA |
-| [TCA Sección II 191-2012](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20II%20191-2012.md) | 2012-08-31 | Alajuela | Con lugar (se acoge) | 060001030163CA |
-| [TCA Sección II 2-2012](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20II%202-2012.md) | 2012-01-31 |  | Con lugar (se acoge) | 070015370016CA |
-| [TCA Sección V 220-2011](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20V%20220-2011.md) | 2011-09-30 | Limón | Sin lugar (se rechaza o confirma) | 100015431027CA |
-| [TCA Sección I 395-2011](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20I%20395-2011.md) | 2011-09-09 |  | Sin lugar (se rechaza o confirma) | 000010520163CA |
-| [TCA Sección V 200-2011](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20V%20200-2011.md) | 2011-08-03 |  | Con lugar (se acoge) | 100040621027CA |
-| [TCA Sección VII 46-2011](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VII%2046-2011.md) | 2011-06-28 | Alajuela | Con lugar (se acoge) | 060001030163CA |
-| [TCA Sección I 273-2011](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20I%20273-2011.md) | 2011-06-09 | San José | Otro | 060001060163CA |
-| [TCA Sección VII 1-2011](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VII%201-2011.md) | 2011-01-14 |  | Sin lugar (se rechaza o confirma) | 020007890163CA |
-| [TCA Sección VII 106-2010](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VII%20106-2010.md) | 2010-12-17 |  | Con lugar (se acoge) | 070004960163CA |
-| [TCA Sección I 607-2010](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20I%20607-2010.md) | 2010-12-08 |  | Otro | 070002870163CA |
-| [TCA Sección II 431-2010](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20II%20431-2010.md) | 2010-11-30 |  | Con lugar (se acoge) | 010002890163CA |
-| [TCA Sección IV 4294-2010](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20IV%204294-2010.md) | 2010-11-16 |  | Con lugar (se acoge) | 090033081027CA |
-| [TCA Sección VI 3830-2010](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VI%203830-2010.md) | 2010-10-11 |  | Con lugar (se acoge) | 080015101027CA |
-| [TCA Sección I 495-2010](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20I%20495-2010.md) | 2010-09-21 |  | Sin lugar (se rechaza o confirma) | 070012620163CA |
-| [TCA Sección VI 3419-2010](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VI%203419-2010.md) | 2010-09-10 | Desamparados | Otro | 100015291027CA |
-| [TCA Sección VIII 75-2010](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VIII%2075-2010.md) | 2010-08-31 |  | Con lugar (se acoge) | 030009800163CA |
-| [TCA Sección I 457-2010](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20I%20457-2010.md) | 2010-08-24 |  | Otro | 050004510163CA |
-| [TCA Sección VIII 67-2010](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VIII%2067-2010.md) | 2010-07-30 |  | Con lugar (se acoge) | 040006590163CA |
-| [TCA Sección VII 66-2010](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VII%2066-2010.md) | 2010-07-26 |  | Con lugar (se acoge) | 050010360163CA |
-| [TCA Sección I 355-2010](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20I%20355-2010.md) | 2010-06-22 |  | Sin lugar (se rechaza o confirma) | 970009480163CA |
-| [TCA Sección VIII 52-2010](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VIII%2052-2010.md) | 2010-05-31 |  | Con lugar (se acoge) | 030012600163CA |
-| [TCA Sección II 199-2010](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20II%20199-2010.md) | 2010-04-23 |  | Con lugar (se acoge) | 040008850163CA |
-| [TCA Sección VII 7-2010](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VII%207-2010.md) | 2010-01-27 |  | Sin lugar (se rechaza o confirma) | 050048400170CA |
-| [TCA Sección IX 112-2009](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20IX%20112-2009.md) | 2009-12-18 | Palmares | Con lugar (se acoge) | 060002720161CA |
-| [TCA Sección X 111-2009](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20X%20111-2009.md) | 2009-10-14 |  | Con lugar (se acoge) | 040000840163CA |
-| [TCA Sección VIII 42-2009](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VIII%2042-2009.md) | 2009-06-30 |  | Sin lugar (se rechaza o confirma) | 020011080163CA |
-| [TCA Sección X 60-2009](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20X%2060-2009.md) | 2009-06-05 |  | Con lugar (se acoge) | 040001390163CA |
-| [TCA Sección IX 9-2009](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20IX%209-2009.md) | 2009-01-30 |  | Con lugar (se acoge) | 050001840161CA |
-| [TCA Sección I 295-2008](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20I%20295-2008.md) | 2008-10-30 |  | Sin lugar (se rechaza o confirma) | 080002950014CA |
-| [TCA Sección VI 40-2008](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VI%2040-2008.md) | 2008-06-27 |  | Con lugar (se acoge) | 020007560161CA |
-| [TCA Sección VI 5-2008](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20VI%205-2008.md) | 2008-04-15 |  | Con lugar (se acoge) | 000001090163CA |
-| [TCA Sección I 21-2008](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20I%2021-2008.md) | 2008-01-30 |  | Otro | 070003720161CA |
-| [TCA Sección II 521-2007](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20II%20521-2007.md) | 2007-11-07 |  | Otro | 070002760161CA |
-| [TCA Sección III 426-2007](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20III%20426-2007.md) | 2007-10-17 |  | Otro | 070002000161CA |
-| [TCA Sección IV 42-2007](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20IV%2042-2007.md) | 2007-08-30 |  | Sin lugar (se rechaza o confirma) | 050003090161CA |
-| [TCA Sección IV 37-2007](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20IV%2037-2007.md) | 2007-08-13 | San José | Con lugar (se acoge) | 980005310163CA |
-| [TCA Sección IV 61-2006](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20IV%2061-2006.md) | 2006-07-07 |  | Con lugar (se acoge) | 010001650161CA |
-| [TCA Sección I 70-2006](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20I%2070-2006.md) | 2006-02-17 |  | Sin lugar (se rechaza o confirma) | 980003400163CA |
-| [TCA Sección I 507-2005](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20I%20507-2005.md) | 2005-11-23 |  | Sin lugar (se rechaza o confirma) | 000010420163CA |
-| [TCA Sección IV 58-2005](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20IV%2058-2005.md) | 2005-05-27 |  | Con lugar (se acoge) | 000015080161CA |
-| [TCA Sección III 145-2005](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20III%20145-2005.md) | 2005-05-20 |  | Inadmisible | 990010750163CA |
-| [TCA Sección I 101-2005](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20I%20101-2005.md) | 2005-03-11 | San José | Sin lugar (se rechaza o confirma) | 010002700163CA |
-| [TCA Sección I 297-2004](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20I%20297-2004.md) | 2004-07-02 | Curridabat | Otro | 030011810163CA |
-| [TCA Sección IV 43-2004](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20IV%2043-2004.md) | 2004-05-31 |  | Sin lugar (se rechaza o confirma) | 970001410163CA |
-| [TCA Sección IV 39-2004](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20IV%2039-2004.md) | 2004-05-17 |  | Sin lugar (se rechaza o confirma) | 990004500163CA |
-| [TCA Sección II 13-2004](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20II%2013-2004.md) | 2004-01-21 |  | Sin lugar (se rechaza o confirma) | 980003900163CA |
-| [TCA Sección I 155-2001](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20I%20155-2001.md) | 2001-06-08 | Montes de Oca | Otro | 950011480184CA |
+Total: 0 · actualizado 2026-12-24
 
 ## Sentencias ordenadas por ratio decidendi
 
-2174 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
+2434 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
 
 ### Acceso a la información pública (2)
 
@@ -470,7 +327,7 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección II 346-2006](Actos%20no%20recurribles%20-%20presupuestarios/TCA%20Sección%20II%20346-2006.md) | 2006-08-11 | Heredia | Mal elevado o mal admitido | El acuerdo presupuestario no tiene apelación municipal. |
 | [TCA Sección III 247-2005](Actos%20no%20recurribles%20-%20presupuestarios/TCA%20Sección%20III%20247-2005.md) | 2005-08-05 | Carrillo | Sin lugar | El acuerdo sobre ejecución presupuestaria, que debe aprobar la Contraloría, no admite veto. |
 
-### Actos no recurribles - reglamentarios o de alcance general (32)
+### Actos no recurribles - reglamentarios o de alcance general (33)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -491,6 +348,7 @@ Total: 138 · actualizado 2026-12-24
 | [TCA 4879-2023](Actos%20no%20recurribles%20-%20reglamentarios%20o%20de%20alcance%20general/TCA%204879-2023.md) | 2023-10-29 | Limón | Rechazo de plano | El manual descriptivo de puestos es de naturaleza reglamentaria y no tiene recurso (art. 163 d del Código Municipal). |
 | [TCA 286-2023](Actos%20no%20recurribles%20-%20reglamentarios%20o%20de%20alcance%20general/TCA%20286-2023.md) | 2023-07-03 |  | Inadmisible | El acuerdo es de naturaleza reglamentaria y no tiene recurso ante el jerarca impropio. |
 | [TCA Sección III 470-2019](Actos%20no%20recurribles%20-%20reglamentarios%20o%20de%20alcance%20general/TCA%20Sección%20III%20470-2019.md) | 2019-09-19 | Alajuela | Inadmisible | La reforma del reglamento de la junta de relaciones laborales no tiene recurso en esta vía (art. 163 d del Código Municipal). |
+| [Sentencia TCA III 2019-000243](Actos%20no%20recurribles%20-%20reglamentarios%20o%20de%20alcance%20general/Sentencia%20TCA%20III%202019-000243.md) | 2019-05-08 | Heredia | Inadmisible | El contenido de un reglamento municipal no se impugna ante el jerarca impropio, sino en la vía ordinaria. |
 | [TCA Sección III 634-2018](Actos%20no%20recurribles%20-%20reglamentarios%20o%20de%20alcance%20general/TCA%20Sección%20III%20634-2018.md) | 2018-12-21 | Buenos Aires | Inadmisible | El acuerdo es de naturaleza reglamentaria y no tiene recurso ante el jerarca impropio. |
 | [TCA 632-2018](Actos%20no%20recurribles%20-%20reglamentarios%20o%20de%20alcance%20general/TCA%20632-2018.md) | 2018-12-20 | Monteverde | Inadmisible | El acuerdo es de naturaleza reglamentaria y no tiene recurso ante el jerarca impropio. |
 | [TCA Sección III 154-2018](Actos%20no%20recurribles%20-%20reglamentarios%20o%20de%20alcance%20general/TCA%20Sección%20III%20154-2018.md) | 2018-04-12 | Siquirres | Inadmisible | El reglamento de publicidad exterior no tiene recurso en esta vía (art. 154 d del Código Municipal). |
@@ -507,29 +365,49 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 364-2008](Actos%20no%20recurribles%20-%20reglamentarios%20o%20de%20alcance%20general/TCA%20Sección%20III%20364-2008.md) | 2008-06-05 | Belén | Mal elevado o mal admitido | El transitorio de un reglamento es una norma y no tiene recurso en esta vía (art. 154 d del Código Municipal). |
 | [TCA Sección I 462-2006](Actos%20no%20recurribles%20-%20reglamentarios%20o%20de%20alcance%20general/TCA%20Sección%20I%20462-2006.md) | 2006-10-18 | Tibás | Con lugar | El acuerdo que aprueba un reglamento no tiene recurso de revisión: el Concejo no podía revocarlo por esa vía. |
 
-### Agotamiento de la vía administrativa y caducidad de la acción (12)
+### Agotamiento de la vía administrativa y caducidad de la acción (17)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 59-2026](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2059-2026.md) | 2026-03-26 |  | Sin lugar | Demandar ante un órgano incompetente no evita la caducidad: la acción se presentó vencido el plazo. |
+| [TCA 6531-2025](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%206531-2025.md) | 2025-07-02 |  | Inadmisible | La acción contra el decreto tarifario se presentó fuera de plazo, porque sus efectos se agotaron de inmediato: hay caducidad. |
 | [TCA Sección III 264-2022](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%20Sección%20III%20264-2022.md) | 2022-06-11 | San Mateo | Inadmisible | La Municipalidad dio por agotada la vía, prerrogativa a la que puede renunciar: el jerarca impropio ya no puede conocer. |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 116-2022](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20116-2022.md) | 2022-04-01 | Alajuela | Sin lugar | El actor no probó haber recurrido ante el jerarca impropio municipal: la demanda es inadmisible por no agotar la vía. |
 | [TCA Sección II 11-2022](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%20Sección%20II%2011-2022.md) | 2022-02-24 | Escazú | Inadmisible | La demanda se presentó después de vencido el plazo de caducidad: es inadmisible. |
 | [TCA 209-2022](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%20209-2022.md) | 2022-02-10 | Heredia | Inadmisible | La actora no demostró haber agotado la vía ante el jerarca impropio, requisito en materia municipal. |
 | [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 311-2021](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20311-2021.md) | 2021-08-23 | Sarapiquí | Inadmisible | La demanda es inadmisible: no se agotó la vía, porque faltó apelar ante el Tribunal lo resuelto por el alcalde. |
 | [TCA 2136-2019](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%202136-2019.md) | 2019-11-25 | Curridabat | Inadmisible | La demanda contra el despido es inadmisible: no se probó haber agotado la vía con la apelación ante el tribunal de trabajo. |
+| [TCA 1930-2019](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%201930-2019.md) | 2019-10-22 | Curridabat | Inadmisible | El pago del reajuste es un acto de efecto instantáneo: la Municipalidad pidió la lesividad después del año y la acción caducó. |
 | [TCA 1093-2019](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%201093-2019.md) | 2019-06-26 | Carrillo | Inadmisible | La actora no agotó la vía: no apeló el despido ante el juzgado de trabajo, que es el jerarca impropio en esa materia. |
 | [TCA Sección III 215-2012](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%20Sección%20III%20215-2012.md) | 2012-05-31 | San José | Archivo o rechazo por falta de interés actual | Otra sección ya eximió de agotar la vía y conoció del mismo acto: el recurso pierde objeto. |
 | [TCA Sección VIII 85-2009](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%20Sección%20VIII%2085-2009.md) | 2009-11-30 | Nicoya | Inadmisible | Rechazada la apelación municipal, el actor no acudió a la apelación por inadmisión: el acto quedó firme y consentido. |
 | [TCA Sección I 355-2009](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%20Sección%20I%20355-2009.md) | 2009-07-20 | San José | Sin lugar | En el proceso especial tributario, el plazo de treinta días se cuenta en días hábiles desde la notificación de lo resuelto en la adición y aclaración. |
 | [TCA Sección II 380-2008](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%20Sección%20II%20380-2008.md) | 2008-11-19 | San José | Sin lugar | Cuando se dictó el acto, el Concejo agotaba la vía en materia tributaria: no se exigía acudir al jerarca impropio. |
 | [TCA Sección III 391-2005](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%20Sección%20III%20391-2005.md) | 2005-11-25 | Alajuela | Con lugar | El Concejo rechazó el reclamo de forma expresa y así agotó la vía: debe darse curso a la demanda. |
+| [TCA Sección I 297-2004](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%20Sección%20I%20297-2004.md) | 2004-07-02 | Curridabat | Da por terminado el proceso | La parte no agotó correctamente la vía administrativa en el plazo que se le previno: se archiva el proceso. |
 | [TCA Sección II 164-2004](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%20Sección%20II%20164-2004.md) | 2004-03-31 | Nicoya | Sin lugar | En materia tributaria municipal el acuerdo del Concejo agota la vía, por lo que no hay acto consentido por falta de recurso. |
 
-### Amparo de legalidad - demora en resolver (4)
+### Amparo de legalidad - demora en resolver (19)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
 | [TCA 11323-2025](Amparo%20de%20legalidad%20-%20demora%20en%20resolver/TCA%2011323-2025.md) | 2025-12-15 | Grecia | Con lugar | La Municipalidad no resolvió la gestión en plazo: el Tribunal le ordena resolver y notificar en quince días hábiles. |
+| [TCA 1394-2023](Amparo%20de%20legalidad%20-%20demora%20en%20resolver/TCA%201394-2023.md) | 2023-06-14 | Escazú | Da por terminado el proceso | La gestión se contestó durante el plazo que dio el Tribunal: se cumplió la conducta omitida y el amparo termina. |
+| [TCA 684-2023](Amparo%20de%20legalidad%20-%20demora%20en%20resolver/TCA%20684-2023.md) | 2023-03-13 |  | Con lugar | La Administración no resolvió la gestión en el plazo legal: el Tribunal le ordena resolverla y notificarla. |
+| [TCA 2459-2020](Amparo%20de%20legalidad%20-%20demora%20en%20resolver/TCA%202459-2020.md) | 2020-06-02 | Escazú | Con lugar solo para costas, daños y perjuicios | La respuesta llegó después de los quince días concedidos: el amparo procede solo para costas, daños y perjuicios. |
+| [TCA 294-2020](Amparo%20de%20legalidad%20-%20demora%20en%20resolver/TCA%20294-2020.md) | 2020-01-31 |  | Con lugar | La Administración no resolvió la gestión en el plazo legal: el Tribunal le ordena resolverla y notificarla. |
+| [TCA 2509-2019](Amparo%20de%20legalidad%20-%20demora%20en%20resolver/TCA%202509-2019.md) | 2019-10-16 | Orotina | Da por terminado el proceso | La gestión se contestó durante el plazo que dio el Tribunal: se cumplió la conducta omitida y el amparo termina. |
+| [TCA 1817-2019](Amparo%20de%20legalidad%20-%20demora%20en%20resolver/TCA%201817-2019.md) | 2019-08-05 | Cartago | Con lugar | La Administración no resolvió la gestión en el plazo legal: el Tribunal le ordena resolverla y notificarla. |
 | [TCA 1735-2019](Amparo%20de%20legalidad%20-%20demora%20en%20resolver/TCA%201735-2019.md) | 2019-07-29 | Golfito | Con lugar | La Alcaldía debe dictar acto final sobre la gestión presentada: tramitarla no equivale a resolverla. |
+| [TCA 1718-2019](Amparo%20de%20legalidad%20-%20demora%20en%20resolver/TCA%201718-2019.md) | 2019-07-23 |  | Da por terminado el proceso | La gestión se contestó durante el plazo que dio el Tribunal: se cumplió la conducta omitida y el amparo termina. |
+| [TCA 88-2019](Amparo%20de%20legalidad%20-%20demora%20en%20resolver/TCA%2088-2019.md) | 2019-01-11 |  | Da por terminado el proceso | La gestión se contestó durante el plazo que dio el Tribunal: se cumplió la conducta omitida y el amparo termina. |
+| [TCA 3141-2018](Amparo%20de%20legalidad%20-%20demora%20en%20resolver/TCA%203141-2018.md) | 2018-09-24 |  | Con lugar | La Administración no resolvió la gestión en el plazo legal: el Tribunal le ordena resolverla y notificarla. |
+| [TCA 1196-2016](Amparo%20de%20legalidad%20-%20demora%20en%20resolver/TCA%201196-2016.md) | 2016-05-16 | Liberia | Da por terminado el proceso | La gestión se contestó durante el plazo que dio el Tribunal: se cumplió la conducta omitida y el amparo termina. |
+| [TCA Sección IX 115-2013](Amparo%20de%20legalidad%20-%20demora%20en%20resolver/TCA%20Sección%20IX%20115-2013.md) | 2013-01-30 |  | Da por terminado el proceso | La gestión se contestó durante el plazo que dio el Tribunal: se cumplió la conducta omitida y el amparo termina. |
+| [TCA Sección IX 1809-2012](Amparo%20de%20legalidad%20-%20demora%20en%20resolver/TCA%20Sección%20IX%201809-2012.md) | 2012-11-21 |  | Da por terminado el proceso | La gestión se contestó durante el plazo que dio el Tribunal: se cumplió la conducta omitida y el amparo termina. |
+| [TCA Sección IX 1808-2012](Amparo%20de%20legalidad%20-%20demora%20en%20resolver/TCA%20Sección%20IX%201808-2012.md) | 2012-11-21 |  | Da por terminado el proceso | La gestión se contestó durante el plazo que dio el Tribunal: se cumplió la conducta omitida y el amparo termina. |
+| [TCA Sección VI 3419-2010](Amparo%20de%20legalidad%20-%20demora%20en%20resolver/TCA%20Sección%20VI%203419-2010.md) | 2010-09-10 |  | Da por terminado el proceso | La gestión ya se había resuelto antes de demandar: el amparo es temerario y la actora paga las costas. |
+| [TCA Sección VI 3340-2010](Amparo%20de%20legalidad%20-%20demora%20en%20resolver/TCA%20Sección%20VI%203340-2010.md) | 2010-09-03 |  | Da por terminado el proceso | La gestión se contestó durante el plazo que dio el Tribunal: se cumplió la conducta omitida y el amparo termina. |
 | [TCA Sección III 578-2010](Amparo%20de%20legalidad%20-%20demora%20en%20resolver/TCA%20Sección%20III%20578-2010.md) | 2010-02-18 | Alajuelita | Corrige el trámite: se sigue como proceso de conocimiento | La inactividad de la Municipalidad se reclama en un proceso judicial: el asunto se tramita como proceso de conocimiento. |
 | [TCA Sección VI 654-2009](Amparo%20de%20legalidad%20-%20demora%20en%20resolver/TCA%20Sección%20VI%20654-2009.md) | 2009-04-03 | Escazú | Archivo o rechazo por falta de interés actual | La Municipalidad resolvió la gestión durante el proceso: se da por terminado el amparo de legalidad, sin costas. |
 
@@ -763,7 +641,7 @@ Total: 138 · actualizado 2026-12-24
 |---|---|---|---|---|
 | [TCA Sección III 345-2013](Autonomía%20municipal%20-%20límites%20frente%20a%20la%20competencia%20nacional/TCA%20Sección%20III%20345-2013.md) | 2013-08-27 | Alvarado | Con lugar: anula lo impugnado | El Concejo no puede prohibir los cultivos transgénicos ni negarles permisos: la materia se rige por ley y compete al Servicio Fitosanitario del Estado. |
 
-### Bienes municipales - permisos de uso y arrendamiento (23)
+### Bienes municipales - permisos de uso y arrendamiento (24)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -782,6 +660,7 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 614-2014](Bienes%20municipales%20-%20permisos%20de%20uso%20y%20arrendamiento/TCA%20Sección%20III%20614-2014.md) | 2014-12-10 | Osa | Con lugar | El Concejo no puede dejar sin efecto por acuerdo la titulación de lotes que autoriza una ley especial. |
 | [TCA Sección III 501-2014](Bienes%20municipales%20-%20permisos%20de%20uso%20y%20arrendamiento/TCA%20Sección%20III%20501-2014.md) | 2014-10-22 | Santo Domingo | Sin lugar | La ocupación del derecho de vía por mera tolerancia no genera posesión, derechos ni indemnización por el desalojo. |
 | [TCA Sección III 43-2014](Bienes%20municipales%20-%20permisos%20de%20uso%20y%20arrendamiento/TCA%20Sección%20III%2043-2014.md) | 2014-01-31 | Escazú | Sin lugar | El permiso para usar la acera es precario: puede revocarse con un plazo razonable, sin acudir a la anulación de actos favorables. |
+| [Sentencia TCA IV 2013-000012](Bienes%20municipales%20-%20permisos%20de%20uso%20y%20arrendamiento/Sentencia%20TCA%20IV%202013-000012.md) | 2013-02-25 | Montes de Oca | Parcialmente con lugar | Recuperar una franja como municipal exige un procedimiento previo si la titularidad no está probada; no se probó el daño. |
 | [TCA Sección III 395-2011](Bienes%20municipales%20-%20permisos%20de%20uso%20y%20arrendamiento/TCA%20Sección%20III%20395-2011.md) | 2011-10-14 | Grecia | Con lugar: anula lo impugnado | El Concejo no puede autorizar una actividad lucrativa en la vía pública, que es de dominio público. |
 | [TCA Sección III 321-2011](Bienes%20municipales%20-%20permisos%20de%20uso%20y%20arrendamiento/TCA%20Sección%20III%20321-2011.md) | 2011-09-09 | Desamparados | Sin lugar | La Municipalidad puede revocar el permiso de uso y desalojar el área de parque ocupada sin autorización. |
 | [TCA Sección III 3292-2010](Bienes%20municipales%20-%20permisos%20de%20uso%20y%20arrendamiento/TCA%20Sección%20III%203292-2010.md) | 2010-08-31 | Montes de Oca | Sin lugar | La Municipalidad puede recuperar un bien de dominio público y revocar el permiso de uso si da un plazo razonable. |
@@ -883,7 +762,14 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección II 365-2005](Competencia%20del%20jerarca%20impropio%20-%20contratación%20pública/TCA%20Sección%20II%20365-2005.md) | 2005-08-11 | Desamparados | Rechazo de plano | Los actos de un procedimiento de contratación pública tienen su propio régimen de recursos, ajeno al jerarca impropio. |
 | [TCA Sección III 121-2005](Competencia%20del%20jerarca%20impropio%20-%20contratación%20pública/TCA%20Sección%20III%20121-2005.md) | 2005-04-22 | Carrillo | Mal elevado o mal admitido | Los actos de un procedimiento de contratación pública tienen su propio régimen de recursos, ajeno al jerarca impropio. |
 
-### Competencia del jerarca impropio - materia laboral (259)
+### Competencia del jerarca impropio - materia electoral (2)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [Sentencia TCA III 2014-000108](Competencia%20del%20jerarca%20impropio%20-%20materia%20electoral/Sentencia%20TCA%20III%202014-000108.md) | 2014-03-12 | Siquirres | Mal elevado o mal admitido | La convocatoria a un plebiscito para revocar el mandato del alcalde es materia electoral: el Tribunal no es competente. |
+| [Sentencia TCA III 2012-000300](Competencia%20del%20jerarca%20impropio%20-%20materia%20electoral/Sentencia%20TCA%20III%202012-000300.md) | 2012-07-31 | Pérez Zeledón | Mal elevado o mal admitido | El plebiscito para revocar el mandato del alcalde es materia electoral: el Tribunal no es competente. |
+
+### Competencia del jerarca impropio - materia laboral (262)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -977,6 +863,7 @@ Total: 138 · actualizado 2026-12-24
 | [TCA 2646-2023](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%202646-2023.md) | 2023-08-29 | Pérez Zeledón | Incompetencia: remite el asunto | El asunto es laboral: se plantea el conflicto de competencia con el juzgado de trabajo ante el Consejo Superior. |
 | [TCA 287-2023](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20287-2023.md) | 2023-07-03 | Turrubares | Incompetencia: remite el asunto | Lo resuelto por la Alcaldía en materia laboral se apela ante el juzgado de trabajo, como jerarca impropio, y no ante este Tribunal. |
 | [TCA 285-2023](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20285-2023.md) | 2023-07-03 | Desamparados | Incompetencia: remite el asunto | Lo resuelto por la Alcaldía en materia laboral se apela ante el juzgado de trabajo, como jerarca impropio, y no ante este Tribunal. |
+| [Sentencia TCA III 2023-000251](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/Sentencia%20TCA%20III%202023-000251.md) | 2023-06-23 | Osa | Rechazo de plano | El juzgado laboral ya resolvió la apelación como jerarca impropio: no queda recurso que atender. |
 | [TCA 240-2023](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20240-2023.md) | 2023-06-14 | Guatuso | Incompetencia: remite el asunto | Lo resuelto por la Alcaldía en materia laboral se apela ante el juzgado de trabajo, como jerarca impropio, y no ante este Tribunal. |
 | [TCA 187-2023](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20187-2023.md) | 2023-05-23 | Grecia | Incompetencia: remite el asunto | Lo resuelto por la Alcaldía en materia laboral se apela ante el juzgado de trabajo, como jerarca impropio, y no ante este Tribunal. |
 | [TCA 106-2023](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20106-2023.md) | 2023-03-17 | Escazú | Incompetencia: remite el asunto | Lo resuelto por la Alcaldía en materia laboral se apela ante el juzgado de trabajo, como jerarca impropio, y no ante este Tribunal. |
@@ -1108,6 +995,7 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 235-2017](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%20235-2017.md) | 2017-06-21 | Escazú | Incompetencia: remite el asunto | Lo resuelto por la Alcaldía en materia laboral se apela ante el juzgado de trabajo, como jerarca impropio, y no ante este Tribunal. |
 | [TCA Sección III 234-2017](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%20234-2017.md) | 2017-06-21 | Escazú | Incompetencia: remite el asunto | Lo resuelto por la Alcaldía en materia laboral se apela ante el juzgado de trabajo, como jerarca impropio, y no ante este Tribunal. |
 | [TCA 2243-2016](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%202243-2016.md) | 2016-10-05 | Montes de Oca | Rechaza la excepción de incompetencia | El juzgado de trabajo actúa como jerarca impropio administrativo; el proceso judicial corresponde a la jurisdicción contenciosa. |
+| [Sentencia TCA III 2016-000372](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/Sentencia%20TCA%20III%202016-000372.md) | 2016-08-25 | Siquirres | Incompetencia: remite el asunto | Lo resuelto por la Alcaldía en materia laboral se apela ante el juzgado de trabajo, como jerarca impropio, y no ante este Tribunal. |
 | [TCA Sección III 359-2016](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%20359-2016.md) | 2016-08-10 | Nicoya | Incompetencia: remite el asunto | Lo resuelto por la Alcaldía en materia laboral se apela ante el juzgado de trabajo, como jerarca impropio, y no ante este Tribunal. |
 | [TCA Sección III 322-2016](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%20322-2016.md) | 2016-07-18 | San Carlos | Incompetencia: remite el asunto | Lo resuelto por la Alcaldía en materia laboral se apela ante el juzgado de trabajo, como jerarca impropio, y no ante este Tribunal. |
 | [TCA Sección III 315-2016](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%20315-2016.md) | 2016-07-14 | Orotina | Incompetencia: remite el asunto | Lo resuelto por la Alcaldía en materia laboral se apela ante el juzgado de trabajo, como jerarca impropio, y no ante este Tribunal. |
@@ -1129,6 +1017,7 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 92-2012](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%2092-2012.md) | 2012-03-02 | Siquirres | Rechazo de plano | El asunto es de contenido laboral, excluido de la competencia de este Tribunal como jerarca impropio. |
 | [TCA Sección III 84-2012](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%2084-2012.md) | 2012-02-23 | Siquirres | Rechazo de plano | El asunto es de contenido laboral, excluido de la competencia de este Tribunal como jerarca impropio. |
 | [TCA Sección III 65-2012](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%2065-2012.md) | 2012-02-17 | Paquera | Incompetencia: remite el asunto | Lo resuelto por la Alcaldía en materia laboral se apela ante el juzgado de trabajo, como jerarca impropio, y no ante este Tribunal. |
+| [Sentencia TCA III 2012-000064](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/Sentencia%20TCA%20III%202012-000064.md) | 2012-02-17 | Tibás | Mal elevado o mal admitido | Lo resuelto por la Alcaldía en materia laboral se apela ante el juzgado de trabajo, como jerarca impropio, y no ante este Tribunal. |
 | [TCA Sección III 49-2012](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%2049-2012.md) | 2012-02-10 | Liberia | Mal elevado o mal admitido | El asunto es de contenido laboral, excluido de la competencia de este Tribunal como jerarca impropio. |
 | [TCA Sección III 48-2012](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%2048-2012.md) | 2012-02-10 | Quepos | Mal elevado o mal admitido | El asunto es de contenido laboral, excluido de la competencia de este Tribunal como jerarca impropio. |
 | [TCA Sección III 43-2012](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%2043-2012.md) | 2012-02-10 | Belén | Mal elevado o mal admitido | El asunto es de contenido laboral, excluido de la competencia de este Tribunal como jerarca impropio. |
@@ -1376,6 +1265,22 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 270-2009](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%20270-2009.md) | 2009-02-20 | Santo Domingo | Sin lugar | El reclamo de daños contra la Municipalidad no se decide en la jerarquía impropia: puede acudirse directamente a la vía judicial. |
 | [TCA Sección III 678-2008](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%20678-2008.md) | 2008-09-12 | San José | Sin lugar | El reclamo de daños contra la Municipalidad no se decide en la jerarquía impropia: puede acudirse directamente a la vía judicial. |
 
+### Competencia entre tribunales (5)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 55-2026](Competencia%20entre%20tribunales/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2055-2026.md) | 2026-03-19 |  | Rechazo de plano | El concurso para contratar personal en una empresa pública está sujeto al control de lo contencioso administrativo. |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 50-2020](Competencia%20entre%20tribunales/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2050-2020.md) | 2020-01-28 |  | Resuelve el conflicto de competencia | Los procesos sumarios corresponden al Juzgado Contencioso y no al Tribunal, que solo conoce los de conocimiento. |
+| [TCA Sección I 21-2008](Competencia%20entre%20tribunales/TCA%20Sección%20I%2021-2008.md) | 2008-01-30 |  | Incompetencia: remite el asunto | El cobro de reajustes no impugna una adjudicación: corresponde al Juzgado Contencioso en primera instancia y no al Tribunal. |
+| [TCA Sección II 521-2007](Competencia%20entre%20tribunales/TCA%20Sección%20II%20521-2007.md) | 2007-11-07 |  | Incompetencia: remite el asunto | El cobro de reajustes no impugna una adjudicación: corresponde al Juzgado Contencioso en primera instancia y no al Tribunal. |
+| [TCA Sección III 426-2007](Competencia%20entre%20tribunales/TCA%20Sección%20III%20426-2007.md) | 2007-10-17 |  | Incompetencia: remite el asunto | El cobro de reajustes no impugna una adjudicación: corresponde al Juzgado Contencioso en primera instancia y no al Tribunal. |
+
+### Competencias municipales y de otros entes - salud y construcciones (1)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [Sentencia TCA IX 2009-000079](Competencias%20municipales%20y%20de%20otros%20entes%20-%20salud%20y%20construcciones/Sentencia%20TCA%20IX%202009-000079.md) | 2009-08-31 |  | Parcialmente con lugar | Verificar retiros y permisos de construcción compete a la Municipalidad: la orden sanitaria de cierre es nula. |
+
 ### Concejo Municipal - federaciones y uniones de municipalidades (9)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
@@ -1390,7 +1295,7 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección II 219-2005](Concejo%20Municipal%20-%20federaciones%20y%20uniones%20de%20municipalidades/TCA%20Sección%20II%20219-2005.md) | 2005-05-19 | Curridabat | Sin lugar | La representación municipal ante una federación es un cargo de confianza y puede revocarse sin procedimiento previo. |
 | [TCA Sección III 952-2001](Concejo%20Municipal%20-%20federaciones%20y%20uniones%20de%20municipalidades/TCA%20Sección%20III%20952-2001.md) | 2001-11-16 | San José | Parcialmente con lugar | El Concejo puede retirar a la Municipalidad de la Unión Nacional de Gobiernos Locales, pero no reinvertir la contribución ya presupuestada. |
 
-### Concejo Municipal - integración, funcionamiento y acuerdos (38)
+### Concejo Municipal - integración, funcionamiento y acuerdos (39)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -1408,6 +1313,7 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 427-2017](Concejo%20Municipal%20-%20integración,%20funcionamiento%20y%20acuerdos/TCA%20Sección%20III%20427-2017.md) | 2017-10-31 | Sarchí | Sin lugar | El Concejo puede repetir una votación para corregir un error de conteo antes de que el acuerdo quede firme. |
 | [TCA Sección III 172-2017](Concejo%20Municipal%20-%20integración,%20funcionamiento%20y%20acuerdos/TCA%20Sección%20III%20172-2017.md) | 2017-04-28 | Puntarenas | Sin lugar | El Concejo puede anular de oficio sus propios acuerdos, salvo los límites de la intangibilidad de los actos propios. |
 | [TCA Sección III 38-2017](Concejo%20Municipal%20-%20integración,%20funcionamiento%20y%20acuerdos/TCA%20Sección%20III%2038-2017.md) | 2017-01-31 | Coto Brus | Con lugar: anula lo impugnado | El alcalde puede convocar a sesión extraordinaria: el Concejo no puede llamarle la atención por hacerlo. |
+| [Sentencia TCA III 2016-000474](Concejo%20Municipal%20-%20integración,%20funcionamiento%20y%20acuerdos/Sentencia%20TCA%20III%202016-000474.md) | 2016-10-27 | Santa Ana | Con lugar: anula lo impugnado | El reglamento no se publicó en forma completa en el diario oficial: es ineficaz. |
 | [TCA Sección III 337-2016](Concejo%20Municipal%20-%20integración,%20funcionamiento%20y%20acuerdos/TCA%20Sección%20III%20337-2016.md) | 2016-07-28 | Santa Cruz | Con lugar: anula lo impugnado | Es nulo el acuerdo que no pasó por comisión ni dispensó de ese trámite de forma expresa. |
 | [TCA Sección III 320-2016](Concejo%20Municipal%20-%20integración,%20funcionamiento%20y%20acuerdos/TCA%20Sección%20III%20320-2016.md) | 2016-07-15 | Moravia | Sin lugar | El Concejo puede elegir el lugar de sus sesiones dentro del cantón, con la debida justificación. |
 | [TCA Sección III 188-2016](Concejo%20Municipal%20-%20integración,%20funcionamiento%20y%20acuerdos/TCA%20Sección%20III%20188-2016.md) | 2016-05-19 | Santo Domingo | Con lugar: anula lo impugnado | Es nulo el acuerdo que no pasó por comisión ni dispensó de ese trámite de forma expresa, aunque se aprobara por unanimidad. |
@@ -1433,7 +1339,7 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 183-2003](Concejo%20Municipal%20-%20integración,%20funcionamiento%20y%20acuerdos/TCA%20Sección%20III%20183-2003.md) | 2003-06-27 | Barva | Parcialmente con lugar | El Concejo no puede declinar la competencia para conocer el recurso, y los regidores no pueden apelar los acuerdos del propio órgano. |
 | [TCA Sección III 10164-1999](Concejo%20Municipal%20-%20integración,%20funcionamiento%20y%20acuerdos/TCA%20Sección%20III%2010164-1999.md) | 1999-09-03 | Curridabat | Sin lugar | Una comisión del Concejo puede pedir informes a las dependencias sin sustituir al ejecutivo municipal. |
 
-### Concejo y Alcaldía - distribución de competencias (92)
+### Concejo y Alcaldía - distribución de competencias (95)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -1469,12 +1375,14 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 169-2017](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/TCA%20Sección%20III%20169-2017.md) | 2017-04-28 | Palmares | Sin lugar | El visto bueno genérico del Concejo sobre un estacionamiento no sustituye las licencias ni las potestades de la Alcaldía. |
 | [TCA Sección III 48-2017](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/TCA%20Sección%20III%2048-2017.md) | 2017-02-09 | Upala | Sin lugar | El Concejo decide de forma discrecional si aprueba una modificación presupuestaria: la administración no tiene derecho a ella. |
 | [TCA Sección III 339-2016](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/TCA%20Sección%20III%20339-2016.md) | 2016-07-28 | Escazú | Sin lugar | La excitativa del Concejo para aplicar las normas internacionales de contabilidad no invade las funciones del alcalde. |
+| [Sentencia TCA III 2016-000334](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/Sentencia%20TCA%20III%202016-000334.md) | 2016-07-21 | Escazú | Sin lugar | El veto no precisa qué parte del programa de gobierno contradice la política del Concejo sobre pirotecnia. |
 | [TCA Sección III 165-2016](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/TCA%20Sección%20III%20165-2016.md) | 2016-04-29 | Alvarado | Con lugar: anula lo impugnado | El Concejo no puede suspender el ascenso de un funcionario que depende del alcalde. |
 | [TCA Sección III 163-2016](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/TCA%20Sección%20III%20163-2016.md) | 2016-04-29 | Escazú | Sin lugar | El reglamento puede permitir que los regidores pidan información directamente a los funcionarios municipales. |
 | [TCA Sección III 160-2016](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/TCA%20Sección%20III%20160-2016.md) | 2016-04-29 | Goicoechea | Con lugar: anula lo impugnado | Decidir el tipo de contrato de una oficina administrativa es un acto concreto que compete a la Alcaldía, no una política del Concejo. |
 | [TCA Sección III 140-2016](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/TCA%20Sección%20III%20140-2016.md) | 2016-04-21 | Moravia | Con lugar: anula lo impugnado | El Concejo debe coordinar el uso de un parque con las obras que la Alcaldía ya tenía programadas. |
 | [TCA Sección III 433-2015](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/TCA%20Sección%20III%20433-2015.md) | 2015-08-31 | Goicoechea | Con lugar: anula lo impugnado | El Concejo no puede asumir la administración interna, que es propia del alcalde. |
 | [TCA Sección III 338-2015](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/TCA%20Sección%20III%20338-2015.md) | 2015-06-30 | Orotina | Con lugar: anula lo impugnado | El Concejo no puede dejar sin efecto una circular del alcalde que aplica la estructura que el propio Concejo aprobó. |
+| [Sentencia TCA III 2015-000321](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/Sentencia%20TCA%20III%202015-000321.md) | 2015-06-25 | Parrita | Con lugar: anula lo impugnado | El Concejo no puede ordenar al alcalde que archive un procedimiento disciplinario en trámite. |
 | [TCA Sección III 302-2015](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/TCA%20Sección%20III%20302-2015.md) | 2015-06-19 | Siquirres | Sin lugar | El Concejo puede pedir cuentas a la Alcaldía por usar fondos en un fin distinto del aprobado. |
 | [TCA Sección III 232-2015](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/TCA%20Sección%20III%20232-2015.md) | 2015-05-14 | Puriscal | Con lugar: anula lo impugnado | El Concejo no puede desconocer su propio reglamento ni la competencia de la Alcaldía sobre las cajas recaudadoras. |
 | [TCA Sección III 120-2015](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/TCA%20Sección%20III%20120-2015.md) | 2015-03-19 | Palmares | Con lugar: anula lo impugnado | Resolver sobre la concesión del local municipal corresponde al Concejo, no al Alcalde: el acto es nulo por incompetencia. |
@@ -1501,6 +1409,7 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 540-2012](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/TCA%20Sección%20III%20540-2012.md) | 2012-12-13 | Carrillo | Parcialmente con lugar | El Concejo no puede exigir el visto bueno de la asesoría legal en todo cartel; sí puede pedir que se use el sistema electrónico. |
 | [TCA Sección III 301-2012](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/TCA%20Sección%20III%20301-2012.md) | 2012-07-31 | Montes de Oro | Con lugar: anula lo impugnado | Desde la Ley 8773, la apelación contra un despido del alcalde corresponde a la jurisdicción laboral y no al Concejo. |
 | [TCA Sección III 285-2012](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/TCA%20Sección%20III%20285-2012.md) | 2012-07-20 | Santa Cruz | Sin lugar | El Concejo dirige a su personal de confianza; el alcalde no puede disponer sobre él. |
+| [Sentencia TCA III 2012-000263](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/Sentencia%20TCA%20III%202012-000263.md) | 2012-06-29 | Liberia | Sin lugar | El alcalde asigna y modifica las funciones de la vicealcaldía, sin que ello cree derechos a su favor. |
 | [TCA Sección III 319-2011](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/TCA%20Sección%20III%20319-2011.md) | 2011-09-09 | Turrialba | Con lugar | El Concejo no puede suspender concursos de plazas administrativas, que son competencia exclusiva del alcalde. |
 | [TCA Sección III 221-2011](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/TCA%20Sección%20III%20221-2011.md) | 2011-06-16 | Tarrazú | Sin lugar | Fomentar los símbolos del cantón forma parte de la política de gobierno que define el Concejo. |
 | [TCA Sección III 192-2011](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/TCA%20Sección%20III%20192-2011.md) | 2011-05-31 | Quepos | Sin lugar | El Concejo puede exigir al alcalde que corrija y complete su informe de labores. |
@@ -1530,44 +1439,100 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 351-2003](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/TCA%20Sección%20III%20351-2003.md) | 2003-11-14 | Talamanca | Sin lugar | Los acuerdos sobre el uso de maquinaria y el cumplimiento de dictámenes no invaden la competencia del alcalde. |
 | [TCA Sección III 6732-1997](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/TCA%20Sección%20III%206732-1997.md) | 1997-07-04 | Montes de Oca | Con lugar | Los regidores no pueden asumir la negociación de la convención colectiva, que es función administrativa del ejecutivo municipal. |
 
-### Contratación pública (17)
+### Contratación pública - adjudicación y evaluación de ofertas (8)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
-| [TCA Sección VI 59-2021](Contratación%20pública/TCA%20Sección%20VI%2059-2021.md) | 2021-05-10 | La Unión | Parcialmente con lugar | Los servicios de abogacía prestados a la Municipalidad deben pagarse, según lo que se probó en el proceso. |
-| [TCA Sección III 401-2019](Contratación%20pública/TCA%20Sección%20III%20401-2019.md) | 2019-07-31 | Montes de Oca | Con lugar: anula lo impugnado | La ampliación del contrato no puede superar el límite del procedimiento de contratación utilizado. |
-| [TCA Sección III 208-2015](Contratación%20pública/TCA%20Sección%20III%20208-2015.md) | 2015-04-30 | San José | Sin lugar | La contratista no probó que el atraso de la obra se debiera a la ampliación del contrato: no procede el reclamo ni la prórroga. |
-| [TCA Sección II 39-2015](Contratación%20pública/TCA%20Sección%20II%2039-2015.md) | 2015-04-30 |  | Parcialmente con lugar | La contratista tiene derecho al pago de la obra extra que demostró, pero no de los demás reclamos, que quedaron sin prueba. |
-| [TCA Sección III 391-2014](Contratación%20pública/TCA%20Sección%20III%20391-2014.md) | 2014-08-21 | Siquirres | Sin lugar | El Concejo puede fijar por reglamento el monto hasta el cual contrata la Alcaldía; solo un monto extremo exige sustento técnico. |
-| [TCA Sección III 62-2014](Contratación%20pública/TCA%20Sección%20III%2062-2014.md) | 2014-02-19 | Santa Bárbara | Sin lugar | El Concejo puede suspender cautelarmente un contrato cuando a la vez ordena el procedimiento para anularlo. |
-| [TCA Sección III 455-2013](Contratación%20pública/TCA%20Sección%20III%20455-2013.md) | 2013-10-31 | Siquirres | Sin lugar | La Municipalidad debe pagar los equipos que recibió, aunque se los hayan sustraído y haya un proceso penal en curso. |
-| [TCA Sección II 284-2013](Contratación%20pública/TCA%20Sección%20II%20284-2013.md) | 2013-10-30 |  | Sin lugar | El contratista no probó que las partes acordaran suspender el contrato ni otros daños que los reconocidos. |
-| [TCA Sección III 296-2013](Contratación%20pública/TCA%20Sección%20III%20296-2013.md) | 2013-07-16 | Puriscal | Sin lugar | El Concejo decide qué necesita contratar; los detalles del procedimiento corresponden a la Administración y no justifican el veto. |
-| [TCA Sección III 291-2013](Contratación%20pública/TCA%20Sección%20III%20291-2013.md) | 2013-07-11 | Puriscal | Sin lugar | El Concejo decide qué necesita contratar; los detalles del procedimiento corresponden a la Administración y no justifican el veto. |
-| [TCA Sección II 75-2013](Contratación%20pública/TCA%20Sección%20II%2075-2013.md) | 2013-03-27 |  | Sin lugar | El contratista de un contrato llave en mano a suma alzada asume los sobrecostos propios de su riesgo contractual. |
-| [TCA Sección II 62-2011](Contratación%20pública/TCA%20Sección%20II%2062-2011.md) | 2011-06-30 |  | Sin lugar | El contratista no probó las obras adicionales ni su costo, y no hay saldo de reajuste a su favor. |
-| [TCA Sección I 125-2011](Contratación%20pública/TCA%20Sección%20I%20125-2011.md) | 2011-03-14 |  | Parcialmente con lugar | La demora de la Administración en ejecutar el contrato adjudicado causa un daño indemnizable al adjudicatario, aunque el derecho se reconociera en amparo. |
-| [TCA Sección II 14-2011](Contratación%20pública/TCA%20Sección%20II%2014-2011.md) | 2011-02-28 |  | Sin lugar | Exigir la certificación de compatibilidad de los equipos es un requisito razonable del cartel. |
-| [TCA Sección III 44-2011](Contratación%20pública/TCA%20Sección%20III%2044-2011.md) | 2011-02-11 | Belén | Sin lugar | El Concejo puede no aprobar una contratación que juzga desmedida si hay personal y estudios para hacer el trabajo. |
-| [TCA Sección III 282-2008](Contratación%20pública/TCA%20Sección%20III%20282-2008.md) | 2008-05-07 | Montes de Oro | Sin lugar | Sin una delegación expresa en la Alcaldía, la contratación compete al Concejo, que puede conocer antes el expediente. |
-| [TCA Sección II 144-1999](Contratación%20pública/TCA%20Sección%20II%20144-1999.md) | 1999-04-29 | Limón | Con lugar | La Municipalidad recibió el combustible y debe pagarlo: lo contrario sería enriquecimiento ilícito. |
+| [TCA 128-2022](Contratación%20pública%20-%20adjudicación%20y%20evaluación%20de%20ofertas/TCA%20128-2022.md) | 2022-12-19 |  | Sin lugar | La oferente no contestó los pedidos de aclaración sobre su precio: excluirla por precio ruinoso es válido. |
+| [TCA Sección VI 113-2014](Contratación%20pública%20-%20adjudicación%20y%20evaluación%20de%20ofertas/TCA%20Sección%20VI%20113-2014.md) | 2014-07-23 |  | Sin lugar | El precio era el único factor de evaluación y no se probó que el ofrecido fuera ruinoso: la adjudicación es válida. |
+| [TCA Sección II 14-2011](Contratación%20pública%20-%20adjudicación%20y%20evaluación%20de%20ofertas/TCA%20Sección%20II%2014-2011.md) | 2011-02-28 |  | Sin lugar | Exigir la certificación de compatibilidad de los equipos es un requisito razonable del cartel. |
+| [TCA Sección IX 112-2009](Contratación%20pública%20-%20adjudicación%20y%20evaluación%20de%20ofertas/TCA%20Sección%20IX%20112-2009.md) | 2009-12-18 | Palmares | Sin lugar | La oferta incumplía un requisito esencial del cartel que no podía subsanarse: su exclusión es válida. |
+| [TCA Sección IX 9-2009](Contratación%20pública%20-%20adjudicación%20y%20evaluación%20de%20ofertas/TCA%20Sección%20IX%209-2009.md) | 2009-01-30 |  | Parcialmente con lugar | La adjudicación se decidió con un voto de calidad de quien no era competente para emitirlo: es nula y procede indemnizar. |
+| [TCA Sección IV 42-2007](Contratación%20pública%20-%20adjudicación%20y%20evaluación%20de%20ofertas/TCA%20Sección%20IV%2042-2007.md) | 2007-08-30 |  | Sin lugar | La visita al sitio se hizo antes de recibir ofertas, aunque en otra fecha: la adjudicataria era elegible. |
+| [TCA Sección IV 61-2006](Contratación%20pública%20-%20adjudicación%20y%20evaluación%20de%20ofertas/TCA%20Sección%20IV%2061-2006.md) | 2006-07-07 |  | Sin lugar | La oferta de la actora no detalló los plazos de entrega como pedía el cartel: su exclusión es válida. |
+| [TCA Sección IV 58-2005](Contratación%20pública%20-%20adjudicación%20y%20evaluación%20de%20ofertas/TCA%20Sección%20IV%2058-2005.md) | 2005-05-27 |  | Sin lugar | La oferta de la actora no cumplía las condiciones del cartel: la readjudicación de la Contraloría es válida. |
 
-### Costas del proceso (2)
+### Contratación pública - ejecución, terminación y pago (34)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
+| [TCA 3856-2026](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%203856-2026.md) | 2026-06-12 |  | Sin lugar | Los intereses por el pago tardío de las facturas prescribieron, y no se probó el daño moral. |
+| [TCA 4122-2024](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%204122-2024.md) | 2024-06-27 |  | Sin lugar | La empresa cobró un rubro eventual sin probar que entregó los productos: debe devolver lo pagado sin causa. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 60-2023](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2060-2023.md) | 2023-04-20 |  | Parcialmente con lugar | Parte de la utilidad esperada ya se había pagado con una factura: no puede indemnizarse de nuevo. |
+| [TCA 1-2023](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%201-2023.md) | 2023-01-17 |  | Parcialmente con lugar | La Junta debe pagar la obra recibida; los trabajos hechos sin tramitar la modificación del contrato no dan derecho al reajuste. |
+| [TCA Sección IV 60-2022](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20IV%2060-2022.md) | 2022-06-15 |  | Parcialmente con lugar | La contratista probó solo una parte de las obras adicionales y de los atrasos que reclama. |
+| [TCA Sección VI 59-2021](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20VI%2059-2021.md) | 2021-05-10 | La Unión | Parcialmente con lugar | Los servicios de abogacía prestados a la Municipalidad deben pagarse, según lo que se probó en el proceso. |
+| [TCA Sección III 401-2019](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20III%20401-2019.md) | 2019-07-31 | Montes de Oca | Con lugar: anula lo impugnado | La ampliación del contrato no puede superar el límite del procedimiento de contratación utilizado. |
+| [TCA Sección VI 90-2018](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20VI%2090-2018.md) | 2018-08-06 |  | Con lugar | El precio de los servicios de salud se pactó por año: la CCSS debe pagar los servicios según ese acuerdo. |
+| [TCA Sección IV 10-2018](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20IV%2010-2018.md) | 2018-02-14 |  | Parcialmente con lugar | La rebaja del precio ya había sido anulada en su origen: la nulidad del oficio posterior carece de interés actual. |
+| [TCA Sección VI 116-2017](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20VI%20116-2017.md) | 2017-09-26 |  | Sin lugar | El contratista compró equipos sin la autorización previa de la CCSS: no puede cobrarlos. |
+| [TCA Sección VIII 67-2017](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20VIII%2067-2017.md) | 2017-07-13 |  | Sin lugar | La contratista asumió los riesgos de la obra: paralizar el túnel no le da derecho a cobrar los costos extra. |
+| [TCA Sección VIII 70-2016](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20VIII%2070-2016.md) | 2016-06-28 |  | Parcialmente con lugar | La resolución del contrato por incumplimiento es válida, pero la liquidación de daños debe ajustarse al período probado. |
+| [TCA Sección V 52-2016](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20V%2052-2016.md) | 2016-05-20 |  | Parcialmente con lugar | El INS debe pagar lo dejado de percibir por cambiar el contrato sin acuerdo, según los precios de la oferta. |
+| [TCA Sección IV 47-2016](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20IV%2047-2016.md) | 2016-05-18 |  | Parcialmente con lugar | El contrato se resolvió por incumplimiento de las empresas, que no probaron un motivo espurio de la Administración. |
+| [TCA Sección I 96-2015](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20I%2096-2015.md) | 2015-09-24 |  | Parcialmente con lugar | El contrato fijó una suma libre de impuestos: el Teatro Nacional debe pagarla íntegra y no podía deducir el tributo. |
+| [TCA Sección III 208-2015](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20III%20208-2015.md) | 2015-04-30 | San José | Sin lugar | La contratista no probó que el atraso de la obra se debiera a la ampliación del contrato: no procede el reclamo ni la prórroga. |
+| [TCA Sección II 39-2015](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20II%2039-2015.md) | 2015-04-30 |  | Parcialmente con lugar | La contratista tiene derecho al pago de la obra extra que demostró, pero no de los demás reclamos, que quedaron sin prueba. |
+| [TCA Sección VI 66-2014](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20VI%2066-2014.md) | 2014-05-22 |  | Sin lugar | La actora no era la contratista de la Comisión de Emergencias: el conflicto entre empresas privadas va al juzgado civil. |
+| [TCA Sección I 22-2014](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20I%2022-2014.md) | 2014-04-01 |  | Sin lugar | El contratista no entregó la obra en el plazo pactado: la resolución del contrato es válida. |
+| [TCA Sección III 455-2013](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20III%20455-2013.md) | 2013-10-31 | Siquirres | Sin lugar | La Municipalidad debe pagar los equipos que recibió, aunque se los hayan sustraído y haya un proceso penal en curso. |
+| [TCA Sección II 284-2013](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20II%20284-2013.md) | 2013-10-30 |  | Sin lugar | El contratista no probó que las partes acordaran suspender el contrato ni otros daños que los reconocidos. |
+| [TCA Sección VII 60-2013](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20VII%2060-2013.md) | 2013-09-09 |  | Parcialmente con lugar | El ICE no hizo los estudios de mercado que ofreció en el cartel y dificultó cumplir el contrato: responde por lo que se probó. |
+| [TCA Sección I 45-2013](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20I%2045-2013.md) | 2013-05-30 |  | Parcialmente con lugar | La contratista debía incluir los costos en su oferta y no probó los demás reclamos; solo procede devolver un rebajo indebido. |
+| [TCA Sección II 75-2013](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20II%2075-2013.md) | 2013-03-27 |  | Sin lugar | El contratista de un contrato llave en mano a suma alzada asume los sobrecostos propios de su riesgo contractual. |
+| [TCA Sección V 228-2011](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20V%20228-2011.md) | 2011-10-28 | Garabito | Sin lugar | El precio de la venta es el que consta en la escritura: un pago adicional al margen de la contratación sería ilícito. |
+| [TCA Sección II 62-2011](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20II%2062-2011.md) | 2011-06-30 |  | Sin lugar | El contratista no probó las obras adicionales ni su costo, y no hay saldo de reajuste a su favor. |
+| [TCA Sección I 125-2011](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20I%20125-2011.md) | 2011-03-14 |  | Parcialmente con lugar | La demora de la Administración en ejecutar el contrato adjudicado causa un daño indemnizable al adjudicatario, aunque el derecho se reconociera en amparo. |
+| [TCA Sección VII 1-2011](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20VII%201-2011.md) | 2011-01-14 |  | Sin lugar | Sin acto motivado que lo prorrogara, el servicio prestado fue una contratación irregular: no da derecho al lucro. |
+| [TCA Sección VIII 42-2009](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20VIII%2042-2009.md) | 2009-06-30 |  | Sin lugar | La fundación no entregó los informes semanales que exigía el contrato: su incumplimiento quedó probado. |
+| [TCA Sección IV 37-2007](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20IV%2037-2007.md) | 2007-08-13 | San José | Parcialmente con lugar | La Municipalidad atrasó los pagos y ejecutó la garantía sin debido proceso: debe devolverla y pagar la utilidad dejada de percibir. |
+| [TCA Sección I 507-2005](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20I%20507-2005.md) | 2005-11-23 |  | Sin lugar | La venta de estaciones de servicio de la empresa pública exige licitación: ocuparlas no da derecho a comprarlas en forma directa. |
+| [TCA Sección IV 43-2004](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20IV%2043-2004.md) | 2004-05-31 |  | Parcialmente con lugar | El Estado incumplió el contrato y debe la mitad de los honorarios de la prórroga; los demás extremos no se probaron. |
+| [TCA Sección II 13-2004](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20II%2013-2004.md) | 2004-01-21 |  | Sin lugar | El Estado modificó por su cuenta el contrato y redujo los ingresos de la contratista: debe indemnizarla hasta el final del contrato. |
+| [TCA Sección II 144-1999](Contratación%20pública%20-%20ejecución,%20terminación%20y%20pago/TCA%20Sección%20II%20144-1999.md) | 1999-04-29 | Limón | Con lugar | La Municipalidad recibió el combustible y debe pagarlo: lo contrario sería enriquecimiento ilícito. |
+
+### Contratación pública - multas, cláusula penal y garantías (9)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [TCA Sección V 5355-2026](Contratación%20pública%20-%20multas,%20cláusula%20penal%20y%20garantías/TCA%20Sección%20V%205355-2026.md) | 2026-08-06 |  | Con lugar | La aseguradora debe pagar a RECOPE la garantía de cumplimiento por el incumplimiento del contratista. |
+| [TCA 2510-2024](Contratación%20pública%20-%20multas,%20cláusula%20penal%20y%20garantías/TCA%202510-2024.md) | 2024-04-16 |  | Parcialmente con lugar | La empresa no probó que el atraso se debiera a la Junta: la cláusula penal es válida, y solo procede reajustar los salarios. |
+| [TCA Sección VIII 50-2015](Contratación%20pública%20-%20multas,%20cláusula%20penal%20y%20garantías/TCA%20Sección%20VIII%2050-2015.md) | 2015-05-28 |  | Parcialmente con lugar | La multa contractual exige seguir antes el procedimiento pactado: aplicada sin él, es nula. |
+| [TCA Sección VIII 30-2014](Contratación%20pública%20-%20multas,%20cláusula%20penal%20y%20garantías/TCA%20Sección%20VIII%2030-2014.md) | 2014-04-09 |  | Sin lugar | La contratista no probó que su incumplimiento se debiera al INS ni que el contrato perdiera el equilibrio. |
+| [TCA Sección IV 31-2014](Contratación%20pública%20-%20multas,%20cláusula%20penal%20y%20garantías/TCA%20Sección%20IV%2031-2014.md) | 2014-04-09 |  | Sin lugar | La cláusula penal estaba en el cartel y castiga la entrega tardía: no exige probar el daño de la Administración. |
+| [TCA Sección VIII 113-2013](Contratación%20pública%20-%20multas,%20cláusula%20penal%20y%20garantías/TCA%20Sección%20VIII%20113-2013.md) | 2013-12-06 |  | Parcialmente con lugar | La garantía de cumplimiento se ejecutó presumiendo mala fe, sin prueba: ese acto es nulo. |
+| [TCA Sección IV 1-2013](Contratación%20pública%20-%20multas,%20cláusula%20penal%20y%20garantías/TCA%20Sección%20IV%201-2013.md) | 2013-01-15 |  | Parcialmente con lugar | El contratista no probó el desequilibrio, pero se anulan las multas aplicadas sin debido proceso (decisión de mayoría). |
+| [TCA Sección V 200-2011](Contratación%20pública%20-%20multas,%20cláusula%20penal%20y%20garantías/TCA%20Sección%20V%20200-2011.md) | 2011-08-03 |  | Con lugar | La cláusula penal carecía de justificación y no se probó daño alguno: su aplicación y la ejecución de la garantía son nulas. |
+| [TCA Sección III 145-2005](Contratación%20pública%20-%20multas,%20cláusula%20penal%20y%20garantías/TCA%20Sección%20III%20145-2005.md) | 2005-05-20 |  | Sin lugar | No consta que la contratista pidiera prórroga del plazo: el incumplimiento y las sanciones se mantienen. |
+
+### Contratación pública - potestades del Concejo y la Alcaldía (6)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [TCA Sección III 391-2014](Contratación%20pública%20-%20potestades%20del%20Concejo%20y%20la%20Alcaldía/TCA%20Sección%20III%20391-2014.md) | 2014-08-21 | Siquirres | Sin lugar | El Concejo puede fijar por reglamento el monto hasta el cual contrata la Alcaldía; solo un monto extremo exige sustento técnico. |
+| [TCA Sección III 62-2014](Contratación%20pública%20-%20potestades%20del%20Concejo%20y%20la%20Alcaldía/TCA%20Sección%20III%2062-2014.md) | 2014-02-19 | Santa Bárbara | Sin lugar | El Concejo puede suspender cautelarmente un contrato cuando a la vez ordena el procedimiento para anularlo. |
+| [TCA Sección III 296-2013](Contratación%20pública%20-%20potestades%20del%20Concejo%20y%20la%20Alcaldía/TCA%20Sección%20III%20296-2013.md) | 2013-07-16 | Puriscal | Sin lugar | El Concejo decide qué necesita contratar; los detalles del procedimiento corresponden a la Administración y no justifican el veto. |
+| [TCA Sección III 291-2013](Contratación%20pública%20-%20potestades%20del%20Concejo%20y%20la%20Alcaldía/TCA%20Sección%20III%20291-2013.md) | 2013-07-11 | Puriscal | Sin lugar | El Concejo decide qué necesita contratar; los detalles del procedimiento corresponden a la Administración y no justifican el veto. |
+| [TCA Sección III 44-2011](Contratación%20pública%20-%20potestades%20del%20Concejo%20y%20la%20Alcaldía/TCA%20Sección%20III%2044-2011.md) | 2011-02-11 | Belén | Sin lugar | El Concejo puede no aprobar una contratación que juzga desmedida si hay personal y estudios para hacer el trabajo. |
+| [TCA Sección III 282-2008](Contratación%20pública%20-%20potestades%20del%20Concejo%20y%20la%20Alcaldía/TCA%20Sección%20III%20282-2008.md) | 2008-05-07 | Montes de Oro | Sin lugar | Sin una delegación expresa en la Alcaldía, la contratación compete al Concejo, que puede conocer antes el expediente. |
+
+### Costas del proceso (4)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 50-2026](Costas%20del%20proceso/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2050-2026.md) | 2026-03-12 |  | Sin lugar | El Estado impuso una sanción que la ley no preveía para esa falta: no tenía motivo suficiente para litigar y paga las costas. |
 | [TCA 10028-2025](Costas%20del%20proceso/TCA%2010028-2025.md) | 2025-10-21 | Escazú | Parcialmente con lugar | La liquidación de costas se fija según el arancel, pero no puede exceder la suma menor que pidió la parte ejecutante. |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 173-2024](Costas%20del%20proceso/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20173-2024.md) | 2024-05-02 |  | Parcialmente con lugar | Las costas se fijan con prudencia y proporción: la complejidad del expediente no justifica el monto concedido. |
 | [TCA Sección I 235-2011](Costas%20del%20proceso/TCA%20Sección%20I%20235-2011.md) | 2011-05-23 |  | Parcialmente con lugar | Los gastos probados de certificaciones, edictos y peritaje deben reconocerse como costas procesales. |
 
-### Cumplimiento de sentencias firmes (3)
+### Cumplimiento de sentencias firmes (2)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
 | [TCA Sección III 444-2012](Cumplimiento%20de%20sentencias%20firmes/TCA%20Sección%20III%20444-2012.md) | 2012-10-25 | Puriscal | Con lugar: anula lo impugnado | El Concejo no puede adoptar un acuerdo contrario a lo ordenado en una sentencia firme. |
 | [TCA Sección III 209-2009](Cumplimiento%20de%20sentencias%20firmes/TCA%20Sección%20III%20209-2009.md) | 2009-01-06 | Puntarenas | Sin lugar | No cabe veto contra el acuerdo que ejecuta una sentencia firme: la imposibilidad de cumplirla se alega en el proceso de ejecución. |
-| [TCA Sección III 616-2001](Cumplimiento%20de%20sentencias%20firmes/TCA%20Sección%20III%20616-2001.md) | 2001-07-30 | Parrita | Sin lugar | La Municipalidad debe demoler lo construido ilegalmente en la zona marítimo terrestre, como lo impone una sentencia penal firme. |
 
-### Debido proceso en sede municipal (23)
+### Debido proceso en sede municipal (24)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -1585,6 +1550,7 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 478-2015](Debido%20proceso%20en%20sede%20municipal/TCA%20Sección%20III%20478-2015.md) | 2015-09-30 | Goicoechea | Con lugar: anula lo impugnado | No se dio al sancionado oportunidad de defensa ni de prueba: se anulan las resoluciones. |
 | [TCA Sección III 325-2014](Debido%20proceso%20en%20sede%20municipal/TCA%20Sección%20III%20325-2014.md) | 2014-07-23 | Escazú | Con lugar: anula lo impugnado | La Municipalidad no indicó qué incumplimientos tiene el rótulo ni resolvió la nulidad alegada: se anula lo actuado. |
 | [TCA Sección III 168-2014](Debido%20proceso%20en%20sede%20municipal/TCA%20Sección%20III%20168-2014.md) | 2014-04-09 | Garabito | Con lugar: anula lo impugnado | Antes de acoger la revisión, el Concejo debía dar audiencia a la persona que resultaría perjudicada. |
+| [Sentencia TCA III 2013-000251](Debido%20proceso%20en%20sede%20municipal/Sentencia%20TCA%20III%202013-000251.md) | 2013-06-20 | Aserrí | Con lugar: anula lo impugnado | La remodelación sin licencia sigue el trámite de la Ley de Construcciones: la clausura directa es nula, y el ruido compete a Salud. |
 | [TCA Sección III 402-2012](Debido%20proceso%20en%20sede%20municipal/TCA%20Sección%20III%20402-2012.md) | 2012-10-04 | Pérez Zeledón | Sin lugar | El Concejo hizo bien en revocar una medida cautelar indefinida que había impuesto sin audiencia ni motivación. |
 | [TCA Sección III 149-2011](Debido%20proceso%20en%20sede%20municipal/TCA%20Sección%20III%20149-2011.md) | 2011-05-12 | San Carlos | Con lugar: anula lo impugnado | Anulado el procedimiento, la Municipalidad debe retomarlo desde el momento del vicio y dictar un nuevo acto final. |
 | [TCA Sección III 3577-2010](Debido%20proceso%20en%20sede%20municipal/TCA%20Sección%20III%203577-2010.md) | 2010-09-22 | Tibás | Con lugar: anula lo impugnado | El recurrente puede ampliar sus alegatos al acudir al superior: el Concejo debe resolverlos todos. |
@@ -1595,7 +1561,7 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 199-2003](Debido%20proceso%20en%20sede%20municipal/TCA%20Sección%20III%20199-2003.md) | 2003-07-04 | La Unión | Con lugar: anula lo impugnado | La destitución de los delegados debe notificarse en persona a cada afectado antes de admitir la apelación. |
 | [TCA Sección III 931-2001](Debido%20proceso%20en%20sede%20municipal/TCA%20Sección%20III%20931-2001.md) | 2001-11-08 | Belén | Sin lugar | El acuerdo que abre el procedimiento para revocar el permiso es válido porque indicó los hechos que lo motivan. |
 
-### Desistimiento, falta de interés actual y archivo (136)
+### Desistimiento, falta de interés actual y archivo (138)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -1678,6 +1644,7 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 374-2015](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20III%20374-2015.md) | 2015-07-23 | Parrita | Sin lugar | La suspensión acordada ya se extinguió al cumplirse su condición: el veto carece de interés actual. |
 | [TCA Sección III 223-2015](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20III%20223-2015.md) | 2015-05-11 | Curridabat | Desistimiento acogido | El alcalde desistió del veto: el Tribunal lo acepta y termina el asunto. |
 | [TCA Sección III 197-2015](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20III%20197-2015.md) | 2015-04-28 | Cartago | Inadmisible | La recurrente no aportó lo prevenido en tres ocasiones: el recurso se archiva. |
+| [TCA Sección IV 1-2015](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20IV%201-2015.md) | 2015-01-08 |  | Sin lugar | Desaparecida la causa del litigio, las pretensiones de los expedientes acumulados carecen de interés actual. |
 | [TCA Sección III 256-2014](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20III%20256-2014.md) | 2014-05-30 | La Unión | Archivo o rechazo por falta de interés actual | La Municipalidad ya otorgó el uso de suelo pedido: no queda interés actual. |
 | [TCA Sección III 142-2014](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20III%20142-2014.md) | 2014-03-27 | Goicoechea | Archivo o rechazo por falta de interés actual | La parte no cumplió lo prevenido para integrar el proceso: el recurso es inadmisible y se archiva. |
 | [TCA Sección III 123-2014](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20III%20123-2014.md) | 2014-03-12 | Parrita | Archivo o rechazo por falta de interés actual | La Sala Constitucional ya había anulado el acto impugnado: el recurso carece de interés actual. |
@@ -1686,6 +1653,7 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 304-2013](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20III%20304-2013.md) | 2013-07-18 | Buenos Aires | Mal elevado o mal admitido | El Concejo ya corrigió la única omisión que motivó el veto: no queda nada por resolver. |
 | [TCA Sección III 236-2013](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20III%20236-2013.md) | 2013-06-13 | Cartago | Archivo o rechazo por falta de interés actual | El apelante manifestó que el asunto ya no tenía interés: se archiva, sin costas. |
 | [TCA Sección III 42-2013](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20III%2042-2013.md) | 2013-02-08 | Heredia | Desistimiento acogido | La parte recurrente desistió: el Tribunal lo acepta y archiva el asunto. |
+| [Sentencia TCA III 2012-000528](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/Sentencia%20TCA%20III%202012-000528.md) | 2012-12-06 | Tibás | Archivo o rechazo por falta de interés actual | El Concejo ya revocó la prohibición de licencias de pólvora: no hay interés actual. |
 | [TCA Sección III 278-2012](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20III%20278-2012.md) | 2012-08-16 | Alajuela | Archivo o rechazo por falta de interés actual | La Municipalidad restableció el precio del local del mercado: satisfecha la pretensión, el recurso carece de interés actual. |
 | [TCA Sección III 260-2012](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20III%20260-2012.md) | 2012-06-10 | Escazú | Desistimiento acogido | La parte recurrente desistió: el Tribunal lo acepta y archiva el asunto. |
 | [TCA Sección III 193-2012](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20III%20193-2012.md) | 2012-05-25 | Naranjo | Sin lugar | El Concejo revocó el acuerdo vetado: el veto carece de interés actual. |
@@ -1736,12 +1704,30 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 7208-1997](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20III%207208-1997.md) | 1997-10-09 | Curridabat | Desistimiento acogido | Las partes llegaron a un acuerdo sobre la sede: el Tribunal tiene por desistido el veto. |
 | [TCA Sección III 2667-1994](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20III%202667-1994.md) | 1994-06-28 | San Pablo | Archivo o rechazo por falta de interés actual | La Municipalidad ya revocó el acuerdo apelado: no hay interés actual. |
 
-### Empleo público (nombramiento, estabilidad y cese) (10)
+### Ejecución de sentencias (11)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
+| [TCA 8218-2024](Ejecución%20de%20sentencias/TCA%208218-2024.md) | 2024-11-13 |  | Parcialmente con lugar | Los intereses de los salarios caídos se calculan desde que cada extremo debió pagarse, según la sentencia que se ejecuta. |
+| [TCA 5624-2024](Ejecución%20de%20sentencias/TCA%205624-2024.md) | 2024-08-30 | Garabito | Con lugar | La Municipalidad se allanó al monto liquidado: el reajuste se fija en esa suma. |
+| [TCA 1895-2024](Ejecución%20de%20sentencias/TCA%201895-2024.md) | 2024-03-25 |  | Parcialmente con lugar | La liquidación solo se aprueba en lo que quedó probado y se ajusta a la sentencia que se ejecuta. |
+| [TCA 181-2020](Ejecución%20de%20sentencias/TCA%20181-2020.md) | 2020-02-13 | Cartago | Parcialmente con lugar | La ejecución del amparo de legalidad se limita a las costas del amparo; la liquidación no genera nuevas costas. |
+| [TCA 18-2020](Ejecución%20de%20sentencias/TCA%2018-2020.md) | 2020-01-09 |  | Parcialmente con lugar | La ejecución del amparo de legalidad solo cubre las costas: los daños por el reajuste de precios son ajenos a lo resuelto. |
+| [TCA 17-2020](Ejecución%20de%20sentencias/TCA%2017-2020.md) | 2020-01-09 |  | Parcialmente con lugar | La ejecución del amparo de legalidad solo cubre las costas: los daños por el reajuste de precios son ajenos a lo resuelto. |
+| [TCA 16-2020](Ejecución%20de%20sentencias/TCA%2016-2020.md) | 2020-01-08 |  | Parcialmente con lugar | La ejecución del amparo de legalidad solo cubre las costas: los daños por el reajuste de precios son ajenos a lo resuelto. |
+| [TCA 63-2018](Ejecución%20de%20sentencias/TCA%2063-2018.md) | 2018-03-07 | Tibás | Sin lugar | El peritaje no demostró el desequilibrio económico que exige la metodología: la liquidación se rechaza. |
+| [TCA Sección I 31-2013](Ejecución%20de%20sentencias/TCA%20Sección%20I%2031-2013.md) | 2013-04-29 |  | Parcialmente con lugar | La ejecución se ciñe a lo que dispuso la sentencia: el daño por la tarifa llega hasta la siguiente fijación individual. |
+| [TCA Sección I 273-2011](Ejecución%20de%20sentencias/TCA%20Sección%20I%20273-2011.md) | 2011-06-09 | San José | Parcialmente con lugar | La sentencia no concedió intereses ni indexación sobre las costas: no pueden reconocerse al liquidarlas. |
+| [TCA Sección I 101-2005](Ejecución%20de%20sentencias/TCA%20Sección%20I%20101-2005.md) | 2005-03-11 | San José | Sin lugar | En la ejecución se acoge o rechaza lo liquidado; el actor no demostró el daño que atribuye al cierre de su negocio. |
+
+### Empleo público (nombramiento, estabilidad y cese) (12)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 55-2025](Empleo%20público%20%28nombramiento,%20estabilidad%20y%20cese%29/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2055-2025.md) | 2025-04-03 |  | Parcialmente con lugar | Extinguido el nombramiento interino, no procede reinstalar al servidor aunque prospere parte de su demanda. |
 | [TCA 7798-2024](Empleo%20público%20%28nombramiento,%20estabilidad%20y%20cese%29/TCA%207798-2024.md) | 2024-11-01 | Escazú | Sin lugar | El cese por reestructuración es válido: el acto está motivado y la carrera del actor no cumplía el nuevo Manual de Puestos. |
 | [TCA Sección III 220-2021](Empleo%20público%20%28nombramiento,%20estabilidad%20y%20cese%29/TCA%20Sección%20III%20220-2021.md) | 2021-05-27 | Upala | Admite la apelación y la declara sin lugar por el fondo | El puesto de confianza no tiene la estabilidad del régimen regular: el cese por pérdida de confianza es válido. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 141-2019](Empleo%20público%20%28nombramiento,%20estabilidad%20y%20cese%29/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20141-2019.md) | 2019-09-05 |  | Sin lugar | La reestructuración de puestos justificaba no prorrogar el nombramiento: no hay vicio de nulidad. |
 | [TCA Sección III 387-2019](Empleo%20público%20%28nombramiento,%20estabilidad%20y%20cese%29/TCA%20Sección%20III%20387-2019.md) | 2019-07-31 | Garabito | Sin lugar | El rediseño de la estructura municipal no depende del desempeño del funcionario, que conoció la propuesta: no hubo indefensión. |
 | [TCA Sección III 399-2018](Empleo%20público%20%28nombramiento,%20estabilidad%20y%20cese%29/TCA%20Sección%20III%20399-2018.md) | 2018-08-31 | Garabito | Sin lugar | La plaza se suprimió porque la Municipalidad no tiene taller mecánico: no depende de la evaluación del desempeño del funcionario. |
 | [TCA Sección III 45-2018](Empleo%20público%20%28nombramiento,%20estabilidad%20y%20cese%29/TCA%20Sección%20III%2045-2018.md) | 2018-02-08 | Desamparados | Sin lugar | La prueba no acreditó el acoso denunciado por la funcionaria: se confirma lo resuelto por el Concejo. |
@@ -1751,6 +1737,14 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 445-2006](Empleo%20público%20%28nombramiento,%20estabilidad%20y%20cese%29/TCA%20Sección%20III%20445-2006.md) | 2006-11-03 | Osa | Sin lugar | El nombramiento interino termina al vencer su plazo: haber trabajado dos días más no da derecho a la plaza de secretario del Concejo. |
 | [TCA Sección III 5699-1996](Empleo%20público%20%28nombramiento,%20estabilidad%20y%20cese%29/TCA%20Sección%20III%205699-1996.md) | 1996-09-13 | Pérez Zeledón | Parcialmente con lugar | El despido por reestructuración exige un acuerdo expreso y contenido en el presupuesto ordinario del período siguiente. |
 
+### Empleo público (salarios y equiparaciones) (3)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 248-2021](Empleo%20público%20%28salarios%20y%20equiparaciones%29/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20248-2021.md) | 2021-12-16 |  | Parcialmente con lugar | El actor no estuvo cubierto por la resolución DG-078-89 mientras rigió: no tiene derecho a la equiparación. |
+| [TCA Sección IV 75-2020](Empleo%20público%20%28salarios%20y%20equiparaciones%29/TCA%20Sección%20IV%2075-2020.md) | 2020-07-29 |  | Sin lugar | Los servidores no demostraron tener derecho a la equiparación salarial que reclaman. |
+| [TCA 56-2019](Empleo%20público%20%28salarios%20y%20equiparaciones%29/TCA%2056-2019.md) | 2019-06-14 |  | Sin lugar | La resolución DG-078-89 fue derogada: no hay derecho a la equiparación salarial que se pide. |
+
 ### Estacionómetros (2)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
@@ -1758,12 +1752,15 @@ Total: 138 · actualizado 2026-12-24
 | [TCA 5590-2024](Estacionómetros/TCA%205590-2024.md) | 2024-08-29 | Montes de Oca | Sin lugar | La fotografía y la demarcación prueban que el vehículo ocupaba un espacio con cobro; no hay agravio fundado. |
 | [TCA Sección III 10-2020](Estacionómetros/TCA%20Sección%20III%2010-2020.md) | 2020-01-15 |  | Sin lugar | La boleta de parquímetros es válida si se hizo dentro del horario que fija el reglamento de estacionómetros. |
 
-### Expropiación - justiprecio (3)
+### Expropiación - justiprecio (6)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
+| [TCA Sección I 607-2010](Expropiación%20-%20justiprecio/TCA%20Sección%20I%20607-2010.md) | 2010-12-08 |  | Sin lugar | Los avalúos coinciden en el valor de la tierra y no hay prueba de un monto mayor: se mantiene la indemnización fijada. |
 | [TCA Sección I 569-2010](Expropiación%20-%20justiprecio/TCA%20Sección%20I%20569-2010.md) | 2010-11-03 |  | Con lugar: anula lo impugnado | En la expropiación, el juez revisa el avalúo dentro de lo que las partes piden, liquidan y fundamentan. |
 | [TCA Sección I 356-2010](Expropiación%20-%20justiprecio/TCA%20Sección%20I%20356-2010.md) | 2010-06-22 | Naranjo | Sin lugar | El justiprecio se confirma si el expropiado no aporta prueba admisible que desvirtúe el avalúo. |
+| [TCA Sección I 355-2010](Expropiación%20-%20justiprecio/TCA%20Sección%20I%20355-2010.md) | 2010-06-22 |  | Parcialmente con lugar | El avalúo de la servidumbre debe incluir el valor de los árboles que se verán afectados. |
+| [TCA Sección II 199-2010](Expropiación%20-%20justiprecio/TCA%20Sección%20II%20199-2010.md) | 2010-04-23 |  | Con lugar | El precio pagado tarde en la expropiación debe actualizarse para que la indemnización sea justa. |
 | [TCA Sección I 213-2008](Expropiación%20-%20justiprecio/TCA%20Sección%20I%20213-2008.md) | 2008-08-08 |  | Parcialmente con lugar | Se corrige el justiprecio del inmueble y los intereses corren sobre la diferencia con el avalúo administrativo. |
 
 ### Fraccionamiento, urbanizaciones y visado de planos (12)
@@ -1825,6 +1822,13 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 366-2007](Fundamentación%20del%20recurso%20-%20agravios%20y%20prueba/TCA%20Sección%20III%20366-2007.md) | 2007-08-22 | Nicoya | Sin lugar | El veto no citó las normas violadas; el acuerdo tuvo dictamen de comisión y se motivó por referencia a él. |
 | [TCA Sección III 51-2003](Fundamentación%20del%20recurso%20-%20agravios%20y%20prueba/TCA%20Sección%20III%2051-2003.md) | 2003-02-27 | Palmares | Sin lugar | La apelante no probó las irregularidades del permiso del taller ni del funcionario, y en esta vía solo se confirma o se anula el acuerdo. |
 
+### Honorarios profesionales - cobro (2)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [Sentencia TCA 2026-005192](Honorarios%20profesionales%20-%20cobro/Sentencia%20TCA%202026-005192.md) | 2026-07-31 | Palmares | Sin lugar | La adjudicataria fue la sociedad: el abogado y la firma no pueden cobrar los honorarios por la vía incidental. |
+| [TCA 175-2024](Honorarios%20profesionales%20-%20cobro/TCA%20175-2024.md) | 2024-01-11 | Grecia | Sin lugar | Los honorarios ya los pagó la empresa adjudicataria del servicio jurídico: la Municipalidad no los adeuda. |
+
 ### Inhibitoria y recusación de jueces (2)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
@@ -1847,6 +1851,12 @@ Total: 138 · actualizado 2026-12-24
 |---|---|---|---|---|
 | [TCA 1406-2024](Juntas%20de%20educación%20y%20administrativas%20-%20destitución/TCA%201406-2024.md) | 2024-03-06 | Escazú | Sin lugar | El Concejo puede destituir a un miembro de la junta administrativa si siguió el procedimiento ordinario de la LGAP con las garantías del debido proceso. |
 | [TCA Sección III 175-2013](Juntas%20de%20educación%20y%20administrativas%20-%20destitución/TCA%20Sección%20III%20175-2013.md) | 2013-04-30 | Coto Brus | Sin lugar | Se probó la falta grave de la presidenta de la junta, que adjudicó pese a la declaratoria de infructuosa: la destitución es conforme a derecho. |
+
+### Legitimación en procesos judiciales (1)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [TCA 3989-2026](Legitimación%20en%20procesos%20judiciales/TCA%203989-2026.md) | 2026-06-17 | San Carlos | Sin lugar | La empresa integrante de un consorcio no puede demandar sola por derechos del contrato sin poder de las demás. |
 
 ### Legitimación para recurrir (37)
 
@@ -1890,11 +1900,12 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 4449-1995](Legitimación%20para%20recurrir/TCA%20Sección%20III%204449-1995.md) | 1995-10-09 |  | Mal elevado o mal admitido | El regidor y el vecino sin una lesión directa y personal carecen de legitimación para apelar el nombramiento de la comisión de festejos. |
 | [TCA Sección III 3151-1994](Legitimación%20para%20recurrir/TCA%20Sección%20III%203151-1994.md) | 1994-11-08 | Parrita | Con lugar | Quien defiende un interés difuso está legitimado para recurrir el acuerdo municipal. |
 
-### Licencias comerciales (21)
+### Licencias comerciales (23)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
 | [TCA 5184-2023](Licencias%20comerciales/TCA%205184-2023.md) | 2023-11-06 | Alajuela | Sin lugar | La clausura de una actividad sin licencia es poder de policía y no exige procedimiento previo. |
+| [Sentencia TCA JI 2023-003972](Licencias%20comerciales/Sentencia%20TCA%20JI%202023-003972.md) | 2023-09-29 | Curridabat | Parcialmente con lugar | La Municipalidad puede prohibir la pólvora en sus bienes, pero no vedar en general su venta ni su uso privado. |
 | [TCA Sección III 337-2021](Licencias%20comerciales/TCA%20Sección%20III%20337-2021.md) | 2021-07-29 | Escazú | Con lugar: anula lo impugnado | La licencia municipal solo es exigible para actividades lucrativas: la bodega propia no la requiere. |
 | [TCA Sección III 284-2021](Licencias%20comerciales/TCA%20Sección%20III%20284-2021.md) | 2021-06-29 | Heredia | Sin lugar | La Municipalidad puede ejercer su poder de policía sobre rótulos sin licencia, incluso en vías nacionales. |
 | [TCA Sección III 223-2021](Licencias%20comerciales/TCA%20Sección%20III%20223-2021.md) | 2021-05-27 | Goicoechea | Sin lugar | Solo los comités regionales pueden promover ferias del agricultor: la asociación sin autorización legal no tiene derecho a la licencia. |
@@ -1909,6 +1920,7 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 40-2014](Licencias%20comerciales/TCA%20Sección%20III%2040-2014.md) | 2014-01-31 | Quepos | Con lugar | La Municipalidad no puede negar la licencia comercial por un límite que solo fijó el Concejo, sin sustento en la ley. |
 | [TCA Sección III 424-2012](Licencias%20comerciales/TCA%20Sección%20III%20424-2012.md) | 2012-10-11 | Siquirres | Con lugar: anula lo impugnado | La clausura impide ejercer una actividad con licencia vigente sin el procedimiento previo. |
 | [TCA Sección III 273-2012](Licencias%20comerciales/TCA%20Sección%20III%20273-2012.md) | 2012-07-06 | San José | Con lugar | La normativa sobre bingos no ampara lo actuado por la Municipalidad contra los casinos: se anula el acuerdo. |
+| [Sentencia TCA III 2011-000123](Licencias%20comerciales/Sentencia%20TCA%20III%202011-000123.md) | 2011-04-15 | Santa Bárbara | Con lugar: anula lo impugnado | Solo la ley puede prohibir la venta de pólvora: el acuerdo que niega en general los permisos es nulo. |
 | [TCA Sección III 46-2011](Licencias%20comerciales/TCA%20Sección%20III%2046-2011.md) | 2011-02-18 | Tibás | Sin lugar | Operar un polígono de tiro sin patente no genera derechos adquiridos. |
 | [TCA Sección III 1573-2010](Licencias%20comerciales/TCA%20Sección%20III%201573-2010.md) | 2010-03-29 | Escazú | Con lugar | El Concejo no puede ordenar una licencia sin viabilidad ambiental, aunque la falta del estudio no sea atribuible a la empresa. |
 | [TCA Sección II 387-2009](Licencias%20comerciales/TCA%20Sección%20II%20387-2009.md) | 2009-09-28 | Puntarenas | Sin lugar | La patente se denegó por incumplir las distancias mínimas, una razón objetiva que los recurrentes no desvirtuaron con prueba. |
@@ -1916,7 +1928,7 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección I 292-2005](Licencias%20comerciales/TCA%20Sección%20I%20292-2005.md) | 2005-07-22 | Heredia | Sin lugar | La ley que promueve las ferias del agricultor no da una competencia exclusiva sobre su creación, y la conveniencia del acuerdo no se revisa en esta vía. |
 | [TCA Sección III 1-2001](Licencias%20comerciales/TCA%20Sección%20III%201-2001.md) | 2001-01-05 | Guácimo | Con lugar | La Municipalidad no puede condicionar la patente del tajo a requisitos forestales que la ley no exige para otorgarla. |
 
-### Licencias de licores (14)
+### Licencias de licores (18)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -1931,9 +1943,26 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 68-2014](Licencias%20de%20licores/TCA%20Sección%20III%2068-2014.md) | 2014-02-19 | Pérez Zeledón | Sin lugar | El Concejo puede suspender en general su reglamento de licores por los efectos de una resolución de la Sala Constitucional. |
 | [TCA Sección III 399-2013](Licencias%20de%20licores/TCA%20Sección%20III%20399-2013.md) | 2013-09-30 | Osa | Con lugar: anula lo impugnado | El Concejo no puede suspender la aplicación general de la Ley 9046 porque haya una acción de inconstitucionalidad pendiente. |
 | [TCA Sección III 157-2013](Licencias%20de%20licores/TCA%20Sección%20III%20157-2013.md) | 2013-04-18 | Montes de Oro | Sin lugar | Fijar los montos de las licencias de licores compete al Concejo y no al alcalde. |
+| [Sentencia TCA III 2012-000511](Licencias%20de%20licores/Sentencia%20TCA%20III%202012-000511.md) | 2012-11-29 | Palmares | Sin lugar | La patente temporal para un baile fuera del centro educativo no contraviene las normas sobre licores. |
+| [Sentencia TCA III 2011-000436](Licencias%20de%20licores/Sentencia%20TCA%20III%202011-000436.md) | 2011-10-18 | Flores | Con lugar: anula lo impugnado | La licencia de licores es reglada: no puede negarse por conveniencia ni por quejas no probadas. |
+| [Sentencia TCA III 2009-002416](Licencias%20de%20licores/Sentencia%20TCA%20III%202009-002416.md) | 2009-10-30 | Alajuelita | Con lugar: anula lo impugnado | El cierre por quince días no guarda proporción con las faltas del bar: la sanción debe ser mayor. |
+| [Sentencia TCA II 2008-000018](Licencias%20de%20licores/Sentencia%20TCA%20II%202008-000018.md) | 2008-01-25 | Santa Ana | Sin lugar | Las patentes de licores son competencia municipal, y vender licor sin la patente respectiva no está permitido. |
 | [TCA Sección III 493-2007](Licencias%20de%20licores/TCA%20Sección%20III%20493-2007.md) | 2007-11-28 | San José | Sin lugar | La Municipalidad debe aplicar las distancias que fija el reglamento nacional de licores: su regulación es de interés nacional. |
 | [TCA Sección I 54-2007](Licencias%20de%20licores/TCA%20Sección%20I%2054-2007.md) | 2007-02-09 | Upala | Sin lugar | El traslado de la patente de licores a otro local exige cumplir las distancias vigentes: no es aplicación retroactiva de la ley. |
 | [TCA Sección III 173-2003](Licencias%20de%20licores/TCA%20Sección%20III%20173-2003.md) | 2003-06-20 | Pococí | Sin lugar | El Concejo puede negar la venta de licor en actividades de asociaciones por razones de salud pública. |
+
+### Litisconsorcio, integración de partes y acumulación (8)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [TCA 3297-2026](Litisconsorcio,%20integración%20de%20partes%20y%20acumulación/TCA%203297-2026.md) | 2026-05-22 |  | Rechaza integrar a otra parte | La ARESEP no dictó la conducta impugnada ni tiene pretensiones en su contra: no debe integrarse al proceso. |
+| [TCA 9431-2025](Litisconsorcio,%20integración%20de%20partes%20y%20acumulación/TCA%209431-2025.md) | 2025-09-26 | Escazú | Rechaza integrar a otra parte | La demanda no pide declarar responsable al tercero: no es necesario integrarlo al proceso. |
+| [TCA 9217-2024](Litisconsorcio,%20integración%20de%20partes%20y%20acumulación/TCA%209217-2024.md) | 2024-12-06 |  | Ordena integrar a otra parte | El Estado debe integrarse al proceso en que se impugna un informe de la Contraloría. |
+| [TCA 6900-2024](Litisconsorcio,%20integración%20de%20partes%20y%20acumulación/TCA%206900-2024.md) | 2024-10-09 |  | Ordena integrar a otra parte | El Estado debe integrarse al proceso en que se impugna un informe de la Contraloría. |
+| [TCA 1092-2020](Litisconsorcio,%20integración%20de%20partes%20y%20acumulación/TCA%201092-2020.md) | 2020-06-26 |  | Ordena integrar a otra parte | El Ministerio de Educación comparte la responsabilidad por la obra escolar: el Estado debe integrarse como parte demandada. |
+| [TCA 1022-2020](Litisconsorcio,%20integración%20de%20partes%20y%20acumulación/TCA%201022-2020.md) | 2020-06-15 | Escazú | Rechaza integrar a otra parte | La demanda solo se dirige contra la Municipalidad y una empresa: no hace falta integrar a terceros sin relación con el daño reclamado. |
+| [TCA Sección V 24-2014](Litisconsorcio,%20integración%20de%20partes%20y%20acumulación/TCA%20Sección%20V%2024-2014.md) | 2014-04-04 |  | Ordena acumular los procesos | Los dos procesos son conexos: se acumulan, y el más avanzado espera al otro. |
+| [TCA Sección VI 4313-2010](Litisconsorcio,%20integración%20de%20partes%20y%20acumulación/TCA%20Sección%20VI%204313-2010.md) | 2010-11-17 |  | Ordena integrar a otra parte | Se pide anular un artículo del reglamento de reajustes: el Estado debe integrarse al proceso. |
 
 ### Medidas cautelares en la jerarquía impropia (41)
 
@@ -1981,6 +2010,23 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección I 186-2001](Medidas%20cautelares%20en%20la%20jerarquía%20impropia/TCA%20Sección%20I%20186-2001.md) | 2001-06-27 | Montes de Oca | Sin lugar | No procede mantener como privada, por medida cautelar, una vía que ya se declaró pública, si las circunstancias no han variado. |
 | [TCA Sección III 8082-1998](Medidas%20cautelares%20en%20la%20jerarquía%20impropia/TCA%20Sección%20III%208082-1998.md) | 1998-07-30 | Goicoechea | Sin lugar | Pagar un tributo no causa a una empresa pública solvente un daño de difícil reparación: no se suspende el cobro. |
 
+### Medidas cautelares en procesos judiciales (12)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [TCA 4182-2025](Medidas%20cautelares%20en%20procesos%20judiciales/TCA%204182-2025.md) | 2025-05-04 |  | Otorga la medida cautelar | Se cumplen los presupuestos: se suspenden los actos de la Contraloría mientras se discute su validez. |
+| [TCA 4142-2025](Medidas%20cautelares%20en%20procesos%20judiciales/TCA%204142-2025.md) | 2025-05-02 | Nandayure | Rechaza la medida cautelar | No se probó el daño grave y prevalece el interés público: faltan los presupuestos de la medida cautelar. |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 414-2024](Medidas%20cautelares%20en%20procesos%20judiciales/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20414-2024.md) | 2024-10-16 | Escazú | Rechaza la medida cautelar | El Tribunal, por mayoría, confirma el rechazo de la medida cautelar. |
+| [TCA 4301-2024](Medidas%20cautelares%20en%20procesos%20judiciales/TCA%204301-2024.md) | 2024-07-03 | Escazú | Rechaza la medida cautelar | No se probó el daño grave y prevalece el interés público: faltan los presupuestos de la medida cautelar. |
+| [TCA 792-2023](Medidas%20cautelares%20en%20procesos%20judiciales/TCA%20792-2023.md) | 2023-06-06 |  | Rechaza la medida cautelar | El juez no puede suspender por vía cautelar procesos judiciales a cargo de otros despachos. |
+| [TCA 1441-2021](Medidas%20cautelares%20en%20procesos%20judiciales/TCA%201441-2021.md) | 2021-10-20 |  | Rechaza la medida cautelar | La pretensión no recae sobre la titularidad ni otro derecho real del inmueble: no cabe anotar la demanda. |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 24-2021](Medidas%20cautelares%20en%20procesos%20judiciales/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2024-2021.md) | 2021-01-20 | Escazú | Rechaza la medida cautelar | La restricción vehicular de los decretos no debía suspenderse: se revoca la medida cautelar que pidieron los alcaldes. |
+| [TCA 584-2019](Medidas%20cautelares%20en%20procesos%20judiciales/TCA%20584-2019.md) | 2019-11-11 |  | Rechaza la medida cautelar | Suspender la exigencia de personal en las ambulancias comprometería la salud de los usuarios: prevalece el interés público. |
+| [TCA 611-2018](Medidas%20cautelares%20en%20procesos%20judiciales/TCA%20611-2018.md) | 2018-04-10 |  | Rechaza la medida cautelar | Los talleres no probaron el daño grave que les causa el precio fijado por el INS: falta un presupuesto de la medida cautelar. |
+| [TCA Sección I 395-2011](Medidas%20cautelares%20en%20procesos%20judiciales/TCA%20Sección%20I%20395-2011.md) | 2011-09-09 |  | Rechaza la medida cautelar | La parte no probó el peligro en la demora: se revoca la suspensión del proceso de reajuste del alquiler. |
+| [TCA Sección I 295-2008](Medidas%20cautelares%20en%20procesos%20judiciales/TCA%20Sección%20I%20295-2008.md) | 2008-10-30 |  | Rechaza la medida cautelar | El juez no puede suspender por esta vía un proceso que tramita otro despacho: se pide allí y según la ley lo permita. |
+| [TCA Sección I 155-2001](Medidas%20cautelares%20en%20procesos%20judiciales/TCA%20Sección%20I%20155-2001.md) | 2001-06-08 | Montes de Oca | Otorga la medida cautelar | Un acuerdo municipal vigente declara pública la vía: procede quitar el portón que impide el paso. |
+
 ### Mercados municipales - arrendamiento y tarifas (19)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
@@ -2005,7 +2051,7 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 129-2001](Mercados%20municipales%20-%20arrendamiento%20y%20tarifas/TCA%20Sección%20III%20129-2001.md) | 2001-02-16 | San José | Sin lugar | La cesión del local del mercado sin autorización municipal carece de valor y permite resolver el contrato. |
 | [TCA Sección III 33-2001](Mercados%20municipales%20-%20arrendamiento%20y%20tarifas/TCA%20Sección%20III%2033-2001.md) | 2001-01-19 | Pérez Zeledón | Sin lugar | La base para calcular el alquiler del mercado se discute en la vía judicial, y no hubo indefensión: recurrieron en tiempo y con abogado. |
 
-### Motivación del acto administrativo (30)
+### Motivación del acto administrativo (29)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -2038,7 +2084,6 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 574-2008](Motivación%20del%20acto%20administrativo/TCA%20Sección%20III%20574-2008.md) | 2008-08-28 | Oreamuno | Con lugar: anula lo impugnado | El acuerdo que se remite a un oficio sin transcribirlo ni notificarlo al interesado carece de motivación y es nulo. |
 | [TCA Sección I 428-2007](Motivación%20del%20acto%20administrativo/TCA%20Sección%20I%20428-2007.md) | 2007-10-17 | San José | Con lugar | El Concejo autorizó un puente aéreo privado sobre la vía sin estudios técnicos y sin considerar el único criterio técnico, que era negativo. |
 | [TCA Sección II 481-2003](Motivación%20del%20acto%20administrativo/TCA%20Sección%20II%20481-2003.md) | 2003-10-08 |  | Parcialmente con lugar | Son nulos los actos que limitan derechos sin una motivación suficiente; los daños se rechazan por falta de prueba. |
-| [TCA Sección III 128-2001](Motivación%20del%20acto%20administrativo/TCA%20Sección%20III%20128-2001.md) | 2001-02-16 | Carrillo | Con lugar: anula lo impugnado | La orden de demolición que solo cita artículos, sin exponer los hechos ni las razones, es nula por falta de motivación. |
 
 ### Plazo para recurrir - cómputo y extemporaneidad (54)
 
@@ -2099,21 +2144,37 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 5000-1996](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%205000-1996.md) | 1996-03-08 | Matina | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 4328-1995](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%204328-1995.md) | 1995-09-22 | Belén | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 
-### Potestad disciplinaria en el empleo público (14)
+### Potestad disciplinaria en el empleo público (30)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 195-2026](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20195-2026.md) | 2026-10-22 |  | Sin lugar | Sancionar a una jueza por el atraso en resolver no invade su función jurisdiccional. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 178-2026](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20178-2026.md) | 2026-09-17 |  | Sin lugar | Las responsabilidades disciplinaria y penal son independientes: la absolución posterior no anula el despido. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 156-2026](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20156-2026.md) | 2026-08-20 |  | Sin lugar | El recurso no desvirtuó que la gestión de despido se presentó en plazo: la potestad disciplinaria no había prescrito. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 132-2026](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20132-2026.md) | 2026-07-22 |  | Sin lugar | El despido es proporcional a la falta, y el sobreseimiento penal no impide la sanción disciplinaria. |
 | [TCA 3759-2026](Potestad%20disciplinaria%20en%20el%20empleo%20público/TCA%203759-2026.md) | 2026-06-09 | Cañas | Sin lugar | El despido y la resolución del jerarca impropio que lo confirmó se ajustan a derecho. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 97-2026](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2097-2026.md) | 2026-06-04 |  | Sin lugar | La sanción no prescribió: solo podía ejecutarse cuando la servidora volviera a devengar salario. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 58-2026](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2058-2026.md) | 2026-03-26 |  | Con lugar | El desacato y la mala fe del servidor violan el deber de probidad y justifican el despido. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 54-2026](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2054-2026.md) | 2026-03-19 |  | Con lugar | El plazo para el acto final se cuenta desde el día hábil siguiente a las conclusiones: la sanción se dictó a tiempo. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 42-2026](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2042-2026.md) | 2026-03-05 |  | Sin lugar | El plazo para sancionar corre desde que el expediente vuelve al órgano que decide; el de la Comisión es ordenatorio. |
+| [TCA 11412-2025](Potestad%20disciplinaria%20en%20el%20empleo%20público/TCA%2011412-2025.md) | 2025-12-18 | Pérez Zeledón | Sin lugar | El servidor no concretó los vicios del procedimiento ni atacó el acto que tuvo por perdida la confianza: no cabe la reinstalación. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 179-2025](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20179-2025.md) | 2025-12-11 |  | Con lugar | La potestad disciplinaria había prescrito según la Reforma Procesal Laboral: los actos sancionatorios son nulos. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 175-2025](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20175-2025.md) | 2025-12-03 |  | Sin lugar | Violar el deber de probidad basta para cesar al servidor, sin explicar por qué no se aplicó una sanción menor. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 17-2024](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2017-2024.md) | 2024-02-22 |  | Sin lugar | El acto de despido sí está motivado, pues se apoya en la recomendación del órgano director. |
 | [TCA Sección I 47-2023](Potestad%20disciplinaria%20en%20el%20empleo%20público/TCA%20Sección%20I%2047-2023.md) | 2023-06-07 | San Pablo | Sin lugar | El procedimiento no prescribió, hubo delegación válida y la falta quedó demostrada: la sanción se mantiene. |
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 89-2023](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2089-2023.md) | 2023-05-31 | La Unión | Sin lugar | El recurso no desvirtuó las causales: aprovechar el puesto en beneficio de allegados y ausentarse sin justificación. |
 | [TCA Sección VIII 43-2023](Potestad%20disciplinaria%20en%20el%20empleo%20público/TCA%20Sección%20VIII%2043-2023.md) | 2023-05-30 | Quepos | Sin lugar | Las llegadas tardías sin justificar quedaron probadas y no se concretaron los vicios del procedimiento. |
 | [TCA Sección VII 20-2023](Potestad%20disciplinaria%20en%20el%20empleo%20público/TCA%20Sección%20VII%2020-2023.md) | 2023-04-18 | Heredia | Sin lugar | El informe del órgano director es de trámite, y el despido no presenta vicios. |
 | [TCA Sección VI 126-2022](Potestad%20disciplinaria%20en%20el%20empleo%20público/TCA%20Sección%20VI%20126-2022.md) | 2022-12-23 | Heredia | Con lugar la demanda municipal y sin lugar la de la servidora | El juzgado laboral se equivocó al declarar prescrita la potestad disciplinaria; el despido se mantiene. |
 | [TCA Sección VII 70-2022](Potestad%20disciplinaria%20en%20el%20empleo%20público/TCA%20Sección%20VII%2070-2022.md) | 2022-07-15 | Quepos | Sin lugar | La resolución del juzgado laboral que favoreció a la servidora no excedió la competencia del jerarca impropio. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 203-2021](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20203-2021.md) | 2021-10-07 |  | Sin lugar | Anulado el acto por incompetencia de quien lo dictó, la sentencia es congruente y no procede lo demás que pide el actor. |
 | [TCA Sección VII 35-2021](Potestad%20disciplinaria%20en%20el%20empleo%20público/TCA%20Sección%20VII%2035-2021.md) | 2021-04-30 |  | Sin lugar | La Junta Directiva del INVU era competente para sancionar a la exgerente por faltas cometidas en ese cargo, y no se probaron los vicios alegados. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 239-2020](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20239-2020.md) | 2020-11-12 |  | Sin lugar | La prescripción corre desde que el órgano competente recibe el informe de los hechos, no desde la denuncia. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 13-2019](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2013-2019.md) | 2019-02-06 | Cartago | Sin lugar | Perder un cargador de radio y avisar la ausencia no justifican el despido: la sanción fue desproporcionada. |
 | [TCA Sección VI 157-2018](Potestad%20disciplinaria%20en%20el%20empleo%20público/TCA%20Sección%20VI%20157-2018.md) | 2018-12-21 | Quepos | Sin lugar | La Municipalidad no concretó los vicios de la resolución laboral que anuló el despido. |
 | [TCA Sección IV 65-2016](Potestad%20disciplinaria%20en%20el%20empleo%20público/TCA%20Sección%20IV%2065-2016.md) | 2016-07-12 | Cartago | Sin lugar | Los hechos sobre el uso indebido del combustible quedaron probados y sustentan el despido. |
 | [TCA Sección VI 10-2015](Potestad%20disciplinaria%20en%20el%20empleo%20público/TCA%20Sección%20VI%2010-2015.md) | 2015-01-23 | Palmares | Sin lugar | La potestad disciplinaria no había prescrito cuando se despidió al asesor legal. |
+| [TCA Sección I 19-2014](Potestad%20disciplinaria%20en%20el%20empleo%20público/TCA%20Sección%20I%2019-2014.md) | 2014-03-27 | Palmares | Sin lugar | Los vicios alegados son formales y no lesionaron el debido proceso ni la defensa del servidor. |
 | [TCA Sección III 4490-2010](Potestad%20disciplinaria%20en%20el%20empleo%20público/TCA%20Sección%20III%204490-2010.md) | 2010-11-30 | Desamparados | Con lugar | La falta grave quedó probada con debido proceso: el Concejo no podía revocar la sanción por causas inexistentes. |
 | [TCA Sección III 4343-2010](Potestad%20disciplinaria%20en%20el%20empleo%20público/TCA%20Sección%20III%204343-2010.md) | 2010-11-19 | Alajuela | Con lugar | El pago irregular de una obra justifica el despido sin responsabilidad patronal: el Concejo no podía revocarlo. |
 | [TCA Sección III 3007-2010](Potestad%20disciplinaria%20en%20el%20empleo%20público/TCA%20Sección%20III%203007-2010.md) | 2010-08-12 | Alajuela | Con lugar | La prescripción disciplinaria en Hacienda Pública se rige por el artículo 71 de la Ley Orgánica de la Contraloría y no por el Código de Trabajo. |
@@ -2134,21 +2195,36 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 205-2004](Presupuesto%20municipal%20-%20elaboración,%20modificación%20y%20ejecución/TCA%20Sección%20III%20205-2004.md) | 2004-07-12 | Curridabat | Con lugar | Una obra no puede ordenarse sin planificación previa: las propuestas nuevas se valoran en el plan anual operativo. |
 | [TCA Sección III 203-2004](Presupuesto%20municipal%20-%20elaboración,%20modificación%20y%20ejecución/TCA%20Sección%20III%20203-2004.md) | 2004-07-08 | Curridabat | Con lugar | Una obra no puede ordenarse sin planificación ni contenido presupuestario; construir las aceras corresponde a los propietarios. |
 
-### Procesos judiciales - nulidad y apelación de sentencias (12)
+### Procesos judiciales - nulidad y apelación de sentencias (27)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
+| [TCA Sección II 5769-2026](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/TCA%20Sección%20II%205769-2026.md) | 2026-08-20 |  | Devuelve el expediente a trámite | Falta completar el peritaje admitido: el expediente vuelve a la etapa de trámite. |
 | [TCA 5316-2026](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/TCA%205316-2026.md) | 2026-08-05 | Grecia | Ordena integrar a un tercero interesado | La servidora beneficiada debe integrarse al proceso para que pueda defenderse. |
+| [TCA Sección II 3726-2026](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/TCA%20Sección%20II%203726-2026.md) | 2026-06-08 |  | Anula la sentencia y ordena dictar otra | El juzgado no analizó los argumentos de nulidad que sí se plantearon: la sentencia es incongruente y nula. |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 281-2025](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20281-2025.md) | 2025-07-21 | Escazú | Rechazo de plano | La apelación se presentó después de los tres días hábiles: es extemporánea. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 184-2024](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20184-2024.md) | 2024-12-12 |  | Anula la sentencia y ordena dictar otra | El juez no puede recalificar la falta con una norma distinta de la que aplicó la Contraloría: la sentencia es nula. |
 | [TCA 1423-2024](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/TCA%201423-2024.md) | 2024-03-07 | San Rafael | Plantea consulta judicial de constitucionalidad | El Tribunal consulta a la Sala Constitucional sobre la ejecución de actos firmes y favorables y suspende el proceso. |
 | [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 383-2023](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20383-2023.md) | 2023-09-22 |  | Rechazo de plano | La sentencia de ejecución no admite apelación, sino casación. |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 431-2020](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20431-2020.md) | 2020-09-07 | Golfito | Rechazo de plano | La multa al funcionario que incumple la sentencia de amparo de legalidad solo admite revocatoria, no apelación. |
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 31-2016](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2031-2016.md) | 2016-03-31 | Palmares | Rechazo de plano | La casación no atacó el argumento que sostiene la sentencia: el control lo ejerció el jerarca impropio laboral. |
+| [TCA Sección VIII 93-2015](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/TCA%20Sección%20VIII%2093-2015.md) | 2015-09-30 |  | Inadmisible | Otra sentencia firme ya resolvió lo pedido: hay cosa juzgada, y la pretensión restante está prescrita. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 95-2015](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2095-2015.md) | 2015-08-27 |  | Sin lugar | No hay incongruencia si el juez no cambia las pretensiones ni los hechos de la demanda. |
 | [TCA Sección II 9-2014](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/TCA%20Sección%20II%209-2014.md) | 2014-01-30 |  | Con lugar: anula lo impugnado | El Juzgado debe revisar su competencia funcional: las ejecuciones posteriores al Código Procesal Contencioso Administrativo se tramitan por esa ley. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 119-2013](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20119-2013.md) | 2013-12-12 |  | Anula la sentencia y ordena dictar otra | No hay registro que acredite el contenido de la sentencia oral: se anula y debe repetirse el juicio. |
+| [TCA Sección I 128-2013](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/TCA%20Sección%20I%20128-2013.md) | 2013-09-30 |  | Anula la sentencia y ordena dictar otra | Si el actor no probó los daños, el juez debe rechazar la demanda y no devolver el asunto a la vía administrativa. |
 | [TCA Sección II 261-2012](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/TCA%20Sección%20II%20261-2012.md) | 2012-12-06 | Heredia | Sin lugar | La apelación que solo repite la demanda, sin señalar los errores de la sentencia, debe rechazarse. |
+| [TCA Sección II 2-2012](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/TCA%20Sección%20II%202-2012.md) | 2012-01-31 |  | Anula la sentencia y ordena dictar otra | La sentencia acogió una defensa que nadie opuso, sin oír a las partes: es incongruente y nula. |
 | [TCA Sección I 551-2011](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/TCA%20Sección%20I%20551-2011.md) | 2011-12-23 |  | Rechazo de plano | La resolución que rechaza la apelación no está entre los autos que el Código Procesal Civil permite apelar. |
 | [TCA Sección I 390-2011](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/TCA%20Sección%20I%20390-2011.md) | 2011-08-30 |  | Con lugar: anula lo impugnado | Es nula la sentencia que omite hechos probados relevantes y tiene una fundamentación confusa e incongruente. |
+| [TCA Sección VII 46-2011](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/TCA%20Sección%20VII%2046-2011.md) | 2011-06-28 | Alajuela | Anula la sentencia y ordena dictar otra | La sentencia omitió pretensiones sin explicar por qué: causa indefensión y es nula. |
 | [TCA Sección I 301-2011](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/TCA%20Sección%20I%20301-2011.md) | 2011-06-21 | Escazú | Con lugar: anula lo impugnado | El juzgado denegó la prueba sin explicar las razones: hubo indefensión y se anula lo resuelto. |
 | [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 85-2011](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2085-2011.md) | 2011-02-23 |  | Sin lugar | El actor puede demandar solo al Estado: no es necesario integrar al funcionario. |
+| [TCA Sección VII 106-2010](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/TCA%20Sección%20VII%20106-2010.md) | 2010-12-17 |  | Anula la sentencia y ordena dictar otra | La sentencia resolvió sobre un extremo que no se había pedido: es nula. |
+| [TCA Sección II 431-2010](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/TCA%20Sección%20II%20431-2010.md) | 2010-11-30 |  | Anula la sentencia y ordena dictar otra | La sentencia no valoró parte importante de los argumentos sobre los daños: es incongruente y nula. |
+| [TCA Sección I 495-2010](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/TCA%20Sección%20I%20495-2010.md) | 2010-09-21 |  | Sin lugar | La cuantía fijada se ajusta a lo pedido: el incidente no es la vía para discutir quién debe integrar el proceso. |
 | [TCA Sección I 445-2010](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/TCA%20Sección%20I%20445-2010.md) | 2010-08-17 |  | Con lugar: anula lo impugnado | No se integró a la demanda el órgano con personalidad jurídica instrumental: se anula lo actuado. |
+| [TCA Sección VII 13-2010](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/TCA%20Sección%20VII%2013-2010.md) | 2010-02-26 |  | Sin lugar | El laudo arbitral ya resolvió el fondo: los intereses que no se pidieron allí están cubiertos por la cosa juzgada. |
 | [TCA Sección I 146-2009](Procesos%20judiciales%20-%20nulidad%20y%20apelación%20de%20sentencias/TCA%20Sección%20I%20146-2009.md) | 2009-03-31 | Santa Ana | Rechazo de plano | Admitir la apelación por inadmisión después de que el superior declaró mal admitido el recurso abriría una tercera instancia. |
 
 ### Prueba para mejor resolver (8)
@@ -2164,16 +2240,93 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 7355-1998](Prueba%20para%20mejor%20resolver/TCA%20Sección%20III%207355-1998.md) | 1998-01-22 | Alajuela | Ordena prueba para mejor resolver | Antes de resolver, el Tribunal pide a la Municipalidad varios oficios y el recurso presentado. |
 | [TCA Sección III 7284-1997](Prueba%20para%20mejor%20resolver/TCA%20Sección%20III%207284-1997.md) | 1997-10-30 | Esparza | Ordena prueba para mejor resolver | Antes de resolver la apelación por inadmisión, el Tribunal pide a la Municipalidad el escrito de apelación y el expediente. |
 
-### Reajuste de precios (6)
+### Reajuste de precios - derecho, fórmula y alcance (17)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
-| [TCA 4128-2024](Reajuste%20de%20precios/TCA%204128-2024.md) | 2024-06-27 |  | Sin lugar | No procede el silencio positivo para obtener el reajuste de precios, y la demanda no demostró el derecho reclamado. |
-| [TCA Sección III 71-2018](Reajuste%20de%20precios/TCA%20Sección%20III%2071-2018.md) | 2018-02-22 | Heredia | Con lugar: anula lo impugnado | La Municipalidad rechazó por completo el reajuste de precios sin hacer el cálculo ni explicar los motivos: el acuerdo es nulo. |
-| [TCA Sección III 81-2017](Reajuste%20de%20precios/TCA%20Sección%20III%2081-2017.md) | 2017-02-24 | Santo Domingo | Con lugar | La solicitud de reajuste de precios está en tiempo mientras no se firme el finiquito del contrato. |
-| [TCA Sección III 373-2014](Reajuste%20de%20precios/TCA%20Sección%20III%20373-2014.md) | 2014-08-07 | Alajuela | Con lugar: anula lo impugnado | La Alcaldía no explicó por qué limitó el reajuste a un solo mes: falta de motivación. |
-| [TCA Sección III 96-2013](Reajuste%20de%20precios/TCA%20Sección%20III%2096-2013.md) | 2013-03-08 | Quepos | Con lugar: anula lo impugnado | La Municipalidad no puede negar el pago retroactivo del reajuste por su propia demora: debe verificar si hubo desequilibrio del contrato. |
-| [TCA Sección VII 125-2012](Reajuste%20de%20precios/TCA%20Sección%20VII%20125-2012.md) | 2012-09-26 |  | Sin lugar | El contratista no probó la variación de precios del combustible y no cabe reconocer dos veces el mismo período. |
+| [TCA 6039-2026](Reajuste%20de%20precios%20-%20derecho,%20fórmula%20y%20alcance/TCA%206039-2026.md) | 2026-08-28 |  | Sin lugar | Se pactó un precio global y no se probaron hechos imprevisibles o ajenos a la contratista: no procede el reajuste. |
+| [TCA Sección III 71-2018](Reajuste%20de%20precios%20-%20derecho,%20fórmula%20y%20alcance/TCA%20Sección%20III%2071-2018.md) | 2018-02-22 | Heredia | Con lugar: anula lo impugnado | La Municipalidad rechazó por completo el reajuste de precios sin hacer el cálculo ni explicar los motivos: el acuerdo es nulo. |
+| [TCA Sección VI 85-2016](Reajuste%20de%20precios%20-%20derecho,%20fórmula%20y%20alcance/TCA%20Sección%20VI%2085-2016.md) | 2016-05-25 | Tibás | Con lugar | La Municipalidad debe reconocer las variaciones de costos imprevisibles y ajenas al riesgo de la contratista. |
+| [TCA Sección I 67-2014](Reajuste%20de%20precios%20-%20derecho,%20fórmula%20y%20alcance/TCA%20Sección%20I%2067-2014.md) | 2014-09-17 |  | Sin lugar | Pactado un precio global por la consultoría, no procede ajustar los honorarios con el arancel profesional. |
+| [TCA Sección III 373-2014](Reajuste%20de%20precios%20-%20derecho,%20fórmula%20y%20alcance/TCA%20Sección%20III%20373-2014.md) | 2014-08-07 | Alajuela | Con lugar: anula lo impugnado | La Alcaldía no explicó por qué limitó el reajuste a un solo mes: falta de motivación. |
+| [TCA Sección II 17-2014](Reajuste%20de%20precios%20-%20derecho,%20fórmula%20y%20alcance/TCA%20Sección%20II%2017-2014.md) | 2014-01-30 |  | Parcialmente con lugar | Los reajustes de la obra se calculan con índices de precios y no con el método analítico en que se basó el cobro. |
+| [TCA Sección VII 73-2013](Reajuste%20de%20precios%20-%20derecho,%20fórmula%20y%20alcance/TCA%20Sección%20VII%2073-2013.md) | 2013-10-29 |  | Sin lugar | Pactado un precio global por la consultoría, no procede ajustar los honorarios con el arancel profesional. |
+| [TCA Sección IV 19-2013](Reajuste%20de%20precios%20-%20derecho,%20fórmula%20y%20alcance/TCA%20Sección%20IV%2019-2013.md) | 2013-03-08 |  | Parcialmente con lugar | El cambio en el sistema cambiario rompió el equilibrio de un contrato en dólares con costos en colones: procede el reajuste. |
+| [TCA Sección III 96-2013](Reajuste%20de%20precios%20-%20derecho,%20fórmula%20y%20alcance/TCA%20Sección%20III%2096-2013.md) | 2013-03-08 | Quepos | Con lugar: anula lo impugnado | La Municipalidad no puede negar el pago retroactivo del reajuste por su propia demora: debe verificar si hubo desequilibrio del contrato. |
+| [TCA Sección II 182-2012](Reajuste%20de%20precios%20-%20derecho,%20fórmula%20y%20alcance/TCA%20Sección%20II%20182-2012.md) | 2012-08-31 |  | Sin lugar | Retener el impuesto sobre la renta de las cuotas no altera el equilibrio del contrato ni da lugar a revisar el precio. |
+| [TCA Sección IV 84-2012](Reajuste%20de%20precios%20-%20derecho,%20fórmula%20y%20alcance/TCA%20Sección%20IV%2084-2012.md) | 2012-08-23 |  | Parcialmente con lugar | El ICE se apartó de la fórmula de reajuste pactada en el cartel y el contrato: lo resuelto es nulo. |
+| [TCA Sección II 53-2011](Reajuste%20de%20precios%20-%20derecho,%20fórmula%20y%20alcance/TCA%20Sección%20II%2053-2011.md) | 2011-05-31 |  | Parcialmente con lugar | La Administración suspendió la obra casi tres años: debe reajustar el precio y pagar los gastos que eso causó. |
+| [TCA Sección VI 774-2010](Reajuste%20de%20precios%20-%20derecho,%20fórmula%20y%20alcance/TCA%20Sección%20VI%20774-2010.md) | 2010-03-01 |  | Con lugar | La consultora entregó los servicios a satisfacción: negarle el ajuste de honorarios del arancel es nulo. |
+| [TCA Sección VII 7-2010](Reajuste%20de%20precios%20-%20derecho,%20fórmula%20y%20alcance/TCA%20Sección%20VII%207-2010.md) | 2010-01-27 |  | Sin lugar | La fórmula pactada excluía parte del aumento salarial y rompía el equilibrio del contrato: procede reparar esa diferencia. |
+| [TCA Sección VIII 2-2009](Reajuste%20de%20precios%20-%20derecho,%20fórmula%20y%20alcance/TCA%20Sección%20VIII%202-2009.md) | 2009-01-16 |  | Parcialmente con lugar | El reajuste es un derecho del contratista y no puede condicionarse a que cumpla el programa de trabajo. |
+| [TCA Sección IX 40-2008](Reajuste%20de%20precios%20-%20derecho,%20fórmula%20y%20alcance/TCA%20Sección%20IX%2040-2008.md) | 2008-11-28 |  | Parcialmente con lugar | El reajuste es un derecho del contratista: el ICE no podía negarlo por un atraso que no documentó a tiempo. |
+| [TCA Sección I 14-2003](Reajuste%20de%20precios%20-%20derecho,%20fórmula%20y%20alcance/TCA%20Sección%20I%2014-2003.md) | 2003-01-31 |  | Sin lugar | La oferta fue a precio alzado en colones: el reajuste se calcula por índices y no por el método analítico. |
+
+### Reajuste de precios - intereses e indexación (7)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [TCA Sección VII 109-2014](Reajuste%20de%20precios%20-%20intereses%20e%20indexación/TCA%20Sección%20VII%20109-2014.md) | 2014-11-25 |  | Parcialmente con lugar | El reajuste pagado tarde genera intereses solo hasta el día en que se canceló el principal. |
+| [TCA Sección II 69-2014](Reajuste%20de%20precios%20-%20intereses%20e%20indexación/TCA%20Sección%20II%2069-2014.md) | 2014-05-31 |  | Parcialmente con lugar | Los intereses por reajustes pagados tarde se liquidan a la tasa real, sin inflación ni devaluación. |
+| [TCA Sección VI 279-2012](Reajuste%20de%20precios%20-%20intereses%20e%20indexación/TCA%20Sección%20VI%20279-2012.md) | 2012-11-28 |  | Con lugar | Reconocido el reajuste, corresponde pagar intereses desde que se presentó el reclamo. |
+| [TCA Sección II 191-2012](Reajuste%20de%20precios%20-%20intereses%20e%20indexación/TCA%20Sección%20II%20191-2012.md) | 2012-08-31 | Alajuela | Parcialmente con lugar | Las sumas debidas por reajuste se indexan y, además, devengan intereses legales desde la firmeza. |
+| [TCA Sección VI 68-2011](Reajuste%20de%20precios%20-%20intereses%20e%20indexación/TCA%20Sección%20VI%2068-2011.md) | 2011-03-17 |  | Parcialmente con lugar | El reajuste es parte del precio: si se paga tarde, la Administración debe los intereses. |
+| [TCA Sección VII 66-2010](Reajuste%20de%20precios%20-%20intereses%20e%20indexación/TCA%20Sección%20VII%2066-2010.md) | 2010-07-26 |  | Sin lugar | El reajuste y sus intereses ya se habían concedido en sede administrativa: no procede otra condena. |
+| [TCA Sección IV 39-2004](Reajuste%20de%20precios%20-%20intereses%20e%20indexación/TCA%20Sección%20IV%2039-2004.md) | 2004-05-17 |  | Parcialmente con lugar | El derecho al reajuste nace de la intangibilidad patrimonial: los intereses corren desde la demanda y no desde la firmeza del fallo. |
+
+### Reajuste de precios - prescripción, finiquito y actos no impugnados (12)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [TCA Sección IX 4640-2026](Reajuste%20de%20precios%20-%20prescripción,%20finiquito%20y%20actos%20no%20impugnados/TCA%20Sección%20IX%204640-2026.md) | 2026-07-13 |  | Sin lugar | La actora no pidió anular los actos que le negaron el reajuste: siguen firmes y no hay interés actual en resolver. |
+| [TCA 4495-2026](Reajuste%20de%20precios%20-%20prescripción,%20finiquito%20y%20actos%20no%20impugnados/TCA%204495-2026.md) | 2026-07-07 |  | Parcialmente con lugar | El reajuste prescribe a los cinco años según el reglamento: el cartel no puede fijar un plazo menor. |
+| [TCA Sección IV 4405-2026](Reajuste%20de%20precios%20-%20prescripción,%20finiquito%20y%20actos%20no%20impugnados/TCA%20Sección%20IV%204405-2026.md) | 2026-07-03 |  | Sin lugar | La actora no pidió anular los actos que le negaron el reajuste: siguen firmes y no hay interés actual en resolver. |
+| [TCA 3255-2026](Reajuste%20de%20precios%20-%20prescripción,%20finiquito%20y%20actos%20no%20impugnados/TCA%203255-2026.md) | 2026-05-21 |  | Parcialmente con lugar | El reclamo de reajuste prescribe a los cinco años desde que el contratista conoció el hecho, no desde el fin de la obra. |
+| [TCA 237-2026](Reajuste%20de%20precios%20-%20prescripción,%20finiquito%20y%20actos%20no%20impugnados/TCA%20237-2026.md) | 2026-01-13 |  | Sin lugar | La actora no impugnó los actos del CONAVI ni probó el desequilibrio: esos actos se presumen válidos. |
+| [TCA 1662-2025](Reajuste%20de%20precios%20-%20prescripción,%20finiquito%20y%20actos%20no%20impugnados/TCA%201662-2025.md) | 2025-02-25 |  | Sin lugar | La contratista firmó el finiquito sin reservas: no puede reclamar después el reajuste de precios. |
+| [TCA Sección III 719-2025](Reajuste%20de%20precios%20-%20prescripción,%20finiquito%20y%20actos%20no%20impugnados/TCA%20Sección%20III%20719-2025.md) | 2025-01-31 | La Unión | Parcialmente con lugar | El derecho al reajuste prescribe a los cinco años: solo se reconocen los contratos y períodos no prescritos. |
+| [TCA Sección IV 5560-2024](Reajuste%20de%20precios%20-%20prescripción,%20finiquito%20y%20actos%20no%20impugnados/TCA%20Sección%20IV%205560-2024.md) | 2024-08-28 |  | Parcialmente con lugar | La nulidad de las denegatorias se pidió fuera de plazo: solo cabe ejecutar la cláusula de reajuste en lo pendiente. |
+| [TCA 4174-2024](Reajuste%20de%20precios%20-%20prescripción,%20finiquito%20y%20actos%20no%20impugnados/TCA%204174-2024.md) | 2024-06-28 | San Mateo | Parcialmente con lugar | El reajuste procede en los períodos no prescritos: se anulan las denegatorias municipales y la del jerarca impropio. |
+| [TCA Sección III 81-2017](Reajuste%20de%20precios%20-%20prescripción,%20finiquito%20y%20actos%20no%20impugnados/TCA%20Sección%20III%2081-2017.md) | 2017-02-24 | Santo Domingo | Con lugar | La solicitud de reajuste de precios está en tiempo mientras no se firme el finiquito del contrato. |
+| [TCA Sección VI 127-2011](Reajuste%20de%20precios%20-%20prescripción,%20finiquito%20y%20actos%20no%20impugnados/TCA%20Sección%20VI%20127-2011.md) | 2011-05-25 |  | Sin lugar | Liquidadas las contrataciones y vencido el plazo, el reclamo de reajuste está prescrito. |
+| [TCA Sección VI 3830-2010](Reajuste%20de%20precios%20-%20prescripción,%20finiquito%20y%20actos%20no%20impugnados/TCA%20Sección%20VI%203830-2010.md) | 2010-10-11 |  | Parcialmente con lugar | La acción del Estado para cobrar los reajustes de alquiler pagados de más había prescrito al año. |
+
+### Reajuste de precios - prueba del desequilibrio económico (21)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [TCA 5083-2026](Reajuste%20de%20precios%20-%20prueba%20del%20desequilibrio%20económico/TCA%205083-2026.md) | 2026-07-28 |  | Sin lugar | La empresa busca una ganancia mayor y no probó un hecho externo que rompiera el equilibrio del contrato. |
+| [TCA 10991-2025](Reajuste%20de%20precios%20-%20prueba%20del%20desequilibrio%20económico/TCA%2010991-2025.md) | 2025-11-27 |  | Parcialmente con lugar | La CCSS debía aplicar su norma especial y revisar solo la variación del flete marítimo, no toda la estructura del precio. |
+| [TCA 5746-2025](Reajuste%20de%20precios%20-%20prueba%20del%20desequilibrio%20económico/TCA%205746-2025.md) | 2025-06-11 |  | Sin lugar | La contratista no aportó prueba idónea de los mayores costos: no se demostró el desequilibrio económico del contrato. |
+| [TCA 4128-2024](Reajuste%20de%20precios%20-%20prueba%20del%20desequilibrio%20económico/TCA%204128-2024.md) | 2024-06-27 |  | Sin lugar | No procede el silencio positivo para obtener el reajuste de precios, y la demanda no demostró el derecho reclamado. |
+| [TCA Sección VI 57-2023](Reajuste%20de%20precios%20-%20prueba%20del%20desequilibrio%20económico/TCA%20Sección%20VI%2057-2023.md) | 2023-07-31 |  | Sin lugar | El reclamo no había prescrito, pero la contratista no probó que la suma reconocida fuera insuficiente. |
+| [TCA Sección VI 120-2021](Reajuste%20de%20precios%20-%20prueba%20del%20desequilibrio%20económico/TCA%20Sección%20VI%20120-2021.md) | 2021-09-16 | Cartago | Sin lugar | La empresa no entregó los documentos que se le pidieron para comprobar el desequilibrio: el rechazo es válido. |
+| [TCA Sección VIII 115-2019](Reajuste%20de%20precios%20-%20prueba%20del%20desequilibrio%20económico/TCA%20Sección%20VIII%20115-2019.md) | 2019-12-12 |  | Sin lugar | El peritaje no comprobó el desequilibrio del contrato: el reajuste se rechaza por falta de prueba. |
+| [TCA 83-2019](Reajuste%20de%20precios%20-%20prueba%20del%20desequilibrio%20económico/TCA%2083-2019.md) | 2019-08-30 |  | Sin lugar | La CCSS pagó las facturas y los reajustes que correspondían, y el contratista no probó el daño por las prórrogas. |
+| [TCA Sección V 88-2016](Reajuste%20de%20precios%20-%20prueba%20del%20desequilibrio%20económico/TCA%20Sección%20V%2088-2016.md) | 2016-08-23 |  | Sin lugar | La empresa no demostró que el reajuste reconocido por la Administración fuera insuficiente. |
+| [TCA Sección VIII 88-2015](Reajuste%20de%20precios%20-%20prueba%20del%20desequilibrio%20económico/TCA%20Sección%20VIII%2088-2015.md) | 2015-09-21 |  | Sin lugar | Ya se habían aplicado los reajustes pactados del alquiler y el peritaje no probó el desequilibrio. |
+| [TCA Sección II 37-2015](Reajuste%20de%20precios%20-%20prueba%20del%20desequilibrio%20económico/TCA%20Sección%20II%2037-2015.md) | 2015-03-27 |  | Sin lugar | El peritaje judicial no sirvió para demostrar los mayores costos: el reajuste se rechaza por falta de prueba. |
+| [TCA Sección II 108-2014](Reajuste%20de%20precios%20-%20prueba%20del%20desequilibrio%20económico/TCA%20Sección%20II%20108-2014.md) | 2014-08-29 |  | Sin lugar | El peritaje solo repitió el reclamo, sin comprobantes de los costos: el reajuste se rechaza por falta de prueba. |
+| [TCA Sección II 95-2014](Reajuste%20de%20precios%20-%20prueba%20del%20desequilibrio%20económico/TCA%20Sección%20II%2095-2014.md) | 2014-07-30 |  | Sin lugar | El peritaje sobre el desequilibrio carece de respaldo contable: el reclamo se rechaza por falta de prueba. |
+| [TCA Sección II 295-2013](Reajuste%20de%20precios%20-%20prueba%20del%20desequilibrio%20económico/TCA%20Sección%20II%20295-2013.md) | 2013-11-21 |  | Sin lugar | La contratista no aportó prueba idónea de los mayores costos: no se demostró el desequilibrio económico del contrato. |
+| [TCA Sección I 155-2013](Reajuste%20de%20precios%20-%20prueba%20del%20desequilibrio%20económico/TCA%20Sección%20I%20155-2013.md) | 2013-11-04 |  | Sin lugar | La contratista no aportó prueba idónea de los mayores costos: no se demostró el desequilibrio económico del contrato. |
+| [TCA Sección V 101-2013](Reajuste%20de%20precios%20-%20prueba%20del%20desequilibrio%20económico/TCA%20Sección%20V%20101-2013.md) | 2013-10-21 |  | Sin lugar | La contratista no probó que el cambio en el sifón alterara el equilibrio económico del contrato. |
+| [TCA Sección VI 76-2013](Reajuste%20de%20precios%20-%20prueba%20del%20desequilibrio%20económico/TCA%20Sección%20VI%2076-2013.md) | 2013-05-24 |  | Sin lugar | La contratista no aportó prueba idónea de los mayores costos: no se demostró el desequilibrio económico del contrato. |
+| [TCA Sección VII 125-2012](Reajuste%20de%20precios%20-%20prueba%20del%20desequilibrio%20económico/TCA%20Sección%20VII%20125-2012.md) | 2012-09-26 |  | Sin lugar | El contratista no probó la variación de precios del combustible y no cabe reconocer dos veces el mismo período. |
+| [TCA Sección VIII 16-2012](Reajuste%20de%20precios%20-%20prueba%20del%20desequilibrio%20económico/TCA%20Sección%20VIII%2016-2012.md) | 2012-03-08 |  | Sin lugar | La actora no probó el aumento de población ni los gastos adicionales de los que dependía el ajuste. |
+| [TCA Sección V 220-2011](Reajuste%20de%20precios%20-%20prueba%20del%20desequilibrio%20económico/TCA%20Sección%20V%20220-2011.md) | 2011-09-30 |  | Parcialmente con lugar | La contratista solo presentó solicitudes sin prueba de sus costos: no procede más reajuste, pero sí el pago de los estudiantes faltantes. |
+| [TCA Sección VI 1755-2009](Reajuste%20de%20precios%20-%20prueba%20del%20desequilibrio%20económico/TCA%20Sección%20VI%201755-2009.md) | 2009-08-27 |  | Sin lugar | El transportista de estudiantes no probó la variación de sus costos: no procede el reajuste. |
+
+### Recurso de casación - admisibilidad y técnica (6)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 202-2026](Recurso%20de%20casación%20-%20admisibilidad%20y%20técnica/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20202-2026.md) | 2026-11-12 |  | Sin lugar | El recurso no explica con claridad qué normas o pruebas se infringieron ni combate el fundamento de la sentencia. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 75-2026](Recurso%20de%20casación%20-%20admisibilidad%20y%20técnica/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2075-2026.md) | 2026-04-23 |  | Sin lugar | El rechazo de prueba en la audiencia preliminar debe impugnarse en ese acto con revocatoria: sin ello no cabe casación. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 122-2025](Recurso%20de%20casación%20-%20admisibilidad%20y%20técnica/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20122-2025.md) | 2025-09-25 |  | Rechazo de plano | El recurso no explica con claridad qué normas o pruebas se infringieron ni combate el fundamento de la sentencia. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 176-2022](Recurso%20de%20casación%20-%20admisibilidad%20y%20técnica/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20176-2022.md) | 2022-08-18 |  | Inadmisible | Lo resuelto en apelación sobre la medida cautelar no admite casación: el Tribunal carece de competencia funcional. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 72-2021](Recurso%20de%20casación%20-%20admisibilidad%20y%20técnica/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2072-2021.md) | 2021-03-18 |  | Rechazo de plano | El recurso no explica con claridad qué normas o pruebas se infringieron ni combate el fundamento de la sentencia. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 71-2015](Recurso%20de%20casación%20-%20admisibilidad%20y%20técnica/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2071-2015.md) | 2015-07-02 |  | Admite en parte el recurso de casación | Solo se admiten los agravios que relacionan el reproche con las normas infringidas; los demás se rechazan de plano. |
 
 ### Recurso extraordinario de revisión (60)
 
@@ -2240,6 +2393,14 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 32-2001](Recurso%20extraordinario%20de%20revisión/TCA%20Sección%20III%2032-2001.md) | 2001-01-19 | Alajuela | Sin lugar | El recurso de revisión no reabre los plazos de quien no recurrió en tiempo. |
 | [TCA Sección III 8293-1998](Recurso%20extraordinario%20de%20revisión/TCA%20Sección%20III%208293-1998.md) | 1998-08-21 | Montes de Oca | Parcialmente con lugar | El acuerdo de mero trámite no puede anularse por la vía de la revisión, que exigía dictamen vinculante de la Procuraduría. |
 
+### Rendición de cuentas del alcalde (3)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [Sentencia TCA III 2020-000574](Rendición%20de%20cuentas%20del%20alcalde/Sentencia%20TCA%20III%202020-000574.md) | 2020-09-29 | Moravia | Sin lugar | Conocer tarde el informe anual del alcalde no anula el acuerdo que lo imprueba. |
+| [Sentencia TCA III 2010-001483](Rendición%20de%20cuentas%20del%20alcalde/Sentencia%20TCA%20III%202010-001483.md) | 2010-04-23 | Puntarenas | Sin lugar | La presentación tardía del informe del alcalde no lo anula ni impide que el Concejo lo conozca. |
+| [Sentencia TCA III 2009-001155](Rendición%20de%20cuentas%20del%20alcalde/Sentencia%20TCA%20III%202009-001155.md) | 2009-06-19 | Pérez Zeledón | Sin lugar | Rendir cuentas ante el Concejo es un deber del alcalde: el acuerdo que se lo exige es válido. |
+
 ### Resoluciones del jerarca impropio - adición, aclaración e impugnación (21)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
@@ -2266,38 +2427,59 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 410-2011](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20410-2011.md) | 2011-02-22 | Alajuela | Sin lugar | Contra lo resuelto por el jerarca impropio no cabe revocatoria ni incidente de nulidad. |
 | [TCA Sección I 266-2010](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20I%20266-2010.md) | 2010-05-11 | Desamparados | Se remite a lo ya resuelto | Agotada la vía con la nulidad del acuerdo, termina la competencia del Tribunal y no la reabre un escrito posterior. |
 
-### Responsabilidad administrativa en la Hacienda Pública (3)
+### Responsabilidad administrativa en la Hacienda Pública (6)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 23-2026](Responsabilidad%20administrativa%20en%20la%20Hacienda%20Pública/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2023-2026.md) | 2026-01-29 |  | Sin lugar | El funcionario usó fondos para un fin distinto del que fijaba la ley: la sanción se mantiene. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 163-2025](Responsabilidad%20administrativa%20en%20la%20Hacienda%20Pública/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20163-2025.md) | 2025-11-18 |  | Sin lugar | La sanción más grave no guarda proporción con la falta: se mantiene la nulidad de la impuesta por la Contraloría. |
 | [TCA Sección IV 131-2020](Responsabilidad%20administrativa%20en%20la%20Hacienda%20Pública/TCA%20Sección%20IV%20131-2020.md) | 2020-11-25 | Limón | Sin lugar | El alcalde autorizó un reajuste de precios sin contenido presupuestario: la sanción de la Contraloría es válida. |
 | [TCA Sección V 91-2020](Responsabilidad%20administrativa%20en%20la%20Hacienda%20Pública/TCA%20Sección%20V%2091-2020.md) | 2020-10-30 | Montes de Oro | Sin lugar | La Contraloría puede sancionar a servidores municipales por faltas contra la Hacienda Pública, con recomendación vinculante. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 44-2019](Responsabilidad%20administrativa%20en%20la%20Hacienda%20Pública/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2044-2019.md) | 2019-03-26 | Coto Brus | Parcialmente con lugar | La Contraloría puede intervenir en el procedimiento contra el alcalde, pero su reclamo contra lo resuelto por el TSE caducó. |
 | [TCA Sección III 251-2003](Responsabilidad%20administrativa%20en%20la%20Hacienda%20Pública/TCA%20Sección%20III%20251-2003.md) | 2003-07-31 | Aserrí | Con lugar | El Concejo no puede desistir de la querella por peculado contra un exalcalde: hay un interés público de por medio. |
 
-### Responsabilidad patrimonial del Estado (5)
+### Responsabilidad patrimonial del Estado (9)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 185-2026](Responsabilidad%20patrimonial%20del%20Estado/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20185-2026.md) | 2026-09-30 |  | Sin lugar | La clienta no probó una falla de seguridad del Banco: este no responde por el fraude electrónico. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 92-2026](Responsabilidad%20patrimonial%20del%20Estado/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2092-2026.md) | 2026-05-29 |  | Sin lugar | Conservar los registros del proceso penal cumple un fin legítimo: no hay conducta antijurídica que indemnizar. |
 | [TCA 9936-2025](Responsabilidad%20patrimonial%20del%20Estado/TCA%209936-2025.md) | 2025-10-16 | Escazú | Parcialmente con lugar | Negar ilegítimamente el uso de las licencias de licores obliga a pagar los arrendamientos perdidos y probados. |
 | [TCA 9469-2025](Responsabilidad%20patrimonial%20del%20Estado/TCA%209469-2025.md) | 2025-09-29 | San José | Sin lugar | Las actoras no probaron el permiso del muro, el daño ni el nexo causal con las obras del CONAVI. |
+| [TCA Sección IV 4613-2025](Responsabilidad%20patrimonial%20del%20Estado/TCA%20Sección%20IV%204613-2025.md) | 2025-05-16 | Escazú | Sin lugar | La acción contra el Estado y la Municipalidad de Escazú había prescrito y no se probó el daño atribuido a la obra. |
 | [TCA Sección VI 20-2022](Responsabilidad%20patrimonial%20del%20Estado/TCA%20Sección%20VI%2020-2022.md) | 2022-02-28 | Escazú | Sin lugar | El reclamo indemnizatorio contra la Municipalidad ya había prescrito. |
 | [TCA Sección V 45-2021](Responsabilidad%20patrimonial%20del%20Estado/TCA%20Sección%20V%2045-2021.md) | 2021-05-27 | Escazú | Parcialmente con lugar | Negar ilegítimamente el uso de las licencias de licores obliga a pagar los arrendamientos perdidos y probados. |
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 120-2015](Responsabilidad%20patrimonial%20del%20Estado/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20120-2015.md) | 2015-11-05 | San Carlos | Parcialmente con lugar | El Colegio de Ingenieros responde por los daños: su informe errado sobre una suspensión llevó a la Municipalidad a despedir al ingeniero. |
+| [TCA Sección II 2-2014](Responsabilidad%20patrimonial%20del%20Estado/TCA%20Sección%20II%202-2014.md) | 2014-01-30 | Abangares | Sin lugar | El demandante no aportó prueba idónea del daño: no procede la indemnización. |
 
-### Servicios públicos - tarifas y concesiones (10)
+### Servicios públicos - tarifas y concesiones (24)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
+| [TCA 3918-2023](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%203918-2023.md) | 2023-09-28 |  | Parcialmente con lugar | El Estado incumplió el contrato de revisión técnica al no publicar la metodología tarifaria ni reconocer el reajuste anual. |
 | [TCA Sección III 273-2021](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%20Sección%20III%20273-2021.md) | 2021-06-29 | Cartago | Sin lugar | El Concejo puede revisar su propio acuerdo y exigir la publicación del modelo tarifario de residuos antes de aplicarlo. |
 | [TCA Sección II 83-2020](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%20Sección%20II%2083-2020.md) | 2020-09-11 |  | Parcialmente con lugar | El Estado incumplió el contrato de revisión técnica al no publicar la metodología tarifaria ni reconocer el reajuste anual de 2014. |
+| [TCA Sección II 59-2020](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%20Sección%20II%2059-2020.md) | 2020-07-31 |  | Parcialmente con lugar | El Estado incumplió el contrato de revisión técnica al no publicar la metodología tarifaria ni reconocer el reajuste anual. |
+| [TCA Sección II 55-2020](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%20Sección%20II%2055-2020.md) | 2020-07-31 |  | Parcialmente con lugar | El Estado incumplió el contrato de revisión técnica al no publicar la metodología tarifaria ni reconocer el reajuste anual. |
+| [TCA Sección II 38-2020](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%20Sección%20II%2038-2020.md) | 2020-05-28 |  | Parcialmente con lugar | El Estado incumplió el contrato de revisión técnica al no publicar la metodología tarifaria ni reconocer el reajuste anual. |
+| [TCA Sección II 34-2020](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%20Sección%20II%2034-2020.md) | 2020-04-29 |  | Parcialmente con lugar | El Estado incumplió el contrato de revisión técnica al no publicar la metodología tarifaria ni reconocer el reajuste anual. |
 | [TCA Sección III 357-2017](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%20Sección%20III%20357-2017.md) | 2017-08-31 | Golfito | Sin lugar | La inspección probó dos unidades habitacionales: procede cobrar el segundo servicio de recolección de basura. |
 | [TCA Sección III 174-2017](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%20Sección%20III%20174-2017.md) | 2017-04-28 | Grecia | Con lugar: anula lo impugnado | El solicitante cumple los requisitos reglamentarios: debe concedérsele la conexión de agua. |
+| [TCA Sección I 68-2016](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%20Sección%20I%2068-2016.md) | 2016-07-21 |  | Parcialmente con lugar | La ARESEP debía correr de nuevo el modelo tarifario con los datos vigentes al dictarse la resolución anulada. |
 | [TCA Sección III 185-2015](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%20Sección%20III%20185-2015.md) | 2015-04-23 | Cartago | Sin lugar | La falta de servicio se debe a una tubería cerrada dentro de la propiedad: el cobro es válido. |
+| [TCA Sección II 273-2013](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%20Sección%20II%20273-2013.md) | 2013-10-30 |  | Sin lugar | La ARESEP ajustó el cálculo del combustible sin sustituir el modelo econométrico: la fijación tarifaria es válida. |
 | [TCA Sección II 230-2013](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%20Sección%20II%20230-2013.md) | 2013-08-19 |  | Parcialmente con lugar | El concesionario no probó que las tarifas fijadas rompieran el equilibrio económico del contrato; solo se le exime de costas. |
 | [TCA Sección I 24-2013](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%20Sección%20I%2024-2013.md) | 2013-04-19 |  | Parcialmente con lugar | La ARESEP no puede apartarse del modelo tarifario que ella fijó: debe reparar la diferencia de tarifas. |
 | [TCA Sección II 53-2013](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%20Sección%20II%2053-2013.md) | 2013-03-15 |  | Parcialmente con lugar | La ARESEP no puede fijar la tarifa con criterios ajenos al modelo econométrico vigente: debe indemnizar el reajuste que no reconoció. |
 | [TCA Sección IX 54-2012](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%20Sección%20IX%2054-2012.md) | 2012-04-27 |  | Sin lugar | La concesionaria no cumplió los requisitos de admisibilidad: el rechazo de su gestión tarifaria no lesiona el equilibrio financiero. |
+| [TCA Sección IV 4294-2010](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%20Sección%20IV%204294-2010.md) | 2010-11-16 |  | Sin lugar | Las herramientas complementarias solo verifican los datos que alimentan el modelo tarifario: la fijación de la ARESEP es válida. |
+| [TCA Sección VIII 75-2010](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%20Sección%20VIII%2075-2010.md) | 2010-08-31 |  | Parcialmente con lugar | La ARESEP no puede apartarse del modelo econométrico vigente ni usar métodos no publicados: la fijación tarifaria es nula. |
+| [TCA Sección I 457-2010](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%20Sección%20I%20457-2010.md) | 2010-08-24 |  | Parcialmente con lugar | Anulada la sanción, procede pagar intereses legales por el dinero retenido, pero no la indexación que no se pidió a tiempo. |
+| [TCA Sección VIII 67-2010](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%20Sección%20VIII%2067-2010.md) | 2010-07-30 |  | Parcialmente con lugar | La ARESEP no puede apartarse del modelo econométrico vigente ni usar métodos no publicados: la fijación tarifaria es nula. |
+| [TCA Sección VIII 52-2010](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%20Sección%20VIII%2052-2010.md) | 2010-05-31 |  | Parcialmente con lugar | La ARESEP no puede apartarse del modelo econométrico vigente ni usar métodos no publicados: la fijación tarifaria es nula. |
 | [TCA Sección VII 87-2009](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%20Sección%20VII%2087-2009.md) | 2009-08-28 |  | Parcialmente con lugar | La ARESEP no puede resolver un ajuste tarifario con una metodología distinta de la vigente al presentarse la solicitud. |
+| [TCA Sección X 60-2009](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%20Sección%20X%2060-2009.md) | 2009-06-05 |  | Parcialmente con lugar | La ARESEP rechazó la petición tarifaria con un rigor excesivo que vicia el motivo: lo resuelto es nulo. |
+| [TCA Sección VI 5-2008](Servicios%20públicos%20-%20tarifas%20y%20concesiones/TCA%20Sección%20VI%205-2008.md) | 2008-04-15 |  | Parcialmente con lugar | La ARESEP usó el procedimiento de fijación tarifaria para sancionar un incumplimiento que exigía otro trámite: lo resuelto es nulo. |
 
 ### Subvenciones y ayudas municipales (2)
 
@@ -2305,6 +2487,19 @@ Total: 138 · actualizado 2026-12-24
 |---|---|---|---|---|
 | [TCA Sección III 378-2016](Subvenciones%20y%20ayudas%20municipales/TCA%20Sección%20III%20378-2016.md) | 2016-08-31 | Liberia | Con lugar: anula lo impugnado | El convenio que compromete ayuda municipal a una asociación exige dos tercios del Concejo: con mayoría simple es nulo. |
 | [TCA Sección III 271-2011](Subvenciones%20y%20ayudas%20municipales/TCA%20Sección%20III%20271-2011.md) | 2011-07-29 | Escazú | Con lugar | El Concejo no puede otorgar una subvención sin cumplir el procedimiento de su propio reglamento. |
+
+### Terminación anticipada del proceso (8)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 33-2025](Terminación%20anticipada%20del%20proceso/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2033-2025.md) | 2025-01-29 | Escazú | Desistimiento acogido | La parte actora desistió de su apelación: se mantiene el rechazo de la medida cautelar. |
+| [TCA Sección II 9419-2024](Terminación%20anticipada%20del%20proceso/TCA%20Sección%20II%209419-2024.md) | 2024-12-12 | Escazú | Desistimiento acogido | La parte actora desistió antes de la sentencia: el Tribunal lo acepta y termina el proceso. |
+| [TCA 3196-2024](Terminación%20anticipada%20del%20proceso/TCA%203196-2024.md) | 2024-05-17 | Escazú | Inadmisible | La actora no cumplió las prevenciones de presentar abogado, pretensión y prueba: la solicitud cautelar es inadmisible. |
+| [TCA Sección IV 1-2023](Terminación%20anticipada%20del%20proceso/TCA%20Sección%20IV%201-2023.md) | 2023-01-09 |  | Homologa la transacción | Las partes llegaron a un acuerdo conforme a derecho: se homologa la transacción, con efecto de cosa juzgada. |
+| [TCA 15-2022](Terminación%20anticipada%20del%20proceso/TCA%2015-2022.md) | 2022-01-06 |  | Parcialmente con lugar | El Estado pagó el reajuste durante el proceso: hay satisfacción extraprocesal en cuanto al principal, no en cuanto a los intereses. |
+| [TCA Sección VII 60-2020](Terminación%20anticipada%20del%20proceso/TCA%20Sección%20VII%2060-2020.md) | 2020-06-05 | Escazú | Homologa la transacción | Las partes llegaron a un acuerdo conforme a derecho: se homologa la transacción, con efecto de cosa juzgada. |
+| [TCA Sección VII 58-2020](Terminación%20anticipada%20del%20proceso/TCA%20Sección%20VII%2058-2020.md) | 2020-05-29 | Escazú | Homologa la transacción | Las partes llegaron a un acuerdo conforme a derecho: se homologa la transacción, con efecto de cosa juzgada. |
+| [TCA Sección I 70-2006](Terminación%20anticipada%20del%20proceso/TCA%20Sección%20I%2070-2006.md) | 2006-02-17 |  | Sin lugar | El proceso estuvo inactivo durante el plazo legal por causa del actor: procede la caducidad del proceso. |
 
 ### Trámite del recurso ante la Municipalidad y expediente mal elevado (108)
 
@@ -2419,7 +2614,7 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 3634-1995](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%203634-1995.md) | 1995-01-20 | Tibás | Mal elevado o mal admitido | Lo resuelto por el Ejecutivo Municipal se apela primero ante el Concejo: el recurso fue mal admitido. |
 | [TCA Sección III 3624-1995](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%203624-1995.md) | 1995-01-20 | Palmares | Mal elevado o mal admitido | La apelación por inadmisión contra actos del Ejecutivo Municipal la resuelve el Concejo, su superior. |
 
-### Tributos municipales - cobro, prescripción y sanciones (42)
+### Tributos municipales - cobro, prescripción y sanciones (46)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -2431,6 +2626,7 @@ Total: 138 · actualizado 2026-12-24
 | [TCA 5912-2023](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/TCA%205912-2023.md) | 2023-11-28 | Escazú | Sin lugar | El impuesto de patente se calculó con la declaración de renta de la empresa, que no probó pagar en otros cantones. |
 | [TCA 4676-2023](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/TCA%204676-2023.md) | 2023-10-24 | Escazú | Sin lugar | El cobro de la patente se basó en las declaraciones de la propia empresa; no procede devolver lo pagado. |
 | [TCA Sección III 167-2023](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/TCA%20Sección%20III%20167-2023.md) | 2023-04-27 | Santa Cruz | Sin lugar | Las cooperativas pagan el impuesto de patente cuando ejercen actividad lucrativa: no hay exoneración aplicable. |
+| [Sentencia TCA IV 2023-000021](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/Sentencia%20TCA%20IV%202023-000021.md) | 2023-03-07 | Quepos | Sin lugar | Quien genera residuos ordinarios paga la tasa municipal de recolección aunque contrate un gestor privado. |
 | [TCA Sección III 32-2023](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/TCA%20Sección%20III%2032-2023.md) | 2023-01-31 | Escazú | Sin lugar | Las labores administrativas son parte de la actividad lucrativa: la patente se debe aunque las ventas se hagan en otro cantón. |
 | [TCA Sección III 248-2022](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/TCA%20Sección%20III%20248-2022.md) | 2022-06-22 | Escazú | Con lugar: anula lo impugnado | Los impuestos y tasas del ocupante no pueden trasladarse al IMAS: ninguna norma lo convierte en sujeto pasivo. |
 | [TCA Sección III 251-2022](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/TCA%20Sección%20III%20251-2022.md) | 2022-05-31 | San José | Con lugar | Se interpretó mal la interrupción: prescribe a los tres años bienes inmuebles y a los cinco los servicios urbanos. |
@@ -2456,6 +2652,7 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 173-2017](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/TCA%20Sección%20III%20173-2017.md) | 2017-04-28 | Alajuela | Sin lugar | Solo prescriben los períodos que superan cinco años en servicios urbanos y tres en bienes inmuebles; el resto sí se cobra. |
 | [TCA Sección III 134-2017](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/TCA%20Sección%20III%20134-2017.md) | 2017-03-31 | Goicoechea | Parcialmente con lugar | Está prescrito el impuesto de bienes inmuebles anterior a 2013: la Municipalidad debe recalcular lo adeudado. |
 | [TCA Sección III 69-2016](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/TCA%20Sección%20III%2069-2016.md) | 2016-02-29 | Osa | Sin lugar | El Concejo hizo bien en derogar un reglamento de tasas que se dictó sin el trámite del artículo 43 del Código Municipal. |
+| [Sentencia TCA IV 2015-000082](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/Sentencia%20TCA%20IV%202015-000082.md) | 2015-08-14 | Tibás | Sin lugar | Vender combustibles es una actividad lucrativa sujeta al impuesto de patentes (decisión de mayoría). |
 | [TCA Sección III 603-2014](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/TCA%20Sección%20III%20603-2014.md) | 2014-12-10 | Osa | Con lugar: anula lo impugnado | El Concejo no puede condonar multas e intereses sin una ley que lo autorice y fuera del plazo de la Ley 8818. |
 | [TCA Sección III 327-2014](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/TCA%20Sección%20III%20327-2014.md) | 2014-07-23 | San José | Con lugar: anula lo impugnado | El INS es institución pública y está exento del pago del permiso de construcción (artículo 80 de la Ley de Construcciones). |
 | [TCA Sección III 69-2014](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/TCA%20Sección%20III%2069-2014.md) | 2014-02-19 | Garabito | Con lugar: anula lo impugnado | El Concejo no puede ordenar un estudio de tasas sin imparcialidad, dirigido a rebajarlas en favor de los comerciantes. |
@@ -2465,14 +2662,24 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 163-2012](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/TCA%20Sección%20III%20163-2012.md) | 2012-05-05 | Tibás | Con lugar: anula lo impugnado | El cobro por las obras hechas en la propiedad no tiene respaldo objetivo, como exige el reglamento municipal. |
 | [TCA Sección III 1062-2009](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/TCA%20Sección%20III%201062-2009.md) | 2009-06-05 | Escazú | Con lugar | El Concejo no puede negociar el ejercicio de la potestad tributaria con los eventuales contribuyentes. |
 | [TCA Sección III 1192-2008](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/TCA%20Sección%20III%201192-2008.md) | 2008-12-04 | San José | Con lugar | La Municipalidad debe aplicar la prescripción al impuesto de patente que no cobró a tiempo. |
+| [Sentencia TCA II 2003-000268](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/Sentencia%20TCA%20II%202003-000268.md) | 2003-05-20 | Pérez Zeledón | Con lugar | La cooperativa no ejerce una actividad lucrativa: no paga el impuesto de patentes. |
+| [Sentencia TCA I 2002-000425](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/Sentencia%20TCA%20I%202002-000425.md) | 2002-11-29 | San José | Con lugar | El cobro por rótulos se fundó en un reglamento: viola la reserva de ley en materia tributaria. |
 
-### Uso del suelo, planes reguladores y construcciones (32)
+### Tributos nacionales y aduanas (2)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [TCA Sección X 111-2009](Tributos%20nacionales%20y%20aduanas/TCA%20Sección%20X%20111-2009.md) | 2009-10-14 |  | Parcialmente con lugar | El acto no explicó de dónde salió la suma del ajuste de ingresos: carece de fundamentación y es nulo. |
+| [TCA Sección VI 40-2008](Tributos%20nacionales%20y%20aduanas/TCA%20Sección%20VI%2040-2008.md) | 2008-06-27 |  | Sin lugar | El ajuste al valor aduanero se funda en un acto válido y firme, y no se probó un trato discriminatorio. |
+
+### Uso del suelo, planes reguladores y construcciones (34)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
 | [TCA 9041-2025](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%209041-2025.md) | 2025-09-10 | San Pablo | Sin lugar | El condominio no puede suprimir las aceras exigidas en su diseño, aunque los condóminos estén de acuerdo. |
 | [TCA 3471-2024](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%203471-2024.md) | 2024-05-31 | Desamparados | Sin lugar | La torre se levantó sin permiso y el reglamento municipal de telecomunicaciones sí es aplicable: la denegatoria es válida. |
 | [TCA 3305-2023](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%203305-2023.md) | 2023-09-13 | Mora | Sin lugar | El principio preventivo impide conceder licencias para un relleno sanitario sin certeza sobre su sostenibilidad ambiental. |
+| [Sentencia TCA III 2023-000111](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/Sentencia%20TCA%20III%202023-000111.md) | 2023-03-22 | Cartago | Parcialmente con lugar | Afectar la mitad de la finca por una zona protectora exige un sustento técnico que el acuerdo no tiene. |
 | [TCA Sección III 298-2022](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20298-2022.md) | 2022-06-30 | Buenos Aires | Con lugar: anula lo impugnado | El uso solicitado es conforme con la zonificación vigente: la Municipalidad debe expedir el certificado. |
 | [TCA Sección III 279-2022](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20279-2022.md) | 2022-06-30 | Alajuela | Con lugar | Probado que no hay naciente, no se aplica el retiro de la Ley Forestal: procede el uso de suelo industrial. |
 | [TCA Sección III 275-2021](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20275-2021.md) | 2021-06-29 | Desamparados | Sin lugar | La orden de demolición recae sobre el copropietario registral; la localización de su derecho en el plano no lo excluye. |
@@ -2493,6 +2700,7 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 415-2015](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20415-2015.md) | 2015-08-20 | Tibás | Con lugar: anula lo impugnado | El certificado de uso del suelo no puede negarse por un requisito que el ordenamiento no exige. |
 | [TCA Sección III 264-2015](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20264-2015.md) | 2015-05-28 | Tibás | Con lugar: anula lo impugnado | Todo interesado puede pedir el certificado de uso del suelo y la Municipalidad debe emitirlo. |
 | [TCA Sección III 48-2013](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%2048-2013.md) | 2013-02-08 | Vázquez de Coronado | Con lugar: anula lo impugnado | El proyecto municipal también debe cumplir el plan regulador: el acuerdo que lo aprobó sin hacerlo carece de motivo y es nulo. |
+| [Sentencia TCA III 2012-000510](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/Sentencia%20TCA%20III%202012-000510.md) | 2012-11-29 | Alajuela | Sin lugar | El uso del suelo lo fija el plan regulador: un avalúo tributario no lo modifica ni crea derechos. |
 | [TCA Sección III 410-2011](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20410-2011.md) | 2011-10-31 | Alajuela | Con lugar: anula lo impugnado | Las obras industriales se construyeron sin que la licencia ni la evaluación ambiental las cubrieran. |
 | [TCA Sección III 371-2011](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20371-2011.md) | 2011-09-30 | Pérez Zeledón | Sin lugar | El recurrente no probó sus alegatos contra la orden por movimientos de tierra y deslizamientos. |
 | [TCA Sección III 72-2011](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%2072-2011.md) | 2011-03-18 | Santa Ana | Con lugar: anula lo impugnado | Si solo la tapia se apartó del permiso, la clausura debía limitarse a ella: es nula la de toda la obra. |
@@ -2620,13 +2828,14 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección I 287-2006](Veto%20municipal%20-%20trámite%20ante%20el%20Concejo%20y%20expediente%20mal%20elevado/TCA%20Sección%20I%20287-2006.md) | 2006-06-21 | Santa Ana | Mal elevado o mal admitido | El Concejo debe analizar los motivos del veto y razonar su rechazo antes de elevarlo. |
 | [TCA Sección I 189-2005](Veto%20municipal%20-%20trámite%20ante%20el%20Concejo%20y%20expediente%20mal%20elevado/TCA%20Sección%20I%20189-2005.md) | 2005-05-11 | Moravia | Mal elevado o mal admitido | El Concejo no rechazó ni tramitó formalmente el veto: el asunto fue mal elevado. |
 
-### Zona marítimo terrestre - concesiones y permisos (23)
+### Zona marítimo terrestre - concesiones y permisos (27)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
 | [TCA 2848-2025](Zona%20marítimo%20terrestre%20-%20concesiones%20y%20permisos/TCA%202848-2025.md) | 2025-03-21 | Quepos | Sin lugar | Quien ocupa la zona pública sin concesión no tiene derecho ni interés legítimo que indemnizar por el desalojo y la demolición. |
 | [TCA 3309-2024](Zona%20marítimo%20terrestre%20-%20concesiones%20y%20permisos/TCA%203309-2024.md) | 2024-05-23 | Santa Cruz | Con lugar: anula lo impugnado | El uso precario de la zona pública de la zona marítimo terrestre puede revocarse sin el procedimiento de lesividad ni el del artículo 173 de la LGAP. |
 | [TCA Sección III 72-2021](Zona%20marítimo%20terrestre%20-%20concesiones%20y%20permisos/TCA%20Sección%20III%2072-2021.md) | 2021-02-25 | Paquera | Sin lugar | La falta de pago del canon permite dejar sin efecto el permiso de uso, y el monto ya estaba firme. |
+| [Sentencia TCA VI 2018-000032](Zona%20marítimo%20terrestre%20-%20concesiones%20y%20permisos/Sentencia%20TCA%20VI%202018-000032.md) | 2018-03-15 |  | Con lugar | Los lotes adjudicados son zona marítimo terrestre: el acuerdo y su inscripción son nulos, y no corre la caducidad. |
 | [TCA Sección III 397-2017](Zona%20marítimo%20terrestre%20-%20concesiones%20y%20permisos/TCA%20Sección%20III%20397-2017.md) | 2017-09-29 | Pococí | Sin lugar | El terreno está junto a un canal secundario y no lo administra la Municipalidad: el Concejo no era competente para otorgar el permiso de uso. |
 | [TCA Sección III 392-2017](Zona%20marítimo%20terrestre%20-%20concesiones%20y%20permisos/TCA%20Sección%20III%20392-2017.md) | 2017-09-29 | Pococí | Sin lugar | El terreno está junto a un canal secundario y no lo administra la Municipalidad: el Concejo no era competente para otorgar el permiso de uso. |
 | [TCA Sección III 391-2017](Zona%20marítimo%20terrestre%20-%20concesiones%20y%20permisos/TCA%20Sección%20III%20391-2017.md) | 2017-09-29 | Pococí | Sin lugar | El terreno está junto a un canal secundario y no lo administra la Municipalidad: el Concejo no era competente para otorgar el permiso de uso. |
@@ -2644,6 +2853,9 @@ Total: 138 · actualizado 2026-12-24
 | [TCA Sección III 25-2011](Zona%20marítimo%20terrestre%20-%20concesiones%20y%20permisos/TCA%20Sección%20III%2025-2011.md) | 2011-01-31 | Liberia | Sin lugar | El avalúo del canon quedó firme porque no se recurrió: el cobro de la concesión es exigible. |
 | [TCA Sección III 24-2011](Zona%20marítimo%20terrestre%20-%20concesiones%20y%20permisos/TCA%20Sección%20III%2024-2011.md) | 2011-01-31 | Liberia | Sin lugar | El avalúo del canon quedó firme porque no se recurrió: el cobro de la concesión es exigible. |
 | [TCA Sección III 1174-2010](Zona%20marítimo%20terrestre%20-%20concesiones%20y%20permisos/TCA%20Sección%20III%201174-2010.md) | 2010-03-25 | Parrita | Con lugar | La solicitud de prórroga de la concesión no era extemporánea: la Municipalidad debe valorarla según la Ley sobre la Zona Marítimo Terrestre. |
+| [Sentencia TCA VI 2009-000063](Zona%20marítimo%20terrestre%20-%20concesiones%20y%20permisos/Sentencia%20TCA%20VI%202009-000063.md) | 2009-01-19 | Osa | Con lugar | El plan regulador costero y las concesiones se aprobaron en un área boscosa del Estado: son nulos. |
 | [TCA Sección III 288-2006](Zona%20marítimo%20terrestre%20-%20concesiones%20y%20permisos/TCA%20Sección%20III%20288-2006.md) | 2006-07-28 | Hojancha | Sin lugar | Las solicitudes presentadas después del plazo de oposición no dan mejor derecho a la concesión. |
 | [TCA Sección II 62-2006](Zona%20marítimo%20terrestre%20-%20concesiones%20y%20permisos/TCA%20Sección%20II%2062-2006.md) | 2006-02-17 | Osa | Con lugar: anula lo impugnado | Si el concesionario objeta el avalúo del canon, la Municipalidad debe remitir la objeción a Tributación antes de fijarlo en definitiva. |
+| [TCA Sección III 616-2001](Zona%20marítimo%20terrestre%20-%20concesiones%20y%20permisos/TCA%20Sección%20III%20616-2001.md) | 2001-07-30 | Parrita | Con lugar: anula lo impugnado | Quien ocupa la zona marítimo terrestre con permiso, aunque sea tácito, solo puede ser excluido tras un procedimiento administrativo. |
+| [TCA Sección III 128-2001](Zona%20marítimo%20terrestre%20-%20concesiones%20y%20permisos/TCA%20Sección%20III%20128-2001.md) | 2001-02-16 | Carrillo | Sin lugar | Con una sentencia penal firme, la Municipalidad puede ordenar por sí misma que se demuela lo construido en la zona pública. |
 | [TCA Sección III 6719-1997](Zona%20marítimo%20terrestre%20-%20concesiones%20y%20permisos/TCA%20Sección%20III%206719-1997.md) | 1997-06-27 | Carrillo | Sin lugar | Con plan regulador aprobado, la zona restringida solo se ocupa mediante concesión: la ocupación previa no da derecho. |

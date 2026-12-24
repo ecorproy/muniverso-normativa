@@ -17,7 +17,10 @@ enlace_verificacion: "Confirmado: el enlace fue aportado junto con el texto de e
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
 fondo: "Catastro, valoración y bienes inmuebles; Legalidad, reglamentos y procedimiento; Tributación municipal"
-
+sentido_del_fallo: "Sin lugar"
+ratio: "Sancionar a una jueza por el atraso en resolver no invade su función jurisdiccional."
+considerando_ratio: "XIX y XX"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 195-F-TC-2026 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

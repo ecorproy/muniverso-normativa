@@ -16,7 +16,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-947064"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
 fondo: "Empleo público municipal"
-
+sentido_del_fallo: "Sin lugar"
+ratio: "La reestructuración de puestos justificaba no prorrogar el nombramiento: no hay vicio de nulidad."
+considerando_ratio: "XI y XII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 141-F-TC-2019 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

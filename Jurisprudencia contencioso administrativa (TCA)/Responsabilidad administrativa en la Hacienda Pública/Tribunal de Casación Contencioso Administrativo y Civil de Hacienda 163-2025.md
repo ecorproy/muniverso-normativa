@@ -16,7 +16,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1351702"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
 fondo: "Control interno, probidad y transparencia; Contratación pública"
-
+sentido_del_fallo: "Sin lugar"
+ratio: "La sanción más grave no guarda proporción con la falta: se mantiene la nulidad de la impuesta por la Contraloría."
+considerando_ratio: "XV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 163-F-TC-2025 — Tribunal de Casación de lo Contencioso Administrativo y Civil de Hacienda
 

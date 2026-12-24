@@ -16,7 +16,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1403395"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
 fondo: "Gobierno digital y gestión documental; Catastro, valoración y bienes inmuebles"
-
+sentido_del_fallo: "Sin lugar"
+ratio: "Conservar los registros del proceso penal cumple un fin legítimo: no hay conducta antijurídica que indemnizar."
+considerando_ratio: "Único"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 92-F-TC-2026 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

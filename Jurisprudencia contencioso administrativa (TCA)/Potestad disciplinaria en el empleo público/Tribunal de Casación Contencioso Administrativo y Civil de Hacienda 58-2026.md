@@ -16,7 +16,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1380409"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
 fondo: "Control interno, probidad y transparencia; Empleo público municipal"
-
+sentido_del_fallo: "Con lugar"
+ratio: "El desacato y la mala fe del servidor violan el deber de probidad y justifican el despido."
+considerando_ratio: "VI"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 58-F-TC-2026 — Tribunal de Casación de lo Contencioso Administrativo y Civil de Hacienda
 

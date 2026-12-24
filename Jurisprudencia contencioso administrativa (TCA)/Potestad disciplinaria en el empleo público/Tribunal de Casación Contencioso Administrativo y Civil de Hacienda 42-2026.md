@@ -16,7 +16,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1380398"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
 fondo: "Legalidad, reglamentos y procedimiento"
-
+sentido_del_fallo: "Sin lugar"
+ratio: "El plazo para sancionar corre desde que el expediente vuelve al órgano que decide; el de la Comisión es ordenatorio."
+considerando_ratio: "VIII y IX"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 42-2026 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

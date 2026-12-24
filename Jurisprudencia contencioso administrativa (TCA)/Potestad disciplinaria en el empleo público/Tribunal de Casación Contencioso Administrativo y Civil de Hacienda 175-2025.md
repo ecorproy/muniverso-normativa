@@ -17,7 +17,10 @@ enlace_verificacion: "Confirmado por descarte: el otro enlace del mismo par corr
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
 fondo: "Control interno, probidad y transparencia; Empleo público municipal; Legalidad, reglamentos y procedimiento"
-
+sentido_del_fallo: "Sin lugar"
+ratio: "Violar el deber de probidad basta para cesar al servidor, sin explicar por qué no se aplicó una sanción menor."
+considerando_ratio: "XII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 175-F-TC-2025 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

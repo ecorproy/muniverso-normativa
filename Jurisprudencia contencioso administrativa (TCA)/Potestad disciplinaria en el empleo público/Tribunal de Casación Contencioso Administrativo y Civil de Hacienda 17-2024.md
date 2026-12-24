@@ -16,7 +16,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1224093"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
 fondo: "Contabilidad, tesorería y patrimonio; Control interno, probidad y transparencia; Presupuesto municipal; Legalidad, reglamentos y procedimiento; Empleo público municipal"
-
+sentido_del_fallo: "Sin lugar"
+ratio: "El acto de despido sí está motivado, pues se apoya en la recomendación del órgano director."
+considerando_ratio: "XXI"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 17-F-TC-2024 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

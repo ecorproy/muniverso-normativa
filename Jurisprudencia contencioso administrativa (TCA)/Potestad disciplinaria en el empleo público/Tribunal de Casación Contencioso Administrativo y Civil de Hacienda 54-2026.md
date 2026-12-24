@@ -16,7 +16,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1011-1388527"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
 fondo: "Legalidad, reglamentos y procedimiento"
-
+sentido_del_fallo: "Con lugar"
+ratio: "El plazo para el acto final se cuenta desde el día hábil siguiente a las conclusiones: la sanción se dictó a tiempo."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 54-2026 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 
