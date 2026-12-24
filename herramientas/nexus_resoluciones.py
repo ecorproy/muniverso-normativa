@@ -280,7 +280,9 @@ def anotar_serie(ruta, serie):
 # Temas ya ordenados por ratio decidendi: la búsqueda no decide la carpeta. Lo nuevo entra a «Por clasificar» y se
 # ubica después de leerlo (ver «clasificacion» en la ficha).
 POR_CLASIFICAR = "Por clasificar"
-POR_RATIO = {("Jurisprudencia constitucional (Sala Constitucional)", "Reajuste de precios")}
+POR_RATIO = {("Jurisprudencia constitucional (Sala Constitucional)", t) for t in (
+    "Reajuste de precios", "Apelación contra actos de funcionarios municipales", "Apelación contra actos del alcalde",
+    "Apelación contra acuerdos del Concejo", "Apelación por inadmisión", "Veto municipal", "Jerarquía impropia municipal")}
 
 
 def carpeta_de(base, tema):

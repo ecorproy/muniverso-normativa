@@ -133,49 +133,59 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ### Jurisprudencia constitucional (Sala Constitucional)
 
-La carpeta de lo que antes estaba en «Reajuste de precios» sigue la razón que decidió el caso; el campo `ratio` de la ficha la resume.
+La carpeta de lo que antes estaba en «Reajuste de precios» y en las seis de trámite municipal (apelaciones, veto y jerarquía impropia) sigue la razón que decidió el caso; el campo `ratio` de la ficha la resume y `materia` conserva el trámite.
 
+- Agua potable: 3
 - Ambiente y patrimonio: 14
-- Amparo contra resoluciones judiciales: 3
+- Amparo contra resoluciones judiciales: 4
 - Amparo suspendido por acción de inconstitucionalidad pendiente: 272
-- Apelación contra actos de funcionarios municipales: 98
-- Apelación contra actos del alcalde: 84
-- Apelación contra acuerdos del Concejo: 69
-- Apelación por inadmisión: 30
 - Armas, paz y potestad reglamentaria: 5
 - Arrendamientos urbanos y suburbanos: 5
 - Clorotalonil (Zona Norte de Cartago): 5
 - Colegios profesionales: 215
-- Competencia de la Sala - asuntos de legalidad ordinaria: 35
-- Competencia de la Sala - demora administrativa ante la jurisdicción contencioso administrativa: 15
+- Competencia de la Sala - asuntos de legalidad ordinaria: 72
+- Competencia de la Sala - cumplimiento y trámite ante el jerarca impropio: 17
+- Competencia de la Sala - demora administrativa ante la jurisdicción contencioso administrativa: 27
+- Competencia de la Sala - sanciones municipales ante la jurisdicción laboral: 10
 - Contratación pública - equilibrio económico y reajuste de precios: 9
 - Contratación pública - principios y procedimientos: 5
-- Control de constitucionalidad - admisibilidad: 7
-- Convenciones colectivas: 2
-- Cosa juzgada y reiteración de gestiones: 5
-- Cumplimiento de sentencias y gestiones posteriores: 7
-- Debido proceso: 4
+- Control de constitucionalidad - admisibilidad: 15
+- Convenciones colectivas: 3
+- Cosa juzgada y reiteración de gestiones: 9
+- Cumplimiento de sentencias y gestiones posteriores: 15
+- Debido proceso: 59
+- Declaratoria de persona non grata: 2
 - Derecho a la salud: 1
-- Derecho de petición y acceso a la información: 24
+- Derecho a un ambiente sano: 6
+- Derecho de petición y acceso a la información: 43
 - Educación: 3
+- Ejecución del acto recurrido y efecto suspensivo: 11
+- Elección popular - constitucionalidad: 1
 - Empleo público: 11
+- Empleo público - nombramiento, estabilidad y salario: 5
 - Hábeas corpus: 2
 - Honorarios profesionales: 1
-- Jerarquía impropia municipal: 3
-- Justicia administrativa pronta y cumplida (demora en resolver): 35
+- Intangibilidad de los actos propios: 2
+- Jerarquía impropia municipal: 1
+- Justicia administrativa pronta y cumplida (demora en resolver): 111
+- Justicia pronta y cumplida en sede judicial: 1
+- Legitimación del Alcalde ante la Sala: 2
 - Libertades públicas: 2
+- Licencias y actividades comerciales - potestad municipal: 3
 - Municipal: 252
 - Municipalidad de Escazú: 99
 - Normas atípicas en leyes de presupuesto: 1
-- Obras y servicios públicos - deber de actuar: 2
+- Obras y servicios públicos - deber de actuar: 5
 - Organización del Estado: 15
 - Paridad de género municipal: 69
 - Pensiones y jubilaciones: 1
+- Planificación urbana y derecho de propiedad: 4
 - Potestad disciplinaria en el empleo público: 1
 - Presupuesto 2027: 4
 - Referéndum: 3
 - Sistema eléctrico (expediente 25.942): 25
-- Veto municipal: 12
+- Terminación anticipada del amparo: 3
+- Tributos municipales - constitucionalidad: 1
 
 ### Jurisprudencia de casación (Sala Primera)
 

@@ -57,5 +57,6 @@ assert A.reparar("ARTÃ\ufffdCULO y Ã\ufffdngeles, JosÃ©", {"artículo", "án
 # 7. Lo que ya se ordenó por ratio decidendi no vuelve a clasificarse por la búsqueda.
 SC = "Jurisprudencia constitucional (Sala Constitucional)"
 assert (SC, "Reajuste de precios") in N.POR_RATIO and N.raiz("Sala Constitucional") == SC
-assert N.carpeta_de(SC, "Reajuste de precios") == "Por clasificar" and N.carpeta_de(SC, "Veto municipal") == "Veto municipal"
+assert N.carpeta_de(SC, "Reajuste de precios") == "Por clasificar" and N.carpeta_de(SC, "Veto municipal") == "Por clasificar"
+assert N.carpeta_de("Jurisprudencia contencioso administrativa (TCA)", "Veto municipal") == "Veto municipal"
 print("prueba_archivista: todo bien")
