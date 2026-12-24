@@ -16,7 +16,7 @@ descriptores: "Recurso jerárquico impropio, Prescripción de la obligación tri
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-740910"
 descargado: "2026-12-21"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Tributación municipal; Legalidad, reglamentos y procedimiento"
+fondo: "Veto y recursos contra acuerdos; Tributación municipal"
 
 ---
 # Resolución N.° 124-2018 — Tribunal Contencioso Administrativo Sección III

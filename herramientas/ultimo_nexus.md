@@ -1,25 +1,17 @@
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 11174-2025.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 10975-2025.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 9382-2025.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 8881-2025.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 6696-2025.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 6063-2025.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 5070-2025.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 3579-2025.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 1862-2025.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 263-2025.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 46-2025.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 6951-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 6440-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 2874-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 1351-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 960-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 517-2024.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 5607-2023.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 5211-2023.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 4879-2023.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 4406-2023.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 472-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 318-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 315-2019.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
+(salto «"Municipalidad del Cantón de Escazú"» por: search: sin conexión ([Errno 111] Connection refused))
+(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
+(salto «"Alcaldía de Escazú"» por: search: sin conexión ([Errno 111] Connection refused))
+(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
+(salto «"jerarquía impropia municipal"» por: search: sin conexión ([Errno 111] Connection refused))
+(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
+(salto «"jerarca impropio" AND municipal» por: search: sin conexión ([Errno 111] Connection refused))
+(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
+(salto «"jerarca impropio" AND municipalidad» por: search: sin conexión ([Errno 111] Connection refused))
+(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
+(salto «"jerarquía impropia" AND municipalidad» por: search: sin conexión ([Errno 111] Connection refused))
+(salto «"jerárquico impropio" AND municipal» por: search: sin conexión ([Errno 111] Connection refused))
+(salto «"concurso ideal"» por: search: sin conexión ([Errno 111] Connection refused))
+
+Sentencias nuevas: 0
+Fin: el sitio no responde tras varios intentos: search: sin conexión ([Errno 111] Connection refused)
