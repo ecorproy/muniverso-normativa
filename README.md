@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**18.949 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**18.989 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -14,7 +14,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Jurisprudencia administrativa (PGR)/** | 2.754 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Fuente: SINALEVI. |
 | **Criterios de la Contraloría (CGR)/** | 5.016 | Oficios y resoluciones de la Contraloría General de la República, por tipo documental. En «Criterios y pronunciamientos» la ficha trae el campo `clase` (criterio, rechazo o prevención, opinión sobre proyecto de ley, por revisar). |
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
-| **Jurisprudencia contencioso administrativa (TCA)/** | 2.313 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), por serie. Las del jerarca impropio municipal van en seis series; lo que no es jerarquía impropia, en «Otros procesos contencioso-administrativos». Fuente: NexusPJ. |
+| **Jurisprudencia contencioso administrativa (TCA)/** | 2.353 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), por serie. Las del jerarca impropio municipal van en seis series; lo que no es jerarquía impropia, en «Otros procesos contencioso-administrativos». Fuente: NexusPJ. |
 | **Jurisprudencia constitucional (Sala Constitucional)/** | 1.455 | Sentencias de la Sala Constitucional, por tema de búsqueda o por proyecto. Fuente: NexusPJ. |
 | **Jurisprudencia de casación (Sala Primera)/** | 207 | Sentencias de la Sala Primera, por tema. Fuente: NexusPJ. |
 | **Jurisprudencia judicial (NexusPJ)/** | 529 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), por tema. Fuente: NexusPJ. |
@@ -116,11 +116,11 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 - Apelación contra actos de funcionarios municipales: 162
 - Apelación contra actos del alcalde: 104
-- Apelación contra acuerdos del Concejo: 564
+- Apelación contra acuerdos del Concejo: 568
 - Apelación por inadmisión: 400
 - Contratación pública: 5
 - Empleo público (nombramiento, estabilidad y cese): 2
-- Jerarquía impropia municipal: 362
+- Jerarquía impropia municipal: 398
 - Medidas cautelares y competencia funcional: 1
 - Municipal: 32
 - Otros procesos contencioso-administrativos: 138
