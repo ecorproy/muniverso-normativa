@@ -53,6 +53,7 @@ jobs:
             if ! git rebase -q origin/main; then
               python herramientas/resolver_conflictos.py && GIT_EDITOR=true git rebase --continue || { git rebase --abort || true; sleep $((i * 20)); continue; }
             fi
+            python herramientas/proteger_clasificadas.py   # lo ya clasificado por ratio decidendi no se pisa
             git push && exit 0
             echo "push falló, reintento $i"; sleep $((i * 20))
           done; exit 1
