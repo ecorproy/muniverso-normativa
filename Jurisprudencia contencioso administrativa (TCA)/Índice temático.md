@@ -5,14 +5,14 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 
 | Tema | Documentos |
 |---|---|
-| Veto y recursos contra acuerdos | 2119 |
+| Veto y recursos contra acuerdos | 2138 |
 | Alcaldía | 940 |
 | Concejo Municipal | 897 |
-| Legalidad, reglamentos y procedimiento | 331 |
+| Legalidad, reglamentos y procedimiento | 332 |
 | Contratación pública | 208 |
 | Ordenamiento territorial y urbanismo | 158 |
 | Catastro, valoración y bienes inmuebles | 143 |
-| Empleo público municipal | 138 |
+| Empleo público municipal | 139 |
 | Tributación municipal | 106 |
 | Control interno, probidad y transparencia | 92 |
 | Código de Trabajo | 70 |
@@ -33,7 +33,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Planificación y participación ciudadana | 1 |
 | Amparo electoral y derechos políticos | 1 |
 
-## Veto y recursos contra acuerdos (2119)
+## Veto y recursos contra acuerdos (2138)
 
 - [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 89-2023](Apelación%20contra%20actos%20de%20funcionarios%20municipales/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2089-2023.md)
 - [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 39-2024](Jerarquía%20impropia%20municipal/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2039-2024.md)
@@ -43,6 +43,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 7-2019](Jerarquía%20impropia%20municipal/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%207-2019.md)
 - [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 508-2020](Apelación%20contra%20acuerdos%20del%20Concejo/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20508-2020.md)
 - [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 424-2026](Jerarquía%20impropia%20municipal/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20424-2026.md)
+- [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 411-2025](Jerarquía%20impropia%20municipal/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20411-2025.md)
 - [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 383-2023](Jerarquía%20impropia%20municipal/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20383-2023.md)
 - [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 311-2021](Apelación%20contra%20acuerdos%20del%20Concejo/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20311-2021.md)
 - [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 226-2023](Jerarquía%20impropia%20municipal/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20226-2023.md)
@@ -1382,6 +1383,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [TCA Sección III 1776-2010](Veto%20municipal/TCA%20Sección%20III%201776-2010.md)
 - [TCA Sección III 1774-2010](Apelación%20por%20inadmisión/TCA%20Sección%20III%201774-2010.md)
 - [TCA Sección III 177-2018](Apelación%20por%20inadmisión/TCA%20Sección%20III%20177-2018.md)
+- [TCA Sección III 176-2013](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20176-2013.md)
 - [TCA Sección III 175-2013](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20175-2013.md)
 - [TCA Sección III 174-2017](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%20Sección%20III%20174-2017.md)
 - [TCA Sección III 174-2011](Veto%20municipal/TCA%20Sección%20III%20174-2011.md)
@@ -1760,9 +1762,11 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [TCA 9936-2025](Jerarquía%20impropia%20municipal/TCA%209936-2025.md)
 - [TCA 99-2023](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%2099-2023.md)
 - [TCA 9881-2025](Jerarquía%20impropia%20municipal/TCA%209881-2025.md)
+- [TCA 9709-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%209709-2025.md)
 - [TCA 9707-2025](Jerarquía%20impropia%20municipal/TCA%209707-2025.md)
 - [TCA 9678-2024](Jerarquía%20impropia%20municipal/TCA%209678-2024.md)
 - [TCA 9667-2025](Jerarquía%20impropia%20municipal/TCA%209667-2025.md)
+- [TCA 9666-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%209666-2025.md)
 - [TCA 9638-2025](Jerarquía%20impropia%20municipal/TCA%209638-2025.md)
 - [TCA 960-2024](Jerarquía%20impropia%20municipal/TCA%20960-2024.md)
 - [TCA 96-2023](Apelación%20contra%20actos%20del%20alcalde/TCA%2096-2023.md)
@@ -1770,6 +1774,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [TCA 95-2023](Jerarquía%20impropia%20municipal/TCA%2095-2023.md)
 - [TCA 949-2024](Jerarquía%20impropia%20municipal/TCA%20949-2024.md)
 - [TCA 9469-2025](Jerarquía%20impropia%20municipal/TCA%209469-2025.md)
+- [TCA 9463-2025](Jerarquía%20impropia%20municipal/TCA%209463-2025.md)
 - [TCA 9384-2025](Jerarquía%20impropia%20municipal/TCA%209384-2025.md)
 - [TCA 9382-2025](Jerarquía%20impropia%20municipal/TCA%209382-2025.md)
 - [TCA 9222-2024](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%209222-2024.md)
@@ -1783,13 +1788,16 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [TCA 8881-2025](Jerarquía%20impropia%20municipal/TCA%208881-2025.md)
 - [TCA 870-2024](Veto%20municipal/TCA%20870-2024.md)
 - [TCA 8655-2025](Veto%20municipal/TCA%208655-2025.md)
+- [TCA 8640-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%208640-2025.md)
 - [TCA 861-2024](Veto%20municipal/TCA%20861-2024.md)
 - [TCA 8606-2024](Jerarquía%20impropia%20municipal/TCA%208606-2024.md)
 - [TCA 8553-2024](Jerarquía%20impropia%20municipal/TCA%208553-2024.md)
 - [TCA 8366-2025](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%208366-2025.md)
+- [TCA 8345-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%208345-2025.md)
 - [TCA 8291-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%208291-2024.md)
 - [TCA 8272-2024](Jerarquía%20impropia%20municipal/TCA%208272-2024.md)
 - [TCA 8271-2024](Jerarquía%20impropia%20municipal/TCA%208271-2024.md)
+- [TCA 8192-2025](Jerarquía%20impropia%20municipal/TCA%208192-2025.md)
 - [TCA 7996-2024](Apelación%20contra%20actos%20del%20alcalde/TCA%207996-2024.md)
 - [TCA 7995-2024](Jerarquía%20impropia%20municipal/TCA%207995-2024.md)
 - [TCA 7887-2024](Jerarquía%20impropia%20municipal/TCA%207887-2024.md)
@@ -1873,6 +1881,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [TCA 5676-2023](Veto%20municipal/TCA%205676-2023.md)
 - [TCA 565-2022](Jerarquía%20impropia%20municipal/TCA%20565-2022.md)
 - [TCA 5621-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%205621-2023.md)
+- [TCA 5620-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%205620-2026.md)
 - [TCA 562-2024](Jerarquía%20impropia%20municipal/TCA%20562-2024.md)
 - [TCA 5619-2026](Veto%20municipal/TCA%205619-2026.md)
 - [TCA 5618-2026](Veto%20municipal/TCA%205618-2026.md)
@@ -1917,9 +1926,11 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [TCA 4820-2025](Apelación%20contra%20actos%20del%20alcalde/TCA%204820-2025.md)
 - [TCA 481-2026](Veto%20municipal/TCA%20481-2026.md)
 - [TCA 4778-2024](Jerarquía%20impropia%20municipal/TCA%204778-2024.md)
+- [TCA 4751-2026](Jerarquía%20impropia%20municipal/TCA%204751-2026.md)
 - [TCA 4750-2023](Veto%20municipal/TCA%204750-2023.md)
 - [TCA 4676-2023](Jerarquía%20impropia%20municipal/TCA%204676-2023.md)
 - [TCA 4662-2026](Veto%20municipal/TCA%204662-2026.md)
+- [TCA 4618-2026](Jerarquía%20impropia%20municipal/TCA%204618-2026.md)
 - [TCA 4611-2023](Jerarquía%20impropia%20municipal/TCA%204611-2023.md)
 - [TCA 46-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%2046-2025.md)
 - [TCA 4595-2024](Jerarquía%20impropia%20municipal/TCA%204595-2024.md)
@@ -1994,6 +2005,8 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [TCA 3283-2023](Veto%20municipal/TCA%203283-2023.md)
 - [TCA 326-2023](Jerarquía%20impropia%20municipal/TCA%20326-2023.md)
 - [TCA 3161-2023](Jerarquía%20impropia%20municipal/TCA%203161-2023.md)
+- [TCA 3124-2026](Veto%20municipal/TCA%203124-2026.md)
+- [TCA 3123-2026](Jerarquía%20impropia%20municipal/TCA%203123-2026.md)
 - [TCA 3122-2026](Jerarquía%20impropia%20municipal/TCA%203122-2026.md)
 - [TCA 3101-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%203101-2025.md)
 - [TCA 308-2024](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20308-2024.md)
@@ -2013,8 +2026,10 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [TCA 294-2023](Jerarquía%20impropia%20municipal/TCA%20294-2023.md)
 - [TCA 293-2023](Veto%20municipal/TCA%20293-2023.md)
 - [TCA 292-2023](Veto%20municipal/TCA%20292-2023.md)
+- [TCA 291-2019](Jerarquía%20impropia%20municipal/TCA%20291-2019.md)
 - [TCA 29-2019](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%2029-2019.md)
 - [TCA 2874-2024](Jerarquía%20impropia%20municipal/TCA%202874-2024.md)
+- [TCA 287-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20287-2026.md)
 - [TCA 287-2023](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%20287-2023.md)
 - [TCA 286-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20286-2023.md)
 - [TCA 2854-2024](Jerarquía%20impropia%20municipal/TCA%202854-2024.md)
@@ -2049,6 +2064,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [TCA 2412-2024](Jerarquía%20impropia%20municipal/TCA%202412-2024.md)
 - [TCA 240-2023](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%20240-2023.md)
 - [TCA 2392-2026](Jerarquía%20impropia%20municipal/TCA%202392-2026.md)
+- [TCA 2391-2026](Jerarquía%20impropia%20municipal/TCA%202391-2026.md)
 - [TCA 239-2018](Veto%20municipal/TCA%20239-2018.md)
 - [TCA 239-2016](Jerarquía%20impropia%20municipal/TCA%20239-2016.md)
 - [TCA 2371-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%202371-2026.md)
@@ -2059,6 +2075,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [TCA 230-2023](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20230-2023.md)
 - [TCA 2286-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%202286-2026.md)
 - [TCA 2243-2016](Jerarquía%20impropia%20municipal/TCA%202243-2016.md)
+- [TCA 2237-2026](Jerarquía%20impropia%20municipal/TCA%202237-2026.md)
 - [TCA 2232-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%202232-2026.md)
 - [TCA 2226-2023](Veto%20municipal/TCA%202226-2023.md)
 - [TCA 2217-2026](Jerarquía%20impropia%20municipal/TCA%202217-2026.md)
@@ -2074,6 +2091,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [TCA 2039-2026](Veto%20municipal/TCA%202039-2026.md)
 - [TCA 1998-2026](Jerarquía%20impropia%20municipal/TCA%201998-2026.md)
 - [TCA 1983-2026](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%201983-2026.md)
+- [TCA 1960-2026](Jerarquía%20impropia%20municipal/TCA%201960-2026.md)
 - [TCA 1959-2026](Veto%20municipal/TCA%201959-2026.md)
 - [TCA 195-2023](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%20195-2023.md)
 - [TCA 1925-2024](Jerarquía%20impropia%20municipal/TCA%201925-2024.md)
@@ -2141,6 +2159,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [TCA 10964-2025](Jerarquía%20impropia%20municipal/TCA%2010964-2025.md)
 - [TCA 1093-2019](Jerarquía%20impropia%20municipal/TCA%201093-2019.md)
 - [TCA 10812-2025](Jerarquía%20impropia%20municipal/TCA%2010812-2025.md)
+- [TCA 10631-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%2010631-2025.md)
 - [TCA 106-2023](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%20106-2023.md)
 - [TCA 1056-2018](Apelación%20contra%20actos%20del%20alcalde/TCA%201056-2018.md)
 - [TCA 10539-2025](Apelación%20contra%20actos%20de%20funcionarios%20municipales/TCA%2010539-2025.md)
@@ -3998,7 +4017,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [TCA 10964-2025](Jerarquía%20impropia%20municipal/TCA%2010964-2025.md)
 - [TCA 10020-2025](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%2010020-2025.md)
 
-## Legalidad, reglamentos y procedimiento (331)
+## Legalidad, reglamentos y procedimiento (332)
 
 - [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 97-2026](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2097-2026.md)
 - [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 95-2015](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2095-2015.md)
@@ -4213,6 +4232,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [TCA Sección III 140-2023](Jerarquía%20impropia%20municipal/TCA%20Sección%20III%20140-2023.md)
 - [TCA Sección III 128-2001](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20128-2001.md)
 - [TCA Sección III 127-2016](Apelación%20por%20inadmisión/TCA%20Sección%20III%20127-2016.md)
+- [TCA Sección III 124-2018](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20124-2018.md)
 - [TCA Sección III 124-2017](Apelación%20por%20inadmisión/TCA%20Sección%20III%20124-2017.md)
 - [TCA Sección III 1174-2010](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%201174-2010.md)
 - [TCA Sección III 117-2018](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20III%20117-2018.md)
@@ -4850,7 +4870,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [TCA 1394-2023](Otros%20procesos%20contencioso-administrativos/TCA%201394-2023.md)
 - [TCA 10964-2025](Jerarquía%20impropia%20municipal/TCA%2010964-2025.md)
 
-## Empleo público municipal (138)
+## Empleo público municipal (139)
 
 - [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 75-2026](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2075-2026.md)
 - [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 58-2026](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2058-2026.md)
@@ -4958,6 +4978,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [TCA Sección II 2-2014](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20II%202-2014.md)
 - [TCA Sección II 11-2022](Apelación%20contra%20acuerdos%20del%20Concejo/TCA%20Sección%20II%2011-2022.md)
 - [TCA Sección I 500-2005](Apelación%20por%20inadmisión/TCA%20Sección%20I%20500-2005.md)
+- [TCA Sección I 356-2009](Veto%20municipal/TCA%20Sección%20I%20356-2009.md)
 - [TCA Sección I 19-2014](Otros%20procesos%20contencioso-administrativos/TCA%20Sección%20I%2019-2014.md)
 - [TCA 9678-2024](Jerarquía%20impropia%20municipal/TCA%209678-2024.md)
 - [TCA 7798-2024](Jerarquía%20impropia%20municipal/TCA%207798-2024.md)
