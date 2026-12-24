@@ -14,7 +14,7 @@
 - **`cerebro_frag`** (189.903 pasajes): posición, `celda` (vecindario) y el vector guardado como diferencia con el centro de su vecindario: `radio` (tamaño por 20.000, en 2 bytes), `q` (1 byte por dimensión) y `b` (signos). La distancia es `1 + (centro <#> v) - radio / 20000 * (1 - (q <=> v))`, con `v` de norma 1. `cerebro_buscar_v5` revisa los 40 vecindarios más próximos, filtra 1.500 pasajes con `b` y mide esos con `q`.
 - **`cerebro_centros`**: los 400 centros. `cerebro_poner_emb2` asigna la celda y comprime cada pasaje nuevo. No modificar un centro: los pasajes de su vecindario dependen de él. `cerebro_frag` no tiene índice único por (`doc_id`, `orden`), para ahorrar espacio: los repetidos los evita `cerebro_poner_emb2`; no insertar pasajes por otra vía.
 - **Memoria:** la tarea `cerebro-en-memoria` (pg_cron, cada 20 minutos) mantiene cargados los pasajes y sus centros. En frío una búsqueda tardaba cerca de 1 segundo; en caliente, 0,2.
-- **Espacio:** tope fijado por Edward: 196 MB (el plan gratuito da 500). El 24 de diciembre las palabras bajaron de 50 a unos 15 MB, con resultados idénticos en 65.536 palabras y en los 173 subtemas. Los reglamentos municipales no tienen pasajes: serían 79.450 y unos 32 MB más.
+- **Espacio:** 157,6 MB (24 de diciembre). Tope fijado por Edward: 196 MB; el plan gratuito da 500. El 24 de diciembre las palabras bajaron de 50 a unos 15 MB, con resultados idénticos en 65.536 palabras y en los 173 subtemas. Los reglamentos municipales no tienen pasajes: serían 79.450 y unos 32 MB más.
 
 ## Consultar
 
