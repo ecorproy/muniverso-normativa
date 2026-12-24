@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**19.082 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**19.109 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -17,7 +17,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Jurisprudencia contencioso administrativa (TCA)/** | 2.377 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), por serie. Las del jerarca impropio municipal van en seis series; lo que no es jerarquía impropia, en «Otros procesos contencioso-administrativos». Fuente: NexusPJ. |
 | **Jurisprudencia constitucional (Sala Constitucional)/** | 1.455 | Sentencias de la Sala Constitucional, por tema de búsqueda o por proyecto. Fuente: NexusPJ. |
 | **Jurisprudencia de casación (Sala Primera)/** | 207 | Sentencias de la Sala Primera, por tema. Fuente: NexusPJ. |
-| **Jurisprudencia judicial (NexusPJ)/** | 560 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), por tema. Fuente: NexusPJ. |
+| **Jurisprudencia judicial (NexusPJ)/** | 587 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), por tema. Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, por serie y cargo. |
 | **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo. |
 | **Jurisprudencia penal juvenil (Tribunal de Apelación)/** | 1 | Una sentencia reunida para un proyecto de trabajo. |
@@ -133,28 +133,46 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ### Jurisprudencia constitucional (Sala Constitucional)
 
+La carpeta de lo que antes estaba en «Reajuste de precios» sigue la razón que decidió el caso; el campo `ratio` de la ficha la resume.
+
 - Ambiente y patrimonio: 14
+- Amparo contra resoluciones judiciales: 3
+- Amparo suspendido por acción de inconstitucionalidad pendiente: 272
 - Apelación contra actos de funcionarios municipales: 98
 - Apelación contra actos del alcalde: 84
 - Apelación contra acuerdos del Concejo: 69
 - Apelación por inadmisión: 30
 - Armas, paz y potestad reglamentaria: 5
+- Arrendamientos urbanos y suburbanos: 5
 - Clorotalonil (Zona Norte de Cartago): 5
 - Colegios profesionales: 215
-- Debido proceso: 2
+- Competencia de la Sala - asuntos de legalidad ordinaria: 35
+- Competencia de la Sala - demora administrativa ante la jurisdicción contencioso administrativa: 15
+- Contratación pública - equilibrio económico y reajuste de precios: 9
+- Contratación pública - principios y procedimientos: 5
+- Control de constitucionalidad - admisibilidad: 7
+- Convenciones colectivas: 2
+- Cosa juzgada y reiteración de gestiones: 5
+- Cumplimiento de sentencias y gestiones posteriores: 7
+- Debido proceso: 4
+- Derecho a la salud: 1
+- Derecho de petición y acceso a la información: 24
 - Educación: 3
 - Empleo público: 11
-- Honorarios profesionales: 1
 - Hábeas corpus: 2
+- Honorarios profesionales: 1
 - Jerarquía impropia municipal: 3
+- Justicia administrativa pronta y cumplida (demora en resolver): 35
 - Libertades públicas: 2
 - Municipal: 252
 - Municipalidad de Escazú: 99
+- Normas atípicas en leyes de presupuesto: 1
+- Obras y servicios públicos - deber de actuar: 2
 - Organización del Estado: 15
 - Paridad de género municipal: 69
+- Pensiones y jubilaciones: 1
 - Potestad disciplinaria en el empleo público: 1
 - Presupuesto 2027: 4
-- Reajuste de precios: 431
 - Referéndum: 3
 - Sistema eléctrico (expediente 25.942): 25
 - Veto municipal: 12
@@ -221,7 +239,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - **Un documento sin texto no se guarda.** Si SINALEVI solo ofrece el aviso «No hay artículos disponibles para mostrar» o «Texto no disponible», o devuelve el texto de otra norma, el pedido queda pendiente; nunca se rellena.
 - **Leyes con el mismo número.** `Ley N.md` es la norma principal; la homónima antigua lleva el año en el nombre («Ley 8 (1885) Código Fiscal»).
 - **Dictámenes y criterios.** Texto completo tomado de la fuente oficial; la ficha indica número, fecha (AAAA-MM-DD), consultante o institución y temas.
-- **Sentencias.** La subcarpeta es la serie o el tema de la búsqueda que trajo la sentencia. Una sentencia tiene un solo archivo; si sirve a otra serie, esta se anota en el campo `otras_series` de su ficha. El campo `fondo` y los archivos «Índice temático.md» indican los temas que la resolución desarrolla.
+- **Sentencias.** La subcarpeta es la serie o el tema de la búsqueda que trajo la sentencia. La Sala Constitucional se está reordenando por ratio decidendi: esas fichas llevan `ratio`, `considerando_ratio`, `sentido_del_fallo` y `clasificacion`, y lo nuevo de los temas ya ordenados entra a «Por clasificar». Una sentencia tiene un solo archivo; si sirve a otra serie, esta se anota en el campo `otras_series` de su ficha. El campo `fondo` y los archivos «Índice temático.md» indican los temas que la resolución desarrolla.
 - **Fechas.** El campo `fecha` va como AAAA-MM-DD. Los campos `fecha_norma` y `fecha_version` de las normas conservan el formato de SINALEVI (DD/MM/AAAA).
 
 ## Automatizaciones

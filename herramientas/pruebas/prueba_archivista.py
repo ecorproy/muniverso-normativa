@@ -54,4 +54,8 @@ for nombre, codigo in {"0464-1998.HTM": "0464-1998", "0744-BIS-1998.HTM": "0744-
     assert T.codigo_de_enlace(B + nombre) == codigo, nombre
 # 6. Vocal perdida al leer mal el texto: la decide el vocabulario.
 assert A.reparar("ARTÃ\ufffdCULO y Ã\ufffdngeles, JosÃ©", {"artículo", "ángeles"}) == "ARTÍCULO y Ángeles, José"
+# 7. Lo que ya se ordenó por ratio decidendi no vuelve a clasificarse por la búsqueda.
+SC = "Jurisprudencia constitucional (Sala Constitucional)"
+assert (SC, "Reajuste de precios") in N.POR_RATIO and N.raiz("Sala Constitucional") == SC
+assert N.carpeta_de(SC, "Reajuste de precios") == "Por clasificar" and N.carpeta_de(SC, "Veto municipal") == "Veto municipal"
 print("prueba_archivista: todo bien")

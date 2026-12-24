@@ -277,18 +277,29 @@ def anotar_serie(ruta, serie):
     ruta.write_text(cab + sep + cuerpo, encoding="utf-8")
 
 
+# Temas ya ordenados por ratio decidendi: la búsqueda no decide la carpeta. Lo nuevo entra a «Por clasificar» y se
+# ubica después de leerlo (ver «clasificacion» en la ficha).
+POR_CLASIFICAR = "Por clasificar"
+POR_RATIO = {("Jurisprudencia constitucional (Sala Constitucional)", "Reajuste de precios")}
+
+
+def carpeta_de(base, tema):
+    return POR_CLASIFICAR if (base, tema) in POR_RATIO else tema
+
+
 def guardar(doc, tema):
     despacho = doc.get("despacho", "")
     numero, anno = str(doc.get("numeroDocumento", "")).lstrip("0") or "0", str(doc.get("anno", ""))
     nombre_archivo = re.sub(r'[\\/:*?"<>|]', "-", f"{corto(despacho)} {numero}-{anno}.md")
-    carpeta = RAIZ / raiz(despacho) / tema
+    destino = carpeta_de(raiz(despacho), tema)
+    carpeta = RAIZ / raiz(despacho) / destino
     carpeta.mkdir(parents=True, exist_ok=True)
     cuerpo = A.unir_tildes(texto_de(doc.get("html", "")))   # «San Jos é» → «San José», solo si la palabra unida existe
     if len(cuerpo) < 400:
         return None
     numero_ficha = f'{anno}-{str(doc.get("numeroDocumento", "")).zfill(6)}'
     previa = ya_guardada(numero_ficha, q(doc.get("expediente")))
-    if previa is not None and previa.exists() and previa.parent.name != tema:
+    if previa is not None and previa.exists() and previa.parent.name != destino:
         anotar_serie(previa, tema)   # la misma resolución salió en otra búsqueda: se anota la serie, no se duplica
         return None
     if previa is not None and previa.exists() and "aportad" in previa.read_text(encoding="utf-8")[:3000].split("\n---\n", 1)[0].lower():
@@ -309,7 +320,7 @@ def guardar(doc, tema):
         f'clase: "{q(doc.get("claseAsunto"))}"',
         f'resultado: "{q(doc.get("tipoResolucion"))}"',
         f'redactor: "{q(doc.get("redactor"))}"',
-        f'materia: "{materia_de(tema)}"',
+        f'materia: "{materia_de(tema) if destino == tema else f"Por clasificar (búsqueda: {tema})"}"',
         *([f'municipalidad: "{FILTROS[tema]["municipalidad"]}"'] if FILTROS.get(tema, {}).get("municipalidad") else []),
         f'descriptores: "{q(", ".join(dict.fromkeys(descriptores)))}"',
         f'enlace: "https://nexuspj.poder-judicial.go.cr/document/{doc.get("id")}"',
