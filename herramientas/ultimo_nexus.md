@@ -1,29 +1,43 @@
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 338-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 336-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 308-2011.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 307-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 250-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 410-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 4518-2010.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 4253-2010.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 9384-2025.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 7887-2024.md
-(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 5008-2023.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA 99-2023.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 565-2022.md
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 233-2018.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 221-2017.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 84-2017.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 299-2016.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 3-2016.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 425-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 366-2013.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 12-2012.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 374-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 306-2011.md
-- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 288-2011.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección III 200-2011.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 182-2011.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 149-2011.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 110-2011.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 1-2011.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 1-2011.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 4693-2010.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos del alcalde/TCA Sección III 4519-2010.md
+- Jurisprudencia contencioso administrativa (TCA)/Veto municipal/TCA Sección II 24-2008.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 25-2011.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 24-2011.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 3471-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA Sección VII 82-2021.md
+- Jurisprudencia constitucional (Sala Constitucional)/Jerarquía impropia municipal/Sala Constitucional 600-2026.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección II 261-2012.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 105-2011.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 4694-2010.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 6006-2026.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 6005-2026.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 5959-2026.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA 5316-2026.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación por inadmisión/TCA 4285-2026.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 9707-2025.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA 7342-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 6994-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 6733-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 5590-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA 4913-2024.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 6399-2023.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 251-2022.md
+- Jurisprudencia constitucional (Sala Constitucional)/Jerarquía impropia municipal/Sala Constitucional 6391-2022.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 31-2022.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 260-2021.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 216-2018.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos de funcionarios municipales/TCA Sección III 126-2018.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra actos del alcalde/TCA Sección III 125-2018.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 385-2017.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA Sección III 310-2017.md
+- Jurisprudencia contencioso administrativa (TCA)/Jerarquía impropia municipal/TCA Sección III 276-2017.md
+- Jurisprudencia contencioso administrativa (TCA)/Apelación contra acuerdos del Concejo/TCA 262-2017.md
+
+Sentencias nuevas: 40
+Fin: límite de la tanda

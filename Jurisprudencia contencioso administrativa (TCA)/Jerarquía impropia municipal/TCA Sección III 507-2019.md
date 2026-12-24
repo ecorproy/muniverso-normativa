@@ -16,7 +16,7 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-944710"
 descargado: "2026-12-14"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Credenciales y cargos de elección popular; Alcaldía; Empleo público municipal"
+fondo: "Veto y recursos contra acuerdos; Credenciales y cargos de elección popular; Empleo público municipal; Alcaldía"
 
 ---
 # Resolución N.° 507-2019 — Tribunal Contencioso Administrativo Sección III

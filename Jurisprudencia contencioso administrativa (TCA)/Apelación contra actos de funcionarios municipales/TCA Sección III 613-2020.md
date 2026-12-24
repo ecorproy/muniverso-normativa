@@ -16,7 +16,7 @@ descriptores: "Recurso no jerárquico en materia municipal"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1012458"
 descargado: "2026-12-07"
 fuente: "NexusPJ (Poder Judicial)"
-fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo; Alcaldía; Empleo público municipal; Legalidad, reglamentos y procedimiento"
+fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo; Empleo público municipal; Alcaldía; Legalidad, reglamentos y procedimiento"
 
 ---
 # Resolución N.° 613-2020 — Tribunal Contencioso Administrativo Sección III
