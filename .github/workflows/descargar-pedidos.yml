@@ -3,6 +3,7 @@ name: Descargar normas pedidas
 # Se ejecuta al subir una lista de normas a herramientas/pedidos_descarga.json (o a mano desde Actions).
 on:
   push:
+    branches: [main]
     paths:
       - herramientas/pedidos_descarga.json
   workflow_dispatch: {}

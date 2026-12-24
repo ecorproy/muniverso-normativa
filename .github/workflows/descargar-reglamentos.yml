@@ -4,6 +4,7 @@ name: Descargar reglamentos municipales pedidos
 # cada corrida programada reemplazaba (cancelaba) a las demás acciones en espera. Si quedan pedidos, se retoma con un push.
 on:
   push:
+    branches: [main]
     paths:
       - herramientas/pedidos_reglamentos.json
   workflow_dispatch: {}

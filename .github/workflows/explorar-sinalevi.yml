@@ -3,6 +3,7 @@ name: Explorar SINALEVI
 # Al subir herramientas/exploracion.json, lista las leyes vigentes de SINALEVI que faltan en el repositorio.
 on:
   push:
+    branches: [main]
     paths:
       - herramientas/exploracion.json
   workflow_dispatch: {}

@@ -5,6 +5,7 @@ on:
   schedule:
     - cron: "37 7 * * 1"
   push:
+    branches: [main]
     paths:
       - herramientas/pedido_pgr_norma.json
   workflow_dispatch: {}

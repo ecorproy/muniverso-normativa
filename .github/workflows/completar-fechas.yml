@@ -2,6 +2,7 @@ name: Completar fechas de normas
 
 on:
   push:
+    branches: [main]
     paths:
       - herramientas/completar_fechas.json
   workflow_dispatch: {}

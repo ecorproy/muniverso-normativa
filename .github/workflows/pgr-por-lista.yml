@@ -3,6 +3,7 @@ name: Dictámenes de la PGR por lista
 # Se ejecuta al subir herramientas/pedido_pgr_lista.json. Reanudable: si se agota el tiempo, volver a subir el pedido.
 on:
   push:
+    branches: [main]
     paths:
       - herramientas/pedido_pgr_lista.json
   workflow_dispatch: {}

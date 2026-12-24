@@ -3,6 +3,7 @@ name: Resoluciones pedidas, sin nombres de particulares
 # Baja lo anotado en herramientas/pedidos_anonimos.json y sustituye los nombres antes de guardar (herramientas/anonimos.py).
 on:
   push:
+    branches: [main]
     paths:
       - herramientas/pedidos_anonimos.json
   workflow_dispatch: {}

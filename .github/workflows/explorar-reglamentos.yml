@@ -3,6 +3,7 @@ name: Explorar reglamentos municipales
 # Al subir herramientas/exploracion_reglamentos.json, lista los reglamentos municipales vigentes de SINALEVI que faltan.
 on:
   push:
+    branches: [main]
     paths:
       - herramientas/exploracion_reglamentos.json
   workflow_dispatch: {}
