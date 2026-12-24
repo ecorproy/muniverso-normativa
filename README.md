@@ -16,7 +16,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
 | **Jurisprudencia contencioso administrativa (TCA)/** | 2.434 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia constitucional (Sala Constitucional)/** | 1.465 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
-| **Jurisprudencia de casación (Sala Primera)/** | 207 | Sentencias de la Sala Primera, por tema. Fuente: NexusPJ. |
+| **Jurisprudencia de casación (Sala Primera)/** | 207 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia judicial (NexusPJ)/** | 587 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), por tema. Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, por serie y cargo. |
 | **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo. |
@@ -304,19 +304,48 @@ En las 1.465 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 
 ### Jurisprudencia de casación (Sala Primera)
 
-- Apelación contra actos de funcionarios municipales: 18
-- Apelación contra actos del alcalde: 18
-- Apelación contra acuerdos del Concejo: 2
-- Apelación por inadmisión: 3
-- Cesión de créditos: 1
-- Contratación pública: 4
-- Jerarquía impropia municipal: 1
-- Laterales: 16
-- Municipal: 6
-- Municipalidad de Escazú: 10
-- Procedimiento administrativo sancionador: 17
-- Reajuste de precios: 104
-- Veto municipal: 7
+- Agotamiento de la vía administrativa y caducidad de la acción: 2
+- Arbitraje - competencia del tribunal arbitral: 2
+- Arbitraje - nulidad del laudo: 9
+- Arrendamiento de inmuebles - precio y reajuste: 3
+- Calles y caminos públicos: 1
+- Competencia del jerarca impropio - conflicto entre jerarcas impropios: 14
+- Competencia del jerarca impropio - materia laboral: 17
+- Competencia del jerarca impropio - otras materias y límites del control: 5
+- Competencia entre tribunales: 17
+- Contratación pública - ejecución, terminación y pago: 15
+- Contratación pública - multas, cláusula penal y garantías: 1
+- Cosa juzgada: 1
+- Costas del proceso: 5
+- Cumplimiento de sentencias firmes: 1
+- Ejecución de sentencias: 2
+- Empleo público (salarios y equiparaciones): 1
+- Expropiación - justiprecio: 2
+- Honorarios profesionales - cobro: 4
+- Legitimación en procesos judiciales: 4
+- Litisconsorcio, integración de partes y acumulación: 1
+- Motivación del acto administrativo: 1
+- Potestad disciplinaria en el empleo público: 2
+- Procedimiento administrativo - caducidad: 2
+- Procedimiento administrativo - debido proceso: 3
+- Procesos judiciales - nulidad y apelación de sentencias: 13
+- Propiedad, contratos y obligaciones civiles y comerciales: 4
+- Reajuste de precios - derecho, fórmula y alcance: 9
+- Reajuste de precios - intereses e indexación: 3
+- Reajuste de precios - prescripción, finiquito y actos no impugnados: 2
+- Reajuste de precios - prueba del desequilibrio económico: 15
+- Recurso de casación - admisibilidad y técnica: 15
+- Resoluciones del jerarca impropio - adición, aclaración e impugnación: 1
+- Responsabilidad administrativa en la Hacienda Pública: 1
+- Responsabilidad civil del funcionario público: 1
+- Responsabilidad objetiva frente al consumidor: 1
+- Responsabilidad patrimonial del Estado: 8
+- Revisión de sentencias firmes: 5
+- Servicios públicos - tarifas y concesiones: 9
+- Tributos municipales - cobro, prescripción y sanciones: 2
+- Uso del suelo, planes reguladores y construcciones: 3
+
+Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre de 2026; antes estaban en la carpeta de la búsqueda que las trajo.
 
 ### Jurisprudencia judicial (NexusPJ)
 
@@ -364,7 +393,7 @@ En las 1.465 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - **Un documento sin texto no se guarda.** Si SINALEVI solo ofrece el aviso «No hay artículos disponibles para mostrar» o «Texto no disponible», o devuelve el texto de otra norma, el pedido queda pendiente; nunca se rellena.
 - **Leyes con el mismo número.** `Ley N.md` es la norma principal; la homónima antigua lleva el año en el nombre («Ley 8 (1885) Código Fiscal»).
 - **Dictámenes y criterios.** Texto completo tomado de la fuente oficial; la ficha indica número, fecha (AAAA-MM-DD), consultante o institución y temas.
-- **Sentencias.** La subcarpeta es la serie o el tema de la búsqueda que trajo la sentencia. La Sala Constitucional se está reordenando por ratio decidendi: esas fichas llevan `ratio`, `considerando_ratio`, `sentido_del_fallo` y `clasificacion`, y lo nuevo de los temas ya ordenados entra a «Por clasificar». Una sentencia tiene un solo archivo; si sirve a otra serie, esta se anota en el campo `otras_series` de su ficha. El campo `fondo` y los archivos «Índice temático.md» indican los temas que la resolución desarrolla.
+- **Sentencias.** La subcarpeta es la serie o el tema de la búsqueda que trajo la sentencia. La Sala Constitucional, el TCA y la Sala Primera ya están ordenados por ratio decidendi: esas fichas llevan `ratio`, `considerando_ratio`, `sentido_del_fallo` y `clasificacion`, y lo nuevo de los temas ya ordenados entra a «Por clasificar». Una sentencia tiene un solo archivo; si sirve a otra serie, esta se anota en el campo `otras_series` de su ficha. El campo `fondo` y los archivos «Índice temático.md» indican los temas que la resolución desarrolla.
 - **Fechas.** El campo `fecha` va como AAAA-MM-DD. Los campos `fecha_norma` y `fecha_version` de las normas conservan el formato de SINALEVI (DD/MM/AAAA).
 
 ## Automatizaciones

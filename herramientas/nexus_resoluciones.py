@@ -292,6 +292,11 @@ POR_RATIO = {("Jurisprudencia constitucional (Sala Constitucional)", t) for t in
     "Apelación contra acuerdos del Concejo", "Apelación por inadmisión", "Veto municipal", "Jerarquía impropia municipal",
     "Municipalidad de Escazú", "Paridad de género municipal", "Colegios profesionales",
     "Armas, paz y potestad reglamentaria", "Potestad disciplinaria en el empleo público")}
+POR_RATIO |= {("Jurisprudencia de casación (Sala Primera)", t) for t in (
+    "Reajuste de precios", "Apelación contra actos de funcionarios municipales", "Apelación contra actos del alcalde",
+    "Apelación contra acuerdos del Concejo", "Apelación por inadmisión", "Veto municipal", "Jerarquía impropia municipal",
+    "Municipalidad de Escazú", "Procedimiento administrativo sancionador", "Cesión de créditos", "Contratación pública",
+    "Laterales", "Municipal")}
 
 
 def carpeta_de(base, tema):
