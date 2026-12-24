@@ -14,6 +14,10 @@ descriptores: "TRIBUTARIO"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-81698"
 descargado: "2026-12-24"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Rechazo por el fondo"
+ratio: "Exigir autorización de repertorio musical para dar o renovar permisos de funcionamiento no lesiona la libertad de expresión ni la de comercio: la obra es del autor y el reglamento solo desarrolla la ley."
+considerando_ratio: "II, III, IV, VII y VIII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 4642-1995 — Sala Constitucional
 
