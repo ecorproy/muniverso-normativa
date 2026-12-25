@@ -8,7 +8,8 @@ Para cada consulta y cada año desde «desde» hasta hoy, busca en el texto comp
 recorre todas las páginas y anota el id. Después baja cada dictamen que no esté ya en la biblioteca y lo guarda si su texto
 cumple «exige» (para descartar coincidencias de número que no son la ley). Una petición a la vez, con pausas. Reanudable:
 el avance queda en herramientas/pgr_norma_estado.json; si se agota el tiempo, la próxima corrida sigue donde quedó.
-Sin «desde», la consulta se hace una sola vez, para todos los años. Con «opiniones»: true en el pedido, entran también las
+Sin «desde», la consulta se hace una sola vez, para todos los años (SINALEVI corta esos listados en 100: si llega ahí,
+hay que pedirla por año, con «desde» y, si se quiere, «hasta»). Con «opiniones»: true en el pedido, entran también las
 opiniones jurídicas. Un pronunciamiento descartado en un pedido anterior se vuelve a examinar si sale en una consulta nueva.
 """
 import json
@@ -147,7 +148,7 @@ def main():
         pg = nav.new_page(locale="es-CR")
         # 1. Inventario
         for c in pedido["consultas"]:
-            for anio in (range(c["desde"], hoy + 1) if "desde" in c else [""]):
+            for anio in (range(c["desde"], c.get("hasta", hoy) + 1) if "desde" in c else [""]):
                 clave = f"{c['q']}|{anio}"
                 if clave in estado["busquedas"] or not tiempo():
                     continue
