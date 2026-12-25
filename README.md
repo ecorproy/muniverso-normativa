@@ -19,10 +19,10 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Jurisprudencia de casación (Sala Primera)/** | 207 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia judicial (NexusPJ)/** | 591 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». |
-| **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo. |
-| **Jurisprudencia penal juvenil (Tribunal de Apelación)/** | 1 | Una sentencia reunida para un proyecto de trabajo. |
-| **Jurisprudencia interamericana (Corte IDH)/** | 2 | Sentencias y opiniones consultivas de la Corte Interamericana de Derechos Humanos. |
-| **Jurisprudencia comparada/** | 27 | Sentencias de otros países, por país. |
+| **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
+| **Jurisprudencia penal juvenil (Tribunal de Apelación)/** | 1 | Una sentencia reunida para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
+| **Jurisprudencia interamericana (Corte IDH)/** | 2 | Sentencias y opiniones consultivas de la Corte Interamericana de Derechos Humanos, en la carpeta de su ratio decidendi. |
+| **Jurisprudencia comparada/** | 27 | Sentencias de otros países, en la carpeta de su ratio decidendi; el país está en la ficha. |
 | **Práctica administrativa (Municipalidad de Escazú)/** | 329 | Criterios y proyectos de la Asesoría Jurídica de Escazú, anonimizados; no entran al catálogo de la app. |
 | **Índices de precios para reajuste (2018-2026)/** | 22 | Series de índices oficiales (tablas y CSV) para el reajuste y la revisión de precios. |
 | **Documentos de contexto/** | 9 | Circulares, mociones y otros documentos de apoyo. |
