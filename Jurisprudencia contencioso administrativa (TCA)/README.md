@@ -9,7 +9,7 @@ Total: 0 · actualizado 2026-12-25
 
 ## Sentencias ordenadas por ratio decidendi
 
-2497 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
+2509 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
 
 ### Acceso a la información pública (2)
 
@@ -2197,6 +2197,23 @@ Total: 0 · actualizado 2026-12-25
 | [TCA Sección III 7902-1998](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%207902-1998.md) | 1998-05-29 | Heredia | Sin lugar | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 5000-1996](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%205000-1996.md) | 1996-03-08 | Matina | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 4328-1995](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%204328-1995.md) | 1995-09-22 | Belén | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
+
+### Por clasificar (12)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [TCA Sección IV 11-2022](Por%20clasificar/TCA%20Sección%20IV%2011-2022.md) | 2022-02-07 | San José | Con lugar (se acoge) |  |
+| [TCA Sección III 464-2020](Por%20clasificar/TCA%20Sección%20III%20464-2020.md) | 2020-07-31 | Grecia | Con lugar (se acoge) |  |
+| [TCA Sección III 200-2019](Por%20clasificar/TCA%20Sección%20III%20200-2019.md) | 2019-04-12 | San José | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 198-2019](Por%20clasificar/TCA%20Sección%20III%20198-2019.md) | 2019-04-08 | Flores | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 195-2019](Por%20clasificar/TCA%20Sección%20III%20195-2019.md) | 2019-04-04 | San José | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 193-2019](Por%20clasificar/TCA%20Sección%20III%20193-2019.md) | 2019-04-04 | San José | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 192-2019](Por%20clasificar/TCA%20Sección%20III%20192-2019.md) | 2019-04-04 | San José | Sin lugar (se rechaza o confirma) |  |
+| [TCA 20194-2019](Por%20clasificar/TCA%2020194-2019.md) | 2019-04-04 | San José | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 564-2018](Por%20clasificar/TCA%20Sección%20III%20564-2018.md) | 2018-11-30 | Puriscal | Inadmisible |  |
+| [TCA Sección III 389-2017](Por%20clasificar/TCA%20Sección%20III%20389-2017.md) | 2017-09-29 | Puriscal | Inadmisible |  |
+| [TCA Sección III 237-2014](Por%20clasificar/TCA%20Sección%20III%20237-2014.md) | 2014-05-21 | San José | Mal elevado |  |
+| [TCA Sección III 372-2003](Por%20clasificar/TCA%20Sección%20III%20372-2003.md) | 2003-12-05 | Guácimo | Sin lugar (se rechaza o confirma) |  |
 
 ### Potestad disciplinaria en el empleo público (31)
 
