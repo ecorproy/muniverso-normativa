@@ -14,6 +14,11 @@ descriptores: "Suspensión del proceso a prueba"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1258-782659"
 descargado: "2026-12-24"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - suspensión del proceso a prueba"
+sentido_del_fallo: "Sin lugar"
+ratio: "Al Ministerio Público le toca vigilar la suspensión a prueba juvenil y pedir a tiempo que se revoque si se incumple."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 474-2013 — Sala Tercera Materia Penal Juvenil
 

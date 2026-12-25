@@ -14,6 +14,11 @@ descriptores: "Concurso ideal"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-780828"
 descargado: "2026-12-22"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - prescripción de la acción"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "Los delitos de falsificación y uso de documento falso estaban prescritos; se mantiene la condena por estafa."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 1311-2010 — Sala Tercera de la Corte
 

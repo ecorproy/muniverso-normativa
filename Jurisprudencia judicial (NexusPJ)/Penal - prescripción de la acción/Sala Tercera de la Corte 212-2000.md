@@ -14,6 +14,11 @@ descriptores: "Prescripción de la acción penal, Acción penal"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-128841"
 descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - prescripción de la acción"
+sentido_del_fallo: "Sin lugar"
+ratio: "La acción privada por difamación prescribió: en el año del plazo reducido no hubo ningún acto que la interrumpiera."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 212-2000 — Sala Tercera de la Corte
 

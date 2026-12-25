@@ -14,6 +14,11 @@ descriptores: "Recurso de apelación de sentencia penal, Suspensión del procedi
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-719839"
 descargado: "2026-12-24"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - suspensión del proceso a prueba"
+sentido_del_fallo: "Con lugar"
+ratio: "La Procuraduría no fue escuchada en la audiencia donde se fijó el plan reparador: la suspensión a prueba es ineficaz."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 908-2017 — Tribunal de Apelación de Sentencia Penal II Circuito Judicial de San José
 

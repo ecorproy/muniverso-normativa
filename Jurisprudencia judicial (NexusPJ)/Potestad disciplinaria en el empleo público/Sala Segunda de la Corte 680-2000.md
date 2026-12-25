@@ -15,6 +15,11 @@ descriptores: "El procedimiento previo al despido puede obviarse cuando la falta
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-127208"
 descargado: "2026-12-11"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "Volar con la licencia vencida es una falta de mera constatación: no exige un procedimiento previo y justifica el despido."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
+clasificacion_duda: "También podría ir a Despido en el empleo privado (línea aérea)."
 ---
 # Resolución N.° 680-2000 — Sala Segunda de la Corte
 

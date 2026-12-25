@@ -14,6 +14,11 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1258-782647"
 descargado: "2026-12-24"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - suspensión del proceso a prueba"
+sentido_del_fallo: "Sin lugar"
+ratio: "El plazo de la suspensión a prueba venció sin que se revocara: la acción penal juvenil se extinguió."
+considerando_ratio: "Sin precisar"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 727-2013 — Sala Tercera Materia Penal Juvenil
 

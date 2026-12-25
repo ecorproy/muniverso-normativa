@@ -14,6 +14,11 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-777576"
 descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - prescripción de la acción"
+sentido_del_fallo: "Con lugar"
+ratio: "Convertida la acción pública en privada, presentar la querella interrumpe la prescripción de la acción penal."
+considerando_ratio: "Sin numerar"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 955-2008 — Sala Tercera de la Corte
 

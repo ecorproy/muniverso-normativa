@@ -14,6 +14,11 @@ descriptores: "Prescripción de la acción penal"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-220048"
 descargado: "2026-12-22"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - prescripción de la acción"
+sentido_del_fallo: "Sin lugar"
+ratio: "La primera imputación formal fue la indagatoria: desde ella corrió el plazo reducido y la acción penal prescribió."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 1272-2002 — Sala Tercera de la Corte
 

@@ -14,6 +14,12 @@ descriptores: "Prescripción de la acción penal"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1258-782664"
 descargado: "2026-12-22"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - prescripción de la acción"
+sentido_del_fallo: "Con lugar"
+ratio: "La conciliación interrumpe la prescripción también en materia penal juvenil: se aplica de forma supletoria el Código Procesal Penal."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
+clasificacion_duda: "Decisión de mayoría, con voto salvado."
 ---
 # Resolución N.° 1252-2013 — Sala Tercera Materia Penal Juvenil
 

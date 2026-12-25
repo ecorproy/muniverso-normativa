@@ -14,6 +14,11 @@ descriptores: "Delito continuado"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-781052"
 descargado: "2026-12-22"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - prescripción de la acción"
+sentido_del_fallo: "Con lugar"
+ratio: "Se omitió valorar la ampliación de la querella por un posible delito continuado, que cambia el cómputo de la prescripción."
+considerando_ratio: "Sin numerar"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 743-2005 — Sala Tercera de la Corte
 

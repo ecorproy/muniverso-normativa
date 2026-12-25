@@ -15,6 +15,10 @@ descriptores: "Procedimiento disciplinario administrativo, Auxilio de cesantía,
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-146760"
 descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial); nombres de las partes sustituidos según la versión anonimizada del mismo sitio"
+sentido_del_fallo: "Sin lugar"
+ratio: "El despido era válido sin procedimiento previo por la situación particular que lo motivó, y la conducta es falta grave según el Código de Trabajo."
+considerando_ratio: "IX"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 192-2001 — Sala Segunda de la Corte
 

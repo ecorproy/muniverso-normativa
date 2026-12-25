@@ -15,6 +15,10 @@ descriptores: "El art. 71 LOCGR no se aplica a cualquier falta de cualquier serv
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1350453"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+sentido_del_fallo: "Sin lugar"
+ratio: "La prescripción especial de la Ley Orgánica de la Contraloría solo rige si la falta infringe la Hacienda Pública."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 3891-2025 — Sala Segunda de la Corte
 

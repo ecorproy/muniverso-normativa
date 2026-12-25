@@ -14,6 +14,11 @@ descriptores: "Venta de drogas"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-779748"
 descargado: "2026-12-22"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - ne bis in idem"
+sentido_del_fallo: "Sin lugar"
+ratio: "La segunda venta de droga ocurrió después de la primera investigación: son hechos distintos y no hay doble juzgamiento."
+considerando_ratio: "VI"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 1186-2013 — Sala Tercera de la Corte
 

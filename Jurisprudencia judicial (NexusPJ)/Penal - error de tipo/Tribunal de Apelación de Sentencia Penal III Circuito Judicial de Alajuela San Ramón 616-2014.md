@@ -14,6 +14,11 @@ descriptores: "Error de prohibición, Error de tipo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-619456"
 descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - error de tipo"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "Transportar productos pesqueros sin autorización es delito y no hubo error de tipo; la condena civil se anula por falta de fundamento."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 616-2014 — Tribunal de Apelación de Sentencia Penal III Circuito Judicial de Alajuela San Ramón
 

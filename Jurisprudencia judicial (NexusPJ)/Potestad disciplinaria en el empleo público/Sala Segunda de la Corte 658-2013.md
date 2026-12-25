@@ -15,6 +15,11 @@ descriptores: "El art. 71 LOCGR no es general para todos los servidores ni se li
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0005-826768"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+municipalidad: "Heredia"
+sentido_del_fallo: "Sin lugar"
+ratio: "El Código Municipal no fija plazo: rige el mes del Código de Trabajo, que corre desde que el jerarca recibe el resultado del procedimiento."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 658-2013 — Sala Segunda de la Corte
 

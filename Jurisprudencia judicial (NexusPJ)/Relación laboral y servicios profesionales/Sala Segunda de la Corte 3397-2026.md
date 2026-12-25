@@ -15,6 +15,11 @@ descriptores: "Litisconsorcio pasivo necesario: en la impugnación de planillas 
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1439259"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+sentido_del_fallo: "Anula la sentencia y ordena dictar otra"
+ratio: "Para decidir si hubo relación laboral en las planillas adicionales deben ser parte las personas incluidas en ellas: se anula lo actuado."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
+clasificacion_duda: "Decisión de mayoría, con voto salvado."
 ---
 # Resolución N.° 3397-2026 — Sala Segunda de la Corte
 

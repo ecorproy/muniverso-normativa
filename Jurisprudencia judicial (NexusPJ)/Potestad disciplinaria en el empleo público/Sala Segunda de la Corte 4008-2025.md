@@ -15,6 +15,11 @@ descriptores: "Despido de auditora interna municipal por ausentismo y cobro inde
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1351287"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+municipalidad: "Grecia"
+sentido_del_fallo: "Sin lugar"
+ratio: "La auditora interna tuvo debido proceso y la Contraloría fue informada al inicio y al dictarse el acto final: el despido es válido."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 4008-2025 — Sala Segunda de la Corte
 

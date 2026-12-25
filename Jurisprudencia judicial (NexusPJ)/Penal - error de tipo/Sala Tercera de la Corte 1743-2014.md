@@ -14,6 +14,11 @@ descriptores: "Error de prohibición"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-779245"
 descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - error de tipo"
+sentido_del_fallo: "Con lugar"
+ratio: "La absolución por duda sobre un error de tipo no tenía apoyo en la prueba: se anula y se ordena resolver de nuevo."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 1743-2014 — Sala Tercera de la Corte
 

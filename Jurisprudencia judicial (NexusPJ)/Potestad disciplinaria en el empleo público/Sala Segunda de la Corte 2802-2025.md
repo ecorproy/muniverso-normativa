@@ -15,6 +15,10 @@ descriptores: "Prescripción (art. 603/414 CT) del mes para el acto final; prór
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1335743"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+sentido_del_fallo: "Sin lugar"
+ratio: "El mes para sancionar corre desde que el órgano competente recibe la recomendación final: no había transcurrido."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 2802-2025 — Sala Segunda de la Corte
 

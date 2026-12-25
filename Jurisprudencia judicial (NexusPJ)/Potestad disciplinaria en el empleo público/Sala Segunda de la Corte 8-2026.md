@@ -15,6 +15,10 @@ descriptores: "Art. 43 LGCI; infracciones a la Ley General de Control Interno pr
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1364008"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+sentido_del_fallo: "Con lugar"
+ratio: "La falta de control interno tiene un plazo de prescripción especial, y no el mes del Código de Trabajo: no había operado."
+considerando_ratio: "Sin precisar"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 8-2026 — Sala Segunda de la Corte
 

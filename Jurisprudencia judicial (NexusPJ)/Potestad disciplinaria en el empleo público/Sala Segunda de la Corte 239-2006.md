@@ -16,6 +16,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-340024"
 enlace_alterno: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0005-818162"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), versión con datos protegidos, texto aportado por Edward Cortés García"
+sentido_del_fallo: "Sin lugar"
+ratio: "El gerente general incumplió sus deberes en la concesión y el cobro de créditos: el despido se basó en eso y no en razones políticas."
+considerando_ratio: "Sin precisar"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 239-2006 — Sala Segunda de la Corte
 

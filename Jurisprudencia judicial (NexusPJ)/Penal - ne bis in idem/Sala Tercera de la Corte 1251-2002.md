@@ -14,6 +14,11 @@ descriptores: "Principio non bis in idem en materia penal, Cosa juzgada en mater
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-220263"
 descargado: "2026-12-22"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - ne bis in idem"
+sentido_del_fallo: "Sin lugar"
+ratio: "La casación es una etapa del mismo proceso: tramitarla no significa juzgar dos veces el mismo hecho."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 1251-2002 — Sala Tercera de la Corte
 

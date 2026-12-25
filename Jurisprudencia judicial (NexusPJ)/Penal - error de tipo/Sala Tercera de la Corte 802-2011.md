@@ -14,6 +14,11 @@ descriptores: "Error de tipo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-779887"
 descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - error de tipo"
+sentido_del_fallo: "Sin lugar"
+ratio: "El error de tipo hay que probarlo y no se confunde con la ignorancia: el acusado sabía que abandonaba a un incapaz."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 802-2011 — Sala Tercera de la Corte
 

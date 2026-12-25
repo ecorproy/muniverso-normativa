@@ -15,6 +15,10 @@ descriptores: "Elementos de la relación laboral (prestación personal, remunera
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0005-1255154"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+sentido_del_fallo: "Sin lugar"
+ratio: "La prueba demuestra que los servicios se prestaron con independencia y sin subordinación: no hubo relación laboral."
+considerando_ratio: "Sin precisar"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 2370-2024 — Sala Segunda de la Corte
 

@@ -14,6 +14,12 @@ descriptores: "Error de prohibición"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-782335"
 descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - error de tipo"
+municipalidad: "San José"
+sentido_del_fallo: "Con lugar"
+ratio: "Quien compró al dueño registral, tras un remate judicial, actuó de buena fe: el error invencible elimina el dolo de la estafa."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 734-2017 — Sala Tercera de la Corte
 

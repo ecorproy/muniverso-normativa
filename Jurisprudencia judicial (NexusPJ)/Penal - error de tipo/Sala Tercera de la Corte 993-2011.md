@@ -14,6 +14,11 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-779507"
 descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - error de tipo"
+sentido_del_fallo: "Sin lugar"
+ratio: "Los imputados actuaron guiados por su abogado en la sucesión: hubo error de tipo y falta el dolo de la falsedad."
+considerando_ratio: "Sin numerar"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 993-2011 — Sala Tercera de la Corte
 

@@ -14,6 +14,12 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-779846"
 descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - prescripción de la acción"
+sentido_del_fallo: "Con lugar"
+ratio: "La usurpación permanece mientras dure el despojo, aunque otro ocupe el inmueble: la prescripción no corre hasta que cese."
+considerando_ratio: "Sin numerar"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
+clasificacion_duda: "Decisión de mayoría, con voto salvado."
 ---
 # Resolución N.° 559-2014 — Sala Tercera de la Corte
 

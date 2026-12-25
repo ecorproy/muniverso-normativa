@@ -14,6 +14,11 @@ descriptores: "Principio de irretroactividad de la ley"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-777558"
 descargado: "2026-12-22"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - prescripción de la acción"
+sentido_del_fallo: "Con lugar"
+ratio: "Las normas procesales no se aplican hacia atrás: la causal de interrupción rige según la ley vigente cuando ocurrió el acto."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 1392-2014 — Sala Tercera de la Corte
 

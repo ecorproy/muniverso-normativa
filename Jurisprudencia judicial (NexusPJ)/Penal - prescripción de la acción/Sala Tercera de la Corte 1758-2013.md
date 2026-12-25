@@ -14,6 +14,11 @@ descriptores: "Procedimiento para asuntos de tramitación compleja"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-777469"
 descargado: "2026-12-22"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - prescripción de la acción"
+sentido_del_fallo: "Con lugar"
+ratio: "Convertida la acción en privada durante el juicio, rige el plazo ordinario reducido a la mitad, que ya se había cumplido."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 1758-2013 — Sala Tercera de la Corte
 

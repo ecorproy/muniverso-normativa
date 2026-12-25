@@ -14,6 +14,11 @@ descriptores: "Prueba testimonial en materia penal, Sentencia penal, Error de ti
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-933589"
 descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - error de tipo"
+sentido_del_fallo: "Sin lugar"
+ratio: "El acusado alteró a gran escala el terreno donde estaba la quebrada: no puede alegar que ignoraba que era un cuerpo de agua."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 1081-2019 — Tribunal de Apelación de Sentencia Penal II Circuito Judicial de San José
 

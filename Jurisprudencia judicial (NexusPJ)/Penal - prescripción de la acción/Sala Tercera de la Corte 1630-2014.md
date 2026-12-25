@@ -14,6 +14,11 @@ descriptores: "Conversión de la acción pública en privada"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-778288"
 descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - prescripción de la acción"
+sentido_del_fallo: "Con lugar"
+ratio: "Convertida la acción pública en privada, presentar la querella interrumpe la prescripción de la acción penal."
+considerando_ratio: "Sin precisar"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 1630-2014 — Sala Tercera de la Corte
 

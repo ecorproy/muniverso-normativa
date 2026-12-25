@@ -14,6 +14,11 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-777547"
 descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - prescripción de la acción"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "Dos de los abusos ocurrieron antes de la ley que amplió el plazo: su acción penal estaba prescrita."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 578-2013 — Sala Tercera de la Corte
 

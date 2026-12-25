@@ -14,6 +14,11 @@ descriptores: "Principio non bis in idem"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-778799"
 descargado: "2026-12-22"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - ne bis in idem"
+sentido_del_fallo: "Con lugar"
+ratio: "Lo resuelto en la sede de tránsito no impide juzgar en la vía penal las lesiones culposas derivadas del accidente."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 185-2016 — Sala Tercera de la Corte
 

@@ -300,7 +300,13 @@ POR_RATIO |= {("Jurisprudencia de casación (Sala Primera)", t) for t in (
 POR_RATIO |= {("Jurisprudencia judicial (NexusPJ)", t) for t in (
     "Apelación contra actos de funcionarios municipales", "Apelación contra actos del alcalde",
     "Apelación contra acuerdos del Concejo", "Veto municipal", "Municipalidad de Escazú",
-    "Apelación por inadmisión", "Reajuste de precios", "Cesión de créditos")}
+    "Apelación por inadmisión", "Reajuste de precios", "Cesión de créditos", "Casación laboral",
+    "Laboral - abandono de trabajo", "Laboral - convención colectiva", "Laboral - huelga", "Laboral - irrenunciabilidad",
+    "Penal - comunicabilidad de circunstancias", "Penal - concurso ideal", "Penal - concurso material",
+    "Penal - desistimiento de la querella", "Penal - dolo eventual", "Penal - error de tipo",
+    "Penal - ne bis in idem", "Penal - prescripción de la acción", "Penal - prisión preventiva",
+    "Penal - suspensión del proceso a prueba", "Potestad disciplinaria en el empleo público",
+    "Relación laboral y servicios profesionales")}
 
 
 def carpeta_de(base, tema):

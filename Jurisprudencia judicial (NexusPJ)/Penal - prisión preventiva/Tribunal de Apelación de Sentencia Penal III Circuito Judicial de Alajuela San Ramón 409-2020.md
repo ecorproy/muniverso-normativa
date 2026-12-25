@@ -14,6 +14,11 @@ descriptores: "Prisión preventiva, Prórroga de prisión preventiva"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-976502"
 descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - prisión preventiva"
+sentido_del_fallo: "Con lugar"
+ratio: "Los motivos de la prisión preventiva no variaron y hay condena confirmada en apelación: procede prorrogarla tres meses."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 409-2020 — Tribunal de Apelación de Sentencia Penal III Circuito Judicial de Alajuela San Ramón
 

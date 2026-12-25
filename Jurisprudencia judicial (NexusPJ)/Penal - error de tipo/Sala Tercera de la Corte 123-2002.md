@@ -14,6 +14,11 @@ descriptores: "Error de tipo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-781269"
 descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - error de tipo"
+sentido_del_fallo: "Con lugar"
+ratio: "Aunque le informaron la edad de la ofendida, el acusado no lo creyó y la tuvo por mayor: hubo error de tipo, sin dolo, y se absuelve."
+considerando_ratio: "I"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 123-2002 — Sala Tercera de la Corte
 

@@ -15,6 +15,10 @@ descriptores: "Prescripción de la potestad disciplinaria (art. 603 del Código 
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1364070"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+sentido_del_fallo: "Con lugar"
+ratio: "El acto final se dictó más de un mes después de recibida la recomendación: la potestad disciplinaria prescribió."
+considerando_ratio: "Sin precisar"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 70-2026 — Sala Segunda de la Corte
 

@@ -15,6 +15,10 @@ descriptores: "Debido proceso, Empleado judicial  (funcionario judicial)"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-149345"
 descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial); nombres de las partes sustituidos según la versión anonimizada del mismo sitio"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "El procedimiento respetó la defensa del servidor judicial: no seguir al pie de la letra el trámite legal no anula la remoción."
+considerando_ratio: "Sin precisar"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 391-2000 — Sala Segunda de la Corte
 

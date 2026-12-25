@@ -14,6 +14,11 @@ descriptores: "Prescripción de la acción penal"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-850449"
 descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - prescripción de la acción"
+sentido_del_fallo: "Sin lugar"
+ratio: "La suspensión del plazo tiene como máximo un tiempo igual al de la prescripción reducida: descontada, la causa no prescribió."
+considerando_ratio: "Sin numerar"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 978-2011 — Sala Tercera de la Corte
 

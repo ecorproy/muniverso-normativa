@@ -14,6 +14,11 @@ descriptores: "Suspensión del procedimiento a prueba"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-715787"
 descargado: "2026-12-24"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - suspensión del proceso a prueba"
+sentido_del_fallo: "Sin lugar"
+ratio: "Antes de revocar la suspensión a prueba había que citar al imputado en su domicilio o declararlo rebelde."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 746-2017 — Tribunal de Apelación de Sentencia Penal II Circuito Judicial de San José
 

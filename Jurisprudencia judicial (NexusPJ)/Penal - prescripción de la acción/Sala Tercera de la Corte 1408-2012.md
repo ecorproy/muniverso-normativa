@@ -14,6 +14,11 @@ descriptores: "Reparación civil"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-777196"
 descargado: "2026-12-22"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - prescripción de la acción"
+sentido_del_fallo: "Con lugar"
+ratio: "Más de tres años después de la sentencia sin acto que interrumpiera el plazo, la acción prescribió; la condena civil se mantiene."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 1408-2012 — Sala Tercera de la Corte
 

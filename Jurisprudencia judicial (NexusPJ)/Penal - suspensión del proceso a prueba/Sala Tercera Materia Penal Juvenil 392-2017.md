@@ -14,6 +14,12 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1258-782567"
 descargado: "2026-12-24"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - suspensión del proceso a prueba"
+sentido_del_fallo: "Con lugar"
+ratio: "Anulada la revocatoria de la suspensión a prueba, hay que valorar ese efecto para saber si el plazo ya había vencido."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
+clasificacion_duda: "Decisión de mayoría, con voto salvado."
 ---
 # Resolución N.° 392-2017 — Sala Tercera Materia Penal Juvenil
 

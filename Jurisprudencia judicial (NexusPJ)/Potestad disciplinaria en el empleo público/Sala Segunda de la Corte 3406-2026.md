@@ -15,6 +15,10 @@ descriptores: "Investigación preliminar fuera del plazo reglamentario no produc
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1439267"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+sentido_del_fallo: "Con lugar"
+ratio: "El informe de la investigación preliminar emitido fuera de plazo no hace prescribir la potestad disciplinaria: ese plazo es ordenatorio."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 3406-2026 — Sala Segunda de la Corte
 

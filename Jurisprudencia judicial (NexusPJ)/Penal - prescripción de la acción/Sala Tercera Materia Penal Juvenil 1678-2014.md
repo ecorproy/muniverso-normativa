@@ -14,6 +14,11 @@ descriptores: "Prescripción de la acción penal"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-1258-782665"
 descargado: "2026-12-22"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - prescripción de la acción"
+sentido_del_fallo: "Sin lugar"
+ratio: "La sentencia existe desde que se lee su parte dispositiva: desde ese momento interrumpe la prescripción."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 1678-2014 — Sala Tercera Materia Penal Juvenil
 

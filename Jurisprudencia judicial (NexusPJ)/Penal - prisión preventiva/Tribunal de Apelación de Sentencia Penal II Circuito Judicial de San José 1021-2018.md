@@ -14,6 +14,11 @@ descriptores: "Prórroga de prisión preventiva"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-893128"
 descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - prisión preventiva"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "En crimen organizado la prórroga extraordinaria exige agotar el plazo ordinario: solo procede contra quien lo cumplió."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 1021-2018 — Tribunal de Apelación de Sentencia Penal II Circuito Judicial de San José
 

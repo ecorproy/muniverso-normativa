@@ -15,6 +15,10 @@ descriptores: "Despido desproporcionado: el órgano director recomendó quince d
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0005-1120731"
 descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial), texto aportado por Edward Cortés García"
+sentido_del_fallo: "Sin lugar"
+ratio: "Las faltas no podían atribuirse en lo personal al gerente, que tenía a cargo veintiuna oficinas, y el recurso no combate esa razón."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 2857-2022 — Sala Segunda de la Corte
 

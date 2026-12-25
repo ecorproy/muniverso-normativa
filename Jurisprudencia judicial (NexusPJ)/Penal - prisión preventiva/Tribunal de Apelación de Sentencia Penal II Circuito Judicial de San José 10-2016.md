@@ -14,6 +14,11 @@ descriptores: "Prórroga de prisión preventiva"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-671257"
 descargado: "2026-12-23"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Penal - prisión preventiva"
+sentido_del_fallo: "Sin lugar"
+ratio: "El imputado ya cumplió en prisión preventiva casi la mitad de la pena: prorrogarla la convertiría en pena anticipada."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
 ---
 # Resolución N.° 10-2016 — Tribunal de Apelación de Sentencia Penal II Circuito Judicial de San José
 
