@@ -5,7 +5,7 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 0 · actualizado 2026-12-24
+Total: 0 · actualizado 2026-12-25
 
 ## Sentencias ordenadas por ratio decidendi
 
