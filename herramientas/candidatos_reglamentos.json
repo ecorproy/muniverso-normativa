@@ -1,78 +1,6 @@
 {
- "total": 66,
+ "total": 57,
  "sin_ubicar": [
-  {
-   "tipo": "Reglamento municipal",
-   "numero": "71",
-   "fecha": "11/11/2026",
-   "nombre": "Reglamento de Organización y Funcionamiento de la Comisión del Plan de Ordenamiento Territorial Municipalidad de Turrialba",
-   "emisor": null,
-   "derogada": false,
-   "norma": "88887"
-  },
-  {
-   "tipo": "Reglamento municipal",
-   "numero": "228",
-   "fecha": "27/11/2026",
-   "nombre": "Reglamento de orden, dirección y funcionamiento del Concejo Municipal de San Ramón",
-   "emisor": "Municipalidad de San Ramó",
-   "derogada": false,
-   "norma": "62843"
-  },
-  {
-   "tipo": "Reglamento municipal",
-   "numero": "47",
-   "fecha": "28/11/2000",
-   "nombre": "Reglamento que regulará todos los requisitos y trámites necesarios que se requieran para obtener cualquier permiso de construción dentro del cantón de Carrillo",
-   "emisor": "Poder Ejecutivo",
-   "derogada": false,
-   "norma": "45591"
-  },
-  {
-   "tipo": "Reglamento municipal",
-   "numero": "0",
-   "fecha": "08/03/2005",
-   "nombre": "Reglamento de Karaoke de la Municipalidad de Santa Cruz",
-   "emisor": "Poder Ejecutivo",
-   "derogada": false,
-   "norma": "54504"
-  },
-  {
-   "tipo": "Reglamento municipal",
-   "numero": "413",
-   "fecha": "20/04/2015",
-   "nombre": "Reglamento de Construcciones, dentro de la Jurisdicción de la Municipalidad del Cantón de San Rafael de Heredia Ente Em",
-   "emisor": null,
-   "derogada": false,
-   "norma": "63726"
-  },
-  {
-   "tipo": "Reglamento municipal",
-   "numero": "413",
-   "fecha": "20/04/2015",
-   "nombre": "Reglamento de Construcciones, dentro de la Jurisdicción de la Municipalidad del Cantón de San Rafael de Heredia Ente Em",
-   "emisor": null,
-   "derogada": false,
-   "norma": "63762"
-  },
-  {
-   "tipo": "Reglamento municipal",
-   "numero": "413",
-   "fecha": "20/04/2015",
-   "nombre": "Reglamento de Construcciones, dentro de la Jurisdicción de la Municipalidad del Cantón de San Rafael de Heredia Ente Em",
-   "emisor": null,
-   "derogada": false,
-   "norma": "62467"
-  },
-  {
-   "tipo": "Reglamento municipal",
-   "numero": "134",
-   "fecha": "16/11/2026",
-   "nombre": "Reglamento de organización y funcionamiento del Consejo Cantonal de Coordinación Institucional (CCCI) del cantón de Golfi",
-   "emisor": null,
-   "derogada": false,
-   "norma": "69970"
-  },
   {
    "tipo": "Reglamento municipal",
    "numero": "0",
@@ -81,117 +9,99 @@
    "emisor": "Escuela de Quebradas de Pérez Zeledón",
    "derogada": false,
    "norma": "52657"
+  },
+  {
+   "tipo": "Reglamento municipal",
+   "numero": "4863",
+   "fecha": "12/09/2018",
+   "nombre": "Aprueba la vigencia por 6 meses del Reglamento de Fondos Rotativos de Trabajo, Caja Chica y Viáticos del INA y suspende por el mismo plazo el Reglamento de Fondos Rotativos de Caja Chica” y el “Reglamento de Fondos Rotativos de Trabajo\"",
+   "emisor": "Instituto Nacional de Aprendizaje",
+   "derogada": false,
+   "norma": "87223"
+  },
+  {
+   "tipo": "Reglamento municipal",
+   "numero": "182",
+   "fecha": "09/11/2026",
+   "nombre": "Reglamento para la regulación y comercialización de bebidas con contenido alcohólico de la Municipalidad de Alvarado Ente",
+   "emisor": null,
+   "derogada": false,
+   "norma": "84702"
+  },
+  {
+   "tipo": "Reglamento municipal",
+   "numero": "64",
+   "fecha": "27/10/2026",
+   "nombre": "Reglamento de audiencias públicas para el proyecto de actualización del Plan Regulador del Cantón de Belén",
+   "emisor": "Mu",
+   "derogada": false,
+   "norma": "69970"
+  },
+  {
+   "tipo": "Reglamento municipal",
+   "numero": "0",
+   "fecha": "20/11/2002",
+   "nombre": "Reglamento de Zonificación (Plan regulador de Punta Islita)",
+   "emisor": "Poder Ejecutivo",
+   "derogada": false,
+   "norma": "49644"
   }
  ],
  "busquedas": [
-  "Alajuela: 1218 resultados, 4 reglamentos municipales nuevos",
-  "Atenas: 197 resultados, 2 reglamentos municipales nuevos",
-  "Peñas Blancas: 58 resultados, 0 reglamentos municipales nuevos",
-  "Grecia: 317 resultados, 1 reglamentos municipales nuevos",
-  "Guatuso: 86 resultados, 1 reglamentos municipales nuevos",
-  "Los Chiles: 107 resultados, 0 reglamentos municipales nuevos",
-  "Naranjo: 287 resultados, 1 reglamentos municipales nuevos",
-  "Orotina: 252 resultados, 0 reglamentos municipales nuevos",
-  "Palmares: 198 resultados, 0 reglamentos municipales nuevos",
-  "Poás: 207 resultados, 0 reglamentos municipales nuevos",
-  "Río Cuarto: 489 resultados, 1 reglamentos municipales nuevos",
-  "San Carlos: 343 resultados, 1 reglamentos municipales nuevos",
-  "San Mateo: 114 resultados, 0 reglamentos municipales nuevos",
-  "San Ramón: 308 resultados, 1 reglamentos municipales nuevos",
-  "Sarchí: 91 resultados, 1 reglamentos municipales nuevos",
-  "Upala: 155 resultados, 0 reglamentos municipales nuevos",
-  "Zarcero: 101 resultados, 0 reglamentos municipales nuevos",
-  "Alvarado: 127 resultados, 2 reglamentos municipales nuevos",
-  "Cartago: 1195 resultados, 1 reglamentos municipales nuevos",
-  "Cervantes: 34 resultados, 0 reglamentos municipales nuevos",
-  "Tucurrique: 20 resultados, 1 reglamentos municipales nuevos",
-  "El Guarco: 147 resultados, 0 reglamentos municipales nuevos",
-  "Jiménez: 269 resultados, 0 reglamentos municipales nuevos",
-  "La Unión: 388 resultados, 0 reglamentos municipales nuevos",
-  "Oreamuno: 184 resultados, 0 reglamentos municipales nuevos",
-  "Paraíso: 219 resultados, 3 reglamentos municipales nuevos",
-  "Turrialba: 337 resultados, 2 reglamentos municipales nuevos",
-  "Abangares: 168 resultados, 1 reglamentos municipales nuevos",
-  "Bagaces: 119 resultados, 5 reglamentos municipales nuevos",
-  "Carrillo: 257 resultados, 0 reglamentos municipales nuevos",
-  "Cañas: 227 resultados, 0 reglamentos municipales nuevos",
-  "Colorado: 112 resultados, 0 reglamentos municipales nuevos",
-  "Hojancha: 90 resultados, 1 reglamentos municipales nuevos",
-  "La Cruz: 524 resultados, 0 reglamentos municipales nuevos",
-  "Liberia: 252 resultados, 1 reglamentos municipales nuevos",
-  "Nandayure: 100 resultados, 1 reglamentos municipales nuevos",
-  "Nicoya: 370 resultados, 0 reglamentos municipales nuevos",
-  "Santa Cruz: 285 resultados, 0 reglamentos municipales nuevos",
-  "Tilarán: 204 resultados, 0 reglamentos municipales nuevos",
-  "Barva: 164 resultados, 0 reglamentos municipales nuevos",
-  "Belén: 237 resultados, 0 reglamentos municipales nuevos",
-  "Flores: 155 resultados, 0 reglamentos municipales nuevos",
-  "Heredia: 1273 resultados, 3 reglamentos municipales nuevos",
-  "San Isidro: 245 resultados, 0 reglamentos municipales nuevos",
-  "San Pablo: 139 resultados, 0 reglamentos municipales nuevos",
-  "San Rafael: 245 resultados, 0 reglamentos municipales nuevos",
-  "Santa Bárbara: 176 resultados, 1 reglamentos municipales nuevos",
-  "Santo Domingo: 171 resultados, 0 reglamentos municipales nuevos",
-  "Sarapiquí: 161 resultados, 1 reglamentos municipales nuevos",
-  "Guácimo: 152 resultados, 0 reglamentos municipales nuevos",
-  "Limón: 824 resultados, 0 reglamentos municipales nuevos",
-  "Matina: 118 resultados, 1 reglamentos municipales nuevos",
-  "Pococí: 217 resultados, 0 reglamentos municipales nuevos",
-  "Siquirres: 210 resultados, 0 reglamentos municipales nuevos",
-  "Talamanca: 169 resultados, 2 reglamentos municipales nuevos",
-  "Buenos Aires: 155 resultados, 0 reglamentos municipales nuevos",
-  "Cóbano: 83 resultados, 1 reglamentos municipales nuevos",
-  "Lepanto: 41 resultados, 0 reglamentos municipales nuevos",
-  "Paquera: 75 resultados, 0 reglamentos municipales nuevos",
-  "Corredores: 163 resultados, 1 reglamentos municipales nuevos",
-  "Coto Brus: 134 resultados, 1 reglamentos municipales nuevos",
-  "Esparza: 218 resultados, 0 reglamentos municipales nuevos",
-  "Garabito: 125 resultados, 3 reglamentos municipales nuevos",
-  "Golfito: 282 resultados, 1 reglamentos municipales nuevos",
-  "Montes de Oro: 113 resultados, 0 reglamentos municipales nuevos",
-  "Monteverde: 51 resultados, 0 reglamentos municipales nuevos",
-  "Osa: 244 resultados, 0 reglamentos municipales nuevos",
-  "Parrita: 148 resultados, 0 reglamentos municipales nuevos",
-  "Puerto Jiménez: 45 resultados, 0 reglamentos municipales nuevos",
-  "Puntarenas: 1112 resultados, 1 reglamentos municipales nuevos",
-  "Quepos: 139 resultados, 2 reglamentos municipales nuevos",
-  "Acosta: 153 resultados, 2 reglamentos municipales nuevos",
-  "Alajuelita: 127 resultados, 0 reglamentos municipales nuevos",
-  "Aserrí: 167 resultados, 1 reglamentos municipales nuevos",
-  "Curridabat: 240 resultados, 1 reglamentos municipales nuevos",
-  "Desamparados: 284 resultados, 0 reglamentos municipales nuevos",
-  "Dota: 116 resultados, 0 reglamentos municipales nuevos",
-  "Goicoechea: 281 resultados, 0 reglamentos municipales nuevos",
-  "León Cortés: 93 resultados, 0 reglamentos municipales nuevos",
-  "Montes de Oca: 170 resultados, 1 reglamentos municipales nuevos",
-  "Mora: 262 resultados, 0 reglamentos municipales nuevos",
-  "Moravia: 210 resultados, 1 reglamentos municipales nuevos",
-  "Puriscal: 237 resultados, 1 reglamentos municipales nuevos",
-  "Pérez Zeledón: 278 resultados, 0 reglamentos municipales nuevos",
-  "San José: 1684 resultados, 2 reglamentos municipales nuevos",
-  "Santa Ana: 190 resultados, 1 reglamentos municipales nuevos",
-  "Tarrazú: 171 resultados, 1 reglamentos municipales nuevos",
-  "Tibás: 166 resultados, 1 reglamentos municipales nuevos",
-  "Turrubares: 110 resultados, 0 reglamentos municipales nuevos",
-  "Vázquez de Coronado: 86 resultados, 0 reglamentos municipales nuevos",
-  "FEDOMA: 15 resultados, 0 reglamentos municipales nuevos",
-  "FEMETROM: 6 resultados, 0 reglamentos municipales nuevos",
-  "Federación de Municipalidades: 81 resultados, 0 reglamentos municipales nuevos",
-  "Unión Nacional de Gobiernos Locales: 39 resultados, 0 reglamentos municipales nuevos",
-  "Instituto de Fomento y Asesoría Municipal: 136 resultados, 5 reglamentos municipales nuevos"
+  "Comité Cantonal de Deportes: 439 resultados, 8 reglamentos municipales nuevos",
+  "Comité Cantonal de la Persona Joven: 40 resultados, 0 reglamentos municipales nuevos",
+  "Concejo Municipal: 535 resultados, 6 reglamentos municipales nuevos",
+  "Concejos de Distrito: 271 resultados, 2 reglamentos municipales nuevos",
+  "Junta Vial Cantonal: 30 resultados, 0 reglamentos municipales nuevos",
+  "Auditoría Interna municipal: 14 resultados, 0 reglamentos municipales nuevos",
+  "caja chica: 764 resultados, 1 reglamentos municipales nuevos",
+  "variaciones al presupuesto: 69 resultados, 0 reglamentos municipales nuevos",
+  "viáticos municipal: 4 resultados, 0 reglamentos municipales nuevos",
+  "teletrabajo: 191 resultados, 0 reglamentos municipales nuevos",
+  "dedicación exclusiva: 216 resultados, 0 reglamentos municipales nuevos",
+  "hostigamiento sexual: 254 resultados, 0 reglamentos municipales nuevos",
+  "acoso laboral: 64 resultados, 0 reglamentos municipales nuevos",
+  "vehículos municipales: 66 resultados, 1 reglamentos municipales nuevos",
+  "cementerio: 225 resultados, 0 reglamentos municipales nuevos",
+  "mercado municipal: 121 resultados, 0 reglamentos municipales nuevos",
+  "ventas ambulantes: 104 resultados, 0 reglamentos municipales nuevos",
+  "estacionamiento: 106 resultados, 0 reglamentos municipales nuevos",
+  "parquímetros: 33 resultados, 0 reglamentos municipales nuevos",
+  "patentes municipales: 46 resultados, 0 reglamentos municipales nuevos",
+  "licencias municipales: 160 resultados, 5 reglamentos municipales nuevos",
+  "contenido alcohólico: 281 resultados, 6 reglamentos municipales nuevos",
+  "espectáculos públicos: 144 resultados, 0 reglamentos municipales nuevos",
+  "residuos sólidos: 134 resultados, 6 reglamentos municipales nuevos",
+  "acueducto municipal: 27 resultados, 0 reglamentos municipales nuevos",
+  "aceras: 47 resultados, 0 reglamentos municipales nuevos",
+  "plan regulador: 290 resultados, 1 reglamentos municipales nuevos",
+  "zona marítimo terrestre: 154 resultados, 0 reglamentos municipales nuevos",
+  "uso de suelo: 104 resultados, 1 reglamentos municipales nuevos",
+  "permisos de construcción: 104 resultados, 2 reglamentos municipales nuevos",
+  "obra menor: 11 resultados, 1 reglamentos municipales nuevos",
+  "telecomunicaciones municipal: 4 resultados, 0 reglamentos municipales nuevos",
+  "rótulos publicidad exterior: 3 resultados, 0 reglamentos municipales nuevos",
+  "parques y zonas verdes: 43 resultados, 0 reglamentos municipales nuevos",
+  "becas: 683 resultados, 1 reglamentos municipales nuevos",
+  "ayudas temporales: 94 resultados, 1 reglamentos municipales nuevos",
+  "subvenciones: 109 resultados, 0 reglamentos municipales nuevos",
+  "CECUDI: 68 resultados, 0 reglamentos municipales nuevos",
+  "policía municipal: 84 resultados, 1 reglamentos municipales nuevos",
+  "cobro administrativo: 383 resultados, 1 reglamentos municipales nuevos",
+  "contribuciones especiales: 18 resultados, 0 reglamentos municipales nuevos",
+  "bienes inmuebles municipal: 17 resultados, 0 reglamentos municipales nuevos",
+  "comercio sobre ruedas: 19 resultados, 3 reglamentos municipales nuevos",
+  "comercio al aire libre: 24 resultados, 5 reglamentos municipales nuevos",
+  "animales de compañía: 5 resultados, 0 reglamentos municipales nuevos",
+  "persona adulta mayor municipal: 13 resultados, 0 reglamentos municipales nuevos",
+  "participación ciudadana: 34 resultados, 0 reglamentos municipales nuevos",
+  "contraloría de servicios municipal: 4 resultados, 0 reglamentos municipales nuevos",
+  "control interno municipal: 3 resultados, 0 reglamentos municipales nuevos",
+  "vicealcaldía: 2 resultados, 1 reglamentos municipales nuevos",
+  "distinciones honoríficas: 18 resultados, 2 reglamentos municipales nuevos",
+  "festejos populares: 47 resultados, 2 reglamentos municipales nuevos"
  ],
  "candidatos": [
-  {
-   "norma": "77670",
-   "version": "97479",
-   "numero": "37",
-   "nombre": "Reforma Integral Reglamento de Construcción de Ciudad-Hacienda Los Reyes La Guácima de Alajuela",
-   "fecha": "09/09/2013",
-   "emisor": "Municipalidad de Alajuela",
-   "provincia": "Alajuela",
-   "carpeta": "Alajuela",
-   "termino": "Alajuela"
-  },
   {
    "norma": "97924",
    "version": "132772",
@@ -201,7 +111,7 @@
    "emisor": "Municipalidad de Atenas",
    "provincia": "Alajuela",
    "carpeta": "Atenas",
-   "termino": "Atenas"
+   "termino": "Comité Cantonal de Deportes"
   },
   {
    "norma": "48760",
@@ -212,18 +122,18 @@
    "emisor": "Municipalidad de Grecia",
    "provincia": "Alajuela",
    "carpeta": "Grecia",
-   "termino": "Grecia"
+   "termino": "permisos de construcción"
   },
   {
-   "norma": "108518",
-   "version": "153432",
-   "numero": "0",
-   "nombre": "Reglamento para el reconocimiento y control de la jornada extraordinaria de trabajo de la Municipalidad de San Carlos",
-   "fecha": "07/12/2026",
-   "emisor": "Municipalidad de San Carlos",
+   "norma": "98122",
+   "version": "133283",
+   "numero": "188",
+   "nombre": "Reglamento de comercio al aire libre",
+   "fecha": "09/08/2022",
+   "emisor": "Municipalidad de Orotina",
    "provincia": "Alajuela",
-   "carpeta": "San Carlos",
-   "termino": "San Carlos"
+   "carpeta": "Orotina",
+   "termino": "comercio al aire libre"
   },
   {
    "norma": "108448",
@@ -234,18 +144,18 @@
    "emisor": "Municipalidad de San Ramón",
    "provincia": "Alajuela",
    "carpeta": "San Ramón",
-   "termino": "San Ramón"
+   "termino": "Concejo Municipal"
   },
   {
-   "norma": "108519",
-   "version": "153433",
-   "numero": "134",
-   "nombre": "Reglamento para el uso y administración del Centro Recreativo de Sarchí",
-   "fecha": "23/11/2026",
-   "emisor": "Municipalidad de Sarchí",
+   "norma": "108371",
+   "version": "153189",
+   "numero": "165",
+   "nombre": "Reglamento municipal para la gestión integral de residuos sólidos",
+   "fecha": "11/03/2026",
+   "emisor": "Municipalidad de San Ramón",
    "provincia": "Alajuela",
-   "carpeta": "Sarchí",
-   "termino": "Sarchí"
+   "carpeta": "San Ramón",
+   "termino": "residuos sólidos"
   },
   {
    "norma": "108398",
@@ -256,7 +166,7 @@
    "emisor": "Municipalidad de Alvarado",
    "provincia": "Cartago",
    "carpeta": "Alvarado",
-   "termino": "Alvarado"
+   "termino": "cobro administrativo"
   },
   {
    "norma": "108522",
@@ -267,18 +177,18 @@
    "emisor": "Municipalidad de Alvarado",
    "provincia": "Cartago",
    "carpeta": "Alvarado",
-   "termino": "Alvarado"
+   "termino": "contenido alcohólico"
   },
   {
-   "norma": "108449",
-   "version": "153331",
-   "numero": "0",
-   "nombre": "Reglamento del servicio preventivo de autorización de libros de la Municipalidad de Cartago y sus entes adscritos",
-   "fecha": "27/10/2026",
+   "norma": "77588",
+   "version": "97340",
+   "numero": "301",
+   "nombre": "Reforma integral Reglamento de la Policía Municipal",
+   "fecha": "06/05/2014",
    "emisor": "Municipalidad de Cartago",
    "provincia": "Cartago",
    "carpeta": "Cartago",
-   "termino": "Cartago"
+   "termino": "policía municipal"
   },
   {
    "norma": "108441",
@@ -289,18 +199,40 @@
    "emisor": "Concejo Municipal de Distrito de Tucurrique",
    "provincia": "Cartago",
    "carpeta": "Concejo Municipal de Distrito de Tucurrique",
-   "termino": "Tucurrique"
+   "termino": "Concejo Municipal"
   },
   {
-   "norma": "102177",
-   "version": "141140",
-   "numero": "313",
-   "nombre": "Reglamento de uso y control de las propiedades 3-175963-000 Y 3-210927-000 Parque Ambiental Río Tiribí",
-   "fecha": "25/04/2024",
-   "emisor": "Municipalidad de La Unión",
+   "norma": "108447",
+   "version": "153329",
+   "numero": "0",
+   "nombre": "Reglamento para el otorgamiento de incentivos por pronto pago y exoneraciones del Concejo Municipal",
+   "fecha": "14/12/2026",
+   "emisor": "Concejo Municipal de Distrito de Tucurrique",
    "provincia": "Cartago",
-   "carpeta": "La Unión",
-   "termino": "Río Cuarto"
+   "carpeta": "Concejo Municipal de Distrito de Tucurrique",
+   "termino": "Concejo Municipal"
+  },
+  {
+   "norma": "30620",
+   "version": "32331",
+   "numero": "38",
+   "nombre": "Reglamento para Uso, Control y Mantenimiento Vehículos Municipales",
+   "fecha": "19/10/1998",
+   "emisor": "Municipalidad de El Guarco",
+   "provincia": "Cartago",
+   "carpeta": "El Guarco",
+   "termino": "vehículos municipales"
+  },
+  {
+   "norma": "42257",
+   "version": "44545",
+   "numero": "132",
+   "nombre": "(Proyecto) Reglamento de Becas Municipales",
+   "fecha": "02/03/2000",
+   "emisor": "Municipalidad de Oreamuno",
+   "provincia": "Cartago",
+   "carpeta": "Oreamuno",
+   "termino": "becas"
   },
   {
    "norma": "91315",
@@ -311,7 +243,7 @@
    "emisor": "Comité Cantonal de Deportes y Recreación de Paraíso",
    "provincia": "Cartago",
    "carpeta": "Paraíso",
-   "termino": "Paraíso"
+   "termino": "Comité Cantonal de Deportes"
   },
   {
    "norma": "91299",
@@ -322,7 +254,7 @@
    "emisor": "Comité Cantonal de Deportes y Recreación de Paraíso",
    "provincia": "Cartago",
    "carpeta": "Paraíso",
-   "termino": "Paraíso"
+   "termino": "Comité Cantonal de Deportes"
   },
   {
    "norma": "106337",
@@ -333,29 +265,51 @@
    "emisor": "Comité Cantonal de Deportes y Recreación de Paraíso",
    "provincia": "Cartago",
    "carpeta": "Paraíso",
-   "termino": "Paraíso"
+   "termino": "Comité Cantonal de Deportes"
   },
   {
-   "norma": "26045",
-   "version": "27556",
-   "numero": "156",
-   "nombre": "Reglamento para el Funcionamiento del Mercado Libre Productores Agrícolas y Artesanos de la Municipalidad de Turrialba",
-   "fecha": "26/08/1983",
-   "emisor": "Municipalidad de Turrialba",
-   "provincia": "Cartago",
-   "carpeta": "Turrialba",
-   "termino": "Turrialba"
+   "norma": "69308",
+   "version": "84277",
+   "numero": "0",
+   "nombre": "Reglamento General para Licencias Municipales en Telecomunicaciones",
+   "fecha": "16/12/2010",
+   "emisor": "Federación Metropolitana de Municipalidades de San José",
+   "provincia": "Entes intermunicipales",
+   "carpeta": "Federación Metropolitana de Municipalidades (FEMETROM)",
+   "termino": "licencias municipales"
   },
   {
-   "norma": "108416",
-   "version": "153270",
-   "numero": "71",
-   "nombre": "Reglamento de Organización y Funcionamiento de la Comisión del Plan de Ordenamiento Territorial Municipalidad de Turrialba",
-   "fecha": "11/11/2026",
-   "emisor": "Municipalidad de Turrialba",
-   "provincia": "Cartago",
-   "carpeta": "Turrialba",
-   "termino": "Turrialba"
+   "norma": "70724",
+   "version": "86379",
+   "numero": "0",
+   "nombre": "Reglamento General para Licencias Municipales en Telecomunicaciones",
+   "fecha": "05/07/2011",
+   "emisor": "Federación Metropolitana de Municipalidades",
+   "provincia": "Entes intermunicipales",
+   "carpeta": "Federación Metropolitana de Municipalidades (FEMETROM)",
+   "termino": "licencias municipales"
+  },
+  {
+   "norma": "70022",
+   "version": "84361",
+   "numero": "0",
+   "nombre": "Reglamento General para Licencias Municipales en Telecomunicaciones",
+   "fecha": "05/04/2011",
+   "emisor": "Federación Metropolitana de Municipalidades",
+   "provincia": "Entes intermunicipales",
+   "carpeta": "Federación Metropolitana de Municipalidades (FEMETROM)",
+   "termino": "licencias municipales"
+  },
+  {
+   "norma": "69672",
+   "version": "83809",
+   "numero": "0",
+   "nombre": "Reglamento General para Licencias Municipales en Telecomunicaciones",
+   "fecha": "21/02/2011",
+   "emisor": "Federación Metropolitana de Municipalidades",
+   "provincia": "Entes intermunicipales",
+   "carpeta": "Federación Metropolitana de Municipalidades (FEMETROM)",
+   "termino": "licencias municipales"
   },
   {
    "norma": "71659",
@@ -366,7 +320,18 @@
    "emisor": "Federación Metropolitana de Municipalidades",
    "provincia": "Entes intermunicipales",
    "carpeta": "Federación Metropolitana de Municipalidades (FEMETROM)",
-   "termino": "Guatuso"
+   "termino": "licencias municipales"
+  },
+  {
+   "norma": "91525",
+   "version": "120873",
+   "numero": "167",
+   "nombre": "Reglamento municipal para la valorización de los Residuos Sólidos Municipales",
+   "fecha": "13/05/2020",
+   "emisor": "Federación Metropolitana de Municipalidades",
+   "provincia": "Entes intermunicipales",
+   "carpeta": "Federación Metropolitana de Municipalidades (FEMETROM)",
+   "termino": "residuos sólidos"
   },
   {
    "norma": "74316",
@@ -377,7 +342,7 @@
    "emisor": "Federación Occidental de Municipalidades de Alajuela",
    "provincia": "Entes intermunicipales",
    "carpeta": "Federación Occidental de Municipalidades de Alajuela (FEDOMA)",
-   "termino": "Naranjo"
+   "termino": "contenido alcohólico"
   },
   {
    "norma": "74294",
@@ -388,40 +353,7 @@
    "emisor": "Federación Occidental de Municipalidades de Alajuela",
    "provincia": "Entes intermunicipales",
    "carpeta": "Federación Occidental de Municipalidades de Alajuela (FEDOMA)",
-   "termino": "Atenas"
-  },
-  {
-   "norma": "88006",
-   "version": "116070",
-   "numero": "11",
-   "nombre": "Reglamento para el reconocimiento y pago de pluses salariales a los funcionarios(as) de la Federación Occidental de Municipalidades de Alajuela (FEDOMA)",
-   "fecha": "29/11/2018",
-   "emisor": "Federación Occidental de Municipalidades de Alajuela",
-   "provincia": "Entes intermunicipales",
-   "carpeta": "Federación Occidental de Municipalidades de Alajuela (FEDOMA)",
-   "termino": "Alajuela"
-  },
-  {
-   "norma": "97298",
-   "version": "131157",
-   "numero": "5",
-   "nombre": "Reglamento para el pago de gastos de representación a la Dirección Ejecutiva de la Federación Occidental de Municipalidades de Alajuela FEDOMA",
-   "fecha": "20/05/2022",
-   "emisor": "Federación Occidental de Municipalidades de Alajuela",
-   "provincia": "Entes intermunicipales",
-   "carpeta": "Federación Occidental de Municipalidades de Alajuela (FEDOMA)",
-   "termino": "Alajuela"
-  },
-  {
-   "norma": "107667",
-   "version": "152110",
-   "numero": "1",
-   "nombre": "Reforma integral Estatuto de la Federación Occidental de Municipalidades de Alajuela (FEDOMA)",
-   "fecha": "16/07/2026",
-   "emisor": "Federación Occidental de Municipalidades de Alajuela",
-   "provincia": "Entes intermunicipales",
-   "carpeta": "Federación Occidental de Municipalidades de Alajuela (FEDOMA)",
-   "termino": "Alajuela"
+   "termino": "contenido alcohólico"
   },
   {
    "norma": "74409",
@@ -432,7 +364,7 @@
    "emisor": "Federación de Municipalidades de Guanacaste",
    "provincia": "Entes intermunicipales",
    "carpeta": "Federación de Municipalidades de Guanacaste",
-   "termino": "Bagaces"
+   "termino": "contenido alcohólico"
   },
   {
    "norma": "76688",
@@ -443,7 +375,7 @@
    "emisor": "Federación de Municipalidades de Guanacaste",
    "provincia": "Entes intermunicipales",
    "carpeta": "Federación de Municipalidades de Guanacaste",
-   "termino": "Nandayure"
+   "termino": "contenido alcohólico"
   },
   {
    "norma": "74978",
@@ -454,84 +386,18 @@
    "emisor": "Federación de Municipalidades de Guanacaste",
    "provincia": "Entes intermunicipales",
    "carpeta": "Federación de Municipalidades de Guanacaste",
-   "termino": "Hojancha"
+   "termino": "contenido alcohólico"
   },
   {
-   "norma": "76525",
-   "version": "95577",
+   "norma": "99305",
+   "version": "135739",
    "numero": "0",
-   "nombre": "Reglamento para concurso interno y elección de director ejecutivo de la Federación de Municipalidades de la Región sur de la Provincia de Puntarenas",
-   "fecha": "14/01/2014",
-   "emisor": "Federación de Municipalidades de la Región Sur de la Provincia de Puntarenas",
-   "provincia": "Entes intermunicipales",
-   "carpeta": "Federación de Municipalidades de la Región Sur de Puntarenas",
-   "termino": "Puntarenas"
-  },
-  {
-   "norma": "58433",
-   "version": "64739",
-   "numero": "3598",
-   "nombre": "Reforma Integral al Reglamento de donaciones del Instituto Nacional de Fomento y Asesoría Municipal",
-   "fecha": "25/09/2006",
-   "emisor": "Instituto de Fomento y Asesoría Municipal",
-   "provincia": "Entes intermunicipales",
-   "carpeta": "IFAM",
-   "termino": "Instituto de Fomento y Asesoría Municipal"
-  },
-  {
-   "norma": "67567",
-   "version": "80164",
-   "numero": "3918",
-   "nombre": "Reglamento del concurso para la selección y nombramiento del auditor o auditora interna del Instituto de Fomento y Asesoría Municipal (IFAM)",
-   "fecha": "10/02/2010",
-   "emisor": "Instituto de Fomento y Asesoría Municipal",
-   "provincia": "Entes intermunicipales",
-   "carpeta": "IFAM",
-   "termino": "Instituto de Fomento y Asesoría Municipal"
-  },
-  {
-   "norma": "81594",
-   "version": "104097",
-   "numero": "11299",
-   "nombre": "Manual Institucional de Clases del Instituto de Fomento y Asesoría Municipal",
-   "fecha": "19/04/2016",
-   "emisor": "Instituto de Fomento y Asesoría Municipal",
-   "provincia": "Entes intermunicipales",
-   "carpeta": "IFAM",
-   "termino": "Instituto de Fomento y Asesoría Municipal"
-  },
-  {
-   "norma": "81658",
-   "version": "104230",
-   "numero": "4379-A",
-   "nombre": "Reforma Integral Reglamento de la Junta Directiva Instituto de Fomento y Asesoría Municipal",
-   "fecha": "20/04/2016",
-   "emisor": "Instituto de Fomento y Asesoría Municipal",
-   "provincia": "Entes intermunicipales",
-   "carpeta": "IFAM",
-   "termino": "Instituto de Fomento y Asesoría Municipal"
-  },
-  {
-   "norma": "95527",
-   "version": "127527",
-   "numero": "26-A",
-   "nombre": "Reforma integral Reglamento para uso, control y mantenimiento de vehículos del Instituto de Fomento y Asesoría Municipal",
-   "fecha": "26/08/2021",
-   "emisor": "Instituto de Fomento y Asesoría Municipal",
-   "provincia": "Entes intermunicipales",
-   "carpeta": "IFAM",
-   "termino": "Instituto de Fomento y Asesoría Municipal"
-  },
-  {
-   "norma": "108451",
-   "version": "153334",
-   "numero": "177",
-   "nombre": "Reglamento de organización y funcionamiento de la auditoría interna de la Municipalidad de Bagaces",
-   "fecha": "01/09/2026",
+   "nombre": "Reglamento de comercio al aire libre",
+   "fecha": "28/04/2023",
    "emisor": "Municipalidad de Bagaces",
    "provincia": "Guanacaste",
    "carpeta": "Bagaces",
-   "termino": "Bagaces"
+   "termino": "comercio al aire libre"
   },
   {
    "norma": "108405",
@@ -542,18 +408,7 @@
    "emisor": "Municipalidad de Bagaces",
    "provincia": "Guanacaste",
    "carpeta": "Bagaces",
-   "termino": "Bagaces"
-  },
-  {
-   "norma": "108528",
-   "version": "153444",
-   "numero": "197",
-   "nombre": "Reglamento especial para la desinscripción de vehículos automotores declarados inservibles, en desecho, en desuso o con pérdida total de la Municipalidad de Bagaces",
-   "fecha": "02/12/2026",
-   "emisor": "Municipalidad de Bagaces",
-   "provincia": "Guanacaste",
-   "carpeta": "Bagaces",
-   "termino": "Bagaces"
+   "termino": "Concejo Municipal"
   },
   {
    "norma": "108317",
@@ -564,7 +419,7 @@
    "emisor": "Municipalidad de Bagaces",
    "provincia": "Guanacaste",
    "carpeta": "Bagaces",
-   "termino": "Bagaces"
+   "termino": "distinciones honoríficas"
   },
   {
    "norma": "85337",
@@ -575,29 +430,18 @@
    "emisor": "Concejo Municipal de Distrito de Colorado de Abangares",
    "provincia": "Guanacaste",
    "carpeta": "Concejo Municipal de Distrito de Colorado",
-   "termino": "Abangares"
+   "termino": "residuos sólidos"
   },
   {
-   "norma": "47729",
-   "version": "50698",
-   "numero": "52",
-   "nombre": "Reglamento del Consejo Local de Seguridad Vial de Liberia-Guanacaste",
-   "fecha": "10/12/2001",
-   "emisor": "Municipalidad de Liberia",
-   "provincia": "Guanacaste",
-   "carpeta": "Liberia",
-   "termino": "Liberia"
-  },
-  {
-   "norma": "78351",
-   "version": "98692",
+   "norma": "92130",
+   "version": "121881",
    "numero": "0",
-   "nombre": "Manual de Procedimientos de Catastro y Valoración de la Municipalidad de Heredia",
-   "fecha": "10/11/2014",
-   "emisor": "Municipalidad de Heredia",
+   "nombre": "Reglamento municipal de obra menor y mantenimiento",
+   "fecha": "08/08/2020",
+   "emisor": "Municipalidad de Barva",
    "provincia": "Heredia",
-   "carpeta": "Heredia",
-   "termino": "Heredia"
+   "carpeta": "Barva",
+   "termino": "obra menor"
   },
   {
    "norma": "81651",
@@ -608,73 +452,29 @@
    "emisor": "Municipalidad de Heredia",
    "provincia": "Heredia",
    "carpeta": "Heredia",
-   "termino": "Heredia"
+   "termino": "Comité Cantonal de Deportes"
   },
   {
-   "norma": "51884",
-   "version": "56256",
-   "numero": "0",
-   "nombre": "Manual de trámites y formularios conexos de la Municipalidad de San Rafael de Heredia",
-   "fecha": "24/09/2003",
-   "emisor": "Municipalidad de San Rafael de Heredia",
-   "provincia": "Heredia",
-   "carpeta": "San Rafael de Heredia",
-   "termino": "Heredia"
-  },
-  {
-   "norma": "31152",
-   "version": "32872",
-   "numero": "0",
-   "nombre": "Reglamento de Fraccionamientos y Urbanizaciones de la Municipalidad de Santa Bárbara",
-   "fecha": "26/02/1981",
-   "emisor": "Municipalidad de Santa Bárbara",
-   "provincia": "Heredia",
-   "carpeta": "Santa Bárbara",
-   "termino": "Santa Bárbara"
-  },
-  {
-   "norma": "54295",
-   "version": "59422",
-   "numero": "2",
-   "nombre": "Reglamento de Concurso Público para la selección y nombramiento del auditor interno de la municipalidad de Sarapiqui",
-   "fecha": "10/01/2005",
-   "emisor": "Municipalidad de Sarapiquí",
-   "provincia": "Heredia",
-   "carpeta": "Sarapiquí",
-   "termino": "Sarapiquí"
-  },
-  {
-   "norma": "108338",
-   "version": "153143",
-   "numero": "182",
-   "nombre": "Reglamento a la Ley N° 10640 Impuestos Municipales del Cantón de Matina",
-   "fecha": "19/11/2026",
-   "emisor": "Municipalidad de Matina",
-   "provincia": "Limón",
-   "carpeta": "Matina",
-   "termino": "Matina"
-  },
-  {
-   "norma": "108452",
-   "version": "153337",
-   "numero": "133",
-   "nombre": "Reglamento autónomo de trabajo de la municipalidad de Talamanca",
-   "fecha": "12/11/2026",
+   "norma": "97983",
+   "version": "132972",
+   "numero": "122-A",
+   "nombre": "Reglamento de comercio sobre ruedas",
+   "fecha": "21/09/2022",
    "emisor": "Municipalidad de Talamanca",
    "provincia": "Limón",
    "carpeta": "Talamanca",
-   "termino": "Talamanca"
+   "termino": "comercio sobre ruedas"
   },
   {
-   "norma": "58683",
-   "version": "65126",
-   "numero": "133",
-   "nombre": "Reglamento autónomo de trabajo de la municipalidad de Talamanca",
-   "fecha": "12/11/2026",
+   "norma": "99106",
+   "version": "135327",
+   "numero": "145",
+   "nombre": "Reglamento de comercio al aire libre",
+   "fecha": "01/03/2023",
    "emisor": "Municipalidad de Talamanca",
    "provincia": "Limón",
    "carpeta": "Talamanca",
-   "termino": "Talamanca"
+   "termino": "comercio al aire libre"
   },
   {
    "norma": "108527",
@@ -685,84 +485,51 @@
    "emisor": "Concejo Municipal de Distrito de Cóbano",
    "provincia": "Puntarenas",
    "carpeta": "Concejo Municipal de Distrito de Cóbano",
-   "termino": "Cóbano"
+   "termino": "Concejo Municipal"
   },
   {
-   "norma": "83966",
-   "version": "108171",
-   "numero": "2",
-   "nombre": "Manual para la ejecución y supervisión de obras en la modalidad de obra por administración, Municipalidad Corredores",
-   "fecha": "09/03/2017",
-   "emisor": "Municipalidad de Corredores",
-   "provincia": "Puntarenas",
-   "carpeta": "Corredores",
-   "termino": "Corredores"
-  },
-  {
-   "norma": "108484",
-   "version": "153379",
-   "numero": "132",
-   "nombre": "Reglamento para la gestión y el control de las tecnologías de información en la emisión de estados de cuenta de la Municipalidad de Coto Brus",
-   "fecha": "09/11/2026",
-   "emisor": "Municipalidad de Coto Brus",
-   "provincia": "Puntarenas",
-   "carpeta": "Coto Brus",
-   "termino": "Coto Brus"
-  },
-  {
-   "norma": "92710",
-   "version": "122830",
-   "numero": "21",
-   "nombre": "Política de diversidad, inclusión y no discriminación de Garabito",
-   "fecha": "21/09/2020",
+   "norma": "98945",
+   "version": "135051",
+   "numero": "147",
+   "nombre": "Reglamento de comercio al aire libre",
+   "fecha": "20/02/2023",
    "emisor": "Municipalidad de Garabito",
    "provincia": "Puntarenas",
    "carpeta": "Garabito",
-   "termino": "Garabito"
+   "termino": "comercio al aire libre"
   },
   {
-   "norma": "108337",
-   "version": "153142",
-   "numero": "142",
-   "nombre": "Reglamento de organización y funcionamiento del Comité de Deportes de la Municipalidad de Garabito",
-   "fecha": "09/11/2026",
-   "emisor": "Municipalidad de Garabito",
+   "norma": "91079",
+   "version": "120175",
+   "numero": "296",
+   "nombre": "Reglamento de Distinciones Honoríficas",
+   "fecha": "31/03/2020",
+   "emisor": "Concejo Municipal de Distrito de Monteverde",
    "provincia": "Puntarenas",
-   "carpeta": "Garabito",
-   "termino": "Garabito"
+   "carpeta": "Monteverde",
+   "termino": "distinciones honoríficas"
   },
   {
-   "norma": "108553",
-   "version": "153489",
-   "numero": "108",
-   "nombre": "Reglamento para el desarrollo, gestión, administración, ejecución, financiamiento, control y operación de los proyectos de vivienda municipal del Cantón de Garabito",
-   "fecha": "02/12/2026",
-   "emisor": "Municipalidad de Garabito",
-   "provincia": "Puntarenas",
-   "carpeta": "Garabito",
-   "termino": "Garabito"
-  },
-  {
-   "norma": "108516",
-   "version": "153430",
-   "numero": "134",
-   "nombre": "Reglamento de organización y funcionamiento del Consejo Cantonal de Coordinación Institucional (CCCI) del cantón de Golfito",
-   "fecha": "16/11/2026",
-   "emisor": "Municipalidad de Golfito",
-   "provincia": "Puntarenas",
-   "carpeta": "Golfito",
-   "termino": "Golfito"
-  },
-  {
-   "norma": "108407",
-   "version": "153256",
-   "numero": "207",
-   "nombre": "Reglamento autónomo de organización y servicio laboral de la Municipalidad de Quepos",
-   "fecha": "17/11/2026",
+   "norma": "44567",
+   "version": "46986",
+   "numero": "169",
+   "nombre": "Reglamento de Zonificación de Playa Espadilla (para la modificación propuesta del Plan Regulador)",
+   "fecha": "07/07/2000",
    "emisor": "Municipalidad de Quepos",
    "provincia": "Puntarenas",
    "carpeta": "Quepos",
-   "termino": "Quepos"
+   "termino": "plan regulador"
+  },
+  {
+   "norma": "67094",
+   "version": "79373",
+   "numero": "1",
+   "nombre": "Manual de Operaciones para las Comisiones de Festejos Populares",
+   "fecha": "15/12/2009",
+   "emisor": "Municipalidad de Quepos",
+   "provincia": "Puntarenas",
+   "carpeta": "Quepos",
+   "termino": "festejos populares"
   },
   {
    "norma": "108352",
@@ -773,7 +540,7 @@
    "emisor": "Municipalidad de Quepos",
    "provincia": "Puntarenas",
    "carpeta": "Quepos",
-   "termino": "Quepos"
+   "termino": "Concejo Municipal"
   },
   {
    "norma": "77568",
@@ -784,7 +551,7 @@
    "emisor": "Municipalidad de Acosta",
    "provincia": "San José",
    "carpeta": "Acosta",
-   "termino": "Acosta"
+   "termino": "residuos sólidos"
   },
   {
    "norma": "78072",
@@ -795,7 +562,18 @@
    "emisor": "Municipalidad de Acosta",
    "provincia": "San José",
    "carpeta": "Acosta",
-   "termino": "Acosta"
+   "termino": "residuos sólidos"
+  },
+  {
+   "norma": "103028",
+   "version": "142797",
+   "numero": "48",
+   "nombre": "Reglamento de comercio sobre ruedas",
+   "fecha": "28/11/2023",
+   "emisor": "Municipalidad de Acosta",
+   "provincia": "San José",
+   "carpeta": "Acosta",
+   "termino": "comercio sobre ruedas"
   },
   {
    "norma": "108488",
@@ -806,7 +584,18 @@
    "emisor": "Municipalidad de Aserrí",
    "provincia": "San José",
    "carpeta": "Aserrí",
-   "termino": "Aserrí"
+   "termino": "Comité Cantonal de Deportes"
+  },
+  {
+   "norma": "66083",
+   "version": "77557",
+   "numero": "15",
+   "nombre": "Manual de operaciones para las comisiones de festejos populares",
+   "fecha": "21/07/2009",
+   "emisor": "Municipalidad de Curridabat",
+   "provincia": "San José",
+   "carpeta": "Curridabat",
+   "termino": "festejos populares"
   },
   {
    "norma": "77745",
@@ -817,7 +606,29 @@
    "emisor": "Municipalidad de Curridabat",
    "provincia": "San José",
    "carpeta": "Curridabat",
-   "termino": "Curridabat"
+   "termino": "residuos sólidos"
+  },
+  {
+   "norma": "65131",
+   "version": "75988",
+   "numero": "0",
+   "nombre": "Manual de requisitos y presentación de solicitudes para permisos de construcción",
+   "fecha": "24/03/2009",
+   "emisor": "Municipalidad de Escazú",
+   "provincia": "San José",
+   "carpeta": "Escazú",
+   "termino": "permisos de construcción"
+  },
+  {
+   "norma": "91593",
+   "version": "121014",
+   "numero": "22",
+   "nombre": "Reforma integral Reglamento de Caja Chica",
+   "fecha": "01/06/2020",
+   "emisor": "Municipalidad de Goicoechea",
+   "provincia": "San José",
+   "carpeta": "Goicoechea",
+   "termino": "caja chica"
   },
   {
    "norma": "61007",
@@ -828,29 +639,29 @@
    "emisor": "Municipalidad de Montes de Oca",
    "provincia": "San José",
    "carpeta": "Montes de Oca",
-   "termino": "Montes de Oca"
+   "termino": "Concejos de Distrito"
   },
   {
-   "norma": "23189",
-   "version": "24564",
-   "numero": "0",
-   "nombre": "Reglamento Interno de Caja Recaudadora de la Municipalidad de Moravia",
-   "fecha": "27/08/1989",
-   "emisor": "Municipalidad de Moravia",
+   "norma": "106618",
+   "version": "150602",
+   "numero": "90",
+   "nombre": "Reglamento a la Ley Especial para el comercio sobre ruedas",
+   "fecha": "21/01/2026",
+   "emisor": "Municipalidad de Mora",
    "provincia": "San José",
-   "carpeta": "Moravia",
-   "termino": "Moravia"
+   "carpeta": "Mora",
+   "termino": "comercio sobre ruedas"
   },
   {
-   "norma": "108394",
-   "version": "153230",
-   "numero": "177",
-   "nombre": "Reglamento del Programa Cantonal de manejo responsable de residuos, tasa diferenciada, certificación y concurso ambiental del Cantón de Puriscal",
-   "fecha": "16/10/2026",
+   "norma": "99575",
+   "version": "136222",
+   "numero": "229",
+   "nombre": "Reglamento para el comercio al aire libre",
+   "fecha": "01/06/2023",
    "emisor": "Municipalidad de Puriscal",
    "provincia": "San José",
    "carpeta": "Puriscal",
-   "termino": "Puriscal"
+   "termino": "comercio al aire libre"
   },
   {
    "norma": "39657",
@@ -861,7 +672,7 @@
    "emisor": "Municipalidad de San José",
    "provincia": "San José",
    "carpeta": "San José",
-   "termino": "San José"
+   "termino": "Concejos de Distrito"
   },
   {
    "norma": "96012",
@@ -872,40 +683,51 @@
    "emisor": "Municipalidad de San José",
    "provincia": "San José",
    "carpeta": "San José",
-   "termino": "San José"
+   "termino": "ayudas temporales"
   },
   {
-   "norma": "108517",
-   "version": "153431",
-   "numero": "135",
-   "nombre": "Reglamento para la regulación de las jornadas extraordinarias del gobierno local de Santa Ana",
-   "fecha": "02/12/2026",
+   "norma": "76949",
+   "version": "96252",
+   "numero": "121-A",
+   "nombre": "Plan Regulador Reglamento de zonificación y uso del suelo",
+   "fecha": "25/08/2026",
    "emisor": "Municipalidad de Santa Ana",
    "provincia": "San José",
    "carpeta": "Santa Ana",
-   "termino": "Santa Ana"
+   "termino": "uso de suelo"
   },
   {
-   "norma": "108372",
-   "version": "153187",
-   "numero": "119",
-   "nombre": "Reglamento interno para el pago de viáticos por concepto de alimentación, hospedaje y transporte, a los regidores y síndicos (propietarios y suplentes) y funcionarios de la Municipalidad de Tarrazú",
-   "fecha": "05/08/2026",
-   "emisor": "Municipalidad de Tarrazú",
-   "provincia": "San José",
-   "carpeta": "Tarrazú",
-   "termino": "Tarrazú"
-  },
-  {
-   "norma": "62077",
-   "version": "70761",
-   "numero": "0-A",
-   "nombre": "Manual de Requisitos de la Municipalidad de Tibás Ley N° 8220, Protección al ciudadano del exceso de trámites y requisitos",
-   "fecha": "08/01/2008",
+   "norma": "14092",
+   "version": "15130",
+   "numero": "104",
+   "nombre": "Reglamento Nombramiento del Comité Cantonal Deportes de Recreación de Tibás",
+   "fecha": "08/02/2000",
    "emisor": "Municipalidad de Tibás",
    "provincia": "San José",
    "carpeta": "Tibás",
-   "termino": "Tibás"
+   "termino": "Comité Cantonal de Deportes"
+  },
+  {
+   "norma": "28504",
+   "version": "30155",
+   "numero": "104",
+   "nombre": "Reglamento Nombramiento del Comité Cantonal Deportes de Recreación de Tibás",
+   "fecha": "08/02/2000",
+   "emisor": "Municipalidad de Tibás",
+   "provincia": "San José",
+   "carpeta": "Tibás",
+   "termino": "Comité Cantonal de Deportes"
+  },
+  {
+   "norma": "106692",
+   "version": "150405",
+   "numero": "9",
+   "nombre": "Protocolo de entendimiento y delegación de funciones entre la Alcaldía y la Primera Vicealcaldía (2024-2028)",
+   "fecha": "25/02/2026",
+   "emisor": "Municipalidad de Turrubares",
+   "provincia": "San José",
+   "carpeta": "Turrubares",
+   "termino": "vicealcaldía"
   }
  ]
 }
