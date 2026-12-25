@@ -341,9 +341,12 @@ def ficha_tse(cuerpo, codigo):
 
 def archivar_tse(codigo, enlace, cuerpo, descargado=None):
     """Escribe la resolución en su lugar del cuadro y devuelve la ruta. Borra copias del mismo código en otro lugar."""
+    for viejo in TSE.rglob(f"Resolución TSE {codigo}.md"):
+        if campo(viejo.read_text(encoding="utf-8").split("\n---\n", 1)[0], "clasificacion").startswith("Por ratio"):
+            return viejo   # ya se leyó y se ubicó por su ratio: la descarga no la toca
     cuerpo = reparar(cuerpo)
     f = ficha_tse(cuerpo, codigo)
-    carpeta = TSE / f["serie"] / (f["cargo"] if f["serie"] in ("Cancelación de credenciales", "Recursos de amparo electoral") else "")
+    carpeta = TSE / POR_CLASIFICAR   # la carpeta es la ratio decidendi: se decide al leerla; el tipo de asunto queda en `temas`
     carpeta.mkdir(parents=True, exist_ok=True)
     destino = carpeta / f"Resolución TSE {codigo}.md"
     for viejo in TSE.rglob(f"Resolución TSE {codigo}.md"):
@@ -353,7 +356,7 @@ def archivar_tse(codigo, enlace, cuerpo, descargado=None):
     cab = [
         "---", f'numero: "{codigo}"', f'codigo: "{codigo}"', f'nombre: "{q(nombre)}"', 'ente_emisor: "Tribunal Supremo de Elecciones"',
         f'organo: "{f["organo"]}"', 'tipo: "Resolución"', f'fecha: "{f["fecha"]}"', f'hora: "{f["hora"]}"', 'materia: "Electoral municipal"',
-        f'serie: "{f["serie"]}"', f'cargo: "{f["cargo"]}"', f'causal: "{f["causal"]}"', f'resultado: "{f["resultado"]}"',
+        f'serie: "{POR_CLASIFICAR}"', f'cargo: "{f["cargo"]}"', f'causal: "{f["causal"]}"', f'resultado: "{f["resultado"]}"',
         f'municipalidad: "{f["municipalidad"]}"', f'temas: "{f["serie"]}"', f'enlace: "{enlace}"',
         f'descargado: "{descargado or datetime.date.today().isoformat()}"', 'fuente: "Tribunal Supremo de Elecciones, sitio oficial (www.tse.go.cr/juris)"',
         "---", "",
@@ -445,34 +448,29 @@ def archivar_tca(ruta):
 # ---------------------------------------------------------------- catálogos
 def leer_ficha(p):
     cab = p.read_text(encoding="utf-8").split("\n---\n", 1)[0]
-    return {k: campo(cab, k) for k in ("codigo", "numero", "fecha", "serie", "cargo", "causal", "resultado", "municipalidad", "organo", "expediente", "nombre", "ente_emisor",
+    return {k: campo(cab, k) for k in ("codigo", "numero", "fecha", "serie", "temas", "cargo", "causal", "resultado", "municipalidad", "organo", "expediente", "nombre", "ente_emisor",
                                        "sentido_del_fallo", "ratio", "clasificacion")}
 
 
 def catalogo_tse():
-    fichas = [(p, leer_ficha(p)) for p in TSE.rglob("*.md") if p.name not in ("README.md", "Índice temático.md")]
-    out = ["# Jurisprudencia electoral municipal del Tribunal Supremo de Elecciones", "",
-           "Catálogo de las resoluciones del TSE sobre cargos municipales de elección popular, clasificadas por serie (tipo de asunto) y,",
-           "en cancelación de credenciales y amparo electoral, por cargo. Cada ficha indica causal, resultado, municipalidad, órgano y fecha,",
-           "tomados del encabezado, el asunto y el «Por tanto» de cada resolución.", "",
-           f"Total: {len(fichas)} resoluciones · actualizado {datetime.date.today().isoformat()}", ""]
-    por_serie = collections.defaultdict(list)
+    fichas = [(p, leer_ficha(p)) for p in TSE.glob("*/*.md")]
+    clave = lambda x: unicodedata.normalize("NFD", x).encode("ascii", "ignore").lower()
+    por_ratio = collections.defaultdict(list)
     for p, f in fichas:
-        por_serie[f["serie"] or "Sin clasificar"].append((p, f))
-    out += ["| Serie | Resoluciones |", "|---|---|"] + [f"| {s} | {len(v)} |" for s, v in sorted(por_serie.items(), key=lambda x: -len(x[1]))] + [""]
-    for s, items in sorted(por_serie.items(), key=lambda x: -len(x[1])):
-        out += [f"## {s}", ""]
-        por_cargo = collections.defaultdict(list)
-        for p, f in items:
-            por_cargo[f["cargo"] or "—"].append((p, f))
-        for c, its in sorted(por_cargo.items()):
-            if len(por_cargo) > 1 or c != "—":
-                out += [f"### {c}", ""]
-            out += ["| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |", "|---|---|---|---|---|---|"]
-            for p, f in sorted(its, key=lambda x: x[1]["fecha"], reverse=True):
-                rel = p.relative_to(TSE).as_posix().replace(" ", "%20")
-                out.append(f"| [{f['codigo']}]({rel}) | {f['fecha']} | {f['municipalidad']} | {f['causal'] or '—'} | {f['resultado']} | {f['organo']} |")
-            out.append("")
+        por_ratio[p.parent.name].append((p, f))
+    orden = sorted(por_ratio, key=clave)
+    out = ["# Jurisprudencia electoral municipal del Tribunal Supremo de Elecciones", "",
+           "Resoluciones del TSE sobre cargos municipales de elección popular, ordenadas por ratio decidendi: la carpeta es la razón que",
+           "decidió el caso. La ficha resume esa razón en `ratio`, con su considerando y el resultado; el tipo de asunto queda en `temas` y,",
+           "cuando corresponde, el cargo y la causal en sus campos. Lo nuevo entra a «Por clasificar» hasta que se lee.", "",
+           f"Total: {len(fichas)} resoluciones · actualizado {datetime.date.today().isoformat()}", "",
+           "| Carpeta | Resoluciones |", "|---|---|"] + [f"| {s} | {len(por_ratio[s])} |" for s in orden] + [""]
+    for s in orden:
+        out += [f"## {s} ({len(por_ratio[s])})", "", "| Resolución | Fecha | Municipalidad | Resultado | Ratio |", "|---|---|---|---|---|"]
+        for p, f in sorted(por_ratio[s], key=lambda x: (x[1]["fecha"], x[0].name), reverse=True):
+            rel = p.relative_to(TSE).as_posix().replace(" ", "%20").replace("(", "%28").replace(")", "%29")
+            out.append(f"| [{f['codigo']}]({rel}) | {f['fecha']} | {f['municipalidad']} | {f['sentido_del_fallo'] or f['resultado']} | {f['ratio'].replace('|', '/')} |")
+        out.append("")
     (TSE / "README.md").write_text("\n".join(out), encoding="utf-8")
     return len(fichas)
 

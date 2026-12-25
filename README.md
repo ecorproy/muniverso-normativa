@@ -18,7 +18,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Jurisprudencia constitucional (Sala Constitucional)/** | 1.465 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
 | **Jurisprudencia de casación (Sala Primera)/** | 207 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia judicial (NexusPJ)/** | 591 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
-| **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, por serie y cargo. |
+| **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». |
 | **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo. |
 | **Jurisprudencia penal juvenil (Tribunal de Apelación)/** | 1 | Una sentencia reunida para un proyecto de trabajo. |
 | **Jurisprudencia interamericana (Corte IDH)/** | 2 | Sentencias y opiniones consultivas de la Corte Interamericana de Derechos Humanos. |
@@ -412,17 +412,40 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 
 ### Jurisprudencia electoral (TSE)
 
-- Alcaldías: 2
-- Cancelación de credenciales: 329
-- Consultas e interpretaciones: 11
-- Declaratorias y sustituciones: 1
-- Demandas de nulidad: 1
-- Otros asuntos municipales: 11
-- Paridad de género: 67
-- Recursos contra resoluciones del TSE: 33
-- Recursos de amparo electoral: 31
-- Recursos de apelación electoral: 24
-- Violencia política: 5
+- Alcaldía - ausencias y sustitución: 10
+- Amparo electoral - admisibilidad y alcance: 13
+- Beligerancia y participación política de funcionarios: 3
+- Cancelación de credenciales - ausencias injustificadas: 40
+- Cancelación de credenciales - cambio de domicilio: 7
+- Cancelación de credenciales - causales taxativas y competencia del Tribunal: 43
+- Cancelación de credenciales - fallecimiento: 9
+- Cancelación de credenciales - faltas contra la Hacienda Pública: 26
+- Cancelación de credenciales - incompatibilidad entre cargos: 14
+- Cancelación de credenciales - inhabilitación y condena penal: 5
+- Cancelación de credenciales - intervención previa de la Contraloría: 43
+- Cancelación de credenciales - renuncia: 120
+- Cancelación de credenciales - requisitos y trámite de la gestión: 10
+- Cancelación de credenciales - zona marítimo terrestre: 8
+- Clubes políticos: 1
+- Consultas populares municipales: 1
+- Debates electorales y acceso a los medios: 3
+- Declaratorias de elección: 2
+- Falta de interés actual: 30
+- Inscripción de candidaturas - requisitos y plazos: 20
+- Medidas cautelares: 1
+- Nulidad de elecciones y plebiscitos: 2
+- Opinión consultiva - admisibilidad: 12
+- Paridad de género - alternancia y reacomodo de nóminas: 9
+- Paridad de género - estructuras y asambleas de los partidos: 12
+- Paridad de género - paridad horizontal: 35
+- Paridad de género - sexo registral: 4
+- Partidos políticos - asambleas y procesos internos: 16
+- Plebiscito revocatorio de mandato: 5
+- Recursos contra las resoluciones del Tribunal: 28
+- Suspensión del alcalde - ejecución de la sanción: 9
+- Veda publicitaria electoral: 3
+- Vicealcaldía - funciones y ejercicio del cargo: 7
+- Violencia política contra las mujeres: 2
 
 ## Criterios
 

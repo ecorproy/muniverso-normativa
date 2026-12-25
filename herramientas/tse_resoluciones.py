@@ -7,7 +7,8 @@ Cómo funciona (igual que una persona que busca, sigue el enlace y baja la resol
    una a la vez y con pausa. Solo pide páginas de resoluciones: el buscador interno del TSE y sus índices tienen protección
    contra robots y no se tocan. Si el sitio responde con su verificación, el programa se detiene: no la evade.
 3. Lee de qué trata la resolución y la clasifica por tema. Si es de uno de los temas pedidos, la guarda en
-   «Jurisprudencia electoral (TSE)/<tema>/Resolución TSE <número>.md» y agrega a la cola las resoluciones que cita.
+   «Jurisprudencia electoral (TSE)/Por clasificar/Resolución TSE <número>.md» (la carpeta definitiva es su ratio decidendi)
+   y agrega a la cola las resoluciones que cita.
 4. Guarda el avance en herramientas/tse_estado.json: cada corrida sigue donde quedó la anterior.
 
 Uso: python herramientas/tse_resoluciones.py [--max 400] [--pausa 1.5]
@@ -177,8 +178,7 @@ def clasificar(texto, asu):
 
 
 def guardar(codigo, url, texto, asu, temas):
-    tema = temas[0]
-    carpeta = os.path.join(CARPETA, tema)
+    carpeta = os.path.join(CARPETA, "Por clasificar")   # la carpeta es la ratio decidendi y se decide al leerla; el tema queda en la ficha
     os.makedirs(carpeta, exist_ok=True)
     anio = codigo[-4:]
     q = lambda s: s.replace('"', "'")

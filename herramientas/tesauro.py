@@ -83,6 +83,8 @@ BASE = {
 
 
 def base_de(p, carpeta):
+    if carpeta == COLECCIONES["TSE"]:   # las carpetas del TSE son ratios decidendi: el tipo de asunto está en la ficha
+        return BASE.get(campo(leer(p)[0], "temas").split(", ")[0])
     if carpeta.name in BASE:
         return BASE[carpeta.name]
     for parte in p.relative_to(carpeta).parts[:-1]:

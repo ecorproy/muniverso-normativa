@@ -2,7 +2,7 @@
 """Aportes del TSE: resoluciones que la app Muniverso bajó en los teléfonos (el sitio del TSE bloquea las descargas
 desde servidores, no las de una persona que navega). Las toma de la bandeja pública de solo lectura del servidor de
 Muniverso, valida que vengan del sitio oficial del TSE, las describe y clasifica con herramientas/archivista.py y las publica en
-«Jurisprudencia electoral (TSE)/<serie>/<cargo>/». El avance queda en herramientas/tse_aportes_estado.json.
+«Jurisprudencia electoral (TSE)/Por clasificar/» (la carpeta definitiva es su ratio decidendi). El avance queda en herramientas/tse_aportes_estado.json.
 Uso: python herramientas/tse_aportes.py
 """
 import json
@@ -67,7 +67,7 @@ def main():
             # El archivista la describe (serie, cargo, causal, resultado, municipalidad, fecha) y la pone en su lugar.
             destino = A.archivar_tse(codigo, enlace.group(1).split("?")[0], texto)
             rastreo["guardados"][codigo] = destino.relative_to(A.RAIZ).as_posix()
-            temas = temas or [A.leer_ficha(destino)["serie"]]
+            temas = temas or [A.leer_ficha(destino)["temas"]]
             rastreo["vistos"][codigo] = temas[0]
             nuevas += 1
             for c in T.CODIGO.finditer(texto):     # las resoluciones que cita pasan a la lista por bajar

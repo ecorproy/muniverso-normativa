@@ -1,794 +1,767 @@
 # Jurisprudencia electoral municipal del Tribunal Supremo de Elecciones
 
-Catálogo de las resoluciones del TSE sobre cargos municipales de elección popular, clasificadas por serie (tipo de asunto) y,
-en cancelación de credenciales y amparo electoral, por cargo. Cada ficha indica causal, resultado, municipalidad, órgano y fecha,
-tomados del encabezado, el asunto y el «Por tanto» de cada resolución.
+Resoluciones del TSE sobre cargos municipales de elección popular, ordenadas por ratio decidendi: la carpeta es la razón que
+decidió el caso. La ficha resume esa razón en `ratio`, con su considerando y el resultado; el tipo de asunto queda en `temas` y,
+cuando corresponde, el cargo y la causal en sus campos. Lo nuevo entra a «Por clasificar» hasta que se lee.
 
-Total: 553 resoluciones · actualizado 2026-12-24
+Total: 553 resoluciones · actualizado 2026-12-25
 
-| Serie | Resoluciones |
+| Carpeta | Resoluciones |
 |---|---|
-| Cancelación de credenciales | 348 |
-| Paridad de género | 67 |
-| Recursos contra resoluciones del TSE | 40 |
-| Recursos de amparo electoral | 31 |
-| Recursos de apelación electoral | 30 |
-| Consultas e interpretaciones | 14 |
-| Otros asuntos municipales | 12 |
-| Violencia política | 5 |
-| Declaratorias y sustituciones | 2 |
-| Sin clasificar | 2 |
-| Demandas de nulidad | 2 |
-
-## Cancelación de credenciales
-
-### Alcaldías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [5702-M-SE-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%205702-M-SE-2026.md) | 2026-07-07 | Garabito | Denuncia de parte por faltas en el cargo | Archivo | Sección Especializada |
-| [3382-M-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%203382-M-2026.md) | 2026-04-27 | Río Cuarto | Renuncia | Se cancela la credencial | Pleno |
-| [2866-M-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202866-M-2026.md) | 2026-04-09 | Heredia | Elección a otro cargo | Se cancela la credencial | Pleno |
-| [2873-M-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202873-M-2026.md) | 2026-04-09 | Santa Bárbara | Elección a otro cargo | Se cancela la credencial | Pleno |
-| [2656-M-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202656-M-2026.md) | 2026-04-06 | San Mateo | Elección a otro cargo | Se cancela la credencial | Pleno |
-| [2144-M-SE-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202144-M-SE-2026.md) | 2026-03-12 | Vázquez de Coronado | Ausencias injustificadas | Rechazada | Sección Especializada |
-| [0550-M-SE-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200550-M-SE-2026.md) | 2026-01-23 | Garabito | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
-| [0546-M-SE-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200546-M-SE-2026.md) | 2026-01-23 | Quepos | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
-| [0551-M-SE-2026](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200551-M-SE-2026.md) | 2026-01-23 | Los Chiles | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
-| [3721-M-SE-2025](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%203721-M-SE-2025.md) | 2025-05-28 | Vázquez de Coronado | Denuncia de parte por faltas en el cargo | Rechazada | Sección Especializada |
-| [3442-M-SE-2025](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%203442-M-SE-2025.md) | 2025-05-23 | San Isidro | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
-| [7560-M-SE-2024](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%207560-M-SE-2024.md) | 2024-10-14 | Cañas | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
-| [7264-M-SE-2024](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%207264-M-SE-2024.md) | 2024-09-27 | Belén | Faltas a la probidad (gestión de la Contraloría) | Archivo | Sección Especializada |
-| [5984-M-SE-2023](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%205984-M-SE-2023.md) | 2023-07-14 | Quepos | Faltas a la probidad (gestión de la Contraloría) | Sin lugar | Sección Especializada |
-| [4724-M-2022](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%204724-M-2022.md) | 2022-07-14 | San Carlos | Condena penal o inhabilitación | Se cancela la credencial | Pleno |
-| [5596-M-2020](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%205596-M-2020.md) | 2020-10-13 | Quepos | Denuncia de parte por faltas en el cargo | Archivo | Pleno |
-| [5171-M-2020](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%205171-M-2020.md) | 2020-09-10 | Alajuela | Faltas a la probidad (gestión de la Contraloría) | Archivo | Pleno |
-| [2540-M-SE-2019](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202540-M-SE-2019.md) | 2019-04-05 | San Pablo | Faltas a la probidad (gestión de la Contraloría) | Sin lugar | Sección Especializada |
-| [2254-M-SE-2019](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202254-M-SE-2019.md) | 2019-03-22 | Coto Brus | Faltas a la probidad (gestión de la Contraloría) | Sin lugar | Sección Especializada |
-| [1385-M-SE-2019](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201385-M-SE-2019.md) | 2019-02-15 | La Unión | Ausencias injustificadas | Rechazo de plano | Sección Especializada |
-| [0931-M-2019](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200931-M-2019.md) | 2019-02-04 | Paraíso | Renuncia | Se cancela la credencial | Pleno |
-| [5139-M-SE-2018](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%205139-M-SE-2018.md) | 2018-08-13 | Alajuela | Denuncia de parte por faltas en el cargo | Rechazada | Sección Especializada |
-| [5357-M-2020](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%205357-M-2020.md) | 2018-08-03 | Alajuela | Faltas a la probidad (gestión de la Contraloría) | Archivo | Pleno |
-| [3708-M-SE-2018](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%203708-M-SE-2018.md) | 2018-06-20 | Escazú | Denuncia de parte por faltas en el cargo | Rechazada | Sección Especializada |
-| [2100-M-SE-2018](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202100-M-SE-2018.md) | 2018-04-06 | Liberia | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
-| [0854-M-SE-2018](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200854-M-SE-2018.md) | 2018-02-09 | San José | Denuncia de parte por faltas en el cargo | Rechazada | Sección Especializada |
-| [0157-M-SE-2018](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200157-M-SE-2018.md) | 2018-01-08 | Belén | Faltas a la probidad (gestión de la Contraloría) | Archivo | Sección Especializada |
-| [6259-M-SE-2017](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%206259-M-SE-2017.md) | 2017-10-13 | Quepos | Incompatibilidad o prohibición | Rechazada | Sección Especializada |
-| [5758-E6-SE-2017](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%205758-E6-SE-2017.md) | 2017-09-13 | Curridabat | Denuncia de parte por faltas en el cargo | Rechazada | Sección Especializada |
-| [4575-M-SE-2017](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%204575-M-SE-2017.md) | 2017-07-26 | Escazú | Faltas a la probidad (gestión de la Contraloría) | Archivo | Sección Especializada |
-| [4579-M-SE-2017](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%204579-M-SE-2017.md) | 2017-07-26 | San Pablo | Faltas a la probidad (gestión de la Contraloría) | Archivo | Sección Especializada |
-| [2120-M-SE-2017](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202120-M-SE-2017.md) | 2017-03-27 | Matina | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Sección Especializada |
-| [1156-M-SE-2017](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201156-M-SE-2017.md) | 2017-02-08 | Garabito | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
-| [1345-M-2016](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201345-M-2016.md) | 2016-02-25 | Puntarenas | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
-| [8197-M-2015](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%208197-M-2015.md) | 2015-12-18 | Puriscal | Faltas a la probidad (gestión de la Contraloría) | Archivo | Pleno |
-| [6969-M-2012](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%206969-M-2012.md) | 2012-09-28 | Liberia | Faltas a la probidad (gestión de la Contraloría) | Archivo | Pleno |
-| [1904-M-2012](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201904-M-2012.md) | 2012-03-08 | Goicoechea | Denuncia de parte por faltas en el cargo | Rechazada | Pleno |
-| [1703-M-2012](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201703-M-2012.md) | 2012-02-24 | San José | Faltas a la probidad (gestión de la Contraloría) | Archivo | Pleno |
-| [0401-M-2012](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200401-M-2012.md) | 2012-01-18 | Pérez Zeledón | Ausencias injustificadas | Rechazo de plano | Pleno |
-| [8184-M-2011](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%208184-M-2011.md) | 2011-12-16 | Goicoechea | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
-| [6673-M-2011](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%206673-M-2011.md) | 2011-11-01 | Atenas | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
-| [1652-M-2011](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201652-M-2011.md) | 2011-03-23 | Osa | Denuncia de parte por faltas en el cargo | Archivo | Pleno |
-| [6179-M-2010](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%206179-M-2010.md) | 2010-09-27 | Alajuela | Cambio de domicilio | Archivo | Pleno |
-| [6061-M-2010](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%206061-M-2010.md) | 2010-09-13 | Alajuela | Condena penal o inhabilitación | Se cancela la credencial | Pleno |
-| [3412-M-2010](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%203412-M-2010.md) | 2010-05-07 | Curridabat | Denuncia de parte por faltas en el cargo | Rechazo de plano | Pleno |
-| [2147-M-2010](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202147-M-2010.md) | 2010-04-05 | Abangares | Otra causal | Designación o sustitución | Pleno |
-| [3907-M-2009](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%203907-M-2009.md) | 2009-08-18 | Pococí | Otra causal | Designación o sustitución | Pleno |
-| [3769-M-2009](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%203769-M-2009.md) | 2009-08-10 | Talamanca | Otra causal | Designación o sustitución | Pleno |
-| [1114-M-2009](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201114-M-2009.md) | 2009-03-05 | Tibás | Gestión de la Procuraduría de la Ética Pública | Archivo | Pleno |
-| [3896-M-2008](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%203896-M-2008.md) | 2008-11-05 | Osa | Gestión de la Procuraduría de la Ética Pública | Archivo | Pleno |
-| [3544-M-2008](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%203544-M-2008.md) | 2008-10-09 | Alajuela | Ausencias injustificadas | Archivo | Pleno |
-| [2259-M-2007](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202259-M-2007.md) | 2007-09-05 | Nicoya | Otra causal | Remisión a otra autoridad | Pleno |
-| [1582-M-2007](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201582-M-2007.md) | 2007-07-10 | Palmares | Renuncia | Archivo | Pleno |
-| [0467-M-2007](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200467-M-2007.md) | 2007-02-26 | Carrillo | Denuncia de parte por faltas en el cargo | Archivo | Pleno |
-| [0430-M-2007](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200430-M-2007.md) | 2007-02-09 | Tibás | Otra causal | Archivo | Pleno |
-| [0317-M-2007](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200317-M-2007.md) | 2007-01-31 | Santa Cruz | Renuncia | Archivo | Pleno |
-| [0275-M-2007](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200275-M-2007.md) | 2007-01-22 | Escazú | Renuncia | Se cancela la credencial | Pleno |
-| [0060-M-2007](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200060-M-2007.md) | 2007-01-05 | Tarrazú | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
-| [3206-M-2006](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%203206-M-2006.md) | 2006-10-06 | Nicoya | Denuncia de parte por faltas en el cargo | Archivo | Pleno |
-| [2405-M-2006](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202405-M-2006.md) | 2006-08-17 | Limón | Otra causal | Designación o sustitución | Pleno |
-| [2324-M-2006](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202324-M-2006.md) | 2006-08-04 | Flores | Denuncia de parte por faltas en el cargo | Designación o sustitución | Pleno |
-| [2285-M-2006](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202285-M-2006.md) | 2006-08-03 | Tibás | Faltas a la probidad (gestión de la Contraloría) | Archivo | Pleno |
-| [1896-M-2006](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201896-M-2006.md) | 2006-06-21 | Golfito | Denuncia de parte por faltas en el cargo | Archivo | Pleno |
-| [1600-M-2006](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201600-M-2006.md) | 2006-05-17 | Oreamuno | Denuncia de parte por faltas en el cargo | Rechazo de plano | Pleno |
-| [1532-M-2006](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201532-M-2006.md) | 2006-05-11 | Golfito | Denuncia de parte por faltas en el cargo | Archivo | Pleno |
-| [1343-M-2006](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201343-M-2006.md) | 2006-04-21 | Escazú | Faltas a la probidad (gestión de la Contraloría) | Archivo | Pleno |
-| [1302-M-2006](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201302-M-2006.md) | 2006-04-06 | Golfito | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
-| [1296-M-2006](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201296-M-2006.md) | 2006-04-06 | Osa | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
-| [1276-M-2006](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201276-M-2006.md) | 2006-04-05 | Nicoya | Otra causal | Se cancela la credencial | Pleno |
-| [0337-M-2006](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200337-M-2006.md) | 2006-01-31 | Orotina | Ausencias injustificadas | Otro | Pleno |
-| [2157-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202157-M-2005.md) | 2005-09-08 | Tibás | Denuncia de parte por faltas en el cargo | Designación o sustitución | Pleno |
-| [1827-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201827-M-2005.md) | 2005-08-04 | Moravia | Faltas a la probidad (gestión de la Contraloría) | Otro | Pleno |
-| [1773-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201773-M-2005.md) | 2005-07-28 | Tarrazú | Ausencias injustificadas | Rechazada | Pleno |
-| [1754-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201754-M-2005.md) | 2005-07-27 | Carrillo | Faltas a la probidad (gestión de la Contraloría) | Otro | Pleno |
-| [1575-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201575-M-2005.md) | 2005-07-05 | Escazú | Otra causal | Remisión a otra autoridad | Pleno |
-| [1034-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201034-M-2005.md) | 2005-05-12 | La Unión | Ausencias injustificadas | Rechazada | Pleno |
-| [0734-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200734-M-2005.md) | 2005-04-13 | Santa Cruz | Otra causal | Remisión a otra autoridad | Pleno |
-| [0715-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200715-M-2005.md) | 2005-04-06 | Moravia | Denuncia de parte por faltas en el cargo | Rechazo de plano | Pleno |
-| [0654-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200654-M-2005.md) | 2005-03-30 | Palmares | Ausencias injustificadas | Rechazada | Pleno |
-| [0452-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200452-M-2005.md) | 2005-02-23 | Santa Ana | Renuncia | Rechazo de plano | Pleno |
-| [0395-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200395-M-2005.md) | 2005-02-17 | Matina | Otra causal | Remisión a otra autoridad | Pleno |
-| [0342-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200342-M-2005.md) | 2005-02-10 | Santa Ana | Renuncia | Sin lugar | Pleno |
-| [0093-M-2005](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200093-M-2005.md) | 2005-01-13 | Golfito | Otra causal | Remisión a otra autoridad | Pleno |
-| [2396-M-2004](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202396-M-2004.md) | 2004-09-16 | Golfito | Denuncia de parte por faltas en el cargo | Otro | Pleno |
-| [2240-M-2004](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%202240-M-2004.md) | 2004-08-26 | Santa Cruz | Otra causal | Rechazada | Pleno |
-| [1982-M-2004](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%201982-M-2004.md) | 2004-08-10 | Golfito | Condena penal o inhabilitación | Se cancela la credencial | Pleno |
-| [0185-M-2007](Cancelación%20de%20credenciales/Alcaldías/Resolución%20TSE%200185-M-2007.md) |  | Oreamuno | Otra causal | Se cancela la credencial | Pleno |
-
-### Concejos de distrito
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [9169-M-2026](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%209169-M-2026.md) | 2026-10-06 | Barva | Renuncia | Se cancela la credencial | Pleno |
-| [7683-M-2026](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%207683-M-2026.md) | 2026-08-19 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
-| [5893-M-2026](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%205893-M-2026.md) | 2026-07-09 | Vázquez de Coronado | Renuncia | Archivo | Pleno |
-| [5471-M-2026](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%205471-M-2026.md) | 2026-06-30 | Escazú | Renuncia | Se cancela la credencial | Pleno |
-| [8107-M-2025](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%208107-M-2025.md) | 2025-11-18 | San Carlos | Ausencias injustificadas | Se cancela la credencial | Pleno |
-| [8055-M-2024](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%208055-M-2024.md) | 2024-11-01 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
-| [5887-M-2024](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%205887-M-2024.md) | 2024-08-13 | Alajuelita | Renuncia | Se cancela la credencial | Pleno |
-| [5781-M-2020](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%205781-M-2020.md) | 2020-10-26 | Upala | Ausencias injustificadas | Se cancela la credencial | Pleno |
-| [5684-M-2020](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%205684-M-2020.md) | 2020-10-15 | Upala | Ausencias injustificadas | Se cancela la credencial | Pleno |
-| [3047-M-2020](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%203047-M-2020.md) | 2020-06-18 | Aserrí | Renuncia | Se cancela la credencial | Pleno |
-| [2925-M-2020](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%202925-M-2020.md) | 2020-06-16 | San Rafael | Renuncia | Se cancela la credencial | Pleno |
-| [3704-M-SE-2018](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%203704-M-SE-2018.md) | 2018-06-20 | Lepanto | Denuncia de parte por faltas en el cargo | Rechazada | Sección Especializada |
-| [4682-M-2013](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%204682-M-2013.md) | 2013-10-22 | Lepanto | Ausencias injustificadas | Se cancela la credencial | Pleno |
-| [2430-M-2013](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%202430-M-2013.md) | 2013-05-15 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
-| [2885-M-2012](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%202885-M-2012.md) | 2012-04-13 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
-| [0254-M-2012](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%200254-M-2012.md) | 2012-01-17 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
-| [8147-M-2011](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%208147-M-2011.md) | 2011-12-14 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
-| [4889-M-2011](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%204889-M-2011.md) | 2011-09-21 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
-| [2457-M-2011](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%202457-M-2011.md) | 2011-05-23 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
-| [2230-M-2011](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%202230-M-2011.md) | 2011-05-06 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
-| [2125-M-2011](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%202125-M-2011.md) | 2011-04-27 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
-| [2079-M-2011](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%202079-M-2011.md) | 2011-04-15 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
-| [0324-M-2010](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%200324-M-2010.md) | 2010-01-22 | Escazú | Renuncia | Se cancela la credencial | Pleno |
-| [5787-M-2009](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%205787-M-2009.md) | 2009-12-23 | Escazú | Renuncia | Se cancela la credencial | Pleno |
-| [2492-M-2009](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%202492-M-2009.md) | 2009-05-28 | Escazú | Renuncia | Se cancela la credencial | Pleno |
-| [2259-M-2009](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%202259-M-2009.md) | 2009-05-18 | Goicoechea | Cambio de domicilio | Se cancela la credencial | Pleno |
-| [1896-M-2009](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%201896-M-2009.md) | 2009-05-04 | Escazú | Renuncia | Se cancela la credencial | Pleno |
-| [0448-M-2007](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%200448-M-2007.md) | 2007-02-16 | Escazú | Renuncia | Archivo | Pleno |
-| [2161-M-2006](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%202161-M-2006.md) | 2006-07-20 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
-| [2132-M-2006](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%202132-M-2006.md) | 2006-07-18 | Monteverde | Denuncia de parte por faltas en el cargo | Archivo | Pleno |
-| [1890-M-2006](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%201890-M-2006.md) | 2006-06-20 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
-| [1790-M-2004](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%201790-M-2004.md) | 2004-07-15 | Goicoechea | Renuncia | Archivo | Pleno |
-| [1193-M-2004](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%201193-M-2004.md) | 2004-05-18 | Montes de Oca | Renuncia | Se cancela la credencial | Pleno |
-| [2274-M-2003](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%202274-M-2003.md) | 2003-09-30 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
-| [2040-M-2003](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%202040-M-2003.md) | 2003-09-08 | San Mateo | Renuncia | Se cancela la credencial | Pleno |
-| [1603-M-2003](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%201603-M-2003.md) | 2003-07-28 | Goicoechea | Ausencias injustificadas | Rechazo de plano | Pleno |
-| [1403-M-2003](Cancelación%20de%20credenciales/Concejos%20de%20distrito/Resolución%20TSE%201403-M-2003.md) | 2003-07-04 | Corredores | Cambio de domicilio | Sin lugar | Pleno |
-
-### Intendencias
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [6311-M-2026](Cancelación%20de%20credenciales/Intendencias/Resolución%20TSE%206311-M-2026.md) | 2026-07-22 | Peñas Blancas | Ausencias injustificadas | Se cancela la credencial | Pleno |
-
-### Regidurías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [10008-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%2010008-M-2026.md) | 2026-11-10 | Coto Brus | Renuncia | Se cancela la credencial | Pleno |
-| [9789-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%209789-M-2026.md) | 2026-11-06 | Coto Brus | Renuncia | Se cancela la credencial | Pleno |
-| [9188-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%209188-M-2026.md) | 2026-10-07 | San Mateo | Renuncia | Se cancela la credencial | Pleno |
-| [9162-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%209162-M-2026.md) | 2026-10-06 | Coto Brus | Ausencias injustificadas | Se cancela la credencial | Pleno |
-| [8914-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%208914-M-2026.md) | 2026-09-21 | Buenos Aires | Ausencias injustificadas | Se cancela la credencial | Pleno |
-| [8837-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%208837-M-2026.md) | 2026-09-21 | Vázquez de Coronado | Renuncia | Se cancela la credencial | Pleno |
-| [8838-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%208838-M-2026.md) | 2026-09-21 | Dota | Renuncia | Se cancela la credencial | Pleno |
-| [8604-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%208604-M-2026.md) | 2026-09-18 | Santa Bárbara | Renuncia | Se cancela la credencial | Pleno |
-| [8257-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%208257-M-2026.md) | 2026-09-16 | Nandayure | Renuncia | Se cancela la credencial | Pleno |
-| [8223-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%208223-M-2026.md) | 2026-09-08 | San Mateo | Ausencias injustificadas | Se cancela la credencial | Pleno |
-| [8222-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%208222-M-2026.md) | 2026-09-08 | Hojancha | Ausencias injustificadas | Se cancela la credencial | Pleno |
-| [7929-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%207929-M-2026.md) | 2026-08-25 | Guatuso | Ausencias injustificadas | Se cancela la credencial | Pleno |
-| [7924-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%207924-M-2026.md) | 2026-08-24 | Sarchí | Renuncia | Se cancela la credencial | Pleno |
-| [7357-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%207357-M-2026.md) | 2026-08-13 | Tarrazú | Ausencias injustificadas | Se cancela la credencial | Pleno |
-| [7114-M-SE-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%207114-M-SE-2026.md) | 2026-08-11 | Limón | Faltas a la probidad (gestión de la Contraloría) | Rechazada | Sección Especializada |
-| [7115-M-SE-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%207115-M-SE-2026.md) | 2026-08-11 | Puntarenas | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
-| [5720-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205720-M-2026.md) | 2026-07-07 | Puriscal | Renuncia | Se cancela la credencial | Pleno |
-| [5722-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205722-M-2026.md) | 2026-07-07 | Monteverde | Renuncia | Se cancela la credencial | Pleno |
-| [5724-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205724-M-2026.md) | 2026-07-07 | Nandayure | Renuncia | Se cancela la credencial | Pleno |
-| [5473-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205473-M-2026.md) | 2026-07-01 | Bagaces | Renuncia | Se cancela la credencial | Pleno |
-| [5125-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205125-M-2026.md) | 2026-06-23 | Puntarenas | Renuncia | Se cancela la credencial | Pleno |
-| [4862-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%204862-M-2026.md) | 2026-06-12 | Monteverde | Renuncia | Se cancela la credencial | Pleno |
-| [4614-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%204614-M-2026.md) | 2026-06-08 | Puriscal | Renuncia | Se cancela la credencial | Pleno |
-| [3778-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203778-M-2026.md) | 2026-05-28 | Turrubares | Renuncia | Se cancela la credencial | Pleno |
-| [3776-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203776-M-2026.md) | 2026-05-28 | Guácimo | Ausencias injustificadas | Se cancela la credencial | Pleno |
-| [3394-M-SE-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203394-M-SE-2026.md) | 2026-04-29 | San Ramón | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
-| [3019-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203019-M-2026.md) | 2026-04-14 | Puntarenas | Renuncia | Se cancela la credencial | Pleno |
-| [2874-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202874-M-2026.md) | 2026-04-09 | San José | Elección a otro cargo | Se cancela la credencial | Pleno |
-| [2867-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202867-M-2026.md) | 2026-04-09 | Alajuela | Elección a otro cargo | Se cancela la credencial | Pleno |
-| [2864-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202864-M-2026.md) | 2026-04-08 | Coto Brus | Elección a otro cargo | Se cancela la credencial | Pleno |
-| [2654-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202654-M-2026.md) | 2026-04-06 | Goicoechea | Elección a otro cargo | Se cancela la credencial | Pleno |
-| [2356-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202356-M-2026.md) | 2026-03-19 | Guatuso | Ausencias injustificadas | Se cancela la credencial | Pleno |
-| [2245-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202245-M-2026.md) | 2026-03-17 | Abangares | Renuncia | Se cancela la credencial | Pleno |
-| [2145-M-SE-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202145-M-SE-2026.md) | 2026-03-12 | Desamparados | Renuncia | Archivo | Sección Especializada |
-| [2140-M-SE-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202140-M-SE-2026.md) | 2026-03-12 | Turrialba | Denuncia de parte por faltas en el cargo | Sin lugar | Sección Especializada |
-| [1564-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201564-M-2026.md) | 2026-02-19 | Guatuso | Renuncia | Se cancela la credencial | Pleno |
-| [0956-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200956-M-2026.md) | 2026-02-06 | Jiménez | Renuncia | Se cancela la credencial | Pleno |
-| [0950-M-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200950-M-2026.md) | 2026-02-05 | Nicoya | Renuncia | Se cancela la credencial | Pleno |
-| [0552-M-SE-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200552-M-SE-2026.md) | 2026-01-23 | Flores | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
-| [0512-M-SE-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200512-M-SE-2026.md) | 2026-01-23 | Alajuelita | Denuncia de parte por faltas en el cargo | Rechazada | Sección Especializada |
-| [0549-M-SE-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200549-M-SE-2026.md) | 2026-01-23 | Grecia | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
-| [6431-M-SE-2025](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%206431-M-SE-2025.md) | 2025-09-30 | Garabito | Ausencias injustificadas | Rechazada | Sección Especializada |
-| [3913-M-2025](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203913-M-2025.md) | 2025-06-04 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
-| [8997-M-2024](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%208997-M-2024.md) | 2024-12-02 | Buenos Aires | Renuncia | Se cancela la credencial | Pleno |
-| [8374-M-2024](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%208374-M-2024.md) | 2024-11-12 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
-| [7117-M-SE-2024](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%207117-M-SE-2024.md) | 2024-09-20 | Flores | Gestión de la Procuraduría de la Ética Pública | Sin lugar | Sección Especializada |
-| [2816-M-2024](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202816-M-2024.md) | 2024-04-08 | Vázquez de Coronado | Renuncia | Se cancela la credencial | Pleno |
-| [2818-M-2024](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202818-M-2024.md) | 2024-04-08 | Naranjo | Renuncia | Se cancela la credencial | Pleno |
-| [2783-M-2024](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202783-M-2024.md) | 2024-04-04 | Mora | Renuncia | Se cancela la credencial | Pleno |
-| [2748-M-2024](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202748-M-2024.md) | 2024-04-03 | Nicoya | Renuncia | Se cancela la credencial | Pleno |
-| [2520-M-2024](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202520-M-2024.md) | 2024-03-19 | Limón | Renuncia | Se cancela la credencial | Pleno |
-| [8867-M-2023](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%208867-M-2023.md) | 2023-10-30 | Pococí | Ausencias injustificadas | Rechazo de plano | Pleno |
-| [5992-M-SE-2023](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205992-M-SE-2023.md) | 2023-07-14 | Alajuela | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
-| [5848-M-2020](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205848-M-2020.md) | 2020-10-30 | Guácimo | Renuncia | Se cancela la credencial | Pleno |
-| [5597-M-2020](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205597-M-2020.md) | 2020-10-13 | San José | Faltas a la probidad (gestión de la Contraloría) | Archivo | Pleno |
-| [5607-M-2020](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205607-M-2020.md) | 2020-10-13 | Quepos | Fallecimiento | Se cancela la credencial | Pleno |
-| [5620-M-2020](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205620-M-2020.md) | 2020-10-13 | Siquirres | Gestión de la Procuraduría de la Ética Pública | Archivo | Pleno |
-| [5608-M-2020](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205608-M-2020.md) | 2020-10-13 | Upala | Ausencias injustificadas | Se cancela la credencial | Pleno |
-| [7387-M-2019](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%207387-M-2019.md) | 2019-10-24 | Flores | Renuncia | Se cancela la credencial | Pleno |
-| [6093-M-2019](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%206093-M-2019.md) | 2019-09-17 | Flores | Renuncia | Se cancela la credencial | Pleno |
-| [3783-M-SE-2019](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203783-M-SE-2019.md) | 2019-06-10 | Desamparados | Ausencias injustificadas | Rechazo de plano | Sección Especializada |
-| [1787-M-SE-2019](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201787-M-SE-2019.md) | 2019-03-01 | La Unión | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
-| [7062-M-SE-2018](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%207062-M-SE-2018.md) | 2018-10-19 | San José | Faltas a la probidad (gestión de la Contraloría) | Sin lugar | Sección Especializada |
-| [2615-M-SE-2018](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202615-M-SE-2018.md) | 2018-05-09 | Montes de Oca | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
-| [1465-M-2018](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201465-M-2018.md) | 2018-03-08 | Santa Bárbara | Renuncia | Se cancela la credencial | Pleno |
-| [1319-M-SE-2018](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201319-M-SE-2018.md) | 2018-03-02 | Puntarenas | Incompatibilidad o prohibición | Rechazada | Sección Especializada |
-| [4692-M-SE-2017](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%204692-M-SE-2017.md) | 2017-07-28 | Buenos Aires | Faltas a la probidad (gestión de la Contraloría) | Archivo | Sección Especializada |
-| [4578-M-SE-2017](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%204578-M-SE-2017.md) | 2017-07-26 | Vázquez de Coronado | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
-| [1938-M-SE-2017](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201938-M-SE-2017.md) | 2017-03-20 | Santa Ana | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Sección Especializada |
-| [8376-M-2016](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%208376-M-2016.md) | 2016-12-16 | Aserrí | Renuncia | Se cancela la credencial | Pleno |
-| [5220-M-SE-2016](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205220-M-SE-2016.md) | 2016-08-12 | Vázquez de Coronado | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
-| [2408-M-2015](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202408-M-2015.md) | 2015-05-27 | Abangares | Ausencias injustificadas | Se cancela la credencial | Pleno |
-| [0921-M-2015](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200921-M-2015.md) | 2015-02-19 | Esparza | Faltas a la probidad (gestión de la Contraloría) | Archivo | Pleno |
-| [3591-M-2014](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203591-M-2014.md) | 2014-09-23 | Santa Bárbara | Renuncia | Se cancela la credencial | Pleno |
-| [0648-M-2014](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200648-M-2014.md) | 2014-02-21 | Moravia | Cambio de domicilio | Se cancela la credencial | Pleno |
-| [4760-M-2013](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%204760-M-2013.md) | 2013-10-29 | Guácimo | Renuncia | Se cancela la credencial | Pleno |
-| [4569-M-2013](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%204569-M-2013.md) | 2013-10-15 | Tibás | Gestión de la Procuraduría de la Ética Pública | Archivo | Pleno |
-| [4504-M-2013](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%204504-M-2013.md) | 2013-10-09 | Guácimo | Renuncia | Se cancela la credencial | Pleno |
-| [4089-M-2013](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%204089-M-2013.md) | 2013-09-16 | San Ramón | Renuncia | Se cancela la credencial | Pleno |
-| [3292-M-2013](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203292-M-2013.md) | 2013-07-15 | Jiménez | Ausencias injustificadas | Se cancela la credencial | Pleno |
-| [2647-M-2013](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202647-M-2013.md) | 2013-05-30 | Oreamuno | Renuncia | Se cancela la credencial | Pleno |
-| [5415-M-2012](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205415-M-2012.md) | 2012-07-20 | Goicoechea | Denuncia de parte por faltas en el cargo | Rechazo de plano | Pleno |
-| [3955-M-2012](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203955-M-2012.md) | 2012-05-24 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
-| [3951-M-2012](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203951-M-2012.md) | 2012-05-24 | Limón | Faltas a la probidad (gestión de la Contraloría) | Archivo | Pleno |
-| [7992-M-2011](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%207992-M-2011.md) | 2011-12-07 | Oreamuno | Cambio de domicilio | Se cancela la credencial | Pleno |
-| [1681-M-2011](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201681-M-2011.md) | 2011-03-25 | Pococí | Incompatibilidad o prohibición | Rechazo de plano | Pleno |
-| [4968-M-2010](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%204968-M-2010.md) | 2010-07-16 | Garabito | Renuncia | Se cancela la credencial | Pleno |
-| [3836-M-2010](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203836-M-2010.md) | 2010-05-21 | Curridabat | Cambio de domicilio | Archivo | Pleno |
-| [3672-M-2010](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203672-M-2010.md) | 2010-05-13 | Siquirres | Otra causal | Archivo | Pleno |
-| [0544-M-2010](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200544-M-2010.md) | 2010-01-29 | La Unión | Ausencias injustificadas | Archivo | Pleno |
-| [4490-M-2009](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%204490-M-2009.md) | 2009-10-01 | Palmares | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
-| [4386-M-2009](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%204386-M-2009.md) | 2009-09-23 | Talamanca | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
-| [2354-M-2009](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202354-M-2009.md) | 2009-05-22 | Tibás | Gestión de la Procuraduría de la Ética Pública | Archivo | Pleno |
-| [2191-M-2009](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202191-M-2009.md) | 2009-05-14 | Tilarán | Faltas a la probidad (gestión de la Contraloría) | Archivo | Pleno |
-| [0787-M-2009](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200787-M-2009.md) | 2009-02-06 | Vázquez de Coronado | Ausencias injustificadas | Se cancela la credencial | Pleno |
-| [0364-M-2009](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200364-M-2009.md) | 2009-01-16 | San Carlos | Ausencias injustificadas | Se cancela la credencial | Pleno |
-| [3912-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203912-M-2008.md) | 2008-11-11 | Golfito | Renuncia | Archivo | Pleno |
-| [3388-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203388-M-2008.md) | 2008-09-29 | Tibás | Denuncia de parte por faltas en el cargo | Rechazo de plano | Pleno |
-| [3263-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203263-M-2008.md) | 2008-09-19 | León Cortés | Renuncia | Se cancela la credencial | Pleno |
-| [2428-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202428-M-2008.md) | 2008-07-16 | Santa Cruz | Faltas a la probidad (gestión de la Contraloría) | Remisión a otra autoridad | Pleno |
-| [2204-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202204-M-2008.md) | 2008-06-19 | Matina | Faltas a la probidad (gestión de la Contraloría) | Rechazo de plano | Pleno |
-| [1525-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201525-M-2008.md) | 2008-04-28 | San Ramón | Fallecimiento | Se cancela la credencial | Pleno |
-| [1475-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201475-M-2008.md) | 2008-04-25 | Turrialba | Denuncia de parte por faltas en el cargo | Remisión a otra autoridad | Pleno |
-| [1212-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201212-M-2008.md) | 2008-04-11 | San Carlos | Incompatibilidad o prohibición | Archivo | Pleno |
-| [1149-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201149-M-2008.md) | 2008-04-09 | Alajuela | Faltas a la probidad (gestión de la Contraloría) | Remisión a otra autoridad | Pleno |
-| [0989-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200989-M-2008.md) | 2008-03-14 | San Mateo | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
-| [0927-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200927-M-2008.md) | 2008-03-10 | San Mateo | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
-| [0713-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200713-M-2008.md) | 2008-02-22 | Tibás | Gestión de la Procuraduría de la Ética Pública | Remisión a otra autoridad | Pleno |
-| [0408-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200408-M-2008.md) | 2008-02-08 | Paraíso | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
-| [0326-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200326-M-2008.md) | 2008-02-01 | Tibás | Renuncia | Archivo | Pleno |
-| [0289-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200289-M-2008.md) | 2008-01-25 | Palmares | Renuncia | Remisión a otra autoridad | Pleno |
-| [0115-M-2008](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200115-M-2008.md) | 2008-01-15 | Paraíso | Faltas a la probidad (gestión de la Contraloría) | Otro | Pleno |
-| [3509-M-2007](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203509-M-2007.md) | 2007-12-21 | Alajuela | Faltas a la probidad (gestión de la Contraloría) | Otro | Pleno |
-| [3393-M-2007](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203393-M-2007.md) | 2007-12-10 | San José | Ausencias injustificadas | Rechazo de plano | Pleno |
-| [2800-M-2007](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202800-M-2007.md) | 2007-10-10 | Moravia | Renuncia | Se cancela la credencial | Pleno |
-| [1930-M-2007](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201930-M-2007.md) | 2007-08-09 | Vázquez de Coronado | Ausencias injustificadas | Archivo | Pleno |
-| [0801-M-2007](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200801-M-2007.md) | 2007-04-17 | Escazú | Renuncia | Se cancela la credencial | Pleno |
-| [2320-M-2006](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202320-M-2006.md) | 2006-08-04 | San Carlos | Renuncia | Archivo | Pleno |
-| [2027-M-2006](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202027-M-2006.md) | 2006-07-04 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
-| [1599-M-2006](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201599-M-2006.md) | 2006-05-17 | Osa | Faltas a la probidad (gestión de la Contraloría) | Archivo | Pleno |
-| [1528-M-2006](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201528-M-2006.md) | 2006-05-11 | Escazú | Ausencias injustificadas | Archivo | Pleno |
-| [1540-M-2006](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201540-M-2006.md) | 2006-05-11 | Puntarenas | Otra causal | Archivo | Pleno |
-| [1538-M-2006](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201538-M-2006.md) | 2006-05-11 | Montes de Oca | Faltas a la probidad (gestión de la Contraloría) | Archivo | Pleno |
-| [1539-M-2006](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201539-M-2006.md) | 2006-05-11 | Garabito | Otra causal | Archivo | Pleno |
-| [1469-M-2005](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201469-M-2005.md) | 2005-06-24 | Tibás | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
-| [0856-M-2005](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200856-M-2005.md) | 2005-04-25 | Curridabat | Denuncia de parte por faltas en el cargo | Remisión a otra autoridad | Pleno |
-| [0474-M-2005](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200474-M-2005.md) | 2005-02-24 | Nandayure | Renuncia | Se cancela la credencial | Pleno |
-| [0404-M-2005](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200404-M-2005.md) | 2005-02-17 | San Pablo | Renuncia | Se cancela la credencial | Pleno |
-| [0092-M-2005](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200092-M-2005.md) | 2005-01-13 | Coto Brus | Renuncia | Se cancela la credencial | Pleno |
-| [0052-M-2005](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200052-M-2005.md) | 2005-01-07 | Palmares | Renuncia | Se cancela la credencial | Pleno |
-| [0036-M-2005](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200036-M-2005.md) | 2005-01-06 | Nandayure | Ausencias injustificadas | Se cancela la credencial | Pleno |
-| [3076-M-2004](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203076-M-2004.md) | 2004-12-02 | Orotina | Renuncia | Se cancela la credencial | Pleno |
-| [2932-M-2004](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202932-M-2004.md) | 2004-11-15 | Pococí | Faltas a la probidad (gestión de la Contraloría) | Remisión a otra autoridad | Pleno |
-| [2891-M-2004](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202891-M-2004.md) | 2004-11-08 | Belén | Renuncia | Se cancela la credencial | Pleno |
-| [2711-M-2004](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202711-M-2004.md) | 2004-10-19 | San Carlos | Ausencias injustificadas | Se cancela la credencial | Pleno |
-| [1875-M-2004](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201875-M-2004.md) | 2004-07-20 | Sarapiquí | Renuncia | Se cancela la credencial | Pleno |
-| [1660-M-2004](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201660-M-2004.md) | 2004-07-02 | Mora | Renuncia | Se cancela la credencial | Pleno |
-| [1402-M-2003](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201402-M-2003.md) | 2003-07-04 | Talamanca | Ausencias injustificadas | Sin lugar | Pleno |
-| [2014-M-2002](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202014-M-2002.md) | 2002-10-31 | Garabito | Otra causal | Archivo | Pleno |
-| [1987-M-2002](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201987-M-2002.md) | 2002-10-29 | Desamparados | Renuncia | Se cancela la credencial | Pleno |
-| [1751-M-2002](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201751-M-2002.md) | 2002-09-23 | Guácimo | Fallecimiento | Se cancela la credencial | Pleno |
-| [1318-M-2002](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201318-M-2002.md) | 2002-07-18 | Escazú | Renuncia | Se cancela la credencial | Pleno |
-| [0001-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200001-M-2001.md) | 2001-12-05 | Vázquez de Coronado | Ausencias injustificadas | Se cancela la credencial | Pleno |
-| [1701-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201701-M-2001.md) | 2001-08-17 | Puntarenas | Faltas a la probidad (gestión de la Contraloría) | Rechazo de plano | Pleno |
-| [1133-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201133-M-2001.md) | 2001-05-25 | Tibás | Cambio de domicilio | Rechazada | Pleno |
-| [0772-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200772-M-2001.md) | 2001-03-23 | Curridabat | Renuncia | Otro | Pleno |
-| [0006-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200006-M-2001.md) | 2001-02-23 | Quepos | Faltas a la probidad (gestión de la Contraloría) | Otro | Pleno |
-| [0211-M-2001](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200211-M-2001.md) | 2001-01-16 | Osa | Cambio de domicilio | Otro | Pleno |
-| [1179-E-2000](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201179-E-2000.md) | 2000-05-30 | Heredia | Denuncia de parte por faltas en el cargo | Otro | Pleno |
-| [0367-M-2000](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200367-M-2000.md) | 2000-03-08 | Vázquez de Coronado | Ausencias injustificadas | Se cancela la credencial | Pleno |
-| [2629-1999](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202629-1999.md) | 1999-12-08 | Heredia | Denuncia de parte por faltas en el cargo | Remisión a otra autoridad | Pleno |
-| [2589-1999](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202589-1999.md) | 1999-12-01 | Santa Bárbara | Ausencias injustificadas | Rechazo de plano | Pleno |
-| [2592-1999](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202592-1999.md) | 1999-12-01 | Nandayure | Denuncia de parte por faltas en el cargo | Remisión a otra autoridad | Pleno |
-| [2297-1999](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202297-1999.md) | 1999-11-11 | Parrita | Denuncia de parte por faltas en el cargo | Otro | Pleno |
-| [2026-1999](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%202026-1999.md) | 1999-10-13 | Curridabat | Otra causal | Remisión a otra autoridad | Pleno |
-| [1617-1999](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201617-1999.md) | 1999-08-17 | Vázquez de Coronado | Renuncia | Se cancela la credencial | Pleno |
-| [0633-1998](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200633-1998.md) | 1998-05-25 | Buenos Aires | Faltas a la probidad (gestión de la Contraloría) | Rechazada | Pleno |
-| [0487-1998](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200487-1998.md) | 1998-05-04 | Abangares | Faltas a la probidad (gestión de la Contraloría) | Rechazada | Pleno |
-| [0464-1998](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200464-1998.md) | 1998-04-21 | Siquirres | Otra causal | Se cancela la credencial | Pleno |
-| [0838-1997](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200838-1997.md) | 1997-07-28 | Vázquez de Coronado | Ausencias injustificadas | Se cancela la credencial | Pleno |
-| [0623-1997](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200623-1997.md) | 1997-05-07 |  | Denuncia de parte por faltas en el cargo | Se cancela la credencial | Pleno |
-| [1304-1996](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%201304-1996.md) | 1996-11-29 | Montes de Oca | Faltas a la probidad (gestión de la Contraloría) | Se cancela la credencial | Pleno |
-| [3056-M-SE-2019](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%203056-M-SE-2019.md) |  | Vázquez de Coronado | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
-| [0808-1997](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%200808-1997.md) |  | Vázquez de Coronado | Cambio de domicilio | Se cancela la credencial | Pleno |
-| [5708-M-SE-2026](Cancelación%20de%20credenciales/Regidurías/Resolución%20TSE%205708-M-SE-2026.md) |  | Cañas | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
-
-### Sindicaturas
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [9773-M-2026](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%209773-M-2026.md) | 2026-10-30 | Goicoechea | Fallecimiento | Se cancela la credencial | Pleno |
-| [8419-M-2026](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%208419-M-2026.md) | 2026-09-17 | Pococí | Fallecimiento | Se cancela la credencial | Pleno |
-| [4891-M-SE-2026](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%204891-M-SE-2026.md) | 2026-06-16 |  | Denuncia de parte por faltas en el cargo | Rechazo de plano | Sección Especializada |
-| [1208-M-2026](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%201208-M-2026.md) | 2026-02-13 | Desamparados | Renuncia | Se cancela la credencial | Pleno |
-| [4262-M-SE-2025](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%204262-M-SE-2025.md) | 2025-06-25 | La Unión | Incompatibilidad o prohibición | Archivo | Sección Especializada |
-| [1985-M-2025](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%201985-M-2025.md) | 2025-03-24 | Cartago | Ausencias injustificadas | Rechazo de plano | Pleno |
-| [0376-M-2023](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%200376-M-2023.md) | 2023-01-17 | Nicoya | Ausencias injustificadas | Rechazo de plano | Pleno |
-| [0530-M-2022](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%200530-M-2022.md) | 2022-01-24 | San Rafael | Ausencias injustificadas | Rechazo de plano | Pleno |
-| [5994-M-2020](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%205994-M-2020.md) | 2020-11-11 | Garabito | Renuncia | Se cancela la credencial | Pleno |
-| [5847-M-2020](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%205847-M-2020.md) | 2020-10-30 | San José | Fallecimiento | Se cancela la credencial | Pleno |
-| [5685-M-2020](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%205685-M-2020.md) | 2020-10-15 | Upala | Renuncia | Se cancela la credencial | Pleno |
-| [5261-M-2020](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%205261-M-2020.md) | 2020-09-18 | San Ramón | Renuncia | Se cancela la credencial | Pleno |
-| [5250-M-2020](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%205250-M-2020.md) | 2020-09-17 | Cóbano | Incompatibilidad o prohibición | Archivo | Pleno |
-| [2812-M-2020](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%202812-M-2020.md) | 2020-05-28 | Santa Bárbara | Renuncia | Se cancela la credencial | Pleno |
-| [2744-M-2020](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%202744-M-2020.md) | 2020-05-21 | Dota | Renuncia | Se cancela la credencial | Pleno |
-| [2563-M-2020](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%202563-M-2020.md) | 2020-05-04 | San Ramón | Renuncia | Archivo | Pleno |
-| [1825-M-2020](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%201825-M-2020.md) | 2020-03-12 | Alajuela | Renuncia | Se cancela la credencial | Pleno |
-| [8602-M-2019](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%208602-M-2019.md) | 2019-12-10 | Santa Cruz | Renuncia | Se cancela la credencial | Pleno |
-| [7386-M-2019](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%207386-M-2019.md) | 2019-10-24 | Heredia | Renuncia | Se cancela la credencial | Pleno |
-| [6516-M-2019](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%206516-M-2019.md) | 2019-09-30 | Grecia | Renuncia | Se cancela la credencial | Pleno |
-| [4919-M-2019](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%204919-M-2019.md) | 2019-07-30 | Tilarán | Renuncia | Se cancela la credencial | Pleno |
-| [4822-M-2019](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%204822-M-2019.md) | 2019-07-29 | Puntarenas | Renuncia | Se cancela la credencial | Pleno |
-| [4801-M-2019](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%204801-M-2019.md) | 2019-07-24 | Alajuela | Renuncia | Se cancela la credencial | Pleno |
-| [4703-M-2019](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%204703-M-2019.md) | 2019-07-19 | Desamparados | Fallecimiento | Se cancela la credencial | Pleno |
-| [3793-M-2019](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%203793-M-2019.md) | 2019-06-12 | Siquirres | Fallecimiento | Se cancela la credencial | Pleno |
-| [3675-M-2019](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%203675-M-2019.md) | 2019-06-05 | San José | Fallecimiento | Se cancela la credencial | Pleno |
-| [3199-M-2019](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%203199-M-2019.md) | 2019-05-21 | Cartago | Renuncia | Se cancela la credencial | Pleno |
-| [2256-M-2019](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%202256-M-2019.md) | 2019-03-25 | Garabito | Renuncia | Se cancela la credencial | Pleno |
-| [1935-M-2019](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%201935-M-2019.md) | 2019-03-08 | Jiménez | Renuncia | Se cancela la credencial | Pleno |
-| [2614-M-SE-2018](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%202614-M-SE-2018.md) | 2018-05-09 | San Ramón | Denuncia de parte por faltas en el cargo | Rechazada | Sección Especializada |
-| [5069-M-2014](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%205069-M-2014.md) | 2014-12-03 | Corredores | Faltas a la probidad (gestión de la Contraloría) | Archivo | Pleno |
-| [3884-M-2010](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%203884-M-2010.md) | 2010-05-25 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
-| [1011-M-2007](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%201011-M-2007.md) | 2007-05-08 | Vázquez de Coronado | Fallecimiento | Se cancela la credencial | Pleno |
-| [1998-M-2006](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%201998-M-2006.md) | 2006-06-27 | Vázquez de Coronado | Renuncia | Se cancela la credencial | Pleno |
-| [1809-M-2006](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%201809-M-2006.md) | 2006-06-06 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
-| [1810-M-2006](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%201810-M-2006.md) | 2006-06-06 | San Carlos | Renuncia | Se cancela la credencial | Pleno |
-| [1557-M-2004](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%201557-M-2004.md) | 2004-05-13 | Abangares | Renuncia | Se cancela la credencial | Pleno |
-| [2211-M-2003](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%202211-M-2003.md) | 2003-09-25 | Oreamuno | Renuncia | Se cancela la credencial | Pleno |
-| [0733-M-2003](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%200733-M-2003.md) | 2003-05-06 | Montes de Oca | Renuncia | Se cancela la credencial | Pleno |
-| [0643-1999](Cancelación%20de%20credenciales/Sindicaturas/Resolución%20TSE%200643-1999.md) | 1999-03-15 | Golfito | Otra causal | Sin lugar | Pleno |
-
-### Varios cargos
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [4012-E7-2015](Cancelación%20de%20credenciales/Varios%20cargos/Resolución%20TSE%204012-E7-2015.md) | 2015-07-28 |  | Faltas a la probidad (gestión de la Contraloría) | Rechazo de plano | Pleno |
-
-### Vicealcaldías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [6426-M-2026](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%206426-M-2026.md) | 2026-07-23 | Nicoya | Renuncia | Se cancela la credencial | Pleno |
-| [3775-M-2026](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%203775-M-2026.md) | 2026-05-28 | Turrubares | Renuncia | Se cancela la credencial | Pleno |
-| [2865-M-2026](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%202865-M-2026.md) | 2026-04-08 | San Carlos | Elección a otro cargo | Se cancela la credencial | Pleno |
-| [4335-M-SE-2018](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%204335-M-SE-2018.md) | 2018-07-16 | Nicoya | Denuncia de parte por faltas en el cargo | Rechazada | Sección Especializada |
-| [2103-M-2018](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%202103-M-2018.md) | 2018-04-06 | Grecia | Condena penal o inhabilitación | Se cancela la credencial | Pleno |
-| [8371-M-2016](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%208371-M-2016.md) | 2016-12-15 | Cartago | Renuncia | Se cancela la credencial | Pleno |
-| [7069-M-2015](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%207069-M-2015.md) | 2015-10-30 | Corredores | Renuncia | Se cancela la credencial | Pleno |
-| [2490-M-2015](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%202490-M-2015.md) | 2015-05-29 | Heredia | Faltas a la probidad (gestión de la Contraloría) | Archivo | Pleno |
-| [4675-M-2013](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%204675-M-2013.md) | 2013-10-22 | Tarrazú | Renuncia | Se cancela la credencial | Pleno |
-| [2633-M-2013](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%202633-M-2013.md) | 2013-05-30 | Coto Brus | Faltas a la probidad (gestión de la Contraloría) | Archivo | Pleno |
-| [2654-M-2011](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%202654-M-2011.md) | 2011-06-03 | León Cortés | Ausencias injustificadas | Rechazada | Pleno |
-| [2388-M-2011](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%202388-M-2011.md) | 2011-05-20 | San Isidro | Denuncia de parte por faltas en el cargo | Rechazo de plano | Pleno |
-| [2253-E6-2011](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%202253-E6-2011.md) | 2011-05-12 | Dota | Incompatibilidad o prohibición | Archivo | Pleno |
-| [5593-M-2009](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%205593-M-2009.md) | 2009-12-11 | Quepos | Renuncia | Se cancela la credencial | Pleno |
-| [2604-M-2008](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%202604-M-2008.md) | 2008-08-05 | Acosta | Otra causal | Se cancela la credencial | Pleno |
-| [2555-M-2005](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%202555-M-2005.md) | 2005-10-28 | Matina | Otra causal | Designación o sustitución | Pleno |
-| [8252-M-2026](Cancelación%20de%20credenciales/Vicealcaldías/Resolución%20TSE%208252-M-2026.md) |  | Carrillo | Renuncia | Se cancela la credencial | Pleno |
-
-## Paridad de género
-
-### Alcaldías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [9202-E8-2026](Paridad%20de%20género/Resolución%20TSE%209202-E8-2026.md) | 2026-10-09 |  | — | Variación de criterio | Pleno |
-| [10304-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010304-E3-2023.md) | 2023-12-20 | Montes de Oca | — | Con lugar | Pleno |
-| [10289-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010289-E3-2023.md) | 2023-12-15 | Desamparados | — | Sin lugar | Pleno |
-| [6252-E3-2023](Paridad%20de%20género/Resolución%20TSE%206252-E3-2023.md) | 2023-07-27 | Montes de Oro | — | Con lugar | Pleno |
-| [1330-E8-2023](Paridad%20de%20género/Resolución%20TSE%201330-E8-2023.md) | 2023-03-06 |  | — | Interpretación | Pleno |
-| [4131-E1-2020](Paridad%20de%20género/Resolución%20TSE%204131-E1-2020.md) | 2020-08-06 | El Guarco | — | Con lugar | Pleno |
-
-### Regidurías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [10283-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010283-E3-2023.md) | 2023-12-15 | San José | — | Sin lugar | Pleno |
-| [0439-E8-2023](Paridad%20de%20género/Resolución%20TSE%200439-E8-2023.md) | 2023-01-20 | Desamparados | — | Rechazo de plano | Pleno |
-
-### Sindicaturas
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [10281-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010281-E3-2023.md) | 2023-12-15 | Zarcero | — | Sin lugar | Pleno |
-| [10149-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010149-E3-2023.md) | 2023-12-13 | Belén | — | Con lugar | Pleno |
-
-### Varios cargos
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [9629-E3-2026](Paridad%20de%20género/Resolución%20TSE%209629-E3-2026.md) | 2026-10-21 | Corredores | — | Sin lugar | Pleno |
-| [9173-E3-2026](Paridad%20de%20género/Resolución%20TSE%209173-E3-2026.md) | 2026-10-07 | San Carlos | — | Sin lugar | Pleno |
-| [6055-E8-2026](Paridad%20de%20género/Resolución%20TSE%206055-E8-2026.md) | 2026-07-14 | San José | — | Rechazo de plano | Pleno |
-| [0684-E8-2026](Paridad%20de%20género/Resolución%20TSE%200684-E8-2026.md) | 2026-01-28 |  | — | Rechazo de plano | Pleno |
-| [7393-E3-2025](Paridad%20de%20género/Resolución%20TSE%207393-E3-2025.md) | 2025-10-27 |  | — | Sin lugar | Pleno |
-| [6315-E3-2025](Paridad%20de%20género/Resolución%20TSE%206315-E3-2025.md) | 2025-09-26 |  | — | Sin lugar | Pleno |
-| [4235-E2-2025](Paridad%20de%20género/Resolución%20TSE%204235-E2-2025.md) | 2025-06-23 |  | — | Sin lugar | Pleno |
-| [6468-E8-2024](Paridad%20de%20género/Resolución%20TSE%206468-E8-2024.md) | 2024-08-30 |  | — | Otro | Pleno |
-| [6002-E8-2024](Paridad%20de%20género/Resolución%20TSE%206002-E8-2024.md) | 2024-08-22 |  | — | Consulta evacuada | Pleno |
-| [3649-E8-2024](Paridad%20de%20género/Resolución%20TSE%203649-E8-2024.md) | 2024-05-20 | Guácimo | — | Rechazo de plano | Pleno |
-| [10327-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010327-E3-2023.md) | 2023-12-27 | Vázquez de Coronado | — | Con lugar | Pleno |
-| [10293-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010293-E3-2023.md) | 2023-12-18 | Quepos | — | Sin lugar | Pleno |
-| [10290-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010290-E3-2023.md) | 2023-12-18 | Alajuelita | — | Con lugar | Pleno |
-| [10282-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010282-E3-2023.md) | 2023-12-15 | Barva | — | Con lugar | Pleno |
-| [10157-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010157-E3-2023.md) | 2023-12-14 |  | — | Sin lugar | Pleno |
-| [10275-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010275-E3-2023.md) | 2023-12-14 | Alvarado | — | Con lugar | Pleno |
-| [10270-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010270-E3-2023.md) | 2023-12-14 | Naranjo | — | Con lugar | Pleno |
-| [10273-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010273-E3-2023.md) | 2023-12-14 |  | — | Sin lugar | Pleno |
-| [10276-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010276-E3-2023.md) | 2023-12-14 | Orotina | — | Sin lugar | Pleno |
-| [10274-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010274-E3-2023.md) | 2023-12-14 | Pococí | — | Con lugar | Pleno |
-| [10152-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010152-E3-2023.md) | 2023-12-13 | Montes de Oca | — | Sin lugar | Pleno |
-| [10151-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010151-E3-2023.md) | 2023-12-13 | Esparza | — | Con lugar | Pleno |
-| [10148-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010148-E3-2023.md) | 2023-12-13 |  | — | Sin lugar | Pleno |
-| [10144-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010144-E3-2023.md) | 2023-12-13 | Guatuso | — | Sin lugar | Pleno |
-| [10145-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010145-E3-2023.md) | 2023-12-13 | Turrialba | — | Sin lugar | Pleno |
-| [10141-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010141-E3-2023.md) | 2023-12-12 |  | — | Sin lugar | Pleno |
-| [10123-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010123-E3-2023.md) | 2023-12-08 | Escazú | — | Sin lugar | Pleno |
-| [10019-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010019-E3-2023.md) | 2023-12-07 | La Unión | — | Sin lugar | Pleno |
-| [10014-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010014-E3-2023.md) | 2023-12-06 |  | — | Sin lugar | Pleno |
-| [10011-E3-2023](Paridad%20de%20género/Resolución%20TSE%2010011-E3-2023.md) | 2023-12-05 | Grecia | — | Sin lugar | Pleno |
-| [9534-E3-2023](Paridad%20de%20género/Resolución%20TSE%209534-E3-2023.md) | 2023-11-21 | Paraíso | — | Sin lugar | Pleno |
-| [9538-E3-2023](Paridad%20de%20género/Resolución%20TSE%209538-E3-2023.md) | 2023-11-21 | Barva | — | Sin lugar | Pleno |
-| [8914-E3-2023](Paridad%20de%20género/Resolución%20TSE%208914-E3-2023.md) | 2023-11-09 | Sarchí | — | Sin lugar | Pleno |
-| [8915-E3-2023](Paridad%20de%20género/Resolución%20TSE%208915-E3-2023.md) | 2023-11-09 | Montes de Oro | — | Sin lugar | Pleno |
-| [7812-E3-2023](Paridad%20de%20género/Resolución%20TSE%207812-E3-2023.md) | 2023-09-21 |  | — | Sin lugar | Pleno |
-| [7446-E8-2023](Paridad%20de%20género/Resolución%20TSE%207446-E8-2023.md) | 2023-09-08 |  | — | Designación o sustitución | Pleno |
-| [7301-E8-2023](Paridad%20de%20género/Resolución%20TSE%207301-E8-2023.md) | 2023-08-30 |  | — | Rechazo de plano | Pleno |
-| [7303-E3-2023](Paridad%20de%20género/Resolución%20TSE%207303-E3-2023.md) | 2023-08-30 | Guatuso | — | Sin lugar | Pleno |
-| [7302-E1-2023](Paridad%20de%20género/Resolución%20TSE%207302-E1-2023.md) | 2023-08-30 |  | — | Rechazo de plano | Pleno |
-| [6631-E8-2023](Paridad%20de%20género/Resolución%20TSE%206631-E8-2023.md) | 2023-08-15 |  | — | Rechazo de plano | Pleno |
-| [6389-E8-2023](Paridad%20de%20género/Resolución%20TSE%206389-E8-2023.md) | 2023-08-01 | Sarchí | — | Rechazo de plano | Pleno |
-| [5968-E3-2023](Paridad%20de%20género/Resolución%20TSE%205968-E3-2023.md) | 2023-07-12 | Montes de Oca | — | Con lugar | Pleno |
-| [3069-E7-2023](Paridad%20de%20género/Resolución%20TSE%203069-E7-2023.md) | 2023-05-09 |  | — | Otro | Pleno |
-| [2928-E8-2023](Paridad%20de%20género/Resolución%20TSE%202928-E8-2023.md) | 2023-05-02 |  | — | Consulta evacuada | Pleno |
-| [6315-E3-2021](Paridad%20de%20género/Resolución%20TSE%206315-E3-2021.md) | 2021-11-23 |  | — | Sin lugar | Pleno |
-| [5066-E3-2021](Paridad%20de%20género/Resolución%20TSE%205066-E3-2021.md) | 2021-10-08 |  | — | Sin lugar | Pleno |
-| [4757-E8-2021](Paridad%20de%20género/Resolución%20TSE%204757-E8-2021.md) | 2021-09-21 |  | — | Otro | Pleno |
-| [4190-E2-2021](Paridad%20de%20género/Resolución%20TSE%204190-E2-2021.md) | 2021-08-27 | Alajuela | — | Con lugar | Pleno |
-| [3835-E1-2021](Paridad%20de%20género/Resolución%20TSE%203835-E1-2021.md) | 2021-08-12 | Alajuela | — | Sin lugar | Pleno |
-| [3693-E2-2021](Paridad%20de%20género/Resolución%20TSE%203693-E2-2021.md) | 2021-07-30 | Moravia | — | Rechazada | Pleno |
-| [3563-E2-2021](Paridad%20de%20género/Resolución%20TSE%203563-E2-2021.md) | 2021-07-22 | San José | — | Rechazada | Pleno |
-| [3516-E2-2021](Paridad%20de%20género/Resolución%20TSE%203516-E2-2021.md) | 2021-07-20 | Alajuela | — | Rechazada | Pleno |
-| [3517-E2-2021](Paridad%20de%20género/Resolución%20TSE%203517-E2-2021.md) | 2021-07-20 | Goicoechea | — | Rechazada | Pleno |
-| [2715-E1-2021](Paridad%20de%20género/Resolución%20TSE%202715-E1-2021.md) | 2021-05-28 |  | — | Con lugar | Pleno |
-| [0411-E8-2021](Paridad%20de%20género/Resolución%20TSE%200411-E8-2021.md) | 2021-01-26 |  | — | Consulta evacuada | Pleno |
-| [8764-E3-2019](Paridad%20de%20género/Resolución%20TSE%208764-E3-2019.md) | 2019-12-12 |  | — | Con lugar | Pleno |
-| [1724-E8-2019](Paridad%20de%20género/Resolución%20TSE%201724-E8-2019.md) | 2019-02-27 |  | — | Interpretación | Pleno |
-
-## Recursos contra resoluciones del TSE
-
-### Alcaldías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [5810-M-2017](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%205810-M-2017.md) | 2017-09-18 | Matina | — | Sin lugar | Sección Especializada |
-| [2033-M-2016](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%202033-M-2016.md) | 2016-03-17 | Abangares | — | Sin lugar | Pleno |
-| [7799-M-2012](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%207799-M-2012.md) | 2012-11-01 | Alajuela | — | Rechazo de plano | Pleno |
-| [1047-M-2012](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%201047-M-2012.md) | 2012-02-03 | Pérez Zeledón | — | Sin lugar | Pleno |
-| [7105-M-2011](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%207105-M-2011.md) | 2011-11-18 | Atenas | — | Sin lugar | Pleno |
-| [6578-M-2010](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%206578-M-2010.md) | 2010-10-29 | Alajuela | — | Rechazada | Pleno |
-| [0379-M-2007](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%200379-M-2007.md) | 2007-02-08 | Tarrazú | — | Rechazo de plano | Pleno |
-| [1370-M-2006](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%201370-M-2006.md) | 2006-04-25 | Osa | — | Rechazada | Pleno |
-| [2248-M-2005](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%202248-M-2005.md) | 2005-09-23 | Tibás | — | Rechazada | Pleno |
-| [0617-M-2005](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%200617-M-2005.md) | 2005-03-18 | Golfito | — | Rechazo de plano | Pleno |
-| [2218-M-2004](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%202218-M-2004.md) | 2004-08-26 | Golfito | — | Rechazada | Pleno |
-| [1810-E-2002](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%201810-E-2002.md) | 2002-10-02 | Limón | — | Rechazo de plano | Pleno |
-
-### Concejos de distrito
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [7551-M-2018](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%207551-M-2018.md) | 2018-10-31 | Lepanto | — | Sin lugar | Sección Especializada |
-
-### Regidurías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [6653-M-2017](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%206653-M-2017.md) | 2017-10-27 | Santa Ana | — | Sin lugar | Sección Especializada |
-| [2696-M-2006](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%202696-M-2006.md) | 2006-09-04 | Tibás | — | Rechazo de plano | Pleno |
-| [1255-M-2001](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%201255-M-2001.md) | 2001-06-11 | Carrillo | — | Rechazada | Pleno |
-| [0744-BIS-1998](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%200744-BIS-1998.md) | 1998-06-26 | Siquirres | — | Sin lugar | Pleno |
-| [1335-1996](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%201335-1996.md) | 1996-12-16 | Montes de Oca | — | Rechazo de plano | Pleno |
-
-### Varios cargos
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [2917-E6-SE-2026](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%202917-E6-SE-2026.md) | 2026-04-14 | Esparza | — | Remisión a otra autoridad | Sección Especializada |
-| [5013-M-2025](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%205013-M-2025.md) | 2025-07-17 | San Isidro | — | Sin lugar | Sección Especializada |
-| [2736-M-2020](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%202736-M-2020.md) | 2020-05-19 | La Unión | — | Archivo | Sección Especializada |
-| [4018-M-2019](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%204018-M-2019.md) | 2019-06-20 | La Unión | — | Sin lugar | Sección Especializada |
-| [1867-M-2019](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%201867-M-2019.md) | 2019-03-06 | Cartago | — | Sin lugar | Sección Especializada |
-| [8370-M-2018](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%208370-M-2018.md) | 2018-11-29 | Escazú | — | Sin lugar | Sección Especializada |
-| [2388-M-2018](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%202388-M-2018.md) | 2018-04-25 | Belén | — | Sin lugar | Sección Especializada |
-| [2057-M-2018](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%202057-M-2018.md) | 2018-04-04 | La Unión | — | Sin lugar | Sección Especializada |
-| [0222-M-2018](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%200222-M-2018.md) | 2018-01-16 | Vázquez de Coronado | — | Rechazo de plano | Sección Especializada |
-| [1493-M-2017](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%201493-M-2017.md) | 2017-02-22 | Talamanca | — | Sin lugar | Sección Especializada |
-| [0780-M-2017](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%200780-M-2017.md) | 2017-01-25 | Puntarenas | — | Sin lugar | Sección Especializada |
-| [3585-M-2006](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%203585-M-2006.md) | 2006-11-16 | Montes de Oca | — | Rechazo de plano | Pleno |
-| [2521-M-2006](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%202521-M-2006.md) | 2006-08-25 |  | — | Rechazada | Pleno |
-| [1595-M-2006](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%201595-M-2006.md) | 2006-05-17 |  | — | Rechazo de plano | Pleno |
-| [1367-M-2006](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%201367-M-2006.md) | 2006-04-25 | Nicoya | — | Rechazada | Pleno |
-| [2374-M-2005](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%202374-M-2005.md) | 2005-10-07 | Tibás | — | Rechazo de plano | Pleno |
-| [2199-M-2005](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%202199-M-2005.md) | 2005-09-16 | Tibás | — | Rechazada | Pleno |
-| [2260-M-2003](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%202260-M-2003.md) | 2003-09-29 | Flores | — | Rechazada | Pleno |
-| [2012-E-2002](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%202012-E-2002.md) | 2002-10-31 | Desamparados | — | Rechazada | Pleno |
-
-### Vicealcaldías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [2391-E1-2020](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%202391-E1-2020.md) | 2020-04-22 | Escazú | — | Rechazada | Pleno |
-| [1377-E6-2018](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%201377-E6-2018.md) | 2018-02-05 | Grecia | — | Sin lugar | Pleno |
-| [0668-E6-SE-2018](Recursos%20contra%20resoluciones%20del%20TSE/Resolución%20TSE%200668-E6-SE-2018.md) | 2018-01-31 | Grecia | — | Remisión a otra autoridad | Sección Especializada |
-
-## Recursos de amparo electoral
-
-### Alcaldías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [0835-E1-2020](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%200835-E1-2020.md) | 2020-01-31 | San José | — | Sin lugar | Pleno |
-| [9049-E1-2019](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%209049-E1-2019.md) | 2019-12-23 | Desamparados | — | Sin lugar | Pleno |
-| [790-E1-2012](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%20790-E1-2012.md) | 2012-01-27 | Siquirres | — | Con lugar | Pleno |
-| [1330-E1-2008](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%201330-E1-2008.md) | 2008-04-18 | Santa Bárbara | — | Sin lugar | Pleno |
-| [1736-E-2002](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%201736-E-2002.md) | 2002-09-17 | Buenos Aires | — | Con lugar | Pleno |
-| [1726-E-2002](Recursos%20de%20amparo%20electoral/Alcaldías/Resolución%20TSE%201726-E-2002.md) | 2002-09-12 |  | — | Sin lugar | Pleno |
-
-### Intendencias
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [3803-E1-2017](Recursos%20de%20amparo%20electoral/Intendencias/Resolución%20TSE%203803-E1-2017.md) | 2017-06-20 | Lepanto | — | Con lugar | Pleno |
-
-### Regidurías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [4613-E1-2026](Recursos%20de%20amparo%20electoral/Regidurías/Resolución%20TSE%204613-E1-2026.md) | 2026-06-08 | Orotina | — | Sin lugar | Pleno |
-| [3490-E1-2024](Recursos%20de%20amparo%20electoral/Regidurías/Resolución%20TSE%203490-E1-2024.md) | 2024-05-08 | Turrialba | — | Rechazo de plano | Pleno |
-| [3362-E1-2024](Recursos%20de%20amparo%20electoral/Regidurías/Resolución%20TSE%203362-E1-2024.md) | 2024-05-06 | Quepos | — | Rechazo de plano | Pleno |
-| [2190-E1-2019](Recursos%20de%20amparo%20electoral/Regidurías/Resolución%20TSE%202190-E1-2019.md) | 2019-03-20 | Heredia | — | Rechazo de plano | Pleno |
-| [1783-E-2002](Recursos%20de%20amparo%20electoral/Regidurías/Resolución%20TSE%201783-E-2002.md) | 2002-09-26 | San José | — | Rechazo de plano | Pleno |
-| [1555-E-2002](Recursos%20de%20amparo%20electoral/Regidurías/Resolución%20TSE%201555-E-2002.md) |  | San Rafael | — | Rechazo de plano | Pleno |
-
-### Sindicaturas
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [1733-E-2002](Recursos%20de%20amparo%20electoral/Sindicaturas/Resolución%20TSE%201733-E-2002.md) | 2002-09-13 |  | — | Con lugar | Pleno |
-
-### Varios cargos
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [4615-E1-2026](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%204615-E1-2026.md) | 2026-06-08 |  | — | Rechazo de plano | Pleno |
-| [4814-E1-2025](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%204814-E1-2025.md) | 2025-07-15 | Heredia | — | Con lugar | Pleno |
-| [4810-E1-2025](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%204810-E1-2025.md) | 2025-07-15 | Escazú | — | Sin lugar | Pleno |
-| [8923-E1-2023](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%208923-E1-2023.md) | 2023-11-10 | Palmares | — | Con lugar | Pleno |
-| [0619-E1-2022](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%200619-E1-2022.md) | 2022-01-27 | Carrillo | — | Sin lugar | Pleno |
-| [2794-E-2004](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%202794-E-2004.md) | 2004-10-28 | Oreamuno | — | Rechazo de plano | Pleno |
-| [2295-E-2002](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%202295-E-2002.md) | 2002-12-10 |  | — | Con lugar | Pleno |
-| [2278-E-2002](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%202278-E-2002.md) | 2002-12-05 |  | — | Rechazo de plano | Pleno |
-| [1815-E-2002](Recursos%20de%20amparo%20electoral/Varios%20cargos/Resolución%20TSE%201815-E-2002.md) | 2002-10-03 | Alajuelita | — | Rechazada | Pleno |
-
-### Vicealcaldías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [9746-E1-2026](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%209746-E1-2026.md) | 2026-10-27 | San Ramón | — | Otro | Pleno |
-| [8255-E1-2026](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%208255-E1-2026.md) | 2026-09-11 | Los Chiles | — | Sin lugar | Pleno |
-| [7939-E1-2026](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%207939-E1-2026.md) | 2026-08-28 | San Ramón | — | Con lugar | Pleno |
-| [0509-E1-2025](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%200509-E1-2025.md) | 2025-01-30 | Vázquez de Coronado | — | Sin lugar | Pleno |
-| [2178-E1-2013](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%202178-E1-2013.md) | 2013-04-30 | Turrubares | — | Con lugar | Pleno |
-| [1263-E1-2009](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%201263-E1-2009.md) | 2009-03-18 | Grecia | — | Con lugar | Pleno |
-| [0025-E1-2009](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%200025-E1-2009.md) | 2009-01-06 | Guatuso | — | Con lugar | Pleno |
-| [1394-E1-2008](Recursos%20de%20amparo%20electoral/Vicealcaldías/Resolución%20TSE%201394-E1-2008.md) | 2008-04-23 | Barva | — | Con lugar | Pleno |
-
-## Recursos de apelación electoral
-
-### Alcaldías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [8837-E3-2019](Recursos%20de%20apelación%20electoral/Resolución%20TSE%208837-E3-2019.md) | 2019-12-13 | San Carlos | — | Sin lugar | Pleno |
-| [1833-E-2002](Recursos%20de%20apelación%20electoral/Resolución%20TSE%201833-E-2002.md) | 2002-10-08 | Desamparados | — | Con lugar | Pleno |
-| [1738-E-2002](Recursos%20de%20apelación%20electoral/Resolución%20TSE%201738-E-2002.md) | 2002-09-17 | Turrialba | — | Con lugar | Pleno |
-
-### Regidurías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [10154-E3-2023](Recursos%20de%20apelación%20electoral/Resolución%20TSE%2010154-E3-2023.md) | 2023-12-13 | San Carlos | — | Con lugar | Pleno |
-| [2655-M-2009](Recursos%20de%20apelación%20electoral/Resolución%20TSE%202655-M-2009.md) | 2009-06-12 | Curridabat | — | Sin lugar | Pleno |
-| [3233-M-2004](Recursos%20de%20apelación%20electoral/Resolución%20TSE%203233-M-2004.md) | 2004-12-20 | Garabito | — | Rechazada | Pleno |
-
-### Sindicaturas
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [10326-E3-2023](Recursos%20de%20apelación%20electoral/Resolución%20TSE%2010326-E3-2023.md) | 2023-12-27 | Alajuelita | — | Sin lugar | Pleno |
-| [10280-E3-2023](Recursos%20de%20apelación%20electoral/Resolución%20TSE%2010280-E3-2023.md) | 2023-12-15 | Alajuela | — | Archivo | Pleno |
-| [10128-E3-2023](Recursos%20de%20apelación%20electoral/Resolución%20TSE%2010128-E3-2023.md) | 2023-12-11 | Cañas | — | Sin lugar | Pleno |
-| [10130-E3-2023](Recursos%20de%20apelación%20electoral/Resolución%20TSE%2010130-E3-2023.md) | 2023-12-11 | Belén | — | Sin lugar | Pleno |
-| [10008-E3-2023](Recursos%20de%20apelación%20electoral/Resolución%20TSE%2010008-E3-2023.md) | 2023-12-05 | San Carlos | — | Sin lugar | Pleno |
-
-### Varios cargos
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [5953-E3-2025](Recursos%20de%20apelación%20electoral/Resolución%20TSE%205953-E3-2025.md) | 2025-09-17 |  | — | Sin lugar | Pleno |
-| [8896-E3-2024](Recursos%20de%20apelación%20electoral/Resolución%20TSE%208896-E3-2024.md) | 2024-11-26 | San Isidro | — | Archivo | Pleno |
-| [1098-E3-2024](Recursos%20de%20apelación%20electoral/Resolución%20TSE%201098-E3-2024.md) | 2024-02-01 |  | — | Rechazada | Pleno |
-| [10297-E3-2023](Recursos%20de%20apelación%20electoral/Resolución%20TSE%2010297-E3-2023.md) | 2023-12-18 | Acosta | — | Sin lugar | Pleno |
-| [10287-E3-2023](Recursos%20de%20apelación%20electoral/Resolución%20TSE%2010287-E3-2023.md) | 2023-12-15 | León Cortés | — | Sin lugar | Pleno |
-| [10279-E3-2023](Recursos%20de%20apelación%20electoral/Resolución%20TSE%2010279-E3-2023.md) | 2023-12-15 | Naranjo | — | Sin lugar | Pleno |
-| [10272-E3-2023](Recursos%20de%20apelación%20electoral/Resolución%20TSE%2010272-E3-2023.md) | 2023-12-14 |  | — | Sin lugar | Pleno |
-| [10269-E3-2023](Recursos%20de%20apelación%20electoral/Resolución%20TSE%2010269-E3-2023.md) | 2023-12-14 | Santa Cruz | — | Sin lugar | Pleno |
-| [10271-E3-2023](Recursos%20de%20apelación%20electoral/Resolución%20TSE%2010271-E3-2023.md) | 2023-12-14 | Zarcero | — | Sin lugar | Pleno |
-| [10150-E3-2023](Recursos%20de%20apelación%20electoral/Resolución%20TSE%2010150-E3-2023.md) | 2023-12-13 | Puerto Jiménez | — | Sin lugar | Pleno |
-| [10156-E3-2023](Recursos%20de%20apelación%20electoral/Resolución%20TSE%2010156-E3-2023.md) | 2023-12-13 | Siquirres | — | Sin lugar | Pleno |
-| [10020-E3-2023](Recursos%20de%20apelación%20electoral/Resolución%20TSE%2010020-E3-2023.md) | 2023-12-07 | Siquirres | — | Sin lugar | Pleno |
-| [8928-E3-2023](Recursos%20de%20apelación%20electoral/Resolución%20TSE%208928-E3-2023.md) | 2023-11-13 | Escazú | — | Sin lugar | Pleno |
-| [4917-E3-2021](Recursos%20de%20apelación%20electoral/Resolución%20TSE%204917-E3-2021.md) | 2021-09-28 | El Guarco | — | Con lugar | Pleno |
-| [8913-E3-2019](Recursos%20de%20apelación%20electoral/Resolución%20TSE%208913-E3-2019.md) | 2019-12-17 | Alajuela | — | Sin lugar | Pleno |
-| [2258-E-2002](Recursos%20de%20apelación%20electoral/Resolución%20TSE%202258-E-2002.md) | 2002-11-29 | Vázquez de Coronado | — | Sin lugar | Pleno |
-| [1831-E-2002](Recursos%20de%20apelación%20electoral/Resolución%20TSE%201831-E-2002.md) | 2002-10-08 | Talamanca | — | Sin lugar | Pleno |
-| [1806-E-2002](Recursos%20de%20apelación%20electoral/Resolución%20TSE%201806-E-2002.md) | 2002-10-01 |  | — | Sin lugar | Pleno |
-| [1481-E-2002](Recursos%20de%20apelación%20electoral/Resolución%20TSE%201481-E-2002.md) | 2002-08-09 | Barva | — | Otro | Pleno |
-
-## Consultas e interpretaciones
-
-### Alcaldías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [8753-E8-2025](Consultas%20e%20interpretaciones/Resolución%20TSE%208753-E8-2025.md) | 2025-12-09 | Escazú | — | Consulta evacuada | Pleno |
-| [1940-E8-2017](Consultas%20e%20interpretaciones/Resolución%20TSE%201940-E8-2017.md) | 2017-03-21 | Guácimo | — | Rechazo de plano | Pleno |
-| [2364-E8-2013](Consultas%20e%20interpretaciones/Resolución%20TSE%202364-E8-2013.md) | 2013-05-10 | Turrubares | — | Se cancela la credencial | Pleno |
-| [8652-E8-2012](Consultas%20e%20interpretaciones/Resolución%20TSE%208652-E8-2012.md) | 2012-12-17 | Montes de Oro | — | Consulta evacuada | Pleno |
-| [0566-E-2005](Consultas%20e%20interpretaciones/Resolución%20TSE%200566-E-2005.md) | 2005-03-10 | La Unión | — | Consulta evacuada | Pleno |
-| [2629-E-2004](Consultas%20e%20interpretaciones/Resolución%20TSE%202629-E-2004.md) | 2004-10-08 | Barva | — | Consulta evacuada | Pleno |
-
-### Regidurías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [9171-E8-2026](Consultas%20e%20interpretaciones/Resolución%20TSE%209171-E8-2026.md) | 2026-10-06 | Osa | — | Rechazo de plano | Pleno |
-| [0964-E-2002](Consultas%20e%20interpretaciones/Resolución%20TSE%200964-E-2002.md) | 2002-06-06 |  | — | Consulta evacuada | Pleno |
-
-### Varios cargos
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [7852-E8-2025](Consultas%20e%20interpretaciones/Resolución%20TSE%207852-E8-2025.md) | 2025-11-10 |  | — | Consulta evacuada | Pleno |
-| [6843-E8-2023](Consultas%20e%20interpretaciones/Resolución%20TSE%206843-E8-2023.md) | 2023-08-17 |  | — | Rechazo de plano | Pleno |
-| [3546-E8-2023](Consultas%20e%20interpretaciones/Resolución%20TSE%203546-E8-2023.md) | 2023-05-18 |  | — | Rechazo de plano | Pleno |
-| [3003-E8-2022](Consultas%20e%20interpretaciones/Resolución%20TSE%203003-E8-2022.md) | 2022-05-17 |  | — | Rechazo de plano | Pleno |
-| [5027-E8-2010](Consultas%20e%20interpretaciones/Resolución%20TSE%205027-E8-2010.md) | 2010-07-26 |  | — | Interpretación | Pleno |
-
-### Vicealcaldías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [1296-M-2011](Consultas%20e%20interpretaciones/Resolución%20TSE%201296-M-2011.md) | 2011-03-03 | Acosta | — | Se cancela la credencial | Pleno |
-
-## Otros asuntos municipales
-
-### Alcaldías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [1606-M-2006](Otros%20asuntos%20municipales/Resolución%20TSE%201606-M-2006.md) | 2006-05-19 | Quepos | — | Archivo | Pleno |
-| [0358-M-2006](Otros%20asuntos%20municipales/Resolución%20TSE%200358-M-2006.md) | 2006-02-01 | Escazú | — | Archivo | Pleno |
-| [2616-M-2005](Otros%20asuntos%20municipales/Resolución%20TSE%202616-M-2005.md) | 2005-11-01 | Tibás | — | Rechazada | Pleno |
-
-### Intendencias
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [4497-E1-2018](Otros%20asuntos%20municipales/Resolución%20TSE%204497-E1-2018.md) | 2018-07-17 | Lepanto | — | Rechazada | Pleno |
-
-### Varios cargos
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [3916-E2-2025](Otros%20asuntos%20municipales/Resolución%20TSE%203916-E2-2025.md) | 2025-06-05 | Garabito | — | Con lugar | Pleno |
-| [1205-E7-2024](Otros%20asuntos%20municipales/Resolución%20TSE%201205-E7-2024.md) | 2024-02-06 |  | — | Otro | Pleno |
-| [1072-E3-2024](Otros%20asuntos%20municipales/Resolución%20TSE%201072-E3-2024.md) | 2024-01-29 |  | — | Rechazo de plano | Pleno |
-| [6018-E8-2023](Otros%20asuntos%20municipales/Resolución%20TSE%206018-E8-2023.md) | 2023-07-19 |  | — | Otro | Pleno |
-| [5865-E2-2021](Otros%20asuntos%20municipales/Resolución%20TSE%205865-E2-2021.md) | 2021-11-09 |  | — | Sin lugar | Pleno |
-| [2704-E2-2021](Otros%20asuntos%20municipales/Resolución%20TSE%202704-E2-2021.md) | 2021-05-27 |  | — | Sin lugar | Pleno |
-| [8960-E3-2019](Otros%20asuntos%20municipales/Resolución%20TSE%208960-E3-2019.md) | 2019-12-18 | Siquirres | — | Con lugar | Pleno |
-| [1983-E-2002](Otros%20asuntos%20municipales/Resolución%20TSE%201983-E-2002.md) | 2002-10-29 | Alajuelita | — | Rechazo de plano | Pleno |
-
-## Violencia política
-
-### Regidurías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [10468-E1-2026](Violencia%20política/Resolución%20TSE%2010468-E1-2026.md) | 2026-11-25 | Alajuela | — | Rechazada | Pleno |
-| [5430-E1-2025](Violencia%20política/Resolución%20TSE%205430-E1-2025.md) | 2025-08-18 | Grecia | — | Sin lugar | Pleno |
-
-### Varios cargos
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [3387-E1-2025](Violencia%20política/Resolución%20TSE%203387-E1-2025.md) | 2025-05-14 |  | — | Con lugar | Pleno |
-
-### Vicealcaldías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [7363-E1-2026](Violencia%20política/Resolución%20TSE%207363-E1-2026.md) | 2026-08-17 | Coto Brus | — | Sin lugar | Pleno |
-| [0437-E1-2023](Violencia%20política/Resolución%20TSE%200437-E1-2023.md) | 2023-01-20 | Cartago | — | Con lugar | Pleno |
-
-## Declaratorias y sustituciones
-
-### Alcaldías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [2382-E-2002](Declaratorias%20y%20sustituciones/Resolución%20TSE%202382-E-2002.md) | 2002-12-20 |  | — | Otro | Pleno |
-| [2383-E-2002](Declaratorias%20y%20sustituciones/Resolución%20TSE%202383-E-2002.md) | 2002-12-20 | San Ramón | — | Otro | Pleno |
-
-## Sin clasificar
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [7871-E1-2011](Alcaldías/Resolución%20TSE%207871-E1-2011.md) | 2011-12-01 |  | — |  |  |
-| [2910-E-2004](Alcaldías/Resolución%20TSE%202910-E-2004.md) | 2004-11-11 |  | — |  |  |
-
-## Demandas de nulidad
-
-### Regidurías
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [1943-E-2002](Demandas%20de%20nulidad/Resolución%20TSE%201943-E-2002.md) | 2002-10-24 | San José | — | Sin lugar | Pleno |
-
-### Varios cargos
-
-| Resolución | Fecha | Municipalidad | Causal | Resultado | Órgano |
-|---|---|---|---|---|---|
-| [221-E4-2012](Demandas%20de%20nulidad/Resolución%20TSE%20221-E4-2012.md) | 2012-01-12 | Pérez Zeledón | — | Rechazo de plano | Pleno |
+| Alcaldía - ausencias y sustitución | 10 |
+| Amparo electoral - admisibilidad y alcance | 13 |
+| Beligerancia y participación política de funcionarios | 3 |
+| Cancelación de credenciales - ausencias injustificadas | 40 |
+| Cancelación de credenciales - cambio de domicilio | 7 |
+| Cancelación de credenciales - causales taxativas y competencia del Tribunal | 43 |
+| Cancelación de credenciales - fallecimiento | 9 |
+| Cancelación de credenciales - faltas contra la Hacienda Pública | 26 |
+| Cancelación de credenciales - incompatibilidad entre cargos | 14 |
+| Cancelación de credenciales - inhabilitación y condena penal | 5 |
+| Cancelación de credenciales - intervención previa de la Contraloría | 43 |
+| Cancelación de credenciales - renuncia | 120 |
+| Cancelación de credenciales - requisitos y trámite de la gestión | 10 |
+| Cancelación de credenciales - zona marítimo terrestre | 8 |
+| Clubes políticos | 1 |
+| Consultas populares municipales | 1 |
+| Debates electorales y acceso a los medios | 3 |
+| Declaratorias de elección | 2 |
+| Falta de interés actual | 30 |
+| Inscripción de candidaturas - requisitos y plazos | 20 |
+| Medidas cautelares | 1 |
+| Nulidad de elecciones y plebiscitos | 2 |
+| Opinión consultiva - admisibilidad | 12 |
+| Paridad de género - alternancia y reacomodo de nóminas | 9 |
+| Paridad de género - estructuras y asambleas de los partidos | 12 |
+| Paridad de género - paridad horizontal | 35 |
+| Paridad de género - sexo registral | 4 |
+| Partidos políticos - asambleas y procesos internos | 16 |
+| Plebiscito revocatorio de mandato | 5 |
+| Recursos contra las resoluciones del Tribunal | 28 |
+| Suspensión del alcalde - ejecución de la sanción | 9 |
+| Veda publicitaria electoral | 3 |
+| Vicealcaldía - funciones y ejercicio del cargo | 7 |
+| Violencia política contra las mujeres | 2 |
+
+## Alcaldía - ausencias y sustitución (10)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [9746-E1-2026](Alcaldía%20-%20ausencias%20y%20sustitución/Resolución%20TSE%209746-E1-2026.md) | 2026-10-27 | San Ramón | Otra decisión | La alcaldesa debía informar su salida del país para que asumiera el vicealcalde primero: se le reitera cumplir el amparo. |
+| [7939-E1-2026](Alcaldía%20-%20ausencias%20y%20sustitución/Resolución%20TSE%207939-E1-2026.md) | 2026-08-28 | San Ramón | Con lugar | Si la alcaldesa viaja en representación oficial, la suple el vicealcalde primero: no puede seguir ejerciendo por medios virtuales. |
+| [1296-M-2011](Alcaldía%20-%20ausencias%20y%20sustitución/Resolución%20TSE%201296-M-2011.md) | 2011-03-03 | Acosta | Se cancela la credencial | Vacante la vicealcaldía primera, la ocupa quien ejerce la segunda, y esta no se sustituye. |
+| [1263-E1-2009](Alcaldía%20-%20ausencias%20y%20sustitución/Resolución%20TSE%201263-E1-2009.md) | 2009-03-18 | Grecia | Con lugar | Ante la ausencia temporal del alcalde es obligatorio llamar a los suplentes en el orden en que fueron electos: omitirlo lesiona su derecho. |
+| [0025-E1-2009](Alcaldía%20-%20ausencias%20y%20sustitución/Resolución%20TSE%200025-E1-2009.md) | 2009-01-06 | Guatuso | Con lugar | Ante la ausencia temporal del alcalde es obligatorio llamar a los suplentes en el orden en que fueron electos: omitirlo lesiona su derecho. |
+| [1394-E1-2008](Alcaldía%20-%20ausencias%20y%20sustitución/Resolución%20TSE%201394-E1-2008.md) | 2008-04-23 | Barva | Con lugar | Ante la ausencia temporal del alcalde es obligatorio llamar a los suplentes en el orden en que fueron electos: omitirlo lesiona su derecho. |
+| [1330-E1-2008](Alcaldía%20-%20ausencias%20y%20sustitución/Resolución%20TSE%201330-E1-2008.md) | 2008-04-18 | Santa Bárbara | Sin lugar | El Concejo debía llamar a la primera suplente, pero le fue materialmente imposible: la incapacidad del alcalde vencía ese mismo día. |
+| [0358-M-2006](Alcaldía%20-%20ausencias%20y%20sustitución/Resolución%20TSE%200358-M-2006.md) | 2006-02-01 | Escazú | Archivo | El Concejo, y no el Tribunal, llama al suplente del alcalde inhibido, y debe respetar el orden de elección de los suplentes. |
+| [0566-E-2005](Alcaldía%20-%20ausencias%20y%20sustitución/Resolución%20TSE%200566-E-2005.md) | 2005-03-10 | La Unión | Evacua la consulta | La prisión preventiva suspende el contrato del alcalde y el pago de su salario; la suplencia la asume quien siga en el orden legal. |
+| [2629-E-2004](Alcaldía%20-%20ausencias%20y%20sustitución/Resolución%20TSE%202629-E-2004.md) | 2004-10-08 | Barva | Evacua la consulta | Si el alcalde y sus dos suplentes no pueden ejercer de forma temporal, asume la presidencia del Concejo, y no otro funcionario municipal. |
+
+## Amparo electoral - admisibilidad y alcance (13)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [10468-E1-2026](Amparo%20electoral%20-%20admisibilidad%20y%20alcance/Resolución%20TSE%2010468-E1-2026.md) | 2026-11-25 | Alajuela | Rechazo de plano | Los hechos no corresponden a los supuestos de violencia política que permiten el amparo electoral. |
+| [4615-E1-2026](Amparo%20electoral%20-%20admisibilidad%20y%20alcance/Resolución%20TSE%204615-E1-2026.md) | 2026-06-08 |  | Rechazo de plano | La elección de los directivos de la Unión Nacional de Gobiernos Locales no es materia electoral. |
+| [4613-E1-2026](Amparo%20electoral%20-%20admisibilidad%20y%20alcance/Resolución%20TSE%204613-E1-2026.md) | 2026-06-08 | Orotina | Sin lugar | El pago de dietas a un regidor es asunto de legalidad: se discute en la vía municipal u ordinaria y no en el amparo electoral. |
+| [5430-E1-2025](Amparo%20electoral%20-%20admisibilidad%20y%20alcance/Resolución%20TSE%205430-E1-2025.md) | 2025-08-18 | Grecia | Sin lugar | La forma de tramitar mociones en el Concejo es asunto de legalidad: no hubo vaciamiento del mandato de las regidoras. |
+| [3490-E1-2024](Amparo%20electoral%20-%20admisibilidad%20y%20alcance/Resolución%20TSE%203490-E1-2024.md) | 2024-05-08 | Turrialba | Rechazo de plano | La elección del directorio del Concejo Municipal es asunto interno del gobierno local y no materia electoral: el amparo no procede. |
+| [3362-E1-2024](Amparo%20electoral%20-%20admisibilidad%20y%20alcance/Resolución%20TSE%203362-E1-2024.md) | 2024-05-06 | Quepos | Rechazo de plano | La elección del directorio del Concejo Municipal es asunto interno del gobierno local y no materia electoral: el amparo no procede. |
+| [7302-E1-2023](Amparo%20electoral%20-%20admisibilidad%20y%20alcance/Resolución%20TSE%207302-E1-2023.md) | 2023-08-30 |  | Rechazo de plano | El amparo electoral exige una lesión propia o de una persona determinada: no existe acción popular. |
+| [2190-E1-2019](Amparo%20electoral%20-%20admisibilidad%20y%20alcance/Resolución%20TSE%202190-E1-2019.md) | 2019-03-20 | Heredia | Rechazo de plano | El reclamo de la regidora contra el alcalde excede el objeto del amparo electoral. |
+| [2278-E-2002](Amparo%20electoral%20-%20admisibilidad%20y%20alcance/Resolución%20TSE%202278-E-2002.md) | 2002-12-05 |  | Rechazo de plano | Los actos del Tribunal Supremo de Elecciones en materia electoral no admiten amparo, y la medida impugnada es razonable. |
+| [1983-E-2002](Amparo%20electoral%20-%20admisibilidad%20y%20alcance/Resolución%20TSE%201983-E-2002.md) | 2002-10-29 | Alajuelita | Rechazo de plano | Contra los actos del propio Tribunal Supremo de Elecciones en materia electoral no cabe el recurso de amparo. |
+| [1815-E-2002](Amparo%20electoral%20-%20admisibilidad%20y%20alcance/Resolución%20TSE%201815-E-2002.md) | 2002-10-03 | Alajuelita | Rechazo de plano | El amparo electoral exige una lesión propia o de una persona determinada: no existe acción popular. |
+| [1783-E-2002](Amparo%20electoral%20-%20admisibilidad%20y%20alcance/Resolución%20TSE%201783-E-2002.md) | 2002-09-26 | San José | Rechazo de plano | El Tribunal no puede declarar inconstitucional el sistema de cociente y subcociente que fija la ley: el amparo no procede. |
+| [1555-E-2002](Amparo%20electoral%20-%20admisibilidad%20y%20alcance/Resolución%20TSE%201555-E-2002.md) |  | San Rafael | Rechazo de plano | El amparo electoral no sirve para revisar la legalidad de lo actuado por una asamblea partidaria. |
+
+## Beligerancia y participación política de funcionarios (3)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [1377-E6-2018](Beligerancia%20y%20participación%20política%20de%20funcionarios/Resolución%20TSE%201377-E6-2018.md) | 2018-02-05 | Grecia | Sin lugar | El personal de auditoría interna no puede participar en política: la restricción es válida y la vicealcaldesa la infringió. |
+| [5758-E6-SE-2017](Beligerancia%20y%20participación%20política%20de%20funcionarios/Resolución%20TSE%205758-E6-SE-2017.md) | 2017-09-13 | Curridabat | Se rechaza por el fondo | No se probó que el alcalde usara recursos públicos ni que incurriera en beligerancia política: la denuncia se rechaza. |
+| [0964-E-2002](Beligerancia%20y%20participación%20política%20de%20funcionarios/Resolución%20TSE%200964-E-2002.md) | 2002-06-06 |  | Evacua la consulta | Los funcionarios de la Asamblea Legislativa pueden participar en política fuera de su jornada y sin afectar la imparcialidad del cargo. |
+
+## Cancelación de credenciales - ausencias injustificadas (40)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [9162-M-2026](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%209162-M-2026.md) | 2026-10-06 | Coto Brus | Se cancela la credencial | La ausencia injustificada a las sesiones del Concejo por más de dos meses es causal para cancelar la credencial del regidor. |
+| [8914-M-2026](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%208914-M-2026.md) | 2026-09-21 | Buenos Aires | Se cancela la credencial | La ausencia injustificada a las sesiones del Concejo por más de dos meses es causal para cancelar la credencial del regidor. |
+| [8223-M-2026](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%208223-M-2026.md) | 2026-09-08 | San Mateo | Se cancela la credencial | La ausencia injustificada a las sesiones del Concejo por más de dos meses es causal para cancelar la credencial del regidor. |
+| [8222-M-2026](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%208222-M-2026.md) | 2026-09-08 | Hojancha | Se cancela la credencial | La ausencia injustificada a las sesiones del Concejo por más de dos meses es causal para cancelar la credencial del regidor. |
+| [7929-M-2026](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%207929-M-2026.md) | 2026-08-25 | Guatuso | Se cancela la credencial | La ausencia injustificada a las sesiones del Concejo por más de dos meses es causal para cancelar la credencial del regidor. |
+| [7357-M-2026](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%207357-M-2026.md) | 2026-08-13 | Tarrazú | Se cancela la credencial | La ausencia injustificada a las sesiones del Concejo por más de dos meses es causal para cancelar la credencial del regidor. |
+| [3776-M-2026](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%203776-M-2026.md) | 2026-05-28 | Guácimo | Se cancela la credencial | La ausencia injustificada a las sesiones del Concejo por más de dos meses es causal para cancelar la credencial del regidor. |
+| [2356-M-2026](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%202356-M-2026.md) | 2026-03-19 | Guatuso | Se cancela la credencial | La ausencia injustificada a las sesiones del Concejo por más de dos meses es causal para cancelar la credencial del regidor. |
+| [2144-M-SE-2026](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%202144-M-SE-2026.md) | 2026-03-12 | Vázquez de Coronado | Se rechaza por el fondo | No hubo ausencias injustificadas por más de ocho días: las causales se interpretan de forma restrictiva, a favor de permanecer en el cargo. |
+| [0512-M-SE-2026](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%200512-M-SE-2026.md) | 2026-01-23 | Alajuelita | Se rechaza por el fondo | Las medidas de protección entre regidoras no impedían asistir y no se probaron ausencias: no se configura la causal. |
+| [8107-M-2025](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%208107-M-2025.md) | 2025-11-18 | San Carlos | Se cancela la credencial | Quien fue electo y, pese a ser notificado, no muestra interés en asumir el cargo ni contesta la audiencia pierde la credencial. |
+| [6431-M-SE-2025](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%206431-M-SE-2025.md) | 2025-09-30 | Garabito | Se rechaza por el fondo | Las ausencias se debieron a incapacidades: no son injustificadas y no se configura la causal. |
+| [1985-M-2025](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%201985-M-2025.md) | 2025-03-24 | Cartago | Rechazo de plano | La inasistencia a las sesiones del Concejo no es causal para cancelar la credencial de los síndicos: rige una interpretación restrictiva. |
+| [8867-M-2023](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%208867-M-2023.md) | 2023-10-30 | Pococí | Rechazo de plano | La causal de ausencias de los regidores no se aplica a los síndicos: las sanciones se interpretan de forma restrictiva. |
+| [0376-M-2023](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%200376-M-2023.md) | 2023-01-17 | Nicoya | Rechazo de plano | La inasistencia a las sesiones del Concejo no es causal para cancelar la credencial de los síndicos: rige una interpretación restrictiva. |
+| [0530-M-2022](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%200530-M-2022.md) | 2022-01-24 | San Rafael | Rechazo de plano | La inasistencia a las sesiones del Concejo no es causal para cancelar la credencial de los síndicos: rige una interpretación restrictiva. |
+| [5781-M-2020](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%205781-M-2020.md) | 2020-10-26 | Upala | Se cancela la credencial | Quien fue electo y, pese a ser notificado, no muestra interés en asumir el cargo ni contesta la audiencia pierde la credencial. |
+| [5684-M-2020](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%205684-M-2020.md) | 2020-10-15 | Upala | Se cancela la credencial | Quien fue electo y, pese a ser notificado, no muestra interés en asumir el cargo ni contesta la audiencia pierde la credencial. |
+| [5608-M-2020](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%205608-M-2020.md) | 2020-10-13 | Upala | Se cancela la credencial | La ausencia injustificada a las sesiones del Concejo por más de dos meses es causal para cancelar la credencial del regidor. |
+| [4018-M-2019](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%204018-M-2019.md) | 2019-06-20 | La Unión | Sin lugar | Dos días hábiles de ausencia no alcanzan los ocho que exige la causal, aunque no hubiera autorización del Concejo. |
+| [1867-M-2019](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%201867-M-2019.md) | 2019-03-06 | Cartago | Sin lugar | La omisión del Concejo de indicar que otorgaba la licencia no es imputable al alcalde: no hubo ausencia injustificada. |
+| [1385-M-SE-2019](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%201385-M-SE-2019.md) | 2019-02-15 | La Unión | Rechazo de plano | Recursos Humanos certificó que el alcalde no tuvo ausencias de ocho días o más: no se configura la causal. |
+| [7551-M-2018](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%207551-M-2018.md) | 2018-10-31 | Lepanto | Sin lugar | No hay indicios suficientes de abandono de labores de la viceintendenta: la causal se interpreta de forma restrictiva. |
+| [2408-M-2015](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%202408-M-2015.md) | 2015-05-27 | Abangares | Se cancela la credencial | La ausencia injustificada a las sesiones del Concejo por más de dos meses es causal para cancelar la credencial del regidor. |
+| [4682-M-2013](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%204682-M-2013.md) | 2013-10-22 | Lepanto | Se cancela la credencial | Los concejales municipales de distrito se rigen por las causales de los regidores: su ausencia injustificada por más de dos meses permite cancelar. |
+| [3292-M-2013](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%203292-M-2013.md) | 2013-07-15 | Jiménez | Se cancela la credencial | La ausencia injustificada a las sesiones del Concejo por más de dos meses es causal para cancelar la credencial del regidor. |
+| [2654-M-2011](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%202654-M-2011.md) | 2011-06-03 | León Cortés | Se rechaza por el fondo | La vicealcaldesa cumplió las funciones asignadas: no hubo ausencia, y su parentesco con el alcalde no es causal de cancelación. |
+| [0544-M-2010](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%200544-M-2010.md) | 2010-01-29 | La Unión | Archivo | La regidora avisó por teléfono de su embarazo y su situación era conocida: las ausencias están justificadas. |
+| [0787-M-2009](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%200787-M-2009.md) | 2009-02-06 | Vázquez de Coronado | Se cancela la credencial | La ausencia injustificada a las sesiones del Concejo por más de dos meses es causal para cancelar la credencial del regidor. |
+| [0364-M-2009](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%200364-M-2009.md) | 2009-01-16 | San Carlos | Se cancela la credencial | La ausencia injustificada a las sesiones del Concejo por más de dos meses es causal para cancelar la credencial del regidor. |
+| [1930-M-2007](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%201930-M-2007.md) | 2007-08-09 | Vázquez de Coronado | Archivo | El Concejo comprobó que el regidor sí asistió y retiró la gestión: no hay causal de cancelación. |
+| [1773-M-2005](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%201773-M-2005.md) | 2005-07-28 | Tarrazú | Se rechaza por el fondo | La ausencia del alcalde fue justificada: el Concejo conoció el permiso para viajar y la designación de su suplente. |
+| [0654-M-2005](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%200654-M-2005.md) | 2005-03-30 | Palmares | Se rechaza por el fondo | La ausencia del alcalde solo es causal si es injustificada, ininterrumpida y mayor que el plazo legal: aquí no se configura. |
+| [0036-M-2005](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%200036-M-2005.md) | 2005-01-06 | Nandayure | Sin lugar | Las ausencias del regidor se debieron a una enfermedad comprobada: son justificadas y no procede cancelar la credencial. |
+| [2711-M-2004](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%202711-M-2004.md) | 2004-10-19 | San Carlos | Se cancela la credencial | La ausencia injustificada a las sesiones del Concejo por más de dos meses es causal para cancelar la credencial del regidor. |
+| [1402-M-2003](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%201402-M-2003.md) | 2003-07-04 | Talamanca | Sin lugar | La regidora tenía una incapacidad y en otras fechas no hubo sesión: no se completan los dos meses de ausencia injustificada. |
+| [0001-M-2001](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%200001-M-2001.md) | 2001-12-05 | Vázquez de Coronado | Se cancela la credencial | La ausencia injustificada a las sesiones del Concejo por más de dos meses es causal para cancelar la credencial del regidor. |
+| [0367-M-2000](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%200367-M-2000.md) | 2000-03-08 | Vázquez de Coronado | Se cancela la credencial | La ausencia injustificada a las sesiones del Concejo por más de dos meses es causal para cancelar la credencial del regidor. |
+| [0643-1999](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%200643-1999.md) | 1999-03-15 | Golfito | Sin lugar | La inasistencia a las sesiones del Concejo no es causal para cancelar la credencial de los síndicos: rige una interpretación restrictiva. |
+| [0838-1997](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%200838-1997.md) | 1997-07-28 | Vázquez de Coronado | Se cancela la credencial | La ausencia injustificada a las sesiones del Concejo por más de dos meses es causal para cancelar la credencial del regidor. |
+
+## Cancelación de credenciales - cambio de domicilio (7)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [0648-M-2014](Cancelación%20de%20credenciales%20-%20cambio%20de%20domicilio/Resolución%20TSE%200648-M-2014.md) | 2014-02-21 | Moravia | Se cancela la credencial | El regidor que deja de ser vecino del cantón pierde un requisito del cargo: su credencial se cancela. |
+| [7992-M-2011](Cancelación%20de%20credenciales%20-%20cambio%20de%20domicilio/Resolución%20TSE%207992-M-2011.md) | 2011-12-07 | Cartago | Se desestima la denuncia | La vecindad exigida para inscribir la candidatura no puede discutirse después de la elección: esa etapa ya precluyó. |
+| [2259-M-2009](Cancelación%20de%20credenciales%20-%20cambio%20de%20domicilio/Resolución%20TSE%202259-M-2009.md) | 2009-05-18 | Goicoechea | Se cancela la credencial | No residir en la circunscripción donde se ejerce el cargo es causal para cancelar la credencial, también de los concejales de distrito. |
+| [1403-M-2003](Cancelación%20de%20credenciales%20-%20cambio%20de%20domicilio/Resolución%20TSE%201403-M-2003.md) | 2003-07-04 | Corredores | Sin lugar | El cambio de domicilio no está previsto como causal para cancelar la credencial de un concejal de distrito. |
+| [1133-M-2001](Cancelación%20de%20credenciales%20-%20cambio%20de%20domicilio/Resolución%20TSE%201133-M-2001.md) | 2001-05-25 | Tibás | Rechazo de plano | El Código Municipal solo exige la inscripción electoral en el cantón: los datos falsos de la cédula los investiga el Registro Civil. |
+| [0211-M-2001](Cancelación%20de%20credenciales%20-%20cambio%20de%20domicilio/Resolución%20TSE%200211-M-2001.md) | 2001-01-16 | Osa | Sin lugar | El Código Municipal solo exige la inscripción electoral en el cantón: vivir en otro lugar no es causal para cancelar la credencial. |
+| [0808-1997](Cancelación%20de%20credenciales%20-%20cambio%20de%20domicilio/Resolución%20TSE%200808-1997.md) |  | Vázquez de Coronado | Se cancela la credencial | El regidor que deja de ser vecino del cantón pierde un requisito del cargo: su credencial se cancela. |
+
+## Cancelación de credenciales - causales taxativas y competencia del Tribunal (43)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [3394-M-SE-2026](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%203394-M-SE-2026.md) | 2026-04-29 | San Ramón | Rechazo de plano | Las causales para cancelar credenciales son taxativas y se interpretan de forma restrictiva: los hechos denunciados no encajan en ninguna. |
+| [0552-M-SE-2026](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%200552-M-SE-2026.md) | 2026-01-23 | Flores | Rechazo de plano | Las causales para cancelar credenciales son taxativas y se interpretan de forma restrictiva: los hechos denunciados no encajan en ninguna. |
+| [0551-M-SE-2026](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%200551-M-SE-2026.md) | 2026-01-23 | Los Chiles | Rechazo de plano | Certificar un expediente sin competencia para ello no es causal de cancelación de la credencial del alcalde. |
+| [0550-M-SE-2026](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%200550-M-SE-2026.md) | 2026-01-23 | Garabito | Rechazo de plano | No ejecutar acuerdos del Concejo sobre pagos no es causal de cancelación de la credencial del alcalde. |
+| [0549-M-SE-2026](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%200549-M-SE-2026.md) | 2026-01-23 | Grecia | Rechazo de plano | Las causales para cancelar credenciales son taxativas y se interpretan de forma restrictiva: los hechos denunciados no encajan en ninguna. |
+| [0546-M-SE-2026](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%200546-M-SE-2026.md) | 2026-01-23 | Quepos | Rechazo de plano | Las causales para cancelar credenciales son taxativas y se interpretan de forma restrictiva: los hechos denunciados no encajan en ninguna. |
+| [5013-M-2025](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%205013-M-2025.md) | 2025-07-17 | San Isidro | Sin lugar | Las causales de cancelación son restrictivas: las faltas al deber de probidad las sanciona el propio gobierno municipal. |
+| [3721-M-SE-2025](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%203721-M-SE-2025.md) | 2025-05-28 | Vázquez de Coronado | Se rechaza por el fondo | Las causales para cancelar credenciales son taxativas y se interpretan de forma restrictiva: los hechos denunciados no encajan en ninguna. |
+| [3442-M-SE-2025](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%203442-M-SE-2025.md) | 2025-05-23 | San Isidro | Rechazo de plano | Las causales para cancelar credenciales son taxativas y se interpretan de forma restrictiva: los hechos denunciados no encajan en ninguna. |
+| [7560-M-SE-2024](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%207560-M-SE-2024.md) | 2024-10-14 | Cañas | Rechazo de plano | Las diferencias sobre cómo conduce la presidencia las sesiones del Concejo no son causal: las resuelve el propio Concejo. |
+| [5992-M-SE-2023](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%205992-M-SE-2023.md) | 2023-07-14 | Alajuela | Rechazo de plano | Estar pensionado no suspende los derechos políticos ni es causal: una persona jubilada puede ejercer un cargo de elección popular. |
+| [8370-M-2018](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%208370-M-2018.md) | 2018-11-29 | Escazú | Sin lugar | Que el alcalde y la vicealcaldesa asistan juntos a las sesiones no quebranta el deber de probidad ni es causal de cancelación. |
+| [4335-M-SE-2018](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%204335-M-SE-2018.md) | 2018-07-16 | Nicoya | Se rechaza por el fondo | Las causales para cancelar credenciales son taxativas y se interpretan de forma restrictiva: los hechos denunciados no encajan en ninguna. |
+| [3708-M-SE-2018](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%203708-M-SE-2018.md) | 2018-06-20 | Escazú | Se rechaza por el fondo | La denuncia no plantea una causal de cancelación: los gestionantes deben acudir primero al Concejo Municipal. |
+| [3704-M-SE-2018](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%203704-M-SE-2018.md) | 2018-06-20 | Lepanto | Se rechaza por el fondo | A la viceintendenta se le aplican las causales del alcalde, y el incumplimiento de deberes no figura entre ellas. |
+| [2615-M-SE-2018](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%202615-M-SE-2018.md) | 2018-05-09 | Montes de Oca | Rechazo de plano | Las causales para cancelar credenciales son taxativas y se interpretan de forma restrictiva: los hechos denunciados no encajan en ninguna. |
+| [2614-M-SE-2018](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%202614-M-SE-2018.md) | 2018-05-09 | San Ramón | Se rechaza por el fondo | Las causales para cancelar credenciales son taxativas y se interpretan de forma restrictiva: los hechos denunciados no encajan en ninguna. |
+| [2100-M-SE-2018](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%202100-M-SE-2018.md) | 2018-04-06 | Liberia | Rechazo de plano | El acoso laboral que se atribuye al alcalde no es causal de cancelación de credenciales: corresponde a otras instancias. |
+| [2057-M-2018](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%202057-M-2018.md) | 2018-04-04 | La Unión | Sin lugar | El incumplimiento de labores no es causal para cancelar la credencial: las causales legales son las únicas posibles. |
+| [0854-M-SE-2018](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%200854-M-SE-2018.md) | 2018-02-09 | San José | Se rechaza por el fondo | Las causales para cancelar credenciales son taxativas y se interpretan de forma restrictiva: los hechos denunciados no encajan en ninguna. |
+| [0222-M-2018](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%200222-M-2018.md) | 2018-01-16 | Vázquez de Coronado | Rechazo de plano | La presunta agresión a un tercero no es causal: el Tribunal no puede abrir un procedimiento disciplinario contra el funcionario. |
+| [4578-M-SE-2017](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%204578-M-SE-2017.md) | 2017-07-26 | Vázquez de Coronado | Rechazo de plano | Las causales para cancelar credenciales son taxativas y se interpretan de forma restrictiva: los hechos denunciados no encajan en ninguna. |
+| [1156-M-SE-2017](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%201156-M-SE-2017.md) | 2017-02-08 | Garabito | Rechazo de plano | Las causales para cancelar credenciales son taxativas y se interpretan de forma restrictiva: los hechos denunciados no encajan en ninguna. |
+| [5220-M-SE-2016](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%205220-M-SE-2016.md) | 2016-08-12 | Vázquez de Coronado | Rechazo de plano | Renunciar al partido que lo postuló no es causal para cancelar la credencial del regidor: la separación partidaria está protegida. |
+| [4569-M-2013](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%204569-M-2013.md) | 2013-10-15 | Tibás | Archivo | Si la falta al deber de probidad no afecta la Hacienda Pública, corresponde al Concejo Municipal iniciar el procedimiento. |
+| [5415-M-2012](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%205415-M-2012.md) | 2012-07-20 | Goicoechea | Rechazo de plano | El abuso de autoridad, el incumplimiento de deberes y la falta de probidad no son, por sí solos, causal para cancelar la credencial. |
+| [2388-M-2011](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%202388-M-2011.md) | 2011-05-20 | San Isidro | Rechazo de plano | Los hechos ocurrieron cuando ejercía un cargo administrativo: no permiten cancelar la credencial de vicealcaldesa. |
+| [1652-M-2011](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%201652-M-2011.md) | 2011-03-23 | Osa | Archivo | Una denuncia penal o administrativa en trámite no permite cancelar la credencial: hace falta la inhabilitación en sentencia firme. |
+| [3412-M-2010](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%203412-M-2010.md) | 2010-05-07 | Curridabat | Rechazo de plano | Las causales para cancelar credenciales son taxativas y se interpretan de forma restrictiva: los hechos denunciados no encajan en ninguna. |
+| [3544-M-2008](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%203544-M-2008.md) | 2008-10-09 | Alajuela | Archivo | Los hechos denunciados requieren un procedimiento de la Contraloría o no son causal: el Tribunal es incompetente para investigarlos. |
+| [3388-M-2008](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%203388-M-2008.md) | 2008-09-29 | Tibás | Rechazo de plano | Las causales para cancelar credenciales son taxativas y se interpretan de forma restrictiva: los hechos denunciados no encajan en ninguna. |
+| [2204-M-2008](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%202204-M-2008.md) | 2008-06-19 | Matina | Rechazo de plano | El mal manejo de fondos de una asociación de desarrollo no es causal para cancelar la credencial del regidor que la preside. |
+| [1212-M-2008](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%201212-M-2008.md) | 2008-04-11 | San Carlos | Archivo | Las causales para cancelar credenciales son taxativas y se interpretan de forma restrictiva: los hechos denunciados no encajan en ninguna. |
+| [3393-M-2007](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%203393-M-2007.md) | 2007-12-10 | San José | Rechazo de plano | Las causales para cancelar credenciales son taxativas y se interpretan de forma restrictiva: los hechos denunciados no encajan en ninguna. |
+| [1600-M-2006](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%201600-M-2006.md) | 2006-05-17 | Oreamuno | Rechazo de plano | Las causales para cancelar credenciales son taxativas y se interpretan de forma restrictiva: los hechos denunciados no encajan en ninguna. |
+| [0337-M-2006](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%200337-M-2006.md) | 2006-01-31 | Orotina | Suspende el dictado de la resolución final | Los hechos no son causal en sí mismos, pero podrían ser delito: el Tribunal los pone en conocimiento del Ministerio Público y espera lo que se resuelva. |
+| [1034-M-2005](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%201034-M-2005.md) | 2005-05-12 | La Unión | Se rechaza por el fondo | Las causales para cancelar credenciales son taxativas y se interpretan de forma restrictiva: los hechos denunciados no encajan en ninguna. |
+| [0715-M-2005](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%200715-M-2005.md) | 2005-04-06 | Moravia | Rechazo de plano | Las causales para cancelar credenciales son taxativas y se interpretan de forma restrictiva: los hechos denunciados no encajan en ninguna. |
+| [1603-M-2003](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%201603-M-2003.md) | 2003-07-28 | Goicoechea | Rechazo de plano | La inasistencia no es causal para cancelar la credencial de un concejal de distrito: el Código solo prevé la renuncia. |
+| [1701-M-2001](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%201701-M-2001.md) | 2001-08-17 | Puntarenas | Parcialmente con lugar | Las causales de los regidores no se aplican a los síndicos; la posible infracción a la zona marítimo terrestre se remite a la Procuraduría. |
+| [2589-1999](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%202589-1999.md) | 1999-12-01 | Santa Bárbara | Rechazo de plano | El Tribunal no tiene una jurisdicción disciplinaria plena sobre los regidores: solo cancela credenciales por las causales que fija la ley. |
+| [5708-M-SE-2026](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%205708-M-SE-2026.md) |  | Cañas | Rechazo de plano | Las causales para cancelar credenciales son taxativas y se interpretan de forma restrictiva: los hechos denunciados no encajan en ninguna. |
+| [3056-M-SE-2019](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%203056-M-SE-2019.md) |  | Vázquez de Coronado | Rechazo de plano | Las causales para cancelar credenciales son taxativas y se interpretan de forma restrictiva: los hechos denunciados no encajan en ninguna. |
+
+## Cancelación de credenciales - fallecimiento (9)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [9773-M-2026](Cancelación%20de%20credenciales%20-%20fallecimiento/Resolución%20TSE%209773-M-2026.md) | 2026-10-30 | Goicoechea | Se cancela la credencial | El fallecimiento obliga a cancelar la credencial del síndico; la vacante de la sindicatura suplente no se llena. |
+| [8419-M-2026](Cancelación%20de%20credenciales%20-%20fallecimiento/Resolución%20TSE%208419-M-2026.md) | 2026-09-17 | Pococí | Se cancela la credencial | El fallecimiento obliga a cancelar la credencial del síndico; la vacante de la sindicatura suplente no se llena. |
+| [5847-M-2020](Cancelación%20de%20credenciales%20-%20fallecimiento/Resolución%20TSE%205847-M-2020.md) | 2020-10-30 | San José | Se cancela la credencial | El fallecimiento obliga a cancelar la credencial del síndico; la vacante de la sindicatura suplente no se llena. |
+| [5607-M-2020](Cancelación%20de%20credenciales%20-%20fallecimiento/Resolución%20TSE%205607-M-2020.md) | 2020-10-13 | Quepos | Se cancela la credencial | El fallecimiento obliga a cancelar la credencial y a designar a la persona que sigue en la lista del mismo partido. |
+| [4703-M-2019](Cancelación%20de%20credenciales%20-%20fallecimiento/Resolución%20TSE%204703-M-2019.md) | 2019-07-19 | Desamparados | Se cancela la credencial | El fallecimiento obliga a cancelar la credencial del síndico; la vacante de la sindicatura suplente no se llena. |
+| [3793-M-2019](Cancelación%20de%20credenciales%20-%20fallecimiento/Resolución%20TSE%203793-M-2019.md) | 2019-06-12 | Siquirres | Se cancela la credencial | Fallecida la síndica y sin suplente del mismo partido, el cargo se llena con otra candidatura para que el distrito tenga representación. |
+| [3675-M-2019](Cancelación%20de%20credenciales%20-%20fallecimiento/Resolución%20TSE%203675-M-2019.md) | 2019-06-05 | San José | Se cancela la credencial | El fallecimiento obliga a cancelar la credencial del síndico; la vacante de la sindicatura suplente no se llena. |
+| [1525-M-2008](Cancelación%20de%20credenciales%20-%20fallecimiento/Resolución%20TSE%201525-M-2008.md) | 2008-04-28 | San Ramón | Se cancela la credencial | El fallecimiento obliga a cancelar la credencial y a designar a la persona que sigue en la lista del mismo partido. |
+| [1751-M-2002](Cancelación%20de%20credenciales%20-%20fallecimiento/Resolución%20TSE%201751-M-2002.md) | 2002-09-23 | Guácimo | Se cancela la credencial | El fallecimiento obliga a cancelar la credencial y a designar a la persona que sigue en la lista del mismo partido. |
+
+## Cancelación de credenciales - faltas contra la Hacienda Pública (26)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [6653-M-2017](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%206653-M-2017.md) | 2017-10-27 | Santa Ana | Sin lugar | La cancelación de credenciales es un acto jurisdiccional electoral: ninguna otra autoridad judicial puede revisarla. |
+| [5810-M-2017](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%205810-M-2017.md) | 2017-09-18 | Matina | Sin lugar | El alcalde pudo defenderse y su decisión ilegal causó daño: el recurso no desvirtúa la falta y la cancelación se confirma. |
+| [2120-M-SE-2017](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%202120-M-SE-2017.md) | 2017-03-27 | Matina | Se cancela la credencial | La falta grave contra la Hacienda Pública, acreditada por la Contraloría con el debido proceso, obliga a cancelar la credencial. |
+| [1938-M-SE-2017](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%201938-M-SE-2017.md) | 2017-03-20 | Santa Ana | Se cancela la credencial | El procedimiento que siguió el Concejo contra el regidor respetó su defensa y acreditó la falta grave: se cancela la credencial. |
+| [2033-M-2016](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%202033-M-2016.md) | 2016-03-17 | Abangares | Sin lugar | La Contraloría respetó la defensa de los investigados y el recurso no desvirtúa la falta: la cancelación se confirma. |
+| [1345-M-2016](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%201345-M-2016.md) | 2016-02-25 | Puntarenas | Se cancela la credencial | Dar en arriendo un bien municipal contra el criterio técnico y legal es falta grave a la Hacienda Pública y justifica cancelar la credencial. |
+| [8184-M-2011](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%208184-M-2011.md) | 2011-12-16 | Goicoechea | Se cancela la credencial | Nombrar en la municipalidad a un pariente por afinidad viola la prohibición del artículo 127 del Código Municipal y justifica cancelar la credencial. |
+| [7105-M-2011](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%207105-M-2011.md) | 2011-11-18 | Atenas | Sin lugar | Ser electo por el pueblo no impide cancelar la credencial por faltas graves que la Contraloría acreditó con el debido proceso. |
+| [6673-M-2011](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%206673-M-2011.md) | 2011-11-01 | Atenas | Se cancela la credencial | La potestad de cancelar credenciales no caduca si la persona se reelige de forma consecutiva en el mismo cargo. |
+| [4490-M-2009](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%204490-M-2009.md) | 2009-10-01 | Palmares | Se cancela la credencial | La falta grave contra la Hacienda Pública, acreditada por la Contraloría con el debido proceso, obliga a cancelar la credencial. |
+| [4386-M-2009](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%204386-M-2009.md) | 2009-09-23 | Talamanca | Se cancela la credencial | Negociar con particulares en conflicto con el interés municipal viola el deber de probidad y justifica cancelar la credencial del regidor. |
+| [2604-M-2008](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%202604-M-2008.md) | 2008-08-05 | Acosta | Se cancela la credencial | La omisión del alcalde suplente constituye culpa grave y falta contra la fiscalización de la Hacienda Pública: se cancela la credencial. |
+| [0989-M-2008](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%200989-M-2008.md) | 2008-03-14 | San Mateo | Se cancela la credencial | La falta grave contra la Hacienda Pública, acreditada por la Contraloría con el debido proceso, obliga a cancelar la credencial. |
+| [0927-M-2008](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%200927-M-2008.md) | 2008-03-10 | San Mateo | Se cancela la credencial | La falta grave contra la Hacienda Pública, acreditada por la Contraloría con el debido proceso, obliga a cancelar la credencial. |
+| [0408-M-2008](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%200408-M-2008.md) | 2008-02-08 | Paraíso | Se cancela la credencial | La falta grave contra la Hacienda Pública, acreditada por la Contraloría con el debido proceso, obliga a cancelar la credencial. |
+| [0060-M-2007](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%200060-M-2007.md) | 2007-01-05 | Tarrazú | Se cancela la credencial | La falta grave contra la Hacienda Pública, acreditada por la Contraloría con el debido proceso, obliga a cancelar la credencial. |
+| [1302-M-2006](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%201302-M-2006.md) | 2006-04-06 | Golfito | Se cancela la credencial | La falta grave contra la Hacienda Pública, acreditada por la Contraloría con el debido proceso, obliga a cancelar la credencial. |
+| [1296-M-2006](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%201296-M-2006.md) | 2006-04-06 | Osa | Se cancela la credencial | La falta grave contra la Hacienda Pública, acreditada por la Contraloría con el debido proceso, obliga a cancelar la credencial. |
+| [1276-M-2006](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%201276-M-2006.md) | 2006-04-05 | Nicoya | Se cancela la credencial | La falta grave contra la Hacienda Pública, acreditada por la Contraloría con el debido proceso, obliga a cancelar la credencial. |
+| [1469-M-2005](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%201469-M-2005.md) | 2005-06-24 | Tibás | Archivo | Cada período de una regiduría es un mandato distinto: no se cancela la credencial actual por faltas cometidas en el período anterior. |
+| [0633-1998](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%200633-1998.md) | 1998-05-25 | Buenos Aires | Sin lugar | Condonar intereses por un error de la propia Municipalidad no es una exoneración tributaria ilegal: no hay mérito para sancionar a los regidores. |
+| [0487-1998](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%200487-1998.md) | 1998-05-04 | Abangares | Se rechaza por el fondo | Los regidores aprobaron los pagos por un error explicable y no con dolo o culpa: no procede sancionarlos con la pérdida de la credencial. |
+| [0464-1998](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%200464-1998.md) | 1998-04-21 | Siquirres | Se cancela la credencial | Los regidores que votaron el acuerdo contrario al Código Municipal responden por él y pierden la credencial. |
+| [0623-1997](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%200623-1997.md) | 1997-05-07 | Puntarenas | Sin lugar | El presupuesto no se aprobó a tiempo porque el ejecutivo lo presentó tarde: los regidores no responden por ello. |
+| [1304-1996](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%201304-1996.md) | 1996-11-29 | Montes de Oca | Otra decisión | Los regidores que votaron el acuerdo de giro ilegal responden por él: la posibilidad de veto del ejecutivo no los exime. |
+| [0185-M-2007](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%200185-M-2007.md) |  | Oreamuno | Se cancela la credencial | La falta grave contra la Hacienda Pública, acreditada por la Contraloría con el debido proceso, obliga a cancelar la credencial. |
+
+## Cancelación de credenciales - incompatibilidad entre cargos (14)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [7114-M-SE-2026](Cancelación%20de%20credenciales%20-%20incompatibilidad%20entre%20cargos/Resolución%20TSE%207114-M-SE-2026.md) | 2026-08-11 | Limón | Se rechaza por el fondo | La incompatibilidad entre la regiduría y el empleo municipal cesó al terminar la relación laboral: ya no hay causal de cancelación. |
+| [2874-M-2026](Cancelación%20de%20credenciales%20-%20incompatibilidad%20entre%20cargos/Resolución%20TSE%202874-M-2026.md) | 2026-04-09 | San José | Se cancela la credencial | La diputación es incompatible con un cargo municipal de elección popular: la credencial se cancela desde que inicia el nuevo cargo. |
+| [2873-M-2026](Cancelación%20de%20credenciales%20-%20incompatibilidad%20entre%20cargos/Resolución%20TSE%202873-M-2026.md) | 2026-04-09 | Santa Bárbara | Se cancela la credencial | La diputación es incompatible con un cargo municipal de elección popular: la credencial se cancela desde que inicia el nuevo cargo. |
+| [2867-M-2026](Cancelación%20de%20credenciales%20-%20incompatibilidad%20entre%20cargos/Resolución%20TSE%202867-M-2026.md) | 2026-04-09 | Alajuela | Se cancela la credencial | La diputación es incompatible con un cargo municipal de elección popular: la credencial se cancela desde que inicia el nuevo cargo. |
+| [2866-M-2026](Cancelación%20de%20credenciales%20-%20incompatibilidad%20entre%20cargos/Resolución%20TSE%202866-M-2026.md) | 2026-04-09 | Heredia | Se cancela la credencial | La diputación es incompatible con un cargo municipal de elección popular: la credencial se cancela desde que inicia el nuevo cargo. |
+| [2865-M-2026](Cancelación%20de%20credenciales%20-%20incompatibilidad%20entre%20cargos/Resolución%20TSE%202865-M-2026.md) | 2026-04-08 | San Carlos | Se cancela la credencial | La diputación es incompatible con un cargo municipal de elección popular: la credencial se cancela desde que inicia el nuevo cargo. |
+| [2864-M-2026](Cancelación%20de%20credenciales%20-%20incompatibilidad%20entre%20cargos/Resolución%20TSE%202864-M-2026.md) | 2026-04-08 | Coto Brus | Se cancela la credencial | La diputación es incompatible con un cargo municipal de elección popular: la credencial se cancela desde que inicia el nuevo cargo. |
+| [2656-M-2026](Cancelación%20de%20credenciales%20-%20incompatibilidad%20entre%20cargos/Resolución%20TSE%202656-M-2026.md) | 2026-04-06 | San Mateo | Se cancela la credencial | La diputación es incompatible con un cargo municipal de elección popular: la credencial se cancela desde que inicia el nuevo cargo. |
+| [2654-M-2026](Cancelación%20de%20credenciales%20-%20incompatibilidad%20entre%20cargos/Resolución%20TSE%202654-M-2026.md) | 2026-04-06 | Goicoechea | Se cancela la credencial | La diputación es incompatible con un cargo municipal de elección popular: la credencial se cancela desde que inicia el nuevo cargo. |
+| [1319-M-SE-2018](Cancelación%20de%20credenciales%20-%20incompatibilidad%20entre%20cargos/Resolución%20TSE%201319-M-SE-2018.md) | 2018-03-02 | Puntarenas | Se rechaza por el fondo | Los regidores no pueden integrar juntas de educación, pero la incompatibilidad cesó antes de resolver: ya no hay causal de cancelación. |
+| [6259-M-SE-2017](Cancelación%20de%20credenciales%20-%20incompatibilidad%20entre%20cargos/Resolución%20TSE%206259-M-SE-2017.md) | 2017-10-13 | Quepos | Se rechaza por el fondo | El vicealcalde segundo solo suple al alcalde: puede ser a la vez empleado municipal, sin que haya incompatibilidad. |
+| [2253-E6-2011](Cancelación%20de%20credenciales%20-%20incompatibilidad%20entre%20cargos/Resolución%20TSE%202253-E6-2011.md) | 2011-05-12 | Dota | Archivo | Las incompatibilidades del alcalde no se extienden al vicealcalde segundo: puede presidir una asociación de desarrollo. |
+| [1681-M-2011](Cancelación%20de%20credenciales%20-%20incompatibilidad%20entre%20cargos/Resolución%20TSE%201681-M-2011.md) | 2011-03-25 | Pococí | Rechazo de plano | Ninguna norma impide a un regidor integrar el comité cantonal de deportes: ejercer ambos cargos no es causal de cancelación. |
+| [2910-E-2004](Cancelación%20de%20credenciales%20-%20incompatibilidad%20entre%20cargos/Resolución%20TSE%202910-E-2004.md) | 2004-11-11 |  | Evacua la consulta | La ley contra la corrupción prohíbe al alcalde y al intendente integrar juntas directivas de asociaciones de desarrollo, salvo que la Contraloría lo autorice. |
+
+## Cancelación de credenciales - inhabilitación y condena penal (5)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [4724-M-2022](Cancelación%20de%20credenciales%20-%20inhabilitación%20y%20condena%20penal/Resolución%20TSE%204724-M-2022.md) | 2022-07-14 | San Carlos | Se cancela la credencial | La inhabilitación para cargos públicos impuesta en sentencia penal firme es causal automática de pérdida de la credencial del alcalde. |
+| [2103-M-2018](Cancelación%20de%20credenciales%20-%20inhabilitación%20y%20condena%20penal/Resolución%20TSE%202103-M-2018.md) | 2018-04-06 | Grecia | Se cancela la credencial | La inhabilitación firme para ejercer cargos públicos es causal para cancelar la credencial de la vicealcaldesa. |
+| [0780-M-2017](Cancelación%20de%20credenciales%20-%20inhabilitación%20y%20condena%20penal/Resolución%20TSE%200780-M-2017.md) | 2017-01-25 | Puntarenas | Sin lugar | La prohibición de ejercer cargos que impone la Contraloría es administrativa: no suspende derechos políticos ni permite cancelar la credencial. |
+| [6061-M-2010](Cancelación%20de%20credenciales%20-%20inhabilitación%20y%20condena%20penal/Resolución%20TSE%206061-M-2010.md) | 2010-09-13 | Alajuela | Se cancela la credencial | La alcaldesa contrató con la Municipalidad por medio de empresas ligadas a ella: la inhabilitación y la falta grave obligan a cancelar la credencial. |
+| [3896-M-2008](Cancelación%20de%20credenciales%20-%20inhabilitación%20y%20condena%20penal/Resolución%20TSE%203896-M-2008.md) | 2008-11-05 | Osa | Archivo | La inhabilitación impuesta por la Contraloría no suspende los derechos políticos: no impide ejercer un cargo de elección popular. |
+
+## Cancelación de credenciales - intervención previa de la Contraloría (43)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [2140-M-SE-2026](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%202140-M-SE-2026.md) | 2026-03-12 | Turrialba | Sin lugar | La Procuraduría de la Ética rechazó la denuncia por falta de probidad: sin su recomendación no puede cancelarse la credencial. |
+| [5984-M-SE-2023](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%205984-M-SE-2023.md) | 2023-07-14 | Quepos | Sin lugar | Si la Contraloría no halla mérito para sancionar, el Tribunal no puede continuar con la cancelación de credenciales. |
+| [2540-M-SE-2019](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%202540-M-SE-2019.md) | 2019-04-05 | San Pablo | Sin lugar | Si la Contraloría no halla mérito para sancionar, el Tribunal no puede continuar con la cancelación de credenciales. |
+| [2254-M-SE-2019](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%202254-M-SE-2019.md) | 2019-03-22 | Coto Brus | Sin lugar | Si la Contraloría no halla mérito para sancionar, el Tribunal no puede continuar con la cancelación de credenciales. |
+| [7062-M-SE-2018](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%207062-M-SE-2018.md) | 2018-10-19 | San José | Sin lugar | Si la Contraloría no halla mérito para sancionar, el Tribunal no puede continuar con la cancelación de credenciales. |
+| [5139-M-SE-2018](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%205139-M-SE-2018.md) | 2018-08-13 | Alajuela | Se rechaza por el fondo | Si la Contraloría no halla mérito para sancionar, el Tribunal no puede continuar con la cancelación de credenciales. |
+| [2388-M-2018](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%202388-M-2018.md) | 2018-04-25 | Belén | Sin lugar | Si la Contraloría no halla mérito para sancionar, el Tribunal no puede continuar con la cancelación de credenciales. |
+| [0157-M-SE-2018](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%200157-M-SE-2018.md) | 2018-01-08 | Belén | Archivo | La Contraloría no halló responsabilidad del alcalde; lo que toca al Concejo se remite a la auditoría interna. |
+| [4692-M-SE-2017](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%204692-M-SE-2017.md) | 2017-07-28 | Buenos Aires | Archivo | Si la Contraloría no halla mérito para sancionar, el Tribunal no puede continuar con la cancelación de credenciales. |
+| [4579-M-SE-2017](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%204579-M-SE-2017.md) | 2017-07-26 | San Pablo | Archivo | Si la Contraloría no halla mérito para sancionar, el Tribunal no puede continuar con la cancelación de credenciales. |
+| [4575-M-SE-2017](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%204575-M-SE-2017.md) | 2017-07-26 | Escazú | Archivo | Si la Contraloría no halla mérito para sancionar, el Tribunal no puede continuar con la cancelación de credenciales. |
+| [8197-M-2015](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%208197-M-2015.md) | 2015-12-18 | Puriscal | Archivo | Si la Contraloría no halla mérito para sancionar, el Tribunal no puede continuar con la cancelación de credenciales. |
+| [2490-M-2015](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%202490-M-2015.md) | 2015-05-29 | Heredia | Archivo | Si la Contraloría no halla mérito para sancionar, el Tribunal no puede continuar con la cancelación de credenciales. |
+| [0921-M-2015](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%200921-M-2015.md) | 2015-02-19 | Puntarenas | Archivo | No se probó el cambio de residencia, y la Contraloría descartó una falta contra la Hacienda Pública: no hay causal. |
+| [5069-M-2014](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%205069-M-2014.md) | 2014-12-03 | Corredores | Archivo | Si la Contraloría no halla mérito para sancionar, el Tribunal no puede continuar con la cancelación de credenciales. |
+| [2633-M-2013](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%202633-M-2013.md) | 2013-05-30 | Coto Brus | Archivo | Si la Contraloría no halla mérito para sancionar, el Tribunal no puede continuar con la cancelación de credenciales. |
+| [6969-M-2012](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%206969-M-2012.md) | 2012-09-28 | Liberia | Archivo | Si la Contraloría no halla mérito para sancionar, el Tribunal no puede continuar con la cancelación de credenciales. |
+| [3951-M-2012](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%203951-M-2012.md) | 2012-05-24 | Limón | Archivo | La Contraloría no halló mérito contra los regidores, y el exalcalde ya concluyó su mandato: el asunto se archiva. |
+| [2354-M-2009](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%202354-M-2009.md) | 2009-05-22 | Tibás | Archivo | La posible infracción al deber de probidad debe tramitarla la Contraloría: solo ella puede recomendar cancelar la credencial. |
+| [2191-M-2009](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%202191-M-2009.md) | 2009-05-14 | Tilarán | Remite el asunto a otra autoridad | La amonestación o la suspensión las aplica la propia Municipalidad; el Tribunal solo interviene si se recomienda cancelar la credencial. |
+| [1114-M-2009](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%201114-M-2009.md) | 2009-03-05 | Tibás | Archivo | La posible infracción al deber de probidad debe tramitarla la Contraloría: solo ella puede recomendar cancelar la credencial. |
+| [2428-M-2008](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%202428-M-2008.md) | 2008-07-16 | Santa Cruz | Remite el asunto a otra autoridad | La posible falta contra la Hacienda Pública la investiga primero la Contraloría, que recomienda la sanción: el asunto se le remite. |
+| [1475-M-2008](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%201475-M-2008.md) | 2008-04-25 | Turrialba | Remite el asunto a otra autoridad | La posible falta contra la Hacienda Pública la investiga primero la Contraloría, que recomienda la sanción: el asunto se le remite. |
+| [1149-M-2008](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%201149-M-2008.md) | 2008-04-09 | Alajuela | Remite el asunto a otra autoridad | La posible falta contra la Hacienda Pública la investiga primero la Contraloría, que recomienda la sanción: el asunto se le remite. |
+| [0713-M-2008](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%200713-M-2008.md) | 2008-02-22 | Tibás | Remite el asunto a otra autoridad | La posible falta contra la Hacienda Pública la investiga primero la Contraloría, que recomienda la sanción: el asunto se le remite. |
+| [0326-M-2008](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%200326-M-2008.md) | 2008-02-01 | Tibás | Archivo | La Contraloría debe determinar si abre un procedimiento por los hechos denunciados: el Tribunal archiva y le remite el expediente. |
+| [0289-M-2008](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%200289-M-2008.md) | 2008-01-25 | Palmares | Remite el asunto a otra autoridad | La posible falta contra la Hacienda Pública la investiga primero la Contraloría, que recomienda la sanción: el asunto se le remite. |
+| [3509-M-2007](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%203509-M-2007.md) | 2007-12-21 | Alajuela | Remite el asunto a otra autoridad | La posible falta contra la Hacienda Pública la investiga primero la Contraloría, que recomienda la sanción: el asunto se le remite. |
+| [3206-M-2006](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%203206-M-2006.md) | 2006-10-06 | Nicoya | Archivo | Si la Contraloría no halla mérito para sancionar, el Tribunal no puede continuar con la cancelación de credenciales. |
+| [2285-M-2006](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%202285-M-2006.md) | 2006-08-03 | Tibás | Archivo | Si la Contraloría no halla mérito para sancionar, el Tribunal no puede continuar con la cancelación de credenciales. |
+| [2132-M-2006](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%202132-M-2006.md) | 2006-07-18 | Monteverde | Archivo | Si la Contraloría no halla mérito para sancionar, el Tribunal no puede continuar con la cancelación de credenciales. |
+| [1606-M-2006](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%201606-M-2006.md) | 2006-05-19 | Quepos | Remite el asunto a otra autoridad | La suspensión cautelar del alcalde que pide el Concejo debe valorarla la Contraloría: el Tribunal no ejerce esa potestad. |
+| [1343-M-2006](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%201343-M-2006.md) | 2006-04-21 | Escazú | Archivo | Si la Contraloría no halla mérito para sancionar, el Tribunal no puede continuar con la cancelación de credenciales. |
+| [1827-M-2005](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%201827-M-2005.md) | 2005-08-04 | Moravia | Suspende el dictado de la resolución final | La posible falta contra la Hacienda Pública la investiga primero la Contraloría, que recomienda la sanción: el asunto se le remite. |
+| [1754-M-2005](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%201754-M-2005.md) | 2005-07-27 | Carrillo | Suspende el dictado de la resolución final | Mientras el Ministerio Público y la Contraloría no resuelvan lo suyo, el Tribunal no puede decidir sobre la cancelación. |
+| [1575-M-2005](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%201575-M-2005.md) | 2005-07-05 | Escazú | Remite el asunto a otra autoridad | La posible falta contra la Hacienda Pública la investiga primero la Contraloría, que recomienda la sanción: el asunto se le remite. |
+| [0856-M-2005](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%200856-M-2005.md) | 2005-04-25 | Curridabat | Remite el asunto a otra autoridad | La posible falta contra la Hacienda Pública la investiga primero la Contraloría, que recomienda la sanción: el asunto se le remite. |
+| [0734-M-2005](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%200734-M-2005.md) | 2005-04-13 | Santa Cruz | Remite el asunto a otra autoridad | La posible falta contra la Hacienda Pública la investiga primero la Contraloría, que recomienda la sanción: el asunto se le remite. |
+| [0395-M-2005](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%200395-M-2005.md) | 2005-02-17 | Matina | Remite el asunto a otra autoridad | La posible falta contra la Hacienda Pública la investiga primero la Contraloría, que recomienda la sanción: el asunto se le remite. |
+| [2932-M-2004](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%202932-M-2004.md) | 2004-11-15 | Pococí | Remite el asunto a otra autoridad | La posible falta contra la Hacienda Pública la investiga primero la Contraloría, que recomienda la sanción: el asunto se le remite. |
+| [1179-E-2000](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%201179-E-2000.md) | 2000-05-30 | Heredia | Remite el asunto a otra autoridad | La posible falta contra la Hacienda Pública la investiga primero la Contraloría, que recomienda la sanción: el asunto se le remite. |
+| [2629-1999](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%202629-1999.md) | 1999-12-08 | Heredia | Remite el asunto a otra autoridad | La posible falta contra la Hacienda Pública la investiga primero la Contraloría, que recomienda la sanción: el asunto se le remite. |
+| [2026-1999](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%202026-1999.md) | 1999-10-13 | Curridabat | Remite el asunto a otra autoridad | La posible falta contra la Hacienda Pública la investiga primero la Contraloría, que recomienda la sanción: el asunto se le remite. |
+
+## Cancelación de credenciales - renuncia (120)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [10008-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%2010008-M-2026.md) | 2026-11-10 | Coto Brus | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [9789-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%209789-M-2026.md) | 2026-11-06 | Coto Brus | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [9188-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%209188-M-2026.md) | 2026-10-07 | San Mateo | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [9169-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%209169-M-2026.md) | 2026-10-06 | Barva | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [8838-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%208838-M-2026.md) | 2026-09-21 | Dota | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [8837-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%208837-M-2026.md) | 2026-09-21 | Vázquez de Coronado | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [8604-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%208604-M-2026.md) | 2026-09-18 | Santa Bárbara | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [8257-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%208257-M-2026.md) | 2026-09-16 | Nandayure | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [7924-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%207924-M-2026.md) | 2026-08-24 | Sarchí | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [7683-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%207683-M-2026.md) | 2026-08-19 | San Carlos | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [6426-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%206426-M-2026.md) | 2026-07-23 | Nicoya | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [6311-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%206311-M-2026.md) | 2026-07-22 | Peñas Blancas | Se cancela la credencial | Los viceintendentes pueden renunciar igual que los vicealcaldes: la credencial se cancela. |
+| [5724-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%205724-M-2026.md) | 2026-07-07 | Nandayure | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [5722-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%205722-M-2026.md) | 2026-07-07 | Monteverde | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [5720-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%205720-M-2026.md) | 2026-07-07 | Puriscal | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [5473-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%205473-M-2026.md) | 2026-07-01 | Bagaces | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [5471-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%205471-M-2026.md) | 2026-06-30 | Escazú | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [5125-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%205125-M-2026.md) | 2026-06-23 | Puntarenas | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [4862-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%204862-M-2026.md) | 2026-06-12 | Monteverde | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [4614-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%204614-M-2026.md) | 2026-06-08 | Puriscal | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [3778-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%203778-M-2026.md) | 2026-05-28 | Turrubares | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [3775-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%203775-M-2026.md) | 2026-05-28 | Turrubares | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [3382-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%203382-M-2026.md) | 2026-04-27 | Río Cuarto | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [3019-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%203019-M-2026.md) | 2026-04-14 | Puntarenas | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [2245-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202245-M-2026.md) | 2026-03-17 | Abangares | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [1564-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%201564-M-2026.md) | 2026-02-19 | Guatuso | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [1208-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%201208-M-2026.md) | 2026-02-13 | Desamparados | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [0956-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%200956-M-2026.md) | 2026-02-06 | Jiménez | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [0950-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%200950-M-2026.md) | 2026-02-05 | Nicoya | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [3913-M-2025](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%203913-M-2025.md) | 2025-06-04 | San Carlos | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [8997-M-2024](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%208997-M-2024.md) | 2024-12-02 | Buenos Aires | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [8374-M-2024](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%208374-M-2024.md) | 2024-11-12 | San Carlos | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [8055-M-2024](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%208055-M-2024.md) | 2024-11-01 | San Carlos | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [5887-M-2024](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%205887-M-2024.md) | 2024-08-13 | Alajuelita | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [2818-M-2024](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202818-M-2024.md) | 2024-04-08 | Naranjo | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [2816-M-2024](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202816-M-2024.md) | 2024-04-08 | Vázquez de Coronado | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [2783-M-2024](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202783-M-2024.md) | 2024-04-04 | Mora | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [2748-M-2024](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202748-M-2024.md) | 2024-04-03 | Nicoya | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [2520-M-2024](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202520-M-2024.md) | 2024-03-19 | Limón | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [5994-M-2020](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%205994-M-2020.md) | 2020-11-11 | Garabito | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [5848-M-2020](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%205848-M-2020.md) | 2020-10-30 | Guácimo | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [5685-M-2020](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%205685-M-2020.md) | 2020-10-15 | Upala | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [5261-M-2020](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%205261-M-2020.md) | 2020-09-18 | San Ramón | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [3047-M-2020](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%203047-M-2020.md) | 2020-06-18 | Aserrí | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [2925-M-2020](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202925-M-2020.md) | 2020-06-16 | San Rafael | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [2812-M-2020](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202812-M-2020.md) | 2020-05-28 | Santa Bárbara | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [2744-M-2020](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202744-M-2020.md) | 2020-05-21 | Dota | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [1825-M-2020](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%201825-M-2020.md) | 2020-03-12 | Alajuela | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [8602-M-2019](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%208602-M-2019.md) | 2019-12-10 | Santa Cruz | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [7387-M-2019](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%207387-M-2019.md) | 2019-10-24 | Flores | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [7386-M-2019](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%207386-M-2019.md) | 2019-10-24 | Heredia | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [6516-M-2019](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%206516-M-2019.md) | 2019-09-30 | Grecia | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [6093-M-2019](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%206093-M-2019.md) | 2019-09-17 | Flores | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [4919-M-2019](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%204919-M-2019.md) | 2019-07-30 | Tilarán | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [4822-M-2019](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%204822-M-2019.md) | 2019-07-29 | Puntarenas | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [4801-M-2019](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%204801-M-2019.md) | 2019-07-24 | Alajuela | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [3199-M-2019](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%203199-M-2019.md) | 2019-05-21 | Cartago | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [2256-M-2019](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202256-M-2019.md) | 2019-03-25 | Garabito | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [1935-M-2019](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%201935-M-2019.md) | 2019-03-08 | Jiménez | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [0931-M-2019](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%200931-M-2019.md) | 2019-02-04 | Paraíso | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [1465-M-2018](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%201465-M-2018.md) | 2018-03-08 | Santa Bárbara | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [8376-M-2016](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%208376-M-2016.md) | 2016-12-16 | Aserrí | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [8371-M-2016](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%208371-M-2016.md) | 2016-12-15 | Cartago | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [7069-M-2015](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%207069-M-2015.md) | 2015-10-30 | Corredores | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [3591-M-2014](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%203591-M-2014.md) | 2014-09-23 | Santa Bárbara | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [4760-M-2013](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%204760-M-2013.md) | 2013-10-29 | Guácimo | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [4675-M-2013](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%204675-M-2013.md) | 2013-10-22 | Tarrazú | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [4504-M-2013](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%204504-M-2013.md) | 2013-10-09 | Guácimo | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [4089-M-2013](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%204089-M-2013.md) | 2013-09-16 | San Ramón | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [2647-M-2013](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202647-M-2013.md) | 2013-05-30 | Oreamuno | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [2430-M-2013](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202430-M-2013.md) | 2013-05-15 | San Carlos | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [3955-M-2012](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%203955-M-2012.md) | 2012-05-24 | San Carlos | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [2885-M-2012](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202885-M-2012.md) | 2012-04-13 | San Carlos | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [0254-M-2012](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%200254-M-2012.md) | 2012-01-17 | San Carlos | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [8147-M-2011](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%208147-M-2011.md) | 2011-12-14 | San Carlos | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [4889-M-2011](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%204889-M-2011.md) | 2011-09-21 | San Carlos | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [2457-M-2011](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202457-M-2011.md) | 2011-05-23 | San Carlos | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [2230-M-2011](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202230-M-2011.md) | 2011-05-06 | San Carlos | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [2125-M-2011](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202125-M-2011.md) | 2011-04-27 | San Carlos | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [2079-M-2011](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202079-M-2011.md) | 2011-04-15 | San Carlos | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [4968-M-2010](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%204968-M-2010.md) | 2010-07-16 | Garabito | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [3884-M-2010](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%203884-M-2010.md) | 2010-05-25 | San Carlos | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [0324-M-2010](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%200324-M-2010.md) | 2010-01-22 | Escazú | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [5787-M-2009](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%205787-M-2009.md) | 2009-12-23 | Escazú | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [5593-M-2009](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%205593-M-2009.md) | 2009-12-11 | Quepos | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [2492-M-2009](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202492-M-2009.md) | 2009-05-28 | Escazú | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [1896-M-2009](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%201896-M-2009.md) | 2009-05-04 | Escazú | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [3263-M-2008](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%203263-M-2008.md) | 2008-09-19 | León Cortés | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [2800-M-2007](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202800-M-2007.md) | 2007-10-10 | Moravia | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [1011-M-2007](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%201011-M-2007.md) | 2007-05-08 | Vázquez de Coronado | Se cancela la credencial | El síndico renunció porque pasó a ocupar una regiduría suplente: la renuncia permite cancelar su credencial de síndico. |
+| [0801-M-2007](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%200801-M-2007.md) | 2007-04-17 | Escazú | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [0275-M-2007](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%200275-M-2007.md) | 2007-01-22 | Escazú | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [2320-M-2006](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202320-M-2006.md) | 2006-08-04 | San Carlos | Sin lugar | La renuncia solo puede retirarse antes de que el Tribunal cancele la credencial: después, la decisión es firme y no tiene recurso. |
+| [2161-M-2006](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202161-M-2006.md) | 2006-07-20 | San Carlos | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [2027-M-2006](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202027-M-2006.md) | 2006-07-04 | San Carlos | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [1998-M-2006](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%201998-M-2006.md) | 2006-06-27 | Vázquez de Coronado | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [1890-M-2006](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%201890-M-2006.md) | 2006-06-20 | San Carlos | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [1810-M-2006](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%201810-M-2006.md) | 2006-06-06 | San Carlos | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [1809-M-2006](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%201809-M-2006.md) | 2006-06-06 | San Carlos | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [0474-M-2005](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%200474-M-2005.md) | 2005-02-24 | Nandayure | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [0404-M-2005](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%200404-M-2005.md) | 2005-02-17 | San Pablo | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [0342-M-2005](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%200342-M-2005.md) | 2005-02-10 | Santa Ana | Sin lugar | El alcalde se retractó de la renuncia antes de que se resolviera y no abandonó el cargo: no procede cancelar su credencial. |
+| [0092-M-2005](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%200092-M-2005.md) | 2005-01-13 | Coto Brus | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [0052-M-2005](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%200052-M-2005.md) | 2005-01-07 | Palmares | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [3076-M-2004](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%203076-M-2004.md) | 2004-12-02 | Orotina | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [2891-M-2004](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202891-M-2004.md) | 2004-11-08 | Belén | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [1875-M-2004](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%201875-M-2004.md) | 2004-07-20 | Sarapiquí | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [1790-M-2004](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%201790-M-2004.md) | 2004-07-15 | Goicoechea | Archivo | La renuncia se retiró antes de que el Tribunal la conociera: no hay causal para cancelar las credenciales. |
+| [1660-M-2004](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%201660-M-2004.md) | 2004-07-02 | Mora | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [1193-M-2004](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%201193-M-2004.md) | 2004-05-18 | Montes de Oca | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [1557-M-2004](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%201557-M-2004.md) | 2004-05-13 | Abangares | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [2274-M-2003](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202274-M-2003.md) | 2003-09-30 | San Carlos | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [2211-M-2003](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202211-M-2003.md) | 2003-09-25 | Oreamuno | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [2040-M-2003](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202040-M-2003.md) | 2003-09-08 | San Mateo | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [0733-M-2003](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%200733-M-2003.md) | 2003-05-06 | Montes de Oca | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+| [1987-M-2002](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%201987-M-2002.md) | 2002-10-29 | Desamparados | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [1318-M-2002](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%201318-M-2002.md) | 2002-07-18 | Escazú | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [0772-M-2001](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%200772-M-2001.md) | 2001-03-23 | Curridabat | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [1617-1999](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%201617-1999.md) | 1999-08-17 | Vázquez de Coronado | Se cancela la credencial | La renuncia voluntaria a la regiduría, conocida por el Concejo, permite cancelar la credencial: renunciar es ejercicio de la libertad. |
+| [8252-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%208252-M-2026.md) |  | Carrillo | Se cancela la credencial | La renuncia voluntaria al cargo municipal de elección popular permite cancelar la credencial: nadie está obligado a permanecer en él. |
+
+## Cancelación de credenciales - requisitos y trámite de la gestión (10)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [7115-M-SE-2026](Cancelación%20de%20credenciales%20-%20requisitos%20y%20trámite%20de%20la%20gestión/Resolución%20TSE%207115-M-SE-2026.md) | 2026-08-11 | Puntarenas | Rechazo de plano | La gestión no cumple los requisitos del Código Electoral para tramitar una cancelación de credenciales: se archiva. |
+| [5893-M-2026](Cancelación%20de%20credenciales%20-%20requisitos%20y%20trámite%20de%20la%20gestión/Resolución%20TSE%205893-M-2026.md) | 2026-07-09 | Vázquez de Coronado | Archivo | El Concejo no aportó en plazo el original o la copia certificada de la carta de renuncia: la gestión se archiva. |
+| [5702-M-SE-2026](Cancelación%20de%20credenciales%20-%20requisitos%20y%20trámite%20de%20la%20gestión/Resolución%20TSE%205702-M-SE-2026.md) | 2026-07-07 | Garabito | Archivo | La denuncia no cumple los requisitos de forma y sus hechos no son causal: se archiva sin prevenir, por economía procesal. |
+| [4891-M-SE-2026](Cancelación%20de%20credenciales%20-%20requisitos%20y%20trámite%20de%20la%20gestión/Resolución%20TSE%204891-M-SE-2026.md) | 2026-06-16 | Puntarenas | Rechazo de plano | La gestión no cumple los requisitos del Código Electoral para tramitar una cancelación de credenciales: se archiva. |
+| [3783-M-SE-2019](Cancelación%20de%20credenciales%20-%20requisitos%20y%20trámite%20de%20la%20gestión/Resolución%20TSE%203783-M-SE-2019.md) | 2019-06-10 | Desamparados | Se rechaza por el fondo | Una gestión no cumplió los requisitos de forma y la otra no plantea una causal acreditada: se rechazan. |
+| [1787-M-SE-2019](Cancelación%20de%20credenciales%20-%20requisitos%20y%20trámite%20de%20la%20gestión/Resolución%20TSE%201787-M-SE-2019.md) | 2019-03-01 | La Unión | Rechazo de plano | El Concejo no acreditó haber seguido el debido proceso contra el regidor: su recomendación de cancelar no puede conocerse. |
+| [2655-M-2009](Cancelación%20de%20credenciales%20-%20requisitos%20y%20trámite%20de%20la%20gestión/Resolución%20TSE%202655-M-2009.md) | 2009-06-12 | Curridabat | Sin lugar | La apelación contra el acto que inicia el procedimiento no permite discutir el fondo: eso se resuelve al final. |
+| [3912-M-2008](Cancelación%20de%20credenciales%20-%20requisitos%20y%20trámite%20de%20la%20gestión/Resolución%20TSE%203912-M-2008.md) | 2008-11-11 | Golfito | Archivo | Quien renuncia no resultó electo regidor: no hay credencial que cancelar. |
+| [2396-M-2004](Cancelación%20de%20credenciales%20-%20requisitos%20y%20trámite%20de%20la%20gestión/Resolución%20TSE%202396-M-2004.md) | 2004-09-16 | Golfito | Otra decisión | Hay identidad de parte denunciada y de hechos sobre la zona marítimo terrestre: el expediente se acumula al que ya está en trámite. |
+| [0006-M-2001](Cancelación%20de%20credenciales%20-%20requisitos%20y%20trámite%20de%20la%20gestión/Resolución%20TSE%200006-M-2001.md) | 2001-02-23 | Quepos | Otra decisión | La gestión no cumple los requisitos mínimos de presentación, ni siquiera trae firma: el Tribunal no la atiende. |
+
+## Cancelación de credenciales - zona marítimo terrestre (8)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [1493-M-2017](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%201493-M-2017.md) | 2017-02-22 | Talamanca | Sin lugar | En zona marítimo terrestre no se cancela la credencial sin un pronunciamiento previo de la jurisdicción penal. |
+| [2259-M-2007](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%202259-M-2007.md) | 2007-09-05 | Nicoya | Remite el asunto a otra autoridad | La infracción a la Ley de la Zona Marítimo Terrestre la investiga primero la Procuraduría: el asunto se le remite. |
+| [0093-M-2005](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%200093-M-2005.md) | 2005-01-13 | Golfito | Remite el asunto a otra autoridad | La infracción a la Ley de la Zona Marítimo Terrestre la investiga primero la Procuraduría: el asunto se le remite. |
+| [3233-M-2004](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%203233-M-2004.md) | 2004-12-20 | Garabito | Se rechaza por el fondo | En infracciones a la Ley de la Zona Marítimo Terrestre rige la prejudicialidad penal: no se cancela la credencial sin condena firme. |
+| [2218-M-2004](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%202218-M-2004.md) | 2004-08-26 | Golfito | Se rechaza por el fondo | En infracciones a la Ley de la Zona Marítimo Terrestre rige la prejudicialidad penal: no se cancela la credencial sin condena firme. |
+| [1982-M-2004](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%201982-M-2004.md) | 2004-08-10 | Golfito | Rechazo de plano | En infracciones a la Ley de la Zona Marítimo Terrestre rige la prejudicialidad penal: no se cancela la credencial sin condena firme. |
+| [2592-1999](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%202592-1999.md) | 1999-12-01 | Nandayure | Remite el asunto a otra autoridad | La infracción a la Ley de la Zona Marítimo Terrestre la investiga primero la Procuraduría: el asunto se le remite. |
+| [2297-1999](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%202297-1999.md) | 1999-11-11 | Parrita | Remite el asunto a otra autoridad | La infracción a la Ley de la Zona Marítimo Terrestre la investiga primero la Procuraduría: el asunto se le remite. |
+
+## Clubes políticos (1)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [2258-E-2002](Clubes%20políticos/Resolución%20TSE%202258-E-2002.md) | 2002-11-29 | Vázquez de Coronado | Sin lugar | No puede inscribirse un club político a menos de cien metros de otro ya inscrito. |
+
+## Consultas populares municipales (1)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [4814-E1-2025](Consultas%20populares%20municipales/Resolución%20TSE%204814-E1-2025.md) | 2025-07-15 | Heredia | Con lugar | No publicar el reglamento de consultas populares impide a los vecinos ejercer su derecho a participar: se ordena promulgarlo. |
+
+## Debates electorales y acceso a los medios (3)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [0835-E1-2020](Debates%20electorales%20y%20acceso%20a%20los%20medios/Resolución%20TSE%200835-E1-2020.md) | 2020-01-31 | San José | Sin lugar | Un medio privado puede escoger a quién invita a un debate: el acceso igualitario solo obliga a los organizadores públicos. |
+| [9049-E1-2019](Debates%20electorales%20y%20acceso%20a%20los%20medios/Resolución%20TSE%209049-E1-2019.md) | 2019-12-23 | Desamparados | Sin lugar | La televisora privada aplicó criterios objetivos y fijados antes para invitar al debate: no hubo trato discriminatorio. |
+| [2295-E-2002](Debates%20electorales%20y%20acceso%20a%20los%20medios/Resolución%20TSE%202295-E-2002.md) | 2002-12-10 |  | Con lugar | El medio estatal excluyó a la candidata sin justificación: violó su derecho a la igualdad en la contienda. |
+
+## Declaratorias de elección (2)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [2383-E-2002](Declaratorias%20de%20elección/Resolución%20TSE%202383-E-2002.md) | 2002-12-20 |  | Otra decisión | Declaratoria de elección de alcaldes de los cantones de Alajuela para el período 2003-2007. |
+| [2382-E-2002](Declaratorias%20de%20elección/Resolución%20TSE%202382-E-2002.md) | 2002-12-20 |  | Otra decisión | Declaratoria de elección de alcaldes de los cantones de San José para el período 2003-2007. |
+
+## Falta de interés actual (30)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [2145-M-SE-2026](Falta%20de%20interés%20actual/Resolución%20TSE%202145-M-SE-2026.md) | 2026-03-12 | Desamparados | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [4262-M-SE-2025](Falta%20de%20interés%20actual/Resolución%20TSE%204262-M-SE-2025.md) | 2025-06-25 | La Unión | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [8896-E3-2024](Falta%20de%20interés%20actual/Resolución%20TSE%208896-E3-2024.md) | 2024-11-26 | San Isidro | Archivo | El nombramiento que el partido buscaba inscribir ya fue acreditado: el recurso carece de interés actual. |
+| [7264-M-SE-2024](Falta%20de%20interés%20actual/Resolución%20TSE%207264-M-SE-2024.md) | 2024-09-27 | Belén | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [7117-M-SE-2024](Falta%20de%20interés%20actual/Resolución%20TSE%207117-M-SE-2024.md) | 2024-09-20 | Flores | Archivo | Las personas denunciadas ya no ejercen el cargo, y ni la Contraloría ni la Procuraduría hallaron mérito contra quien sigue en él. |
+| [10280-E3-2023](Falta%20de%20interés%20actual/Resolución%20TSE%2010280-E3-2023.md) | 2023-12-15 | Alajuela | Archivo | Lo que pedía el recurrente ya no tiene efecto útil: el recurso se archiva por falta de interés actual. |
+| [5620-M-2020](Falta%20de%20interés%20actual/Resolución%20TSE%205620-M-2020.md) | 2020-10-13 | Siquirres | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [5597-M-2020](Falta%20de%20interés%20actual/Resolución%20TSE%205597-M-2020.md) | 2020-10-13 | San José | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [5596-M-2020](Falta%20de%20interés%20actual/Resolución%20TSE%205596-M-2020.md) | 2020-10-13 | Quepos | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [5250-M-2020](Falta%20de%20interés%20actual/Resolución%20TSE%205250-M-2020.md) | 2020-09-17 | Cóbano | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [5171-M-2020](Falta%20de%20interés%20actual/Resolución%20TSE%205171-M-2020.md) | 2020-09-10 | Alajuela | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [2736-M-2020](Falta%20de%20interés%20actual/Resolución%20TSE%202736-M-2020.md) | 2020-05-19 | La Unión | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [2563-M-2020](Falta%20de%20interés%20actual/Resolución%20TSE%202563-M-2020.md) | 2020-05-04 | San Ramón | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [5357-M-2020](Falta%20de%20interés%20actual/Resolución%20TSE%205357-M-2020.md) | 2018-08-03 | Alajuela | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [6179-M-2010](Falta%20de%20interés%20actual/Resolución%20TSE%206179-M-2010.md) | 2010-09-27 | Alajuela | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [3836-M-2010](Falta%20de%20interés%20actual/Resolución%20TSE%203836-M-2010.md) | 2010-05-21 | Curridabat | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [3672-M-2010](Falta%20de%20interés%20actual/Resolución%20TSE%203672-M-2010.md) | 2010-05-13 | Siquirres | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [1582-M-2007](Falta%20de%20interés%20actual/Resolución%20TSE%201582-M-2007.md) | 2007-07-10 | Palmares | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [0467-M-2007](Falta%20de%20interés%20actual/Resolución%20TSE%200467-M-2007.md) | 2007-02-26 | Carrillo | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [0448-M-2007](Falta%20de%20interés%20actual/Resolución%20TSE%200448-M-2007.md) | 2007-02-16 | Escazú | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [0430-M-2007](Falta%20de%20interés%20actual/Resolución%20TSE%200430-M-2007.md) | 2007-02-09 | Tibás | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [0317-M-2007](Falta%20de%20interés%20actual/Resolución%20TSE%200317-M-2007.md) | 2007-01-31 | Santa Cruz | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [1896-M-2006](Falta%20de%20interés%20actual/Resolución%20TSE%201896-M-2006.md) | 2006-06-21 | Golfito | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [1599-M-2006](Falta%20de%20interés%20actual/Resolución%20TSE%201599-M-2006.md) | 2006-05-17 | Osa | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [1540-M-2006](Falta%20de%20interés%20actual/Resolución%20TSE%201540-M-2006.md) | 2006-05-11 | Puntarenas | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [1539-M-2006](Falta%20de%20interés%20actual/Resolución%20TSE%201539-M-2006.md) | 2006-05-11 | Garabito | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [1538-M-2006](Falta%20de%20interés%20actual/Resolución%20TSE%201538-M-2006.md) | 2006-05-11 | Montes de Oca | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [1532-M-2006](Falta%20de%20interés%20actual/Resolución%20TSE%201532-M-2006.md) | 2006-05-11 | Golfito | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [1528-M-2006](Falta%20de%20interés%20actual/Resolución%20TSE%201528-M-2006.md) | 2006-05-11 | Escazú | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+| [2014-M-2002](Falta%20de%20interés%20actual/Resolución%20TSE%202014-M-2002.md) | 2002-10-31 | Garabito | Archivo | La persona denunciada ya no ejerce el cargo: cancelar su credencial carece de interés actual. |
+
+## Inscripción de candidaturas - requisitos y plazos (20)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [10326-E3-2023](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%2010326-E3-2023.md) | 2023-12-27 | Alajuelita | Sin lugar | El partido no impugnó a tiempo la resolución que fijó dónde participaría: ese acto quedó firme y consentido. |
+| [10287-E3-2023](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%2010287-E3-2023.md) | 2023-12-15 | León Cortés | Sin lugar | Vencido el plazo para inscribir candidaturas, la etapa precluye: no puede corregirse el formulario ni agregarse a otra persona. |
+| [10272-E3-2023](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%2010272-E3-2023.md) | 2023-12-14 |  | Sin lugar | Vencido el plazo para inscribir candidaturas, la etapa precluye: no puede corregirse el formulario ni agregarse a otra persona. |
+| [10271-E3-2023](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%2010271-E3-2023.md) | 2023-12-14 | Zarcero | Sin lugar | El recurso no trae razones ni prueba contra la resolución: el rechazo de la candidatura se mantiene. |
+| [10154-E3-2023](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%2010154-E3-2023.md) | 2023-12-13 | San Carlos | Con lugar | El rechazo se basó en un error del registro sobre el sexo del candidato: corregido, la nómina cumple y se inscribe. |
+| [10150-E3-2023](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%2010150-E3-2023.md) | 2023-12-13 | Puerto Jiménez | Sin lugar | Vencido el plazo para inscribir candidaturas, la etapa precluye: no puede corregirse el formulario ni agregarse a otra persona. |
+| [10130-E3-2023](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%2010130-E3-2023.md) | 2023-12-11 | Belén | Sin lugar | El partido pidió inscribir un puesto que le tocaba a otro miembro de la coalición y omitió el propio: no puede corregirse. |
+| [10128-E3-2023](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%2010128-E3-2023.md) | 2023-12-11 | Cañas | Sin lugar | La postulación solo se completa al presentar la nómina en el plazo y por el medio fijados: el partido responde por su omisión. |
+| [10020-E3-2023](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%2010020-E3-2023.md) | 2023-12-07 | Siquirres | Sin lugar | Las personas postuladas no tenían los dos años de inscripción electoral en el cantón: el rechazo de sus candidaturas es correcto. |
+| [10008-E3-2023](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%2010008-E3-2023.md) | 2023-12-05 | San Carlos | Sin lugar | El recurso presentado por un medio no autorizado en la materia electoral se tiene por no interpuesto. |
+| [8928-E3-2023](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%208928-E3-2023.md) | 2023-11-13 | Escazú | Sin lugar | Ante una renuncia, la lista sube en el orden propuesto: no se incorpora a una persona que no estaba en la nómina. |
+| [6315-E3-2021](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%206315-E3-2021.md) | 2021-11-23 |  | Sin lugar | Definir los encabezamientos es un acto preparatorio sin efecto propio: no puede apelarse. |
+| [8960-E3-2019](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%208960-E3-2019.md) | 2019-12-18 | Siquirres | Parcialmente con lugar | El Tribunal no suple lo que el partido omitió en el formulario, pero ordena inscribir las candidaturas rechazadas sin fundamento. |
+| [8913-E3-2019](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%208913-E3-2019.md) | 2019-12-17 | Alajuela | Sin lugar | La asamblea superior no ratificó las nuevas designaciones: sin ese acto, las candidaturas no pueden inscribirse. |
+| [8837-E3-2019](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%208837-E3-2019.md) | 2019-12-13 | San Carlos | Sin lugar | El candidato trasladó su domicilio electoral a otro país: no cumple el tiempo de inscripción en el cantón. |
+| [1833-E-2002](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%201833-E-2002.md) | 2002-10-08 | Desamparados | Con lugar | El servidor judicial debía dejar el cargo seis meses antes de la elección: cuenta la fecha en que cesa y no la de la carta de renuncia. |
+| [1831-E-2002](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%201831-E-2002.md) | 2002-10-08 | Talamanca | Sin lugar | El candidato no completaba, a la toma de posesión, los dos años de inscripción electoral en el cantón que exige el Código Municipal. |
+| [1806-E-2002](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%201806-E-2002.md) | 2002-10-01 |  | Sin lugar | El candidato no completaba, a la toma de posesión, los dos años de inscripción electoral en el cantón que exige el Código Municipal. |
+| [1738-E-2002](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%201738-E-2002.md) | 2002-09-17 | Turrialba | Con lugar | Los dos años de inscripción electoral en el cantón no tienen que ser inmediatos ni continuos hasta la elección. |
+| [1481-E-2002](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%201481-E-2002.md) | 2002-08-09 | Barva | Sin lugar | Los dos años de inscripción electoral en el cantón se cuentan hasta la toma de posesión, y no hasta la inscripción de la candidatura. |
+
+## Medidas cautelares (1)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [1205-E7-2024](Medidas%20cautelares/Resolución%20TSE%201205-E7-2024.md) | 2024-02-06 |  | Sin lugar | La medida cautelar depende de un proceso principal: sin él no procede suspender las elecciones municipales. |
+
+## Nulidad de elecciones y plebiscitos (2)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [221-E4-2012](Nulidad%20de%20elecciones%20y%20plebiscitos/Resolución%20TSE%20221-E4-2012.md) | 2012-01-12 | Pérez Zeledón | Rechazo de plano | La demanda de nulidad del plebiscito no cumple el plazo ni los requisitos legales: se rechaza sin trámite. |
+| [1943-E-2002](Nulidad%20de%20elecciones%20y%20plebiscitos/Resolución%20TSE%201943-E-2002.md) | 2002-10-24 | San José | Sin lugar | La sanción del partido fue posterior a la elección: suspender la militancia no anula la elección de una regidora. |
+
+## Opinión consultiva - admisibilidad (12)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [9171-E8-2026](Opinión%20consultiva%20-%20admisibilidad/Resolución%20TSE%209171-E8-2026.md) | 2026-10-06 | Osa | Rechazo de plano | El régimen salarial de prohibición no es materia electoral: no procede una opinión consultiva. |
+| [6055-E8-2026](Opinión%20consultiva%20-%20admisibilidad/Resolución%20TSE%206055-E8-2026.md) | 2026-07-14 | San José | Rechazo de plano | La paridad en órganos colegiados locales, como el comité de la persona joven, no es materia electoral: no procede la consulta. |
+| [0684-E8-2026](Opinión%20consultiva%20-%20admisibilidad/Resolución%20TSE%200684-E8-2026.md) | 2026-01-28 |  | Rechazo de plano | La pregunta no se relaciona con los próximos comicios municipales: no procede emitir una opinión consultiva. |
+| [3649-E8-2024](Opinión%20consultiva%20-%20admisibilidad/Resolución%20TSE%203649-E8-2024.md) | 2024-05-20 | Guácimo | Rechazo de plano | Ya existe jurisprudencia o norma expresa sobre lo consultado, o el tema no es electoral: no procede una opinión consultiva. |
+| [7301-E8-2023](Opinión%20consultiva%20-%20admisibilidad/Resolución%20TSE%207301-E8-2023.md) | 2023-08-30 |  | Rechazo de plano | Ya existe jurisprudencia o norma expresa sobre lo consultado, o el tema no es electoral: no procede una opinión consultiva. |
+| [6843-E8-2023](Opinión%20consultiva%20-%20admisibilidad/Resolución%20TSE%206843-E8-2023.md) | 2023-08-17 |  | Rechazo de plano | Ya existe jurisprudencia o norma expresa sobre lo consultado, o el tema no es electoral: no procede una opinión consultiva. |
+| [6631-E8-2023](Opinión%20consultiva%20-%20admisibilidad/Resolución%20TSE%206631-E8-2023.md) | 2023-08-15 |  | Rechazo de plano | Ya existe jurisprudencia o norma expresa sobre lo consultado, o el tema no es electoral: no procede una opinión consultiva. |
+| [6389-E8-2023](Opinión%20consultiva%20-%20admisibilidad/Resolución%20TSE%206389-E8-2023.md) | 2023-08-01 | Sarchí | Rechazo de plano | Ya existe jurisprudencia o norma expresa sobre lo consultado, o el tema no es electoral: no procede una opinión consultiva. |
+| [3546-E8-2023](Opinión%20consultiva%20-%20admisibilidad/Resolución%20TSE%203546-E8-2023.md) | 2023-05-18 |  | Rechazo de plano | Ya existe jurisprudencia o norma expresa sobre lo consultado, o el tema no es electoral: no procede una opinión consultiva. |
+| [0439-E8-2023](Opinión%20consultiva%20-%20admisibilidad/Resolución%20TSE%200439-E8-2023.md) | 2023-01-20 | Desamparados | Rechazo de plano | Ya existe jurisprudencia o norma expresa sobre lo consultado, o el tema no es electoral: no procede una opinión consultiva. |
+| [3003-E8-2022](Opinión%20consultiva%20-%20admisibilidad/Resolución%20TSE%203003-E8-2022.md) | 2022-05-17 |  | Rechazo de plano | Ya existen criterios claros sobre los temas consultados: no procede emitir una opinión consultiva. |
+| [1940-E8-2017](Opinión%20consultiva%20-%20admisibilidad/Resolución%20TSE%201940-E8-2017.md) | 2017-03-21 | Guácimo | Rechazo de plano | Las preguntas ajenas al fenómeno electoral, como la potestad disciplinaria municipal, no son materia de opinión consultiva. |
+
+## Paridad de género - alternancia y reacomodo de nóminas (9)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [10293-E3-2023](Paridad%20de%20género%20-%20alternancia%20y%20reacomodo%20de%20nóminas/Resolución%20TSE%2010293-E3-2023.md) | 2023-12-18 | Quepos | Sin lugar | El encabezamiento no puede quedar vacante: el partido debió nombrar una candidatura sustituta para cubrir la renuncia. |
+| [10269-E3-2023](Paridad%20de%20género%20-%20alternancia%20y%20reacomodo%20de%20nóminas/Resolución%20TSE%2010269-E3-2023.md) | 2023-12-14 | Santa Cruz | Sin lugar | El primer lugar de la nómina suplente debía ocuparlo un hombre: sin esa designación, no se inscribe la lista incompleta. |
+| [10152-E3-2023](Paridad%20de%20género%20-%20alternancia%20y%20reacomodo%20de%20nóminas/Resolución%20TSE%2010152-E3-2023.md) | 2023-12-13 | Montes de Oca | Sin lugar | La nómina suplente debe encabezarla el mismo sexo que la propietaria: el partido objeta la regla, pero no demuestra que se aplicara mal. |
+| [10144-E3-2023](Paridad%20de%20género%20-%20alternancia%20y%20reacomodo%20de%20nóminas/Resolución%20TSE%2010144-E3-2023.md) | 2023-12-13 | Guatuso | Sin lugar | El sexo que encabeza la nómina suplente debe ser el mismo de la nómina propietaria: incumplirlo impide inscribirla tal como se presentó. |
+| [10019-E3-2023](Paridad%20de%20género%20-%20alternancia%20y%20reacomodo%20de%20nóminas/Resolución%20TSE%2010019-E3-2023.md) | 2023-12-07 | La Unión | Sin lugar | El sexo que encabeza la nómina suplente debe ser el mismo de la nómina propietaria: incumplirlo impide inscribirla tal como se presentó. |
+| [10014-E3-2023](Paridad%20de%20género%20-%20alternancia%20y%20reacomodo%20de%20nóminas/Resolución%20TSE%2010014-E3-2023.md) | 2023-12-06 |  | Sin lugar | Si una candidatura no se inscribe, la nómina se reacomoda para mantener la alternancia, aunque eso elimine a otra persona. |
+| [10011-E3-2023](Paridad%20de%20género%20-%20alternancia%20y%20reacomodo%20de%20nóminas/Resolución%20TSE%2010011-E3-2023.md) | 2023-12-05 | Grecia | Sin lugar | La nómina suplente debe encabezarla el mismo sexo que la propietaria: si no puede reacomodarse, se rechaza completa. |
+| [8915-E3-2023](Paridad%20de%20género%20-%20alternancia%20y%20reacomodo%20de%20nóminas/Resolución%20TSE%208915-E3-2023.md) | 2023-11-09 | Montes de Oro | Sin lugar | El sexo que encabeza la nómina suplente debe ser el mismo de la nómina propietaria: incumplirlo impide inscribirla tal como se presentó. |
+| [4757-E8-2021](Paridad%20de%20género%20-%20alternancia%20y%20reacomodo%20de%20nóminas/Resolución%20TSE%204757-E8-2021.md) | 2021-09-21 |  | Evacua la consulta | La fórmula presidencial debe respetar la paridad, pero no la alternancia. |
+
+## Paridad de género - estructuras y asambleas de los partidos (12)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [9629-E3-2026](Paridad%20de%20género%20-%20estructuras%20y%20asambleas%20de%20los%20partidos/Resolución%20TSE%209629-E3-2026.md) | 2026-10-21 | Corredores | Sin lugar | El principio de paridad se aplica a los movimientos internos del partido: no puede acreditarse un nombramiento que lo irrespete. |
+| [9173-E3-2026](Paridad%20de%20género%20-%20estructuras%20y%20asambleas%20de%20los%20partidos/Resolución%20TSE%209173-E3-2026.md) | 2026-10-07 | San Carlos | Sin lugar | El principio de paridad se aplica a los movimientos internos del partido: no puede acreditarse un nombramiento que lo irrespete. |
+| [7393-E3-2025](Paridad%20de%20género%20-%20estructuras%20y%20asambleas%20de%20los%20partidos/Resolución%20TSE%207393-E3-2025.md) | 2025-10-27 |  | Sin lugar | El delegado suplente no puede ocupar la vacante de una mujer si con eso se rompe la paridad de la delegación. |
+| [4235-E2-2025](Paridad%20de%20género%20-%20estructuras%20y%20asambleas%20de%20los%20partidos/Resolución%20TSE%204235-E2-2025.md) | 2025-06-23 |  | Sin lugar | La presidencia del movimiento se adjudicó con el mecanismo de paridad del partido, que ajusta el puesto en la fórmula menos votada. |
+| [6468-E8-2024](Paridad%20de%20género%20-%20estructuras%20y%20asambleas%20de%20los%20partidos/Resolución%20TSE%206468-E8-2024.md) | 2024-08-30 |  | Evacua la consulta | La paridad horizontal no se aplica a la renovación de las estructuras internas de los partidos. |
+| [7303-E3-2023](Paridad%20de%20género%20-%20estructuras%20y%20asambleas%20de%20los%20partidos/Resolución%20TSE%207303-E3-2023.md) | 2023-08-30 | Guatuso | Sin lugar | La nómina de delegados territoriales no cumple la paridad: el rechazo de su inscripción es correcto. |
+| [5865-E2-2021](Paridad%20de%20género%20-%20estructuras%20y%20asambleas%20de%20los%20partidos/Resolución%20TSE%205865-E2-2021.md) | 2021-11-09 |  | Sin lugar | Para lograr la paridad cede el puesto la papeleta menos votada con al menos un escaño, según las reglas del partido. |
+| [5066-E3-2021](Paridad%20de%20género%20-%20estructuras%20y%20asambleas%20de%20los%20partidos/Resolución%20TSE%205066-E3-2021.md) | 2021-10-08 |  | Sin lugar | Las estructuras quedaron incompletas por omisiones del propio partido: no puede eximirse de cumplir la ley y su estatuto. |
+| [3693-E2-2021](Paridad%20de%20género%20-%20estructuras%20y%20asambleas%20de%20los%20partidos/Resolución%20TSE%203693-E2-2021.md) | 2021-07-30 | Moravia | Se rechaza por el fondo | El tribunal interno asignó los puestos según los votos y la regla de paridad del partido: no hubo error en la adjudicación. |
+| [3563-E2-2021](Paridad%20de%20género%20-%20estructuras%20y%20asambleas%20de%20los%20partidos/Resolución%20TSE%203563-E2-2021.md) | 2021-07-22 | San José | Se rechaza por el fondo | El tribunal interno asignó los puestos según los votos y la regla de paridad del partido: no hubo error en la adjudicación. |
+| [3517-E2-2021](Paridad%20de%20género%20-%20estructuras%20y%20asambleas%20de%20los%20partidos/Resolución%20TSE%203517-E2-2021.md) | 2021-07-20 | Alajuela | Se rechaza por el fondo | El tribunal interno asignó los puestos según los votos y la regla de paridad del partido: no hubo error en la adjudicación. |
+| [3516-E2-2021](Paridad%20de%20género%20-%20estructuras%20y%20asambleas%20de%20los%20partidos/Resolución%20TSE%203516-E2-2021.md) | 2021-07-20 | Alajuela | Se rechaza por el fondo | El tribunal interno asignó los puestos según los votos y la regla de paridad del partido: no hubo error en la adjudicación. |
+
+## Paridad de género - paridad horizontal (35)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [9202-E8-2026](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%209202-E8-2026.md) | 2026-10-09 |  | Otra decisión | Varía las reglas para verificar la paridad entre los encabezamientos de alcaldías, sindicaturas e intendencias. |
+| [6315-E3-2025](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%206315-E3-2025.md) | 2025-09-26 |  | Sin lugar | Las candidaturas se escogieron en la misma asamblea que definió los encabezamientos: debían fijarse antes de convocar la contienda. |
+| [5953-E3-2025](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%205953-E3-2025.md) | 2025-09-17 |  | Sin lugar | Los encabezamientos se fijan antes de convocar la contienda interna: las candidaturas designadas sin ese paso se anulan. |
+| [10327-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%2010327-E3-2023.md) | 2023-12-27 | Vázquez de Coronado | Sin lugar | La paridad entre los encabezamientos es obligatoria: el partido no probó una circunstancia excepcional que justifique incumplirla. |
+| [10304-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%2010304-E3-2023.md) | 2023-12-20 | Montes de Oca | Parcialmente con lugar | Se admiten las alcaldías, pero no las concejalías: el partido no probó haberse esforzado por lograr la paridad. |
+| [10290-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%2010290-E3-2023.md) | 2023-12-18 | Alajuelita | Sin lugar | La paridad entre los encabezamientos es obligatoria: el partido no probó una circunstancia excepcional que justifique incumplirla. |
+| [10289-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%2010289-E3-2023.md) | 2023-12-15 | Desamparados | Sin lugar | La paridad entre los encabezamientos es obligatoria: el partido no probó una circunstancia excepcional que justifique incumplirla. |
+| [10283-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%2010283-E3-2023.md) | 2023-12-15 | San José | Sin lugar | La paridad entre los encabezamientos es obligatoria: el partido no probó una circunstancia excepcional que justifique incumplirla. |
+| [10282-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%2010282-E3-2023.md) | 2023-12-15 | Barva | Sin lugar | La paridad entre los encabezamientos es obligatoria: el partido no probó una circunstancia excepcional que justifique incumplirla. |
+| [10281-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%2010281-E3-2023.md) | 2023-12-15 | Zarcero | Sin lugar | La paridad entre los encabezamientos es obligatoria: el partido no probó una circunstancia excepcional que justifique incumplirla. |
+| [10276-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%2010276-E3-2023.md) | 2023-12-14 | Orotina | Sin lugar | La paridad debía cumplirse al presentar las nóminas: la renuncia posterior de una papeleta no corrige el defecto. |
+| [10275-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%2010275-E3-2023.md) | 2023-12-14 | Alvarado | Sin lugar | La paridad entre los encabezamientos es obligatoria: el partido no probó una circunstancia excepcional que justifique incumplirla. |
+| [10274-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%2010274-E3-2023.md) | 2023-12-14 | Pococí | Sin lugar | La paridad entre los encabezamientos es obligatoria: el partido no probó una circunstancia excepcional que justifique incumplirla. |
+| [10273-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%2010273-E3-2023.md) | 2023-12-14 |  | Sin lugar | La ratificación no equivale a una nueva postulación: el partido no justificó el incumplimiento de la paridad horizontal. |
+| [10270-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%2010270-E3-2023.md) | 2023-12-14 | Naranjo | Sin lugar | La paridad entre los encabezamientos es obligatoria: el partido no probó una circunstancia excepcional que justifique incumplirla. |
+| [10157-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%2010157-E3-2023.md) | 2023-12-14 |  | Sin lugar | La paridad entre los encabezamientos es obligatoria: el partido no probó una circunstancia excepcional que justifique incumplirla. |
+| [10156-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%2010156-E3-2023.md) | 2023-12-13 | Siquirres | Sin lugar | Una vez convocada la contienda interna, el partido no puede cambiar el sexo del encabezamiento que ya había definido. |
+| [10149-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%2010149-E3-2023.md) | 2023-12-13 | Belén | Con lugar | El partido demostró esfuerzos suficientes para cumplir la paridad: se le aplica la excepción y se admiten sus sindicaturas. |
+| [10148-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%2010148-E3-2023.md) | 2023-12-13 |  | Sin lugar | Sin una definición previa y paritaria de los encabezamientos, no pueden inscribirse las sindicaturas. |
+| [10145-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%2010145-E3-2023.md) | 2023-12-13 | Turrialba | Sin lugar | Sin una definición previa de los encabezamientos por la asamblea superior, no pueden inscribirse las concejalías. |
+| [10141-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%2010141-E3-2023.md) | 2023-12-12 |  | Sin lugar | Sin una definición previa de los encabezamientos por la asamblea superior, no pueden inscribirse las concejalías. |
+| [10123-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%2010123-E3-2023.md) | 2023-12-08 | Escazú | Sin lugar | Una vez convocada la contienda interna, el partido no puede cambiar el sexo del encabezamiento que ya había definido. |
+| [9538-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%209538-E3-2023.md) | 2023-11-21 | Barva | Sin lugar | Una vez convocada la contienda interna, el partido no puede cambiar el sexo del encabezamiento que ya había definido. |
+| [9534-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%209534-E3-2023.md) | 2023-11-21 | Paraíso | Sin lugar | Una vez convocada la contienda interna, el partido no puede cambiar el sexo del encabezamiento que ya había definido. |
+| [8914-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%208914-E3-2023.md) | 2023-11-09 | Sarchí | Sin lugar | Una vez convocada la contienda interna, el partido no puede cambiar el sexo del encabezamiento que ya había definido. |
+| [7812-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%207812-E3-2023.md) | 2023-09-21 |  | Sin lugar | El partido cantonal también debe definir antes la paridad de los encabezamientos en las concejalías de distrito. |
+| [7446-E8-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%207446-E8-2023.md) | 2023-09-08 |  | Evacua la consulta | De forma excepcional y por una sola vez, el partido puede renovar estructuras, fijar encabezamientos y postular en una misma asamblea. |
+| [6252-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%206252-E3-2023.md) | 2023-07-27 | Montes de Oro | Parcialmente con lugar | Omitir a tiempo los encabezamientos impide postular a sindicaturas y concejalías, pero no a los cargos con una sola nómina en el cantón. |
+| [6018-E8-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%206018-E8-2023.md) | 2023-07-19 |  | Otra decisión | Los partidos que renuevan sus estructuras pueden fijar el sexo de los encabezamientos en la asamblea que cierra ese proceso. |
+| [5968-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%205968-E3-2023.md) | 2023-07-12 | Montes de Oca | Con lugar | Un partido cantonal no debe definir de antemano el sexo del encabezamiento en las nóminas únicas, como la de la alcaldía. |
+| [3069-E7-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%203069-E7-2023.md) | 2023-05-09 |  | Sin lugar | El plazo para fijar los encabezamientos no se amplía a los partidos que no están renovando sus estructuras. |
+| [2928-E8-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%202928-E8-2023.md) | 2023-05-02 |  | Evacua la consulta | El sexo de cada encabezamiento se fija antes de iniciar la selección interna, y no se modifica una vez convocada. |
+| [1330-E8-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%201330-E8-2023.md) | 2023-03-06 |  | Otra decisión | Fija las reglas para alternar mujeres y hombres en los encabezamientos de los cargos municipales uninominales desde 2024. |
+| [4131-E1-2020](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%204131-E1-2020.md) | 2020-08-06 | El Guarco | Con lugar | Reservar solo para mujeres la precandidatura a la alcaldía lesionó el derecho de participación política del recurrente. |
+| [1724-E8-2019](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%201724-E8-2019.md) | 2019-02-27 |  | Otra decisión | La paridad exige alternancia dentro de cada nómina y también igual proporción de mujeres y hombres entre los encabezamientos. |
+
+## Paridad de género - sexo registral (4)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [1098-E3-2024](Paridad%20de%20género%20-%20sexo%20registral/Resolución%20TSE%201098-E3-2024.md) | 2024-02-01 |  | Rechazo de plano | El sexo registral de las candidaturas no se abre a consulta pública: la paridad la verifican el Registro Electoral y los partidos. |
+| [10151-E3-2023](Paridad%20de%20género%20-%20sexo%20registral/Resolución%20TSE%2010151-E3-2023.md) | 2023-12-13 | Esparza | Sin lugar | La paridad de las nóminas se verifica con el sexo registral: se rechaza la candidatura que rompía la alternancia. |
+| [0411-E8-2021](Paridad%20de%20género%20-%20sexo%20registral/Resolución%20TSE%200411-E8-2021.md) | 2021-01-26 |  | Evacua la consulta | Los partidos pueden conocer el sexo registral de sus militantes para comprobar que las nóminas cumplan la paridad. |
+| [8764-E3-2019](Paridad%20de%20género%20-%20sexo%20registral/Resolución%20TSE%208764-E3-2019.md) | 2019-12-12 |  | Sin lugar | La paridad de las nóminas se verifica con el sexo registral: se rechaza la segunda candidatura del mismo sexo. |
+
+## Partidos políticos - asambleas y procesos internos (16)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [4810-E1-2025](Partidos%20políticos%20-%20asambleas%20y%20procesos%20internos/Resolución%20TSE%204810-E1-2025.md) | 2025-07-15 | Escazú | Sin lugar | El partido cumplió lo ordenado por la Administración Electoral, y no se probó un perjuicio concreto a la recurrente. |
+| [3916-E2-2025](Partidos%20políticos%20-%20asambleas%20y%20procesos%20internos/Resolución%20TSE%203916-E2-2025.md) | 2025-06-05 | Garabito | Con lugar | La papeleta no tenía personas propietarias de todos los distritos, regla fijada antes de la contienda: se anula su inscripción. |
+| [3387-E1-2025](Partidos%20políticos%20-%20asambleas%20y%20procesos%20internos/Resolución%20TSE%203387-E1-2025.md) | 2025-05-14 |  | Parcialmente con lugar | Sesionar sin convocar a la secretaria general lesiona su derecho de participación: se anulan los acuerdos de esa sesión. |
+| [6002-E8-2024](Partidos%20políticos%20-%20asambleas%20y%20procesos%20internos/Resolución%20TSE%206002-E8-2024.md) | 2024-08-22 |  | Evacua la consulta | Un partido nacional puede ampliar su asamblea si todas las provincias tienen igual número de delegados y se respeta la paridad. |
+| [10297-E3-2023](Partidos%20políticos%20-%20asambleas%20y%20procesos%20internos/Resolución%20TSE%2010297-E3-2023.md) | 2023-12-18 | Acosta | Sin lugar | La asamblea cantonal no se reunió por culpa del partido: la asamblea nacional no podía designar por ella las candidaturas. |
+| [10279-E3-2023](Partidos%20políticos%20-%20asambleas%20y%20procesos%20internos/Resolución%20TSE%2010279-E3-2023.md) | 2023-12-15 | Naranjo | Sin lugar | La asamblea superior no puede postular en lugar de la cantonal si el partido no intentó convocarla. |
+| [8923-E1-2023](Partidos%20políticos%20-%20asambleas%20y%20procesos%20internos/Resolución%20TSE%208923-E1-2023.md) | 2023-11-10 | Palmares | Con lugar | La asamblea superior debía votar si ratificaba las candidaturas: omitirlo lesionó el derecho de participación política. |
+| [0619-E1-2022](Partidos%20políticos%20-%20asambleas%20y%20procesos%20internos/Resolución%20TSE%200619-E1-2022.md) | 2022-01-27 | Carrillo | Sin lugar | El recurrente no obtuvo votos suficientes para el puesto de delegado: el partido solo corrigió una comunicación equivocada. |
+| [4917-E3-2021](Partidos%20políticos%20-%20asambleas%20y%20procesos%20internos/Resolución%20TSE%204917-E3-2021.md) | 2021-09-28 | El Guarco | Parcialmente con lugar | No puede convocarse la asamblea superior sin haber celebrado las inferiores; solo se anula un rechazo mal fundado. |
+| [4190-E2-2021](Partidos%20políticos%20-%20asambleas%20y%20procesos%20internos/Resolución%20TSE%204190-E2-2021.md) | 2021-08-27 | Alajuela | Con lugar | El tribunal interno aplicó mal la cuota de juventud al excluir a la candidata: se ordena inscribirla. |
+| [3835-E1-2021](Partidos%20políticos%20-%20asambleas%20y%20procesos%20internos/Resolución%20TSE%203835-E1-2021.md) | 2021-08-12 | Alajuela | Sin lugar | La nómina incompleta no podía cumplir la paridad ni la cuota de juventud: excluirla de la elección interna fue justificado. |
+| [2715-E1-2021](Partidos%20políticos%20-%20asambleas%20y%20procesos%20internos/Resolución%20TSE%202715-E1-2021.md) | 2021-05-28 |  | Con lugar | Las reglas internas que excluyeron al precandidato violan el derecho de participación política: se desaplican al caso. |
+| [2704-E2-2021](Partidos%20políticos%20-%20asambleas%20y%20procesos%20internos/Resolución%20TSE%202704-E2-2021.md) | 2021-05-27 |  | Sin lugar | El tribunal interno aplicó un reglamento válido: vencido el plazo, no podía autorizar cambios en las candidaturas ya aceptadas. |
+| [1736-E-2002](Partidos%20políticos%20-%20asambleas%20y%20procesos%20internos/Resolución%20TSE%201736-E-2002.md) | 2002-09-17 | Buenos Aires | Con lugar | La asamblea se integró según el estatuto inscrito, porque la reforma aún no lo estaba: vale la elección del candidato que ella hizo. |
+| [1733-E-2002](Partidos%20políticos%20-%20asambleas%20y%20procesos%20internos/Resolución%20TSE%201733-E-2002.md) | 2002-09-13 |  | Con lugar | La asamblea distrital revocó la designación del candidato sin debido proceso y el partido no contestó su gestión: se anula el acuerdo. |
+| [1726-E-2002](Partidos%20políticos%20-%20asambleas%20y%20procesos%20internos/Resolución%20TSE%201726-E-2002.md) | 2002-09-12 |  | Sin lugar | La asamblea cantonal se convocó y sesionó con asistencia suficiente: no se violó el derecho del recurrente a ser electo. |
+
+## Plebiscito revocatorio de mandato (5)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [1047-M-2012](Plebiscito%20revocatorio%20de%20mandato/Resolución%20TSE%201047-M-2012.md) | 2012-02-03 | Pérez Zeledón | Sin lugar | La acción de inconstitucionalidad presentada después del plebiscito no impide ejecutar su resultado: la cancelación se confirma. |
+| [790-E1-2012](Plebiscito%20revocatorio%20de%20mandato/Resolución%20TSE%20790-E1-2012.md) | 2012-01-27 | Siquirres | Con lugar | El Concejo convocó el plebiscito revocatorio sin cumplir las formalidades previas: los acuerdos se anulan. |
+| [0401-M-2012](Plebiscito%20revocatorio%20de%20mandato/Resolución%20TSE%200401-M-2012.md) | 2012-01-18 | Pérez Zeledón | Se cancela la credencial | El resultado del plebiscito revocatorio de mandato obliga a cancelar la credencial del alcalde y a designar a quien lo sustituye. |
+| [7871-E1-2011](Plebiscito%20revocatorio%20de%20mandato/Resolución%20TSE%207871-E1-2011.md) | 2011-12-01 |  | Rechazo de plano | Los reclamos sobre el plebiscito revocatorio ya se resolvieron en la apelación electoral: el amparo no es la vía para discutirlos de nuevo. |
+| [2794-E-2004](Plebiscito%20revocatorio%20de%20mandato/Resolución%20TSE%202794-E-2004.md) | 2004-10-28 | Oreamuno | Rechazo de plano | El acuerdo impugnado no convoca todavía al plebiscito revocatorio: no hay lesión actual que amparar. |
+
+## Recursos contra las resoluciones del Tribunal (28)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [2917-E6-SE-2026](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%202917-E6-SE-2026.md) | 2026-04-14 | Esparza | Admite el recurso | El recurso de reconsideración se presentó en tiempo y forma: se admite para que lo resuelva el Pleno. |
+| [1072-E3-2024](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%201072-E3-2024.md) | 2024-01-29 |  | Rechazo de plano | Las resoluciones del Tribunal en materia electoral no tienen recurso, según el artículo 103 de la Constitución Política. |
+| [2391-E1-2020](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%202391-E1-2020.md) | 2020-04-22 | Escazú | Rechazo de plano | Quien interviene como coadyuvante no es parte principal: bastaba comunicarle el resultado, y no hay nada que aclarar. |
+| [0668-E6-SE-2018](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%200668-E6-SE-2018.md) | 2018-01-31 | Grecia | Admite el recurso | El recurso de reconsideración se presentó en tiempo y forma: se admite para que lo resuelva el Pleno. |
+| [7799-M-2012](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%207799-M-2012.md) | 2012-11-01 | Alajuela | Rechazo de plano | La reconsideración fue improcedente y la prueba aportada no encaja en las causales de revisión: la cancelación sigue firme. |
+| [1904-M-2012](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%201904-M-2012.md) | 2012-03-08 | Goicoechea | Rechazo de plano | La decisión que cancela credenciales es una sentencia electoral, no un acto administrativo: contra ella no procede esta gestión. |
+| [6578-M-2010](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%206578-M-2010.md) | 2010-10-29 | Alajuela | Rechazo de plano | Las resoluciones del Tribunal en materia electoral no tienen recurso, según el artículo 103 de la Constitución Política. |
+| [0115-M-2008](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%200115-M-2008.md) | 2008-01-15 | Paraíso | Con lugar | Anulado el procedimiento de la Contraloría en que se basó, la sentencia que canceló la credencial pierde su sustento y también se anula. |
+| [0379-M-2007](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%200379-M-2007.md) | 2007-02-08 | Tarrazú | Rechazo de plano | Las resoluciones del Tribunal en materia electoral no tienen recurso, según el artículo 103 de la Constitución Política. |
+| [3585-M-2006](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%203585-M-2006.md) | 2006-11-16 | Montes de Oca | Rechazo de plano | Las resoluciones del Tribunal en materia electoral no tienen recurso, según el artículo 103 de la Constitución Política. |
+| [2696-M-2006](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%202696-M-2006.md) | 2006-09-04 | Tibás | Rechazo de plano | La aclaración solo pueden pedirla las partes y no sirve para discutir de nuevo lo resuelto. |
+| [2521-M-2006](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%202521-M-2006.md) | 2006-08-25 | Limón | Rechazo de plano | Las resoluciones del Tribunal en materia electoral no tienen recurso, según el artículo 103 de la Constitución Política. |
+| [1595-M-2006](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%201595-M-2006.md) | 2006-05-17 |  | Rechazo de plano | Las resoluciones del Tribunal en materia electoral no tienen recurso, según el artículo 103 de la Constitución Política. |
+| [1370-M-2006](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%201370-M-2006.md) | 2006-04-25 | Osa | Rechazo de plano | Las resoluciones del Tribunal en materia electoral no tienen recurso, según el artículo 103 de la Constitución Política. |
+| [1367-M-2006](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%201367-M-2006.md) | 2006-04-25 | Nicoya | Rechazo de plano | Las resoluciones del Tribunal en materia electoral no tienen recurso, según el artículo 103 de la Constitución Política. |
+| [2616-M-2005](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%202616-M-2005.md) | 2005-11-01 | Tibás | Rechazo de plano | Las resoluciones del Tribunal en materia electoral no tienen recurso, según el artículo 103 de la Constitución Política. |
+| [2374-M-2005](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%202374-M-2005.md) | 2005-10-07 | Tibás | Rechazo de plano | La aclaración solo sirve para precisar el fallo, no para discutirlo de nuevo. |
+| [2248-M-2005](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%202248-M-2005.md) | 2005-09-23 | Tibás | Rechazo de plano | Las resoluciones del Tribunal en materia electoral no tienen recurso, según el artículo 103 de la Constitución Política. |
+| [2199-M-2005](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%202199-M-2005.md) | 2005-09-16 | Tibás | Rechazo de plano | Las resoluciones del Tribunal en materia electoral no tienen recurso, según el artículo 103 de la Constitución Política. |
+| [0617-M-2005](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%200617-M-2005.md) | 2005-03-18 | Golfito | Rechazo de plano | Las resoluciones del Tribunal en materia electoral no tienen recurso, según el artículo 103 de la Constitución Política. |
+| [0452-M-2005](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%200452-M-2005.md) | 2005-02-23 | Santa Ana | Rechazo de plano | El recurso no demuestra que la resolución fuera arbitraria: el Tribunal motivó por qué se apartó de la recomendación del órgano director. |
+| [2240-M-2004](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%202240-M-2004.md) | 2004-08-26 | Santa Cruz | Rechazo de plano | Cancelar una credencial es una decisión sin recurso ante el propio Tribunal: se rechazan la nulidad, la revocatoria y la apelación. |
+| [2260-M-2003](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%202260-M-2003.md) | 2003-09-29 | Flores | Rechazo de plano | Las resoluciones del Tribunal en materia electoral no tienen recurso, según el artículo 103 de la Constitución Política. |
+| [2012-E-2002](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%202012-E-2002.md) | 2002-10-31 | Desamparados | Rechazo de plano | En la apelación electoral solo son partes quien recurre y el partido: no había que notificar a cada candidatura afectada. |
+| [1810-E-2002](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%201810-E-2002.md) | 2002-10-02 | Limón | Rechazo de plano | Las resoluciones del Tribunal en materia electoral no tienen recurso, según el artículo 103 de la Constitución Política. |
+| [1255-M-2001](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%201255-M-2001.md) | 2001-06-11 | Carrillo | Rechazo de plano | Las resoluciones del Tribunal en materia electoral no tienen recurso, según el artículo 103 de la Constitución Política. |
+| [0744-BIS-1998](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%200744-BIS-1998.md) | 1998-06-26 | Siquirres | Sin lugar | El recurso no desvirtúa la resolución que canceló las credenciales: aceptarlo implicaría delegar una competencia propia del Tribunal. |
+| [1335-1996](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%201335-1996.md) | 1996-12-16 | Montes de Oca | Rechazo de plano | Las resoluciones del Tribunal en materia electoral no tienen recurso, según el artículo 103 de la Constitución Política. |
+
+## Suspensión del alcalde - ejecución de la sanción (9)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [4012-E7-2015](Suspensión%20del%20alcalde%20-%20ejecución%20de%20la%20sanción/Resolución%20TSE%204012-E7-2015.md) | 2015-07-28 |  | Rechazo de plano | El Tribunal no ejecuta las suspensiones que ordena la Contraloría contra funcionarios de elección popular: solo cancela credenciales. |
+| [1703-M-2012](Suspensión%20del%20alcalde%20-%20ejecución%20de%20la%20sanción/Resolución%20TSE%201703-M-2012.md) | 2012-02-24 | San José | Archivo | La Contraloría comunicó la suspensión del alcalde directamente a la Municipalidad: el Tribunal no tiene nada que resolver. |
+| [2147-M-2010](Suspensión%20del%20alcalde%20-%20ejecución%20de%20la%20sanción/Resolución%20TSE%202147-M-2010.md) | 2010-04-05 | Abangares | Designa a quien sustituye de forma temporal | La suspensión que recomienda la Contraloría no la impone el Tribunal, que solo designa a quien sustituye al alcalde durante ese plazo. |
+| [3907-M-2009](Suspensión%20del%20alcalde%20-%20ejecución%20de%20la%20sanción/Resolución%20TSE%203907-M-2009.md) | 2009-08-18 | Pococí | Designa a quien sustituye de forma temporal | La suspensión que recomienda la Contraloría no la impone el Tribunal, que solo designa a quien sustituye al alcalde durante ese plazo. |
+| [3769-M-2009](Suspensión%20del%20alcalde%20-%20ejecución%20de%20la%20sanción/Resolución%20TSE%203769-M-2009.md) | 2009-08-10 | Talamanca | Designa a quien sustituye de forma temporal | La suspensión que recomienda la Contraloría no la impone el Tribunal, que solo designa a quien sustituye al alcalde durante ese plazo. |
+| [2405-M-2006](Suspensión%20del%20alcalde%20-%20ejecución%20de%20la%20sanción/Resolución%20TSE%202405-M-2006.md) | 2006-08-17 | Limón | Designa a quien sustituye de forma temporal | El Tribunal no sanciona a exregidores ni tiene potestad disciplinaria plena: solo designa a quien sustituye al alcalde suspendido. |
+| [2324-M-2006](Suspensión%20del%20alcalde%20-%20ejecución%20de%20la%20sanción/Resolución%20TSE%202324-M-2006.md) | 2006-08-04 | Flores | Designa a quien sustituye de forma temporal | Ante la suspensión temporal del alcalde y la falta de suplentes, ocupa el cargo el presidente del Concejo durante el plazo de la sanción. |
+| [2555-M-2005](Suspensión%20del%20alcalde%20-%20ejecución%20de%20la%20sanción/Resolución%20TSE%202555-M-2005.md) | 2005-10-28 | Matina | Designa a quien sustituye de forma temporal | La suspensión que recomienda la Contraloría no la impone el Tribunal, que solo designa a quien sustituye al alcalde durante ese plazo. |
+| [2157-M-2005](Suspensión%20del%20alcalde%20-%20ejecución%20de%20la%20sanción/Resolución%20TSE%202157-M-2005.md) | 2005-09-08 | Tibás | Designa a quien sustituye de forma temporal | El Tribunal no aplica la suspensión recomendada por la Contraloría, sino que designa a quien sustituye al alcalde durante ese plazo. |
+
+## Veda publicitaria electoral (3)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [8753-E8-2025](Veda%20publicitaria%20electoral/Resolución%20TSE%208753-E8-2025.md) | 2025-12-09 | Escazú | Evacua la consulta | Durante la veda, la Municipalidad puede informar sobre obras y actividades de forma técnica, pero no exaltar logros ni mostrar a sus jerarcas. |
+| [7852-E8-2025](Veda%20publicitaria%20electoral/Resolución%20TSE%207852-E8-2025.md) | 2025-11-10 |  | Evacua la consulta | En la veda solo se admite información técnica indispensable: no se puede exaltar la labor de la institución ni mostrar a sus jerarcas. |
+| [5027-E8-2010](Veda%20publicitaria%20electoral/Resolución%20TSE%205027-E8-2010.md) | 2010-07-26 |  | Evacua la consulta | La veda publicitaria del artículo 142 del Código Electoral rige para las elecciones nacionales y no para las municipales. |
+
+## Vicealcaldía - funciones y ejercicio del cargo (7)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [8255-E1-2026](Vicealcaldía%20-%20funciones%20y%20ejercicio%20del%20cargo/Resolución%20TSE%208255-E1-2026.md) | 2026-09-11 | Los Chiles | Sin lugar | Abrir un procedimiento disciplinario o regular el uso de vehículos no impide por sí mismo ejercer la vicealcaldía primera. |
+| [0509-E1-2025](Vicealcaldía%20-%20funciones%20y%20ejercicio%20del%20cargo/Resolución%20TSE%200509-E1-2025.md) | 2025-01-30 | Vázquez de Coronado | Sin lugar | No se probó que la alcaldesa impidiera al vicealcalde primero ejercer su cargo: las diferencias internas no lesionan sus derechos. |
+| [4497-E1-2018](Vicealcaldía%20-%20funciones%20y%20ejercicio%20del%20cargo/Resolución%20TSE%204497-E1-2018.md) | 2018-07-17 | Lepanto | Rechazo de plano | Que otros funcionarios asistan a actividades por orden del intendente no vacía el cargo de la viceintendenta ni desobedece el amparo. |
+| [3803-E1-2017](Vicealcaldía%20-%20funciones%20y%20ejercicio%20del%20cargo/Resolución%20TSE%203803-E1-2017.md) | 2017-06-20 | Lepanto | Con lugar | El intendente debe asignar a la viceintendenta funciones acordes con su cargo: no hacerlo lesiona sus derechos político-electorales. |
+| [2364-E8-2013](Vicealcaldía%20-%20funciones%20y%20ejercicio%20del%20cargo/Resolución%20TSE%202364-E8-2013.md) | 2013-05-10 | Turrubares | Evacua la consulta | El vicealcalde primero debe cumplir las funciones que le asigne el alcalde, acordes con su jerarquía, y no puede escogerlas. |
+| [2178-E1-2013](Vicealcaldía%20-%20funciones%20y%20ejercicio%20del%20cargo/Resolución%20TSE%202178-E1-2013.md) | 2013-04-30 | Turrubares | Con lugar | La falta de recursos no justifica limitar a la vicealcaldesa primera, ni sus funciones pueden pasar al vicealcalde segundo. |
+| [8652-E8-2012](Vicealcaldía%20-%20funciones%20y%20ejercicio%20del%20cargo/Resolución%20TSE%208652-E8-2012.md) | 2012-12-17 | Montes de Oro | Evacua la consulta | El vicealcalde primero trabaja de forma permanente en lo que le asigne el alcalde, y no se le sustituye en sus ausencias temporales. |
+
+## Violencia política contra las mujeres (2)
+
+| Resolución | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [7363-E1-2026](Violencia%20política%20contra%20las%20mujeres/Resolución%20TSE%207363-E1-2026.md) | 2026-08-17 | Coto Brus | Sin lugar | La prueba no demuestra que el alcalde ejerciera violencia política ni que impidiera a la vicealcaldesa cumplir su cargo. |
+| [0437-E1-2023](Violencia%20política%20contra%20las%20mujeres/Resolución%20TSE%200437-E1-2023.md) | 2023-01-20 | Cartago | Parcialmente con lugar | El amparo tutela a la vicealcaldesa frente a la violencia política que afecta su cargo; las faltas menores se ven en la vía administrativa. |
