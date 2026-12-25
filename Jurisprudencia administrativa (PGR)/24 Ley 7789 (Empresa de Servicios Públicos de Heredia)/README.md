@@ -25,7 +25,7 @@ Total: 29 (22 dictámenes y 7 opiniones jurídicas). Descargados el 24 de noviem
 | [C-046-2010](../08%20Tributaci%C3%B3n%20municipal/Impuesto%20de%20patentes/Dictamen%20C-046-2010.md) | 19/03/2010 | art. 5; art. 6 |  |
 | [C-045-2012](<../18 Seguridad y gestión del riesgo/Dictamen C-045-2012.md>) | 20/02/2012 | art. 6; art. 7; art. 15 |  |
 | [C-304-2013](../09%20Contabilidad,%20tesorer%C3%ADa%20y%20patrimonio/Donaci%C3%B3n%20y%20disposici%C3%B3n%20de%20bienes%20p%C3%BAblicos/Dictamen%20C-304-2013.md) | 16/12/2013 | art. 1; art. 3; art. 4 |  |
-| [C-317-2014](<../14 Ordenamiento territorial y urbanismo/Dictamen C-317-2014.md>) | 03/10/2014 | art. 5; art. 9 |  |
+| [C-317-2014](../14%20Ordenamiento%20territorial%20y%20urbanismo/Obras%20p%C3%BAblicas%20-%20exenci%C3%B3n%20de%20licencia%20municipal/Dictamen%20C-317-2014.md) | 03/10/2014 | art. 5; art. 9 |  |
 | [C-130-2017](../08%20Tributaci%C3%B3n%20municipal/Impuesto%20de%20patentes/Dictamen%20C-130-2017.md) | 12/06/2017 | Toda la Norma |  |
 | [OJ-016-2018](../25%20Sector%20el%C3%A9ctrico/Generaci%C3%B3n,%20concesiones%20y%20tarifas/Opini%C3%B3n%20jur%C3%ADdica%20OJ-016-2018.md) | 25/01/2018 | art. 8 |  |
 | [C-236-2018](../08%20Tributaci%C3%B3n%20municipal/Impuesto%20de%20patentes/Dictamen%20C-236-2018.md) | 19/09/2018 | Toda la Norma |  |
