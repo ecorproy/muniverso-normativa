@@ -26,7 +26,7 @@ for rel in archivos:
     head = ' | '.join(x for x in [titulo, meta.get('numero', ''), meta.get('materia', ''), meta.get('temas', ''), serie] if x)
     docs.write(json.dumps({'ruta': rel, 'fuente': fuente, 'serie': serie, 'titulo': titulo, 'numero': meta.get('numero', ''), 'fecha': meta.get('fecha', ''),
         'materia': (meta.get('materia') or meta.get('temas') or '')[:1000], 'municipalidad': meta.get('municipalidad') or meta.get('institucion') or meta.get('canton') or '',
-        'estado': meta.get('estado', ''), 'enlace': meta.get('enlace', ''), 'largo': len(limpio), 'texto': limpio[:400000]}, ensure_ascii=False) + '\n'); nd += 1
+        'estado': meta.get('estado') or (meta.get('marca_oficial', '').lower() if re.match(r'(Reconsiderado|Aclarado|Adicionado|Ampliado)\b', meta.get('marca_oficial', '')) else ''), 'enlace': meta.get('enlace', ''), 'largo': len(limpio), 'texto': limpio[:400000]}, ensure_ascii=False) + '\n'); nd += 1
     embs.write(json.dumps({'ruta': rel, 'titulo': titulo, 'texto': head + '\n' + limpio[:1600]}, ensure_ascii=False) + '\n')
     # Fragmentos (mismo corte que frag.py), con posiciones sobre el texto sin encabezado.
     pos = [(mm.start(), mm.end()) for mm in re.finditer(r'\S[\s\S]*?(?=\n\s*\n|\Z)', body)]
