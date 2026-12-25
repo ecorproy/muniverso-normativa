@@ -14,7 +14,8 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "La emergencia sanitaria justifica que el Concejo sesione virtualmente de forma excepcional, si se garantizan simultaneidad, deliberación y publicidad."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
-clasificacion_duda: "Anterior al artículo 37 bis del Código Municipal."
+clasificacion_duda: "Anterior al artículo 37 bis del Código Municipal. El encabezado oficial lo marca como «Reconsiderado de oficio parcialmente»; el dictamen posterior no consta en el acervo."
+marca_oficial: "Reconsiderado de oficio parcialmente"
 ---
 # Dictamen C-131-2020
 

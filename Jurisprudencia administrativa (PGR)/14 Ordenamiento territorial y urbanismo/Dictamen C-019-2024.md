@@ -9,7 +9,7 @@ temas: "Control del crecimiento urbano"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24227&param2=0"
 descargado: "2026-11-17"
 fondo: "Ordenamiento territorial y urbanismo; Ley 7789 (ESPH)"
-
+marca_oficial: "Reconsidera de oficio parcialmente"
 ---
 # Dictamen C-019-2024
 

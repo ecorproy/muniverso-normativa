@@ -9,7 +9,7 @@ temas: "Código de Trabajo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14454&param2=0"
 descargado: "2026-11-21"
 fondo: "Código de Trabajo"
-
+marca_oficial: "Reconsidera de oficio"
 ---
 # Dictamen C-086-2007
 

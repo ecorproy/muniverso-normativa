@@ -14,6 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "La sesión extraordinaria se comunica a todos con 24 horas de antelación, también a quien faltó cuando se acordó, al Alcalde y a los suplentes."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
+marca_oficial: "Adicionado"
 ---
 # Dictamen C-210-2006
 

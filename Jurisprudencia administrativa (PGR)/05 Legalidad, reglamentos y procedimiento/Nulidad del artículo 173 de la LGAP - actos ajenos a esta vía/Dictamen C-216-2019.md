@@ -14,6 +14,8 @@ sentido_del_dictamen: "Devuelve sin dictamen favorable"
 ratio: "El reconocimiento de un hijo no es un acto administrativo y no puede anularse por el artículo 173 de la LGAP."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
+marca_oficial: "Reconsiderado de oficio parcialmente"
+clasificacion_duda: "El encabezado oficial lo marca como «Reconsiderado de oficio parcialmente»; el dictamen posterior no consta en el acervo."
 ---
 # Dictamen C-216-2019
 

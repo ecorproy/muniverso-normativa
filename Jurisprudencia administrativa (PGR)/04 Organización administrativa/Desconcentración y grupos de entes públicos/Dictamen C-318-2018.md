@@ -14,6 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "La Ley 8660 consolidó al ICE y sus empresas como grupo, por lo que su Consejo Directivo puede tomar decisiones de gobierno corporativo sobre RACSA."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
+marca_oficial: "Ampliado"
 ---
 # Dictamen C-318-2018
 

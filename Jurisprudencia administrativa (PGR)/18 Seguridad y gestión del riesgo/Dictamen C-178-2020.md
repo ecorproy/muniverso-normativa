@@ -9,7 +9,7 @@ temas: "El principio de continuidad de la actividad administrativa en un estado 
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22204&param2=0"
 descargado: "2026-12-02"
 fondo: "Seguridad y gestión del riesgo"
-
+marca_oficial: "Reconsiderado de oficio parcialmente"
 ---
 # Dictamen C-178-2020
 

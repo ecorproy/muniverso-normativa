@@ -9,7 +9,7 @@ temas: "Áreas silvestres protegidas. Patrimonio natural del estado. Ejercicio d
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19204&param2=0"
 descargado: "2026-12-02"
 fondo: "Contabilidad, tesorería y patrimonio; Gestión ambiental; Ordenamiento territorial y urbanismo"
-
+marca_oficial: "Reconsiderado de oficio parcialmente"
 ---
 # Dictamen C-346-2015
 

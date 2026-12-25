@@ -9,7 +9,7 @@ temas: "carrera administrativa"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17745&param2=0"
 descargado: "2026-11-17"
 fondo: "Empleo público municipal"
-
+marca_oficial: "Reconsidera"
 ---
 # Dictamen C-166-2013
 

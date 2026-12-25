@@ -9,7 +9,7 @@ temas: "Impuestos específicos municipales; concesión de obra pública"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20339&param2=0"
 descargado: "2026-11-17"
 fondo: "Tributación municipal; Contratación pública"
-
+marca_oficial: "Reconsiderado parcialmente"
 ---
 # Dictamen C-037-2018
 

@@ -16,6 +16,7 @@ considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "Adiciona el C-303-2000. Conclusiones extensas. RECONSIDERADO en parte por el C-080-2026: no es obligatorio prevenir la corrección antes de iniciar la cancelación de una concesión."
 reconsiderado_por: "C-080-2026"
+marca_oficial: "Reconsiderado parcialmente"
 ---
 # Dictamen C-351-2006
 

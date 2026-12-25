@@ -14,6 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "La Ley 9047 prohíbe transmitir licencias de licores; las otorgadas con la Ley 10 se podían traspasar solo hasta vencer su plazo bienal."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
+marca_oficial: "Adiciona"
 ---
 # Dictamen C-105-2014
 

@@ -14,7 +14,8 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El Poder Ejecutivo remueve a los policías de tránsito; el Consejo de Personal solo opina, y el acto rige desde su notificación."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
-clasificacion_duda: "Comparar con el C-030-2011, sobre la Policía Penitenciaria."
+clasificacion_duda: "Aclarado por el C-079-2007, que no está en el acervo: el Ministro del ramo dicta la resolución final del procedimiento, como sostiene el C-030-2011."
+marca_oficial: "Aclarado"
 ---
 # Dictamen C-419-2006
 

@@ -8,6 +8,7 @@ materia: "Tributación municipal"
 temas: "Tasa por servicio de policía municipal; servicio indivisible; reconsiderado por C-280-2000 solo en alcantarillado pluvial"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=8521&param2=0"
 descargado: "2026-12-14"
+marca_oficial: "Reconsiderado"
 ---
 # Dictamen C-185-2000
 

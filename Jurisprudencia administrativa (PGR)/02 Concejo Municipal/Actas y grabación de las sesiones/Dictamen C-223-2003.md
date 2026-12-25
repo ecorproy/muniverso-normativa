@@ -16,6 +16,7 @@ considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "RECONSIDERADO en parte por el C-126-2025: quien dé fe de haber visto y oído la grabación completa puede aprobar el acta aunque no asistiera."
 reconsiderado_por: "C-126-2025"
+marca_oficial: "Reconsiderado de oficio parcialmente"
 ---
 # Dictamen C-223-2003
 

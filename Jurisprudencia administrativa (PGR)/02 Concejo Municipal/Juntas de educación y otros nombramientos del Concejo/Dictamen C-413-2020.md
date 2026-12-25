@@ -15,6 +15,7 @@ ratio: "Los regidores no pueden integrar juntas de educación ni administrativas
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "Adicionado por el C-454-2020."
+marca_oficial: "Adicionado"
 ---
 # Dictamen C-413-2020
 

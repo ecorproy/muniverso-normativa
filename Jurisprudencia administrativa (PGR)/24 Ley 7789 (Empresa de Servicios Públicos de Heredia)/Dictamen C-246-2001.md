@@ -10,7 +10,7 @@ enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=106
 descargado: "2026-11-24"
 fuente: "SINALEVI, pestaña «Pronunciamientos de la PGR» de la Ley 7789, versión 4 de 4"
 fondo: "Ley 7789 (ESPH); Tributación municipal"
-
+marca_oficial: "Reconsidera parcialmente"
 ---
 # Dictamen C-246-2001
 

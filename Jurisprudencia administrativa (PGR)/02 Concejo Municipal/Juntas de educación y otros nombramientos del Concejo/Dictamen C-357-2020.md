@@ -16,6 +16,7 @@ considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "RECONSIDERADO en parte por el C-182-2021, en cuanto a los artículos 41 y 43 de la Ley Fundamental de Educación."
 reconsiderado_por: "C-182-2021"
+marca_oficial: "Reconsiderado de oficio parcialmente"
 ---
 # Dictamen C-357-2020
 

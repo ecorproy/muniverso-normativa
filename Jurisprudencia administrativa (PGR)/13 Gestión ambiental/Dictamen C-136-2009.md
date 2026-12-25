@@ -9,7 +9,7 @@ temas: "Evaluación ambiental de proyectos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15861&param2=0"
 descargado: "2026-11-17"
 fondo: "Gestión ambiental"
-
+marca_oficial: "Aclara"
 ---
 # Dictamen C-136-2009
 

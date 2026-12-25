@@ -14,7 +14,8 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Mientras una ley no lo autorice, la junta directiva de una institución autónoma no puede sesionar virtualmente de forma habitual."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
-clasificacion_duda: "Caso del INS."
+clasificacion_duda: "Caso del INS. El encabezado oficial lo marca como «Reconsiderado de oficio parcialmente»; el dictamen posterior no consta en el acervo."
+marca_oficial: "Reconsiderado de oficio parcialmente"
 ---
 # Dictamen C-094-2023
 

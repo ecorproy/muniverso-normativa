@@ -8,6 +8,7 @@ materia: "Sector eléctrico"
 temas: "Ley 7200; generación eléctrica; ICE; mercado eléctrico; expediente 25.942"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=7511&param2=0"
 descargado: "2026-12-10"
+marca_oficial: "Aclarado"
 ---
 # Dictamen C-250-1999
 

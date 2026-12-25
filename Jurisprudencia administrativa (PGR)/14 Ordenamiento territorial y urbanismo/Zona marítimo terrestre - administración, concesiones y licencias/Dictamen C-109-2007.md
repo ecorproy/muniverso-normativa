@@ -16,6 +16,7 @@ considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "Niega competencia municipal para reglamentar la zona marítimo terrestre; comparar con el C-241-2023. RECONSIDERADO en parte por el C-080-2026: no es obligatorio prevenir la corrección antes de iniciar la cancelación de una concesión."
 reconsiderado_por: "C-080-2026"
+marca_oficial: "Reconsiderado parcialmente"
 ---
 # Dictamen C-109-2007
 

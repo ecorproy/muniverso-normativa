@@ -9,7 +9,7 @@ temas: "horas extra"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22699&param2=0"
 descargado: "2026-11-17"
 fondo: "Empleo público municipal; Código de Trabajo; Legalidad, reglamentos y procedimiento"
-
+marca_oficial: "Reconsiderado de oficio parcialmente"
 ---
 # Dictamen C-099-2021
 

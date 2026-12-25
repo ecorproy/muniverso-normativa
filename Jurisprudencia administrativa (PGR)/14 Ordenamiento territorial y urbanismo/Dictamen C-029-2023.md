@@ -9,7 +9,7 @@ temas: "permiso de construcción; tarifas"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23800&param2=0"
 descargado: "2026-11-17"
 fondo: "Ordenamiento territorial y urbanismo; Tributación municipal"
-
+marca_oficial: "Reconsidera de oficio parcialmente"
 ---
 # Dictamen C-029-2023
 

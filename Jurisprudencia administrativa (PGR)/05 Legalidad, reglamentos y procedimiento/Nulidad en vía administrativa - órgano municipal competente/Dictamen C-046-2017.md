@@ -15,6 +15,7 @@ ratio: "Pese a la reforma de la Ley 8773 en materia laboral, el Concejo sigue si
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "Aclara el C-004-2017."
+marca_oficial: "Aclara"
 ---
 # Dictamen C-046-2017
 

@@ -9,7 +9,7 @@ temas: "Urbanizaciones. Permiso para urbanizar. Permiso de construcción. Órgan
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19207&param2=0"
 descargado: "2026-12-02"
 fondo: "Ordenamiento territorial y urbanismo"
-
+marca_oficial: "Aclara"
 ---
 # Dictamen C-338-2015
 

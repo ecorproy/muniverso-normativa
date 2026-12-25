@@ -9,7 +9,7 @@ temas: "disponibilidad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24743&param2=0"
 descargado: "2026-11-17"
 fondo: "Empleo público municipal; Empleo público (Ley Marco y Ley de Salarios)"
-
+marca_oficial: "Reconsidera parcialmente"
 ---
 # Dictamen C-276-2024
 

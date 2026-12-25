@@ -14,7 +14,8 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Sin norma expresa, un órgano colegiado solo puede sesionar virtualmente en situaciones excepcionales y urgentes."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
-clasificacion_duda: "Caso del Colegio de Médicos Veterinarios."
+clasificacion_duda: "Caso del Colegio de Médicos Veterinarios. El encabezado oficial lo marca como «Reconsiderado de oficio parcialmente»; el dictamen posterior no consta en el acervo."
+marca_oficial: "Reconsiderado de oficio parcialmente"
 ---
 # Dictamen C-027-2023
 

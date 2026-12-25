@@ -15,6 +15,7 @@ ratio: "El dictamen solo vale si lo emite la comisión con competencia; ni la Pr
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "Aclara el C-243-2017."
+marca_oficial: "Adiciona"
 ---
 # Dictamen C-044-2018
 

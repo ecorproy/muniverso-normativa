@@ -9,7 +9,7 @@ temas: "Suspensiones disciplinarias"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11569&param2=0"
 descargado: "2026-11-17"
 fondo: "Empleo público municipal; Credenciales y cargos de elección popular"
-
+marca_oficial: "Reconsiderado parcialmente"
 ---
 # Dictamen C-264-1985
 

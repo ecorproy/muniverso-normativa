@@ -9,7 +9,7 @@ temas: "Visado municipal.- planos catastrados.- principios de interpretación no
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20476&param2=0"
 descargado: "2026-12-02"
 fondo: "Ordenamiento territorial y urbanismo"
-
+marca_oficial: "Reconsidera parcialmente"
 ---
 # Dictamen C-131-2018
 

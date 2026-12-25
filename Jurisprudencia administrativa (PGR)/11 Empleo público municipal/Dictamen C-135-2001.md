@@ -9,7 +9,7 @@ temas: "permuta"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10415&param2=0"
 descargado: "2026-11-17"
 fondo: "Empleo público municipal"
-
+marca_oficial: "Aclarado"
 ---
 # Dictamen C-135-2001
 

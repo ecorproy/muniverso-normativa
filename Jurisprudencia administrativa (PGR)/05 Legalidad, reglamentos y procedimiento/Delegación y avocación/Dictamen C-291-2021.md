@@ -15,6 +15,7 @@ ratio: "El Ministro de Relaciones Exteriores puede avocar la potestad sancionato
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "Reconsidera en parte el C-156-1995."
+marca_oficial: "Reconsidera de oficio parcialmente"
 ---
 # Dictamen C-291-2021
 

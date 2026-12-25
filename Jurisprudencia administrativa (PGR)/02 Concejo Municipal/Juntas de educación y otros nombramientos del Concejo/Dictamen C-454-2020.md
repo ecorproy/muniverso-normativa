@@ -15,6 +15,7 @@ ratio: "Los síndicos tampoco pueden integrar juntas de educación ni administra
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "Adiciona el C-413-2020."
+marca_oficial: "Adiciona"
 ---
 # Dictamen C-454-2020
 

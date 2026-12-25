@@ -14,6 +14,8 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El funcionario que labora un día de asueto tiene derecho a pago doble; con salario mensual o quincenal se cumple con un pago sencillo adicional."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
+marca_oficial: "Reconsiderado de oficio"
+clasificacion_duda: "El encabezado oficial lo marca como «Reconsiderado de oficio»; el dictamen posterior no consta en el acervo."
 ---
 # Dictamen C-292-2018
 

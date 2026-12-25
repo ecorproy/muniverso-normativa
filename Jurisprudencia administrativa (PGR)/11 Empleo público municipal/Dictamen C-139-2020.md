@@ -9,7 +9,7 @@ temas: "disponibilidad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21934&param2=0"
 descargado: "2026-11-17"
 fondo: "Empleo público municipal"
-
+marca_oficial: "Reconsidera de oficio"
 ---
 # Dictamen C-139-2020
 

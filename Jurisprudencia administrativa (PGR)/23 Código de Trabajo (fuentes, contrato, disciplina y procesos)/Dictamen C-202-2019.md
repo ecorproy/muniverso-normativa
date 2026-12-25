@@ -9,7 +9,7 @@ temas: "Asuetos por emergencias nacionales; remuneración de quienes deben labor
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21427&param2=0"
 descargado: "2026-12-02"
 fondo: "Código de Trabajo; Seguridad y gestión del riesgo"
-
+marca_oficial: "Reconsidera de oficio"
 ---
 # Dictamen C-202-2019
 

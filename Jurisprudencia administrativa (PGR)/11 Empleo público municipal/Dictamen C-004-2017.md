@@ -9,7 +9,7 @@ temas: "Manual de clases de puestos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19764&param2=0"
 descargado: "2026-11-17"
 fondo: "Empleo público municipal; Alcaldía; Legalidad, reglamentos y procedimiento; Concejo Municipal; Infraestructura vial y obra pública"
-
+marca_oficial: "Aclarado"
 ---
 # Dictamen C-004-2017
 

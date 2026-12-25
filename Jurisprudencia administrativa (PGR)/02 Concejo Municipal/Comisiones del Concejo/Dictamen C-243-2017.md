@@ -15,6 +15,7 @@ ratio: "El dictamen de una comisión sin competencia tiene un vicio que puede an
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "Aclarado por el C-044-2018."
+marca_oficial: "Adicionado"
 ---
 # Dictamen C-243-2017
 

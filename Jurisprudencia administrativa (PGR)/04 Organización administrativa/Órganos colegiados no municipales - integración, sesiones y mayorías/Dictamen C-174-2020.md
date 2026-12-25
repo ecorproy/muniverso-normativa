@@ -16,6 +16,7 @@ considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "Caso de la ARESEP. RECONSIDERADO en parte por el C-126-2025, solo sobre la aprobación de actas por quien no asistió."
 reconsiderado_por: "C-126-2025"
+marca_oficial: "Reconsiderado de oficio parcialmente"
 ---
 # Dictamen C-174-2020
 

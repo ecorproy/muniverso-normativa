@@ -9,7 +9,7 @@ temas: "Salud ocupacional municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14301&param2=0"
 descargado: "2026-11-17"
 fondo: "Empleo público municipal; Código de Trabajo; Organización administrativa"
-
+marca_oficial: "Reconsidera de oficio parcialmente"
 ---
 # Dictamen C-484-2006
 

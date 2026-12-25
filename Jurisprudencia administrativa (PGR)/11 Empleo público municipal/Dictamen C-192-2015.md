@@ -9,7 +9,7 @@ temas: "Prohibición. Contraloría de servicios municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18974&param2=0"
 descargado: "2026-12-02"
 fondo: "Empleo público municipal; Control interno, probidad y transparencia; Alcaldía; Concejo Municipal"
-
+marca_oficial: "Reconsiderado de oficio"
 ---
 # Dictamen C-192-2015
 

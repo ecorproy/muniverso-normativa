@@ -9,7 +9,7 @@ temas: "Facultad de disposición en municipalidades. Donación en municipalidade
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20198&param2=0"
 descargado: "2026-12-02"
 fondo: "Contabilidad, tesorería y patrimonio; Control interno, probidad y transparencia; Catastro, valoración y bienes inmuebles; Contratación pública"
-
+marca_oficial: "Reconsidera de oficio parcialmente"
 ---
 # Dictamen C-186-2017
 

@@ -9,7 +9,7 @@ temas: "Catastro municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16650&param2=0"
 descargado: "2026-11-17"
 fondo: "Catastro, valoración y bienes inmuebles; Ordenamiento territorial y urbanismo; Infraestructura vial y obra pública"
-
+marca_oficial: "Reconsidera de oficio parcialmente"
 ---
 # Dictamen C-070-2011
 

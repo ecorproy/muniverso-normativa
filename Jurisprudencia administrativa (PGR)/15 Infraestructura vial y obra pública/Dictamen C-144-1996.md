@@ -9,7 +9,7 @@ temas: "Mantenimiento periódico de caminos"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=6979&param2=0"
 descargado: "2026-11-17"
 fondo: "Infraestructura vial y obra pública; Tributación municipal"
-
+marca_oficial: "Adiciona"
 ---
 # Dictamen C-144-1996
 

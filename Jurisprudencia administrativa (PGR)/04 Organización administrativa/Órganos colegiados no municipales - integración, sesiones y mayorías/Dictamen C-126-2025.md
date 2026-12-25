@@ -15,6 +15,7 @@ ratio: "El directivo ausente puede aprobar el acta si da fe de haber escuchado y
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "Reconsidera de oficio quince dictámenes sobre aprobación de actas. También resuelve el cuórum y las mayorías del Museo de Arte Costarricense."
+marca_oficial: "Reconsidera de oficio parcialmente"
 ---
 # Dictamen C-126-2025
 

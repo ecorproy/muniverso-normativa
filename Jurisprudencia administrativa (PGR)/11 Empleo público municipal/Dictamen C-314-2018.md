@@ -9,7 +9,7 @@ temas: "Anualidades en el sector público; municipalidades; reformas introducida
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20965&param2=0"
 descargado: "2026-12-02"
 fondo: "Empleo público municipal; Empleo público (Ley Marco y Ley de Salarios)"
-
+marca_oficial: "Reconsiderado de oficio parcialmente"
 ---
 # Dictamen C-314-2018
 

@@ -9,7 +9,7 @@ temas: "Código de Trabajo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14352&param2=0"
 descargado: "2026-11-21"
 fondo: "Código de Trabajo; Empleo público (Ley Marco y Ley de Salarios); Control interno, probidad y transparencia"
-
+marca_oficial: "Reconsiderado de oficio parcialmente"
 ---
 # Dictamen C-020-2007
 

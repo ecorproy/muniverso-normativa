@@ -15,6 +15,7 @@ ratio: "Ningún decreto puede disponer el silencio positivo en materia urbaníst
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "Reconsidera en parte el C-220-2004, el C-279-2007 y el C-141-2008."
+marca_oficial: "Reconsidera"
 ---
 # Dictamen C-282-2016
 

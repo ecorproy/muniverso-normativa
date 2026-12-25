@@ -9,7 +9,7 @@ temas: "15 del Código de Trabajo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21003&param2=0"
 descargado: "2026-11-21"
 fondo: "Código de Trabajo; Control interno, probidad y transparencia; Legalidad, reglamentos y procedimiento"
-
+marca_oficial: "Reconsidera"
 ---
 # Dictamen C-108-1985
 

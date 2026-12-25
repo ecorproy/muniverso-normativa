@@ -9,7 +9,7 @@ temas: "Código de Trabajo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10045&param2=0"
 descargado: "2026-11-21"
 fondo: "Código de Trabajo"
-
+marca_oficial: "Reconsidera parcialmente"
 ---
 # Dictamen C-187-1998
 

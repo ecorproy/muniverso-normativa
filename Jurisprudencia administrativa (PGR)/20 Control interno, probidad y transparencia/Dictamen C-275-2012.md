@@ -9,7 +9,7 @@ temas: "nepotismo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17398&param2=0"
 descargado: "2026-11-17"
 fondo: "Control interno, probidad y transparencia; Ley 7789 (ESPH); Empleo público municipal"
-
+marca_oficial: "Aclara"
 ---
 # Dictamen C-275-2012
 

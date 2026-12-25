@@ -15,6 +15,7 @@ ratio: "Aunque el gobierno municipal es bifronte, el Concejo es el órgano super
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "Aclara el C-235-2010."
+marca_oficial: "Adiciona"
 ---
 # Dictamen C-181-2017
 

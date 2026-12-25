@@ -9,7 +9,7 @@ temas: "Referendos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23956&param2=0"
 descargado: "2026-11-17"
 fondo: "Planificación y participación ciudadana; Credenciales y cargos de elección popular; Legalidad, reglamentos y procedimiento"
-
+marca_oficial: "Reconsidera de oficio parcialmente"
 ---
 # Dictamen C-009-2023
 

@@ -9,7 +9,7 @@ temas: "Municipalidad de Esparza. Permiso o licencia de construcción. Regulariz
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20123&param2=0"
 descargado: "2026-12-02"
 fondo: "Ordenamiento territorial y urbanismo; Código de Trabajo"
-
+marca_oficial: "Reconsidera de oficio parcialmente"
 ---
 # Dictamen C-145-2017
 

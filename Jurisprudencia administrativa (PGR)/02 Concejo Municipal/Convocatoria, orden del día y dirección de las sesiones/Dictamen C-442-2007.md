@@ -14,6 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Sin convocatoria a todos los miembros, con agenda, fecha, hora y lugar, lo acordado en sesión extraordinaria puede ser nulo."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
+marca_oficial: "Adiciona"
 ---
 # Dictamen C-442-2007
 

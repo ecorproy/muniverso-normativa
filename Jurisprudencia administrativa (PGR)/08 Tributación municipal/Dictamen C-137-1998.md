@@ -9,7 +9,7 @@ temas: "cobro judicial; Cobro judicial municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=6969&param2=0"
 descargado: "2026-11-17"
 fondo: "Tributación municipal"
-
+marca_oficial: "Reconsiderado"
 ---
 # Dictamen C-137-1998
 

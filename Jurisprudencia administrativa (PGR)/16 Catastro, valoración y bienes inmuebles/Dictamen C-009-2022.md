@@ -9,7 +9,7 @@ temas: "Municipalidad de Alajuela. Análisis de ley de impuesto sobre bienes inm
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23368&param2=0"
 descargado: "2026-12-02"
 fondo: "Catastro, valoración y bienes inmuebles"
-
+marca_oficial: "Reconsiderado de oficio"
 ---
 # Dictamen C-009-2022
 

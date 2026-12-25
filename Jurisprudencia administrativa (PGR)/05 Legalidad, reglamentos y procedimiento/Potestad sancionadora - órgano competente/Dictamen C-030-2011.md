@@ -14,7 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El Ministro despide o suspende a los policías; el Consejo de Personal solo opina antes, y no se requiere acuerdo previo del Poder Ejecutivo."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
-clasificacion_duda: "Caso de la Policía Penitenciaria. Comparar con el C-419-2006, sobre la Policía de Tránsito."
+clasificacion_duda: "Caso de la Policía Penitenciaria. Sigue el C-079-2007, que aclaró el C-419-2006 sobre la Policía de Tránsito."
 ---
 # Dictamen C-030-2011
 

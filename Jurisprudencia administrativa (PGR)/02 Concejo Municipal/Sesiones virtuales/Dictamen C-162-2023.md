@@ -14,7 +14,8 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El Concejo y sus comisiones solo pueden sesionar virtualmente con emergencia nacional o cantonal declarada (art. 37 bis del Código Municipal)."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
-clasificacion_duda: "Criterio anterior a la Ley 10.458, que reformó las reglas de sesiones virtuales: ver el C-278-2024."
+clasificacion_duda: "Criterio anterior a la Ley 10.458, que reformó las reglas de sesiones virtuales: ver el C-278-2024. El encabezado oficial lo marca como «Reconsiderado de oficio parcialmente»; el dictamen posterior no consta en el acervo."
+marca_oficial: "Reconsiderado de oficio parcialmente"
 ---
 # Dictamen C-162-2023
 

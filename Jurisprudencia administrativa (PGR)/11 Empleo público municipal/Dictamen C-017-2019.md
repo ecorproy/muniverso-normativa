@@ -9,7 +9,7 @@ temas: "Estado patrono único; reconocimiento de tiempo servido; cesantía (Muni
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21042&param2=0"
 descargado: "2026-12-02"
 fondo: "Empleo público municipal; Código de Trabajo"
-
+marca_oficial: "Reconsiderado de oficio parcialmente"
 ---
 # Dictamen C-017-2019
 

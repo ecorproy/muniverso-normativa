@@ -9,7 +9,7 @@ temas: "Consejos de distrito"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20332&param2=0"
 descargado: "2026-11-17"
 fondo: "Planificación y participación ciudadana; Concejo Municipal; Control interno, probidad y transparencia"
-
+marca_oficial: "Reconsidera de oficio parcialmente"
 ---
 # Dictamen C-005-2018
 

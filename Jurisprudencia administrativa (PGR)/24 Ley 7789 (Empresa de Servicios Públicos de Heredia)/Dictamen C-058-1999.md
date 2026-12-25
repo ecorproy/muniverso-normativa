@@ -10,7 +10,7 @@ enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=815
 descargado: "2026-11-24"
 fuente: "SINALEVI, pestaña «Pronunciamientos de la PGR» de la Ley 7789, versión 4 de 4"
 fondo: "Ley 7789 (ESPH)"
-
+marca_oficial: "Reconsiderado parcialmente"
 ---
 # Dictamen C-058-1999
 

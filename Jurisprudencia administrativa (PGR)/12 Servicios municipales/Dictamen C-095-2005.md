@@ -9,7 +9,7 @@ temas: "Operación de mataderos municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13036&param2=0"
 descargado: "2026-11-17"
 fondo: "Servicios municipales; Organización administrativa; Desarrollo social, cultura y deporte; Control interno, probidad y transparencia; Contabilidad, tesorería y patrimonio"
-
+marca_oficial: "Reconsiderado de oficio parcialmente"
 ---
 # Dictamen C-095-2005
 

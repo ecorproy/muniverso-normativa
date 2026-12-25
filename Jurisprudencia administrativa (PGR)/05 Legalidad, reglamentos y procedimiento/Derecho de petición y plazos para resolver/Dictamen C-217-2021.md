@@ -15,6 +15,7 @@ ratio: "El CONASSIF fija por reglamento los plazos de las superintendencias, y a
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "La gestión era inadmisible, pero reconsideró de oficio el C-079-2014."
+marca_oficial: "Reconsidera de oficio parcialmente"
 ---
 # Dictamen C-217-2021
 

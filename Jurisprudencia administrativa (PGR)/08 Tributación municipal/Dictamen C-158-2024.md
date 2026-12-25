@@ -9,7 +9,7 @@ temas: "exoneración; No sujeción tributaria; Control de bienes inmuebles munic
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24529&param2=0"
 descargado: "2026-11-17"
 fondo: "Tributación municipal; Catastro, valoración y bienes inmuebles"
-
+marca_oficial: "Reconsidera de oficio"
 ---
 # Dictamen C-158-2024
 

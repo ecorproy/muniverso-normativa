@@ -16,6 +16,7 @@ considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "RECONSIDERADO en parte por el C-282-2016: el silencio positivo no se aplica en materia urbanística."
 reconsiderado_por: "C-282-2016"
+marca_oficial: "Reconsiderado"
 ---
 # Dictamen C-141-2008
 

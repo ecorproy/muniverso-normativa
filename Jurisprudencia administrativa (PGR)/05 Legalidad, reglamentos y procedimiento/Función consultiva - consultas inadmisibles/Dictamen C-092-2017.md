@@ -16,6 +16,7 @@ considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "RECONSIDERADO por el C-005-2018: la Procuraduría sí es competente, y la prohibición alcanza a los miembros de los concejos municipales de distrito."
 reconsiderado_por: "C-005-2018"
+marca_oficial: "Reconsiderado de oficio parcialmente"
 ---
 # Dictamen C-092-2017
 

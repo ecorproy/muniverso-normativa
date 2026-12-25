@@ -14,6 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El INFOCOOP no puede anular en vía administrativa los acuerdos de las cooperativas: son sujetos privados y esa potestad requeriría ley."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
+marca_oficial: "Reconsidera parcialmente"
 ---
 # Dictamen C-490-2006
 

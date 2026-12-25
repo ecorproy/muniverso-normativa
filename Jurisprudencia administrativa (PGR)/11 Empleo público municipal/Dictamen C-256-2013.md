@@ -9,7 +9,7 @@ temas: "Concursos de oposición"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18176&param2=0"
 descargado: "2026-11-17"
 fondo: "Empleo público municipal; Código de Trabajo"
-
+marca_oficial: "Reconsidera de oficio"
 ---
 # Dictamen C-256-2013
 

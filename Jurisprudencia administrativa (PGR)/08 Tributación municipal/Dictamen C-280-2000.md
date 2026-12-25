@@ -8,6 +8,7 @@ materia: "Tributación municipal"
 temas: "Reconsideración parcial de C-185-2000 (alcantarillado pluvial); tasas municipales"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10283&param2=0"
 descargado: "2026-12-14"
+marca_oficial: "Reconsidera"
 ---
 # Dictamen C-280-2000
 

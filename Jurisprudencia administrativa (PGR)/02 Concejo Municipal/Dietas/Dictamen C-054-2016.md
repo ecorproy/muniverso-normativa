@@ -15,6 +15,7 @@ ratio: "Se ratifica que solo se paga la dieta de una sesión ordinaria por seman
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "La reconsideración del C-246-2015 fue extemporánea."
+marca_oficial: "Adiciona"
 ---
 # Dictamen C-054-2016
 

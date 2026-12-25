@@ -14,6 +14,8 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "La potestad de certificar corresponde al secretario del Concejo, salvo lo que la ley asigna al tesorero y al auditor en lo propio de sus funciones."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
+marca_oficial: "Reconsiderado de oficio parcialmente"
+clasificacion_duda: "El encabezado oficial lo marca como «Reconsiderado de oficio parcialmente»; el dictamen posterior no consta en el acervo."
 ---
 # Dictamen C-062-2014
 

@@ -14,6 +14,8 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "La prohibición y su pago se extienden al vicealcalde primero, pero no se paga a un trabajador social, por no ser profesión liberal."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
+marca_oficial: "Reconsiderado parcialmente"
+clasificacion_duda: "El encabezado oficial lo marca como «Reconsiderado parcialmente»; el dictamen posterior no consta en el acervo."
 ---
 # Dictamen C-323-2017
 

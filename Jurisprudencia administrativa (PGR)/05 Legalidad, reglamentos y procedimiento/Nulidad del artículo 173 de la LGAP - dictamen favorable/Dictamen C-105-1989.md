@@ -14,6 +14,8 @@ sentido_del_dictamen: "Dictamen favorable"
 ratio: "El acto final sobre el contrato de exportación tiene violaciones graves que justifican anularlo."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
+marca_oficial: "Reconsiderado parcialmente"
+clasificacion_duda: "El encabezado oficial lo marca como «Reconsiderado parcialmente»; el dictamen posterior no consta en el acervo."
 ---
 # Dictamen C-105-1989
 

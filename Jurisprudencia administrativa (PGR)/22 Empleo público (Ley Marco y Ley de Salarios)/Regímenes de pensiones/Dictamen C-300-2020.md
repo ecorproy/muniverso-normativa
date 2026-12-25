@@ -15,6 +15,7 @@ ratio: "Los trabajadores de la JAFAP no son servidores de la Universidad de Cost
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "También trata la cuota de la Sociedad de Seguros de Vida del Magisterio."
+marca_oficial: "Reconsidera de oficio parcialmente"
 ---
 # Dictamen C-300-2020
 
