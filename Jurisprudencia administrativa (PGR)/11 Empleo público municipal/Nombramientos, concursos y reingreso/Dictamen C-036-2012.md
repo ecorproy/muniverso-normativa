@@ -14,7 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Es nulo el nombramiento municipal hecho sin una terna de elegibles, y los interinos solo concursan en la etapa externa."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
-clasificacion_duda: "Coronado. Sobre los interinos, comparar con C-099-2014, que ordena admitirlos en el concurso interno."
+clasificacion_duda: "Coronado. Superado en cuanto a los interinos: C-166-2013 y C-099-2014 ordenan admitirlos en el concurso interno."
 ---
 # Dictamen C-036-2012
 
