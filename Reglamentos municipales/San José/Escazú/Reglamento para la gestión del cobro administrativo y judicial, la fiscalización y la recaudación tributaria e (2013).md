@@ -12,6 +12,8 @@ enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=75096&par
 descargado: "2026-11-16"
 vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
 vigencia_fecha_revision: "2026-12-25"
+compatibilidad: "revisar el fondo"
+compatibilidad_nota: "Artículo 37: la designación de abogados externos se rige por la Ley de Contratación Administrativa. La Ley 9986 derogó la Ley 7494 de Contratación Administrativa. El criterio COR-AJ-0787-2026 pide reescribir el capítulo III conforme a la Ley 9986. Cotejo del 2026-12-25 con las leyes 9986, 10159 y 2166 y el Código Municipal."
 ---
 Reglamento municipal 157
 Reglamento para la gestión del cobro administrativo y judicial, la fiscalización y la recaudación tributaria en la Municipalidad de Escazú

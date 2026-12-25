@@ -12,6 +12,8 @@ enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=78895&par
 descargado: "2026-11-16"
 vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
 vigencia_fecha_revision: "2026-12-25"
+compatibilidad: "actualizar la remisión"
+compatibilidad_nota: "Artículo 29: cita el artículo 76 inciso f) del Código Municipal para la multa; hoy las multas por incumplir deberes del munícipe están en el 85. Cotejo del 2026-12-25 con las leyes 9986, 10159 y 2166 y el Código Municipal."
 ---
 Reglamento municipal 246
 Reglamento municipal para la gestión integral de residuos sólidos en el Cantón de Escazú

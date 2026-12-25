@@ -12,6 +12,8 @@ enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=88901&par
 descargado: "2026-11-16"
 vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
 vigencia_fecha_revision: "2026-12-25"
+compatibilidad: "revisar el fondo"
+compatibilidad_nota: "Artículos 77 y 79: prevén hasta 25 y 30 días de vacaciones; el artículo 38 de la Ley 10159 fija un tope de 20 días hábiles, sin perjuicio de derechos adquiridos (dictámenes C-004-2026 y C-084-2026). Artículo 85 inciso a): ocho días por nacimiento o adopción; el artículo 41 de la Ley 10159 da un mes calendario con goce de salario (ver también la sentencia 2790-2025 de la Sala Constitucional sobre la madre no gestante). Artículos 41 y 46: anualidad en porcentaje del salario base; el artículo 50 de la Ley 2166 la fija como monto nominal fijo. El criterio COR-AJ-0681-2026 recomienda reformar el capítulo XV y considera aplicable el artículo 46 mientras no se reforme. Cotejo del 2026-12-25 con las leyes 9986, 10159 y 2166 y el Código Municipal."
 ---
 Reglamento municipal 161
 Reglamento autónomo de la Municipalidad de Escazú

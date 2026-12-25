@@ -12,6 +12,8 @@ enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=83193&par
 descargado: "2026-11-16"
 vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
 vigencia_fecha_revision: "2026-12-25"
+compatibilidad: "actualizar la remisión"
+compatibilidad_nota: "Se remite a la Ley de Contratación Administrativa y a su reglamento en la relación con proveedores. La Ley 9986 derogó la Ley 7494 de Contratación Administrativa. Cotejo del 2026-12-25 con las leyes 9986, 10159 y 2166 y el Código Municipal."
 ---
 Reglamento municipal 32
 Reglamento de Ética de la Municipalidad de Escazú

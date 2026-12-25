@@ -12,6 +12,8 @@ enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=89809&par
 descargado: "2026-11-16"
 vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
 vigencia_fecha_revision: "2026-12-25"
+compatibilidad: "actualizar la remisión"
+compatibilidad_nota: "Artículo 21: aplica en forma supletoria la Ley de Contratación Administrativa. La Ley 9986 derogó la Ley 7494 de Contratación Administrativa. Cotejo del 2026-12-25 con las leyes 9986, 10159 y 2166 y el Código Municipal."
 ---
 Reglamento municipal 176
 Reglamento para el otorgamiento de ayudas económicas en actividades deportivas y culturales de la Municipalidad de Escazú

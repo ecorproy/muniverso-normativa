@@ -12,6 +12,8 @@ enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=74040&par
 descargado: "2026-11-16"
 vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
 vigencia_fecha_revision: "2026-12-25"
+compatibilidad: "actualizar la remisión"
+compatibilidad_nota: "Artículo 56: remite al artículo 162 y siguientes del Código Municipal para los recursos; hoy los recursos contra decisiones de funcionarios están en los artículos 170 y 171. Cotejo del 2026-12-25 con las leyes 9986, 10159 y 2166 y el Código Municipal."
 ---
 Reglamento municipal 137
 Reglamento para la regulación y comercialización de bebidas con contenido alcohólico en el cantón de Escazú

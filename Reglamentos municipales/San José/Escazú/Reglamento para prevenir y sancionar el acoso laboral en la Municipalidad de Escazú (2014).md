@@ -12,6 +12,8 @@ enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=76810&par
 descargado: "2026-11-16"
 vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
 vigencia_fecha_revision: "2026-12-25"
+compatibilidad: "actualizar la remisión"
+compatibilidad_nota: "Artículo 20: cita el artículo 149 del Código Municipal para sancionar; hoy las sanciones están en el 158. Cotejo del 2026-12-25 con las leyes 9986, 10159 y 2166 y el Código Municipal."
 ---
 Reglamento municipal 201
 Reglamento para prevenir y sancionar el acoso laboral en la Municipalidad de Escazú

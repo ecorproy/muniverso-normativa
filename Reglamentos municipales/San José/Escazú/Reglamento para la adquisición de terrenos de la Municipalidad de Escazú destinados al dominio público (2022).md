@@ -12,6 +12,8 @@ enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=96740&par
 descargado: "2026-11-16"
 vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
 vigencia_fecha_revision: "2026-12-25"
+compatibilidad: "revisar el fondo"
+compatibilidad_nota: "Artículos 34 y 35: remiten a la Ley de Contratación Administrativa y a la licitación pública. La Ley 9986 derogó la Ley 7494 de Contratación Administrativa. Hoy los procedimientos son licitación mayor, menor y reducida (artículo 36). Cotejo del 2026-12-25 con las leyes 9986, 10159 y 2166 y el Código Municipal."
 ---
 Reglamento municipal 99
 Reglamento para la adquisición de terrenos de la Municipalidad de Escazú destinados al dominio público

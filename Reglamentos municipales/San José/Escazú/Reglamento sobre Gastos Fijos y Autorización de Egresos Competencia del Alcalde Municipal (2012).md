@@ -13,6 +13,8 @@ descargado: "2026-11-21"
 vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
 vigencia_fecha_revision: "2026-12-25"
 vigencia_nota: "Fija el límite de egresos de la Alcaldía sin acuerdo previo del Concejo (0,3 por ciento del presupuesto ordinario) y excluye la contratación. Para contratar rige el reglamento de niveles de adjudicación (acuerdo AC-381-2022, 21 de noviembre de 2022)."
+compatibilidad: "actualizar la remisión"
+compatibilidad_nota: "En su fundamento cita el artículo 221 del Reglamento a la Ley de Contratación Administrativa, cuya ley fue derogada por la 9986. Cotejo del 2026-12-25 con las leyes 9986, 10159 y 2166 y el Código Municipal."
 ---
 Reglamento municipal 130
 Reglamento sobre Gastos Fijos y Autorización de Egresos Competencia del Alcalde Municipal

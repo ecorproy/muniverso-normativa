@@ -13,6 +13,8 @@ descargado: "2026-12-25"
 vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
 vigencia_fecha_revision: "2026-12-25"
 vigencia_nota: "Es anterior a la entrada en vigencia de la Ley 9986 y cita la Ley de Contratación Administrativa. El reglamento interno de contratación de 2024 manda tomar en cuenta el Manual de Compras Sustentables."
+compatibilidad: "actualizar la remisión"
+compatibilidad_nota: "Toma como marco la Ley de Contratación Administrativa. La Ley 9986 derogó la Ley 7494 de Contratación Administrativa. Cotejo del 2026-12-25 con las leyes 9986, 10159 y 2166 y el Código Municipal."
 ---
 Acuerdo municipal 61
 Manual de Compras Sustentables de la Municipalidad de Escazú

@@ -13,6 +13,8 @@ descargado: "2026-11-16"
 vigencia_revisada: "por confirmar"
 vigencia_fecha_revision: "2026-12-25"
 vigencia_nota: "Fija montos en colones de 2001 y cita el artículo 75 del Código Municipal en su numeración anterior. No se halló en el acervo una norma posterior que lo reemplace. Confirmar qué tarifas se aplican hoy."
+compatibilidad: "actualizar la remisión"
+compatibilidad_nota: "Cita los artículos 75 y 76 del Código Municipal; hoy los deberes del munícipe están en el 84 y las multas en el 85. Cotejo del 2026-12-25 con las leyes 9986, 10159 y 2166 y el Código Municipal."
 ---
 Reglamento municipal 165
 Reglamento para el Cobro de Tarifas Municipales por la Ejecución de las Obligaciones de los Munícipes, ante su Incumplimiento
