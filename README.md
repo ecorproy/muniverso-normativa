@@ -103,33 +103,33 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ### Criterios de la Contraloría (CGR)
 
-- 01 Autonomía y régimen municipal: 7
-- 02 Concejo Municipal: 18
+- 01 Autonomía y régimen municipal: 8
+- 02 Concejo Municipal: 19
 - 03 Alcaldía: 11
-- 04 Organización administrativa: 17
-- 05 Legalidad, reglamentos y procedimiento: 18
+- 04 Organización administrativa: 19
+- 05 Legalidad, reglamentos y procedimiento: 20
 - 06 Planificación y participación ciudadana: 3
-- 07 Presupuesto municipal: 342
-- 08 Tributación municipal: 17
-- 09 Contabilidad, tesorería y patrimonio: 64
-- 10 Contratación pública: 177
-- 11 Empleo público municipal: 87
+- 07 Presupuesto municipal: 352
+- 08 Tributación municipal: 18
+- 09 Contabilidad, tesorería y patrimonio: 69
+- 10 Contratación pública: 213
+- 11 Empleo público municipal: 91
 - 12 Servicios municipales: 12
 - 13 Gestión ambiental: 1
-- 14 Ordenamiento territorial y urbanismo: 5
-- 15 Infraestructura vial y obra pública: 27
-- 16 Catastro, valoración y bienes inmuebles: 2
-- 17 Licencias comerciales y desarrollo económico: 5
-- 18 Seguridad y gestión del riesgo: 1
-- 19 Desarrollo social, cultura y deporte: 26
-- 20 Control interno, probidad y transparencia: 216
-- 21 Gobierno digital y gestión documental: 3
+- 14 Ordenamiento territorial y urbanismo: 7
+- 15 Infraestructura vial y obra pública: 32
+- 16 Catastro, valoración y bienes inmuebles: 3
+- 17 Licencias comerciales y desarrollo económico: 6
+- 18 Seguridad y gestión del riesgo: 2
+- 19 Desarrollo social, cultura y deporte: 36
+- 20 Control interno, probidad y transparencia: 254
+- 21 Gobierno digital y gestión documental: 4
 - 22 Empleo público (Ley Marco y Ley de Salarios): 17
-- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 7
+- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 11
 - 25 Sector eléctrico: 8
 - Auditoría interna: 12
 - Contratación pública: 413
-- Criterios y pronunciamientos: 2.893
+- Criterios y pronunciamientos: 2.768
 - Fiscalización e informes: 607
 
 ### Jurisprudencia contencioso administrativa (TCA)
