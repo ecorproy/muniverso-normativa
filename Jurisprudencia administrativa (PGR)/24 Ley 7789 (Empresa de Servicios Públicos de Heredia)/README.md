@@ -31,7 +31,7 @@ Total: 29 (22 dictámenes y 7 opiniones jurídicas). Descargados el 24 de noviem
 | [C-236-2018](../08%20Tributaci%C3%B3n%20municipal/Impuesto%20de%20patentes/Dictamen%20C-236-2018.md) | 19/09/2018 | Toda la Norma |  |
 | [C-294-2018](../08%20Tributaci%C3%B3n%20municipal/Impuesto%20de%20patentes/Dictamen%20C-294-2018.md) | 22/11/2018 | Toda la Norma |  |
 | [OJ-030-2019](../04%20Organizaci%C3%B3n%20administrativa/Competencias%20y%20%C3%B3rganos%20internos%20de%20entes%20p%C3%BAblicos/Opini%C3%B3n%20jur%C3%ADdica%20OJ-030-2019.md) | 29/04/2019 | art. 1; art. 8; art. 10; art. 15 |  |
-| [C-158-2020](<../22 Empleo público (Ley Marco y Ley de Salarios)/Dictamen C-158-2020.md>) | 30/04/2020 | art. 1; art. 3; art. 5 |  |
+| [C-158-2020](../22%20Empleo%20p%C3%BAblico%20%28Ley%20Marco%20y%20Ley%20de%20Salarios%29/Ley%209635%20-%20alcance%20salarial/Dictamen%20C-158-2020.md) | 30/04/2020 | art. 1; art. 3; art. 5 |  |
 | [C-350-2020](../04%20Organizaci%C3%B3n%20administrativa/%C3%93rganos%20colegiados%20no%20municipales%20-%20integraci%C3%B3n,%20sesiones%20y%20mayor%C3%ADas/Dictamen%20C-350-2020.md) | 02/09/2020 | art. 1; art. 7; art. 20 |  |
 | [C-310-2021](../04%20Organizaci%C3%B3n%20administrativa/Competencias%20y%20%C3%B3rganos%20internos%20de%20entes%20p%C3%BAblicos/Dictamen%20C-310-2021.md) | 18/11/2021 | art. 16; art. 20 |  |
 | [C-210-2023](../22%20Empleo%20p%C3%BAblico%20%28Ley%20Marco%20y%20Ley%20de%20Salarios%29/%C3%81mbito%20de%20aplicaci%C3%B3n%20de%20la%20Ley%20Marco/Dictamen%20C-210-2023.md) | 14/11/2023 | art. 1; art. 3; art. 5; art. 6; art. 7; art. 8; art. 15; art. 16 |  |
