@@ -109,7 +109,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - 04 Organización administrativa: 52
 - 05 Legalidad, reglamentos y procedimiento: 59
 - 06 Planificación y participación ciudadana: 8
-- 07 Presupuesto municipal: 532
+- 07 Presupuesto municipal: 533
 - 08 Tributación municipal: 64
 - 09 Contabilidad, tesorería y patrimonio: 212
 - 10 Contratación pública: 626
@@ -123,7 +123,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - 18 Seguridad y gestión del riesgo: 26
 - 19 Desarrollo social, cultura y deporte: 122
 - 20 Control interno, probidad y transparencia: 618
-- 21 Gobierno digital y gestión documental: 11
+- 21 Gobierno digital y gestión documental: 10
 - 22 Empleo público (Ley Marco y Ley de Salarios): 88
 - 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 39
 - 25 Sector eléctrico: 8
