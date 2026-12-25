@@ -103,33 +103,32 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ### Criterios de la Contraloría (CGR)
 
-- 01 Autonomía y régimen municipal: 50
+- 01 Autonomía y régimen municipal: 56
 - 02 Concejo Municipal: 95
 - 03 Alcaldía: 40
-- 04 Organización administrativa: 108
-- 05 Legalidad, reglamentos y procedimiento: 73
+- 04 Organización administrativa: 111
+- 05 Legalidad, reglamentos y procedimiento: 75
 - 06 Planificación y participación ciudadana: 13
-- 07 Presupuesto municipal: 597
-- 08 Tributación municipal: 193
-- 09 Contabilidad, tesorería y patrimonio: 249
-- 10 Contratación pública: 654
-- 11 Empleo público municipal: 320
-- 12 Servicios municipales: 69
-- 13 Gestión ambiental: 23
-- 14 Ordenamiento territorial y urbanismo: 67
-- 15 Infraestructura vial y obra pública: 103
+- 07 Presupuesto municipal: 600
+- 08 Tributación municipal: 207
+- 09 Contabilidad, tesorería y patrimonio: 257
+- 10 Contratación pública: 655
+- 11 Empleo público municipal: 321
+- 12 Servicios municipales: 74
+- 13 Gestión ambiental: 29
+- 14 Ordenamiento territorial y urbanismo: 76
+- 15 Infraestructura vial y obra pública: 104
 - 16 Catastro, valoración y bienes inmuebles: 14
-- 17 Licencias comerciales y desarrollo económico: 103
-- 18 Seguridad y gestión del riesgo: 53
-- 19 Desarrollo social, cultura y deporte: 208
-- 20 Control interno, probidad y transparencia: 656
-- 21 Gobierno digital y gestión documental: 16
-- 22 Empleo público (Ley Marco y Ley de Salarios): 119
+- 17 Licencias comerciales y desarrollo económico: 111
+- 18 Seguridad y gestión del riesgo: 62
+- 19 Desarrollo social, cultura y deporte: 221
+- 20 Control interno, probidad y transparencia: 668
+- 21 Gobierno digital y gestión documental: 17
+- 22 Empleo público (Ley Marco y Ley de Salarios): 121
 - 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 49
 - 25 Sector eléctrico: 8
 - Auditoría interna: 12
 - Contratación pública: 413
-- Criterios y pronunciamientos: 104
 - Fiscalización e informes: 607
 
 ### Jurisprudencia contencioso administrativa (TCA)
