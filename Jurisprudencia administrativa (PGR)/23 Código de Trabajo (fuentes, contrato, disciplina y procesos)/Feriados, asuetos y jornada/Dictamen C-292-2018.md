@@ -15,7 +15,8 @@ ratio: "El funcionario que labora un día de asueto tiene derecho a pago doble; 
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 marca_oficial: "Reconsiderado de oficio"
-clasificacion_duda: "El encabezado oficial lo marca como «Reconsiderado de oficio»; el dictamen posterior no consta en el acervo."
+clasificacion_duda: "RECONSIDERADO de oficio, a futuro, por el C-202-2019: se refería a un asueto por emergencia nacional, que no da pago adicional. Turrialba."
+reconsiderado_por: "C-202-2019"
 ---
 # Dictamen C-292-2018
 
