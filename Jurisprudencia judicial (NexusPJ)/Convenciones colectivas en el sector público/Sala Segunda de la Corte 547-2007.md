@@ -16,10 +16,11 @@ descargado: "2026-12-13"
 fuente: "NexusPJ (Poder Judicial)"
 serie: "Convenciones colectivas en el sector público"
 municipalidad: "Alajuela"
-sentido_del_fallo: "Parcialmente con lugar"
-ratio: "La convención colectiva eleva el tope de cesantía a doce meses, pero deben descontarse los montos ya pagados y calcularse bien los días."
-considerando_ratio: "VIII"
+sentido_del_fallo: "Sin lugar"
+ratio: "El operario de alcantarillado no participa de la gestión pública: la convención municipal lo cubre y le da hasta doce meses de cesantía."
+considerando_ratio: "IX"
 clasificacion: "Por ratio decidendi, lectura del 2026-12-24"
+clasificacion_duda: "Decisión de mayoría, con voto salvado."
 ---
 # Resolución N.° 547-2007 — Sala Segunda de la Corte
 
