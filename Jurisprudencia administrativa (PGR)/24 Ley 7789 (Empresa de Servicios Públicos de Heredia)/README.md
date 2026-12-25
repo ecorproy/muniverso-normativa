@@ -23,7 +23,7 @@ Total: 29 (22 dictámenes y 7 opiniones jurídicas). Descargados el 24 de noviem
 | [OJ-121-2005](../09%20Contabilidad,%20tesorer%C3%ADa%20y%20patrimonio/Donaci%C3%B3n%20y%20disposici%C3%B3n%20de%20bienes%20p%C3%BAblicos/Opini%C3%B3n%20jur%C3%ADdica%20OJ-121-2005.md) | 09/08/2005 | art. 6; art. 7 |  |
 | [OJ-092-2009](../05%20Legalidad,%20reglamentos%20y%20procedimiento/Proyectos%20de%20ley%20-%20t%C3%A9cnica%20legislativa/Opini%C3%B3n%20jur%C3%ADdica%20OJ-092-2009.md) | 01/10/2009 | art. 15 |  |
 | [C-046-2010](../08%20Tributaci%C3%B3n%20municipal/Impuesto%20de%20patentes/Dictamen%20C-046-2010.md) | 19/03/2010 | art. 5; art. 6 |  |
-| [C-045-2012](<../18 Seguridad y gestión del riesgo/Dictamen C-045-2012.md>) | 20/02/2012 | art. 6; art. 7; art. 15 |  |
+| [C-045-2012](../17%20Licencias%20comerciales%20y%20desarrollo%20econ%C3%B3mico/Actividad%20econ%C3%B3mica%20municipal/Dictamen%20C-045-2012.md) | 20/02/2012 | art. 6; art. 7; art. 15 |  |
 | [C-304-2013](../09%20Contabilidad,%20tesorer%C3%ADa%20y%20patrimonio/Donaci%C3%B3n%20y%20disposici%C3%B3n%20de%20bienes%20p%C3%BAblicos/Dictamen%20C-304-2013.md) | 16/12/2013 | art. 1; art. 3; art. 4 |  |
 | [C-317-2014](../14%20Ordenamiento%20territorial%20y%20urbanismo/Obras%20p%C3%BAblicas%20-%20exenci%C3%B3n%20de%20licencia%20municipal/Dictamen%20C-317-2014.md) | 03/10/2014 | art. 5; art. 9 |  |
 | [C-130-2017](../08%20Tributaci%C3%B3n%20municipal/Impuesto%20de%20patentes/Dictamen%20C-130-2017.md) | 12/06/2017 | Toda la Norma |  |
