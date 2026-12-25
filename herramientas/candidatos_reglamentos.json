@@ -1,31 +1,10 @@
 {
- "total": 2,
+ "total": 0,
  "sin_ubicar": [],
  "busquedas": [
-  "Escazú: 278 resultados, 2 reglamentos municipales nuevos"
+  "Inversiones Financieras: 38 resultados, 0 reglamentos municipales nuevos",
+  "evaluación del desempeño: 44 resultados, 0 reglamentos municipales nuevos",
+  "gestión del desempeño: 10 resultados, 0 reglamentos municipales nuevos"
  ],
- "candidatos": [
-  {
-   "norma": "96699",
-   "version": "129701",
-   "numero": "61",
-   "nombre": "Manual de Compras Sustentables de la Municipalidad de Escazú",
-   "fecha": "14/03/2022",
-   "emisor": "Municipalidad de Escazú",
-   "provincia": "San José",
-   "carpeta": "Escazú",
-   "termino": "Escazú"
-  },
-  {
-   "norma": "98404",
-   "version": "133831",
-   "numero": "134",
-   "nombre": "Reglamento para definir niveles de adjudicación y autorización de compras y contratos de los procedimientos de contratación administrativa de la Municipalidad de Escazú",
-   "fecha": "21/11/2022",
-   "emisor": "Municipalidad de Escazú",
-   "provincia": "San José",
-   "carpeta": "Escazú",
-   "termino": "Escazú"
-  }
- ]
+ "candidatos": []
 }
