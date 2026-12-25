@@ -12,7 +12,7 @@ enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=65131&par
 descargado: "2026-12-25"
 vigencia_revisada: "por confirmar"
 vigencia_fecha_revision: "2026-12-25"
-vigencia_nota: "Se apoya en el Plan Regulador y en el Reglamento de Construcciones de entonces. En el acervo hay otra ficha de requisitos para permisos de construcción de Escazú, sin fecha."
+vigencia_nota: "Se apoya en el Plan Regulador y en el Reglamento de Construcciones de entonces. El Plan Regulador, en su texto de 2025, remite al reglamento de requisitos de 2001: falta confirmar cuál de los dos se aplica hoy."
 ---
 Acuerdo municipal 0
 Manual de requisitos y presentación de solicitudes para permisos de construcción
