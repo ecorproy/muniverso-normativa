@@ -106,29 +106,30 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - 01 Autonomía y régimen municipal: 7
 - 02 Concejo Municipal: 18
 - 03 Alcaldía: 11
-- 04 Organización administrativa: 6
+- 04 Organización administrativa: 11
 - 05 Legalidad, reglamentos y procedimiento: 8
 - 06 Planificación y participación ciudadana: 3
-- 07 Presupuesto municipal: 307
-- 08 Tributación municipal: 14
-- 09 Contabilidad, tesorería y patrimonio: 26
-- 10 Contratación pública: 167
-- 11 Empleo público municipal: 60
-- 12 Servicios municipales: 8
+- 07 Presupuesto municipal: 327
+- 08 Tributación municipal: 16
+- 09 Contabilidad, tesorería y patrimonio: 55
+- 10 Contratación pública: 171
+- 11 Empleo público municipal: 64
+- 12 Servicios municipales: 11
 - 13 Gestión ambiental: 1
 - 14 Ordenamiento territorial y urbanismo: 5
-- 15 Infraestructura vial y obra pública: 24
-- 16 Catastro, valoración y bienes inmuebles: 1
-- 17 Licencias comerciales y desarrollo económico: 1
-- 19 Desarrollo social, cultura y deporte: 24
-- 20 Control interno, probidad y transparencia: 135
-- 21 Gobierno digital y gestión documental: 1
-- 22 Empleo público (Ley Marco y Ley de Salarios): 8
+- 15 Infraestructura vial y obra pública: 27
+- 16 Catastro, valoración y bienes inmuebles: 2
+- 17 Licencias comerciales y desarrollo económico: 5
+- 18 Seguridad y gestión del riesgo: 1
+- 19 Desarrollo social, cultura y deporte: 26
+- 20 Control interno, probidad y transparencia: 179
+- 21 Gobierno digital y gestión documental: 2
+- 22 Empleo público (Ley Marco y Ley de Salarios): 10
 - 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 2
 - 25 Sector eléctrico: 8
 - Auditoría interna: 12
 - Contratación pública: 413
-- Criterios y pronunciamientos: 3.139
+- Criterios y pronunciamientos: 3.014
 - Fiscalización e informes: 607
 
 ### Jurisprudencia contencioso administrativa (TCA)
