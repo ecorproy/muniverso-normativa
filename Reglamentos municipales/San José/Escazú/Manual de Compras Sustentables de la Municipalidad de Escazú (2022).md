@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "14/03/2022"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=96699&param2=129701&param3=1"
 descargado: "2026-12-25"
+vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "Es anterior a la entrada en vigencia de la Ley 9986 y cita la Ley de Contratación Administrativa. El reglamento interno de contratación de 2024 manda tomar en cuenta el Manual de Compras Sustentables."
 ---
 Acuerdo municipal 61
 Manual de Compras Sustentables de la Municipalidad de Escazú

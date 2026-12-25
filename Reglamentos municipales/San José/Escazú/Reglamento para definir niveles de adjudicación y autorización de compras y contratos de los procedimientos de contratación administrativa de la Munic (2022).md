@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "21/11/2022"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=98404&param2=133831&param3=1"
 descargado: "2026-12-25"
+vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "Se dictó con base en la Ley 9986 y derogó el de 2012. El artículo 29 del reglamento interno de contratación de 2024 remite a este tema; confirmar si los montos se han actualizado."
 ---
 Reglamento 134
 Reglamento para definir niveles de adjudicación y autorización de compras y contratos de los procedimientos de contratación administrativa de la Municipalidad de Escazú
