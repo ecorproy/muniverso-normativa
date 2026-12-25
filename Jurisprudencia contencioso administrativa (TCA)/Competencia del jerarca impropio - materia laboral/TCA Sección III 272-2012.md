@@ -9,7 +9,7 @@ expediente: "120033871027CA"
 clase: "Apelación per saltum"
 redactor: "Oriana Dávila Hilarión"
 materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Por clasificar"
+serie: "Competencia del jerarca impropio - materia laboral"
 resultado: "Sin lugar (se rechaza o confirma)"
 municipalidad: "Carrillo"
 descriptores: "Tribunal Contencioso Administrativo, Jurisdicción contencioso administrativa, Recurso per saltum"
@@ -18,6 +18,10 @@ descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Código de Trabajo; Alcaldía"
 
+sentido_del_fallo: "Rechaza el per saltum y la cautelar"
+ratio: "La reclamación de cesantía de un servidor municipal es laboral y no la conoce el Tribunal Contencioso como jerarca impropio, tampoco por la vía del per saltum."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 272-2012 — Tribunal Contencioso Administrativo Sección III
 

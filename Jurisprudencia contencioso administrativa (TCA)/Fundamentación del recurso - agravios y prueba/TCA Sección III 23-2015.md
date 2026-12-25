@@ -9,7 +9,7 @@ expediente: "140082781027CA"
 clase: "Recurso de apelación"
 redactor: "No indica redactor"
 materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Por clasificar"
+serie: "Fundamentación del recurso - agravios y prueba"
 resultado: "Mal elevado"
 municipalidad: "Parrita"
 descriptores: ""
@@ -18,6 +18,10 @@ descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Concejo Municipal"
 
+sentido_del_fallo: "Mal elevado"
+ratio: "La apelación que menciona un derecho de forma genérica, sin explicar por qué el acuerdo es ilegal, incumple el deber de fundamentación."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 23-2015 — Tribunal Contencioso Administrativo Sección III
 

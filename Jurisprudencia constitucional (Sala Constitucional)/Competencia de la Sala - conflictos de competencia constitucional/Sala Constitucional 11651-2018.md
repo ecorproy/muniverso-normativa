@@ -9,11 +9,17 @@ expediente: "180074610007CO"
 clase: "Conflicto de competencia"
 resultado: "De Fondo"
 redactor: "Fernando Cruz Castro"
-materia: "Por clasificar (búsqueda: Jerarquía impropia municipal)"
+materia: "Municipal (Jerarquía impropia municipal)"
 descriptores: "CONFLICTO"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-752804"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Competencia de la Sala - conflictos de competencia constitucional"
+sentido_del_fallo: "Rechaza de plano"
+ratio: "No hay conflicto de competencia constitucional si quien lo plantea no disputa la competencia, sino que solo remite un asunto recibido de otro órgano."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "El fondo discutido era la potestad reglamentaria entre una municipalidad y el ICE."
 ---
 # Resolución N.° 11651-2018 — Sala Constitucional
 

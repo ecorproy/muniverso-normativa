@@ -9,7 +9,7 @@ expediente: "090000381027CA"
 clase: "Apelación Municipal"
 redactor: "Silvia Consuelo Fernández Brenes"
 materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Por clasificar"
+serie: "Debido proceso en sede municipal"
 resultado: "Con lugar (se acoge)"
 municipalidad: "Aserrí"
 descriptores: "Concejo municipal, Tribunal Contencioso Administrativo, Competencia contencioso administrativa, Carreteras y caminos públicos, Intangibilidad de los actos propios, Nulidad de acuerdo municipal"
@@ -18,6 +18,11 @@ descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Infraestructura vial y obra pública; Legalidad, reglamentos y procedimiento; Servicios municipales; Catastro, valoración y bienes inmuebles; Veto y recursos contra acuerdos"
 
+sentido_del_fallo: "Con lugar: anula el acuerdo"
+ratio: "Es nulo el acuerdo sobre reapertura de un camino si se omitieron trámites sustanciales y se dejó en indefensión a los vecinos acusados de invadirlo."
+considerando_ratio: "VII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "También podría ubicarse en «Calles y caminos públicos»."
 ---
 # Resolución N.° 947-2010 — Tribunal Contencioso Administrativo Sección III
 

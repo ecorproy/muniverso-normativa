@@ -9,7 +9,7 @@ expediente: "180071471027CA"
 clase: "Recurso jerárquico impropio"
 redactor: "Marco Antonio Hernández Vargas"
 materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+serie: "Recurso extraordinario de revisión"
 resultado: "Inadmisible"
 municipalidad: "Alajuelita"
 descriptores: ""
@@ -18,6 +18,10 @@ descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento; Alcaldía; Concejo Municipal"
 
+sentido_del_fallo: "Inadmisible"
+ratio: "El acto que resuelve una apelación agota sus efectos al comunicarse, por lo que no admite el recurso extraordinario de revisión."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 147-2020 — Tribunal Contencioso Administrativo Sección III
 

@@ -9,7 +9,7 @@ expediente: "140020051027CA"
 clase: "Recurso de apelación"
 redactor: "Francisco José Chaves Torres"
 materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Por clasificar"
+serie: "Competencia del jerarca impropio - otras materias y límites del control"
 resultado: "Sin lugar (se rechaza o confirma)"
 municipalidad: "Abangares"
 descriptores: ""
@@ -18,6 +18,10 @@ descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Concejo Municipal; Alcaldía"
 
+sentido_del_fallo: "Sin lugar: confirma el acuerdo"
+ratio: "La decisión del Concejo de no continuar un recurso de casación es de oportunidad; el jerarca impropio no la revisa si no hay abuso ni ilegalidad."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 36-2015 — Tribunal Contencioso Administrativo Sección III
 

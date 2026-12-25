@@ -9,7 +9,7 @@ expediente: "130076111027CA"
 clase: "Recurso de apelación"
 redactor: "No indica redactor"
 materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Por clasificar"
+serie: "Actos no recurribles - de trámite, preparatorios o de ejecución"
 resultado: "Inadmisible"
 municipalidad: "San José"
 descriptores: ""
@@ -18,6 +18,11 @@ descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento; Alcaldía"
 
+sentido_del_fallo: "Inadmisible"
+ratio: "No son apelables el oficio que pide una reunión entre dependencias ni la prevención de ponerse a derecho para ejecutar sentencias: son actos de trámite."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "Agrega que el Alcalde no se había pronunciado sobre el asunto."
 ---
 # Resolución N.° 500-2013 — Tribunal Contencioso Administrativo Sección III
 

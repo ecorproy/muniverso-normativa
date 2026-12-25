@@ -9,7 +9,7 @@ expediente: "150102271027CA"
 clase: "Apelación Municipal"
 redactor: "Jorge Leiva Poveda"
 materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+serie: "Calles y caminos públicos"
 resultado: "Con lugar (se acoge)"
 municipalidad: "San Carlos"
 descriptores: "Carreteras y caminos públicos, Recurso no jerárquico en materia municipal, Apelación de acuerdo municipal, Impugnación de acuerdo municipal en sede administrativa"
@@ -18,6 +18,11 @@ descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Infraestructura vial y obra pública; Catastro, valoración y bienes inmuebles; Alcaldía"
 
+sentido_del_fallo: "Con lugar: anula la resolución"
+ratio: "No hay estrechamiento de vía pública si el dueño mueve su cerca hasta los linderos registrales y no se prueba que invadió el camino."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "Decisión de mayoría; el voto salvado consideró probado el uso público de la franja."
 ---
 # Resolución N.° 52-2017 — Tribunal Contencioso Administrativo Sección III
 

@@ -9,7 +9,7 @@ expediente: "120000631027CA"
 clase: "Apelación per saltum"
 redactor: "Alcevith Godínez Prado"
 materia: "Municipal (Apelación contra actos de funcionarios municipales)"
-serie: "Por clasificar"
+serie: "Apelación per saltum - requisitos"
 resultado: "Inadmisible"
 municipalidad: "Santo Domingo"
 descriptores: ""
@@ -18,6 +18,11 @@ descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Alcaldía; Veto y recursos contra acuerdos"
 
+sentido_del_fallo: "Inadmisible"
+ratio: "El per saltum exige una decisión previa del Concejo o del Alcalde; no permite llevar directamente al Tribunal lo resuelto por una dependencia subordinada."
+considerando_ratio: "III y IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "Caso semejante: 77-2012 de la Sección III."
 ---
 # Resolución N.° 78-2012 — Tribunal Contencioso Administrativo Sección III
 

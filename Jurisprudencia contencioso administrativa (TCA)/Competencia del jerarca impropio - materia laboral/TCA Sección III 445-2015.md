@@ -9,7 +9,7 @@ expediente: "150066591027CA"
 clase: "Jerarquía Impropia"
 redactor: "No indica redactor"
 materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+serie: "Competencia del jerarca impropio - materia laboral"
 resultado: "Inadmisible"
 municipalidad: "Turrubares"
 descriptores: "Tribunal Contencioso Administrativo, Jurisdicción contencioso administrativa"
@@ -18,6 +18,10 @@ descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Alcaldía"
 
+sentido_del_fallo: "Inadmisible"
+ratio: "La terminación del contrato de trabajo de un servidor municipal corresponde a la jurisdicción laboral, no al Tribunal Contencioso como jerarca impropio."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 445-2015 — Tribunal Contencioso Administrativo Sección III
 

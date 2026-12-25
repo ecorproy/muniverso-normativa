@@ -9,11 +9,17 @@ expediente: "140047231027CA"
 clase: ""
 resultado: "De Fondo"
 redactor: "No indica redactor"
-materia: "Por clasificar (búsqueda: Jerarquía impropia municipal)"
+materia: "Municipal (Jerarquía impropia municipal)"
 descriptores: "Conflicto de competencias"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-770195"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Competencia del jerarca impropio - otras materias y límites del control"
+sentido_del_fallo: "Rechaza la consulta por improcedente"
+ratio: "La Sección Tercera, como jerarca impropio, es un órgano administrativo y no puede plantear un conflicto de competencia ante la Sala Primera."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "El fondo trataba de la evaluación de un auditor interno por el Concejo."
 ---
 # Resolución N.° 209-2016 — Sala Primera de la Corte
 

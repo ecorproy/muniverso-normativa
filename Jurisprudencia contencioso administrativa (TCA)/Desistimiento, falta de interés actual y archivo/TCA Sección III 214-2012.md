@@ -9,7 +9,7 @@ expediente: "110006261027CA"
 clase: "Apelación Municipal"
 redactor: "Silvia Consuelo Fernández Brenes"
 materia: "Municipal (Apelación contra actos de funcionarios municipales)"
-serie: "Por clasificar"
+serie: "Desistimiento, falta de interés actual y archivo"
 resultado: "Archivo"
 municipalidad: "San José"
 descriptores: "Recurso jerárquico impropio, Tribunal Contencioso Administrativo"
@@ -18,6 +18,10 @@ descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Legalidad, reglamentos y procedimiento; Alcaldía"
 
+sentido_del_fallo: "Archivo"
+ratio: "Si la sede jurisdiccional ya tuvo por agotada la vía administrativa sobre el mismo acto, el jerarca impropio archiva la apelación para no reabrir lo discutido."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 214-2012 — Tribunal Contencioso Administrativo Sección III
 

@@ -9,7 +9,7 @@ expediente: "180103661027CA"
 clase: "Jerarquía Impropia"
 redactor: "Alner Palacios García"
 materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+serie: "Resoluciones del jerarca impropio - adición, aclaración e impugnación"
 resultado: "Rechazo de plano"
 municipalidad: "Alajuela"
 descriptores: "Recurso jerárquico impropio, Tribunal Contencioso Administrativo"
@@ -18,6 +18,10 @@ descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento"
 
+sentido_del_fallo: "Rechaza de plano"
+ratio: "Lo que resuelve el Tribunal Contencioso como jerarca impropio no es jurisdiccional y no admite apelación ante el Tribunal de Apelación."
+considerando_ratio: "Sin numerar"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 33-2019 — Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda
 

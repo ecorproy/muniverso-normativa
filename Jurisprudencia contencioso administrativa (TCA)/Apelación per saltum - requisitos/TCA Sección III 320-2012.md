@@ -9,7 +9,7 @@ expediente: "120033341027CA"
 clase: "Recurso de apelación"
 redactor: "No indica redactor"
 materia: "Municipal (Apelación contra actos de funcionarios municipales)"
-serie: "Por clasificar"
+serie: "Apelación per saltum - requisitos"
 resultado: "Sin lugar (se rechaza o confirma)"
 municipalidad: "Nicoya"
 descriptores: ""
@@ -18,6 +18,10 @@ descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos"
 
+sentido_del_fallo: "Rechaza el per saltum"
+ratio: "El per saltum solo cabe por la falta de respuesta a la revocatoria o a la apelación, no por la inactividad ante un recurso extraordinario de revisión."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 320-2012 — Tribunal Contencioso Administrativo Sección III
 

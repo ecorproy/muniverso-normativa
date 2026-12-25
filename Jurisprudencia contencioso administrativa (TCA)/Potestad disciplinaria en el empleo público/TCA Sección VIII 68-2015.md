@@ -9,7 +9,7 @@ expediente: "140043721027CA"
 clase: "Proceso ordinario"
 redactor: "Rosa María Cortés Morales"
 materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+serie: "Potestad disciplinaria en el empleo público"
 resultado: "Con lugar (se acoge)"
 municipalidad: "Limón"
 descriptores: "Jerarca"
@@ -18,6 +18,11 @@ descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Legalidad, reglamentos y procedimiento; Control interno, probidad y transparencia; Alcaldía; Código de Trabajo"
 
+sentido_del_fallo: "Con lugar: anula lo resuelto por el jerarca impropio laboral"
+ratio: "La falta contra el control de fondos públicos prescribe en cinco años (arts. 43 de la Ley de Control Interno y 71 de la Ley Orgánica de la Contraloría), no en un mes."
+considerando_ratio: "Sin precisar"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "También sostiene que el procedimiento paralizado caduca (art. 340 de la LGAP), pero no prescribe, y se aparta en eso de la Sala Segunda."
 ---
 # Resolución N.° 68-2015 — Tribunal Contencioso Administrativo Sección VIII
 

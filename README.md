@@ -14,9 +14,9 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Jurisprudencia administrativa (PGR)/** | 2.755 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Dentro de ellas, los ya leídos están en la subcarpeta del punto jurídico que resolvieron, resumido en `ratio`; si otro dictamen los reconsideró, lo dice `reconsiderado_por`. Lo nuevo entra a «Por clasificar». Fuente: SINALEVI. |
 | **Criterios de la Contraloría (CGR)/** | 5.016 | Oficios y resoluciones de la Contraloría General de la República, por tipo documental. En «Criterios y pronunciamientos» la ficha trae el campo `clase` (criterio, rechazo o prevención, opinión sobre proyecto de ley, por revisar). |
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
-| **Jurisprudencia contencioso administrativa (TCA)/** | 2.466 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
-| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.465 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
-| **Jurisprudencia de casación (Sala Primera)/** | 207 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia contencioso administrativa (TCA)/** | 2.490 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.468 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
+| **Jurisprudencia de casación (Sala Primera)/** | 208 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia judicial (NexusPJ)/** | 591 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». |
 | **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
@@ -116,25 +116,25 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 - Acceso a la información pública: 2
 - Actos no recurribles - confirmatorios, ineficaces o que resuelven recursos: 25
-- Actos no recurribles - de trámite, preparatorios o de ejecución: 260
+- Actos no recurribles - de trámite, preparatorios o de ejecución: 261
 - Actos no recurribles - presupuestarios: 16
 - Actos no recurribles - reglamentarios o de alcance general: 35
-- Agotamiento de la vía administrativa y caducidad de la acción: 17
+- Agotamiento de la vía administrativa y caducidad de la acción: 19
 - Amparo de legalidad - demora en resolver: 19
 - Anulación de actos favorables - lesividad y artículo 173 de la LGAP: 13
-- Apelación per saltum - requisitos: 34
+- Apelación per saltum - requisitos: 37
 - Apelación por inadmisión - procedencia: 149
 - Auditoría interna municipal: 9
 - Autonomía municipal - límites frente a la competencia nacional: 1
 - Bienes municipales - permisos de uso y arrendamiento: 25
-- Calles y caminos públicos: 25
+- Calles y caminos públicos: 26
 - Comités cantonales de deportes - competencias y bienes: 5
 - Comités cantonales de deportes - elección: 2
 - Competencia del jerarca impropio - contratación pública: 40
 - Competencia del jerarca impropio - materia electoral: 2
-- Competencia del jerarca impropio - materia laboral: 264
-- Competencia del jerarca impropio - materia tributaria: 81
-- Competencia del jerarca impropio - otras materias y límites del control: 107
+- Competencia del jerarca impropio - materia laboral: 266
+- Competencia del jerarca impropio - materia tributaria: 84
+- Competencia del jerarca impropio - otras materias y límites del control: 111
 - Competencia del jerarca impropio - reclamos de daños: 31
 - Competencia entre tribunales: 5
 - Competencias municipales y de otros entes - salud y construcciones: 1
@@ -147,15 +147,15 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Contratación pública - potestades del Concejo y la Alcaldía: 6
 - Costas del proceso: 4
 - Cumplimiento de sentencias firmes: 2
-- Debido proceso en sede municipal: 24
-- Desistimiento, falta de interés actual y archivo: 140
+- Debido proceso en sede municipal: 25
+- Desistimiento, falta de interés actual y archivo: 141
 - Ejecución de sentencias: 11
 - Empleo público (nombramiento, estabilidad y cese): 12
 - Empleo público (salarios y equiparaciones): 3
 - Estacionómetros: 2
 - Expropiación - justiprecio: 6
-- Fraccionamiento, urbanizaciones y visado de planos: 12
-- Fundamentación del recurso - agravios y prueba: 40
+- Fraccionamiento, urbanizaciones y visado de planos: 13
+- Fundamentación del recurso - agravios y prueba: 41
 - Honorarios profesionales - cobro: 2
 - Inhibitoria y recusación de jueces: 2
 - Junta Vial Cantonal - integración y dictamen previo: 4
@@ -169,8 +169,8 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Medidas cautelares en procesos judiciales: 12
 - Mercados municipales - arrendamiento y tarifas: 19
 - Motivación del acto administrativo: 30
-- Plazo para recurrir - cómputo y extemporaneidad: 56
-- Potestad disciplinaria en el empleo público: 30
+- Plazo para recurrir - cómputo y extemporaneidad: 57
+- Potestad disciplinaria en el empleo público: 31
 - Presupuesto municipal - elaboración, modificación y ejecución: 11
 - Procesos judiciales - nulidad y apelación de sentencias: 27
 - Prueba para mejor resolver: 8
@@ -179,17 +179,17 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Reajuste de precios - prescripción, finiquito y actos no impugnados: 12
 - Reajuste de precios - prueba del desequilibrio económico: 21
 - Recurso de casación - admisibilidad y técnica: 6
-- Recurso extraordinario de revisión: 60
+- Recurso extraordinario de revisión: 61
 - Rendición de cuentas del alcalde: 3
-- Resoluciones del jerarca impropio - adición, aclaración e impugnación: 25
+- Resoluciones del jerarca impropio - adición, aclaración e impugnación: 26
 - Responsabilidad administrativa en la Hacienda Pública: 6
 - Responsabilidad patrimonial del Estado: 9
 - Servicios públicos - tarifas y concesiones: 24
 - Subvenciones y ayudas municipales: 2
 - Terminación anticipada del proceso: 8
-- Trámite del recurso ante la Municipalidad y expediente mal elevado: 109
 - Tributos municipales - cobro, prescripción y sanciones: 46
 - Tributos nacionales y aduanas: 2
+- Trámite del recurso ante la Municipalidad y expediente mal elevado: 109
 - Uso del suelo, planes reguladores y construcciones: 34
 - Veto municipal - audiencia a los terceros interesados: 6
 - Veto municipal - deber del Concejo de resolverlo con motivación: 13
@@ -202,7 +202,7 @@ Las 2.174 sentencias que venían de las búsquedas «Apelación contra acuerdos 
 
 ### Jurisprudencia constitucional (Sala Constitucional)
 
-En las 1.465 sentencias, la carpeta sigue la razón que decidió el caso; el campo `ratio` de la ficha la resume y `materia` conserva el trámite o el tema de búsqueda. Las sentencias en que la Municipalidad de Escazú es recurrida se reúnen por el campo `municipalidad: "Escazú"`.
+En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el campo `ratio` de la ficha la resume y `materia` conserva el trámite o el tema de búsqueda. Las sentencias en que la Municipalidad de Escazú es recurrida se reúnen por el campo `municipalidad: "Escazú"`.
 
 - Admisibilidad del amparo - acto consentido: 1
 - Admisibilidad del amparo - prevención incumplida: 5
@@ -224,6 +224,7 @@ En las 1.465 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Colegios profesionales - requisitos y examen de incorporación: 13
 - Colegios profesionales - retiro de los agremiados: 5
 - Competencia de la Sala - asuntos de legalidad ordinaria: 176
+- Competencia de la Sala - conflictos de competencia constitucional: 1
 - Competencia de la Sala - cumplimiento y trámite ante el jerarca impropio: 19
 - Competencia de la Sala - demora administrativa ante la jurisdicción contencioso administrativa: 32
 - Competencia de la Sala - materia electoral ante el Tribunal Supremo de Elecciones: 5
@@ -253,14 +254,14 @@ En las 1.465 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Empleo público - nombramiento, estabilidad y salario: 13
 - Estado de necesidad y emergencia: 1
 - Función pública - probidad y prohibiciones: 2
-- Hábeas corpus: 1
 - Hacienda Pública - competencias de la Contraloría: 1
 - Honorarios profesionales: 8
+- Hábeas corpus: 1
 - Igualdad y no discriminación: 5
 - Independencia judicial: 2
 - Intangibilidad de los actos propios: 2
 - Intimidad, datos personales y secreto de las comunicaciones: 4
-- Jerarquía impropia municipal: 1
+- Jerarquía impropia municipal: 2
 - Justicia administrativa pronta y cumplida (demora en resolver): 130
 - Justicia pronta y cumplida en sede judicial: 2
 - Legitimación del Alcalde ante la Sala: 2
@@ -275,10 +276,9 @@ En las 1.465 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Notariado - requisitos de la función: 2
 - Obras y servicios públicos - deber de actuar: 67
 - Organización del Estado: 3
-- Órganos colegiados - privacidad de las sesiones: 2
 - Paridad de género municipal: 19
-- Participación ciudadana en órganos municipales: 1
 - Participación ciudadana en planes reguladores y asuntos ambientales: 3
+- Participación ciudadana en órganos municipales: 1
 - Patrimonio cultural: 7
 - Pensiones y jubilaciones: 3
 - Peritos judiciales - régimen y sanciones: 1
@@ -297,10 +297,11 @@ En las 1.465 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Reforma constitucional - límites: 1
 - Servicios públicos - titularidad y concesión: 5
 - Terminación anticipada del amparo: 4
-- Tributos municipales - constitucionalidad: 7
+- Tributos municipales - constitucionalidad: 8
 - Tributos y contribuciones nacionales - constitucionalidad: 4
 - Tutela judicial - cobro y títulos ejecutivos: 1
 - Zona marítimo terrestre y dominio público: 4
+- Órganos colegiados - privacidad de las sesiones: 2
 
 ### Jurisprudencia de casación (Sala Primera)
 
@@ -311,7 +312,7 @@ En las 1.465 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Calles y caminos públicos: 1
 - Competencia del jerarca impropio - conflicto entre jerarcas impropios: 14
 - Competencia del jerarca impropio - materia laboral: 17
-- Competencia del jerarca impropio - otras materias y límites del control: 5
+- Competencia del jerarca impropio - otras materias y límites del control: 6
 - Competencia entre tribunales: 17
 - Contratación pública - ejecución, terminación y pago: 15
 - Contratación pública - multas, cláusula penal y garantías: 1

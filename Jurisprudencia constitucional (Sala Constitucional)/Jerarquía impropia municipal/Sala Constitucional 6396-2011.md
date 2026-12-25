@@ -9,11 +9,17 @@ expediente: "100160330007CO"
 clase: "Consulta judicial"
 resultado: "Resolución Interlocutoria"
 redactor: "Ana Virginia Calzada Miranda"
-materia: "Por clasificar (búsqueda: Jerarquía impropia municipal)"
+materia: "Municipal (Jerarquía impropia municipal)"
 descriptores: "070- Jurisdicción laboral especializada, 173- Impugnación de acuerdos municipales, Adición y aclaración de sentencia constitucional, Derecho al trabajo, Derecho a la protección estatal"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-511432"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Jerarquía impropia municipal"
+sentido_del_fallo: "Adiciona y aclara la 3605-2011"
+ratio: "Los tribunales de trabajo que conocen del despido de servidores municipales actúan como jerarca impropio (art. 173 de la Constitución), no como órgano jurisdiccional."
+considerando_ratio: "Único"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "Cambia el criterio de 2004, reiterado en la 11879-2004. El artículo 150 citado es de la numeración de entonces."
 ---
 # Resolución N.° 6396-2011 — Sala Constitucional
 

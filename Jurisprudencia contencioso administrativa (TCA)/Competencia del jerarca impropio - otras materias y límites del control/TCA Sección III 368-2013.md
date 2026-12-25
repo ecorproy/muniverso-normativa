@@ -9,7 +9,7 @@ expediente: "130050971027CA"
 clase: "Jerarquía Impropia"
 redactor: "No indica redactor"
 materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Por clasificar"
+serie: "Competencia del jerarca impropio - otras materias y límites del control"
 resultado: "Mal elevado"
 municipalidad: "Desamparados"
 descriptores: ""
@@ -18,6 +18,10 @@ descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Alcaldía"
 
+sentido_del_fallo: "Mal elevado"
+ratio: "El jerarca impropio solo controla la legalidad: no puede otorgar un permiso por la necesidad o las razones personales de quien apela."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 368-2013 — Tribunal Contencioso Administrativo Sección III
 

@@ -9,7 +9,7 @@ expediente: "120012651027CA"
 clase: ""
 redactor: "Jorge Alberto López González"
 materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+serie: "Agotamiento de la vía administrativa y caducidad de la acción"
 resultado: "Con lugar (se acoge)"
 municipalidad: "Pérez Zeledón"
 descriptores: "Recurso de casación, Caducidad, Demanda"
@@ -18,6 +18,10 @@ descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Legalidad, reglamentos y procedimiento; Veto y recursos contra acuerdos; Alcaldía"
 
+sentido_del_fallo: "Con lugar: casa y reenvía"
+ratio: "Si la resolución del recurso confirma el acto, la demanda puede dirigirse contra uno u otro, también cuando agotar la vía es obligatorio (art. 33 del CPCA)."
+considerando_ratio: "V y VI"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 68-2015 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

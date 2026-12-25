@@ -9,7 +9,7 @@ expediente: "110064851027CA"
 clase: "Proceso de conocimiento"
 redactor: "Jorge Isaac De Jesus Solano Aguilar"
 materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+serie: "Agotamiento de la vía administrativa y caducidad de la acción"
 resultado: "Sin lugar (se rechaza o confirma)"
 municipalidad: "Montes de Oca"
 descriptores: "Régimen laboral municipal, Jurisdicción laboral"
@@ -18,6 +18,10 @@ descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Legalidad, reglamentos y procedimiento; Veto y recursos contra acuerdos; Alcaldía; Código de Trabajo"
 
+sentido_del_fallo: "Sin lugar"
+ratio: "La sanción de suspensión es de efecto instantáneo: la acción caduca al año, y la falta de respuesta a los recursos produce silencio negativo, no efectos continuados."
+considerando_ratio: "IV y V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 79-2014 — Tribunal de Casación Contencioso Administrativo y Civil de Hacienda
 

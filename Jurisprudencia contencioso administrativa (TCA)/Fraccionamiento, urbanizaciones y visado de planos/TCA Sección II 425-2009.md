@@ -9,7 +9,7 @@ expediente: "070003770161CA"
 clase: "Apelación Municipal"
 redactor: "Silvia Consuelo Fernández Brenes"
 materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Por clasificar"
+serie: "Fraccionamiento, urbanizaciones y visado de planos"
 resultado: "Sin lugar (se rechaza o confirma)"
 municipalidad: "Goicoechea"
 descriptores: "Municipalidad, Planificación urbana, Plan regulador, Certificación de uso de suelo, Acto administrativo municipal, Tribunal Contencioso Administrativo, Competencia contencioso administrativa"
@@ -18,6 +18,10 @@ descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Ordenamiento territorial y urbanismo"
 
+sentido_del_fallo: "Sin lugar: confirma el acuerdo"
+ratio: "Procede negar el visado de una segregación que incumple el plan regulador en la subzona de cautela urbana, si el rechazo está motivado."
+considerando_ratio: "XII y XIII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 425-2009 — Tribunal Contencioso Administrativo Sección II
 

@@ -9,7 +9,7 @@ expediente: "180062681027CA"
 clase: "Jerarquía Impropia"
 redactor: "Jennifer Arroyo Chacon"
 materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Por clasificar"
+serie: "Competencia del jerarca impropio - otras materias y límites del control"
 resultado: "Inadmisible"
 municipalidad: ""
 descriptores: "Instituto de Fomento y Asesoría Municipal, Municipalidad, Tribunal Contencioso Administrativo"
@@ -18,6 +18,10 @@ descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Alcaldía"
 
+sentido_del_fallo: "Inadmisible"
+ratio: "La Sección Tercera es jerarca impropio de las municipalidades, no del IFAM, que es una institución autónoma."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 81-2019 — Tribunal Contencioso Administrativo Sección III
 

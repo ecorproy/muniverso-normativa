@@ -9,7 +9,7 @@ expediente: "190018731027CA"
 clase: "Apelación Municipal"
 redactor: "Juan Pablo Zeledon Hernandez"
 materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Por clasificar"
+serie: "Competencia del jerarca impropio - materia tributaria"
 resultado: "Mal elevado"
 municipalidad: "Flores"
 descriptores: "Tribunal Contencioso Administrativo"
@@ -18,6 +18,10 @@ descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Concejo Municipal"
 
+sentido_del_fallo: "Mal elevado"
+ratio: "La no sujeción al impuesto sobre bienes inmuebles se apela ante el Tribunal Fiscal Administrativo; la Municipalidad debió corregir lo que ese tribunal le previno."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 189-2019 — Tribunal Contencioso Administrativo Sección III
 

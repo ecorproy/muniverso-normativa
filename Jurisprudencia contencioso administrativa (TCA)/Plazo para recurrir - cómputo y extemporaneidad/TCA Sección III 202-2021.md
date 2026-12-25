@@ -9,7 +9,7 @@ expediente: "190009461027CA"
 clase: "Recurso jerárquico impropio"
 redactor: "Francisco José Chaves Torres"
 materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+serie: "Plazo para recurrir - cómputo y extemporaneidad"
 resultado: "Inadmisible"
 municipalidad: "Osa"
 descriptores: ""
@@ -18,6 +18,11 @@ descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Alcaldía"
 
+sentido_del_fallo: "Sin lugar: confirma la extemporaneidad"
+ratio: "La apelación contra un cobro municipal debe presentarse dentro del quinto día desde la notificación; el argumento de exoneración no excusa la extemporaneidad."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "Recurrente: IMAS. La parte dispositiva menciona a la Alcaldía de Alajuela, pero el acto recurrido es de la de Osa."
 ---
 # Resolución N.° 202-2021 — Tribunal Contencioso Administrativo Sección III
 

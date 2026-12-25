@@ -9,7 +9,7 @@ expediente: "130039611027CA"
 clase: "Jerarquía Impropia"
 redactor: "No indica redactor"
 materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Por clasificar"
+serie: "Competencia del jerarca impropio - otras materias y límites del control"
 resultado: "Mal elevado"
 municipalidad: "Santa Ana"
 descriptores: ""
@@ -18,6 +18,10 @@ descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Alcaldía"
 
+sentido_del_fallo: "Mal elevado"
+ratio: "El jerarca impropio solo controla la legalidad: no admite una apelación contra el Alcalde basada en motivos de oportunidad."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 313-2013 — Tribunal Contencioso Administrativo Sección III
 
