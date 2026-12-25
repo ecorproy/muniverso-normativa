@@ -9,7 +9,7 @@ Total: 0 · actualizado 2026-12-25
 
 ## Sentencias ordenadas por ratio decidendi
 
-2462 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
+2466 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
 
 ### Acceso a la información pública (2)
 
@@ -2169,6 +2169,15 @@ Total: 0 · actualizado 2026-12-25
 | [TCA Sección III 7902-1998](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%207902-1998.md) | 1998-05-29 | Heredia | Sin lugar | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 5000-1996](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%205000-1996.md) | 1996-03-08 | Matina | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 4328-1995](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%204328-1995.md) | 1995-09-22 | Belén | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
+
+### Por clasificar (4)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 145-2020](Por%20clasificar/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20145-2020.md) | 2020-02-21 | Talamanca | Sin lugar (se rechaza o confirma) |  |
+| [TCA 306-2019](Por%20clasificar/TCA%20306-2019.md) | 2019-06-07 |  | Inadmisible |  |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 243-2019](Por%20clasificar/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20243-2019.md) | 2019-05-30 | Desamparados | Rechazo de plano |  |
+| [TCA Sección III 255-2019](Por%20clasificar/TCA%20Sección%20III%20255-2019.md) | 2019-05-22 | Quepos | Inadmisible |  |
 
 ### Potestad disciplinaria en el empleo público (30)
 
