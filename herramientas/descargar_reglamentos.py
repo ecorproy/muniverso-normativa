@@ -21,6 +21,10 @@ def bajar(pg, p, ids):
     if sin_texto(d["vista"]): return False, "texto vacío"
     # SINALEVI devuelve a veces otra norma por ese identificador: no se guarda con la ficha de la pedida.
     if not corresponde(p["nombre"], d["vista"]): return False, "el texto descargado no corresponde al nombre pedido"
+    # A veces el listado une el nombre y la fecha de una norma con el identificador de otra: una versión anterior a la
+    # fecha de la propia norma lo delata.
+    año = lambda f: int(f[-4:]) if str(f or "")[-4:].isdigit() else 0
+    if año(d["fecha_version"]) and año(d["fecha_version"]) < año(p["fecha"]): return False, "la versión es anterior a la fecha pedida: el identificador es de otra norma"
     if d["derogada"]: return None, "descartada: SINALEVI la marca derogada"
     q = lambda s: str(s or "").replace('"', "'")
     otra = dictada_por(p["nombre"] + " " + limpiar(d["vista"]), p["carpeta"], inventario()[2]) if p["provincia"] != "Entes intermunicipales" else None

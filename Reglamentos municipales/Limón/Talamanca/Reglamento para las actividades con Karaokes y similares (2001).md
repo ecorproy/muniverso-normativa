@@ -1,15 +1,19 @@
 ---
-numero: "Reglamento municipal 133 (12/11/2026)"
-nombre: "Reglamento autónomo de trabajo de la municipalidad de Talamanca"
+numero: "Reglamento municipal 137 (17/01/2001)"
+nombre: "Reglamento para las actividades con Karaokes y similares"
 materia: "municipal"
 canton: "Talamanca"
 estado: "vigente"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "17/01/2001"
 ente_emisor: "Municipalidad de Talamanca"
-fecha_norma: "12/11/2026"
+fecha_norma: "17/01/2001"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=58683&param2=65126&param3=1"
 descargado: "2026-12-25"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI no la marca derogada, pero advierte que el Concejo aprobó después, el 7 de noviembre de 2001, otro reglamento sobre la misma materia (Reglamento de Karaokes, Discomóviles, Música en Vivo y Similares, La Gaceta 5 del 8 de enero de 2002)."
 ---
 Reglamento municipal 137
 Reglamento para las actividades con Karaokes y similares (La Municipalidad de Talamanca, publicó en La Gaceta N° 5 del 8 de enero del 2002, el Reglamento de Karaokes, Discomóviles Música en Vivo y Similares)
