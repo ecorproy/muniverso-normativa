@@ -9,7 +9,7 @@ expediente: "180062741027CA"
 clase: "Jerarquía Impropia"
 redactor: "Jennifer Arroyo Chacon"
 materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+serie: "Trámite del recurso ante la Municipalidad y expediente mal elevado"
 resultado: "Inadmisible"
 municipalidad: "Quepos"
 descriptores: ""
@@ -17,7 +17,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-930136"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Licencias comerciales y desarrollo económico"
-
+sentido_del_fallo: "Inadmisible"
+ratio: "Sin recurso de apelación interpuesto, el jerarca impropio no puede conocer el asunto; además, ya no hay interés actual."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 255-2019 — Tribunal Contencioso Administrativo Sección III
 

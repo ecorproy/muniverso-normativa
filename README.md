@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**19.180 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**19.184 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -14,7 +14,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Jurisprudencia administrativa (PGR)/** | 2.755 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Fuente: SINALEVI. |
 | **Criterios de la Contraloría (CGR)/** | 5.016 | Oficios y resoluciones de la Contraloría General de la República, por tipo documental. En «Criterios y pronunciamientos» la ficha trae el campo `clase` (criterio, rechazo o prevención, opinión sobre proyecto de ley, por revisar). |
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
-| **Jurisprudencia contencioso administrativa (TCA)/** | 2.462 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia contencioso administrativa (TCA)/** | 2.466 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia constitucional (Sala Constitucional)/** | 1.465 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
 | **Jurisprudencia de casación (Sala Primera)/** | 207 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia judicial (NexusPJ)/** | 591 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
@@ -134,7 +134,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Competencia del jerarca impropio - materia electoral: 2
 - Competencia del jerarca impropio - materia laboral: 264
 - Competencia del jerarca impropio - materia tributaria: 81
-- Competencia del jerarca impropio - otras materias y límites del control: 106
+- Competencia del jerarca impropio - otras materias y límites del control: 107
 - Competencia del jerarca impropio - reclamos de daños: 31
 - Competencia entre tribunales: 5
 - Competencias municipales y de otros entes - salud y construcciones: 1
@@ -181,13 +181,13 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Recurso de casación - admisibilidad y técnica: 6
 - Recurso extraordinario de revisión: 60
 - Rendición de cuentas del alcalde: 3
-- Resoluciones del jerarca impropio - adición, aclaración e impugnación: 23
+- Resoluciones del jerarca impropio - adición, aclaración e impugnación: 25
 - Responsabilidad administrativa en la Hacienda Pública: 6
 - Responsabilidad patrimonial del Estado: 9
 - Servicios públicos - tarifas y concesiones: 24
 - Subvenciones y ayudas municipales: 2
 - Terminación anticipada del proceso: 8
-- Trámite del recurso ante la Municipalidad y expediente mal elevado: 108
+- Trámite del recurso ante la Municipalidad y expediente mal elevado: 109
 - Tributos municipales - cobro, prescripción y sanciones: 46
 - Tributos nacionales y aduanas: 2
 - Uso del suelo, planes reguladores y construcciones: 34

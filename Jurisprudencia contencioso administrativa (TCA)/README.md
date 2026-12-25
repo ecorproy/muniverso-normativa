@@ -1135,7 +1135,7 @@ Total: 0 · actualizado 2026-12-25
 | [TCA Sección III 611-2002](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%20Sección%20III%20611-2002.md) | 2002-07-05 | Belén | Mal elevado o mal admitido | El acuerdo que confirma el impuesto sobre canteras es tributario y no tiene recurso en esta vía. |
 | [TCA Sección III 125-2001](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%20Sección%20III%20125-2001.md) | 2001-02-09 |  | Rechazo de plano | El cobro de un tributo municipal se impugna en el proceso especial tributario, no ante el jerarca impropio. |
 
-### Competencia del jerarca impropio - otras materias y límites del control (106)
+### Competencia del jerarca impropio - otras materias y límites del control (107)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -1171,6 +1171,7 @@ Total: 0 · actualizado 2026-12-25
 | [TCA Sección III 550-2019](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%20550-2019.md) | 2019-10-25 | La Unión | Inadmisible | Lo que se pide es una pretensión de hacer o dar: el jerarca impropio solo revisa la legalidad del acto y no puede imponer conductas a la Municipalidad. |
 | [TCA Sección III 461-2019](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%20461-2019.md) | 2019-08-30 | Cartago | Inadmisible | El jerarca impropio solo revisa actos formales: los silencios, las omisiones y las actuaciones materiales son ajenos a su competencia. |
 | [TCA Sección III 365-2019](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%20365-2019.md) | 2019-07-24 | Garabito | Inadmisible | La falta de respuesta a una revisión es una omisión: se impugna en la vía judicial, no ante el jerarca impropio. |
+| [TCA 306-2019](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20306-2019.md) | 2019-06-07 |  | Inadmisible | El Tribunal solo es jerarca impropio de los gobiernos locales: no revisa un acto del Ministerio de Educación Pública. |
 | [TCA Sección III 89-2019](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%2089-2019.md) | 2019-02-19 | Zarcero | Inadmisible | Los conflictos entre el Concejo y la auditoría interna los resuelve la Contraloría General de la República, no el jerarca impropio. |
 | [TCA Sección III 353-2018](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%20353-2018.md) | 2018-08-08 |  | Inadmisible | Se apela un acto del Tribunal Supremo de Elecciones, del que este Tribunal no es superior. |
 | [TCA Sección III 314-2018](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%20314-2018.md) | 2018-07-17 |  | Inadmisible | Se apela un acto del Tribunal Supremo de Elecciones, del que este Tribunal no es superior. |
@@ -2170,15 +2171,6 @@ Total: 0 · actualizado 2026-12-25
 | [TCA Sección III 5000-1996](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%205000-1996.md) | 1996-03-08 | Matina | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 4328-1995](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%204328-1995.md) | 1995-09-22 | Belén | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 
-### Por clasificar (4)
-
-| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
-|---|---|---|---|---|
-| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 145-2020](Por%20clasificar/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20145-2020.md) | 2020-02-21 | Talamanca | Sin lugar (se rechaza o confirma) |  |
-| [TCA 306-2019](Por%20clasificar/TCA%20306-2019.md) | 2019-06-07 |  | Inadmisible |  |
-| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 243-2019](Por%20clasificar/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20243-2019.md) | 2019-05-30 | Desamparados | Rechazo de plano |  |
-| [TCA Sección III 255-2019](Por%20clasificar/TCA%20Sección%20III%20255-2019.md) | 2019-05-22 | Quepos | Inadmisible |  |
-
 ### Potestad disciplinaria en el empleo público (30)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
@@ -2436,7 +2428,7 @@ Total: 0 · actualizado 2026-12-25
 | [Sentencia TCA III 2010-001483](Rendición%20de%20cuentas%20del%20alcalde/Sentencia%20TCA%20III%202010-001483.md) | 2010-04-23 | Puntarenas | Sin lugar | La presentación tardía del informe del alcalde no lo anula ni impide que el Concejo lo conozca. |
 | [Sentencia TCA III 2009-001155](Rendición%20de%20cuentas%20del%20alcalde/Sentencia%20TCA%20III%202009-001155.md) | 2009-06-19 | Pérez Zeledón | Sin lugar | Rendir cuentas ante el Concejo es un deber del alcalde: el acuerdo que se lo exige es válido. |
 
-### Resoluciones del jerarca impropio - adición, aclaración e impugnación (23)
+### Resoluciones del jerarca impropio - adición, aclaración e impugnación (25)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -2449,7 +2441,9 @@ Total: 0 · actualizado 2026-12-25
 | [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 226-2023](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20226-2023.md) | 2023-06-01 | Garabito | Rechazo de plano | La jerarquía impropia es función administrativa: contra lo que resuelve no cabe apelación ante los tribunales de alzada. |
 | [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 205-2022](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20205-2022.md) | 2022-06-10 |  | Rechazo de plano | La jerarquía impropia es función administrativa: contra lo que resuelve no cabe apelación ante los tribunales de alzada. |
 | [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 508-2020](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20508-2020.md) | 2020-10-22 | Quepos | Rechazo de plano | Lo resuelto en la jerarquía impropia es administrativo: no tiene recurso de apelación ante el tribunal jurisdiccional. |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 145-2020](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20145-2020.md) | 2020-02-21 | Talamanca | Rechazo de plano | La jerarquía impropia es función administrativa: contra lo que resuelve no cabe apelación ante los tribunales de alzada. |
 | [TCA Sección III 359-2019](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20359-2019.md) | 2019-07-11 | Quepos | Inadmisible | El recurso ya se había declarado extemporáneo y no se aportó nada que permita variarlo. |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 243-2019](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20243-2019.md) | 2019-05-30 | Desamparados | Rechazo de plano | La jerarquía impropia es función administrativa: contra lo que resuelve no cabe apelación ante los tribunales de alzada. |
 | [TCA Sección III 111-2017](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20111-2017.md) | 2017-03-31 | Vázquez de Coronado | Rechazo de plano | La aclaración se pidió casi dos años después; además, el Tribunal no evacua consultas. |
 | [TCA Sección III 234-2016](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20234-2016.md) | 2016-06-08 | Cartago | Inadmisible | No cabe reconsideración y no hay nada oscuro ni omiso que aclarar en la resolución. |
 | [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 171-2015](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20171-2015.md) | 2015-04-15 | Santa Ana | Rechazo de plano | La jerarquía impropia es función administrativa: contra lo que resuelve no cabe apelación ante los tribunales de alzada. |
@@ -2538,7 +2532,7 @@ Total: 0 · actualizado 2026-12-25
 | [TCA Sección VII 58-2020](Terminación%20anticipada%20del%20proceso/TCA%20Sección%20VII%2058-2020.md) | 2020-05-29 | Escazú | Homologa la transacción | Las partes llegaron a un acuerdo conforme a derecho: se homologa la transacción, con efecto de cosa juzgada. |
 | [TCA Sección I 70-2006](Terminación%20anticipada%20del%20proceso/TCA%20Sección%20I%2070-2006.md) | 2006-02-17 |  | Sin lugar | El proceso estuvo inactivo durante el plazo legal por causa del actor: procede la caducidad del proceso. |
 
-### Trámite del recurso ante la Municipalidad y expediente mal elevado (108)
+### Trámite del recurso ante la Municipalidad y expediente mal elevado (109)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -2549,6 +2543,7 @@ Total: 0 · actualizado 2026-12-25
 | [TCA Sección III 146-2023](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%20146-2023.md) | 2023-04-21 | Escazú | Mal elevado o mal admitido | Sin recurso de apelación contra la resolución de la Alcaldía, el expediente fue mal elevado y se archiva. |
 | [TCA Sección III 595-2019](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%20595-2019.md) | 2019-11-22 | Tibás | Inadmisible | La apelación se presenta ante la Municipalidad, no directamente ante el Tribunal. |
 | [TCA Sección III 360-2019](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%20360-2019.md) | 2019-07-15 | Santa Ana | Inadmisible | Sin recurso contra el acuerdo, el Tribunal no tiene competencia para revisarlo. |
+| [TCA Sección III 255-2019](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%20255-2019.md) | 2019-05-22 | Quepos | Inadmisible | Sin recurso de apelación interpuesto, el jerarca impropio no puede conocer el asunto; además, ya no hay interés actual. |
 | [TCA Sección III 34-2019](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%2034-2019.md) | 2019-01-30 | Nicoya | Mal elevado o mal admitido | El recurso lo resolvió un órgano incompetente y no se emplazó a las partes: la Municipalidad debe corregir el trámite. |
 | [TCA Sección III 17-2019](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%2017-2019.md) | 2019-01-22 | Carrillo | Mal elevado o mal admitido | La Alcaldía elevó el recurso sin dar el emplazamiento de cinco días ante el jerarca impropio. |
 | [TCA 30636-2018](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%2030636-2018.md) | 2018-12-21 | Siquirres | Mal elevado o mal admitido | La Alcaldía elevó el recurso sin dar el emplazamiento de cinco días ante el jerarca impropio. |

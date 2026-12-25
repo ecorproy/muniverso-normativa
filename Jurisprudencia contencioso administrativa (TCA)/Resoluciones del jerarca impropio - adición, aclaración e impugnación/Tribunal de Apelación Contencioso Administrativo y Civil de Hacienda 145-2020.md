@@ -9,7 +9,7 @@ expediente: "190023711027CA"
 clase: "Jerarquía Impropia"
 redactor: "No indica redactor"
 materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+serie: "Resoluciones del jerarca impropio - adición, aclaración e impugnación"
 resultado: "Sin lugar (se rechaza o confirma)"
 municipalidad: "Talamanca"
 descriptores: ""
@@ -17,7 +17,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1049468"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos"
-
+sentido_del_fallo: "Rechazo de plano"
+ratio: "La jerarquía impropia es función administrativa: contra lo que resuelve no cabe apelación ante los tribunales de alzada."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 145-2020 — Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda
 

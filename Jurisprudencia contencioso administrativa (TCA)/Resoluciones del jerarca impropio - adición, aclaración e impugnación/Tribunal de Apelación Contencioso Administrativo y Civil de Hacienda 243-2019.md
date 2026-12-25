@@ -9,7 +9,7 @@ expediente: "180108111027CA"
 clase: "Jerarquía Impropia"
 redactor: "Otto González Vilchez"
 materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+serie: "Resoluciones del jerarca impropio - adición, aclaración e impugnación"
 resultado: "Rechazo de plano"
 municipalidad: "Desamparados"
 descriptores: ""
@@ -17,7 +17,10 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1075432"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Legalidad, reglamentos y procedimiento"
-
+sentido_del_fallo: "Rechazo de plano"
+ratio: "La jerarquía impropia es función administrativa: contra lo que resuelve no cabe apelación ante los tribunales de alzada."
+considerando_ratio: "Único"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 243-2019 — Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda
 
