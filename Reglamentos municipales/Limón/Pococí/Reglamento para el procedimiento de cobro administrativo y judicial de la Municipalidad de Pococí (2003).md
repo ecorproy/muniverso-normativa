@@ -3,13 +3,17 @@ numero: "Reglamento municipal 44 (23/06/2003)"
 nombre: "Reglamento para el procedimiento de cobro administrativo y judicial de la Municipalidad de Pococí"
 materia: "municipal"
 canton: "Pococí"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "23/06/2003"
 ente_emisor: "Municipalidad de Pococí"
 fecha_norma: "23/06/2003"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=50968&param2=54942&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el procedimiento de cobro administrativo y judicial de la Municipalidad de Pococí (24 de febrero de 2009). No se halló el nuevo en el acervo."
 ---
 Reglamento municipal 44
 Reglamento para el procedimiento de cobro administrativo y judicial de la Municipalidad de Pococí (Nota de Sinalevi: La Municipalidad de Pococí aprobó un nuevo Reglamento para el procedimiento de cobro administrativo y judicial de la Municipalidad de Pococí, y publicado en La Gaceta N° 38 del 24 de febrero de 2009)

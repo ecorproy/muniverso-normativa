@@ -3,13 +3,17 @@ numero: "Reglamento municipal 4 (19/02/2009)"
 nombre: "Manual Descriptivo Integral de Puestos y la Escala de Salarios Única para el Régimen Municipal"
 materia: "municipal"
 canton: "UNGL"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "19/02/2009"
 ente_emisor: "Unión Nacional de Gobiernos Locales"
 fecha_norma: "19/02/2009"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=65657&param2=76823&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Manual descriptivo de Puestos Integral para el Régimen Municipal (4 de noviembre de 2010). El nuevo está en el acervo."
 ---
 Reglamento 4
 Manual Descriptivo Integral de Puestos y la Escala de Salarios Única para el Régimen Municipal

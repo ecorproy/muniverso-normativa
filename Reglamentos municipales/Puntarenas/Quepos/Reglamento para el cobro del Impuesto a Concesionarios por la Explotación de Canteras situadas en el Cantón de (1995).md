@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Quepos"
 fecha_norma: "10/01/1995"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=17122&param2=18288&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El propio texto condiciona la vigencia a que venza el plazo de consulta u objeciones. En la ficha no consta si las hubo ni una publicación posterior."
 ---
 Reglamento municipal 69
 Reglamento para el cobro del Impuesto a Concesionarios por la Explotación de Canteras situadas en el Cantón de Aguirre

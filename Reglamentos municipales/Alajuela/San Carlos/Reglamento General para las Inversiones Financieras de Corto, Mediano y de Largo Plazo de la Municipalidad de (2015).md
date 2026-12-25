@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de San Carlos"
 fecha_norma: "13/10/2015"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=81699&param2=104393&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto que trae SINALEVI se publicó para consulta pública (artículo 43 del Código Municipal). En la ficha no consta la aprobación ni la publicación definitivas."
 ---
 Reglamento municipal 0
 Reglamento General para las Inversiones Financieras de Corto, Mediano y de Largo Plazo de la Municipalidad de San Carlos

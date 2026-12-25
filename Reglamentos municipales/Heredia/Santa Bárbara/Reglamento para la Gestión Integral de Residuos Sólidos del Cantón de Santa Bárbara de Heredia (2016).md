@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Santa Bárbara"
 fecha_norma: "19/12/2016"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=83496&param2=107341&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto que trae SINALEVI se publicó para consulta pública (artículo 43 del Código Municipal). En la ficha no consta la aprobación ni la publicación definitivas."
 ---
 Reglamento municipal 33
 Reglamento para la Gestión Integral de Residuos Sólidos del Cantón de Santa Bárbara de Heredia

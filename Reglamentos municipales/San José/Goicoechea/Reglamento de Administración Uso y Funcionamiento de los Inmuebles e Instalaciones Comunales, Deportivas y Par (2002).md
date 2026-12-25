@@ -3,13 +3,17 @@ numero: "Reglamento municipal 8 (24/04/2002)"
 nombre: "Reglamento de Administración Uso y Funcionamiento de los Inmuebles e Instalaciones Comunales, Deportivas y Parques Públicos"
 materia: "municipal"
 canton: "Goicoechea"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "24/04/2002"
 ente_emisor: "Municipalidad de Goicoechea"
 fecha_norma: "24/04/2002"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=48618&param2=51814&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento de administración, uso y funcionamiento de los inmuebles e instalaciones comunales, deportivas y parque públicos (23 de febrero de 2015). El nuevo está en el acervo."
 ---
 Reglamento municipal 8
 Reglamento de Administración Uso y Funcionamiento de los Inmuebles e Instalaciones Comunales, Deportivas y Parques Públicos

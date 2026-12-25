@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (13/08/2014)"
 nombre: "Reglamento sobre variaciones al presupuesto de la Municipalidad de Esparza"
 materia: "municipal"
 canton: "Esparza"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "13/08/2014"
 ente_emisor: "Municipalidad de Esparza"
 fecha_norma: "13/08/2014"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=77927&param2=97982&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento sobre variaciones al presupuesto inicial de la Municipalidad de Esparza (8 de marzo de 2022). No se halló el nuevo en el acervo."
 ---
 Reglamento municipal 0
 Reglamento sobre variaciones al presupuesto de la Municipalidad de Esparza

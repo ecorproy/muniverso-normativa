@@ -3,13 +3,17 @@ numero: "Reglamento municipal 94 (06/02/2012)"
 nombre: "Reglamento de la Municipalidad de Vázquez de Coronado, para la ubicación de infraestructura y otorgamiento de Licencias Constructivas en Telecomunicaciones"
 materia: "municipal"
 canton: "Vázquez de Coronado"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "06/02/2012"
 ente_emisor: "Municipalidad de Vázquez de Coronado"
 fecha_norma: "06/02/2012"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=72656&param2=88776&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento de la Municipalidad Vázquez de Coronado para la ubicación y otorgamiento de licencias constructivas para infraestructura de telecomunicaciones (2 de diciembre de 2013). El nuevo está en el acervo."
 ---
 Reglamento municipal 94
 Reglamento de la Municipalidad de Vázquez de Coronado, para la ubicación de infraestructura y otorgamiento de Licencias Constructivas en Telecomunicaciones

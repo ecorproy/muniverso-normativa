@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Mora"
 fecha_norma: "11/09/2000"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=46287&param2=48854&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto se publicó con el título de «proyecto» y no incluye el acuerdo que lo aprobó."
 ---
 Reglamento municipal 154
 Reglamento para Uso y Alquiler de Maquinaria de la Municipalidad de Mora a Favor de Particulares

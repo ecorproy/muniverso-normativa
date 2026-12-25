@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Puntarenas"
 fecha_norma: "20/07/2015"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=80238&param2=101729&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto que trae SINALEVI se publicó para consulta pública (artículo 43 del Código Municipal). En la ficha no consta la aprobación ni la publicación definitivas."
 ---
 Reglamento municipal 471
 Reglamento Autónomo de Organización y Funcionamiento del Comité Cantonal de Deportes y Recreación del Cantón de Puntarenas y los Comités Comunales de Deportes

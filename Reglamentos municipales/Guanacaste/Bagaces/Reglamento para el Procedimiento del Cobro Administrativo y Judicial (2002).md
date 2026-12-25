@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (25/02/2002)"
 nombre: "Reglamento para el Procedimiento del Cobro Administrativo y Judicial"
 materia: "municipal"
 canton: "Bagaces"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "21/02/2002"
 ente_emisor: "Municipalidad de Bagaces"
 fecha_norma: "25/02/2002"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=48005&param2=51037&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para la función de la administración tributaria y el procedimiento de cobro administrativo y judicial de la Municipalidad de Bagaces (7 de mayo de 2019). El nuevo está en el acervo."
 ---
 Reglamento municipal 0
 Reglamento para el Procedimiento del Cobro Administrativo y Judicial

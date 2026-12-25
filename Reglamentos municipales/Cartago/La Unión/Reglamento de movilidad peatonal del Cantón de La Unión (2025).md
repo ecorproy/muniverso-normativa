@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de La Unión"
 fecha_norma: "30/01/2025"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=103924&param2=145014&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto que trae SINALEVI se publicó para consulta pública (artículo 43 del Código Municipal). En la ficha no consta la aprobación ni la publicación definitivas."
 ---
 Reglamento municipal 59
 Reglamento de movilidad peatonal del Cantón de La Unión

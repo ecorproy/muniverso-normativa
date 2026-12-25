@@ -3,13 +3,17 @@ numero: "Reglamento municipal 26 (23/08/1986)"
 nombre: "Reglamento Interno Sesiones, Acuerdos y Comisiones Municipales"
 materia: "municipal"
 canton: "Mora"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "23/08/1986"
 ente_emisor: "Municipalidad de Mora"
 fecha_norma: "23/08/1986"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=24187&param2=25597&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento de Sesiones y Debates del Concejo Municipal de Mora (4 de abril de 2011). El nuevo está en el acervo."
 ---
 Reglamento municipal 26
 Reglamento Interno Sesiones, Acuerdos y Comisiones Municipales

@@ -3,13 +3,17 @@ numero: "Reglamento municipal 197 (19/09/1995)"
 nombre: "Reglamento del Departamento de Policía Municipal de la Municipalidad del Cantón Central de San José"
 materia: "municipal"
 canton: "San José"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "19/09/1995"
 ente_emisor: "Municipalidad de San José"
 fecha_norma: "19/09/1995"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=25051&param2=26502&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento del departameno de policía municipal de la Municipalidad del Cantón Central de San José (20 de julio de 2021). El nuevo está en el acervo."
 ---
 Reglamento municipal 197
 Reglamento del Departamento de Policía Municipal de la Municipalidad del Cantón Central de San José

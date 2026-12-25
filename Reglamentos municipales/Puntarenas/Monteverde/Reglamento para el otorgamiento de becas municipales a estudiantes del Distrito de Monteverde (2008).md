@@ -3,13 +3,17 @@ numero: "Reglamento municipal 433 (24/03/2008)"
 nombre: "Reglamento para el otorgamiento de becas municipales a estudiantes del Distrito de Monteverde"
 materia: "municipal"
 canton: "Monteverde"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "24/03/2008"
 ente_emisor: "Concejo Municipal de Distrito de Monteverde"
 fecha_norma: "24/03/2008"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=62997&param2=72201&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el otorgamiento de becas municipales a estudiantes del Distrito de Monteverde (20 de diciembre de 2016). El nuevo está en el acervo."
 ---
 Reglamento municipal 433
 Reglamento para el otorgamiento de becas municipales a estudiantes del Distrito de Monteverde

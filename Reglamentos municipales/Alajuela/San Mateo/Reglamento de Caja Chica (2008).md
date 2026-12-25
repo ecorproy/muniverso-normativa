@@ -3,13 +3,17 @@ numero: "Reglamento municipal 38 (04/06/2008)"
 nombre: "Reglamento de Caja Chica"
 materia: "municipal"
 canton: "San Mateo"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "5 de 5"
 fecha_version: "17/01/2013"
 ente_emisor: "Municipalidad de San Mateo"
 fecha_norma: "04/06/2008"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=63767&param2=91951&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el funcionamiento de fondos de caja chica y fondos de trabajo de la Municipalidad de San Mateo (10 de agosto de 2020). El nuevo está en el acervo."
 ---
 Reglamento municipal 38
 Reglamento de Caja Chica

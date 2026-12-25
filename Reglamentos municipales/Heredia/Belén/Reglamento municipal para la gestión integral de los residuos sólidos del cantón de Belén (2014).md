@@ -3,13 +3,17 @@ numero: "Reglamento municipal 60 (14/10/2014)"
 nombre: "Reglamento municipal para la gestión integral de los residuos sólidos del cantón de Belén"
 materia: "municipal"
 canton: "Belén"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "2 de 2"
 fecha_version: "04/08/2020"
 ente_emisor: "Municipalidad de Belén"
 fecha_norma: "14/10/2014"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=92266&param2=122153&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento municipal para la gestión integral de los residuos sólidos del Cantón de Belén (5 de julio de 2022). El nuevo está en el acervo."
 ---
 Reglamento municipal 60
 Reglamento municipal para la gestión integral de los residuos sólidos del cantón de Belén

@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Liberia"
 fecha_norma: "11/12/2012"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=73975&param2=91013&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto se publicó con el título de «proyecto» y no incluye el acuerdo que lo aprobó."
 ---
 Reglamento municipal 0
 Reglamento para el control de bienes del inventario de activos fijos de la Municipalidad de Liberia

@@ -3,13 +3,17 @@ numero: "Reglamento municipal 500 (22/04/1998)"
 nombre: "Reglamento para el uso público de la Villa Olímpica José Figueres Ferrer"
 materia: "municipal"
 canton: "Desamparados"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "22/04/1998"
 ente_emisor: "Municipalidad de Desamparados"
 fecha_norma: "22/04/1998"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=61082&param2=69196&param3=1"
 descargado: "2026-11-21"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento de uso del gimnasio de deportes de contacto de la Villa Olímpica José Figueres Ferrer, Desamparados (19 de marzo de 2013). El nuevo está en el acervo."
 ---
 Reglamento municipal 500
 Reglamento para el uso público de la Villa Olímpica José Figueres Ferrer

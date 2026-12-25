@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (13/12/1990)"
 nombre: "Reglamento de Becas"
 materia: "municipal"
 canton: "Vázquez de Coronado"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "13/12/1990"
 ente_emisor: "Municipalidad de Vázquez de Coronado"
 fecha_norma: "13/12/1990"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=21641&param2=22976&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento de Becas (9 de noviembre de 2000). El nuevo está en el acervo."
 ---
 Reglamento municipal 0
 Reglamento de Becas

@@ -3,13 +3,17 @@ numero: "Reglamento municipal 464 (28/04/2016)"
 nombre: "Reglamento para la organización y funcionamiento del Comité Cantonal de Deportes y Recreación de La Unión"
 materia: "municipal"
 canton: "La Unión"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "28/04/2016"
 ente_emisor: "Municipalidad de La Unión"
 fecha_norma: "28/04/2016"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=76907&param2=96169&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento de Organización y Funcionamiento del Comité Cantonal de Deportes y Recreación de La Unión (25 de noviembre de 2018). El nuevo está en el acervo."
 ---
 Reglamento municipal 464
 Reglamento para la organización y funcionamiento del Comité Cantonal de Deportes y Recreación de La Unión

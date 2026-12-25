@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (04/08/2000)"
 nombre: "Reglamento para el Nombramiento y Funcionamiento del Comité Cantonal de Deportes y Recreación"
 materia: "municipal"
 canton: "Siquirres"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "04/08/2000"
 ente_emisor: "Municipalidad de Siquirres"
 fecha_norma: "04/08/2000"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=30218&param2=31906&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento Autónomo de Organización y Funcionamiento del Comité Cantonal de Deportes y Recreación del cantón de Siquirres y los Comités Comunales de Deportes (22 de mayo de 2013). El nuevo está en el acervo."
 ---
 Reglamento municipal 0
 Reglamento para el Nombramiento y Funcionamiento del Comité Cantonal de Deportes y Recreación

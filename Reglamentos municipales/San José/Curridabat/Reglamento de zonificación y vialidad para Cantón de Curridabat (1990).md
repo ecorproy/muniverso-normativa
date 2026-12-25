@@ -3,13 +3,17 @@ numero: "Reglamento municipal 2 (30/10/1990)"
 nombre: "Reglamento de zonificación y vialidad para Cantón de Curridabat"
 materia: "municipal"
 canton: "Curridabat"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "30/10/1990"
 ente_emisor: "Municipalidad de Curridabat"
 fecha_norma: "30/10/1990"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=23042&param2=24406&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento Zonificación y Vialidad de Curridabat (23 de setiembre de 1993). El nuevo está en el acervo."
 ---
 Reglamento municipal 2
 Reglamento de zonificación y vialidad para Cantón de Curridabat

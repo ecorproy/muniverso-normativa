@@ -3,13 +3,17 @@ numero: "Reglamento municipal 51-A (18/04/2017)"
 nombre: "Reglamento para la adquisición y recepción de bienes, servicios y obras de la Municipalidad del Cantón Central de San José"
 materia: "municipal"
 canton: "San José"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "18/04/2017"
 ente_emisor: "Municipalidad de San José"
 fecha_norma: "18/04/2017"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=83998&param2=108190&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para la adquisición y recepción de bienes, servicios y obras de la Municipalidad del Cantón Central de San José (20 de noviembre de 2018). El nuevo está en el acervo."
 ---
 Reglamento municipal 51
 Reglamento para la adquisición y recepción de bienes, servicios y obras de la Municipalidad del Cantón Central de San José

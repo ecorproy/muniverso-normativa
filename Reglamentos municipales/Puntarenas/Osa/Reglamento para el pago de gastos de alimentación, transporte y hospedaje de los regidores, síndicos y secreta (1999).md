@@ -3,13 +3,17 @@ numero: "Reglamento municipal 38 (29/09/1999)"
 nombre: "Reglamento para el pago de gastos de alimentación, transporte y hospedaje de los regidores, síndicos y secretaría del cantón de la Municipalidad de Osa"
 materia: "municipal"
 canton: "Osa"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "2 de 2"
 fecha_version: "29/09/1999"
 ente_emisor: "Municipalidad de Osa"
 fecha_norma: "29/09/1999"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=45151&param2=64212&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el pago de gastos de viaje y transporte para regidores y síndicos del Concejo Municipal de la Municipalidad de Osa (15 de diciembre de 2011). El nuevo está en el acervo."
 ---
 Reglamento municipal 38
 Reglamento para el pago de gastos de alimentación, transporte y hospedaje de los regidores, síndicos y secretaría del cantón de la Municipalidad de Osa

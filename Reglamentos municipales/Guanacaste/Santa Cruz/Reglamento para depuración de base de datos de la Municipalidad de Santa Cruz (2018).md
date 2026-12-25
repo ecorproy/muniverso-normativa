@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Santa Cruz"
 fecha_norma: "27/08/2018"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=87132&param2=113330&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto se publicó con el título de «proyecto» y no incluye el acuerdo que lo aprobó."
 ---
 Reglamento municipal 0
 Reglamento para depuración de base de datos de la Municipalidad de Santa Cruz

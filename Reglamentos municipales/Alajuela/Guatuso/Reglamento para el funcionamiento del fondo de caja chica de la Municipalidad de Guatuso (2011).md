@@ -3,13 +3,17 @@ numero: "Reglamento municipal 28 (12/07/2011)"
 nombre: "Reglamento para el funcionamiento del fondo de caja chica de la Municipalidad de Guatuso"
 materia: "municipal"
 canton: "Guatuso"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "12/07/2011"
 ente_emisor: "Municipalidad de Guatuso"
 fecha_norma: "12/07/2011"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=70884&param2=85867&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el funcionamiento del fondo de caja chica de la Municipalidad de Guatuso (19 de marzo de 2019). El nuevo está en el acervo."
 ---
 Reglamento municipal 28
 Reglamento para el funcionamiento del fondo de caja chica de la Municipalidad de Guatuso

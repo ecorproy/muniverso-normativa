@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (19/11/2003)"
 nombre: "Reglamento autónomo de organización y funcionamiento del comité cantonal de deportes y recreación del cantón de Pérez Zeledón, del complejo polideportivo municipal y de los comités comunales de deportes"
 materia: "municipal"
 canton: "Pérez Zeledón"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "2 de 2"
 fecha_version: "04/07/2006"
 ente_emisor: "Municipalidad de Pérez Zeledón"
 fecha_norma: "19/11/2003"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=52059&param2=72017&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento autónomo de organización y funcionamiento del Comité Cantonal de Deportes y Recreación del cantón de Pérez Zeledón (4 de diciembre de 2018). No se halló el nuevo en el acervo."
 ---
 Reglamento municipal 0
 Reglamento autónomo de organización y funcionamiento del comité cantonal de deportes y recreación del cantón de Pérez Zeledón, del complejo polideportivo municipal y de los comités comunales de deportes

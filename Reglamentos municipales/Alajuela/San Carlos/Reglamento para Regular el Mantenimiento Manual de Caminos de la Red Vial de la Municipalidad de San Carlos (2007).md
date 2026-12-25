@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de San Carlos"
 fecha_norma: "28/06/2007"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=61384&param2=69680&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después otro reglamento: Reglamento del procedimiento para atender las solicitudes de aceptación y reapertura de vías Públicas de la Red Vial Cantonal por estrechamiento o cierres de la Municipalidad de San Carlos (28 de octubre de 2013), pero regula una materia distinta (aceptación y reapertura de vías), así que no parece sustituirlo."
 ---
 Reglamento municipal 37
 Reglamento para Regular el Mantenimiento Manual de Caminos de la Red Vial de la Municipalidad de San Carlos

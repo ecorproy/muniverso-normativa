@@ -3,13 +3,17 @@ numero: "Reglamento municipal 55 (02/06/2003)"
 nombre: "Reglamento para el Cobro de Tarifas por Servicios Brindados por la Omisión de los Propietarios de Bienes Inmuebles."
 materia: "municipal"
 canton: "San Pablo"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "02/06/2003"
 ente_emisor: "Municipalidad de San Pablo"
 fecha_norma: "02/06/2003"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=51752&param2=56087&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el Procedimiento y Tarifas a cobrar por omisiones de los deberes de los propietarios de bienes inmuebles del cantón de San Pablo de Heredia (21 de octubre de 2013). No se halló el nuevo en el acervo."
 ---
 Reglamento municipal 55
 Reglamento para el Cobro de Tarifas por Servicios Brindados por la Omisión de los Propietarios de Bienes Inmuebles.

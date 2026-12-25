@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Moravia"
 fecha_norma: "05/05/2003"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=50519&param2=54310&param3=1"
 descargado: "2026-11-21"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto que trae SINALEVI se publicó para consulta pública (artículo 43 del Código Municipal). En la ficha no consta la aprobación ni la publicación definitivas."
 ---
 Reglamento municipal 53
 Reglamento de Karaokes, Discomóviles, Música en vivo y similares.

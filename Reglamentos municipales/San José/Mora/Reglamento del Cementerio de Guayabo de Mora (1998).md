@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Mora"
 fecha_norma: "21/09/1998"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=61761&param2=70220&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó otro reglamento: Reglamento de la Junta del Cementerio del Distrito de Guayabo (23 de marzo de 1983); lleva una fecha anterior a la de este (1983): la nota no permite saber cuál rige."
 ---
 Reglamento municipal 29
 Reglamento del Cementerio de Guayabo de Mora

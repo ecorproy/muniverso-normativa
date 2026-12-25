@@ -3,13 +3,17 @@ numero: "Reglamento municipal 337 (14/07/2014)"
 nombre: "Reglamento sobre la aprobación interna de las contrataciones de la Municipalidad del Cantón de Heredia"
 materia: "municipal"
 canton: "Heredia"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "14/07/2014"
 ente_emisor: "Municipalidad de Heredia"
 fecha_norma: "14/07/2014"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=77689&param2=97541&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento sobre el refrendo interno de las contrataciones de la Municipalidad del Cantón de Heredia (3 de abril de 2020). No se halló el nuevo en el acervo."
 ---
 Reglamento municipal 337
 Reglamento sobre la aprobación interna de las contrataciones de la Municipalidad del Cantón de Heredia

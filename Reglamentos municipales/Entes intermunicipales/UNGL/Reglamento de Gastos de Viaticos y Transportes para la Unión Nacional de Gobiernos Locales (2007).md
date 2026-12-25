@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (07/08/2007)"
 nombre: "Reglamento de Gastos de Viaticos y Transportes para la Unión Nacional de Gobiernos Locales"
 materia: "municipal"
 canton: "UNGL"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "2 de 2"
 fecha_version: "01/11/2010"
 ente_emisor: "Unión Nacional de Gobiernos Locales"
 fecha_norma: "07/08/2007"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=60705&param2=82600&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento de gastos de viáticos y transporte para la Unión Nacional de Gobiernos Locales (UNGL. No se halló el nuevo en el acervo."
 ---
 Reglamento 0
 Reglamento de Gastos de Viaticos y Transportes para la Unión Nacional de Gobiernos Locales

@@ -3,13 +3,17 @@ numero: "Reglamento municipal 88 (21/12/1999)"
 nombre: "Reglamento para el Aseo y Ornato Lotes Baldíos"
 materia: "municipal"
 canton: "Flores"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "21/12/1999"
 ente_emisor: "Municipalidad de Flores"
 fecha_norma: "21/12/1999"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=43517&param2=45858&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el aseo y ornato de la Municipalidad de Flores (26 de junio de 2018). El nuevo está en el acervo."
 ---
 Reglamento municipal 88
 Reglamento para el Aseo y Ornato Lotes Baldíos

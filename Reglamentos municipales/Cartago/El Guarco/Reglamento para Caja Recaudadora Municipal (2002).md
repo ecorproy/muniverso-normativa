@@ -3,13 +3,17 @@ numero: "Reglamento municipal 13 (01/07/2002)"
 nombre: "Reglamento para Caja Recaudadora Municipal"
 materia: "municipal"
 canton: "El Guarco"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "01/07/2002"
 ente_emisor: "Municipalidad de El Guarco"
 fecha_norma: "01/07/2002"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=48964&param2=52250&param3=1"
 descargado: "2026-11-21"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento de Caja Recaudadora de la Municipalidad del Guarco (17 de setiembre de 2013). El nuevo está en el acervo."
 ---
 Reglamento municipal 13
 Reglamento para Caja Recaudadora Municipal

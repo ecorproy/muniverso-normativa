@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (28/10/1999)"
 nombre: "Reglamento Autorización Ferias, Miniferias, Corridas de Toros, Carreras de Cintas, Topes, Motocross y actividades bailables en el Cantón de Carrillo"
 materia: "municipal"
 canton: "Carrillo"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "28/10/1999"
 ente_emisor: "Municipalidad de Carrillo"
 fecha_norma: "28/10/1999"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=44327&param2=46696&param3=1"
 descargado: "2026-11-20"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para la Realización de Fiestas Cívicas, Ferias, Mini-Ferias, Corridas de Toros, Carreras de Cintas, Topes, Motocross y Actividades Bailables (18 de agosto de 2003). No se halló el nuevo en el acervo."
 ---
 Reglamento municipal 0
 Reglamento Autorización Ferias, Miniferias, Corridas de Toros, Carreras de Cintas, Topes, Motocross y actividades bailables en el Cantón de Carrillo

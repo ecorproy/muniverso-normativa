@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Desamparados"
 fecha_norma: "10/01/1994"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=19572&param2=20846&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto que trae SINALEVI se publicó para consulta pública (trámite previsto en el Código Municipal). En la ficha no consta la aprobación ni la publicación definitivas."
 ---
 Reglamento municipal 453
 Reglamento para el trámite de arreglos de pago por servicios y permisos Municipales (Se somete a consulta pública)

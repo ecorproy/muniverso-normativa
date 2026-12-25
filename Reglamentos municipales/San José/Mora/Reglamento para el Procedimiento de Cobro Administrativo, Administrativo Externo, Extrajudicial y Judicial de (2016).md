@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (14/12/2016)"
 nombre: "Reglamento para el Procedimiento de Cobro Administrativo, Administrativo Externo, Extrajudicial y Judicial de la Municipalidad de Mora"
 materia: "municipal"
 canton: "Mora"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "14/12/2016"
 ente_emisor: "Municipalidad de Mora"
 fecha_norma: "14/12/2016"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=83132&param2=106590&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el procedimiento de cobro administrativo, administrativo externo, extrajudicial y judicial de la Municipalidad de Mora (7 de diciembre de 2018). El nuevo está en el acervo."
 ---
 Reglamento municipal 0
 Reglamento para el Procedimiento de Cobro Administrativo, Administrativo Externo, Extrajudicial y Judicial de la Municipalidad de Mora

@@ -3,13 +3,17 @@ numero: "Reglamento municipal 95 (22/02/2022)"
 nombre: "Reglamento para la adjudicación de becas de la Municipalidad de Santa Ana para estudiantes de escasos recursos"
 materia: "municipal"
 canton: "Santa Ana"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "2 de 2"
 fecha_version: "02/01/2024"
 ente_emisor: "Municipalidad de Santa Ana"
 fecha_norma: "22/02/2022"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=96465&param2=139239&param3=1"
 descargado: "2026-11-20"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para la adjudicación de becas de la Municipalidad de Santa Ana para estudiantes de escasos recursos (6 de octubre de 2026). El nuevo está en el acervo."
 ---
 Reglamento municipal 95
 Reglamento para la adjudicación de becas de la Municipalidad de Santa Ana para estudiantes de escasos recursos

@@ -3,13 +3,17 @@ numero: "Reglamento municipal 93 (30/01/2012)"
 nombre: "Reglamento de Becas de la Municipalidad de Vásquez de Coronado"
 materia: "municipal"
 canton: "Vázquez de Coronado"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "30/01/2012"
 ente_emisor: "Municipalidad de Vázquez de Coronado"
 fecha_norma: "30/01/2012"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=72078&param2=87755&param3=1"
 descargado: "2026-11-20"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el Otorgamiento de Becas Municipales a estudiantes del Canton de Vázquez de Coronado (2 de diciembre de 2015). El nuevo está en el acervo."
 ---
 Reglamento municipal 93
 Reglamento de Becas de la Municipalidad de Vásquez de Coronado

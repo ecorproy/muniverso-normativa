@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (13/06/2008)"
 nombre: "Reglamento de organización y funcionamiento para la auditoría interna de la Municipalidad de Naranjo"
 materia: "municipal"
 canton: "Naranjo"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "13/06/2008"
 ente_emisor: "Municipalidad de Naranjo"
 fecha_norma: "13/06/2008"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=63336&param2=72738&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El ente aprobó después un reglamento sobre el mismo tema, según nota de SINALEVI: Reglamento de organización y funcionamiento de la Auditoria Interna de la Municipalidad de Naranjo (27 de junio de 2016). El nuevo está en el acervo."
 ---
 Reglamento municipal 0
 Reglamento de organización y funcionamiento para la auditoría interna de la Municipalidad de Naranjo

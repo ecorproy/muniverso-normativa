@@ -3,13 +3,17 @@ numero: "Reglamento municipal 382-A (09/04/2015)"
 nombre: "Reglamento General para Licencias Municipales en Telecomunicaciones"
 materia: "municipal"
 canton: "La Unión"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "09/04/2015"
 ente_emisor: "Municipalidad de La Unión"
 fecha_norma: "09/04/2015"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=79528&param2=100613&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento general para licencias municipales en telecomunicaciones (6 de diciembre de 2018). El nuevo está en el acervo."
 ---
 Reglamento municipal 382
 Reglamento General para Licencias Municipales en Telecomunicaciones

@@ -3,13 +3,17 @@ numero: "Reglamento municipal 578 (18/03/1998)"
 nombre: "Reglamento Autónomo de Organización y Servicios de la Municipalidad de San Pablo de Heredia"
 materia: "municipal"
 canton: "San Pablo"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "18/03/1998"
 ente_emisor: "Municipalidad de San Pablo"
 fecha_norma: "18/03/1998"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=61059&param2=69138&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento autónomo de organización y servicio de la Municipalidad de San Pablo de Heredia (26 de octubre de 2009). No se halló el nuevo en el acervo."
 ---
 Reglamento municipal 578
 Reglamento Autónomo de Organización y Servicios de la Municipalidad de San Pablo de Heredia (NOTA DE SINALEVI: La Municipalidad de San Pablo de Heredia, aprobó un nuevo Reglamento autónomo de organización y servicio de la Municipalidad de San Pablo de Heredia, mediante acuerdo N° 216 tomado en sesión N° 43 del 26 de octubre de 2009)

@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Curridabat"
 fecha_norma: "08/09/2000"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=31126&param2=32842&param3=1"
 descargado: "2026-11-21"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto que trae SINALEVI se publicó para consulta pública (artículo 43 del Código Municipal). En la ficha no consta la aprobación ni la publicación definitivas."
 ---
 Reglamento municipal 0
 (Proyecto) Reglamento Realización Consultas Populares

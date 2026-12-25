@@ -3,13 +3,17 @@ numero: "Reglamento municipal 60 (25/08/2020)"
 nombre: "Reglamento para la regulación en la asignación de los recursos provenientes de las partidas específicas"
 materia: "municipal"
 canton: "Pococí"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "25/08/2020"
 ente_emisor: "Municipalidad de Pococí"
 fecha_norma: "25/08/2020"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=92369&param2=122286&param3=1"
 descargado: "2026-11-20"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para la regulación (7 de abril de 2022). El nuevo está en el acervo."
 ---
 Reglamento municipal 60
 Reglamento para la regulación en la asignación de los recursos provenientes de las partidas específicas

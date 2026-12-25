@@ -3,13 +3,17 @@ numero: "Reglamento municipal 205 (21/02/2005)"
 nombre: "Reglamento para el Procedimiento de Cobro Administrativo, Extrajudicial y Judicial de la Municipalidad de Mora"
 materia: "municipal"
 canton: "Mora"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "3 de 3"
 fecha_version: "09/06/2014"
 ente_emisor: "Municipalidad de Mora"
 fecha_norma: "21/02/2005"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=54664&param2=97457&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el Procedimiento de Cobro Administrativo, Administrativo Externo, Extrajudicial y Judicial de la Municipalidad de Mora (14 de diciembre de 2016). El nuevo está en el acervo."
 ---
 Reglamento municipal 205
 Reglamento para el Procedimiento de Cobro Administrativo, Extrajudicial y Judicial de la Municipalidad de Mora

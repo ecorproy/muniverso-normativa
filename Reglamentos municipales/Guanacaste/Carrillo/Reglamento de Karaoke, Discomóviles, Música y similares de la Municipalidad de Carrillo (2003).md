@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Carrillo"
 fecha_norma: "01/10/2003"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=54435&param2=59600&param3=1"
 descargado: "2026-11-21"
+vigencia_revisada: "vigente, en uso"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto se publicó para consulta y en la ficha no consta la segunda publicación, pero SINALEVI registra una versión posterior: se trató como norma vigente."
 ---
 Reglamento municipal 30
 Reglamento de Karaoke, Discomóviles, Música y similares de la Municipalidad de Carrillo (Nota: Este reglamento se publicó como proyecto y no consta segunda publicación no obstante fue reformado mediante sesión 42 del 19 de octubre del 2004)

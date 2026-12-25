@@ -3,13 +3,17 @@ numero: "Reglamento municipal 31 (05/09/2016)"
 nombre: "Reglamento para la conformación y nombramiento del Comité Municipal de la Persona Joven Concejo Municipal de la Municipalidad de Grecia"
 materia: "municipal"
 canton: "Grecia"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "05/09/2016"
 ente_emisor: "Municipalidad de Grecia"
 fecha_norma: "05/09/2016"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=82678&param2=105866&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para la conformación, organización y funcionamiento del Comité Cantonal de la Persona Joven de Grecia (19 de marzo de 2024). No se halló el nuevo en el acervo."
 ---
 Reglamento municipal 31
 Reglamento para la conformación y nombramiento del Comité Municipal de la Persona Joven Concejo Municipal de la Municipalidad de Grecia

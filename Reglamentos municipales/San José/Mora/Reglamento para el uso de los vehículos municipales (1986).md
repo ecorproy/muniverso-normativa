@@ -3,13 +3,17 @@ numero: "Reglamento municipal 24 (13/08/1986)"
 nombre: "Reglamento para el uso de los vehículos municipales"
 materia: "municipal"
 canton: "Mora"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "13/08/1986"
 ente_emisor: "Municipalidad de Mora"
 fecha_norma: "13/08/1986"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=28533&param2=30184&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento sobre uso de vehículos de la Municipalidad del cantón de Mora (8 de noviembre de 2004). El nuevo está en el acervo."
 ---
 Reglamento municipal 24
 Reglamento para el uso de los vehículos municipales

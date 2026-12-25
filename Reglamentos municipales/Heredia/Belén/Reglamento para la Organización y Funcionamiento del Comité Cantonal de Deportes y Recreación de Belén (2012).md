@@ -3,13 +3,17 @@ numero: "Reglamento municipal 4 (17/01/2012)"
 nombre: "Reglamento para la Organización y Funcionamiento del Comité Cantonal de Deportes y Recreación de Belén"
 materia: "municipal"
 canton: "Belén"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "17/01/2012"
 ente_emisor: "Municipalidad de Belén"
 fecha_norma: "17/01/2012"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=71981&param2=87610&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para la Organización y Funcionamiento del Comité Cantonal de Deportes y Recreación de Belén (5 de marzo de 2013). El nuevo está en el acervo."
 ---
 Reglamento municipal 4
 Reglamento para la Organización y Funcionamiento del Comité Cantonal de Deportes y Recreación de Belén

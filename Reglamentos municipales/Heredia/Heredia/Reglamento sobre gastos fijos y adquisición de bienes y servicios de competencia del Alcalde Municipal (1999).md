@@ -3,13 +3,17 @@ numero: "Reglamento municipal 85 (22/02/1999)"
 nombre: "Reglamento sobre gastos fijos y adquisición de bienes y servicios de competencia del Alcalde Municipal"
 materia: "municipal"
 canton: "Heredia"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "22/02/1999"
 ente_emisor: "Municipalidad de Heredia"
 fecha_norma: "22/02/1999"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=30666&param2=32378&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento sobre Gastos Fijos y adquisición de bienes y servicios de competencia del alcalde municipal (22 de octubre de 2012). El nuevo está en el acervo."
 ---
 Reglamento municipal 85
 Reglamento sobre gastos fijos y adquisición de bienes y servicios de competencia del Alcalde Municipal

@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Cartago"
 fecha_norma: "29/01/2001"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=46001&param2=48525&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto que trae SINALEVI se publicó para consulta pública (artículo 43 del Código Municipal). En la ficha no consta la aprobación ni la publicación definitivas."
 ---
 Reglamento municipal 202
 Reglamento para la Precalificación de Idoneidad de Organizaciones No Gubernamentales para la Administración de Fondos Públicos Provenientes de Partidas Específicas con Cargo al Presupuesto Nacional

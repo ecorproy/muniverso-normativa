@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Carrillo"
 fecha_norma: "06/10/2009"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=68792&param2=82368&param3=1"
 descargado: "2026-11-20"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto que trae SINALEVI se publicó para consulta pública (artículo 43 del Código Municipal). En la ficha no consta la aprobación ni la publicación definitivas."
 ---
 Reglamento municipal 39
 Reglamento para el Cobro por el Incumplimiento de las Obligaciones por los Propietarios de Bienes Inmuebles sitos en el Cantón de Carrillo

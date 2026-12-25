@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (08/12/1998)"
 nombre: "Procedimiento para el Procedimiento del Cobro Administrativo y Judicial Cuentas Vencidas de la Municipalidad de Tibás"
 materia: "municipal"
 canton: "Tibás"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "08/12/1998"
 ente_emisor: "Municipalidad de Tibás"
 fecha_norma: "08/12/1998"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=44885&param2=47332&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el Procedimiento del Cobro Administrativo y Judicial de cuentas vencidas (6 de febrero de 2002). El nuevo está en el acervo."
 ---
 Reglamento municipal 0
 Procedimiento para el Procedimiento del Cobro Administrativo y Judicial Cuentas Vencidas de la Municipalidad de Tibás

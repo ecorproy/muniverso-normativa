@@ -3,13 +3,17 @@ numero: "Reglamento municipal 123 (20/04/2006)"
 nombre: "Reglamento Interno para el Uso de Vehículos Automotores"
 materia: "municipal"
 canton: "Tibás"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "22/05/2006"
 ente_emisor: "Municipalidad de Tibás"
 fecha_norma: "20/04/2006"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=57336&param2=62917&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento interno para el uso de vehículos automotores de la Municipalidad de Tibás (5 de abril de 2018). El nuevo está en el acervo."
 ---
 Reglamento municipal 123
 Reglamento Interno para el Uso de Vehículos Automotores

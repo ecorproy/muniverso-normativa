@@ -3,13 +3,17 @@ numero: "Reglamento municipal 145 (20/11/2007)"
 nombre: "Reglamento para el Otorgamiento de Licencias para la venta de Licores con base en la Población Flotante."
 materia: "municipal"
 canton: "Quepos"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "20/11/2007"
 ente_emisor: "Municipalidad de Quepos"
 fecha_norma: "20/11/2007"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=61903&param2=70446&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento sobre Licencias de expendio de bebidas con contenido alcohólico (23 de octubre de 2012). El nuevo está en el acervo."
 ---
 Reglamento municipal 145
 Reglamento para el Otorgamiento de Licencias para la venta de Licores con base en la Población Flotante.

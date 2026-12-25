@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Cartago"
 fecha_norma: "24/03/1988"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=22219&param2=23570&param3=1"
 descargado: "2026-11-21"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto que trae SINALEVI se publicó para consulta pública (trámite previsto en el Código Municipal). En la ficha no consta la aprobación ni la publicación definitivas."
 ---
 Reglamento municipal 0
 Reglamento para la utilización de la plaza y calzada colonial

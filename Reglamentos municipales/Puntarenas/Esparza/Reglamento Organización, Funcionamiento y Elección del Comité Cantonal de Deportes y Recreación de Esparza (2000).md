@@ -3,13 +3,17 @@ numero: "Reglamento municipal 44 (06/03/2000)"
 nombre: "Reglamento Organización, Funcionamiento y Elección del Comité Cantonal de Deportes y Recreación de Esparza"
 materia: "municipal"
 canton: "Esparza"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "2 de 2"
 fecha_version: "18/10/2004"
 ente_emisor: "Municipalidad de Esparza"
 fecha_norma: "06/03/2000"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=54247&param2=59363&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento de Organización, Funcionamiento y Elección del Comité Cantonal de Deportes y Recreación de Esparza (24 de marzo de 2010). No se halló el nuevo en el acervo."
 ---
 Reglamento municipal 44
 Reglamento Organización, Funcionamiento y Elección del Comité Cantonal de Deportes y Recreación de Esparza

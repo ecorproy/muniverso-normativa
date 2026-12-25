@@ -3,13 +3,17 @@ numero: "Reglamento municipal 56-A (25/11/1999)"
 nombre: "Reglamento Uso de Vehículos de la Municipalidad de Upala"
 materia: "municipal"
 canton: "Upala"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "12/12/2000"
 ente_emisor: "Municipalidad de Upala"
 fecha_norma: "25/11/1999"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=47010&param2=49861&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el uso y administración de vehículos de la Municipalidad de Upala (28 de enero de 2014). El nuevo está en el acervo."
 ---
 Reglamento municipal 56
 Reglamento Uso de Vehículos de la Municipalidad de Upala

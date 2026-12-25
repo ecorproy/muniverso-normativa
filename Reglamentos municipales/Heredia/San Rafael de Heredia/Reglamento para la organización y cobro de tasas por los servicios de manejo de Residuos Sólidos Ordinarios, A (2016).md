@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de San Rafael de Heredia"
 fecha_norma: "07/12/2016"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=83065&param2=106517&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto que trae SINALEVI se publicó para consulta pública (artículo 43 del Código Municipal). En la ficha no consta la aprobación ni la publicación definitivas."
 ---
 Reglamento municipal 0
 Reglamento para la organización y cobro de tasas por los servicios de manejo de Residuos Sólidos Ordinarios, Aseo de Vías y Sitios Públicos y Mantenimiento de Parques y Obras de Ornato

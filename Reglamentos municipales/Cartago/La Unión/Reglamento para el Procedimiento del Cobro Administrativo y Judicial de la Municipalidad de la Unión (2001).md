@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (19/01/2001)"
 nombre: "Reglamento para el Procedimiento del Cobro Administrativo y Judicial de la Municipalidad de la Unión."
 materia: "municipal"
 canton: "La Unión"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "6 de 6"
 fecha_version: "31/08/2006"
 ente_emisor: "Municipalidad de La Unión"
 fecha_norma: "19/01/2001"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=51451&param2=55633&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el procedimiento de Cobro Administrativo, Extrajudicial y Judicial de la Municipalidad de la Unión (4 de julio de 2013). El nuevo está en el acervo."
 ---
 Reglamento municipal 0
 Reglamento para el Procedimiento del Cobro Administrativo y Judicial de la Municipalidad de la Unión.

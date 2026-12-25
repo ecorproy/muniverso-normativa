@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (05/04/2002)"
 nombre: "Reglamento de Dedicación Exclusiva"
 materia: "municipal"
 canton: "Heredia"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "3 de 3"
 fecha_version: "13/04/2009"
 ente_emisor: "Municipalidad de Heredia"
 fecha_norma: "05/04/2002"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=48240&param2=76464&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento de Dedicación Exclusiva de la Municipalidad de Heredia (13 de agosto de 2015). No se halló el nuevo en el acervo."
 ---
 Reglamento municipal 0
 Reglamento de Dedicación Exclusiva

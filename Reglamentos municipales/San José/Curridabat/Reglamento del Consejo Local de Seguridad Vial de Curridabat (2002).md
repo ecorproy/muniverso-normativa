@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Curridabat"
 fecha_norma: "27/03/2002"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=48241&param2=51360&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto que trae SINALEVI se publicó para consulta pública (artículo 43 del Código Municipal). En la ficha no consta la aprobación ni la publicación definitivas."
 ---
 Reglamento municipal 220
 Reglamento del Consejo Local de Seguridad Vial de Curridabat

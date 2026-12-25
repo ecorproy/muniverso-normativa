@@ -3,13 +3,17 @@ numero: "Reglamento municipal 173 (21/09/2004)"
 nombre: "Reglamento para el Procedimiento de Cobro Administrativo, Extrajudicial y Judicial de la Municipalidad del Cantón Central de Cartago"
 materia: "municipal"
 canton: "Cartago"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "21/09/2004"
 ente_emisor: "Municipalidad de Cartago"
 fecha_norma: "21/09/2004"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=54093&param2=59169&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el procedimiento de cobro administrativo extrajudicial y judicial de la Municipalidad del cantón central de Cartago (5 de marzo de 2012). El nuevo está en el acervo."
 ---
 Reglamento municipal 173
 Reglamento para el Procedimiento de Cobro Administrativo, Extrajudicial y Judicial de la Municipalidad del Cantón Central de Cartago

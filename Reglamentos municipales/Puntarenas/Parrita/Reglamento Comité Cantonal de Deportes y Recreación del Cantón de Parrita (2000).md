@@ -3,13 +3,17 @@ numero: "Reglamento municipal 1549 (30/10/2000)"
 nombre: "Reglamento Comité Cantonal de Deportes y Recreación del Cantón de Parrita"
 materia: "municipal"
 canton: "Parrita"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "30/10/2000"
 ente_emisor: "Municipalidad de Parrita"
 fecha_norma: "30/10/2000"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=44918&param2=47376&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento Autónomo de Organización y Funcionamiento del Comité Cantonal de Deportes y Recreación de Parrita (15 de octubre de 2012). No se halló el nuevo en el acervo."
 ---
 Reglamento municipal 1549
 Reglamento Comité Cantonal de Deportes y Recreación del Cantón de Parrita

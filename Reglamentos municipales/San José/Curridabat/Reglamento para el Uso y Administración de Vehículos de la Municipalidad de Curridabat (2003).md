@@ -3,13 +3,17 @@ numero: "Reglamento municipal 46 (20/03/2003)"
 nombre: "Reglamento para el Uso y Administración de Vehículos de la Municipalidad de Curridabat."
 materia: "municipal"
 canton: "Curridabat"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "20/03/2003"
 ente_emisor: "Municipalidad de Curridabat"
 fecha_norma: "20/03/2003"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=51550&param2=55768&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el manejo, uso y mantenimiento de la flotilla de vehículos y de la maquinaria especial de la Municipalidad de Curridabat (26 de setiembre de 2017). No se halló el nuevo en el acervo."
 ---
 Reglamento municipal 46
 Reglamento para el Uso y Administración de Vehículos de la Municipalidad de Curridabat.

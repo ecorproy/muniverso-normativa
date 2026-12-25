@@ -3,13 +3,17 @@ numero: "Reglamento municipal 14 (04/09/2000)"
 nombre: "Reglamento para Otorgar Ayudas Temporales, Subvenciones y Ayudas a Vecinos en Desgracia o Infortunio"
 materia: "municipal"
 canton: "Limón"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "04/09/2000"
 ente_emisor: "Municipalidad de Limón"
 fecha_norma: "04/09/2000"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=30554&param2=32258&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el otorgamiento de ayudas temporales, subvenciones y aportes de la Municipalidad de Limón (23 de enero de 2012). El nuevo está en el acervo."
 ---
 Reglamento municipal 14
 Reglamento para Otorgar Ayudas Temporales, Subvenciones y Ayudas a Vecinos en Desgracia o Infortunio

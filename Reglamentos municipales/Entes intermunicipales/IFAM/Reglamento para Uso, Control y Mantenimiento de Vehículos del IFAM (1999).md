@@ -3,13 +3,17 @@ numero: "Reglamento municipal 2866 (10/02/1999)"
 nombre: "Reglamento para Uso, Control y Mantenimiento de Vehículos del IFAM"
 materia: "municipal"
 canton: "IFAM"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "2 de 2"
 fecha_version: "19/12/2007"
 ente_emisor: "Instituto de Fomento y Asesoría Municipal"
 fecha_norma: "10/02/1999"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=59263&param2=70912&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para uso, control y mantenimiento de vehículos del Instituto de Fomento y Asesoría Municipal (23 de setiembre de 2013). El nuevo está en el acervo."
 ---
 Reglamento 2866
 Reglamento para Uso, Control y Mantenimiento de Vehículos del IFAM

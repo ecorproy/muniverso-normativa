@@ -3,13 +3,17 @@ numero: "Reglamento municipal 76 (10/10/2007)"
 nombre: "Reglamento de organización y funcionamiento de la auditoría interna de la Municipalidad de Tilarán"
 materia: "municipal"
 canton: "Tilarán"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "10/10/2007"
 ente_emisor: "Municipalidad de Tilarán"
 fecha_norma: "10/10/2007"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=63473&param2=72956&param3=1"
 descargado: "2026-11-20"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento de Organización y Funcionamiento de la Auditoría Interna de la Municipalidad de Tilarán (14 de mayo de 2015). El nuevo está en el acervo."
 ---
 Reglamento municipal 76
 Reglamento de organización y funcionamiento de la auditoría interna de la Municipalidad de Tilarán

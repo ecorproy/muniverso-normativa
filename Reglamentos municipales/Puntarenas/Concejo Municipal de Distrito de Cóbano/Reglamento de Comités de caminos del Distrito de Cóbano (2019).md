@@ -10,6 +10,9 @@ ente_emisor: "Concejo Municipal de Distrito de Cóbano"
 fecha_norma: "19/11/2019"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=90284&param2=118870&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto que trae SINALEVI se publicó para consulta pública (artículo 43 del Código Municipal). En la ficha no consta la aprobación ni la publicación definitivas."
 ---
 Reglamento municipal 186
 Reglamento de Comités de caminos del Distrito de Cóbano

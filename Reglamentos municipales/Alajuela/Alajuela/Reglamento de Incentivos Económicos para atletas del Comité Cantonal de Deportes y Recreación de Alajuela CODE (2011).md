@@ -3,13 +3,17 @@ numero: "Reglamento municipal 34-B (23/08/2011)"
 nombre: "Reglamento de Incentivos Económicos para atletas del Comité Cantonal de Deportes y Recreación de Alajuela CODEA"
 materia: "municipal"
 canton: "Alajuela"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "23/08/2011"
 ente_emisor: "Municipalidad de Alajuela"
 fecha_norma: "23/08/2011"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=71691&param2=87108&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento de incentivos económicos para Atletas del Comité Cantonal de Deportes y Recreación de Alajuela CODEA (5 de junio de 2012). El nuevo está en el acervo."
 ---
 Reglamento municipal 34
 Reglamento de Incentivos Económicos para atletas del Comité Cantonal de Deportes y Recreación de Alajuela CODEA

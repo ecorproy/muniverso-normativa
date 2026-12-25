@@ -3,13 +3,17 @@ numero: "Reglamento municipal 28 (15/11/2006)"
 nombre: "Reglamento de Becas de la Municipalidad de Vázquez de Coronado"
 materia: "municipal"
 canton: "Vázquez de Coronado"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "6 de 6"
 fecha_version: "14/02/2011"
 ente_emisor: "Municipalidad de Vázquez de Coronado"
 fecha_norma: "15/11/2006"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=58518&param2=84314&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento de Becas de la Municipalidad de Vásquez de Coronado (30 de enero de 2012). El nuevo está en el acervo."
 ---
 Reglamento municipal 28
 Reglamento de Becas de la Municipalidad de Vázquez de Coronado

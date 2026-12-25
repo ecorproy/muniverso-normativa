@@ -12,6 +12,9 @@ enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=69671&par
 descargado: "2026-11-16"
 clasificacion: "Por municipalidad que dictó el acto, lectura del 2026-12-25"
 clasificacion_nota: "SINALEVI la registra como de Municipalidad de Santa Cruz. El título de SINALEVI dice Santa Cruz; el texto aprobado es de la Municipalidad de La Cruz (sesión extraordinaria 17-2010). El reglamento de cobro de Santa Cruz es el del 27 de julio de 2016."
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó otro reglamento: Reglamento de Cobro Administrativo, Extrajudicial y Judicial de la Municipalidad de La Cruz (27 de julio de 2016); la nota cruza los nombres de La Cruz y Santa Cruz: falta confirmar a cuál municipalidad corresponde el reglamento nuevo."
 ---
 Reglamento municipal 17
 Reglamento de Cobro Administrativo, Extrajudicial y Judicial de la Municipalidad de Santa Cruz

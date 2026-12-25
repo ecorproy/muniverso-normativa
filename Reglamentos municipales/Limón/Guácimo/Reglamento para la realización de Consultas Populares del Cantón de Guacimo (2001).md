@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Guácimo"
 fecha_norma: "13/06/2001"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=46590&param2=49256&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, en uso"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto se publicó para consulta y en la ficha no consta la segunda publicación, pero SINALEVI registra una versión posterior: se trató como norma vigente."
 ---
 Reglamento municipal 23
 Reglamento para la realización de Consultas Populares del Cantón de Guacimo

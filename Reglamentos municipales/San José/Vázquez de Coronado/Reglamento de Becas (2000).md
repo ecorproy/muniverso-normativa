@@ -3,13 +3,17 @@ numero: "Reglamento municipal 147 (09/11/2000)"
 nombre: "Reglamento de Becas"
 materia: "municipal"
 canton: "Vázquez de Coronado"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "6 de 6"
 fecha_version: "03/04/2006"
 ente_emisor: "Municipalidad de Vázquez de Coronado"
 fecha_norma: "09/11/2000"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=45616&param2=48069&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento de Becas de la Municipalidad de Vázquez de Coronado (15 de noviembre de 2006). El nuevo está en el acervo."
 ---
 Reglamento municipal 147
 Reglamento de Becas

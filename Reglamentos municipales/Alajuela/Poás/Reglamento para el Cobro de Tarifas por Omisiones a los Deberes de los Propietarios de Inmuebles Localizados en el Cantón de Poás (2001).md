@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Poás"
 fecha_norma: "25/01/2001"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=45817&param2=48309&param3=1"
 descargado: "2026-11-20"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto que trae SINALEVI se publicó para consulta pública (artículo 43 del Código Municipal). En la ficha no consta la aprobación ni la publicación definitivas."
 ---
 Reglamento municipal 144
 Reglamento para el Cobro de Tarifas por Omisiones a los Deberes de los Propietarios de Inmuebles Localizados en el Cantón de Poás

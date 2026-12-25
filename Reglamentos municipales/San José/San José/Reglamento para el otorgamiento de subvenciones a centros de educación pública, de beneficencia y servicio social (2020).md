@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de San José"
 fecha_norma: "15/01/2020"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=90553&param2=119365&param3=1"
 descargado: "2026-11-20"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después otro reglamento: Reglamento para la calificación de sujetos privados idóneos para administrar fondos públicos (16 de setiembre de 2026), pero regula la calificación de sujetos idóneos, que es una materia más limitada: no parece sustituirlo por completo."
 ---
 Reglamento municipal 0
 Reglamento para el otorgamiento de subvenciones a centros de educación pública, de beneficencia y servicio social

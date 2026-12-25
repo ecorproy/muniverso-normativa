@@ -3,13 +3,17 @@ numero: "Reglamento municipal 66 (21/09/2018)"
 nombre: "Reglamento de organización y funcionamiento auditoria interna Municipalidad de Corredores"
 materia: "municipal"
 canton: "Corredores"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "21/09/2018"
 ente_emisor: "Municipalidad de Corredores"
 fecha_norma: "21/09/2018"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=88626&param2=115981&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento de Organización y Funcionamiento de la Auditoría Interna de la Municipalidad de Corredores (12 de enero de 2026). El nuevo está en el acervo."
 ---
 Reglamento municipal 66
 Reglamento de organización y funcionamiento auditoria interna Municipalidad de Corredores

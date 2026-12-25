@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (06/10/2011)"
 nombre: "Reglamento para el prpcedimiento de Cobro Administrativo, Extrajudicial y Judicial del Concejo municipal del Distrito de Colorado"
 materia: "municipal"
 canton: "Concejo Municipal de Distrito de Colorado"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "06/10/2011"
 ente_emisor: "Concejo Municipal del Distrito de Colorado"
 fecha_norma: "06/10/2011"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=71226&param2=86381&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento de cobro administrativo, extrajudicial y judicial del Concejo Municipal de distrito de Colorado (7 de octubre de 2024). El nuevo está en el acervo."
 ---
 Reglamento municipal 0
 Reglamento para el prpcedimiento de Cobro Administrativo, Extrajudicial y Judicial del Concejo municipal del Distrito de Colorado

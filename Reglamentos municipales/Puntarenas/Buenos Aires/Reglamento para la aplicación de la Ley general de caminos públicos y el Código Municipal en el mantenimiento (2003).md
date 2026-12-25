@@ -3,13 +3,17 @@ numero: "Reglamento municipal 26-A (01/07/2003)"
 nombre: "Reglamento para la aplicación de la Ley general de caminos públicos y el Código Municipal en el mantenimiento manual de la red cantonal de caminos públicos de Buenos Aires."
 materia: "municipal"
 canton: "Buenos Aires"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "01/07/2003"
 ente_emisor: "Municipalidad de Buenos Aires"
 fecha_norma: "01/07/2003"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=51972&param2=56344&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento Municipal para Regular el Mantenimiento Manual de Caminos Públicos (19 de enero de 2010). El nuevo está en el acervo."
 ---
 Reglamento municipal 26
 Reglamento para la aplicación de la Ley general de caminos públicos y el Código Municipal en el mantenimiento manual de la red cantonal de caminos públicos de Buenos Aires.

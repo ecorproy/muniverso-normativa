@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (18/09/1997)"
 nombre: "Reglamento Nombramiento y Funcionamiento de los Concejos Distrito del Cantón de Liberia"
 materia: "municipal"
 canton: "Liberia"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "18/09/1997"
 ente_emisor: "Municipalidad de Liberia"
 fecha_norma: "18/09/1997"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=28842&param2=30520&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el Nombramiento y Funcionamiento de los Concejos de Distrito del Cantón de Liberia (10 de marzo de 1998). El nuevo está en el acervo."
 ---
 Reglamento municipal 0
 Reglamento Nombramiento y Funcionamiento de los Concejos Distrito del Cantón de Liberia

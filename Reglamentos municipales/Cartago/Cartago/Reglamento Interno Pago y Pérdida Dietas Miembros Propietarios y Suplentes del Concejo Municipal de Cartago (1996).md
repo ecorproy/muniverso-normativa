@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (14/05/1996)"
 nombre: "Reglamento Interno Pago y Pérdida Dietas Miembros Propietarios y Suplentes del Concejo Municipal de Cartago"
 materia: "municipal"
 canton: "Cartago"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "14/05/1996"
 ente_emisor: "Municipalidad de Cartago"
 fecha_norma: "14/05/1996"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=61624&param2=70044&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento sobre el pago de dietas del Concejo Municipal de Cartago (23 de abril de 2020). El nuevo está en el acervo."
 ---
 Reglamento municipal 0
 Reglamento Interno Pago y Pérdida Dietas Miembros Propietarios y Suplentes del Concejo Municipal de Cartago

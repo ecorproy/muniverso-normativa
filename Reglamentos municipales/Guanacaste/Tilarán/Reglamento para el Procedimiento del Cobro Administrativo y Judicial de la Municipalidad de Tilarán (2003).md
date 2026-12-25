@@ -3,13 +3,17 @@ numero: "Reglamento municipal 53 (25/11/2003)"
 nombre: "Reglamento para el Procedimiento del Cobro Administrativo y Judicial de la Municipalidad de Tilarán"
 materia: "municipal"
 canton: "Tilarán"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "3 de 3"
 fecha_version: "03/08/2010"
 ente_emisor: "Municipalidad de Tilarán"
 fecha_norma: "25/11/2003"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=52297&param2=82375&param3=1"
 descargado: "2026-11-20"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el Procedimiento de Cobro Administrativo, Extrajudicial y Judicial de la Municipalidad de Tilarán (20 de junio de 2013). No se halló el nuevo en el acervo."
 ---
 Reglamento municipal 53
 Reglamento para el Procedimiento del Cobro Administrativo y Judicial de la Municipalidad de Tilarán

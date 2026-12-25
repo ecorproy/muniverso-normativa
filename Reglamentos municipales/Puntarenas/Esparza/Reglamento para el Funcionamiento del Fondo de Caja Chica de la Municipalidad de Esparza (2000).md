@@ -3,13 +3,17 @@ numero: "Reglamento municipal 56 (29/05/2000)"
 nombre: "Reglamento para el Funcionamiento del Fondo de Caja Chica de la Municipalidad de Esparza"
 materia: "municipal"
 canton: "Esparza"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "29/05/2000"
 ente_emisor: "Municipalidad de Esparza"
 fecha_norma: "29/05/2000"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=46209&param2=48764&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el Funcionamiento de Fondos de Caja Chica de la Municipalidad del Cantón de Esparza (29 de marzo de 2010). No se halló el nuevo en el acervo."
 ---
 Reglamento municipal 56
 Reglamento para el Funcionamiento del Fondo de Caja Chica de la Municipalidad de Esparza (NOTA DE SINALEVI: La Municipalidad de Esparza, aprobó un nuevo Reglamento para el Funcionamiento de Fondos de Caja Chica de la Municipalidad del Cantón de Esparza, en sesión N° 100 del 29 de marzo de 2010)

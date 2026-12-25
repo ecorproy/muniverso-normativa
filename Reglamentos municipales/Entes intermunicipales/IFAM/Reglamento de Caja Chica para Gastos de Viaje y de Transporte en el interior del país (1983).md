@@ -3,13 +3,17 @@ numero: "Reglamento municipal 1288 (09/02/1983)"
 nombre: "Reglamento de Caja Chica para Gastos de Viaje y de Transporte en el interior del país"
 materia: "municipal"
 canton: "IFAM"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "2 de 2"
 fecha_version: "03/03/2003"
 ente_emisor: "Instituto de Fomento y Asesoría Municipal"
 fecha_norma: "09/02/1983"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=50395&param2=54143&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento de caja chica para gastos de viaje y transporte (6 de diciembre de 2010). El nuevo está en el acervo."
 ---
 Reglamento 1288
 Reglamento de Caja Chica para Gastos de Viaje y de Transporte en el interior del país

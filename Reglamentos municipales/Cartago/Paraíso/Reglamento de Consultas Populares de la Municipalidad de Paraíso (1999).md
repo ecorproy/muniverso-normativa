@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Paraíso"
 fecha_norma: "24/03/1999"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=59380&param2=66206&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El propio texto condiciona la vigencia a que venza el plazo de consulta u objeciones. En la ficha no consta si las hubo ni una publicación posterior."
 ---
 Reglamento municipal 88
 Reglamento de Consultas Populares de la Municipalidad de Paraíso

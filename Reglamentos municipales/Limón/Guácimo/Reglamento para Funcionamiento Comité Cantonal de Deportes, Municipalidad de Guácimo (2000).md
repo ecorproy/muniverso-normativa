@@ -3,13 +3,17 @@ numero: "Reglamento municipal 9 (01/03/2000)"
 nombre: "Reglamento para Funcionamiento Comité Cantonal de Deportes, Municipalidad de Guácimo"
 materia: "municipal"
 canton: "Guácimo"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "7 de 7"
 fecha_version: "02/12/2011"
 ente_emisor: "Municipalidad de Guácimo"
 fecha_norma: "01/03/2000"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=44508&param2=87321&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento del Comité Cantonal de Deportes y Recreación de la Municipalidad de Guácimo (22 de octubre de 2012). El nuevo está en el acervo."
 ---
 Reglamento municipal 9
 Reglamento para Funcionamiento Comité Cantonal de Deportes, Municipalidad de Guácimo

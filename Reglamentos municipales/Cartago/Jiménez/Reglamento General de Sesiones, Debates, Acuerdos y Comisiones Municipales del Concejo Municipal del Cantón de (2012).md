@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Jiménez"
 fecha_norma: "07/05/2012"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=73085&param2=102342&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, en uso"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto se publicó para consulta y en la ficha no consta la segunda publicación, pero SINALEVI registra una versión posterior: se trató como norma vigente."
 ---
 Reglamento municipal 97
 Reglamento General de Sesiones, Debates, Acuerdos y Comisiones Municipales del Concejo Municipal del Cantón de Jiménez

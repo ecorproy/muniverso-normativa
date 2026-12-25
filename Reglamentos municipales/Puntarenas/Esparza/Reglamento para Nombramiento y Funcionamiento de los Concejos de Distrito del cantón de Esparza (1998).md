@@ -3,13 +3,17 @@ numero: "Reglamento municipal 10 (15/06/1998)"
 nombre: "Reglamento para Nombramiento y Funcionamiento de los Concejos de Distrito del cantón de Esparza"
 materia: "municipal"
 canton: "Esparza"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "15/06/1998"
 ente_emisor: "Municipalidad de Esparza"
 fecha_norma: "15/06/1998"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=61335&param2=69546&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento de Funcionamiento de los Concejos de Distritos del Cantón de Esparza (24 de marzo de 2010). El nuevo está en el acervo."
 ---
 Reglamento municipal 10
 Reglamento para Nombramiento y Funcionamiento de los Concejos de Distrito del cantón de Esparza

@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (01/12/1993)"
 nombre: "Reglamento Cobro Espectáculos Públicos"
 materia: "municipal"
 canton: "Cartago"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "01/12/1993"
 ente_emisor: "Municipalidad de Cartago"
 fecha_norma: "01/12/1993"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=19073&param2=20337&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para la Regulación del Funcionamiento e Intalación de Juegos, Espectáculos Públicos o Diversiones dentro de la Jurisdicción de la Municipalidad del Cantón Central de Cartago (3 de mayo de 2005). No se halló el nuevo en el acervo."
 ---
 Reglamento municipal 0
 Reglamento Cobro Espectáculos Públicos

@@ -3,13 +3,17 @@ numero: "Reglamento municipal 18 (01/09/2020)"
 nombre: "Reglamento para la adjudicación de becas a estudiantes de escasos recursos"
 materia: "municipal"
 canton: "Santa Ana"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "2 de 2"
 fecha_version: "23/03/2021"
 ente_emisor: "Municipalidad de Santa Ana"
 fecha_norma: "01/09/2020"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=92594&param2=125168&param3=1"
 descargado: "2026-11-20"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para la adjudicación de becas de la Municipalidad de Santa Ana para estudiantes de escasos recursos (22 de febrero de 2022). El nuevo está en el acervo."
 ---
 Reglamento municipal 18
 Reglamento para la adjudicación de becas a estudiantes de escasos recursos

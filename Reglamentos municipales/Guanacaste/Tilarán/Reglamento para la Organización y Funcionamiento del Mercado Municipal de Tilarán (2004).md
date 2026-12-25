@@ -3,13 +3,17 @@ numero: "Reglamento municipal 78 (18/10/2004)"
 nombre: "Reglamento para la Organización y Funcionamiento del Mercado Municipal de Tilarán"
 materia: "municipal"
 canton: "Tilarán"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "2 de 2"
 fecha_version: "23/02/2010"
 ente_emisor: "Municipalidad de Tilarán"
 fecha_norma: "18/10/2004"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=54881&param2=80049&param3=1"
 descargado: "2026-11-20"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para la Organización y Funcionamiento del Mercado Municipal de Tilarán (6 de setiembre de 2012). No se halló el nuevo en el acervo."
 ---
 Reglamento municipal 78
 Reglamento para la Organización y Funcionamiento del Mercado Municipal de Tilarán

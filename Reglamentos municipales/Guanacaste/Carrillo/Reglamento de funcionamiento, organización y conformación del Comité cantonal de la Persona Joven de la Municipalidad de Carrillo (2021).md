@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Carrillo"
 fecha_norma: "05/10/2021"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=95433&param2=127400&param3=1"
 descargado: "2026-11-20"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto que trae SINALEVI se publicó para consulta pública (artículo 43 del Código Municipal). En la ficha no consta la aprobación ni la publicación definitivas."
 ---
 Reglamento municipal 40
 Reglamento de funcionamiento, organización y conformación del Comité cantonal de la Persona Joven de la Municipalidad de Carrillo

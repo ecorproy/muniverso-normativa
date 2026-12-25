@@ -3,13 +3,17 @@ numero: "Reglamento municipal 22 (02/12/1999)"
 nombre: "Reglamento de Funcionamiento del Comité Cantonal de Deportes y Recreación de la Municipalidad de Santa Ana"
 materia: "municipal"
 canton: "Santa Ana"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "02/12/1999"
 ente_emisor: "Municipalidad de Santa Ana"
 fecha_norma: "02/12/1999"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=46255&param2=48813&param3=1"
 descargado: "2026-11-20"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para la Organización y Funcionamiento del Comité Cantonal de Deportes y Recreación de Santa Ana (10 de febrero de 2017). El nuevo está en el acervo."
 ---
 Reglamento municipal 22
 Reglamento de Funcionamiento del Comité Cantonal de Deportes y Recreación de la Municipalidad de Santa Ana

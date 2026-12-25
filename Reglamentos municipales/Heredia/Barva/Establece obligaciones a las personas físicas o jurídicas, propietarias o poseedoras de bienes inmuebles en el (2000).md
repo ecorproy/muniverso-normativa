@@ -3,13 +3,17 @@ numero: "Reglamento municipal 25 (24/04/2000)"
 nombre: "Establece obligaciones a las personas físicas o jurídicas, propietarias o poseedoras de bienes inmuebles en el Cantón de Barva, de acuerdo al artículo 75 y 76 del Código Municipal"
 materia: "municipal"
 canton: "Barva"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "24/04/2000"
 ente_emisor: "Municipalidad de Barva"
 fecha_norma: "24/04/2000"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=46829&param2=49644&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: reglamento denominado 'Reglamento de procedimientos y tarifas a cobrar por omisiones de los deberes de los propietarios de bienes inmuebles de la Municipalidad de Barva de Heredia' el cual fue (13 de febrero de 2006). El nuevo está en el acervo."
 ---
 Reglamento municipal 25
 Establece obligaciones a las personas físicas o jurídicas, propietarias o poseedoras de bienes inmuebles en el Cantón de Barva, de acuerdo al artículo 75 y 76 del Código Municipal

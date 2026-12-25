@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Pococí"
 fecha_norma: "21/01/1999"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=59257&param2=80015&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, en uso"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto se publicó para consulta y en la ficha no consta la segunda publicación, pero SINALEVI registra una versión posterior: se trató como norma vigente."
 ---
 Reglamento municipal 5
 Reglamento de Gastos Fijos y Adquisición de Bienes y Servicios de Competencia del Alcalde Municipal de Pococí

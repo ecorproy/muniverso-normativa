@@ -3,13 +3,17 @@ numero: "Reglamento municipal 2357 (14/02/2011)"
 nombre: "Reglamento Interno para la Evaluación y Calificación de los Servicios de los Trabajadores de la Municipalidad de Parrita"
 materia: "municipal"
 canton: "Parrita"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "14/02/2011"
 ente_emisor: "Municipalidad de Parrita"
 fecha_norma: "14/02/2011"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=70395&param2=84953&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para la evaluación del desempeño de los funcionarios y funcionarias municipales (18 de julio de 2016). El nuevo está en el acervo."
 ---
 Reglamento municipal 2357
 Reglamento Interno para la Evaluación y Calificación de los Servicios de los Trabajadores de la Municipalidad de Parrita (Nota de Sinalevi: La Municipalidad de Parrita aprobó un nuevo Reglamento para la evaluación del desempeño de los funcionarios y funcionarias municipales, y publicado en La Gaceta N° 138 del 18 de julio de 2016.)

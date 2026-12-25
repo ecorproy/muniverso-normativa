@@ -3,13 +3,17 @@ numero: "Reglamento municipal 142 (22/01/2001)"
 nombre: "Reglamento para la Organización y Funcionamiento del Mercado Municipal."
 materia: "municipal"
 canton: "Tilarán"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "4 de 4"
 fecha_version: "14/07/2004"
 ente_emisor: "Municipalidad de Tilarán"
 fecha_norma: "22/01/2001"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=45811&param2=48305&param3=1"
 descargado: "2026-11-20"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para la Organización y Funcionamiento del Mercado Municipal de Tilarán (18 de octubre de 2004). El nuevo está en el acervo."
 ---
 Reglamento municipal 142
 Reglamento para la Organización y Funcionamiento del Mercado Municipal.

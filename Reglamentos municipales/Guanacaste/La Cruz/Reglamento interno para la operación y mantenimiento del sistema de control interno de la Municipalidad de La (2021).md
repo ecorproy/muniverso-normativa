@@ -3,13 +3,17 @@ numero: "Reglamento municipal 40 (21/10/2021)"
 nombre: "Reglamento interno para la operación y mantenimiento del sistema de control interno de la Municipalidad de La Cruz"
 materia: "municipal"
 canton: "La Cruz"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "21/10/2021"
 ente_emisor: "Municipalidad de La Cruz"
 fecha_norma: "21/10/2021"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=95934&param2=128263&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento interno para la operación y mantenimiento del sistema de control interno de la Municipalidad de La Cruz (29 de setiembre de 2023). El nuevo está en el acervo."
 ---
 Reglamento municipal 40
 Reglamento interno para la operación y mantenimiento del sistema de control interno de la Municipalidad de La Cruz

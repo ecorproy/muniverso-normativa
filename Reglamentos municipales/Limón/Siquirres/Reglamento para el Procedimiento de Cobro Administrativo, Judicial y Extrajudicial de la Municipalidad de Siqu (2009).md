@@ -3,13 +3,17 @@ numero: "Reglamento municipal 162 (08/06/2009)"
 nombre: "Reglamento para el Procedimiento de Cobro Administrativo, Judicial y Extrajudicial de la Municipalidad de Siquirres"
 materia: "municipal"
 canton: "Siquirres"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "08/06/2009"
 ente_emisor: "Municipalidad de Siquirres"
 fecha_norma: "08/06/2009"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=65705&param2=76938&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el Procedimiento de Cobro Administrativo, Judicial y Extrajudicial de la Municipalidad de Siquirres (25 de febrero de 2016). No se halló el nuevo en el acervo."
 ---
 Reglamento municipal 162
 Reglamento para el Procedimiento de Cobro Administrativo, Judicial y Extrajudicial de la Municipalidad de Siquirres

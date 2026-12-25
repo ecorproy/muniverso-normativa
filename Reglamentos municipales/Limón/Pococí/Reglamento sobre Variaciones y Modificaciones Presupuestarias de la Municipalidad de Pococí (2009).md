@@ -3,13 +3,17 @@ numero: "Reglamento municipal 75 (17/08/2009)"
 nombre: "Reglamento sobre Variaciones y Modificaciones Presupuestarias de la Municipalidad de Pococí"
 materia: "municipal"
 canton: "Pococí"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "17/08/2009"
 ente_emisor: "Municipalidad de Pococí"
 fecha_norma: "17/08/2009"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=66333&param2=77967&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento sobre Variaciones y Modificaciones Presupuestarias de la Municipalidad de Pococí (21 de noviembre de 2016). El nuevo está en el acervo."
 ---
 Reglamento municipal 75
 Reglamento sobre Variaciones y Modificaciones Presupuestarias de la Municipalidad de Pococí

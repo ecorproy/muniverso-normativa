@@ -3,13 +3,17 @@ numero: "Reglamento municipal 7 (17/02/2007)"
 nombre: "Reglamento sobre Modificaciones al Presupuesto de la Municipalidad de Golfito"
 materia: "municipal"
 canton: "Golfito"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "17/02/2007"
 ente_emisor: "Municipalidad de Golfito"
 fecha_norma: "17/02/2007"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=59451&param2=66304&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento de modificaciones presupuestarias de la Municipalidad de Golfito (27 de marzo de 2015). El nuevo está en el acervo."
 ---
 Reglamento municipal 7
 Reglamento sobre Modificaciones al Presupuesto de la Municipalidad de Golfito

@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Santa Cruz"
 fecha_norma: "06/06/2017"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=84482&param2=108988&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto que trae SINALEVI se publicó para consulta pública (artículo 43 del Código Municipal). En la ficha no consta la aprobación ni la publicación definitivas."
 ---
 Reglamento municipal 22
 Reglamento para consultas populares del cantón de Santa Cruz

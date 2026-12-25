@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Guatuso"
 fecha_norma: "10/12/2013"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=77204&param2=96832&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto que trae SINALEVI se publicó para consulta pública (artículo 43 del Código Municipal). En la ficha no consta la aprobación ni la publicación definitivas."
 ---
 Reglamento municipal 49
 Reglamento para el cobro de tarifa para las omisiones a los deberes de los propietarios de inmuebles localizados en el cantón de Guatuso (Construcción de Aceras)

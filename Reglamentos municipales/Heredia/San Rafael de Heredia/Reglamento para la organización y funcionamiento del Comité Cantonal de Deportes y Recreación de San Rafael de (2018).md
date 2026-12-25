@@ -3,13 +3,17 @@ numero: "Reglamento municipal 279 (21/08/2018)"
 nombre: "Reglamento para la organización y funcionamiento del Comité Cantonal de Deportes y Recreación de San Rafael de Heredia"
 materia: "municipal"
 canton: "San Rafael"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "21/08/2018"
 ente_emisor: "Municipalidad de San Rafael de Heredia"
 fecha_norma: "21/08/2018"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=88990&param2=116613&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para la organización y funcionamiento del Comité Cantonal de Deportes y Recreación del Cantón de San Rafael (17 de mayo de 2022). El nuevo está en el acervo."
 ---
 Reglamento municipal 279
 Reglamento para la organización y funcionamiento del Comité Cantonal de Deportes y Recreación de San Rafael de Heredia (Nota de Sinalevi: Sobre este tema la Municipalidad de San Rafael de Heredia, aprobó un nuevo Reglamento para la organización y funcionamiento del Comité Cantonal de Deportes y Recreación del Cantón de San Rafael, y publicado en La Gaceta N° 90 del 17 de mayo de 2022)

@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (07/07/1988)"
 nombre: "Reglamento Interno para el Uso de Vehículos Municipales"
 materia: "municipal"
 canton: "Montes de Oca"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "07/07/1988"
 ente_emisor: "Municipalidad de Montes de Oca"
 fecha_norma: "07/07/1988"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=25124&param2=26578&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento Municipal N° 211 Reglamento Interno de Uso de Vehículos Municipales de la Municipalidad de Montes de Oca de fecha 22 de julio de 1996 (22 de julio de 1996). El nuevo está en el acervo."
 ---
 Reglamento municipal 0
 Reglamento Interno para el Uso de Vehículos Municipales

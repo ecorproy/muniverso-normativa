@@ -3,13 +3,17 @@ numero: "Reglamento municipal 60 (02/11/1998)"
 nombre: "Reglamento para Alquiler de Maquinaria Pesada Municipal para uso de particulares"
 materia: "municipal"
 canton: "Paraíso"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "02/11/1998"
 ente_emisor: "Municipalidad de Paraíso"
 fecha_norma: "02/11/1998"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=62688&param2=71735&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El ente aprobó después un reglamento sobre el mismo tema, según nota de SINALEVI: Reglamento para alquiler de maquinaria y equipo especial municipal para uso de particulares (7 de junio de 2011). El nuevo está en el acervo."
 ---
 Reglamento municipal 60
 Reglamento para Alquiler de Maquinaria Pesada Municipal para uso de particulares

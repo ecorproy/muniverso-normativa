@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Santa Ana"
 fecha_norma: "16/11/1999"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=46985&param2=49830&param3=1"
 descargado: "2026-11-21"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto que trae SINALEVI se publicó para consulta pública (artículo 43 del Código Municipal). En la ficha no consta la aprobación ni la publicación definitivas."
 ---
 Reglamento municipal 109
 Reglamento de la Comisión Permanente de la Condición de la Mujer

@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Montes de Oca"
 fecha_norma: "30/09/2024"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=103171&param2=143101&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto que trae SINALEVI se publicó para consulta pública (artículo 43 del Código Municipal). En la ficha no consta la aprobación ni la publicación definitivas."
 ---
 Reglamento municipal 22
 Reglamento de becas municipales de la Municipalidad de Montes de Oca

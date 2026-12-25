@@ -3,13 +3,17 @@ numero: "Reglamento municipal 284 (02/01/2014)"
 nombre: "Reglamento para el otorgamiento de ayudas temporales a vecinos y vecinas del Cantón de la Unión contenidas en el párrafo quinto del artículo 62 del Código Municipal"
 materia: "municipal"
 canton: "La Unión"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "02/01/2014"
 ente_emisor: "Municipalidad de La Unión"
 fecha_norma: "02/01/2014"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=76535&param2=95618&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el otorgamiento de ayudas temporales a vecinos y vecinas del Cantón de la Unión, contenidas (6 de abril de 2017). El nuevo está en el acervo."
 ---
 Reglamento municipal 284
 Reglamento para el otorgamiento de ayudas temporales a vecinos y vecinas del Cantón de la Unión contenidas en el párrafo quinto del artículo 62 del Código Municipal

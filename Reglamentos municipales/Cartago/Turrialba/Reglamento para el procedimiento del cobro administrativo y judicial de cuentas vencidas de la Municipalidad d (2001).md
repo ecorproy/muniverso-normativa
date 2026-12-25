@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (23/07/2001)"
 nombre: "Reglamento para el procedimiento del cobro administrativo y judicial de cuentas vencidas de la Municipalidad de Turrialba."
 materia: "municipal"
 canton: "Turrialba"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "23/07/2001"
 ente_emisor: "Municipalidad de Turrialba"
 fecha_norma: "23/07/2001"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=46775&param2=49586&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el Cobro Administrativo y Judicial de la Municipalidad de Turrialba (29 de agosto de 2016). El nuevo está en el acervo."
 ---
 Reglamento municipal 0
 Reglamento para el procedimiento del cobro administrativo y judicial de cuentas vencidas de la Municipalidad de Turrialba.

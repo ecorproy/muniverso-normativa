@@ -3,13 +3,17 @@ numero: "Reglamento municipal 26 (26/06/2006)"
 nombre: "Reglamento del Acueducto de la Municipalidad de Montes de Oro"
 materia: "municipal"
 canton: "Montes de Oro"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "26/06/2006"
 ente_emisor: "Municipalidad de Montes de Oro"
 fecha_norma: "26/06/2006"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=57975&param2=63547&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para la operación y administración del acueducto de la Municipalidad de Montes de Oro (10 de diciembre de 2024). El nuevo está en el acervo."
 ---
 Reglamento municipal 26
 Reglamento del Acueducto de la Municipalidad de Montes de Oro

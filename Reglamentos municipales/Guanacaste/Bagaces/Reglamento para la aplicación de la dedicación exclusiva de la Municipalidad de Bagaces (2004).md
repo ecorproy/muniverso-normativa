@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (03/08/2004)"
 nombre: "Reglamento para la aplicación de la dedicación exclusiva de la Municipalidad de Bagaces"
 materia: "municipal"
 canton: "Bagaces"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "03/08/2004"
 ente_emisor: "Municipalidad de Bagaces"
 fecha_norma: "03/08/2004"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=53349&param2=58156&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para la Aplicación de la Dedicatoria Exclusiva de la Municipalidad de Bagaces (6 de agosto de 2004). El nuevo está en el acervo."
 ---
 Reglamento municipal 0
 Reglamento para la aplicación de la dedicación exclusiva de la Municipalidad de Bagaces

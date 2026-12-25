@@ -3,13 +3,17 @@ numero: "Reglamento municipal 141 (10/09/2018)"
 nombre: "Reglamento interno de contratación administrativa de la Municipalidad de Zarcero"
 materia: "municipal"
 canton: "Zarcero"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "10/09/2018"
 ente_emisor: "Municipalidad de Zarcero"
 fecha_norma: "10/09/2018"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=87333&param2=113736&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento interno de contratación pública para la Municipalidad de Zarcero (28 de marzo de 2023). El nuevo está en el acervo."
 ---
 Reglamento municipal 141
 Reglamento interno de contratación administrativa de la Municipalidad de Zarcero

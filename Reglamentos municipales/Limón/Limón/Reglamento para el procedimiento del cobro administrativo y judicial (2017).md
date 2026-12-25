@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (29/05/2017)"
 nombre: "Reglamento para el procedimiento del cobro administrativo y judicial"
 materia: "municipal"
 canton: "Limón"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "29/05/2017"
 ente_emisor: "Municipalidad de Limón"
 fecha_norma: "29/05/2017"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=84345&param2=108793&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el procedimiento del cobro administrativo y judicial (3 de diciembre de 2020). El nuevo está en el acervo."
 ---
 Reglamento municipal 0
 Reglamento para el procedimiento del cobro administrativo y judicial

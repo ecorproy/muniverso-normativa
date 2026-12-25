@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0-A (07/08/2007)"
 nombre: "Reglamento de Transportes y Combustibles de la Unión Nacional de Gobiernos Locales"
 materia: "municipal"
 canton: "UNGL"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "07/08/2007"
 ente_emisor: "Unión Nacional de Gobiernos Locales"
 fecha_norma: "07/08/2007"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=60703&param2=68582&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El ente aprobó después un reglamento sobre el mismo tema, según nota de SINALEVI: Reglamento de gastos de viáticos y transporte para la Unión Nacional de Gobiernos Locales (UNGL) (11 de julio de 2013). El nuevo está en el acervo."
 ---
 Reglamento 0
 Reglamento de Transportes y Combustibles de la Unión Nacional de Gobiernos Locales

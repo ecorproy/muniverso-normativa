@@ -3,13 +3,17 @@ numero: "Reglamento municipal 317 (11/11/1998)"
 nombre: "Reglamento Interno de Sesiones y Acuerdos Municipales"
 materia: "municipal"
 canton: "Jiménez"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "11/11/1998"
 ente_emisor: "Municipalidad de Jiménez"
 fecha_norma: "11/11/1998"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=62256&param2=71004&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento Interno de Sesiones y Acuerdos Municipales (18 de octubre de 2001). No se halló el nuevo en el acervo."
 ---
 Reglamento municipal 317
 Reglamento Interno de Sesiones y Acuerdos Municipales

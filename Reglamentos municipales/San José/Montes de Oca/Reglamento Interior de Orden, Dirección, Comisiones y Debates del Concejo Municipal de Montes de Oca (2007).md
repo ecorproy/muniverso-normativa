@@ -3,13 +3,17 @@ numero: "Reglamento municipal 61 (25/06/2007)"
 nombre: "Reglamento Interior de Orden, Dirección, Comisiones y Debates del Concejo Municipal de Montes de Oca"
 materia: "municipal"
 canton: "Montes de Oca"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "2 de 2"
 fecha_version: "16/08/2016"
 ente_emisor: "Municipalidad de Montes de Oca"
 fecha_norma: "25/06/2007"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=60660&param2=106060&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento interno de orden, dirección, comisiones y debates del Concejo Municipal de Montes de Oca (16 de julio de 2018). El nuevo está en el acervo."
 ---
 Reglamento municipal 61
 Reglamento Interior de Orden, Dirección, Comisiones y Debates del Concejo Municipal de Montes de Oca

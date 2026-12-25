@@ -3,13 +3,17 @@ numero: "Reglamento municipal 76 (11/10/2011)"
 nombre: "Reglamento para la adquisición y recepción de bienes, servicios y obras de la Municipalidad de cantón central de San José"
 materia: "municipal"
 canton: "San José"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "3 de 3"
 fecha_version: "07/10/2014"
 ente_emisor: "Municipalidad de San José"
 fecha_norma: "11/10/2011"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=71396&param2=98413&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para la adquisición y recepción de bienes, servicios y obras de la Municipalidad del Cantón Central de San José (18 de abril de 2017). El nuevo está en el acervo."
 ---
 Reglamento municipal 76
 Reglamento para la adquisición y recepción de bienes, servicios y obras de la Municipalidad de cantón central de San José

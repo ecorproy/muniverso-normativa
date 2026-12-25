@@ -3,13 +3,17 @@ numero: "Reglamento municipal 28 (18/11/2016)"
 nombre: "Reglamento para el Otorgamiento y Regulación de Permisos de Uso y Pago de Canon dentro de la Zona Marítima Terrestre del cantón de Talamanca, con concordancia a la Ley 6043"
 materia: "municipal"
 canton: "Talamanca"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "18/11/2016"
 ente_emisor: "Municipalidad de Talamanca"
 fecha_norma: "18/11/2016"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=83063&param2=106521&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el otorgamiento y regulación de permisos de uso y pago de canon (15 de enero de 2026). El nuevo está en el acervo."
 ---
 Reglamento municipal 28
 Reglamento para el Otorgamiento y Regulación de Permisos de Uso y Pago de Canon dentro de la Zona Marítima Terrestre del cantón de Talamanca, con concordancia a la Ley 6043

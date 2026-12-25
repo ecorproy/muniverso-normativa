@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de El Guarco"
 fecha_norma: "04/11/2019"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=91534&param2=120914&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después otro reglamento: Reglamento de la auditoría interna de la Municipalidad de El Guarco para la atención de denuncias y otros medios de conocimiento de presuntos hechos irregulares (15 de febrero de 2021), pero regula la atención de denuncias, que es una materia más limitada: no parece sustituirlo por completo."
 ---
 Reglamento municipal 254
 Reglamento de organización y funcionamiento de la auditoría interna de la Municipalidad de El Guarco

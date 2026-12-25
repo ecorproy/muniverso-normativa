@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Atenas"
 fecha_norma: "06/07/2020"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=92247&param2=122092&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto que trae SINALEVI se publicó para consulta pública (artículo 43 del Código Municipal). En la ficha no consta la aprobación ni la publicación definitivas."
 ---
 Reglamento municipal 14
 Reglamento sobre la regulación y comercialización de bebidas con contenido alcohólico en el Cantón de Atenas

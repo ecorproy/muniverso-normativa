@@ -3,13 +3,17 @@ numero: "Reglamento municipal 14 (01/08/2016)"
 nombre: "Reglamento para la organización y funcionamiento del Comité Cantonal de Deportes y Recreación de Santa Bárbara"
 materia: "municipal"
 canton: "Santa Bárbara"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "01/08/2016"
 ente_emisor: "Municipalidad de Santa Bárbara"
 fecha_norma: "01/08/2016"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=82762&param2=106025&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para la organización y funcionamiento del Comité Cantonal de Deportes y Recreación de Santa Bárbara (25 de mayo de 2017). No se halló el nuevo en el acervo."
 ---
 Reglamento municipal 14
 Reglamento para la organización y funcionamiento del Comité Cantonal de Deportes y Recreación de Santa Bárbara

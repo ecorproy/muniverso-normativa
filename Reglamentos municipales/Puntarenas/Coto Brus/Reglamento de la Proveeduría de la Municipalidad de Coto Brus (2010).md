@@ -3,13 +3,17 @@ numero: "Reglamento municipal 27 (02/11/2010)"
 nombre: "Reglamento de la Proveeduría de la Municipalidad de Coto Brus"
 materia: "municipal"
 canton: "Coto Brus"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "02/11/2010"
 ente_emisor: "Municipalidad de Coto Brus"
 fecha_norma: "02/11/2010"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=69185&param2=83134&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento General de la Proveeduría Municipal (29 de mayo de 2012). El nuevo está en el acervo."
 ---
 Reglamento municipal 27
 Reglamento de la Proveeduría de la Municipalidad de Coto Brus

@@ -3,13 +3,17 @@ numero: "Reglamento municipal 71 (20/01/1999)"
 nombre: "Reglamento para el Procedimiento del Cobro Administrativo Judicial de la Municipalidad de San Rafael de Heredia"
 materia: "municipal"
 canton: "San Rafael"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "20/01/1999"
 ente_emisor: "Municipalidad de San Rafael de Heredia"
 fecha_norma: "20/01/1999"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=59258&param2=66030&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el Procedimiento de Cobro Administrativo, Extrajudicial y Judicial de la Municipalidad de San Rafael de Heredia (31 de agosto de 2015). El nuevo está en el acervo."
 ---
 Reglamento municipal 71
 Reglamento para el Procedimiento del Cobro Administrativo Judicial de la Municipalidad de San Rafael de Heredia

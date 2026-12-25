@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Buenos Aires"
 fecha_norma: "03/07/2023"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=99923&param2=144286&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, en uso"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto se publicó para consulta y en la ficha no consta la segunda publicación, pero SINALEVI registra una versión posterior: se trató como norma vigente."
 ---
 Reglamento municipal 165
 Reglamento tarifario para el cobro de tasas por concepto de prestación de los servicios de cementerio, recolección de residuos sólidos valorizables y no valorizables, limpieza de vías y sitios públicos y mantenimiento de parques y obras de ornato

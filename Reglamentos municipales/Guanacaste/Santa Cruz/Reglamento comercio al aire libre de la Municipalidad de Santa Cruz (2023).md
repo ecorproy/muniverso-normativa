@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (21/06/2023)"
 nombre: "Reglamento comercio al aire libre de la Municipalidad de Santa Cruz"
 materia: "municipal"
 canton: "Santa Cruz"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "21/06/2023"
 ente_emisor: "Municipalidad de Santa Cruz"
 fecha_norma: "21/06/2023"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=99684&param2=136472&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento de comercio al aire libre de la Municipalidad de Santa Cruz (20 de junio de 2024). El nuevo está en el acervo."
 ---
 Reglamento municipal 0
 Reglamento comercio al aire libre de la Municipalidad de Santa Cruz

@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (16/09/2002)"
 nombre: "Reglamento para el cobro de tarifas municipales por la ejecución de las obligaciones de los munícipes ante su incumplimiento"
 materia: "municipal"
 canton: "Esparza"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "2 de 2"
 fecha_version: "23/08/2004"
 ente_emisor: "Municipalidad de Esparza"
 fecha_norma: "16/09/2002"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=49567&param2=53025&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el cobro de tarifas municipales por la ejecución de las obligaciones de los munícipes ante su incumplimiento (6 de abril de 2017). El nuevo está en el acervo."
 ---
 Reglamento municipal 0
 Reglamento para el cobro de tarifas municipales por la ejecución de las obligaciones de los munícipes ante su incumplimiento

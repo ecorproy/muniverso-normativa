@@ -3,13 +3,17 @@ numero: "Reglamento municipal 65 (29/07/2003)"
 nombre: "Reglamento para el Cobro Administrativo y Judicial en la Municipalidad de Santa Ana."
 materia: "municipal"
 canton: "Santa Ana"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "29/07/2003"
 ente_emisor: "Municipalidad de Santa Ana"
 fecha_norma: "29/07/2003"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=51334&param2=55454&param3=1"
 descargado: "2026-11-20"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el Procedimiento de Cobro Administrativo, Extrajudicial y Judicial de la Municipalidad de Santa Ana (7 de julio de 2009). El nuevo está en el acervo."
 ---
 Reglamento municipal 65
 Reglamento para el Cobro Administrativo y Judicial en la Municipalidad de Santa Ana.

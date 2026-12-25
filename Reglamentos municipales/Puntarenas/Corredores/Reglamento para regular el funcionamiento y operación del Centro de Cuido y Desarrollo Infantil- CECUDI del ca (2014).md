@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Corredores"
 fecha_norma: "27/01/2014"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=77584&param2=97322&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto que trae SINALEVI se publicó para consulta pública (artículo 43 del Código Municipal). En la ficha no consta la aprobación ni la publicación definitivas."
 ---
 Reglamento municipal 4
 Reglamento para regular el funcionamiento y operación del Centro de Cuido y Desarrollo Infantil- CECUDI del cantón de Corredores

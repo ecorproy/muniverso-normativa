@@ -3,13 +3,17 @@ numero: "Reglamento municipal 171 (03/08/2009)"
 nombre: "Reglamento de Parques, Zonas Verdes y Zonas Recreativas de la Municipalidad del Cantón de Poás"
 materia: "municipal"
 canton: "Poás"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "03/08/2009"
 ente_emisor: "Municipalidad de Poás"
 fecha_norma: "03/08/2009"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=66256&param2=77847&param3=1"
 descargado: "2026-11-20"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento de Parques, Zonas Verdes y Zonas Recreativas de la Municipalidad del cantón de Poás (3 de junio de 2014). El nuevo está en el acervo."
 ---
 Reglamento municipal 171
 Reglamento de Parques, Zonas Verdes y Zonas Recreativas de la Municipalidad del Cantón de Poás

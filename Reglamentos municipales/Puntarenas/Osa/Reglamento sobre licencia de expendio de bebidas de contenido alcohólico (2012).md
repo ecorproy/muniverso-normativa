@@ -3,13 +3,17 @@ numero: "Reglamento municipal 38 (22/09/2012)"
 nombre: "Reglamento sobre licencia de expendio de bebidas de contenido alcohólico"
 materia: "municipal"
 canton: "Osa"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "22/09/2012"
 ente_emisor: "Municipalidad de Osa"
 fecha_norma: "22/09/2012"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=73737&param2=90607&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento a la Ley para la Regulación y Comercialización de Bebidas con contenido alcohólico (11 de marzo de 2019). El nuevo está en el acervo."
 ---
 Reglamento municipal 38
 Reglamento sobre licencia de expendio de bebidas de contenido alcohólico

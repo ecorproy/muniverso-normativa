@@ -3,13 +3,17 @@ numero: "Reglamento municipal 1 (17/01/2003)"
 nombre: "Reglamento de uso, control y mantenimiento de vehículos de la Municipalidad de Naranjo."
 materia: "municipal"
 canton: "Naranjo"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "2 de 2"
 fecha_version: "03/02/2003"
 ente_emisor: "Municipalidad de Naranjo"
 fecha_norma: "17/01/2003"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=49908&param2=53485&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI anota que el ente aprobó después un reglamento sobre el mismo tema: Reglamento para el uso y administración de vehículos de la Municipalidad de Naranjo (12 de mayo de 2014). El nuevo está en el acervo."
 ---
 Reglamento municipal 1
 Reglamento de uso, control y mantenimiento de vehículos de la Municipalidad de Naranjo.

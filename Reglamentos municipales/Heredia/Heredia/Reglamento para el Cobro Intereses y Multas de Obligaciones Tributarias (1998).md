@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Heredia"
 fecha_norma: "14/12/1998"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=30415&param2=32116&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto que trae SINALEVI se publicó para consulta pública (trámite previsto en el Código Municipal). En la ficha no consta la aprobación ni la publicación definitivas."
 ---
 Reglamento municipal 0
 Reglamento para el Cobro Intereses y Multas de Obligaciones Tributarias
