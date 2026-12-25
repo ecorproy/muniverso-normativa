@@ -1,1 +1,22 @@
-[]
+[
+ {
+  "norma": "96699",
+  "version": "129701",
+  "numero": "61",
+  "nombre": "Manual de Compras Sustentables de la Municipalidad de Escazú",
+  "fecha": "14/03/2022",
+  "emisor": "Municipalidad de Escazú",
+  "provincia": "San José",
+  "carpeta": "Escazú"
+ },
+ {
+  "norma": "98404",
+  "version": "133831",
+  "numero": "134",
+  "nombre": "Reglamento para definir niveles de adjudicación y autorización de compras y contratos de los procedimientos de contratación administrativa de la Municipalidad de Escazú",
+  "fecha": "21/11/2022",
+  "emisor": "Municipalidad de Escazú",
+  "provincia": "San José",
+  "carpeta": "Escazú"
+ }
+]
