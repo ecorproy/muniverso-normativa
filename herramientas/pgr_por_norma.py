@@ -8,6 +8,8 @@ Para cada consulta y cada año desde «desde» hasta hoy, busca en el texto comp
 recorre todas las páginas y anota el id. Después baja cada dictamen que no esté ya en la biblioteca y lo guarda si su texto
 cumple «exige» (para descartar coincidencias de número que no son la ley). Una petición a la vez, con pausas. Reanudable:
 el avance queda en herramientas/pgr_norma_estado.json; si se agota el tiempo, la próxima corrida sigue donde quedó.
+Sin «desde», la consulta se hace una sola vez, para todos los años. Con «opiniones»: true en el pedido, entran también las
+opiniones jurídicas. Un pronunciamiento descartado en un pedido anterior se vuelve a examinar si sale en una consulta nueva.
 """
 import json
 import os
@@ -128,7 +130,7 @@ def ya_en_biblioteca():
     vistos = set()
     for base, _, archivos in os.walk(PGR):
         for f in archivos:
-            m = re.match(r"Dictamen (C-\d+-\d{4})\.md$", f)
+            m = re.match(r"(?:Dictamen|Opinión jurídica) ((?:C|OJ)-\d+-\d{4})\.md$", f)
             if m:
                 vistos.add(m.group(1))
     return vistos
@@ -145,7 +147,7 @@ def main():
         pg = nav.new_page(locale="es-CR")
         # 1. Inventario
         for c in pedido["consultas"]:
-            for anio in range(c["desde"], hoy + 1):
+            for anio in (range(c["desde"], hoy + 1) if "desde" in c else [""]):
                 clave = f"{c['q']}|{anio}"
                 if clave in estado["busquedas"] or not tiempo():
                     continue
@@ -156,12 +158,14 @@ def main():
                 else:
                     dict_n = 0
                     for (tipo, num, fecha, cons, inst), i in r:
-                        if tipo != "Dictamen":
+                        oj = tipo.startswith("Opini")
+                        if tipo != "Dictamen" and not (oj and pedido.get("opiniones")):
                             continue
                         dict_n += 1
+                        estado["descartados"].pop(i, None)
                         if i not in estado["inv"]:
-                            num = num.strip().replace(" ", "")
-                            estado["inv"][i] = {"numero": f"C-{num.zfill(3)}-{fecha[-4:]}", "fecha": fecha, "consultante": cons.strip(),
+                            num = re.match(r"\d+", num.strip()).group(0) if oj else num.strip().replace(" ", "")
+                            estado["inv"][i] = {"numero": f"{'OJ' if oj else 'C'}-{num.zfill(3)}-{fecha[-4:]}", "fecha": fecha, "consultante": cons.strip(),
                                                 "institucion": inst.strip(), "consultas": [c["q"]]}
                         elif c["q"] not in estado["inv"][i]["consultas"]:
                             estado["inv"][i]["consultas"].append(c["q"])
@@ -200,10 +204,11 @@ def main():
                 continue
             cuerpo = re.sub(r"\n{3,}", "\n\n", re.sub(r"[ \t\u00a0]+\n", "\n", c))
             q = lambda s: str(s or "").replace('"', "'")
-            fm = ["---", f'numero: "{v["numero"]}"', 'tipo: "Dictamen de la Procuraduría General de la República"', f'fecha: "{iso(v["fecha"])}"',
+            clase = "Opinión jurídica" if v["numero"].startswith("OJ") else "Dictamen"
+            fm = ["---", f'numero: "{v["numero"]}"', f'tipo: "{clase} de la Procuraduría General de la República"', f'fecha: "{iso(v["fecha"])}"',
                   f'consultante: "{q(v["consultante"])}"', f'institucion: "{q(v["institucion"])}"', f'materia: "{pedido["materia"]}"',
                   f'temas: "{q("; ".join(v["consultas"]))}"', f'enlace: "{url}"', f'descargado: "{date.today().isoformat()}"', "---", ""]
-            open(os.path.join(carpeta, f"Dictamen {v['numero']}.md"), "w", encoding="utf-8").write("\n".join(fm) + f"# Dictamen {v['numero']}\n\n" + cuerpo + "\n")
+            open(os.path.join(carpeta, f"{clase} {v['numero']}.md"), "w", encoding="utf-8").write("\n".join(fm) + f"# {clase} {v['numero']}\n\n" + cuerpo + "\n")
             estado["bajados"][i] = v["numero"]
             presentes.add(v["numero"])
             print(f"  bajado {v['numero']}", flush=True)
