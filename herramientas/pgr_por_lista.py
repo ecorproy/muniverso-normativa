@@ -95,7 +95,7 @@ def main():
             fm = ["---", f'numero: "{num}"', f'tipo: "{TIPOS[pref][1]}"', f'fecha: "{iso(fecha)}"',
                   f'consultante: "{q(meta["consultante"])}"', f'institucion: "{q(meta["institucion"])}"', f'materia: "{q(d["materia"])}"',
                   f'temas: "{q(d.get("temas", ""))}"', f'enlace: "{url}"', f'descargado: "{date.today().isoformat()}"', "---", ""]
-            carpeta = os.path.join(PGR, d["carpeta"])
+            carpeta = os.path.join(PGR, d["carpeta"], "Por clasificar")   # la carpeta definitiva es el punto jurídico resuelto: se decide al leerlo
             os.makedirs(carpeta, exist_ok=True)
             open(os.path.join(carpeta, f"{TIPOS[pref][0]} {num}.md"), "w", encoding="utf-8").write("\n".join(fm) + f"# {TIPOS[pref][0]} {num}\n\n" + cuerpo + "\n")
             estado["bajados"][i] = num

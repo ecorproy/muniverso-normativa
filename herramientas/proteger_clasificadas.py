@@ -10,7 +10,7 @@ Uso: python herramientas/proteger_clasificadas.py [base]   (base por defecto: or
 import subprocess, sys, pathlib
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
-MARCA = '\nclasificacion: "Por ratio'
+MARCA = '\nclasificacion: "Por '
 PROPIOS = ("README.md", "Índice temático.md")
 
 

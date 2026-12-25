@@ -172,7 +172,7 @@ def main():
         # 2. Descarga
         exige = [re.compile(c["exige"], re.I) for c in pedido["consultas"]]
         presentes = ya_en_biblioteca()
-        carpeta = os.path.join(PGR, pedido["carpeta"])
+        carpeta = os.path.join(PGR, pedido["carpeta"], "Por clasificar")   # la carpeta definitiva es el punto jurídico resuelto: se decide al leerlo
         os.makedirs(carpeta, exist_ok=True)
         for i, v in sorted(estado["inv"].items(), key=lambda kv: kv[1]["fecha"][-4:] + kv[1]["fecha"][3:5] + kv[1]["fecha"][:2], reverse=True):
             if i in estado["bajados"] or i in estado["descartados"] or not tiempo():
