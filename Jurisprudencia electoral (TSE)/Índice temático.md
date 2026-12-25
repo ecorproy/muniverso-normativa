@@ -15,8 +15,8 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Empleo público municipal | 47 |
 | Legalidad, reglamentos y procedimiento | 31 |
 | Contratación pública | 15 |
-| Ordenamiento territorial y urbanismo | 15 |
 | Gestión ambiental | 15 |
+| Ordenamiento territorial y urbanismo | 15 |
 | Planificación y participación ciudadana | 10 |
 | Organización administrativa | 8 |
 | Presupuesto municipal | 7 |
@@ -25,11 +25,11 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Desarrollo social, cultura y deporte | 4 |
 | Código de Trabajo | 2 |
 | Tributación municipal | 2 |
+| Gobierno digital y gestión documental | 2 |
 | Contabilidad, tesorería y patrimonio | 2 |
 | Catastro, valoración y bienes inmuebles | 2 |
-| Gobierno digital y gestión documental | 2 |
-| Infraestructura vial y obra pública | 1 |
 | Veto y recursos contra acuerdos | 1 |
+| Infraestructura vial y obra pública | 1 |
 
 ## Credenciales y cargos de elección popular (384)
 
@@ -1274,24 +1274,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0185-M-2007](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%200185-M-2007.md)
 - [Resolución TSE 0060-M-2007](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%200060-M-2007.md)
 
-## Ordenamiento territorial y urbanismo (15)
-
-- [Resolución TSE 7992-M-2011](Cancelación%20de%20credenciales%20-%20cambio%20de%20domicilio/Resolución%20TSE%207992-M-2011.md)
-- [Resolución TSE 4497-E1-2018](Vicealcaldía%20-%20funciones%20y%20ejercicio%20del%20cargo/Resolución%20TSE%204497-E1-2018.md)
-- [Resolución TSE 3907-M-2009](Suspensión%20del%20alcalde%20-%20ejecución%20de%20la%20sanción/Resolución%20TSE%203907-M-2009.md)
-- [Resolución TSE 3233-M-2004](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%203233-M-2004.md)
-- [Resolución TSE 2297-1999](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%202297-1999.md)
-- [Resolución TSE 2259-M-2007](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%202259-M-2007.md)
-- [Resolución TSE 2240-M-2004](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%202240-M-2004.md)
-- [Resolución TSE 2218-M-2004](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%202218-M-2004.md)
-- [Resolución TSE 1982-M-2004](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%201982-M-2004.md)
-- [Resolución TSE 1701-M-2001](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%201701-M-2001.md)
-- [Resolución TSE 1493-M-2017](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%201493-M-2017.md)
-- [Resolución TSE 1302-M-2006](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%201302-M-2006.md)
-- [Resolución TSE 0921-M-2015](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%200921-M-2015.md)
-- [Resolución TSE 0211-M-2001](Cancelación%20de%20credenciales%20-%20cambio%20de%20domicilio/Resolución%20TSE%200211-M-2001.md)
-- [Resolución TSE 0093-M-2005](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%200093-M-2005.md)
-
 ## Gestión ambiental (15)
 
 - [Resolución TSE 4497-E1-2018](Vicealcaldía%20-%20funciones%20y%20ejercicio%20del%20cargo/Resolución%20TSE%204497-E1-2018.md)
@@ -1309,6 +1291,24 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 1493-M-2017](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%201493-M-2017.md)
 - [Resolución TSE 1402-M-2003](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%201402-M-2003.md)
 - [Resolución TSE 0211-M-2001](Cancelación%20de%20credenciales%20-%20cambio%20de%20domicilio/Resolución%20TSE%200211-M-2001.md)
+
+## Ordenamiento territorial y urbanismo (15)
+
+- [Resolución TSE 7992-M-2011](Cancelación%20de%20credenciales%20-%20cambio%20de%20domicilio/Resolución%20TSE%207992-M-2011.md)
+- [Resolución TSE 4497-E1-2018](Vicealcaldía%20-%20funciones%20y%20ejercicio%20del%20cargo/Resolución%20TSE%204497-E1-2018.md)
+- [Resolución TSE 3907-M-2009](Suspensión%20del%20alcalde%20-%20ejecución%20de%20la%20sanción/Resolución%20TSE%203907-M-2009.md)
+- [Resolución TSE 3233-M-2004](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%203233-M-2004.md)
+- [Resolución TSE 2297-1999](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%202297-1999.md)
+- [Resolución TSE 2259-M-2007](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%202259-M-2007.md)
+- [Resolución TSE 2240-M-2004](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%202240-M-2004.md)
+- [Resolución TSE 2218-M-2004](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%202218-M-2004.md)
+- [Resolución TSE 1982-M-2004](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%201982-M-2004.md)
+- [Resolución TSE 1701-M-2001](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%201701-M-2001.md)
+- [Resolución TSE 1493-M-2017](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%201493-M-2017.md)
+- [Resolución TSE 1302-M-2006](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%201302-M-2006.md)
+- [Resolución TSE 0921-M-2015](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%200921-M-2015.md)
+- [Resolución TSE 0211-M-2001](Cancelación%20de%20credenciales%20-%20cambio%20de%20domicilio/Resolución%20TSE%200211-M-2001.md)
+- [Resolución TSE 0093-M-2005](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%200093-M-2005.md)
 
 ## Planificación y participación ciudadana (10)
 
@@ -1379,6 +1379,11 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 8753-E8-2025](Veda%20publicitaria%20electoral/Resolución%20TSE%208753-E8-2025.md)
 - [Resolución TSE 0633-1998](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%200633-1998.md)
 
+## Gobierno digital y gestión documental (2)
+
+- [Resolución TSE 10008-E3-2023](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%2010008-E3-2023.md)
+- [Resolución TSE 0411-E8-2021](Paridad%20de%20género%20-%20sexo%20registral/Resolución%20TSE%200411-E8-2021.md)
+
 ## Contabilidad, tesorería y patrimonio (2)
 
 - [Resolución TSE 5066-E3-2021](Paridad%20de%20género%20-%20estructuras%20y%20asambleas%20de%20los%20partidos/Resolución%20TSE%205066-E3-2021.md)
@@ -1389,15 +1394,10 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 4497-E1-2018](Vicealcaldía%20-%20funciones%20y%20ejercicio%20del%20cargo/Resolución%20TSE%204497-E1-2018.md)
 - [Resolución TSE 3803-E1-2017](Vicealcaldía%20-%20funciones%20y%20ejercicio%20del%20cargo/Resolución%20TSE%203803-E1-2017.md)
 
-## Gobierno digital y gestión documental (2)
+## Veto y recursos contra acuerdos (1)
 
-- [Resolución TSE 10008-E3-2023](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%2010008-E3-2023.md)
-- [Resolución TSE 0411-E8-2021](Paridad%20de%20género%20-%20sexo%20registral/Resolución%20TSE%200411-E8-2021.md)
+- [Resolución TSE 2258-E-2002](Clubes%20políticos/Resolución%20TSE%202258-E-2002.md)
 
 ## Infraestructura vial y obra pública (1)
 
 - [Resolución TSE 8753-E8-2025](Veda%20publicitaria%20electoral/Resolución%20TSE%208753-E8-2025.md)
-
-## Veto y recursos contra acuerdos (1)
-
-- [Resolución TSE 2258-E-2002](Clubes%20políticos/Resolución%20TSE%202258-E-2002.md)
