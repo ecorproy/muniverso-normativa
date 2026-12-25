@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de San Ramón"
 fecha_norma: "11/03/2026"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=108371&param2=153189&param3=1"
 descargado: "2026-12-25"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El acuerdo que trae SINALEVI somete el texto a consulta pública (artículo 43 del Código Municipal) y anuncia una segunda publicación. En la ficha no consta la aprobación definitiva. Mientras no conste, el reglamento de 2017, con su reforma de 2025, sigue siendo la referencia."
 ---
 Reglamento municipal 165
 Reglamento municipal para la gestión integral de residuos sólidos

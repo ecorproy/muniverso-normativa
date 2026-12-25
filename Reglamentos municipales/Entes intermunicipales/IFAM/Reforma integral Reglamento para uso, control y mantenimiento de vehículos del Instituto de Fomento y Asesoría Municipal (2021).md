@@ -10,6 +10,9 @@ ente_emisor: "Instituto de Fomento y Asesoría Municipal"
 fecha_norma: "26/08/2021"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=95527&param2=127527&param3=1"
 descargado: "2026-12-25"
+vigencia_revisada: "vigente, texto repetido en dos fichas"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto de esta reforma integral está también en la ficha del reglamento de 2013, cuya versión en SINALEVI es posterior (12 de mayo de 2022): conviene citar esa."
 ---
 Reglamento 26
 Reforma integral Reglamento para uso, control y mantenimiento de vehículos del Instituto de Fomento y Asesoría Municipal

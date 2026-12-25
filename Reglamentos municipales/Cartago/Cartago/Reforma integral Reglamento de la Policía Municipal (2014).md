@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Cartago"
 fecha_norma: "06/05/2014"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=77588&param2=97340&param3=1"
 descargado: "2026-12-25"
+vigencia_revisada: "vigente, texto repetido en dos fichas"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto de esta reforma integral está también en la ficha de la norma original (reglamento de 2005), que SINALEVI mantiene al día."
 ---
 Reglamento municipal 301
 Reforma integral Reglamento de la Policía Municipal

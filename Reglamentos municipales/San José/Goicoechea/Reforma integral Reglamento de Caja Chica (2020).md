@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Goicoechea"
 fecha_norma: "01/06/2020"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=91593&param2=121014&param3=1"
 descargado: "2026-12-25"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "Hay un reglamento posterior de caja chica de la Municipalidad, del 2 de mayo de 2023."
 ---
 Reglamento municipal 22
 Reforma integral Reglamento de Caja Chica

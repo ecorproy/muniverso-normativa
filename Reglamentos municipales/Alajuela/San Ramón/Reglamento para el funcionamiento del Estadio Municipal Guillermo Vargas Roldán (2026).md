@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de San Ramón"
 fecha_norma: "02/07/2026"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=107864&param2=152402&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El acuerdo que trae SINALEVI somete el texto a consulta pública (artículo 43 del Código Municipal) y anuncia una segunda publicación. En la ficha no consta la aprobación definitiva."
 ---
 Reglamento municipal 193
 Reglamento para el funcionamiento del Estadio Municipal Guillermo Vargas Roldán

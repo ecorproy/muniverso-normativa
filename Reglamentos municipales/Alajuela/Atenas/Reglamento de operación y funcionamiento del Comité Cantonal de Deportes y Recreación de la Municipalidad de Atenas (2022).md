@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Atenas"
 fecha_norma: "12/10/2022"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=97924&param2=132772&param3=1"
 descargado: "2026-12-25"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "Hay otra ficha casi idéntica, del 24 de mayo de 2023; conviene citar la más reciente."
 ---
 Reglamento 0
 Reglamento de operación y funcionamiento del Comité Cantonal de Deportes y Recreación de la Municipalidad de Atenas

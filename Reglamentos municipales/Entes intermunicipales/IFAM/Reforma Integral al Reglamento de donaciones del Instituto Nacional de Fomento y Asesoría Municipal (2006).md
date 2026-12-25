@@ -10,6 +10,9 @@ ente_emisor: "Instituto de Fomento y Asesoría Municipal"
 fecha_norma: "25/09/2006"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=58433&param2=64739&param3=1"
 descargado: "2026-12-25"
+vigencia_revisada: "vigente, texto repetido en dos fichas"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto de esta reforma integral está también en la ficha de la norma original (reglamento de 2003), que SINALEVI mantiene al día."
 ---
 Reglamento 3598
 Reforma Integral al Reglamento de donaciones del Instituto Nacional de Fomento y Asesoría Municipal

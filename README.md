@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**19.274 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**19.357 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -10,7 +10,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 |---|---|---|
 | **Leyes y decretos nacionales/** | 698 | Leyes, códigos, decretos ejecutivos y tratados, por materia (18 carpetas). Fuente: SINALEVI. |
 | **Leyes locales/** | 99 | Leyes de patentes, impuestos municipales y licencias de un cantón, por provincia y cantón. Fuente: SINALEVI. |
-| **Reglamentos municipales/** | 4.947 | Reglamentos de cada municipalidad y concejo municipal de distrito, por provincia y cantón; los de federaciones, UNGL e IFAM van en «Entes intermunicipales». Fuente: SINALEVI. |
+| **Reglamentos municipales/** | 5.030 | Reglamentos de cada municipalidad y concejo municipal de distrito, por provincia y cantón; los de federaciones, UNGL e IFAM van en «Entes intermunicipales». Fuente: SINALEVI. |
 | **Jurisprudencia administrativa (PGR)/** | 2.755 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Dentro de ellas, los ya leídos están en la subcarpeta del punto jurídico que resolvieron, resumido en `ratio`; si otro dictamen los reconsideró, lo dice `reconsiderado_por`. Lo nuevo entra a «Por clasificar». Fuente: SINALEVI. |
 | **Criterios de la Contraloría (CGR)/** | 5.016 | Oficios y resoluciones de la Contraloría General de la República, todos en la carpeta del punto jurídico que resolvieron: la ficha lo resume en `ratio`, con el sentido de la decisión. Lo nuevo entra a «Criterios y pronunciamientos». Fuente: buscador de la CGR. |
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
@@ -64,14 +64,14 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ### Reglamentos municipales
 
-- Alajuela: 772
-- Cartago: 556
-- Entes intermunicipales: 114
-- Guanacaste: 526
-- Heredia: 604
-- Limón: 360
-- Puntarenas: 765
-- San José: 1.250
+- Alajuela: 779
+- Cartago: 568
+- Entes intermunicipales: 134
+- Guanacaste: 532
+- Heredia: 609
+- Limón: 365
+- Puntarenas: 778
+- San José: 1.265
 
 ### Jurisprudencia administrativa (PGR)
 

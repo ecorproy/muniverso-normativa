@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (02/08/2011)"
 nombre: "Reglamento de Legalización de Libros de la Municipalidad de Cartago y sus Dependencias"
 materia: "municipal"
 canton: "Cartago"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "02/08/2011"
 ente_emisor: "Municipalidad de Cartago"
 fecha_norma: "02/08/2011"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=71305&param2=86500&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "La derogó expresamente el artículo 34 del Reglamento del servicio preventivo de autorización de libros, aprobado el 27 de octubre de 2026 (acta 193-2026), con efecto desde su publicación."
 ---
 Reglamento municipal 0
 Reglamento de Legalización de Libros de la Municipalidad de Cartago y sus Dependencias

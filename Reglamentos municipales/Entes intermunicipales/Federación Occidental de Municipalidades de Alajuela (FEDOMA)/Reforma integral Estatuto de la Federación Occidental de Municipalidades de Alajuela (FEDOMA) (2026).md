@@ -10,6 +10,9 @@ ente_emisor: "Federación Occidental de Municipalidades de Alajuela"
 fecha_norma: "16/07/2026"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=107667&param2=152110&param3=1"
 descargado: "2026-12-25"
+vigencia_revisada: "vigente, texto repetido en dos fichas"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto de esta reforma integral está también en la ficha de la norma original (estatuto de 2015), que SINALEVI mantiene al día."
 ---
 Reglamento 1
 Reforma integral Estatuto de la Federación Occidental de Municipalidades de Alajuela (FEDOMA)

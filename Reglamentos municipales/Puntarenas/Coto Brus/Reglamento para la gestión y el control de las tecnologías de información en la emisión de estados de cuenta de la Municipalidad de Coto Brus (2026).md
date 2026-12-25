@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Coto Brus"
 fecha_norma: "09/11/2026"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=108484&param2=153379&param3=1"
 descargado: "2026-12-25"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El acuerdo que trae SINALEVI ordena la publicación para llevar a cabo la consulta pública (sesión 132 del 9 de noviembre de 2026). En la ficha no consta la aprobación definitiva."
 ---
 Reglamento municipal 132
 Reglamento para la gestión y el control de las tecnologías de información en la emisión de estados de cuenta de la Municipalidad de Coto Brus

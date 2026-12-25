@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "24/03/2009"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=65131&param2=75988&param3=1"
 descargado: "2026-12-25"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "Se apoya en el Plan Regulador y en el Reglamento de Construcciones de entonces. En el acervo hay otra ficha de requisitos para permisos de construcción de Escazú, sin fecha."
 ---
 Acuerdo municipal 0
 Manual de requisitos y presentación de solicitudes para permisos de construcción

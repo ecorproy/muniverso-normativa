@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de San Ramón"
 fecha_norma: "29/06/2026"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=107863&param2=152400&param3=1"
 descargado: "2026-11-21"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El acuerdo que trae SINALEVI somete el texto a consulta pública (artículo 43 del Código Municipal) y anuncia una segunda publicación. En la ficha no consta la aprobación definitiva."
 ---
 Reglamento municipal 191
 Reforma Integral Reglamento para la regulación del comercio sobre ruedas en espacios públicos dentro del cantón de San Ramón

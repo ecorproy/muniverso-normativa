@@ -3,13 +3,17 @@ numero: "Reglamento municipal 160 (11/09/2026)"
 nombre: "Reglamento para el procedimiento de Cobro Administrativo y Judicial"
 materia: "municipal"
 canton: "Alvarado"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "11/09/2026"
 ente_emisor: "Municipalidad de Alvarado"
 fecha_norma: "11/09/2026"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=108047&param2=152683&param3=1"
 descargado: "2026-11-20"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El artículo 34 del reglamento del mismo nombre aprobado el 5 de octubre de 2026 (sesión 176) reemplaza íntegramente las versiones previas. Los dos textos son casi iguales."
 ---
 Reglamento municipal 160
 Reglamento para el procedimiento de Cobro Administrativo y Judicial

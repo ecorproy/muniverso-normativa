@@ -3,13 +3,17 @@ numero: "Reglamento municipal 72 (12/09/2011)"
 nombre: "Reglamento autónomo de organización del Comité Cantonal de Deportes y Recreación de Aserrí"
 materia: "municipal"
 canton: "Aserrí"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "12/09/2011"
 ente_emisor: "Municipalidad de Aserrí"
 fecha_norma: "12/09/2011"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=71304&param2=86496&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "La derogó expresamente el transitorio III del Reglamento de organización y funcionamiento del Comité Cantonal de Deportes y Recreación aprobado el 16 de setiembre de 2026 (sesión 124)."
 ---
 Reglamento municipal 72
 Reglamento autónomo de organización del Comité Cantonal de Deportes y Recreación de Aserrí

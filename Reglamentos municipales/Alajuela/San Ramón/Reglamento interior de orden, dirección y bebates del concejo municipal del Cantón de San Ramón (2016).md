@@ -3,13 +3,17 @@ numero: "Reglamento municipal 456 (22/01/2016)"
 nombre: "Reglamento interior de orden, dirección y bebates del concejo municipal del Cantón de San Ramón"
 materia: "municipal"
 canton: "San Ramón"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "4 de 4"
 fecha_version: "17/10/2024"
 ente_emisor: "Municipalidad de San Ramón"
 fecha_norma: "22/01/2016"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=105342&param2=148351&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "La derogó expresamente el artículo 180 del Reglamento de orden, dirección y funcionamiento del Concejo Municipal (sesión 228 del 27 de noviembre de 2026), con efecto desde su publicación."
 ---
 Reglamento municipal 456
 Reglamento interior de orden, dirección y bebates del concejo municipal del Cantón de San Ramón

@@ -10,6 +10,9 @@ ente_emisor: "Comité Cantonal de Deportes y Recreación de Paraíso"
 fecha_norma: "19/11/2019"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=91315&param2=123557&param3=1"
 descargado: "2026-12-25"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "Hay un reglamento posterior sobre la organización del mismo comité, del 16 de febrero de 2026, que no lo deroga de forma expresa."
 ---
 Reglamento 290
 Reglamento autónomo de organización y funcionamiento del Comité Cantonal de Deportes y Recreación de Paraíso

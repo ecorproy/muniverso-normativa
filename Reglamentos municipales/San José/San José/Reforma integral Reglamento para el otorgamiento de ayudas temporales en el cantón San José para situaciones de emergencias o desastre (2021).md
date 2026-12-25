@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de San José"
 fecha_norma: "07/12/2021"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=96012&param2=128464&param3=1"
 descargado: "2026-12-25"
+vigencia_revisada: "vigente, texto repetido en dos fichas"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto de esta reforma integral está también en la ficha de la norma original (reglamento de 2016), que SINALEVI mantiene al día."
 ---
 Reglamento municipal 83
 Reforma integral Reglamento para el otorgamiento de ayudas temporales en el cantón San José para situaciones de emergencias o desastre

@@ -10,6 +10,9 @@ ente_emisor: "Instituto de Fomento y Asesoría Municipal"
 fecha_norma: "11/01/2010"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=67167&param2=79471&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "Hay otra ficha casi idéntica, del 10 de febrero de 2010, y un reglamento posterior sobre el mismo concurso, del 3 de diciembre de 2019."
 ---
 Reglamento 3912
 Reglamento del concurso para la selección y nombramiento del Auditor o Auditora Interna del Instituto de Fomento y Asesoría Municipal

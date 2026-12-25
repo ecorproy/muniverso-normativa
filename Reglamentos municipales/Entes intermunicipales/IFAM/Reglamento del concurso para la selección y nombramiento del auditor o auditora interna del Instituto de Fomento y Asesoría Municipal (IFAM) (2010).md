@@ -10,6 +10,9 @@ ente_emisor: "Instituto de Fomento y Asesoría Municipal"
 fecha_norma: "10/02/2010"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=67567&param2=80164&param3=1"
 descargado: "2026-12-25"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "Hay un reglamento posterior sobre el mismo concurso, del 3 de diciembre de 2019."
 ---
 Reglamento 3918
 Reglamento del concurso para la selección y nombramiento del auditor o auditora interna del Instituto de Fomento y Asesoría Municipal (IFAM)

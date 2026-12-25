@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Garabito"
 fecha_norma: "24/11/2025"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=106270&param2=149683&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El mismo texto volvió a aprobarse en segundo debate el 9 de noviembre de 2026 (sesión 142): esa ficha es la que recoge la aprobación final."
 ---
 Reglamento municipal 92
 Reglamento de organización y funcionamiento del Comité Cantonal de Deportes y Recreación de la Municipalidad de Garabito

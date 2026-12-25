@@ -3,13 +3,17 @@ numero: "Reglamento municipal 70 (21/09/2010)"
 nombre: "Reglamento de sesiones, acuerdos y votaciones"
 materia: "municipal"
 canton: "Bagaces"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "3 de 3"
 fecha_version: "08/05/2018"
 ente_emisor: "Municipalidad de Bagaces"
 fecha_norma: "21/09/2010"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=69231&param2=112427&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "La derogó expresamente el artículo 49 del Reglamento de sesiones, orden, dirección, debates y votaciones aprobado el 16 de setiembre de 2026 (sesión 181), con efecto desde su publicación."
 ---
 Reglamento municipal 70
 Reglamento de sesiones, acuerdos y votaciones

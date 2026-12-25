@@ -10,6 +10,9 @@ ente_emisor: "Instituto de Fomento y Asesoría Municipal"
 fecha_norma: "20/04/2016"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=81658&param2=104230&param3=1"
 descargado: "2026-12-25"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto de esta reforma integral está también en la ficha de la norma original (reglamento de 1997), y hay un reglamento posterior sobre la misma Junta Directiva, de 2020."
 ---
 Reglamento 4379
 Reforma Integral Reglamento de la Junta Directiva Instituto de Fomento y Asesoría Municipal

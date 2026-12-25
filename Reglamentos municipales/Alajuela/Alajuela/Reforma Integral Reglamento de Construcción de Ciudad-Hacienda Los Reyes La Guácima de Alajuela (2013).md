@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Alajuela"
 fecha_norma: "09/09/2013"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=77670&param2=97479&param3=1"
 descargado: "2026-12-25"
+vigencia_revisada: "vigente, texto repetido en dos fichas"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El texto de esta reforma integral está también en la ficha de la norma original (reglamento de 1976), que SINALEVI mantiene al día."
 ---
 Reglamento municipal 37
 Reforma Integral Reglamento de Construcción de Ciudad-Hacienda Los Reyes La Guácima de Alajuela

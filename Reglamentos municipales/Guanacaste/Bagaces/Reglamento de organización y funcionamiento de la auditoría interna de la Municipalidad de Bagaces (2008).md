@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (20/02/2008)"
 nombre: "Reglamento de organización y funcionamiento de la auditoría interna de la Municipalidad de Bagaces"
 materia: "municipal"
 canton: "Bagaces"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "20/02/2008"
 ente_emisor: "Municipalidad de Bagaces"
 fecha_norma: "20/02/2008"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=63826&param2=73697&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "La derogó expresamente el artículo 89 del Reglamento de organización y funcionamiento de la auditoría interna aprobado el 1 de setiembre de 2026 (sesión 177), con efecto desde su publicación."
 ---
 Reglamento municipal 0
 Reglamento de organización y funcionamiento de la auditoría interna de la Municipalidad de Bagaces

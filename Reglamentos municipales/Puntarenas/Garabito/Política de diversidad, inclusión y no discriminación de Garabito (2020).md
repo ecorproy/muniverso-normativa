@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Garabito"
 fecha_norma: "21/09/2020"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=92710&param2=122830&param3=1"
 descargado: "2026-12-25"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El mismo texto figura en otra ficha con fecha del 21 de diciembre de 2020; esta es la del 21 de setiembre de 2020."
 ---
 Reglamento municipal 21
 Política de diversidad, inclusión y no discriminación de Garabito

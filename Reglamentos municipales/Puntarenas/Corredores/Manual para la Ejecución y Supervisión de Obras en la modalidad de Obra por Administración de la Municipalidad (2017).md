@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Corredores"
 fecha_norma: "09/03/2017"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=84478&param2=108985&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, texto repetido en dos fichas"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "SINALEVI registra dos veces este manual, con la misma fecha (9 de marzo de 2017)."
 ---
 Reglamento municipal 29
 Manual para la Ejecución y Supervisión de Obras en la modalidad de Obra por Administración de la Municipalidad de Corredores
