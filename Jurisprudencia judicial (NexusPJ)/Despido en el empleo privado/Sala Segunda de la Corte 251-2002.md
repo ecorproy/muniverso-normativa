@@ -9,11 +9,17 @@ expediente: "950008610213LA"
 clase: ""
 resultado: "De Fondo"
 redactor: "Bernardo Van Der Laat Echeverría"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Abandono del trabajo (abandono de labores), Desobediencia"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0005-821987"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "El abandono de media jornada sin apercibimiento previo ni perjuicio probado no justifica el despido; el patrono no puede alegar en juicio otras faltas."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "Niega los daños y perjuicios del artículo 82 del Código de Trabajo."
 ---
 # Resolución N.° 251-2002 — Sala Segunda de la Corte
 

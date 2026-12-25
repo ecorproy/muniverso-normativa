@@ -9,11 +9,16 @@ expediente: "070004330166LA"
 clase: "Proceso de riesgo del trabajo"
 resultado: "De Fondo"
 redactor: "Alberto Juárez Gutiérrez"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Abandono del trabajo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-478865"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "Ausentarse una tarde después de avisar con anticipación, cuando el patrono pudo suplir a la trabajadora, no justifica el despido."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 102-2010 — Tribunal de Trabajo Sección I
 

@@ -9,11 +9,17 @@ expediente: "993001980337LA"
 clase: ""
 resultado: "De Fondo"
 redactor: "Jorge Hernán Rojas Sánchez"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Abandono del trabajo (abandono de labores), Empleado de confianza, Horas extra, Jornada laboral de doce horas (artículo 143 del Código de Trabajo)"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0005-821627"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "Sin apercibimiento previo no se configura el despido por abandono; pero si el hecho se probó, no proceden los daños y perjuicios del artículo 82."
+considerando_ratio: "IV y V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "La reincidencia debe ocurrir en los tres meses siguientes al primer abandono."
 ---
 # Resolución N.° 760-2001 — Sala Segunda de la Corte
 

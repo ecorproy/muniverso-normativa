@@ -9,11 +9,17 @@ expediente: "033000890389LA"
 clase: "Proceso ordinario"
 resultado: "De Fondo"
 redactor: "Julia Varela Araya"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Despido injustificado, Abandono del trabajo, Horas extra, Carga de la prueba en materia laboral"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-326393"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Jornada y horas extra en el empleo privado"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "Las horas extra se calculan con el salario percibido en cada momento de la relación laboral, no con el promedio del último semestre."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "También mantiene que el despido por abandono fue injustificado por falta de apercibimiento."
 ---
 # Resolución N.° 912-2005 — Sala Segunda de la Corte
 

@@ -9,11 +9,17 @@ expediente: "003000640341LA"
 clase: ""
 resultado: "De Fondo"
 redactor: "Óscar Bejarano Coto"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Abandono del trabajo (abandono de labores)"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0005-823222"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "Abandonar el trabajo y volver ebria es falta que exige apercibimiento previo por esa conducta, si la labor no implica un peligro."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "Trabajadora de cocina. Niega los daños y perjuicios del artículo 82 del Código de Trabajo, porque la falta se probó."
 ---
 # Resolución N.° 6-2002 — Sala Segunda de la Corte
 

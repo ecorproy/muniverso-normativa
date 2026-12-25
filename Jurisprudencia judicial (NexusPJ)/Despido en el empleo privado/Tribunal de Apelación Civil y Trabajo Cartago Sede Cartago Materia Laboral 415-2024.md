@@ -9,11 +9,17 @@ expediente: "230002861001LA"
 clase: "Proceso ordinario laboral"
 resultado: "De Fondo"
 redactor: "Magaly Salas Alvarez"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Abandono del trabajo, Despido injustificado"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1265005"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "El abandono de funciones de gravedad media no justifica el despido; pero como la falta se probó, no procede la indemnización del artículo 82."
+considerando_ratio: "Sin precisar"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "El archivo trae primero el «Por tanto» del juzgado; vale el del Tribunal."
 ---
 # Resolución N.° 415-2024 — Tribunal de Apelación Civil y Trabajo Cartago Sede Cartago Materia Laboral
 

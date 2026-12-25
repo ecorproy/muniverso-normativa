@@ -9,11 +9,17 @@ expediente: "190017730505LA"
 clase: "Proceso ordinario laboral"
 resultado: "De Fondo"
 redactor: "Brenda Caridad Vargas"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Despido justificado, Abandono del trabajo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1041991"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Con lugar"
+ratio: "Dejar llamadas abiertas para dedicar el tiempo a otras actividades, después de una amonestación, justifica el despido sin responsabilidad patronal."
+considerando_ratio: "VI"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "Acoge la apelación de la empresa y rechaza la de la trabajadora."
 ---
 # Resolución N.° 225-2021 — Tribunal de Apelación Civil y Trabajo Heredia Sede Heredia Materia Laboral
 

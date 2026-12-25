@@ -9,11 +9,17 @@ expediente: "970016920166LA"
 clase: "Proceso ordinario laboral"
 resultado: "De Fondo"
 redactor: "Bernardo Van Der Laat Echeverría"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Despido injustificado, Abandono del trabajo, Persona trabajadora, Alcoholismo y drogadicción de la persona trabajadora"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-167953"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Potestad disciplinaria en el empleo público"
+sentido_del_fallo: "Con lugar"
+ratio: "Ausentarse y volver ebrio son faltas leves de un misceláneo que exigen apercibimiento previo; despedirlo viola el principio de proporcionalidad."
+considerando_ratio: "III y IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "Confirma la reinstalación. Demandada: Caja Costarricense de Seguro Social."
 ---
 # Resolución N.° 946-2000 — Sala Segunda de la Corte
 

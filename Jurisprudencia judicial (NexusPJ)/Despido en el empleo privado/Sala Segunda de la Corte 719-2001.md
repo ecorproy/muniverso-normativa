@@ -9,11 +9,16 @@ expediente: "003003330641LA"
 clase: ""
 resultado: "De Fondo"
 redactor: "Zarella María Villanueva Monge"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Abandono del trabajo (abandono de labores)"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0005-823208"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Sin lugar"
+ratio: "El abandono definitivo del trabajo sin justificación equivale a una renuncia; no puede exigirse al patrono que pruebe una causa de despido."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 719-2001 — Sala Segunda de la Corte
 

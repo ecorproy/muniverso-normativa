@@ -9,11 +9,17 @@ expediente: "043007170468LA"
 clase: ""
 resultado: "De Fondo"
 redactor: "Bernardo Van Der Laat Echeverría"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Despido justificado por abandono del trabajo, Despido justificado por falta grave a obligaciones contractuales, Prueba testimonial"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0005-824206"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Sin lugar"
+ratio: "Se justifica el despido de quien deja el trabajo antes de la hora sin cumplir su tarea, causa un atraso en la producción y arranca la hoja que lo informaba."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "El abandono por sí solo no configuró la causal; agravó las otras faltas."
 ---
 # Resolución N.° 121-2007 — Sala Segunda de la Corte
 

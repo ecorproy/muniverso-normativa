@@ -9,11 +9,16 @@ expediente: "003005650641LA"
 clase: ""
 resultado: "De Fondo"
 redactor: "Zarella María Villanueva Monge"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Abandono del trabajo (abandono de labores)"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0005-822192"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Sin lugar"
+ratio: "No abandona el trabajo quien se retira de buena fe porque su superior le pidió irse y volver después; hay despido injustificado."
+considerando_ratio: "Sin precisar"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 370-2002 — Sala Segunda de la Corte
 

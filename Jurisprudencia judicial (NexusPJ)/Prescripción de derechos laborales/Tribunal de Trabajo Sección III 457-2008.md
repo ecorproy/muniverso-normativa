@@ -9,11 +9,17 @@ expediente: "900007340213LA"
 clase: "Proceso ordinario laboral"
 resultado: "De Fondo"
 redactor: "Luis Fdo. Salazar Alvarado"
-materia: "Por clasificar (búsqueda: Laboral - irrenunciabilidad)"
+materia: "Laboral (irrenunciabilidad)"
 descriptores: "Derechos laborales"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-422015"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Prescripción de derechos laborales"
+sentido_del_fallo: "Con lugar"
+ratio: "El derecho a reajustar la pensión prescribe conforme al artículo 607 del Código de Trabajo si el reclamo se presenta fuera de plazo."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "También podría ubicarse en «Pensiones y jubilaciones». Demandado: el Estado. Artículo 607 según la numeración de entonces."
 ---
 # Resolución N.° 457-2008 — Tribunal de Trabajo Sección III
 

@@ -9,11 +9,16 @@ expediente: "973000260217LA"
 clase: ""
 resultado: "De Fondo"
 redactor: "José J. Soto Chavarría"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Abandono del trabajo (abandono de labores), Guarda"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0005-820587"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "El guarda que sale de la empresa durante su turno de noche sin permiso válido comete falta grave y no tiene derecho a preaviso ni a cesantía."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 609-2000 — Sala Segunda de la Corte
 

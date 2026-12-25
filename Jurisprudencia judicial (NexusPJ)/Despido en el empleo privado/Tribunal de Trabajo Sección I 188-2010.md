@@ -9,11 +9,17 @@ expediente: "083000070242LA"
 clase: "Proceso ordinario laboral"
 resultado: "De Fondo"
 redactor: "Luis Fdo. Salazar Alvarado"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Abandono del trabajo, Despido justificado"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-485385"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Sin lugar"
+ratio: "Despedir por ausencias ya amonestadas no viola el non bis in idem, pero debe hacerse dentro del mes posterior a la última falta."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "El despido quedó injustificado: pasó más de un mes (art. 603 del Código de Trabajo, numeración de entonces)."
 ---
 # Resolución N.° 188-2010 — Tribunal de Trabajo Sección I
 

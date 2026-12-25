@@ -9,11 +9,16 @@ expediente: "150009261178LA"
 clase: "Proceso ordinario"
 resultado: "De Fondo"
 redactor: "Julia Varela Araya"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Abandono del trabajo, Carga de la prueba en materia laboral, Despido justificado"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-847851"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Sin lugar"
+ratio: "La carta de despido no prueba la falta: el testigo que solo conoce los hechos por documentos no demuestra que el trabajador usó el celular en horas laborales."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 1113-2018 — Sala Segunda de la Corte
 

@@ -9,11 +9,17 @@ expediente: "130026061178LA"
 clase: "Proceso ordinario"
 resultado: ""
 redactor: "Susana Campos Cabezas"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Despido justificado, Abandono del trabajo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-893584"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "Se justifica el despido por no seguir los procedimientos si hubo amonestaciones previas, aunque el patrono no demuestre un perjuicio."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "Solo revoca la condena en costas."
 ---
 # Resolución N.° 82-2018 — Tribunal de Apelación de Trabajo del II Circuito Judicial de San José
 

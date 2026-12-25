@@ -9,11 +9,16 @@ expediente: "050003710643LA"
 clase: ""
 resultado: "De Fondo"
 redactor: "Julia Varela Araya"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Carta de despido, Proporcionalidad entre falta y despido"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0005-820437"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Con lugar"
+ratio: "La falta de un solo día no justifica el despido: la sanción debe ser proporcional a la gravedad de la falta."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 193-2008 — Sala Segunda de la Corte
 

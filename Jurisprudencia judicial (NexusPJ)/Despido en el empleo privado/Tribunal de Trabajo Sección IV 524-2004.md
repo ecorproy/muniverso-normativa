@@ -9,11 +9,16 @@ expediente: "020000950166LA"
 clase: "Proceso ordinario laboral"
 resultado: "De Fondo"
 redactor: "Nelson Rodríguez Jiménez"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Despido, Abandono del trabajo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-290092"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Sin lugar"
+ratio: "El apercibimiento de seis meses antes no sirve para despedir por abandono: la reincidencia debe ocurrir dentro de los tres meses siguientes."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 524-2004 — Tribunal de Trabajo Sección IV
 

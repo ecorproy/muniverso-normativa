@@ -9,11 +9,17 @@ expediente: "003000130461LA"
 clase: "Proceso ordinario laboral"
 resultado: "De Fondo"
 redactor: "Eva María Camacho Vargas"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Despido justificado, Abandono del trabajo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-268504"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Con lugar"
+ratio: "El abandono colectivo de labores que impide a la empresa cumplir una entrega de fruta justifica el despido sin responsabilidad patronal."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "Decisión de mayoría, con voto salvado de dos magistradas. También podría ubicarse en «Huelga y conflictos colectivos»: la empresa alegó un paro ilegal."
 ---
 # Resolución N.° 228-2004 — Sala Segunda de la Corte
 

@@ -9,11 +9,17 @@ expediente: "023002430641LA"
 clase: "Proceso ordinario laboral"
 resultado: "De Fondo"
 redactor: "Julia Varela Araya"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Despido injustificado, Persona trabajadora, Abandono del trabajo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-260946"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Sin lugar"
+ratio: "Enviar chistes por el correo de la empresa no justifica el despido si los recibieron pocas personas y no se prueba la intención de difundirlos."
+considerando_ratio: "Sin precisar"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "Decisión de mayoría, con voto salvado: dos integrantes estimaron falta grave y negaron la expectativa de intimidad en ese correo. El archivo trae varios «Por tanto»; vale el de mayoría, que confirma."
 ---
 # Resolución N.° 797-2003 — Sala Segunda de la Corte
 

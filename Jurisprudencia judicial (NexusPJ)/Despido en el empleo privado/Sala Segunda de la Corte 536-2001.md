@@ -9,11 +9,17 @@ expediente: "980028340166LA"
 clase: "Proceso ordinario laboral"
 resultado: "De Fondo"
 redactor: "Zarella María Villanueva Monge"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Abandono del trabajo, Despido injustificado"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-171022"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Sin lugar"
+ratio: "El abandono del trabajo durante la jornada solo es causal de despido si antes hubo apercibimiento por la misma conducta."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "Decisión de mayoría, con voto salvado en cuanto a los daños y perjuicios del artículo 82 del Código de Trabajo. El abandono fue de diecisiete minutos."
 ---
 # Resolución N.° 536-2001 — Sala Segunda de la Corte
 

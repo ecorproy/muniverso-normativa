@@ -9,11 +9,16 @@ expediente: "983000030418LA"
 clase: ""
 resultado: "De Fondo"
 redactor: "Bernardo Van Der Laat Echeverría"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Abandono del trabajo (abandono de labores), Trabajador del mar"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0005-819752"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Sin lugar"
+ratio: "No hay despido, sino abandono de labores, si el marinero no se presentó a la salida del barco y así consta en la bitácora."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 99-2000 — Sala Segunda de la Corte
 

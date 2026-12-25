@@ -9,11 +9,16 @@ expediente: "973000650197LA"
 clase: ""
 resultado: "De Fondo"
 redactor: "Rogelio Ramos Valverde"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Abandono del trabajo (abandono de labores)"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0005-820388"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "Incurre en abandono del trabajo quien comunica su incapacidad en forma tardía, dos semanas después; no tiene derecho a preaviso ni a cesantía."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 568-2000 — Sala Segunda de la Corte
 

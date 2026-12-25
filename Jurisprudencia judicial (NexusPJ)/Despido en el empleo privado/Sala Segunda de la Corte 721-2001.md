@@ -9,11 +9,17 @@ expediente: "980043980166LA"
 clase: "Proceso ordinario laboral"
 resultado: "De Fondo"
 redactor: "Alvaro Fernández Silva"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Despido injustificado, Abandono del trabajo, Daños y perjuicios en materia laboral"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-179960"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Sin lugar"
+ratio: "El patrono debe probar los días exactos de las faltas; el escrito que él mismo envió al Ministerio de Trabajo no las demuestra."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "Decisión de mayoría, con voto salvado en cuanto a los daños y perjuicios del artículo 82 del Código de Trabajo."
 ---
 # Resolución N.° 721-2001 — Sala Segunda de la Corte
 

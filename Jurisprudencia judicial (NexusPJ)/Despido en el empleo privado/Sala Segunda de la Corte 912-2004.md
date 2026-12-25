@@ -9,11 +9,17 @@ expediente: "030004100641LA"
 clase: "Proceso ordinario"
 resultado: "De Fondo"
 redactor: "Zarella María Villanueva Monge"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Abandono del trabajo, Despido injustificado, Carga de la prueba en materia laboral"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-289611"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "No es razonable suponer que un trabajador renuncie a diez años de antigüedad; en ese caso no puede exigírsele que pruebe el despido."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "Niega los daños y perjuicios del artículo 82, porque el patrono no le atribuyó una falta."
 ---
 # Resolución N.° 912-2004 — Sala Segunda de la Corte
 

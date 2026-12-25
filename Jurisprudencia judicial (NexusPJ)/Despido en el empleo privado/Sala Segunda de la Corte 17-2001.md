@@ -9,11 +9,17 @@ expediente: "993000610295LA"
 clase: ""
 resultado: "De Fondo"
 redactor: "Zarella María Villanueva Monge"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Abandono del trabajo (abandono de labores), No se demostró causal de despido"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0005-821170"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Sin lugar"
+ratio: "Expulsar del taller al trabajador por una discusión de palabra, sin antecedentes de irrespeto, es un despido injustificado y no un abandono del trabajo."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "Decisión de mayoría, con voto salvado: dos integrantes estimaron que hubo abandono. El archivo trae los dos «Por tanto»; vale el primero."
 ---
 # Resolución N.° 17-2001 — Sala Segunda de la Corte
 

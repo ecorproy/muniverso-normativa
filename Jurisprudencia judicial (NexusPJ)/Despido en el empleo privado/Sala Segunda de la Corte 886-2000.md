@@ -9,11 +9,16 @@ expediente: "993000940289LA"
 clase: "Proceso ordinario laboral"
 resultado: "De Fondo"
 redactor: "Bernardo Van Der Laat Echeverría"
-materia: "Por clasificar (búsqueda: Laboral - abandono de trabajo)"
+materia: "Laboral (abandono de trabajo)"
 descriptores: "Horas extra, Abandono del trabajo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-167464"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Despido en el empleo privado"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "El abandono del trabajo que causa graves perjuicios al patrono justifica el despido sin apercibimiento previo, por el artículo 81 inciso l)."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
 ---
 # Resolución N.° 886-2000 — Sala Segunda de la Corte
 
