@@ -2,6 +2,12 @@
 
 Sentencias de otros países, ordenadas por ratio decidendi: la carpeta es la razón que decidió el caso y la ficha la resume en `ratio`. El país está en `pais`; cada carpeta con nombre de país conserva el índice de sus sentencias.
 
+## Acciones colectivas - comunicaciones con los miembros del grupo
+
+| Sentencia | País | Fecha | Resultado | Ratio |
+|---|---|---|---|---|
+| [In re Meta AI Glasses Litigation (N.D. Cal. 2026)](Acciones%20colectivas%20-%20comunicaciones%20con%20los%20miembros%20del%20grupo/In%20re%20Meta%20AI%20Glasses%20Litigation%20%28N.D.%20Cal.%202026%29.md) | Estados Unidos | 2026-12-21 | Con lugar parcial: ordena un aviso correctivo | Con una acción colectiva en curso, avisar a los usuarios de una opción que puede afectar lo que se litiga, sin mencionar el pleito, exige un aviso correctivo (Regla 23(d)). |
+
 ## Acoso entre vecinos
 
 | Sentencia | País | Fecha | Resultado | Ratio |

@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**19.271 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**19.272 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -22,7 +22,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
 | **Jurisprudencia penal juvenil (Tribunal de Apelación)/** | 1 | Una sentencia reunida para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
 | **Jurisprudencia interamericana (Corte IDH)/** | 2 | Sentencias y opiniones consultivas de la Corte Interamericana de Derechos Humanos, en la carpeta de su ratio decidendi. |
-| **Jurisprudencia comparada/** | 27 | Sentencias de otros países, en la carpeta de su ratio decidendi; el país está en la ficha. |
+| **Jurisprudencia comparada/** | 28 | Sentencias de otros países, en la carpeta de su ratio decidendi; el país está en la ficha. |
 | **Práctica administrativa (Municipalidad de Escazú)/** | 329 | Criterios y proyectos de la Asesoría Jurídica de Escazú, anonimizados; no entran al catálogo de la app. |
 | **Índices de precios para reajuste (2018-2026)/** | 22 | Series de índices oficiales (tablas y CSV) para el reajuste y la revisión de precios. |
 | **Documentos de contexto/** | 9 | Circulares, mociones y otros documentos de apoyo. |
