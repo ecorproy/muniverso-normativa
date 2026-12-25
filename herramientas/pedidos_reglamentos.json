@@ -1,55 +1,5 @@
 [
  {
-  "norma": "98122",
-  "version": "133283",
-  "numero": "188",
-  "nombre": "Reglamento de comercio al aire libre",
-  "fecha": "09/08/2022",
-  "emisor": "Municipalidad de Orotina",
-  "provincia": "Alajuela",
-  "carpeta": "Orotina"
- },
- {
-  "norma": "108371",
-  "version": "153189",
-  "numero": "165",
-  "nombre": "Reglamento municipal para la gestión integral de residuos sólidos",
-  "fecha": "11/03/2026",
-  "emisor": "Municipalidad de San Ramón",
-  "provincia": "Alajuela",
-  "carpeta": "San Ramón"
- },
- {
-  "norma": "77588",
-  "version": "97340",
-  "numero": "301",
-  "nombre": "Reforma integral Reglamento de la Policía Municipal",
-  "fecha": "06/05/2014",
-  "emisor": "Municipalidad de Cartago",
-  "provincia": "Cartago",
-  "carpeta": "Cartago"
- },
- {
-  "norma": "108447",
-  "version": "153329",
-  "numero": "0",
-  "nombre": "Reglamento para el otorgamiento de incentivos por pronto pago y exoneraciones del Concejo Municipal",
-  "fecha": "14/12/2026",
-  "emisor": "Concejo Municipal de Distrito de Tucurrique",
-  "provincia": "Cartago",
-  "carpeta": "Concejo Municipal de Distrito de Tucurrique"
- },
- {
-  "norma": "30620",
-  "version": "32331",
-  "numero": "38",
-  "nombre": "Reglamento para Uso, Control y Mantenimiento Vehículos Municipales",
-  "fecha": "19/10/1998",
-  "emisor": "Municipalidad de El Guarco",
-  "provincia": "Cartago",
-  "carpeta": "El Guarco"
- },
- {
   "norma": "42257",
   "version": "44545",
   "numero": "132",
@@ -57,197 +7,9 @@
   "fecha": "02/03/2000",
   "emisor": "Municipalidad de Oreamuno",
   "provincia": "Cartago",
-  "carpeta": "Oreamuno"
- },
- {
-  "norma": "69308",
-  "version": "84277",
-  "numero": "0",
-  "nombre": "Reglamento General para Licencias Municipales en Telecomunicaciones",
-  "fecha": "16/12/2010",
-  "emisor": "Federación Metropolitana de Municipalidades de San José",
-  "provincia": "Entes intermunicipales",
-  "carpeta": "Federación Metropolitana de Municipalidades (FEMETROM)"
- },
- {
-  "norma": "70724",
-  "version": "86379",
-  "numero": "0",
-  "nombre": "Reglamento General para Licencias Municipales en Telecomunicaciones",
-  "fecha": "05/07/2011",
-  "emisor": "Federación Metropolitana de Municipalidades",
-  "provincia": "Entes intermunicipales",
-  "carpeta": "Federación Metropolitana de Municipalidades (FEMETROM)"
- },
- {
-  "norma": "70022",
-  "version": "84361",
-  "numero": "0",
-  "nombre": "Reglamento General para Licencias Municipales en Telecomunicaciones",
-  "fecha": "05/04/2011",
-  "emisor": "Federación Metropolitana de Municipalidades",
-  "provincia": "Entes intermunicipales",
-  "carpeta": "Federación Metropolitana de Municipalidades (FEMETROM)"
- },
- {
-  "norma": "69672",
-  "version": "83809",
-  "numero": "0",
-  "nombre": "Reglamento General para Licencias Municipales en Telecomunicaciones",
-  "fecha": "21/02/2011",
-  "emisor": "Federación Metropolitana de Municipalidades",
-  "provincia": "Entes intermunicipales",
-  "carpeta": "Federación Metropolitana de Municipalidades (FEMETROM)"
- },
- {
-  "norma": "91525",
-  "version": "120873",
-  "numero": "167",
-  "nombre": "Reglamento municipal para la valorización de los Residuos Sólidos Municipales",
-  "fecha": "13/05/2020",
-  "emisor": "Federación Metropolitana de Municipalidades",
-  "provincia": "Entes intermunicipales",
-  "carpeta": "Federación Metropolitana de Municipalidades (FEMETROM)"
- },
- {
-  "norma": "99305",
-  "version": "135739",
-  "numero": "0",
-  "nombre": "Reglamento de comercio al aire libre",
-  "fecha": "28/04/2023",
-  "emisor": "Municipalidad de Bagaces",
-  "provincia": "Guanacaste",
-  "carpeta": "Bagaces"
- },
- {
-  "norma": "92130",
-  "version": "121881",
-  "numero": "0",
-  "nombre": "Reglamento municipal de obra menor y mantenimiento",
-  "fecha": "08/08/2020",
-  "emisor": "Municipalidad de Barva",
-  "provincia": "Heredia",
-  "carpeta": "Barva"
- },
- {
-  "norma": "97983",
-  "version": "132972",
-  "numero": "122-A",
-  "nombre": "Reglamento de comercio sobre ruedas",
-  "fecha": "21/09/2022",
-  "emisor": "Municipalidad de Talamanca",
-  "provincia": "Limón",
-  "carpeta": "Talamanca"
- },
- {
-  "norma": "99106",
-  "version": "135327",
-  "numero": "145",
-  "nombre": "Reglamento de comercio al aire libre",
-  "fecha": "01/03/2023",
-  "emisor": "Municipalidad de Talamanca",
-  "provincia": "Limón",
-  "carpeta": "Talamanca"
- },
- {
-  "norma": "98945",
-  "version": "135051",
-  "numero": "147",
-  "nombre": "Reglamento de comercio al aire libre",
-  "fecha": "20/02/2023",
-  "emisor": "Municipalidad de Garabito",
-  "provincia": "Puntarenas",
-  "carpeta": "Garabito"
- },
- {
-  "norma": "91079",
-  "version": "120175",
-  "numero": "296",
-  "nombre": "Reglamento de Distinciones Honoríficas",
-  "fecha": "31/03/2020",
-  "emisor": "Concejo Municipal de Distrito de Monteverde",
-  "provincia": "Puntarenas",
-  "carpeta": "Monteverde"
- },
- {
-  "norma": "44567",
-  "version": "46986",
-  "numero": "169",
-  "nombre": "Reglamento de Zonificación de Playa Espadilla (para la modificación propuesta del Plan Regulador)",
-  "fecha": "07/07/2000",
-  "emisor": "Municipalidad de Quepos",
-  "provincia": "Puntarenas",
-  "carpeta": "Quepos"
- },
- {
-  "norma": "67094",
-  "version": "79373",
-  "numero": "1",
-  "nombre": "Manual de Operaciones para las Comisiones de Festejos Populares",
-  "fecha": "15/12/2009",
-  "emisor": "Municipalidad de Quepos",
-  "provincia": "Puntarenas",
-  "carpeta": "Quepos"
- },
- {
-  "norma": "103028",
-  "version": "142797",
-  "numero": "48",
-  "nombre": "Reglamento de comercio sobre ruedas",
-  "fecha": "28/11/2023",
-  "emisor": "Municipalidad de Acosta",
-  "provincia": "San José",
-  "carpeta": "Acosta"
- },
- {
-  "norma": "66083",
-  "version": "77557",
-  "numero": "15",
-  "nombre": "Manual de operaciones para las comisiones de festejos populares",
-  "fecha": "21/07/2009",
-  "emisor": "Municipalidad de Curridabat",
-  "provincia": "San José",
-  "carpeta": "Curridabat"
- },
- {
-  "norma": "65131",
-  "version": "75988",
-  "numero": "0",
-  "nombre": "Manual de requisitos y presentación de solicitudes para permisos de construcción",
-  "fecha": "24/03/2009",
-  "emisor": "Municipalidad de Escazú",
-  "provincia": "San José",
-  "carpeta": "Escazú"
- },
- {
-  "norma": "91593",
-  "version": "121014",
-  "numero": "22",
-  "nombre": "Reforma integral Reglamento de Caja Chica",
-  "fecha": "01/06/2020",
-  "emisor": "Municipalidad de Goicoechea",
-  "provincia": "San José",
-  "carpeta": "Goicoechea"
- },
- {
-  "norma": "106618",
-  "version": "150602",
-  "numero": "90",
-  "nombre": "Reglamento a la Ley Especial para el comercio sobre ruedas",
-  "fecha": "21/01/2026",
-  "emisor": "Municipalidad de Mora",
-  "provincia": "San José",
-  "carpeta": "Mora"
- },
- {
-  "norma": "99575",
-  "version": "136222",
-  "numero": "229",
-  "nombre": "Reglamento para el comercio al aire libre",
-  "fecha": "01/06/2023",
-  "emisor": "Municipalidad de Puriscal",
-  "provincia": "San José",
-  "carpeta": "Puriscal"
+  "carpeta": "Oreamuno",
+  "intentos": 1,
+  "ultimo": "texto vacío"
  },
  {
   "norma": "14092",
@@ -257,7 +19,9 @@
   "fecha": "08/02/2000",
   "emisor": "Municipalidad de Tibás",
   "provincia": "San José",
-  "carpeta": "Tibás"
+  "carpeta": "Tibás",
+  "intentos": 1,
+  "ultimo": "la versión es anterior a la fecha pedida: el identificador es de otra norma"
  },
  {
   "norma": "28504",
@@ -267,26 +31,8 @@
   "fecha": "08/02/2000",
   "emisor": "Municipalidad de Tibás",
   "provincia": "San José",
-  "carpeta": "Tibás"
- },
- {
-  "norma": "106692",
-  "version": "150405",
-  "numero": "9",
-  "nombre": "Protocolo de entendimiento y delegación de funciones entre la Alcaldía y la Primera Vicealcaldía (2024-2028)",
-  "fecha": "25/02/2026",
-  "emisor": "Municipalidad de Turrubares",
-  "provincia": "San José",
-  "carpeta": "Turrubares"
- },
- {
-  "norma": "52657",
-  "version": "",
-  "numero": "0",
-  "nombre": "Regulación sobre los egresos de la Municipalidad de Pérez Zeledón sin Autorización Previa del Concejo Municipal",
-  "fecha": "10/07/1998",
-  "emisor": "Municipalidad de Pérez Zeledón",
-  "provincia": "San José",
-  "carpeta": "Pérez Zeledón"
+  "carpeta": "Tibás",
+  "intentos": 1,
+  "ultimo": "la versión es anterior a la fecha pedida: el identificador es de otra norma"
  }
 ]
