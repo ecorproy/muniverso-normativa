@@ -28,7 +28,7 @@ Total: 29 (22 dictámenes y 7 opiniones jurídicas). Descargados el 24 de noviem
 | [C-317-2014](<../14 Ordenamiento territorial y urbanismo/Dictamen C-317-2014.md>) | 03/10/2014 | art. 5; art. 9 |  |
 | [C-130-2017](../08%20Tributaci%C3%B3n%20municipal/Impuesto%20de%20patentes/Dictamen%20C-130-2017.md) | 12/06/2017 | Toda la Norma |  |
 | [OJ-016-2018](../25%20Sector%20el%C3%A9ctrico/Generaci%C3%B3n,%20concesiones%20y%20tarifas/Opini%C3%B3n%20jur%C3%ADdica%20OJ-016-2018.md) | 25/01/2018 | art. 8 |  |
-| [C-236-2018](<../08 Tributación municipal/Dictamen C-236-2018.md>) | 19/09/2018 | Toda la Norma |  |
+| [C-236-2018](../08%20Tributaci%C3%B3n%20municipal/Impuesto%20de%20patentes/Dictamen%20C-236-2018.md) | 19/09/2018 | Toda la Norma |  |
 | [C-294-2018](../08%20Tributaci%C3%B3n%20municipal/Impuesto%20de%20patentes/Dictamen%20C-294-2018.md) | 22/11/2018 | Toda la Norma |  |
 | [OJ-030-2019](../04%20Organizaci%C3%B3n%20administrativa/Competencias%20y%20%C3%B3rganos%20internos%20de%20entes%20p%C3%BAblicos/Opini%C3%B3n%20jur%C3%ADdica%20OJ-030-2019.md) | 29/04/2019 | art. 1; art. 8; art. 10; art. 15 |  |
 | [C-158-2020](<../22 Empleo público (Ley Marco y Ley de Salarios)/Dictamen C-158-2020.md>) | 30/04/2020 | art. 1; art. 3; art. 5 |  |
