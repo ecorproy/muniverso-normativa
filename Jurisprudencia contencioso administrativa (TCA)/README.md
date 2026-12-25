@@ -9,7 +9,7 @@ Total: 0 · actualizado 2026-12-25
 
 ## Sentencias ordenadas por ratio decidendi
 
-2490 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
+2497 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
 
 ### Acceso a la información pública (2)
 
@@ -2191,6 +2191,18 @@ Total: 0 · actualizado 2026-12-25
 | [TCA Sección III 7902-1998](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%207902-1998.md) | 1998-05-29 | Heredia | Sin lugar | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 5000-1996](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%205000-1996.md) | 1996-03-08 | Matina | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 4328-1995](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%204328-1995.md) | 1995-09-22 | Belén | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
+
+### Por clasificar (7)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [TCA 4756-2026](Por%20clasificar/TCA%204756-2026.md) | 2026-07-17 | Quepos | Con lugar (se acoge) |  |
+| [TCA Sección III 362-2019](Por%20clasificar/TCA%20Sección%20III%20362-2019.md) | 2019-07-18 | Curridabat | Inadmisible |  |
+| [TCA 748-2019](Por%20clasificar/TCA%20748-2019.md) | 2019-05-06 | Tibás | Inadmisible |  |
+| [TCA Sección III 234-2012](Por%20clasificar/TCA%20Sección%20III%20234-2012.md) | 2012-06-15 | Mora | Mal elevado |  |
+| [TCA Sección III 2218-2010](Por%20clasificar/TCA%20Sección%20III%202218-2010.md) | 2010-06-10 | San José | Mal elevado |  |
+| [TCA Sección II 404-2005](Por%20clasificar/TCA%20Sección%20II%20404-2005.md) | 2005-08-31 | Grecia | Con lugar (se acoge) |  |
+| [TCA Sección II 57-2005](Por%20clasificar/TCA%20Sección%20II%2057-2005.md) | 2005-02-09 | Montes de Oca | Rechazo de plano |  |
 
 ### Potestad disciplinaria en el empleo público (31)
 
