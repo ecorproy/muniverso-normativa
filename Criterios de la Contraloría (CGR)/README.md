@@ -4,6 +4,20 @@ Oficios y resoluciones de la CGR (potestad consultiva, art. 29 de la Ley Orgáni
 
 Esta carpeta entra en la app desde Muniverso 1.1.4, en la pestaña «Contraloría y Hacienda» de la jurisprudencia, separada de los dictámenes de la PGR.
 
+## Carpetas por punto jurídico
+
+Los criterios leídos pasan de «Criterios y pronunciamientos» a la subcarpeta de su punto jurídico, con la misma numeración de materias que usa la PGR («10 Contratación pública/Refrendo de contratos», por ejemplo). Así, un tema se busca en la misma carpeta en las dos colecciones. «Criterios y pronunciamientos» sigue siendo la entrada de la carga automática y conserva lo que aún no se ha leído.
+
+La ficha de cada criterio clasificado agrega:
+
+| Campo | Contenido |
+|---|---|
+| `punto_juridico` | subcarpeta |
+| `sentido_del_criterio` | `Emite criterio`, `Atiende en parte`, `No atiende el fondo` u `Opinión sobre proyecto de ley` |
+| `ratio` | regla que resuelve la consulta |
+| `considerando_ratio` | dónde está en el oficio |
+| `clasificacion_duda` | consultante, norma aplicada, límites y criterios relacionados |
+
 ## Campo `clase` en «Criterios y pronunciamientos»
 
 La carga automática trae todo lo que la CGR publica como criterio, no solo los criterios de fondo. Para distinguirlos sin borrar nada, la ficha de cada oficio de «Criterios y pronunciamientos» lleva el campo `clase`:
