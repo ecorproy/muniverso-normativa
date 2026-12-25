@@ -112,7 +112,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - 07 Presupuesto municipal: 661
 - 08 Tributación municipal: 208
 - 09 Contabilidad, tesorería y patrimonio: 336
-- 10 Contratación pública: 859
+- 10 Contratación pública: 1.067
 - 11 Empleo público municipal: 326
 - 12 Servicios municipales: 81
 - 13 Gestión ambiental: 31
@@ -128,7 +128,6 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 49
 - 25 Sector eléctrico: 8
 - Auditoría interna: 12
-- Contratación pública: 208
 
 ### Jurisprudencia contencioso administrativa (TCA)
 
