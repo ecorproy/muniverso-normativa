@@ -9,7 +9,7 @@ expediente: "100009891027CA"
 clase: "Apelación Municipal"
 redactor: "Hubert Fernández Argüello"
 materia: "Municipal (Apelación contra actos del alcalde)"
-serie: "Por clasificar"
+serie: "Competencia del jerarca impropio - reclamos de daños"
 resultado: "Mal elevado"
 municipalidad: "San José"
 descriptores: "Recurso jerárquico impropio, Tribunal Contencioso Administrativo"
@@ -17,7 +17,11 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-484453"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Empleo público municipal"
-
+sentido_del_fallo: "Mal elevado"
+ratio: "El jerarca impropio solo controla la legalidad del acto; no resuelve reclamos de dinero, que pueden plantearse directamente en la vía judicial."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "El reclamo nació de un despido; el Tribunal no lo rechazó por ser materia laboral."
 ---
 # Resolución N.° 2218-2010 — Tribunal Contencioso Administrativo Sección III
 

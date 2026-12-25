@@ -9,7 +9,7 @@ expediente: "050000700161CA"
 clase: "Recurso de apelación"
 redactor: "Cristina Víquez Cerdas"
 materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Por clasificar"
+serie: "Mercados municipales - arrendamiento y tarifas"
 resultado: "Con lugar (se acoge)"
 municipalidad: "Grecia"
 descriptores: "Mercado municipal, Alquiler municipal, Competencia contencioso administrativa, Fijación de alquiler municipal, Tribunal Contencioso Administrativo"
@@ -17,7 +17,11 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-316699"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Servicios municipales; Concejo Municipal; Contabilidad, tesorería y patrimonio; Alcaldía; Veto y recursos contra acuerdos"
-
+sentido_del_fallo: "Con lugar: anula lo impugnado"
+ratio: "Es nulo el aumento del alquiler del mercado si la Comisión Recalificadora se integró mal y el acuerdo no motiva el porcentaje fijado."
+considerando_ratio: "Sin precisar"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "Arts. 1 y 2 de la Ley 7027. El Concejo agregó a la comisión una síndica y al abogado municipal."
 ---
 # Resolución N.° 404-2005 — Tribunal Contencioso Administrativo Sección II
 

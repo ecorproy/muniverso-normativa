@@ -314,7 +314,7 @@ Total: 0 · actualizado 2026-12-25
 | [TCA Sección III 845-2002](Actos%20no%20recurribles%20-%20de%20trámite,%20preparatorios%20o%20de%20ejecución/TCA%20Sección%20III%20845-2002.md) | 2002-10-11 | Santa Cruz | Sin lugar | El acuerdo suspende la solicitud hasta que informe una comisión: es de trámite y no admite apelación. |
 | [TCA Sección III 986-2001](Actos%20no%20recurribles%20-%20de%20trámite,%20preparatorios%20o%20de%20ejecución/TCA%20Sección%20III%20986-2001.md) | 2001-11-30 | Grecia | Mal elevado o mal admitido | El acuerdo que abre el procedimiento por construir sin licencia (art. 93 de la Ley de Construcciones) es de trámite y no tiene recurso. |
 
-### Actos no recurribles - presupuestarios (16)
+### Actos no recurribles - presupuestarios (17)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -334,6 +334,7 @@ Total: 0 · actualizado 2026-12-25
 | [TCA Sección III 288-2011](Actos%20no%20recurribles%20-%20presupuestarios/TCA%20Sección%20III%20288-2011.md) | 2011-08-12 | Montes de Oro | Sin lugar | El acuerdo presupuestario que debe aprobar la Contraloría no admite veto. |
 | [TCA Sección II 346-2006](Actos%20no%20recurribles%20-%20presupuestarios/TCA%20Sección%20II%20346-2006.md) | 2006-08-11 | Heredia | Mal elevado o mal admitido | El acuerdo presupuestario no tiene apelación municipal. |
 | [TCA Sección III 247-2005](Actos%20no%20recurribles%20-%20presupuestarios/TCA%20Sección%20III%20247-2005.md) | 2005-08-05 | Carrillo | Sin lugar | El acuerdo sobre ejecución presupuestaria, que debe aprobar la Contraloría, no admite veto. |
+| [TCA Sección II 57-2005](Actos%20no%20recurribles%20-%20presupuestarios/TCA%20Sección%20II%2057-2005.md) | 2005-02-09 | Montes de Oca | Rechazo de plano | El acuerdo que aprueba el presupuesto y el plan operativo anual ligado a él no admite apelación ante el jerarca impropio. |
 
 ### Actos no recurribles - reglamentarios o de alcance general (35)
 
@@ -375,7 +376,7 @@ Total: 0 · actualizado 2026-12-25
 | [TCA Sección III 364-2008](Actos%20no%20recurribles%20-%20reglamentarios%20o%20de%20alcance%20general/TCA%20Sección%20III%20364-2008.md) | 2008-06-05 | Belén | Mal elevado o mal admitido | El transitorio de un reglamento es una norma y no tiene recurso en esta vía (art. 154 d del Código Municipal). |
 | [TCA Sección I 462-2006](Actos%20no%20recurribles%20-%20reglamentarios%20o%20de%20alcance%20general/TCA%20Sección%20I%20462-2006.md) | 2006-10-18 | Tibás | Con lugar | El acuerdo que aprueba un reglamento no tiene recurso de revisión: el Concejo no podía revocarlo por esa vía. |
 
-### Agotamiento de la vía administrativa y caducidad de la acción (19)
+### Agotamiento de la vía administrativa y caducidad de la acción (20)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -389,6 +390,7 @@ Total: 0 · actualizado 2026-12-25
 | [TCA 2136-2019](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%202136-2019.md) | 2019-11-25 | Curridabat | Inadmisible | La demanda contra el despido es inadmisible: no se probó haber agotado la vía con la apelación ante el tribunal de trabajo. |
 | [TCA 1930-2019](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%201930-2019.md) | 2019-10-22 | Curridabat | Inadmisible | El pago del reajuste es un acto de efecto instantáneo: la Municipalidad pidió la lesividad después del año y la acción caducó. |
 | [TCA 1093-2019](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%201093-2019.md) | 2019-06-26 | Carrillo | Inadmisible | La actora no agotó la vía: no apeló el despido ante el juzgado de trabajo, que es el jerarca impropio en esa materia. |
+| [TCA 748-2019](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%20748-2019.md) | 2019-05-06 | Tibás | Inadmisible | Si el jerarca impropio declaró inadmisible la apelación, no se agotó la vía administrativa; la demanda municipal también es inadmisible. |
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 68-2015](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2068-2015.md) | 2015-06-18 | Pérez Zeledón | Con lugar: casa y reenvía | Si la resolución del recurso confirma el acto, la demanda puede dirigirse contra uno u otro, también cuando agotar la vía es obligatorio (art. 33 del CPCA). |
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 79-2014](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2079-2014.md) | 2014-09-04 | Montes de Oca | Sin lugar | La sanción de suspensión es de efecto instantáneo: la acción caduca al año, y la falta de respuesta a los recursos produce silencio negativo, no efectos continuados. |
 | [TCA Sección III 215-2012](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%20Sección%20III%20215-2012.md) | 2012-05-31 | San José | Archivo o rechazo por falta de interés actual | Otra sección ya eximió de agotar la vía y conoció del mismo acto: el recurso pierde objeto. |
@@ -1263,7 +1265,7 @@ Total: 0 · actualizado 2026-12-25
 | [TCA Sección III 5070-1996](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%205070-1996.md) | 1996-03-21 | Puntarenas | Sin lugar | El aumento del alquiler del mercado se rige por un procedimiento especial y no admite apelación ante el jerarca impropio. |
 | [TCA Sección III 5068-1996](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%205068-1996.md) | 1996-03-21 | Puntarenas | Sin lugar | El aumento del alquiler del mercado se rige por un procedimiento especial y no admite apelación ante el jerarca impropio. |
 
-### Competencia del jerarca impropio - reclamos de daños (31)
+### Competencia del jerarca impropio - reclamos de daños (33)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -1290,10 +1292,12 @@ Total: 0 · actualizado 2026-12-25
 | [TCA Sección III 516-2013](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%20516-2013.md) | 2013-12-11 | Curridabat | Inadmisible | El reclamo de daños y perjuicios es materia civil de hacienda: no requiere agotar la vía ante el jerarca impropio. |
 | [TCA Sección III 435-2013](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%20435-2013.md) | 2013-10-29 | San Rafael | Inadmisible | El reclamo de daños y perjuicios es materia civil de hacienda: no requiere agotar la vía ante el jerarca impropio. |
 | [TCA Sección III 232-2013](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%20232-2013.md) | 2013-06-13 | San José | Mal elevado o mal admitido | El reclamo de daños y perjuicios es materia civil de hacienda: no requiere agotar la vía ante el jerarca impropio. |
+| [TCA Sección III 234-2012](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%20234-2012.md) | 2012-06-15 | Mora | Mal elevado | El jerarca impropio no revisa actuaciones materiales ni ordena reparar daños; en esos casos no hace falta agotar la vía administrativa. |
 | [TCA Sección III 151-2012](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%20151-2012.md) | 2012-04-27 | Mora | Mal elevado o mal admitido | El reclamo de daños contra la Municipalidad no se decide en la jerarquía impropia: puede acudirse directamente a la vía judicial. |
 | [TCA Sección III 59-2012](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%2059-2012.md) | 2012-02-17 | Mora | Mal elevado o mal admitido | El reclamo de daños y perjuicios es materia civil de hacienda: no requiere agotar la vía ante el jerarca impropio. |
 | [TCA Sección III 277-2011](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%20277-2011.md) | 2011-07-29 | Aserrí | Mal elevado o mal admitido | El reclamo exige debate y prueba ajenos al control de legalidad: puede ir directo a la vía judicial. |
 | [TCA Sección III 2794-2010](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%202794-2010.md) | 2010-07-29 | Alajuela | Sin lugar | El reclamo de daños contra la Municipalidad no se decide en la jerarquía impropia: puede acudirse directamente a la vía judicial. |
+| [TCA Sección III 2218-2010](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%202218-2010.md) | 2010-06-10 | San José | Mal elevado | El jerarca impropio solo controla la legalidad del acto; no resuelve reclamos de dinero, que pueden plantearse directamente en la vía judicial. |
 | [TCA Sección III 1981-2010](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%201981-2010.md) | 2010-05-24 | Pococí | Sin lugar | El reclamo de daños contra la Municipalidad no se decide en la jerarquía impropia: puede acudirse directamente a la vía judicial. |
 | [TCA Sección III 1269-2010](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%201269-2010.md) | 2010-04-08 | San Pablo | Rechazo de plano | El reclamo de daños y perjuicios es materia civil de hacienda: no requiere agotar la vía ante el jerarca impropio. |
 | [TCA Sección III 270-2009](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%20270-2009.md) | 2009-02-20 | Santo Domingo | Sin lugar | El reclamo de daños contra la Municipalidad no se decide en la jerarquía impropia: puede acudirse directamente a la vía judicial. |
@@ -1901,7 +1905,7 @@ Total: 0 · actualizado 2026-12-25
 |---|---|---|---|---|
 | [TCA 3989-2026](Legitimación%20en%20procesos%20judiciales/TCA%203989-2026.md) | 2026-06-17 | San Carlos | Sin lugar | La empresa integrante de un consorcio no puede demandar sola por derechos del contrato sin poder de las demás. |
 
-### Legitimación para recurrir (38)
+### Legitimación para recurrir (39)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -1921,6 +1925,7 @@ Total: 0 · actualizado 2026-12-25
 | [TCA Sección III 472-2019](Legitimación%20para%20recurrir/TCA%20Sección%20III%20472-2019.md) | 2019-09-19 | Osa | Inadmisible | Quien apeló a nombre de la empresa no acreditó su representación, pese a la prevención. |
 | [TCA Sección III 426-2019](Legitimación%20para%20recurrir/TCA%20Sección%20III%20426-2019.md) | 2019-08-30 | Quepos | Inadmisible | La alcaldesa no puede usar la revocatoria y la apelación contra acuerdos del Concejo: su medio de impugnación es el veto. |
 | [TCA Sección III 389-2019](Legitimación%20para%20recurrir/TCA%20Sección%20III%20389-2019.md) | 2019-07-31 | Tibás | Sin lugar | El comité cantonal de deportes, como órgano subordinado, no puede apelar los acuerdos del Concejo. |
+| [TCA Sección III 362-2019](Legitimación%20para%20recurrir/TCA%20Sección%20III%20362-2019.md) | 2019-07-18 | Curridabat | Inadmisible | No puede apelar un convenio municipal quien no es parte de él ni demuestra que le causa un perjuicio. |
 | [TCA Sección III 318-2019](Legitimación%20para%20recurrir/TCA%20Sección%20III%20318-2019.md) | 2019-06-26 | Paquera | Inadmisible | Quien apeló a nombre de la empresa no acreditó su representación, pese a la prevención. |
 | [TCA Sección III 315-2019](Legitimación%20para%20recurrir/TCA%20Sección%20III%20315-2019.md) | 2019-06-24 | Corredores | Inadmisible | Quien apeló a nombre de la empresa no acreditó su representación, pese a la prevención. |
 | [TCA Sección III 313-2019](Legitimación%20para%20recurrir/TCA%20Sección%20III%20313-2019.md) | 2019-06-24 | Curridabat | Inadmisible | Solo quien presentó el recurso original puede acudir al per saltum. |
@@ -2071,7 +2076,7 @@ Total: 0 · actualizado 2026-12-25
 | [TCA Sección I 295-2008](Medidas%20cautelares%20en%20procesos%20judiciales/TCA%20Sección%20I%20295-2008.md) | 2008-10-30 |  | Rechaza la medida cautelar | El juez no puede suspender por esta vía un proceso que tramita otro despacho: se pide allí y según la ley lo permita. |
 | [TCA Sección I 155-2001](Medidas%20cautelares%20en%20procesos%20judiciales/TCA%20Sección%20I%20155-2001.md) | 2001-06-08 | Montes de Oca | Otorga la medida cautelar | Un acuerdo municipal vigente declara pública la vía: procede quitar el portón que impide el paso. |
 
-### Mercados municipales - arrendamiento y tarifas (19)
+### Mercados municipales - arrendamiento y tarifas (20)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -2092,6 +2097,7 @@ Total: 0 · actualizado 2026-12-25
 | [TCA Sección III 322-2011](Mercados%20municipales%20-%20arrendamiento%20y%20tarifas/TCA%20Sección%20III%20322-2011.md) | 2011-09-09 | San Ramón | Sin lugar | El aumento del alquiler del mercado siguió el procedimiento de la Ley 7027 y se apoyó en un estudio técnico: es conforme a derecho. |
 | [TCA Sección III 246-2011](Mercados%20municipales%20-%20arrendamiento%20y%20tarifas/TCA%20Sección%20III%20246-2011.md) | 2011-06-30 | Puntarenas | Sin lugar | El titular había cedido la explotación del local del mercado y el contrato se extinguió: no quedan derechos que transmitir a los herederos. |
 | [TCA Sección III 319-2005](Mercados%20municipales%20-%20arrendamiento%20y%20tarifas/TCA%20Sección%20III%20319-2005.md) | 2005-09-30 | San Carlos | Sin lugar | La fijación del alquiler del mercado equivale a materia tributaria, y el porcentaje de aumento no se discute en esta vía. |
+| [TCA Sección II 404-2005](Mercados%20municipales%20-%20arrendamiento%20y%20tarifas/TCA%20Sección%20II%20404-2005.md) | 2005-08-31 | Grecia | Con lugar: anula lo impugnado | Es nulo el aumento del alquiler del mercado si la Comisión Recalificadora se integró mal y el acuerdo no motiva el porcentaje fijado. |
 | [TCA Sección III 129-2001](Mercados%20municipales%20-%20arrendamiento%20y%20tarifas/TCA%20Sección%20III%20129-2001.md) | 2001-02-16 | San José | Sin lugar | La cesión del local del mercado sin autorización municipal carece de valor y permite resolver el contrato. |
 | [TCA Sección III 33-2001](Mercados%20municipales%20-%20arrendamiento%20y%20tarifas/TCA%20Sección%20III%2033-2001.md) | 2001-01-19 | Pérez Zeledón | Sin lugar | La base para calcular el alquiler del mercado se discute en la vía judicial, y no hubo indefensión: recurrieron en tiempo y con abogado. |
 
@@ -2191,18 +2197,6 @@ Total: 0 · actualizado 2026-12-25
 | [TCA Sección III 7902-1998](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%207902-1998.md) | 1998-05-29 | Heredia | Sin lugar | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 5000-1996](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%205000-1996.md) | 1996-03-08 | Matina | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 4328-1995](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%204328-1995.md) | 1995-09-22 | Belén | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
-
-### Por clasificar (7)
-
-| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
-|---|---|---|---|---|
-| [TCA 4756-2026](Por%20clasificar/TCA%204756-2026.md) | 2026-07-17 | Quepos | Con lugar (se acoge) |  |
-| [TCA Sección III 362-2019](Por%20clasificar/TCA%20Sección%20III%20362-2019.md) | 2019-07-18 | Curridabat | Inadmisible |  |
-| [TCA 748-2019](Por%20clasificar/TCA%20748-2019.md) | 2019-05-06 | Tibás | Inadmisible |  |
-| [TCA Sección III 234-2012](Por%20clasificar/TCA%20Sección%20III%20234-2012.md) | 2012-06-15 | Mora | Mal elevado |  |
-| [TCA Sección III 2218-2010](Por%20clasificar/TCA%20Sección%20III%202218-2010.md) | 2010-06-10 | San José | Mal elevado |  |
-| [TCA Sección II 404-2005](Por%20clasificar/TCA%20Sección%20II%20404-2005.md) | 2005-08-31 | Grecia | Con lugar (se acoge) |  |
-| [TCA Sección II 57-2005](Por%20clasificar/TCA%20Sección%20II%2057-2005.md) | 2005-02-09 | Montes de Oca | Rechazo de plano |  |
 
 ### Potestad disciplinaria en el empleo público (31)
 
@@ -2682,11 +2676,12 @@ Total: 0 · actualizado 2026-12-25
 | [TCA Sección III 3634-1995](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%203634-1995.md) | 1995-01-20 | Tibás | Mal elevado o mal admitido | Lo resuelto por el Ejecutivo Municipal se apela primero ante el Concejo: el recurso fue mal admitido. |
 | [TCA Sección III 3624-1995](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%203624-1995.md) | 1995-01-20 | Palmares | Mal elevado o mal admitido | La apelación por inadmisión contra actos del Ejecutivo Municipal la resuelve el Concejo, su superior. |
 
-### Tributos municipales - cobro, prescripción y sanciones (46)
+### Tributos municipales - cobro, prescripción y sanciones (47)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
 | [TCA 6964-2026](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/TCA%206964-2026.md) | 2026-09-30 | Desamparados | Sin lugar | La patente se debe en el cantón donde está el establecimiento, aunque la actividad se proyecte fuera de sus límites. |
+| [TCA 4756-2026](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/TCA%204756-2026.md) | 2026-07-17 | Quepos | Sin lugar | La actividad agrícola no paga patente, pero vender la cosecha con fin de lucro sí; el productor solo queda exento si la ley lo dice de forma expresa. |
 | [TCA 7758-2025](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/TCA%207758-2025.md) | 2025-07-31 | Escazú | Sin lugar | La empresa no probó que no ejerciera actividad lucrativa en Escazú ni que pagara la patente en otro cantón. |
 | [TCA 4283-2025](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/TCA%204283-2025.md) | 2025-05-07 | Escazú | Sin lugar | La gestión de cobro interrumpió la prescripción de los períodos que se mantienen. |
 | [TCA 1581-2025](Tributos%20municipales%20-%20cobro,%20prescripción%20y%20sanciones/TCA%201581-2025.md) | 2025-02-21 | San Ramón | Con lugar: anula lo impugnado | El inmueble se dedica al culto: está exento del impuesto sobre bienes inmuebles. |

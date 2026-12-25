@@ -9,7 +9,7 @@ expediente: "190038691027CA"
 clase: "Recurso de apelación"
 redactor: "Jennifer Arroyo Chacon"
 materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+serie: "Legitimación para recurrir"
 resultado: "Inadmisible"
 municipalidad: "Curridabat"
 descriptores: "Régimen impugnativo en materia municipal, Recurso jerárquico impropio, Legitimación en el proceso contencioso administrativo"
@@ -17,7 +17,11 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-930228"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Concejo Municipal"
-
+sentido_del_fallo: "Inadmisible"
+ratio: "No puede apelar un convenio municipal quien no es parte de él ni demuestra que le causa un perjuicio."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "Segunda razón: el recurso no alegó motivos de legalidad. Convenio entre el MOPT y Curridabat sobre mobiliario urbano."
 ---
 # Resolución N.° 362-2019 — Tribunal Contencioso Administrativo Sección III
 

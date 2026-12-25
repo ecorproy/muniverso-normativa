@@ -9,7 +9,7 @@ expediente: "110031021027CA"
 clase: "Apelación Municipal"
 redactor: "Elías Baltodano Gómez"
 materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+serie: "Competencia del jerarca impropio - reclamos de daños"
 resultado: "Mal elevado"
 municipalidad: "Mora"
 descriptores: "Recurso jerárquico impropio, Tribunal Contencioso Administrativo"
@@ -17,7 +17,11 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-603153"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Alcaldía"
-
+sentido_del_fallo: "Mal elevado"
+ratio: "El jerarca impropio no revisa actuaciones materiales ni ordena reparar daños; en esos casos no hace falta agotar la vía administrativa."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "El encabezado señala a la Municipalidad de Mora, pero el texto atribuye el acto al Alcalde de San José; no se confirmó cuál es correcta."
 ---
 # Resolución N.° 234-2012 — Tribunal Contencioso Administrativo Sección III
 

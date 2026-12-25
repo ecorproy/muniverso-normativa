@@ -9,7 +9,7 @@ expediente: "040004460161CA"
 clase: "Proceso contencioso administrativo"
 redactor: "Sonia Ferrero Aymerich"
 materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Por clasificar"
+serie: "Actos no recurribles - presupuestarios"
 resultado: "Rechazo de plano"
 municipalidad: "Montes de Oca"
 descriptores: "Apelación de acuerdo municipal, Recurso jerárquico impropio, Principio constitucional de razonabilidad"
@@ -17,7 +17,11 @@ enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-297699"
 descargado: "2026-12-25"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Control interno, probidad y transparencia"
-
+sentido_del_fallo: "Rechazo de plano"
+ratio: "El acuerdo que aprueba el presupuesto y el plan operativo anual ligado a él no admite apelación ante el jerarca impropio."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-25"
+clasificacion_duda: "Art. 154 inciso d) del Código Municipal, numeración de entonces. Cita la 4072-95 de la Sala Constitucional."
 ---
 # Resolución N.° 57-2005 — Tribunal Contencioso Administrativo Sección II
 
