@@ -2,14 +2,16 @@
 numero: "Reglamento municipal 49 (28/06/2025)"
 nombre: "Reglamento de sesiones y funcionamiento del Concejo Municipal de Puerto Jiménez"
 materia: "municipal"
-canton: "Jiménez"
+canton: "Puerto Jiménez"
 estado: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "28/06/2025"
-ente_emisor: "Municipalidad de Jiménez"
+ente_emisor: "Municipalidad de Puerto Jiménez"
 fecha_norma: "28/06/2025"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=104961&param2=147066&param3=1"
 descargado: "2026-11-16"
+clasificacion: "Por municipalidad que dictó el acto, lectura del 2026-12-25"
+clasificacion_nota: "SINALEVI la registra como de Municipalidad de Jiménez; el texto aprobado es de Municipalidad de Puerto Jiménez."
 ---
 Reglamento municipal 49
 Reglamento de sesiones y funcionamiento del Concejo Municipal de Puerto Jiménez

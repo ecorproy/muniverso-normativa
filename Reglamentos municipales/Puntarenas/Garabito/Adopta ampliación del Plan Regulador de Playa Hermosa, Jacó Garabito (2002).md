@@ -2,14 +2,16 @@
 numero: "Reglamento municipal 26 (30/10/2002)"
 nombre: "Adopta ampliación del Plan Regulador de Playa Hermosa, Jacó Garabito"
 materia: "municipal"
-canton: "Tilarán"
+canton: "Garabito"
 estado: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "30/10/2002"
-ente_emisor: "Municipalidad de Tilarán"
+ente_emisor: "Municipalidad de Garabito"
 fecha_norma: "30/10/2002"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=50155&param2=53804&param3=1"
 descargado: "2026-11-16"
+clasificacion: "Por municipalidad que dictó el acto, lectura del 2026-12-25"
+clasificacion_nota: "SINALEVI la registra como de Municipalidad de Tilarán; el texto aprobado es de Municipalidad de Garabito."
 ---
 Reglamento municipal 26
 Adopta ampliación del Plan Regulador de Playa Hermosa, Jacó Garabito

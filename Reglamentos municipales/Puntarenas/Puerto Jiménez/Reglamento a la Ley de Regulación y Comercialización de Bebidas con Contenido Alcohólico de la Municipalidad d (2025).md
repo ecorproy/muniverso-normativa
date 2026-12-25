@@ -2,14 +2,16 @@
 numero: "Reglamento municipal 41-B (03/05/2025)"
 nombre: "Reglamento a la Ley de Regulación y Comercialización de Bebidas con Contenido Alcohólico de la Municipalidad de Puerto Jiménez"
 materia: "municipal"
-canton: "Jiménez"
+canton: "Puerto Jiménez"
 estado: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "03/05/2025"
-ente_emisor: "Municipalidad de Jiménez"
+ente_emisor: "Municipalidad de Puerto Jiménez"
 fecha_norma: "03/05/2025"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=104808&param2=146844&param3=1"
 descargado: "2026-11-16"
+clasificacion: "Por municipalidad que dictó el acto, lectura del 2026-12-25"
+clasificacion_nota: "SINALEVI la registra como de Municipalidad de Jiménez; el texto aprobado es de Municipalidad de Puerto Jiménez."
 ---
 Reglamento municipal 41
 Reglamento a la Ley de Regulación y Comercialización de Bebidas con Contenido Alcohólico de la Municipalidad de Puerto Jiménez

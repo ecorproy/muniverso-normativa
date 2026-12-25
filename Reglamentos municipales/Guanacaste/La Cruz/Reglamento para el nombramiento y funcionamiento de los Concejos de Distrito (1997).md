@@ -2,14 +2,16 @@
 numero: "Reglamento municipal 0 (07/10/1997)"
 nombre: "Reglamento para el nombramiento y funcionamiento de los Concejos de Distrito"
 materia: "municipal"
-canton: "Santa Cruz"
+canton: "La Cruz"
 estado: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "07/10/1997"
-ente_emisor: "Municipalidad de Santa Cruz"
+ente_emisor: "Municipalidad de La Cruz"
 fecha_norma: "07/10/1997"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=69008&param2=82713&param3=1"
 descargado: "2026-11-16"
+clasificacion: "Por municipalidad que dictó el acto, lectura del 2026-12-25"
+clasificacion_nota: "SINALEVI la registra como de Municipalidad de Santa Cruz; el texto aprobado es de Municipalidad de La Cruz."
 ---
 Reglamento municipal 0
 Reglamento para el nombramiento y funcionamiento de los Concejos de Distrito

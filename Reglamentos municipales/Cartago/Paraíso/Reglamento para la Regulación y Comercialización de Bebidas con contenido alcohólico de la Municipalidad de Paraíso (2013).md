@@ -2,14 +2,16 @@
 numero: "Reglamento municipal 216 (12/02/2013)"
 nombre: "Reglamento para la Regulación y Comercialización de Bebidas con contenido alcohólico de la Municipalidad de Paraíso"
 materia: "municipal"
-canton: "Federación Metropolitana de Municipalidades (FEMETROM)"
+canton: "Paraíso"
 estado: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "12/02/2013"
-ente_emisor: "Federación Metropolitana de Municipalidades"
+ente_emisor: "Municipalidad de Paraíso"
 fecha_norma: "12/02/2013"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=74347&param2=91879&param3=1"
 descargado: "2026-11-20"
+clasificacion: "Por municipalidad que dictó el acto, lectura del 2026-12-25"
+clasificacion_nota: "SINALEVI la registra como de Federación Metropolitana de Municipalidades. El texto cierra con la aprobación conjunta de los Concejos de Aserrí, Cervantes, Oreamuno, Guatuso y Paraíso; el acuerdo que se publica es el del Concejo de Paraíso."
 ---
 Reglamento municipal 216
 Reglamento para la Regulación y Comercialización de Bebidas con contenido alcohólico de la Municipalidad de Paraíso

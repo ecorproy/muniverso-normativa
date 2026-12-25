@@ -44,6 +44,22 @@ def destino(emisor, mapa, cantones):
     return None
 
 
+def dictada_por(texto, carpeta, cantones):
+    """SINALEVI registra a veces un reglamento a nombre de otra municipalidad (los de Puerto Jiménez, como de Jiménez).
+    Devuelve (provincia, carpeta, ente) si el encabezado del texto es de otra municipalidad y la registrada no aparece
+    en él; None si coincide o si no se puede decidir con certeza."""
+    t = norm(texto)
+    corto = {re.sub(r"^concejo municipal (?:de|del) distrito (?:de )?", "", k): v for k, v in cantones.items()}
+    corto = {re.sub(r" de heredia$", "", k): v for k, v in corto.items()}
+    nombres = "|".join(re.escape(k) for k in sorted(corto, key=len, reverse=True))
+    m = re.search(r"\b(?:municipalidad|concejo municipal(?: de distrito)?)(?: de(?:l)?)?(?: canton)?(?: central)?(?: de)? (" + nombres + r")\b", t[:1200])
+    if not m or corto[m.group(1)][1] == carpeta: return None
+    propio = re.sub(r" de heredia$", "", re.sub(r"^concejo municipal (?:de|del) distrito (?:de )?", "", norm(carpeta)))
+    if re.search(r"\b" + re.escape(propio) + r"\b", re.sub(r"\b" + re.escape(m.group(1)) + r"\b", " ", t)): return None
+    prov, otra = corto[m.group(1)]
+    return prov, otra, otra if otra.startswith("Concejo Municipal") else f"Municipalidad de {otra}"
+
+
 def archivo(nombre, fecha, prov, carpeta):
     base = re.sub(r'[\\/:*?"<>|\x00-\x1f]', "_", re.sub(r"\s+", " ", nombre)).strip(" .")[:150] or "Reglamento"
     anio = (fecha or "")[-4:]

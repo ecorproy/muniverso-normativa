@@ -2,14 +2,16 @@
 numero: "Reglamento municipal 0 (23/05/2022)"
 nombre: "Reglamento interno de funcionamiento de la contraloría de servicio de la Municipalidad de Esparza"
 materia: "municipal"
-canton: "Escazú"
+canton: "Esparza"
 estado: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "23/05/2022"
-ente_emisor: "Municipalidad de Escazú"
+ente_emisor: "Municipalidad de Esparza"
 fecha_norma: "23/05/2022"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=97009&param2=130388&param3=1"
 descargado: "2026-11-16"
+clasificacion: "Por municipalidad que dictó el acto, lectura del 2026-12-25"
+clasificacion_nota: "SINALEVI la registra como de Municipalidad de Escazú; el texto aprobado es de Municipalidad de Esparza."
 ---
 Reglamento municipal 0
 Reglamento interno de funcionamiento de la contraloría de servicio de la Municipalidad de Esparza

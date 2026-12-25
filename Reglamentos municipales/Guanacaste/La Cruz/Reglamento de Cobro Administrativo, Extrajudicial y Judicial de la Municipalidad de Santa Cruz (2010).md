@@ -2,14 +2,16 @@
 numero: "Reglamento municipal 17 (23/11/2010)"
 nombre: "Reglamento de Cobro Administrativo, Extrajudicial y Judicial de la Municipalidad de Santa Cruz"
 materia: "municipal"
-canton: "Santa Cruz"
+canton: "La Cruz"
 estado: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "23/11/2010"
-ente_emisor: "Municipalidad de Santa Cruz"
+ente_emisor: "Municipalidad de La Cruz"
 fecha_norma: "23/11/2010"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=69671&param2=83811&param3=1"
 descargado: "2026-11-16"
+clasificacion: "Por municipalidad que dictó el acto, lectura del 2026-12-25"
+clasificacion_nota: "SINALEVI la registra como de Municipalidad de Santa Cruz. El título de SINALEVI dice Santa Cruz; el texto aprobado es de la Municipalidad de La Cruz (sesión extraordinaria 17-2010). El reglamento de cobro de Santa Cruz es el del 27 de julio de 2016."
 ---
 Reglamento municipal 17
 Reglamento de Cobro Administrativo, Extrajudicial y Judicial de la Municipalidad de Santa Cruz

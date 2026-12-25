@@ -7,7 +7,7 @@ import json, os, sys, time
 from datetime import date
 sys.path.insert(0, os.path.dirname(__file__))
 from descargar_normas import descargar, limpiar, sin_texto, corresponde  # noqa: E402
-from reglamentos_comun import REFORMA, RAIZ, inventario, archivo  # noqa: E402
+from reglamentos_comun import REFORMA, RAIZ, inventario, archivo, dictada_por  # noqa: E402
 
 PEDIDOS = os.path.join(RAIZ, "herramientas", "pedidos_reglamentos.json")
 INFORME = os.path.join(RAIZ, "herramientas", "ultimo_pedido_reglamentos.md")
@@ -23,12 +23,15 @@ def bajar(pg, p, ids):
     if not corresponde(p["nombre"], d["vista"]): return False, "el texto descargado no corresponde al nombre pedido"
     if d["derogada"]: return None, "descartada: SINALEVI la marca derogada"
     q = lambda s: str(s or "").replace('"', "'")
+    otra = dictada_por(p["nombre"] + " " + limpiar(d["vista"]), p["carpeta"], inventario()[2]) if p["provincia"] != "Entes intermunicipales" else None
+    nota = f'SINALEVI la registra como de {q(p["emisor"])}; el texto aprobado es de {otra[2]}.' if otra else ""
+    if otra: p = dict(p, provincia=otra[0], carpeta=otra[1], emisor=otra[2])
     ruta = archivo(p["nombre"], p["fecha"], p["provincia"], p["carpeta"])
     canton = p["carpeta"]
     fm = ["---", f'numero: "Reglamento municipal {q(p["numero"])} ({p["fecha"]})"', f'nombre: "{q(p["nombre"])}"', 'materia: "municipal"',
           f'canton: "{q(canton)}"', f'estado: "{"vigente" if d["ficha_ok"] else "no indicado"}"', f'version_sinalevi: "{d["version"]}"',
           f'fecha_version: "{d["fecha_version"]}"', f'ente_emisor: "{q(p["emisor"])}"', f'fecha_norma: "{p["fecha"]}"', f'enlace: "{d["url"]}"',
-          f'descargado: "{date.today().isoformat()}"', "---", ""]
+          f'descargado: "{date.today().isoformat()}"', *([f'clasificacion_nota: "{nota}"'] if nota else []), "---", ""]
     notas = ("\n\n## Notas de SINALEVI sobre vigencia\n\n" + "\n".join(
         f"- {('Artículo ' + n['a']) if n['a'] else 'Nota general'}: {n['t']}" for n in d["notas"])) if d["notas"] else ""
     with open(ruta, "w", encoding="utf-8") as fh:

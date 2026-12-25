@@ -2,14 +2,16 @@
 numero: "Reglamento municipal 41-E (03/05/2025)"
 nombre: "Reglamento de gastos de viaje, transporte, kilometraje y otros fines aplicables a los funcionarios de la Municipalidad de Puerto Jiménez"
 materia: "municipal"
-canton: "Jiménez"
+canton: "Puerto Jiménez"
 estado: "vigente"
 version_sinalevi: "2 de 2"
 fecha_version: "17/01/2026"
-ente_emisor: "Municipalidad de Jiménez"
+ente_emisor: "Municipalidad de Puerto Jiménez"
 fecha_norma: "03/05/2025"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=104811&param2=149736&param3=1"
 descargado: "2026-11-16"
+clasificacion: "Por municipalidad que dictó el acto, lectura del 2026-12-25"
+clasificacion_nota: "SINALEVI la registra como de Municipalidad de Jiménez; el texto aprobado es de Municipalidad de Puerto Jiménez."
 ---
 Reglamento municipal 41
 Reglamento de gastos de viaje, transporte, kilometraje y otros fines aplicables a los funcionarios de la Municipalidad de Puerto Jiménez

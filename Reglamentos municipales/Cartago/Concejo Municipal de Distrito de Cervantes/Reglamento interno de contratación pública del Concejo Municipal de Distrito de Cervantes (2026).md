@@ -2,14 +2,16 @@
 numero: "Reglamento municipal 0 (09/11/2026)"
 nombre: "Reglamento interno de contratación pública del Concejo Municipal de Distrito de Cervantes"
 materia: "municipal"
-canton: "Concejo Municipal de Distrito de Lepanto"
+canton: "Concejo Municipal de Distrito de Cervantes"
 estado: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "09/11/2026"
-ente_emisor: "Concejo Municipal de Distrito de Lepanto"
+ente_emisor: "Concejo Municipal de Distrito de Cervantes"
 fecha_norma: "09/11/2026"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=108241&param2=153008&param3=1"
 descargado: "2026-11-16"
+clasificacion: "Por municipalidad que dictó el acto, lectura del 2026-12-25"
+clasificacion_nota: "SINALEVI la registra como de Concejo Municipal de Distrito de Lepanto; el texto aprobado es de Concejo Municipal de Distrito de Cervantes."
 ---
 Reglamento municipal 0
 Reglamento interno de contratación pública del Concejo Municipal de Distrito de Cervantes

@@ -2,6 +2,7 @@
 numero: "Reglamento municipal 76 (14/10/2025)"
 nombre: "Reforma Integral Plan Regulador de la Municipalidad de Escazú"
 materia: "municipal"
+canton: "Escazú"
 estado: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "14/10/2025"

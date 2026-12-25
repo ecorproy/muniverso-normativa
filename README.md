@@ -64,14 +64,14 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ### Reglamentos municipales
 
-- Alajuela: 773
-- Cartago: 560
+- Alajuela: 772
+- Cartago: 556
 - Entes intermunicipales: 114
-- Guanacaste: 527
+- Guanacaste: 526
 - Heredia: 604
-- Limón: 359
-- Puntarenas: 757
-- San José: 1.251
+- Limón: 360
+- Puntarenas: 765
+- San José: 1.248
 
 ### Jurisprudencia administrativa (PGR)
 

@@ -2,14 +2,16 @@
 numero: "Reglamento municipal 30 (23/11/2020)"
 nombre: "Reglamento autónomo de organización y servicio de la Municipalidad de Corredores"
 materia: "municipal"
-canton: "Coto Brus"
+canton: "Corredores"
 estado: "vigente"
 version_sinalevi: "3 de 3"
 fecha_version: "16/02/2026"
-ente_emisor: "Municipalidad de Coto Brus"
+ente_emisor: "Municipalidad de Corredores"
 fecha_norma: "23/11/2020"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=94050&param2=150186&param3=1"
 descargado: "2026-11-16"
+clasificacion: "Por municipalidad que dictó el acto, lectura del 2026-12-25"
+clasificacion_nota: "SINALEVI la registra como de Municipalidad de Coto Brus; el texto aprobado es de Municipalidad de Corredores."
 ---
 Reglamento municipal 30
 Reglamento autónomo de organización y servicio de la Municipalidad de Corredores

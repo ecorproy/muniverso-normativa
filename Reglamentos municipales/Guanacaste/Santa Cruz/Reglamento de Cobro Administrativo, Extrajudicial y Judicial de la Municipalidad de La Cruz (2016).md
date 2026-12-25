@@ -10,6 +10,8 @@ ente_emisor: "Municipalidad de Santa Cruz"
 fecha_norma: "27/07/2016"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=81989&param2=104782&param3=1"
 descargado: "2026-11-16"
+clasificacion: "Por municipalidad que dictó el acto, lectura del 2026-12-25"
+clasificacion_nota: "El título de SINALEVI dice La Cruz; el texto aprobado es de la Municipalidad de Santa Cruz."
 ---
 Reglamento municipal 0
 Reglamento de Cobro Administrativo, Extrajudicial y Judicial de la Municipalidad de La Cruz

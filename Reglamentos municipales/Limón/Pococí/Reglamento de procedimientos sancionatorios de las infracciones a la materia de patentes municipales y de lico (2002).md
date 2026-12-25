@@ -2,14 +2,16 @@
 numero: "Reglamento municipal 43 (08/07/2002)"
 nombre: "Reglamento de procedimientos sancionatorios de las infracciones a la materia de patentes municipales y de licores"
 materia: "municipal"
-canton: "Moravia"
+canton: "Pococí"
 estado: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "08/07/2002"
-ente_emisor: "Municipalidad de Moravia"
+ente_emisor: "Municipalidad de Pococí"
 fecha_norma: "08/07/2002"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=49276&param2=52674&param3=1"
 descargado: "2026-11-16"
+clasificacion: "Por municipalidad que dictó el acto, lectura del 2026-12-25"
+clasificacion_nota: "SINALEVI la registra como de Municipalidad de Moravia; el texto aprobado es de Municipalidad de Pococí."
 ---
 Reglamento municipal 43
 Reglamento de procedimientos sancionatorios de las infracciones a la materia de patentes municipales y de licores

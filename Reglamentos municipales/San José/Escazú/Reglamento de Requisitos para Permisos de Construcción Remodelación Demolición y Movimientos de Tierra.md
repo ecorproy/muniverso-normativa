@@ -2,6 +2,7 @@
 numero: "Reglamento municipal 183 (04/09/2001)"
 nombre: "Reglamento de Requisitos para Permisos de Construcción, Remodelación, Demolición y Movimientos de Tierra"
 materia: "municipal"
+canton: "Escazú"
 estado: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "04/09/2001"

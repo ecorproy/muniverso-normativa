@@ -2,14 +2,16 @@
 numero: "Reglamento municipal 20 (03/06/2021)"
 nombre: "Reglamento para el uso de los recursos tecnológicos de información y comunicación de la Municipalidad de La Cruz"
 materia: "municipal"
-canton: "Santa Cruz"
+canton: "La Cruz"
 estado: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "03/06/2021"
-ente_emisor: "Municipalidad de Santa Cruz"
+ente_emisor: "Municipalidad de La Cruz"
 fecha_norma: "03/06/2021"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=94729&param2=126249&param3=1"
 descargado: "2026-11-16"
+clasificacion: "Por municipalidad que dictó el acto, lectura del 2026-12-25"
+clasificacion_nota: "SINALEVI la registra como de Municipalidad de Santa Cruz; el texto aprobado es de Municipalidad de La Cruz."
 ---
 Reglamento municipal 20
 Reglamento para el uso de los recursos tecnológicos de información y comunicación de la Municipalidad de La Cruz

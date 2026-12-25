@@ -2,6 +2,7 @@
 numero: "Reglamento municipal 135 (28/11/2022)"
 nombre: "Reglamento para prevenir, atender, sancionar y erradicar la violencia contra las mujeres en la política de la Municipalidad de Escazú"
 materia: "municipal"
+canton: "Escazú"
 estado: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "28/11/2022"

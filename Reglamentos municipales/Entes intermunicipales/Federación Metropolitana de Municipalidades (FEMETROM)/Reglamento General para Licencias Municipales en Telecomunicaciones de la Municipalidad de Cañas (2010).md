@@ -2,7 +2,7 @@
 numero: "Reglamento municipal 0-A (16/12/2010)"
 nombre: "Reglamento General para Licencias Municipales en Telecomunicaciones de la Municipalidad de Cañas"
 materia: "municipal"
-canton: "San José"
+canton: "Federación Metropolitana de Municipalidades (FEMETROM)"
 estado: "vigente"
 version_sinalevi: "2 de 2"
 fecha_version: "31/10/2011"
@@ -10,6 +10,8 @@ ente_emisor: "Federación Metropolitana de Municipalidades de San José"
 fecha_norma: "16/12/2010"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=93205&param2=123631&param3=1"
 descargado: "2026-11-16"
+clasificacion: "Por municipalidad que dictó el acto, lectura del 2026-12-25"
+clasificacion_nota: "El título de SINALEVI dice Municipalidad de Cañas; el texto es de la Federación y vale para varias municipalidades: unas lo aprueban en definitivo y otras, Cañas entre ellas, solo para consulta."
 ---
 Reglamento municipal 0
 Reglamento General para Licencias Municipales en Telecomunicaciones de la Municipalidad de Cañas
