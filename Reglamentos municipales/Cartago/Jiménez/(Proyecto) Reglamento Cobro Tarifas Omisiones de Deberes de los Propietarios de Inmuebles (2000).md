@@ -10,9 +10,9 @@ ente_emisor: "Municipalidad de Jiménez"
 fecha_norma: "23/08/2000"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=40709&param2=42907&param3=1"
 descargado: "2026-11-16"
-vigencia_revisada: "por confirmar"
+vigencia_revisada: "proyecto, con el texto aprobado en otra ficha"
 vigencia_fecha_revision: "2026-12-25"
-vigencia_nota: "El texto que trae SINALEVI se publicó para consulta pública (artículo 43 del Código Municipal). En la ficha no consta la aprobación ni la publicación definitivas."
+vigencia_nota: "Es el texto publicado para consulta. El Concejo aprobó el reglamento el 25 de octubre de 2001 y esa versión está en otra ficha del acervo."
 ---
 Reglamento municipal 404
 (Proyecto) Reglamento Cobro Tarifas Omisiones de Deberes de los Propietarios de Inmuebles
