@@ -76,30 +76,30 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 ### Jurisprudencia administrativa (PGR)
 
 - 01 Autonomía y régimen municipal: 28
-- 02 Concejo Municipal: 126
-- 03 Alcaldía: 33
-- 04 Organización administrativa: 148
-- 05 Legalidad, reglamentos y procedimiento: 330
-- 06 Planificación y participación ciudadana: 38
-- 07 Presupuesto municipal: 74
-- 08 Tributación municipal: 175
-- 09 Contabilidad, tesorería y patrimonio: 79
-- 10 Contratación pública: 39
-- 11 Empleo público municipal: 527
-- 12 Servicios municipales: 58
-- 13 Gestión ambiental: 30
-- 14 Ordenamiento territorial y urbanismo: 226
-- 15 Infraestructura vial y obra pública: 78
-- 16 Catastro, valoración y bienes inmuebles: 55
-- 17 Licencias comerciales y desarrollo económico: 96
-- 18 Seguridad y gestión del riesgo: 44
-- 19 Desarrollo social, cultura y deporte: 76
-- 20 Control interno, probidad y transparencia: 131
+- 02 Concejo Municipal: 133
+- 03 Alcaldía: 41
+- 04 Organización administrativa: 104
+- 05 Legalidad, reglamentos y procedimiento: 394
+- 06 Planificación y participación ciudadana: 3
+- 07 Presupuesto municipal: 80
+- 08 Tributación municipal: 198
+- 09 Contabilidad, tesorería y patrimonio: 84
+- 10 Contratación pública: 15
+- 11 Empleo público municipal: 535
+- 12 Servicios municipales: 27
+- 13 Gestión ambiental: 15
+- 14 Ordenamiento territorial y urbanismo: 235
+- 15 Infraestructura vial y obra pública: 84
+- 16 Catastro, valoración y bienes inmuebles: 57
+- 17 Licencias comerciales y desarrollo económico: 97
+- 18 Seguridad y gestión del riesgo: 48
+- 19 Desarrollo social, cultura y deporte: 80
+- 20 Control interno, probidad y transparencia: 135
 - 21 Gobierno digital y gestión documental: 42
-- 22 Empleo público (Ley Marco y Ley de Salarios): 209
+- 22 Empleo público (Ley Marco y Ley de Salarios): 228
 - 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 83
-- 24 Ley 7789 (Empresa de Servicios Públicos de Heredia): 25
-- 25 Sector eléctrico: 5
+- 24 Ley 7789 (Empresa de Servicios Públicos de Heredia): 0
+- 25 Sector eléctrico: 9
 
 ### Criterios de la Contraloría (CGR)
 
