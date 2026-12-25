@@ -2,7 +2,7 @@
 """Explora SINALEVI y lista los reglamentos municipales vigentes que aún no están en el repositorio.
 Entrada: herramientas/exploracion_reglamentos.json = {"terminos": [...]}. Salida: herramientas/candidatos_reglamentos.json.
 Solo lee listados de resultados (no descarga textos). Una búsqueda a la vez, con pausas."""
-import json, os, sys, time
+import json, os, re, sys, time
 from datetime import date
 from urllib.parse import quote
 sys.path.insert(0, os.path.dirname(__file__))
@@ -89,7 +89,11 @@ def main():
             n = 0
             for c in {c["norma"]: c for c in cs}.values():
                 tj = tarjeta(c["tarjeta"])
-                if not tj or not norm(tj["tipo"]).startswith("reglamento municipal") or tj["derogada"]: continue
+                if not tj or tj["derogada"]: continue
+                # SINALEVI registra algunos reglamentos municipales como «Reglamento» a secas o como acuerdo: valen si el
+                # emisor es una municipalidad conocida y el nombre es de reglamento, manual o plan.
+                propio = norm(tj["tipo"]).startswith("reglamento municipal")
+                if not propio and not (re.match(r"(reglamento|manual|plan|reforma integral)\b", norm(tj["nombre"])) and destino(tj.get("emisor"), mapa, cantones)): continue
                 if c["norma"] in ids or c["norma"] in vistos: continue
                 if REFORMA.match(tj["nombre"]) and "integral" not in tj["nombre"].lower(): continue  # solo textos consolidados
                 dst = destino(tj.get("emisor"), mapa, cantones)
