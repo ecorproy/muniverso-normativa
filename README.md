@@ -33,24 +33,24 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ### Leyes y decretos nacionales
 
-- Administrativo: 167
-- Agrario: 13
-- Ambiental: 50
-- Civil: 8
-- Comercial: 27
-- Constitucional: 25
-- Derechos humanos: 14
-- Electoral: 8
-- Familia: 12
-- Hacienda pública: 22
+- Administrativo: 94
+- Agrario: 26
+- Ambiental: 44
+- Civil: 21
+- Comercial: 35
+- Constitucional: 12
+- Derechos humanos: 13
+- Electoral: 10
+- Familia: 17
+- Hacienda pública: 20
 - Internacional: 32
-- Laboral: 47
-- Municipal: 61
-- Penal: 30
-- Seguridad social: 12
-- Servicios públicos: 67
-- Social: 68
-- Tributario: 35
+- Laboral: 45
+- Municipal: 60
+- Penal: 40
+- Seguridad social: 8
+- Servicios públicos: 62
+- Social: 112
+- Tributario: 47
 
 ### Leyes locales
 

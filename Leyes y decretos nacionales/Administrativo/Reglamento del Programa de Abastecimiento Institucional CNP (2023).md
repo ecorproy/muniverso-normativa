@@ -11,6 +11,7 @@ ultima_reforma: "Junta Directiva del CNP, sesión ordinaria N.° 3206 del 1 de j
 enlace: ""
 descargado: "2026-11-23"
 fuente: "Texto de SINALEVI aportado por Edward Cortés García el 23 de noviembre de 2026"
+materia: "administrativo"
 ---
 Reglamento 3127
 Reglamento del programa de abastecimiento institucional (PAI)

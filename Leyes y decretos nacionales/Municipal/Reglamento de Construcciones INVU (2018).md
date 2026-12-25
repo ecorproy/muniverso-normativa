@@ -10,6 +10,7 @@ fecha: "2018-03-15"
 enlace: ""
 descargado: "2026-11-22"
 fuente: "Texto de SINALEVI aportado por Edward Cortés García el 22 de noviembre de 2026"
+materia: "municipal"
 ---
 # Reglamento de construcciones
 
