@@ -10,6 +10,7 @@ ente_emisor: "Municipalidad de Hojancha"
 fecha_norma: "21/08/2001"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=46979&param2=49826&param3=1"
 descargado: "2026-11-16"
+nota_fuente: "Revisado en SINALEVI el 2026-12-25. SINALEVI publica solo el título; el texto hay que buscarlo en La Gaceta."
 ---
 Reglamento municipal 0
 Reglamento para Uso de Correo Electonico Gratuito de Municipalidad de Hojancha

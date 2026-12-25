@@ -10,6 +10,7 @@ ente_emisor: "Municipalidad de Osa"
 fecha_norma: "16/09/2014"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=77958&param2=98208&param3=1"
 descargado: "2026-11-16"
+nota_fuente: "Revisado en SINALEVI el 2026-12-25. El texto oficial es solo el acuerdo de aprobación; no incluye el plan."
 ---
 Acuerdo municipal 0
 Aprueba Plan de Uso de Suelo del Sector Quebrada Grande de Bahía Ballena de Osa del año 1994
