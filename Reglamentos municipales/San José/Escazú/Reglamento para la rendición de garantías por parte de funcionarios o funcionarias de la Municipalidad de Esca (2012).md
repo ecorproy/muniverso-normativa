@@ -10,6 +10,8 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "16/07/2012"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=74756&param2=108880&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
+vigencia_fecha_revision: "2026-12-25"
 ---
 Reglamento municipal 116
 Reglamento para la rendición de garantías por parte de funcionarios o funcionarias de la Municipalidad de Escazú

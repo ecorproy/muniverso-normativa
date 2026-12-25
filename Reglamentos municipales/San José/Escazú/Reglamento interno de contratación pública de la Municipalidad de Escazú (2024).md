@@ -10,6 +10,8 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "09/07/2024"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=102407&param2=141590&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
+vigencia_fecha_revision: "2026-12-25"
 ---
 Reglamento municipal 10
 Reglamento interno de contratación pública de la Municipalidad de Escazú

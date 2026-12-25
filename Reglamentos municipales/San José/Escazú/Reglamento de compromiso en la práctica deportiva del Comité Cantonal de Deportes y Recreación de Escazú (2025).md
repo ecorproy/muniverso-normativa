@@ -10,6 +10,8 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "14/01/2025"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=103743&param2=144547&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
+vigencia_fecha_revision: "2026-12-25"
 ---
 Reglamento municipal 37
 Reglamento de compromiso en la práctica deportiva del Comité Cantonal de Deportes y Recreación de Escazú

@@ -10,6 +10,8 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "09/02/2012"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=72196&param2=87970&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
+vigencia_fecha_revision: "2026-12-25"
 ---
 Reglamento municipal 49
 Reglamento Municipal para la Regulación de Mecanismos de Vigilancia de Acceso a Barrios Residenciales y Urbanizaciones del cantón de Escazú, con el fin de garantizar el Derecho fundamental a la Libertad de Tránsito

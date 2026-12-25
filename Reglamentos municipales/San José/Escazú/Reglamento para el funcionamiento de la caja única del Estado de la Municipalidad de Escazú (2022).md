@@ -10,6 +10,8 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "03/01/2022"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=96297&param2=128889&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
+vigencia_fecha_revision: "2026-12-25"
 ---
 Reglamento municipal 88
 Reglamento para el funcionamiento de la caja única del Estado de la Municipalidad de Escazú

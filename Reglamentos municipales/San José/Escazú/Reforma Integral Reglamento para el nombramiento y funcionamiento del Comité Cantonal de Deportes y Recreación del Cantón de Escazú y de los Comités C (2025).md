@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "29/04/2025"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=104377&param2=145818&param3=1"
 descargado: "2026-11-20"
+vigencia_revisada: "vigente, texto repetido en dos fichas"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "Es la reforma del reglamento de 2000. El mismo texto está en la ficha de la norma original."
 ---
 Reglamento municipal 52
 Reforma Integral Reglamento para el nombramiento y funcionamiento del Comité Cantonal de Deportes y Recreación del Cantón de Escazú y de los Comités Comunales

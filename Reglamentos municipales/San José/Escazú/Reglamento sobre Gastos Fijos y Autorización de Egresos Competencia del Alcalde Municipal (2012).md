@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "22/10/2012"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=73629&param2=90465&param3=1"
 descargado: "2026-11-21"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "Remite a un reglamento de niveles de adjudicación que no está en el acervo y se dictó con la contratación administrativa anterior a la Ley 9986. Confirmar el límite que se aplica hoy."
 ---
 Reglamento municipal 130
 Reglamento sobre Gastos Fijos y Autorización de Egresos Competencia del Alcalde Municipal

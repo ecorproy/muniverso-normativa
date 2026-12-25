@@ -10,6 +10,8 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "27/11/2023"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=100913&param2=138620&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
+vigencia_fecha_revision: "2026-12-25"
 ---
 Reglamento municipal 187
 Reglamento de salario global de la Municipalidad de Escazú

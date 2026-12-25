@@ -3,13 +3,17 @@ numero: "Reglamento municipal 72 (13/07/1999)"
 nombre: "Procedimiento Cobro Administrativo Judicial y Extrajudicial"
 materia: "municipal"
 canton: "Escazú"
-estado: "vigente"
+estado: "sustituida en lo que se oponga"
+estado_sinalevi: "vigente"
 version_sinalevi: "2 de 2"
 fecha_version: "24/07/2002"
 ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "13/07/1999"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=43013&param2=45341&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida en lo que se oponga"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El artículo 57 del Reglamento de gestión del cobro (sesión 157, 29 de abril de 2013) deroga lo anterior que se le contraponga. SINALEVI anota que ese es el reglamento nuevo sobre el tema."
 ---
 Reglamento municipal 72
 Procedimiento Cobro Administrativo Judicial y Extrajudicial

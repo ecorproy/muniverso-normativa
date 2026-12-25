@@ -10,6 +10,8 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "03/03/2014"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=76810&param2=96023&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
+vigencia_fecha_revision: "2026-12-25"
 ---
 Reglamento municipal 201
 Reglamento para prevenir y sancionar el acoso laboral en la Municipalidad de Escazú

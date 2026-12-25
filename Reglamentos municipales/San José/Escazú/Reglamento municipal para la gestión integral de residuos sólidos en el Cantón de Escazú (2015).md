@@ -10,6 +10,8 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "12/01/2015"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=78895&param2=99573&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
+vigencia_fecha_revision: "2026-12-25"
 ---
 Reglamento municipal 246
 Reglamento municipal para la gestión integral de residuos sólidos en el Cantón de Escazú

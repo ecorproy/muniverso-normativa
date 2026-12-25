@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "17/12/2004"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=54314&param2=148340&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, texto repetido en dos fichas"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "Esta ficha trae el Plan Regulador de 2004 con el texto íntegro de la reforma del 14 de octubre de 2025. El mismo texto está en la ficha «Reforma Integral» de esa fecha."
 ---
 Reglamento municipal 59
 Plan Regulador de la Municipalidad de Escazú

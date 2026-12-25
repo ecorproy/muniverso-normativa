@@ -11,6 +11,9 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "04/09/2001"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=58654&param2=65081&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, en uso"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "Es de 2001, pero el Plan Regulador, en su texto de octubre de 2025, sigue remitiendo a este reglamento para los requisitos de los permisos."
 ---
 Reglamento municipal 183
 Reglamento de Requisitos para Permisos de Construcción, Remodelación, Demolición y Movimientos de Tierra

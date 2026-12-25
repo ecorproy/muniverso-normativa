@@ -10,6 +10,8 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "02/12/2019"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=90534&param2=119334&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
+vigencia_fecha_revision: "2026-12-25"
 ---
 Reglamento municipal 188
 Reglamento de prevención de denuncia y procedimiento administrativo disciplinario en materia de hostigamiento sexual en la Municipalidad de Escazú

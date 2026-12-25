@@ -10,6 +10,8 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "15/07/2025"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=105163&param2=147397&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
+vigencia_fecha_revision: "2026-12-25"
 ---
 Reglamento municipal 63
 Reglamento para otorgar ayudas temporales a vecinos del Cantón de Escazú en situación transitoria de desgracia o infortunio

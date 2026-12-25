@@ -10,6 +10,8 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "29/04/2013"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=75096&param2=134015&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
+vigencia_fecha_revision: "2026-12-25"
 ---
 Reglamento municipal 157
 Reglamento para la gestión del cobro administrativo y judicial, la fiscalización y la recaudación tributaria en la Municipalidad de Escazú

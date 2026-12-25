@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "09/09/2025"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=105381&param2=147787&param3=1"
 descargado: "2026-11-20"
+vigencia_revisada: "vigente, texto repetido en dos fichas"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "Es la reforma del reglamento de 2015. El mismo texto está en la ficha de la norma original."
 ---
 Reglamento municipal 71
 Reforma Integral Reglamento para el otorgamiento de becas para estudio a munícipes de Escazú

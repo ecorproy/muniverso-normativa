@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "06/04/2015"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=79394&param2=147788&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, texto repetido en dos fichas"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "Esta ficha trae la norma original con el texto íntegro de la reforma del 9 de setiembre de 2025. El mismo texto está en la ficha «Reforma Integral» de esa fecha."
 ---
 Reglamento municipal 258
 Reglamento para el otorgamiento de becas para estudio a munícipes de Escazú

@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (08/08/2018)"
 nombre: "Reglamento para otorgar subvenciones a Centros Educativos Públicos, de Beneficencia o de Servicio Social"
 materia: "municipal"
 canton: "Escazú"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "3 de 3"
 fecha_version: "12/08/2019"
 ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "08/08/2018"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=86972&param2=117638&param3=1"
 descargado: "2026-11-20"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "La sustituyó el Reglamento de idoneidad y subvenciones (acuerdo AC-230-2022, 4 de agosto de 2022), cuyo artículo 50 deroga las disposiciones reglamentarias existentes sobre el tema que se le opongan. Las idoneidades y subvenciones anteriores conservaron su plazo (artículo 49)."
 ---
 Reglamento municipal 0
 Reglamento para otorgar subvenciones a Centros Educativos Públicos, de Beneficencia o de Servicio Social

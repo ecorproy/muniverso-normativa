@@ -10,6 +10,8 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "26/08/2013"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=75740&param2=134013&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
+vigencia_fecha_revision: "2026-12-25"
 ---
 Reglamento municipal 174
 Reglamento de Licencias Municipales para las Actividades Económicas que se desarrollen con fines lucrativos y no lucrativos en el Cantón de Escazú

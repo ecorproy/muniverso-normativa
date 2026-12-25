@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "05/10/2020"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=92948&param2=148163&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El criterio COR-AJ-0681-2026 menciona un Manual de Evaluación del Desempeño V.02-2026, aprobado por el acuerdo AC-119-2026, del 24 de marzo de 2026, que no está en el acervo. Confirmar si reemplazó a este."
 ---
 Reglamento municipal 23
 Manual gestión del rendimiento de las personas trabajadoras de la Municipalidad de Escazú

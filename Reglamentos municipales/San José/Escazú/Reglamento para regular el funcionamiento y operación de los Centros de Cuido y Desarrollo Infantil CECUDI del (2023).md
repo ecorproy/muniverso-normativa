@@ -3,13 +3,17 @@ numero: "Reglamento municipal 167 (10/07/2023)"
 nombre: "Reglamento para regular el funcionamiento y operación de los Centros de Cuido y Desarrollo Infantil CECUDI del Cantón de Escazú"
 materia: "municipal"
 canton: "Escazú"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "10/07/2023"
 ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "10/07/2023"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=99913&param2=136838&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El acuerdo AC-383-2025, del 9 de setiembre de 2025, aprobó la reforma integral de este reglamento."
 ---
 Reglamento municipal 167
 Reglamento para regular el funcionamiento y operación de los Centros de Cuido y Desarrollo Infantil CECUDI del Cantón de Escazú

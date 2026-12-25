@@ -10,6 +10,8 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "09/09/2019"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=89809&param2=117999&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
+vigencia_fecha_revision: "2026-12-25"
 ---
 Reglamento municipal 176
 Reglamento para el otorgamiento de ayudas económicas en actividades deportivas y culturales de la Municipalidad de Escazú

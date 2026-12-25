@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "21/12/1999"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=30217&param2=31905&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El título del texto publicado dice «Proyecto de reglamento». Además, su artículo 7 fija una multa por mora en tributos municipales: según el dictamen C-162-2025, consultado por Escazú, la multa del artículo 80 bis del Código Tributario no procede en el impuesto sobre bienes inmuebles; sí los intereses."
 ---
 Reglamento municipal 0
 Reglamento Cobro Intereses Multas Tributarias e Intereses del Cobro de Impuestos sobre Bienes Inmuebles

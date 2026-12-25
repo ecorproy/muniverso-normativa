@@ -3,13 +3,17 @@ numero: "Reglamento municipal 0 (15/04/2002)"
 nombre: "Reglamento para el manejo discriminado de desechos sólidos en el cantón de Escazú"
 materia: "municipal"
 canton: "Escazú"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "15/04/2002"
 ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "15/04/2002"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=48238&param2=51356&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El artículo 34 del Reglamento para la gestión integral de residuos sólidos (acuerdo AC-06-15, 12 de enero de 2015) dejó sin efecto toda disposición reglamentaria anterior. El criterio COR-AJ-0735-2026 señala el de 2015 como el vigente."
 ---
 Reglamento municipal 0
 Reglamento para el manejo discriminado de desechos sólidos en el cantón de Escazú

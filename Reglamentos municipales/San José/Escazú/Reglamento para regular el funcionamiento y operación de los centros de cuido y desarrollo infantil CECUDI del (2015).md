@@ -3,13 +3,17 @@ numero: "Reglamento municipal 245 (05/01/2015)"
 nombre: "Reglamento para regular el funcionamiento y operación de los centros de cuido y desarrollo infantil CECUDI del cantón de Escazú"
 materia: "municipal"
 canton: "Escazú"
-estado: "vigente"
+estado: "sustituida"
+estado_sinalevi: "vigente"
 version_sinalevi: "1 de 1"
 fecha_version: "05/01/2015"
 ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "05/01/2015"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=78676&param2=99227&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "sustituida"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El mismo tema se reguló de nuevo por completo el 10 de julio de 2023 (acuerdo AC-217-2023) y el 9 de setiembre de 2025 (acuerdo AC-383-2025). La derogación es tácita: ninguno de los dos la nombra."
 ---
 Reglamento municipal 245
 Reglamento para regular el funcionamiento y operación de los centros de cuido y desarrollo infantil CECUDI del cantón de Escazú

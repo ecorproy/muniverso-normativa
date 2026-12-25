@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "09/05/2000"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=59173&param2=145824&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, texto repetido en dos fichas"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "Esta ficha trae la norma original con el texto íntegro de la reforma del 29 de abril de 2025. El mismo texto está en la ficha «Reforma Integral» de esa fecha."
 ---
 Reglamento municipal 115
 Reglamento para el Nombramiento y Funcionamiento del Comité Cantonal de Deportes y Recreación del Cantón de Escazú y de los Comités Comunales

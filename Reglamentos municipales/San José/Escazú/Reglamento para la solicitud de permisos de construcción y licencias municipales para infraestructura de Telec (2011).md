@@ -10,6 +10,8 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "28/11/2011"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=71563&param2=121221&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
+vigencia_fecha_revision: "2026-12-25"
 ---
 Reglamento municipal 83
 Reglamento para la solicitud de permisos de construcción y licencias municipales para infraestructura de Telecomunicaciones

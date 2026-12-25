@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "23/05/1995"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=17794&param2=18994&param3=1"
 descargado: "2026-11-21"
+vigencia_revisada: "por confirmar"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "El Reglamento de Licencias Municipales de 2013 regula ferias, turnos y actividades ocasionales y deroga lo que se le oponga (artículo 93), sin nombrar este. Confirmar si todavía se aplica."
 ---
 Reglamento municipal 103
 Reglamento para Actividades Comunales que Requieren Permiso

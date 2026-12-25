@@ -10,6 +10,8 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "23/09/2025"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=105389&param2=151741&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
+vigencia_fecha_revision: "2026-12-25"
 ---
 Reglamento municipal 73
 Reglamento para el funcionamiento de fondo fijo de caja chica de la Municipalidad de Escazú

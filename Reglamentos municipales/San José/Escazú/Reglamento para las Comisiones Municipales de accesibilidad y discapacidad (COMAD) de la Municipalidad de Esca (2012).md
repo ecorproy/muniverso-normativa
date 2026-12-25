@@ -10,6 +10,8 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "26/11/2012"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=75026&param2=92849&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
+vigencia_fecha_revision: "2026-12-25"
 ---
 Reglamento municipal 135
 Reglamento para las Comisiones Municipales de accesibilidad y discapacidad (COMAD) de la Municipalidad de Escazú

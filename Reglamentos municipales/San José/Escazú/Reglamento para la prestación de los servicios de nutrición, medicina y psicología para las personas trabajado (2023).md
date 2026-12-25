@@ -10,6 +10,8 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "15/05/2023"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=99643&param2=136372&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
+vigencia_fecha_revision: "2026-12-25"
 ---
 Reglamento municipal 159
 Reglamento para la prestación de los servicios de nutrición, medicina y psicología para las personas trabajadoras de la Municipalidad de Escazú

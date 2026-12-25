@@ -10,6 +10,9 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "29/06/2015"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=79750&param2=100983&param3=1"
 descargado: "2026-11-20"
+vigencia_revisada: "agotada"
+vigencia_fecha_revision: "2026-12-25"
+vigencia_nota: "Es una fe de erratas que anuló una publicación de 2015 sobre el Reglamento Autónomo anterior, reemplazado por el de 2019. No contiene reglas aplicables."
 ---
 Reglamento municipal 270
 Anula publicación del Acuerdo AC-154-15 "Reforma Reglamento Autónomo de Servicios de la Municipalidad de Escazú"

@@ -10,6 +10,8 @@ ente_emisor: "Municipalidad de Escazú"
 fecha_norma: "08/10/2024"
 enlace: "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=103034&param2=142808&param3=1"
 descargado: "2026-11-16"
+vigencia_revisada: "vigente, sin norma posterior sobre el mismo tema en el acervo"
+vigencia_fecha_revision: "2026-12-25"
 ---
 Reglamento municipal 23
 Reglamento para regular el uso de las estaciones de carga de vehículos eléctricos de la Municipalidad de Escazú
