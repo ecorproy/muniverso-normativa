@@ -104,25 +104,30 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 ### Criterios de la Contraloría (CGR)
 
 - 01 Autonomía y régimen municipal: 6
-- 02 Concejo Municipal: 13
-- 03 Alcaldía: 3
-- 05 Legalidad, reglamentos y procedimiento: 4
-- 06 Planificación y participación ciudadana: 1
-- 07 Presupuesto municipal: 275
-- 08 Tributación municipal: 6
-- 09 Contabilidad, tesorería y patrimonio: 11
-- 10 Contratación pública: 45
-- 11 Empleo público municipal: 8
-- 12 Servicios municipales: 6
+- 02 Concejo Municipal: 18
+- 03 Alcaldía: 11
+- 04 Organización administrativa: 2
+- 05 Legalidad, reglamentos y procedimiento: 5
+- 06 Planificación y participación ciudadana: 2
+- 07 Presupuesto municipal: 281
+- 08 Tributación municipal: 8
+- 09 Contabilidad, tesorería y patrimonio: 19
+- 10 Contratación pública: 48
+- 11 Empleo público municipal: 47
+- 12 Servicios municipales: 8
 - 14 Ordenamiento territorial y urbanismo: 5
-- 15 Infraestructura vial y obra pública: 20
+- 15 Infraestructura vial y obra pública: 24
 - 16 Catastro, valoración y bienes inmuebles: 1
-- 19 Desarrollo social, cultura y deporte: 20
-- 20 Control interno, probidad y transparencia: 40
+- 17 Licencias comerciales y desarrollo económico: 1
+- 19 Desarrollo social, cultura y deporte: 23
+- 20 Control interno, probidad y transparencia: 69
+- 21 Gobierno digital y gestión documental: 1
+- 22 Empleo público (Ley Marco y Ley de Salarios): 8
+- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 1
 - 25 Sector eléctrico: 7
 - Auditoría interna: 12
 - Contratación pública: 413
-- Criterios y pronunciamientos: 3.513
+- Criterios y pronunciamientos: 3.389
 - Fiscalización e informes: 607
 
 ### Jurisprudencia contencioso administrativa (TCA)
