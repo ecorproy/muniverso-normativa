@@ -9,7 +9,7 @@ Total: 0 · actualizado 2026-12-25
 
 ## Sentencias ordenadas por ratio decidendi
 
-2466 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
+2490 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
 
 ### Acceso a la información pública (2)
 
@@ -2170,6 +2170,35 @@ Total: 0 · actualizado 2026-12-25
 | [TCA Sección III 7902-1998](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%207902-1998.md) | 1998-05-29 | Heredia | Sin lugar | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 5000-1996](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%205000-1996.md) | 1996-03-08 | Matina | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 4328-1995](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%204328-1995.md) | 1995-09-22 | Belén | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
+
+### Por clasificar (24)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [TCA 3863-2026](Por%20clasificar/TCA%203863-2026.md) | 2026-06-12 | Alajuela | Mal elevado |  |
+| [TCA 6713-2025](Por%20clasificar/TCA%206713-2025.md) | 2025-07-07 | San Rafael | Otro |  |
+| [TCA Sección III 202-2021](Por%20clasificar/TCA%20Sección%20III%20202-2021.md) | 2021-04-20 | Osa | Inadmisible |  |
+| [TCA Sección III 147-2020](Por%20clasificar/TCA%20Sección%20III%20147-2020.md) | 2020-03-27 | Alajuelita | Inadmisible |  |
+| [TCA Sección III 189-2019](Por%20clasificar/TCA%20Sección%20III%20189-2019.md) | 2019-04-01 | Flores | Mal elevado |  |
+| [TCA Sección III 81-2019](Por%20clasificar/TCA%20Sección%20III%2081-2019.md) | 2019-02-18 |  | Inadmisible |  |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 33-2019](Por%20clasificar/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2033-2019.md) | 2019-02-04 | Alajuela | Rechazo de plano |  |
+| [TCA Sección III 52-2017](Por%20clasificar/TCA%20Sección%20III%2052-2017.md) | 2017-02-14 | San Carlos | Con lugar (se acoge) |  |
+| [TCA Sección III 445-2015](Por%20clasificar/TCA%20Sección%20III%20445-2015.md) | 2015-09-08 | Turrubares | Inadmisible |  |
+| [TCA Sección VIII 68-2015](Por%20clasificar/TCA%20Sección%20VIII%2068-2015.md) | 2015-07-27 | Limón | Con lugar (se acoge) |  |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 68-2015](Por%20clasificar/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2068-2015.md) | 2015-06-18 | Pérez Zeledón | Con lugar (se acoge) |  |
+| [TCA Sección III 36-2015](Por%20clasificar/TCA%20Sección%20III%2036-2015.md) | 2015-01-30 | Abangares | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 23-2015](Por%20clasificar/TCA%20Sección%20III%2023-2015.md) | 2015-01-27 | Parrita | Mal elevado |  |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 79-2014](Por%20clasificar/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2079-2014.md) | 2014-09-04 | Montes de Oca | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 500-2013](Por%20clasificar/TCA%20Sección%20III%20500-2013.md) | 2013-11-26 | San José | Inadmisible |  |
+| [TCA Sección III 368-2013](Por%20clasificar/TCA%20Sección%20III%20368-2013.md) | 2013-09-26 | Desamparados | Mal elevado |  |
+| [TCA Sección III 313-2013](Por%20clasificar/TCA%20Sección%20III%20313-2013.md) | 2013-07-31 | Santa Ana | Mal elevado |  |
+| [TCA Sección III 320-2012](Por%20clasificar/TCA%20Sección%20III%20320-2012.md) | 2012-08-09 | Nicoya | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 272-2012](Por%20clasificar/TCA%20Sección%20III%20272-2012.md) | 2012-06-29 | Carrillo | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 214-2012](Por%20clasificar/TCA%20Sección%20III%20214-2012.md) | 2012-05-31 | San José | Archivo |  |
+| [TCA Sección III 78-2012](Por%20clasificar/TCA%20Sección%20III%2078-2012.md) | 2012-02-23 | Santo Domingo | Inadmisible |  |
+| [TCA Sección III 77-2012](Por%20clasificar/TCA%20Sección%20III%2077-2012.md) | 2012-02-23 | Santo Domingo | Inadmisible |  |
+| [TCA Sección III 947-2010](Por%20clasificar/TCA%20Sección%20III%20947-2010.md) | 2010-03-11 | Aserrí | Con lugar (se acoge) |  |
+| [TCA Sección II 425-2009](Por%20clasificar/TCA%20Sección%20II%20425-2009.md) | 2009-10-22 | Goicoechea | Sin lugar (se rechaza o confirma) |  |
 
 ### Potestad disciplinaria en el empleo público (30)
 
