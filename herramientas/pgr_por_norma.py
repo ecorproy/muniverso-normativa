@@ -12,7 +12,8 @@ Sin «desde», la consulta se hace una sola vez, para todos los años (SINALEVI 
 hay que pedirla por año, con «desde» y, si se quiere, «hasta»). Con «opiniones»: true en el pedido, entran también las
 opiniones jurídicas. Con «indices» se lee, además, la lista oficial de pronunciamientos por artículo que SINALEVI trae en la
 página de la norma ([{"norma": "Ley 7794", "url": "..."}]); queda en el estado, en «indices». Un pedido sin consultas solo lee
-índices y no baja nada, salvo que traiga «carpeta_indice»: entonces baja lo que el índice cita y no está en la biblioteca. Un pronunciamiento descartado en un pedido anterior se vuelve a examinar si sale en una consulta nueva.
+índices y no baja nada, salvo que traiga «carpeta_indice»: entonces baja lo que el índice cita y no está en la biblioteca. Una consulta con «norma» manda lo que
+baje a «carpeta_indice»: sirve para completar la lista oficial, que SINALEVI no trae entera. Un pronunciamiento descartado en un pedido anterior se vuelve a examinar si sale en una consulta nueva.
 """
 import json
 import os
@@ -257,6 +258,8 @@ def main():
                                                 "institucion": inst.strip(), "consultas": [c["q"]]}
                         elif c["q"] not in estado["inv"][i]["consultas"]:
                             estado["inv"][i]["consultas"].append(c["q"])
+                        if c.get("norma"):   # la consulta busca una norma: va a la carpeta del índice, pero el texto debe cumplir «exige»
+                            estado["inv"][i]["norma"] = c["norma"]
                     completo = f" · INCOMPLETO: llegó al tope de {TOPE}" if len(r) >= TOPE else ""
                     estado["busquedas"][clave] = f"{len(r)} resultados ({dict_n} dictámenes) en {paginas} página(s){completo}"
                 print(f"«{c['q']}» {anio}: {estado['busquedas'].get(clave)}", flush=True)
@@ -297,9 +300,9 @@ def main():
             q = lambda s: str(s or "").replace('"', "'")
             clase = "Opinión jurídica" if v["numero"].startswith("OJ") else "Dictamen"
             fm = ["---", f'numero: "{v["numero"]}"', f'tipo: "{clase} de la Procuraduría General de la República"', f'fecha: "{iso(v["fecha"])}"',
-                  f'consultante: "{q(v["consultante"])}"', f'institucion: "{q(v["institucion"])}"', f'materia: "{pedido.get("materia_indice") if v.get("indice") else pedido["materia"]}"',
+                  f'consultante: "{q(v["consultante"])}"', f'institucion: "{q(v["institucion"])}"', f'materia: "{pedido.get("materia_indice") if v.get("indice") or v.get("norma") else pedido["materia"]}"',
                   f'temas: "{q("; ".join(v["consultas"] or [v.get("indice", "")]))}"', f'enlace: "{url}"', f'descargado: "{date.today().isoformat()}"', "---", ""]
-            open(os.path.join(c_ind if v.get("indice") else carpeta, f"{clase} {v['numero']}.md"), "w", encoding="utf-8").write("\n".join(fm) + f"# {clase} {v['numero']}\n\n" + cuerpo + "\n")
+            open(os.path.join(c_ind if v.get("indice") or v.get("norma") else carpeta, f"{clase} {v['numero']}.md"), "w", encoding="utf-8").write("\n".join(fm) + f"# {clase} {v['numero']}\n\n" + cuerpo + "\n")
             estado["bajados"][i] = v["numero"]
             presentes.add(v["numero"])
             print(f"  bajado {v['numero']}", flush=True)
