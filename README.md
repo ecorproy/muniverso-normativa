@@ -138,7 +138,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Agotamiento de la vía administrativa y caducidad de la acción: 19
 - Amparo de legalidad - demora en resolver: 19
 - Anulación de actos favorables - lesividad y artículo 173 de la LGAP: 13
-- Apelación per saltum - requisitos: 37
+- Apelación per saltum - requisitos: 39
 - Apelación por inadmisión - procedencia: 149
 - Auditoría interna municipal: 9
 - Autonomía municipal - límites frente a la competencia nacional: 1
@@ -146,12 +146,12 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Calles y caminos públicos: 26
 - Comités cantonales de deportes - competencias y bienes: 5
 - Comités cantonales de deportes - elección: 2
-- Competencia del jerarca impropio - contratación pública: 40
+- Competencia del jerarca impropio - contratación pública: 42
 - Competencia del jerarca impropio - materia electoral: 2
-- Competencia del jerarca impropio - materia laboral: 266
-- Competencia del jerarca impropio - materia tributaria: 84
-- Competencia del jerarca impropio - otras materias y límites del control: 111
-- Competencia del jerarca impropio - reclamos de daños: 31
+- Competencia del jerarca impropio - materia laboral: 268
+- Competencia del jerarca impropio - materia tributaria: 90
+- Competencia del jerarca impropio - otras materias y límites del control: 113
+- Competencia del jerarca impropio - reclamos de daños: 35
 - Competencia entre tribunales: 5
 - Competencias municipales y de otros entes - salud y construcciones: 1
 - Concejo Municipal - federaciones y uniones de municipalidades: 9
@@ -163,12 +163,12 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Contratación pública - potestades del Concejo y la Alcaldía: 6
 - Costas del proceso: 4
 - Cumplimiento de sentencias firmes: 2
-- Debido proceso en sede municipal: 25
+- Debido proceso en sede municipal: 26
 - Desistimiento, falta de interés actual y archivo: 141
 - Ejecución de sentencias: 11
 - Empleo público (nombramiento, estabilidad y cese): 12
 - Empleo público (salarios y equiparaciones): 3
-- Estacionómetros: 2
+- Estacionómetros: 3
 - Expropiación - justiprecio: 6
 - Fraccionamiento, urbanizaciones y visado de planos: 13
 - Fundamentación del recurso - agravios y prueba: 41
@@ -178,10 +178,10 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Juntas de educación y administrativas - destitución: 2
 - Legitimación en procesos judiciales: 1
 - Legitimación para recurrir: 38
-- Licencias comerciales: 23
+- Licencias comerciales: 24
 - Licencias de licores: 18
 - Litisconsorcio, integración de partes y acumulación: 8
-- Medidas cautelares en la jerarquía impropia: 41
+- Medidas cautelares en la jerarquía impropia: 43
 - Medidas cautelares en procesos judiciales: 12
 - Mercados municipales - arrendamiento y tarifas: 19
 - Motivación del acto administrativo: 30
@@ -195,7 +195,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Reajuste de precios - prescripción, finiquito y actos no impugnados: 12
 - Reajuste de precios - prueba del desequilibrio económico: 21
 - Recurso de casación - admisibilidad y técnica: 6
-- Recurso extraordinario de revisión: 61
+- Recurso extraordinario de revisión: 63
 - Rendición de cuentas del alcalde: 3
 - Resoluciones del jerarca impropio - adición, aclaración e impugnación: 26
 - Responsabilidad administrativa en la Hacienda Pública: 6
@@ -206,16 +206,15 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Tributos municipales - cobro, prescripción y sanciones: 46
 - Tributos nacionales y aduanas: 2
 - Trámite del recurso ante la Municipalidad y expediente mal elevado: 109
-- Uso del suelo, planes reguladores y construcciones: 34
+- Uso del suelo, planes reguladores y construcciones: 37
 - Veto municipal - audiencia a los terceros interesados: 6
 - Veto municipal - deber del Concejo de resolverlo con motivación: 13
 - Veto municipal - interés personal del alcalde: 17
 - Veto municipal - plazo de interposición y firmeza del acuerdo: 33
 - Veto municipal - trámite ante el Concejo y expediente mal elevado: 23
-- Zona marítimo terrestre - concesiones y permisos: 27
+- Zona marítimo terrestre - concesiones y permisos: 28
 
 Las 2.174 sentencias que venían de las búsquedas «Apelación contra acuerdos del Concejo» (599), «Veto municipal» (464), «Jerarquía impropia municipal» (445), «Apelación por inadmisión» (400), «Apelación contra actos de funcionarios municipales» (162) y «Apelación contra actos del alcalde» (104) están en la carpeta de su ratio decidendi: el campo `ratio` de la ficha la resume y `materia` conserva la búsqueda. Las otras 260 (procesos judiciales, reajuste de precios, la colección «Municipal» y colecciones pequeñas) también están ya por ratio decidendi; la colección «Municipal» conserva su índice en `Municipal/README.md`. Las 28 que entraron el 24 de diciembre de 2026 ya se leyeron y están en su carpeta. Lo nuevo entra a «Por clasificar».
-- Por clasificar: 29
 
 ### Jurisprudencia constitucional (Sala Constitucional)
 
@@ -240,9 +239,9 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Colegios profesionales - potestad disciplinaria: 13
 - Colegios profesionales - requisitos y examen de incorporación: 13
 - Colegios profesionales - retiro de los agremiados: 5
-- Competencia de la Sala - asuntos de legalidad ordinaria: 176
+- Competencia de la Sala - asuntos de legalidad ordinaria: 177
 - Competencia de la Sala - conflictos de competencia constitucional: 1
-- Competencia de la Sala - cumplimiento y trámite ante el jerarca impropio: 19
+- Competencia de la Sala - cumplimiento y trámite ante el jerarca impropio: 21
 - Competencia de la Sala - demora administrativa ante la jurisdicción contencioso administrativa: 32
 - Competencia de la Sala - materia electoral ante el Tribunal Supremo de Elecciones: 5
 - Competencia de la Sala - sanciones municipales ante la jurisdicción laboral: 10
@@ -279,7 +278,7 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Intangibilidad de los actos propios: 2
 - Intimidad, datos personales y secreto de las comunicaciones: 4
 - Jerarquía impropia municipal: 2
-- Justicia administrativa pronta y cumplida (demora en resolver): 130
+- Justicia administrativa pronta y cumplida (demora en resolver): 131
 - Justicia pronta y cumplida en sede judicial: 2
 - Legitimación del Alcalde ante la Sala: 2
 - Libertad de asociación: 1
@@ -319,7 +318,6 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Tutela judicial - cobro y títulos ejecutivos: 1
 - Zona marítimo terrestre y dominio público: 4
 - Órganos colegiados - privacidad de las sesiones: 2
-- Por clasificar: 4
 
 ### Jurisprudencia de casación (Sala Primera)
 
@@ -328,7 +326,7 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Arbitraje - nulidad del laudo: 9
 - Arrendamiento de inmuebles - precio y reajuste: 3
 - Calles y caminos públicos: 1
-- Competencia del jerarca impropio - conflicto entre jerarcas impropios: 14
+- Competencia del jerarca impropio - conflicto entre jerarcas impropios: 15
 - Competencia del jerarca impropio - materia laboral: 17
 - Competencia del jerarca impropio - otras materias y límites del control: 6
 - Competencia entre tribunales: 17
@@ -365,13 +363,13 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Uso del suelo, planes reguladores y construcciones: 3
 
 Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre de 2026; antes estaban en la carpeta de la búsqueda que las trajo.
-- Por clasificar: 1
 
 ### Jurisprudencia judicial (NexusPJ)
 
 - Acoso laboral y cambio abusivo de condiciones: 6
 - Adición y aclaración de resoluciones judiciales: 3
 - Agotamiento de la vía administrativa y caducidad de la acción: 2
+- Aguinaldo y salario en el empleo privado: 1
 - Apelación en procesos judiciales - agravios precluidos o ajenos a lo resuelto: 12
 - Apelación en procesos judiciales - plazo: 4
 - Apelación en procesos judiciales - resoluciones apelables: 9
@@ -387,13 +385,14 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Costas del proceso: 7
 - Despido en el empleo privado: 43
 - Ejecución de sentencias: 2
-- Empleo público (jornada y horas extra): 10
+- Empleo público (jornada y horas extra): 13
 - Empleo público (nombramiento, estabilidad y cese): 15
 - Empleo público (reajuste salarial de profesionales, DG-078-89): 66
-- Empleo público (salarios y equiparaciones): 57
+- Empleo público (salarios y equiparaciones): 59
 - Familia: 5
 - Honorarios profesionales - cobro: 1
 - Huelga y conflictos colectivos: 5
+- Irrenunciabilidad, transacción y finiquito laboral: 3
 - Jornada y horas extra en el empleo privado: 3
 - Medidas cautelares en procesos judiciales: 1
 - Notariado - régimen disciplinario: 3
@@ -418,7 +417,7 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Penal - tipicidad de los delitos patrimoniales: 3
 - Pensiones y jubilaciones: 2
 - Potestad disciplinaria en el empleo público: 57
-- Prescripción de derechos laborales: 2
+- Prescripción de derechos laborales: 4
 - Procesos judiciales - nulidad y apelación de sentencias: 6
 - Propiedad, contratos y obligaciones civiles y comerciales: 1
 - Recurso de casación - admisibilidad y técnica: 4
@@ -429,7 +428,6 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Responsabilidad patrimonial del Estado: 1
 - Riesgos del trabajo: 1
 - Suspensión del proceso por acción de inconstitucionalidad pendiente: 5
-- Por clasificar: 11
 
 ### Jurisprudencia electoral (TSE)
 

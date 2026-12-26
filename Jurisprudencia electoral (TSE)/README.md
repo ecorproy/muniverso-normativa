@@ -4,7 +4,7 @@ Resoluciones del TSE sobre cargos municipales de elección popular, ordenadas po
 decidió el caso. La ficha resume esa razón en `ratio`, con su considerando y el resultado; el tipo de asunto queda en `temas` y,
 cuando corresponde, el cargo y la causal en sus campos. Lo nuevo entra a «Por clasificar» hasta que se lee.
 
-Total: 553 resoluciones · actualizado 2026-12-25
+Total: 553 resoluciones · actualizado 2026-12-26
 
 | Carpeta | Resoluciones |
 |---|---|

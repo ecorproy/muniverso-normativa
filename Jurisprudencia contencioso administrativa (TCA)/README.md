@@ -443,7 +443,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 111-2005](Anulación%20de%20actos%20favorables%20-%20lesividad%20y%20artículo%20173%20de%20la%20LGAP/TCA%20Sección%20III%20111-2005.md) | 2005-04-18 | Alajuela | Con lugar: anula lo impugnado | La Municipalidad no puede desconocer sus actos previos sobre un proyecto sin seguir el procedimiento de revocación o anulación. |
 | [TCA Sección III 4518-1995](Anulación%20de%20actos%20favorables%20-%20lesividad%20y%20artículo%20173%20de%20la%20LGAP/TCA%20Sección%20III%204518-1995.md) | 1995-10-27 | Montes de Oca | Con lugar: anula lo impugnado | La Municipalidad no puede archivar el asunto y dejar vigente una anulación hecha sin el trámite del artículo 173 de la LGAP. |
 
-### Apelación per saltum - requisitos (37)
+### Apelación per saltum - requisitos (39)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -458,6 +458,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 466-2015](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20466-2015.md) | 2015-09-23 | Alajuela | Inadmisible | La falta de respuesta a una revisión no abre el per saltum; debía apelarse la resolución que la declaró sin lugar. |
 | [TCA Sección III 320-2012](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20320-2012.md) | 2012-08-09 | Nicoya | Rechaza el per saltum | El per saltum solo cabe por la falta de respuesta a la revocatoria o a la apelación, no por la inactividad ante un recurso extraordinario de revisión. |
 | [TCA Sección III 236-2012](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20236-2012.md) | 2012-06-15 | San Isidro | Rechazo de plano | Contra la denegatoria de la apelación cabe la apelación por inadmisión, no el per saltum. |
+| [TCA Sección III 177-2012](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20177-2012.md) | 2012-05-11 | La Unión | Sin lugar | El per saltum exige que el Concejo o el Alcalde hayan resuelto el fondo: suple el silencio al tramitar la apelación, no la falta de decisión. |
 | [TCA Sección III 78-2012](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%2078-2012.md) | 2012-02-23 | Santo Domingo | Inadmisible | El per saltum exige una decisión previa del Concejo o del Alcalde; no permite llevar directamente al Tribunal lo resuelto por una dependencia subordinada. |
 | [TCA Sección III 77-2012](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%2077-2012.md) | 2012-02-23 | Santo Domingo | Inadmisible | El per saltum exige una decisión previa del Concejo o del Alcalde; no permite llevar directamente al Tribunal lo resuelto por una dependencia subordinada. |
 | [TCA Sección III 432-2011](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20432-2011.md) | 2011-11-11 | Liberia | Rechazo de plano | No hay silencio, sino rechazo expreso de un acto de ejecución firme: no cabe el per saltum ni la apelación directa. |
@@ -481,6 +482,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 657-2008](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20657-2008.md) | 2008-09-05 | San José | Sin lugar | La apelación per saltum no procede cuando el Concejo no resuelve la apelación contra otro funcionario municipal. |
 | [TCA Sección I 197-2008](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20I%20197-2008.md) | 2008-07-04 | La Cruz | Rechazo de plano | Si la Municipalidad denegó de forma expresa la apelación, procede la apelación por inadmisión y no la per saltum. |
 | [TCA Sección III 471-2006](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20471-2006.md) | 2006-11-17 | Escazú | Sin lugar | La apelación per saltum exige un recurso contra un acuerdo del Concejo: aquí solo se había recurrido lo resuelto por el alcalde. |
+| [TCA Sección III 369-2003](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20369-2003.md) | 2003-12-05 | Carrillo | Rechazo de plano | El Tribunal solo conoce si antes se presentó en tiempo la apelación ante la municipalidad; no admite gestiones directas. |
 | [TCA Sección III 168-2003](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20168-2003.md) | 2003-06-20 | Parrita | Con lugar | El Concejo no elevó la apelación en el plazo legal: procede el per saltum. |
 | [TCA Sección III 604-2002](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20604-2002.md) | 2002-06-21 | Curridabat | Rechazo de plano | El Concejo ya había rechazado los recursos por extemporáneos: procedía la apelación por inadmisión y no la per saltum. |
 | [TCA Sección I 383-2002](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20I%20383-2002.md) | 2002-04-10 | San José | Rechazo de plano | No hay acuerdo del Concejo ni recurso pendiente de resolver: el per saltum no procede. |
@@ -737,16 +739,18 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 322-2021](Comités%20cantonales%20de%20deportes%20-%20elección/TCA%20Sección%20III%20322-2021.md) | 2021-07-29 | Pococí | Sin lugar | Los dos votos cuestionados no cambiaban el resultado de la elección: el vicio no es sustancial y no la anula. |
 | [TCA Sección II 322-2008](Comités%20cantonales%20de%20deportes%20-%20elección/TCA%20Sección%20II%20322-2008.md) | 2008-09-30 | Goicoechea | Con lugar: anula lo impugnado | La convocatoria a elegir el comité cantonal de deportes debe respetar los plazos de su reglamento. |
 
-### Competencia del jerarca impropio - contratación pública (40)
+### Competencia del jerarca impropio - contratación pública (42)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
 | [TCA 5618-2026](Competencia%20del%20jerarca%20impropio%20-%20contratación%20pública/TCA%205618-2026.md) | 2026-08-17 | Los Chiles | Rechazo de plano | El acuerdo versa sobre contratación pública, que tiene su propio régimen de recursos y es ajena al jerarca impropio. |
 | [TCA 2286-2026](Competencia%20del%20jerarca%20impropio%20-%20contratación%20pública/TCA%202286-2026.md) | 2026-04-14 | Moravia | Rechazo de plano | Los actos de un procedimiento de contratación pública tienen su propio régimen de recursos, ajeno al jerarca impropio. |
 | [TCA 11382-2025](Competencia%20del%20jerarca%20impropio%20-%20contratación%20pública/TCA%2011382-2025.md) | 2025-12-17 | Los Chiles | Sin lugar | El acuerdo versa sobre contratación pública, que tiene su propio régimen de recursos y es ajena al jerarca impropio. |
+| [TCA 10108-2025](Competencia%20del%20jerarca%20impropio%20-%20contratación%20pública/TCA%2010108-2025.md) | 2025-10-23 | Garabito | Rechazo de plano | La contratación pública municipal tiene su propio régimen de recursos y es ajena al jerarca impropio. |
 | [TCA 6324-2025](Competencia%20del%20jerarca%20impropio%20-%20contratación%20pública/TCA%206324-2025.md) | 2025-06-26 |  | Rechazo de plano | Los actos de un procedimiento de contratación pública tienen su propio régimen de recursos, ajeno al jerarca impropio. |
 | [TCA 4079-2025](Competencia%20del%20jerarca%20impropio%20-%20contratación%20pública/TCA%204079-2025.md) | 2025-04-30 | Curridabat | Sin lugar | El acuerdo versa sobre contratación pública, que tiene su propio régimen de recursos y es ajena al jerarca impropio. |
 | [TCA 3505-2025](Competencia%20del%20jerarca%20impropio%20-%20contratación%20pública/TCA%203505-2025.md) | 2025-04-08 | Nicoya | Rechazo de plano | La contratación pública tiene su propio régimen de recursos y es ajena al jerarca impropio municipal. |
+| [TCA 850-2025](Competencia%20del%20jerarca%20impropio%20-%20contratación%20pública/TCA%20850-2025.md) | 2025-02-05 | Paquera | Rechazo de plano | La contratación pública municipal tiene su propio régimen de recursos y es ajena al jerarca impropio. |
 | [TCA 7996-2024](Competencia%20del%20jerarca%20impropio%20-%20contratación%20pública/TCA%207996-2024.md) | 2024-11-07 | Santa Cruz | Rechazo de plano | La contratación pública tiene su propio régimen de recursos y es ajena al jerarca impropio municipal. |
 | [TCA 6866-2024](Competencia%20del%20jerarca%20impropio%20-%20contratación%20pública/TCA%206866-2024.md) | 2024-10-09 | Desamparados | Rechazo de plano | La contratación pública tiene su propio régimen de recursos y es ajena al jerarca impropio municipal. |
 | [TCA 4595-2024](Competencia%20del%20jerarca%20impropio%20-%20contratación%20pública/TCA%204595-2024.md) | 2024-07-16 | Bagaces | Rechazo de plano | La contratación pública tiene su propio régimen de recursos y es ajena al jerarca impropio municipal. |
@@ -789,7 +793,7 @@ Total: 0 · actualizado 2026-12-26
 | [Sentencia TCA III 2014-000108](Competencia%20del%20jerarca%20impropio%20-%20materia%20electoral/Sentencia%20TCA%20III%202014-000108.md) | 2014-03-12 | Siquirres | Mal elevado o mal admitido | La convocatoria a un plebiscito para revocar el mandato del alcalde es materia electoral: el Tribunal no es competente. |
 | [Sentencia TCA III 2012-000300](Competencia%20del%20jerarca%20impropio%20-%20materia%20electoral/Sentencia%20TCA%20III%202012-000300.md) | 2012-07-31 | Pérez Zeledón | Mal elevado o mal admitido | El plebiscito para revocar el mandato del alcalde es materia electoral: el Tribunal no es competente. |
 
-### Competencia del jerarca impropio - materia laboral (266)
+### Competencia del jerarca impropio - materia laboral (268)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -1023,6 +1027,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 315-2016](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%20315-2016.md) | 2016-07-14 | Orotina | Incompetencia: remite el asunto | Lo resuelto por la Alcaldía en materia laboral se apela ante el juzgado de trabajo, como jerarca impropio, y no ante este Tribunal. |
 | [TCA Sección III 98-2016](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%2098-2016.md) | 2016-03-16 | Acosta | Incompetencia: remite el asunto | Lo resuelto por la Alcaldía en materia laboral se apela ante el juzgado de trabajo, como jerarca impropio, y no ante este Tribunal. |
 | [TCA Sección III 79-2016](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%2079-2016.md) | 2016-03-03 | Curridabat | Inadmisible | Lo resuelto por la Alcaldía en materia laboral se apela ante el juzgado de trabajo, como jerarca impropio, y no ante este Tribunal. |
+| [TCA Sección III 518-2015](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%20518-2015.md) | 2015-10-28 | Siquirres | Inadmisible | Los reclamos de ajustes salariales de servidores municipales corresponden a la jurisdicción laboral y no al jerarca impropio contencioso administrativo. |
 | [TCA Sección III 499-2015](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%20499-2015.md) | 2015-10-05 | Sarchí | Inadmisible | El asunto es de contenido laboral, excluido de la competencia de este Tribunal como jerarca impropio. |
 | [TCA Sección III 445-2015](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%20445-2015.md) | 2015-09-08 | Turrubares | Inadmisible | La terminación del contrato de trabajo de un servidor municipal corresponde a la jurisdicción laboral, no al Tribunal Contencioso como jerarca impropio. |
 | [TCA Sección III 432-2015](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%20432-2015.md) | 2015-08-31 | Tibás | Inadmisible | El asunto es de contenido laboral, excluido de la competencia de este Tribunal como jerarca impropio. |
@@ -1030,6 +1035,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 72-2015](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%2072-2015.md) | 2015-02-26 | San Pablo | Rechazo de plano | Lo resuelto por la Alcaldía en materia laboral se apela ante el juzgado de trabajo, como jerarca impropio, y no ante este Tribunal. |
 | [TCA Sección III 14-2015](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%2014-2015.md) | 2015-01-26 | San Pablo | Mal elevado o mal admitido | El asunto es de contenido laboral, excluido de la competencia de este Tribunal como jerarca impropio. |
 | [TCA Sección III 275-2014](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%20275-2014.md) | 2014-06-11 | Cóbano | Mal elevado o mal admitido | Lo resuelto por el intendente de un concejo de distrito en materia laboral tampoco lo conoce este Tribunal, sino la jurisdicción laboral. |
+| [TCA Sección III 237-2014](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%20237-2014.md) | 2014-05-21 | San José | Mal elevado o mal admitido | El pago de dietas por asistir a la Junta de Relaciones Laborales es materia laboral y lo conoce el jerarca impropio laboral. |
 | [TCA Sección III 205-2014](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%20205-2014.md) | 2014-04-30 | Vázquez de Coronado | Mal elevado o mal admitido | El asunto es de contenido laboral, excluido de la competencia de este Tribunal como jerarca impropio. |
 | [TCA Sección III 204-2013](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%20204-2013.md) | 2013-05-23 | Orotina | Inadmisible | El asunto es de contenido laboral, excluido de la competencia de este Tribunal como jerarca impropio. |
 | [TCA Sección III 376-2012](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%20376-2012.md) | 2012-09-20 | San Mateo | Mal elevado o mal admitido | El asunto es de contenido laboral, excluido de la competencia de este Tribunal como jerarca impropio. |
@@ -1060,7 +1066,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 1261-2009](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%201261-2009.md) | 2009-06-26 | Oreamuno | Rechazo de plano | El despido de servidores municipales no llega a este Tribunal: el Código Municipal le asignaba al Concejo agotar la vía. |
 | [TCA Sección I 500-2005](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20I%20500-2005.md) | 2005-11-16 | Alajuela | Sin lugar | El reclamo de la exservidora es materia laboral confiada al Alcalde y no admite apelación ante el Concejo. |
 
-### Competencia del jerarca impropio - materia tributaria (84)
+### Competencia del jerarca impropio - materia tributaria (90)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -1102,6 +1108,12 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 421-2019](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%20Sección%20III%20421-2019.md) | 2019-08-30 | San José | Inadmisible | En materia de impuesto de patentes, lo resuelto por el Concejo agota la vía: no cabe apelación ante el jerarca impropio. |
 | [TCA Sección III 419-2019](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%20Sección%20III%20419-2019.md) | 2019-08-30 | Tilarán | Inadmisible | La modificación automática del valor del inmueble no es revisable por el jerarca impropio, tampoco por vía de revisión. |
 | [TCA Sección III 242-2019](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%20Sección%20III%20242-2019.md) | 2019-05-08 | Montes de Oro | Inadmisible | En materia de impuesto de patentes, lo resuelto por el Concejo agota la vía: no cabe apelación ante el jerarca impropio. |
+| [TCA Sección III 200-2019](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%20Sección%20III%20200-2019.md) | 2019-04-12 | San José | Inadmisible | La apelación per saltum sobre la exención del impuesto de bienes inmuebles le corresponde al Tribunal Fiscal Administrativo y no al Tribunal Contencioso Administrativo. |
+| [TCA Sección III 198-2019](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%20Sección%20III%20198-2019.md) | 2019-04-08 | Flores | Inadmisible | La prescripción del impuesto de bienes inmuebles la conoce el Tribunal Fiscal Administrativo, y la apelación se presenta ante la municipalidad. |
+| [TCA Sección III 195-2019](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%20Sección%20III%20195-2019.md) | 2019-04-04 | San José | Inadmisible | La apelación per saltum sobre la exención del impuesto de bienes inmuebles le corresponde al Tribunal Fiscal Administrativo y no al Tribunal Contencioso Administrativo. |
+| [TCA Sección III 193-2019](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%20Sección%20III%20193-2019.md) | 2019-04-04 | San José | Inadmisible | La apelación per saltum sobre la exención del impuesto de bienes inmuebles le corresponde al Tribunal Fiscal Administrativo y no al Tribunal Contencioso Administrativo. |
+| [TCA Sección III 192-2019](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%20Sección%20III%20192-2019.md) | 2019-04-04 | San José | Inadmisible | La apelación per saltum sobre la exención del impuesto de bienes inmuebles le corresponde al Tribunal Fiscal Administrativo y no al Tribunal Contencioso Administrativo. |
+| [TCA 20194-2019](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%2020194-2019.md) | 2019-04-04 | San José | Inadmisible | La apelación per saltum sobre la exención del impuesto de bienes inmuebles le corresponde al Tribunal Fiscal Administrativo y no al Tribunal Contencioso Administrativo. |
 | [TCA Sección III 189-2019](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%20Sección%20III%20189-2019.md) | 2019-04-01 | Flores | Mal elevado | La no sujeción al impuesto sobre bienes inmuebles se apela ante el Tribunal Fiscal Administrativo; la Municipalidad debió corregir lo que ese tribunal le previno. |
 | [TCA Sección III 37-2019](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%20Sección%20III%2037-2019.md) | 2019-01-30 | Osa | Inadmisible | La ley especial del impuesto de patentes tiene su propio régimen de recursos, que se agota en la Municipalidad y excluye al jerarca impropio. |
 | [TCA Sección III 566-2018](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%20Sección%20III%20566-2018.md) | 2018-11-30 | San Pablo | Inadmisible | La ley especial del impuesto de patentes tiene su propio régimen de recursos, que se agota en la Municipalidad y excluye al jerarca impropio. |
@@ -1149,12 +1161,13 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 611-2002](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%20Sección%20III%20611-2002.md) | 2002-07-05 | Belén | Mal elevado o mal admitido | El acuerdo que confirma el impuesto sobre canteras es tributario y no tiene recurso en esta vía. |
 | [TCA Sección III 125-2001](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%20Sección%20III%20125-2001.md) | 2001-02-09 |  | Rechazo de plano | El cobro de un tributo municipal se impugna en el proceso especial tributario, no ante el jerarca impropio. |
 
-### Competencia del jerarca impropio - otras materias y límites del control (111)
+### Competencia del jerarca impropio - otras materias y límites del control (113)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
 | [TCA 2232-2026](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%202232-2026.md) | 2026-04-09 |  | Inadmisible | Si la ley de impuestos del cantón asigna a otro órgano el agotamiento de la vía, el jerarca impropio no puede conocer la apelación. |
 | [TCA 5008-2023](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%205008-2023.md) | 2023-10-31 |  | Inadmisible | Lo resuelto por el Concejo según la Ley 8824 agota la vía: no cabe apelación ante el jerarca impropio. |
+| [TCA Sección III 253-2023](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%20253-2023.md) | 2023-06-23 | San José | Inadmisible | El jerarca impropio no puede obligar a la municipalidad a desafectar un bien de dominio público: no conoce pretensiones de hacer. |
 | [TCA 181-2023](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20181-2023.md) | 2023-05-17 | San José | Inadmisible | El jerarca impropio solo revisa actos formales: los silencios, las omisiones y las actuaciones materiales son ajenos a su competencia. |
 | [TCA Sección III 168-2023](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%20168-2023.md) | 2023-04-28 | Flores | Inadmisible | La medida cautelar judicial que permitió reabrir el bar se ejecuta en esa sede (art. 27 del Código Procesal Contencioso Administrativo), no por apelación. |
 | [TCA 152-2023](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20152-2023.md) | 2023-04-25 | Santa Ana | Inadmisible | Lo que se pide es una pretensión de hacer o dar: el jerarca impropio solo revisa la legalidad del acto y no puede imponer conductas a la Municipalidad. |
@@ -1167,6 +1180,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 455-2021](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%20455-2021.md) | 2021-10-28 | Alajuela | Inadmisible | Lo que se pide es una pretensión de hacer o dar: el jerarca impropio solo revisa la legalidad del acto y no puede imponer conductas a la Municipalidad. |
 | [TCA Sección III 134-2021](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%20134-2021.md) | 2021-03-25 | Goicoechea | Inadmisible | Lo que se pide es una pretensión de hacer o dar: el jerarca impropio solo revisa la legalidad del acto y no puede imponer conductas a la Municipalidad. |
 | [TCA Sección III 131-2021](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%20131-2021.md) | 2021-03-25 | Cóbano | Inadmisible | Lo que se pide es una pretensión de hacer o dar: el jerarca impropio solo revisa la legalidad del acto y no puede imponer conductas a la Municipalidad. |
+| [TCA Sección III 130-2021](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%20130-2021.md) | 2021-03-25 | Matina | Inadmisible | El jerarca impropio revisa actos concretos: no puede ordenar a la Alcaldía que haga, deje de hacer o dé algo, ni conocer omisiones. |
 | [TCA Sección III 129-2021](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%20129-2021.md) | 2021-03-25 | San Carlos | Inadmisible | Lo que se pide es una pretensión de hacer o dar: el jerarca impropio solo revisa la legalidad del acto y no puede imponer conductas a la Municipalidad. |
 | [TCA Sección III 33-2021](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%2033-2021.md) | 2021-01-29 | Puntarenas | Incompetencia: remite el asunto | Las diferencias entre el Concejo y su auditor interno las resuelve la Contraloría General de la República, no el jerarca impropio. |
 | [TCA Sección III 26-2021](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%2026-2021.md) | 2021-01-29 | Escazú | Inadmisible | Lo que se pide es una pretensión de hacer o dar: el jerarca impropio solo revisa la legalidad del acto y no puede imponer conductas a la Municipalidad. |
@@ -1265,7 +1279,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 5070-1996](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%205070-1996.md) | 1996-03-21 | Puntarenas | Sin lugar | El aumento del alquiler del mercado se rige por un procedimiento especial y no admite apelación ante el jerarca impropio. |
 | [TCA Sección III 5068-1996](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%205068-1996.md) | 1996-03-21 | Puntarenas | Sin lugar | El aumento del alquiler del mercado se rige por un procedimiento especial y no admite apelación ante el jerarca impropio. |
 
-### Competencia del jerarca impropio - reclamos de daños (33)
+### Competencia del jerarca impropio - reclamos de daños (37)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -1283,6 +1297,8 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 51-2020](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%2051-2020.md) | 2020-02-14 | Tilarán | Inadmisible | El reclamo de reajuste de precios es materia civil de hacienda, ajena al jerarca impropio. |
 | [TCA Sección III 431-2019](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%20431-2019.md) | 2019-08-30 | Curridabat | Inadmisible | El reclamo de daños y perjuicios es materia civil de hacienda: no requiere agotar la vía ante el jerarca impropio. |
 | [TCA Sección III 32-2019](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%2032-2019.md) | 2019-01-30 | San José | Inadmisible | El reclamo de daños y perjuicios es materia civil de hacienda: no requiere agotar la vía ante el jerarca impropio. |
+| [TCA Sección III 564-2018](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%20564-2018.md) | 2018-11-30 | Puriscal | Inadmisible | El jerarca impropio municipal no conoce omisiones administrativas ni reclamos de daños y perjuicios. |
+| [TCA Sección III 389-2017](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%20389-2017.md) | 2017-09-29 | Puriscal | Inadmisible | El cobro municipal por daños a la vía pública es una discusión de responsabilidad civil, que corresponde a la sede judicial. |
 | [TCA Sección III 159-2017](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%20159-2017.md) | 2017-04-24 | Alajuela | Inadmisible | El reclamo de daños y perjuicios es materia civil de hacienda: no requiere agotar la vía ante el jerarca impropio. |
 | [TCA Sección III 156-2017](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%20156-2017.md) | 2017-04-24 | San José | Mal elevado o mal admitido | El reclamo de daños y perjuicios es materia civil de hacienda: no requiere agotar la vía ante el jerarca impropio. |
 | [TCA Sección III 94-2017](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%2094-2017.md) | 2017-03-13 | Santo Domingo | Inadmisible | El reclamo de daños y perjuicios es materia civil de hacienda: no requiere agotar la vía ante el jerarca impropio. |
@@ -1300,8 +1316,10 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 2218-2010](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%202218-2010.md) | 2010-06-10 | San José | Mal elevado | El jerarca impropio solo controla la legalidad del acto; no resuelve reclamos de dinero, que pueden plantearse directamente en la vía judicial. |
 | [TCA Sección III 1981-2010](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%201981-2010.md) | 2010-05-24 | Pococí | Sin lugar | El reclamo de daños contra la Municipalidad no se decide en la jerarquía impropia: puede acudirse directamente a la vía judicial. |
 | [TCA Sección III 1269-2010](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%201269-2010.md) | 2010-04-08 | San Pablo | Rechazo de plano | El reclamo de daños y perjuicios es materia civil de hacienda: no requiere agotar la vía ante el jerarca impropio. |
+| [TCA Sección I 130-2009](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20I%20130-2009.md) | 2009-03-25 | Buenos Aires | Rechazo de plano | El jerarca impropio no conoce de incumplimientos contractuales de la municipalidad ni de indemnizaciones, que exigen un proceso judicial ordinario. |
 | [TCA Sección III 270-2009](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%20270-2009.md) | 2009-02-20 | Santo Domingo | Sin lugar | El reclamo de daños contra la Municipalidad no se decide en la jerarquía impropia: puede acudirse directamente a la vía judicial. |
 | [TCA Sección III 678-2008](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%20678-2008.md) | 2008-09-12 | San José | Sin lugar | El reclamo de daños contra la Municipalidad no se decide en la jerarquía impropia: puede acudirse directamente a la vía judicial. |
+| [TCA Sección III 372-2003](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%20372-2003.md) | 2003-12-05 | Guácimo | Sin lugar | El jerarca impropio no puede declarar indemnizaciones ni ordenar reconstruir lo demolido: eso exige un proceso judicial. |
 
 ### Competencia entre tribunales (5)
 
@@ -1570,7 +1588,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 444-2012](Cumplimiento%20de%20sentencias%20firmes/TCA%20Sección%20III%20444-2012.md) | 2012-10-25 | Puriscal | Con lugar: anula lo impugnado | El Concejo no puede adoptar un acuerdo contrario a lo ordenado en una sentencia firme. |
 | [TCA Sección III 209-2009](Cumplimiento%20de%20sentencias%20firmes/TCA%20Sección%20III%20209-2009.md) | 2009-01-06 | Puntarenas | Sin lugar | No cabe veto contra el acuerdo que ejecuta una sentencia firme: la imposibilidad de cumplirla se alega en el proceso de ejecución. |
 
-### Debido proceso en sede municipal (25)
+### Debido proceso en sede municipal (26)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -1594,6 +1612,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 3577-2010](Debido%20proceso%20en%20sede%20municipal/TCA%20Sección%20III%203577-2010.md) | 2010-09-22 | Tibás | Con lugar: anula lo impugnado | El recurrente puede ampliar sus alegatos al acudir al superior: el Concejo debe resolverlos todos. |
 | [TCA Sección II 113-2010](Debido%20proceso%20en%20sede%20municipal/TCA%20Sección%20II%20113-2010.md) | 2010-03-12 | Cartago | Con lugar: anula lo impugnado | Es nulo el acuerdo que elimina la licencia de una persona sin darle audiencia sobre el recurso planteado por un tercero. |
 | [TCA Sección III 947-2010](Debido%20proceso%20en%20sede%20municipal/TCA%20Sección%20III%20947-2010.md) | 2010-03-11 | Aserrí | Con lugar: anula el acuerdo | Es nulo el acuerdo sobre reapertura de un camino si se omitieron trámites sustanciales y se dejó en indefensión a los vecinos acusados de invadirlo. |
+| [TCA Sección II 307-2009](Debido%20proceso%20en%20sede%20municipal/TCA%20Sección%20II%20307-2009.md) | 2009-08-14 | Turrialba | Con lugar: anula lo impugnado | Es nulo el procedimiento que declara responsables a exregidores sin intimarles los cargos y se usa como simple investigación preliminar. |
 | [TCA Sección II 60-2009](Debido%20proceso%20en%20sede%20municipal/TCA%20Sección%20II%2060-2009.md) | 2009-03-04 | San Rafael | Con lugar: anula lo impugnado | El Concejo debe resolver lo que se le pidió: es nulo el acuerdo que respondió otra cosa ante un reclamo de responsabilidad patrimonial. |
 | [TCA Sección III 550-2008](Debido%20proceso%20en%20sede%20municipal/TCA%20Sección%20III%20550-2008.md) | 2008-08-21 | Barva | Con lugar: anula lo impugnado | Antes de resolver sobre el convenio, el Concejo debía dar participación a las empresas que lo firmaron. |
 | [TCA Sección III 288-2003](Debido%20proceso%20en%20sede%20municipal/TCA%20Sección%20III%20288-2003.md) | 2003-09-05 | La Unión | Con lugar: anula lo impugnado | El acuerdo que afecta derechos de los vecinos sin comunicarles ni oírlos antes es nulo por violación del debido proceso. |
@@ -1787,11 +1806,12 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección IV 75-2020](Empleo%20público%20%28salarios%20y%20equiparaciones%29/TCA%20Sección%20IV%2075-2020.md) | 2020-07-29 |  | Sin lugar | Los servidores no demostraron tener derecho a la equiparación salarial que reclaman. |
 | [TCA 56-2019](Empleo%20público%20%28salarios%20y%20equiparaciones%29/TCA%2056-2019.md) | 2019-06-14 |  | Sin lugar | La resolución DG-078-89 fue derogada: no hay derecho a la equiparación salarial que se pide. |
 
-### Estacionómetros (2)
+### Estacionómetros (3)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
 | [TCA 5590-2024](Estacionómetros/TCA%205590-2024.md) | 2024-08-29 | Montes de Oca | Sin lugar | La fotografía y la demarcación prueban que el vehículo ocupaba un espacio con cobro; no hay agravio fundado. |
+| [TCA Sección III 464-2020](Estacionómetros/TCA%20Sección%20III%20464-2020.md) | 2020-07-31 | Grecia | Con lugar: anula lo impugnado | El reglamento municipal no puede crear multas por estacionar en zona prohibida, y el parquimetrista no puede imponer infracciones de la Ley 9078. |
 | [TCA Sección III 10-2020](Estacionómetros/TCA%20Sección%20III%2010-2020.md) | 2020-01-15 |  | Sin lugar | La boleta de parquímetros es válida si se hizo dentro del horario que fija el reglamento de estacionómetros. |
 
 ### Expropiación - justiprecio (6)
@@ -1949,12 +1969,13 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 4449-1995](Legitimación%20para%20recurrir/TCA%20Sección%20III%204449-1995.md) | 1995-10-09 |  | Mal elevado o mal admitido | El regidor y el vecino sin una lesión directa y personal carecen de legitimación para apelar el nombramiento de la comisión de festejos. |
 | [TCA Sección III 3151-1994](Legitimación%20para%20recurrir/TCA%20Sección%20III%203151-1994.md) | 1994-11-08 | Parrita | Con lugar | Quien defiende un interés difuso está legitimado para recurrir el acuerdo municipal. |
 
-### Licencias comerciales (23)
+### Licencias comerciales (24)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
 | [TCA 5184-2023](Licencias%20comerciales/TCA%205184-2023.md) | 2023-11-06 | Alajuela | Sin lugar | La clausura de una actividad sin licencia es poder de policía y no exige procedimiento previo. |
 | [Sentencia TCA JI 2023-003972](Licencias%20comerciales/Sentencia%20TCA%20JI%202023-003972.md) | 2023-09-29 | Curridabat | Parcialmente con lugar | La Municipalidad puede prohibir la pólvora en sus bienes, pero no vedar en general su venta ni su uso privado. |
+| [TCA Sección IV 11-2022](Licencias%20comerciales/TCA%20Sección%20IV%2011-2022.md) | 2022-02-07 | San José | Parcialmente con lugar | Son nulas las patentes comerciales otorgadas sin uso de suelo conforme; quien alegue un uso anterior a la regulación debe probarlo. |
 | [TCA Sección III 337-2021](Licencias%20comerciales/TCA%20Sección%20III%20337-2021.md) | 2021-07-29 | Escazú | Con lugar: anula lo impugnado | La licencia municipal solo es exigible para actividades lucrativas: la bodega propia no la requiere. |
 | [TCA Sección III 284-2021](Licencias%20comerciales/TCA%20Sección%20III%20284-2021.md) | 2021-06-29 | Heredia | Sin lugar | La Municipalidad puede ejercer su poder de policía sobre rótulos sin licencia, incluso en vías nacionales. |
 | [TCA Sección III 223-2021](Licencias%20comerciales/TCA%20Sección%20III%20223-2021.md) | 2021-05-27 | Goicoechea | Sin lugar | Solo los comités regionales pueden promover ferias del agricultor: la asociación sin autorización legal no tiene derecho a la licencia. |
@@ -2013,7 +2034,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección V 24-2014](Litisconsorcio,%20integración%20de%20partes%20y%20acumulación/TCA%20Sección%20V%2024-2014.md) | 2014-04-04 |  | Ordena acumular los procesos | Los dos procesos son conexos: se acumulan, y el más avanzado espera al otro. |
 | [TCA Sección VI 4313-2010](Litisconsorcio,%20integración%20de%20partes%20y%20acumulación/TCA%20Sección%20VI%204313-2010.md) | 2010-11-17 |  | Ordena integrar a otra parte | Se pide anular un artículo del reglamento de reajustes: el Estado debe integrarse al proceso. |
 
-### Medidas cautelares en la jerarquía impropia (41)
+### Medidas cautelares en la jerarquía impropia (43)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -2037,6 +2058,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA 9678-2024](Medidas%20cautelares%20en%20la%20jerarquía%20impropia/TCA%209678-2024.md) | 2024-12-19 | Garabito | Sin lugar | No se cumplieron los tres presupuestos de la medida cautelar. |
 | [TCA 6951-2024](Medidas%20cautelares%20en%20la%20jerarquía%20impropia/TCA%206951-2024.md) | 2024-10-10 | Zarcero | Sin lugar | La medida cautelar se rechaza si no se demuestran el daño grave y los demás presupuestos que exige la ley. |
 | [TCA 6440-2024](Medidas%20cautelares%20en%20la%20jerarquía%20impropia/TCA%206440-2024.md) | 2024-09-26 | Desamparados | Sin lugar | La solicitud no argumentó ni probó los presupuestos de la medida cautelar. |
+| [TCA 1361-2024](Medidas%20cautelares%20en%20la%20jerarquía%20impropia/TCA%201361-2024.md) | 2024-03-05 | San Carlos | Sin lugar | El jerarca impropio solo puede ordenar medidas cautelares a la Alcaldía o al Concejo, no suspender la caducidad de un plano ante el Registro. |
 | [TCA 4948-2023](Medidas%20cautelares%20en%20la%20jerarquía%20impropia/TCA%204948-2023.md) | 2023-10-30 | San Carlos | Con lugar | El actor acreditó los tres presupuestos: se ordena reinstalarlo de forma provisional. |
 | [TCA Sección III 248-2022](Medidas%20cautelares%20en%20la%20jerarquía%20impropia/TCA%20Sección%20III%20248-2022.md) | 2022-05-31 | Heredia | Con lugar | La apelación del artículo 171 del Código Municipal suspende el acto recurrido: el alcalde debió reconocer esa suspensión. |
 | [TCA Sección III 413-2021](Medidas%20cautelares%20en%20la%20jerarquía%20impropia/TCA%20Sección%20III%20413-2021.md) | 2021-09-29 | Grecia | Sin lugar | La medida cautelar se rechaza si no se demuestran el daño grave y los demás presupuestos que exige la ley. |
@@ -2046,6 +2068,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 10-2019](Medidas%20cautelares%20en%20la%20jerarquía%20impropia/TCA%20Sección%20III%2010-2019.md) | 2019-01-18 | Alajuela | Con lugar | Cerrar el centro educativo causaría un daño grave a sus alumnos: se suspende la ejecución, con condiciones. |
 | [TCA 621-2018](Medidas%20cautelares%20en%20la%20jerarquía%20impropia/TCA%20621-2018.md) | 2018-10-31 | San José | Sin lugar | El solicitante no probó el daño grave: falta el peligro en la demora. |
 | [TCA Sección III 453-2017](Medidas%20cautelares%20en%20la%20jerarquía%20impropia/TCA%20Sección%20III%20453-2017.md) | 2017-11-13 | San José | Sin lugar | La medida cautelar se rechaza si no se demuestran el daño grave y los demás presupuestos que exige la ley. |
+| [TCA Sección III 492-2016](Medidas%20cautelares%20en%20la%20jerarquía%20impropia/TCA%20Sección%20III%20492-2016.md) | 2016-11-03 | Heredia | Rechazo de plano | Ante el jerarca impropio municipal no cabe una medida cautelar previa, y menos contra lo resuelto por el juzgado de trabajo como jerarca impropio laboral. |
 | [TCA Sección III 193-2014](Medidas%20cautelares%20en%20la%20jerarquía%20impropia/TCA%20Sección%20III%20193-2014.md) | 2014-04-30 | Belén | Sin lugar | La medida cautelar carece de instrumentalidad: la orden de desalojo del parque ya estaba firme. |
 | [TCA Sección III 136-2014](Medidas%20cautelares%20en%20la%20jerarquía%20impropia/TCA%20Sección%20III%20136-2014.md) | 2014-03-27 | Escazú | Sin lugar | La medida cautelar es improcedente: por ley, el veto ya suspende la ejecución del acuerdo. |
 | [TCA Sección III 107-2014](Medidas%20cautelares%20en%20la%20jerarquía%20impropia/TCA%20Sección%20III%20107-2014.md) | 2014-03-05 | Escazú | Sin lugar | La medida cautelar es improcedente: por ley, el veto ya suspende la ejecución del acuerdo. |
@@ -2197,40 +2220,6 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 7902-1998](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%207902-1998.md) | 1998-05-29 | Heredia | Sin lugar | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 5000-1996](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%205000-1996.md) | 1996-03-08 | Matina | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 4328-1995](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%204328-1995.md) | 1995-09-22 | Belén | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
-
-### Por clasificar (29)
-
-| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
-|---|---|---|---|---|
-| [TCA 10108-2025](Por%20clasificar/TCA%2010108-2025.md) | 2025-10-23 | Garabito | Rechazo de plano |  |
-| [TCA 850-2025](Por%20clasificar/TCA%20850-2025.md) | 2025-02-05 | Paquera | Rechazo de plano |  |
-| [TCA 1361-2024](Por%20clasificar/TCA%201361-2024.md) | 2024-03-05 | San Carlos | Sin lugar (se rechaza o confirma) |  |
-| [TCA Sección III 253-2023](Por%20clasificar/TCA%20Sección%20III%20253-2023.md) | 2023-06-23 | San José | Inadmisible |  |
-| [TCA Sección III 203-2023](Por%20clasificar/TCA%20Sección%20III%20203-2023.md) | 2023-05-30 | Santa Ana | Con lugar (se acoge) |  |
-| [TCA Sección IV 11-2022](Por%20clasificar/TCA%20Sección%20IV%2011-2022.md) | 2022-02-07 | San José | Con lugar (se acoge) |  |
-| [TCA Sección III 171-2021](Por%20clasificar/TCA%20Sección%20III%20171-2021.md) | 2021-04-29 | Tibás | Con lugar (se acoge) |  |
-| [TCA Sección III 130-2021](Por%20clasificar/TCA%20Sección%20III%20130-2021.md) | 2021-03-25 | Matina | Inadmisible |  |
-| [TCA Sección III 464-2020](Por%20clasificar/TCA%20Sección%20III%20464-2020.md) | 2020-07-31 | Grecia | Con lugar (se acoge) |  |
-| [TCA Sección III 378-2020](Por%20clasificar/TCA%20Sección%20III%20378-2020.md) | 2020-06-29 | Santo Domingo | Con lugar (se acoge) |  |
-| [TCA Sección III 200-2019](Por%20clasificar/TCA%20Sección%20III%20200-2019.md) | 2019-04-12 | San José | Sin lugar (se rechaza o confirma) |  |
-| [TCA Sección III 198-2019](Por%20clasificar/TCA%20Sección%20III%20198-2019.md) | 2019-04-08 | Flores | Sin lugar (se rechaza o confirma) |  |
-| [TCA Sección III 195-2019](Por%20clasificar/TCA%20Sección%20III%20195-2019.md) | 2019-04-04 | San José | Sin lugar (se rechaza o confirma) |  |
-| [TCA Sección III 193-2019](Por%20clasificar/TCA%20Sección%20III%20193-2019.md) | 2019-04-04 | San José | Sin lugar (se rechaza o confirma) |  |
-| [TCA Sección III 192-2019](Por%20clasificar/TCA%20Sección%20III%20192-2019.md) | 2019-04-04 | San José | Sin lugar (se rechaza o confirma) |  |
-| [TCA 20194-2019](Por%20clasificar/TCA%2020194-2019.md) | 2019-04-04 | San José | Sin lugar (se rechaza o confirma) |  |
-| [TCA Sección III 564-2018](Por%20clasificar/TCA%20Sección%20III%20564-2018.md) | 2018-11-30 | Puriscal | Inadmisible |  |
-| [TCA Sección III 389-2017](Por%20clasificar/TCA%20Sección%20III%20389-2017.md) | 2017-09-29 | Puriscal | Inadmisible |  |
-| [TCA Sección III 492-2016](Por%20clasificar/TCA%20Sección%20III%20492-2016.md) | 2016-11-03 | Heredia | Sin lugar (se rechaza o confirma) |  |
-| [TCA Sección III 604-2015](Por%20clasificar/TCA%20Sección%20III%20604-2015.md) | 2015-12-16 | Tibás | Inadmisible |  |
-| [TCA Sección III 601-2015](Por%20clasificar/TCA%20Sección%20III%20601-2015.md) | 2015-12-10 | Naranjo | Inadmisible |  |
-| [TCA Sección III 518-2015](Por%20clasificar/TCA%20Sección%20III%20518-2015.md) | 2015-10-28 | Siquirres | Inadmisible |  |
-| [TCA Sección III 237-2014](Por%20clasificar/TCA%20Sección%20III%20237-2014.md) | 2014-05-21 | San José | Mal elevado |  |
-| [TCA Sección III 177-2012](Por%20clasificar/TCA%20Sección%20III%20177-2012.md) | 2012-05-11 | La Unión | Sin lugar (se rechaza o confirma) |  |
-| [TCA Sección IX 55-2010](Por%20clasificar/TCA%20Sección%20IX%2055-2010.md) | 2010-05-31 | Talamanca | Sin lugar (se rechaza o confirma) |  |
-| [TCA Sección II 307-2009](Por%20clasificar/TCA%20Sección%20II%20307-2009.md) | 2009-08-14 | Turrialba | Con lugar (se acoge) |  |
-| [TCA Sección I 130-2009](Por%20clasificar/TCA%20Sección%20I%20130-2009.md) | 2009-03-25 | Buenos Aires | Rechazo de plano |  |
-| [TCA Sección III 372-2003](Por%20clasificar/TCA%20Sección%20III%20372-2003.md) | 2003-12-05 | Guácimo | Sin lugar (se rechaza o confirma) |  |
-| [TCA Sección III 369-2003](Por%20clasificar/TCA%20Sección%20III%20369-2003.md) | 2003-12-05 | Carrillo | Rechazo de plano |  |
 
 ### Potestad disciplinaria en el empleo público (31)
 
@@ -2417,7 +2406,7 @@ Total: 0 · actualizado 2026-12-26
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 72-2021](Recurso%20de%20casación%20-%20admisibilidad%20y%20técnica/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2072-2021.md) | 2021-03-18 |  | Rechazo de plano | El recurso no explica con claridad qué normas o pruebas se infringieron ni combate el fundamento de la sentencia. |
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 71-2015](Recurso%20de%20casación%20-%20admisibilidad%20y%20técnica/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2071-2015.md) | 2015-07-02 |  | Admite en parte el recurso de casación | Solo se admiten los agravios que relacionan el reproche con las normas infringidas; los demás se rechazan de plano. |
 
-### Recurso extraordinario de revisión (61)
+### Recurso extraordinario de revisión (63)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -2447,6 +2436,8 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 127-2016](Recurso%20extraordinario%20de%20revisión/TCA%20Sección%20III%20127-2016.md) | 2016-04-21 | Zarcero | Inadmisible | El recurrente desistió y el Concejo se limitó a aceptarlo: no hay motivo de nulidad absoluta que sustente la revisión. |
 | [TCA Sección III 33-2016](Recurso%20extraordinario%20de%20revisión/TCA%20Sección%20III%2033-2016.md) | 2016-01-29 | Quepos | Rechazo de plano | El acuerdo no reúne los requisitos de la revisión, y los recursos contra actos de trámite no anulan por sí solos el acto final. |
 | [TCA Sección III 31-2016](Recurso%20extraordinario%20de%20revisión/TCA%20Sección%20III%2031-2016.md) | 2016-01-29 | Quepos | Rechazo de plano | El acuerdo no reúne los requisitos de la revisión, y los recursos contra actos de trámite no anulan por sí solos el acto final. |
+| [TCA Sección III 604-2015](Recurso%20extraordinario%20de%20revisión/TCA%20Sección%20III%20604-2015.md) | 2015-12-16 | Tibás | Inadmisible | No vale apelar por anticipado la eventual denegatoria del recurso extraordinario de revisión: la apelación es prematura y carece de agravios. |
+| [TCA Sección III 601-2015](Recurso%20extraordinario%20de%20revisión/TCA%20Sección%20III%20601-2015.md) | 2015-12-10 | Naranjo | Inadmisible | No vale apelar por anticipado la eventual denegatoria del recurso extraordinario de revisión: la apelación es prematura y carece de agravios. |
 | [TCA Sección III 476-2015](Recurso%20extraordinario%20de%20revisión/TCA%20Sección%20III%20476-2015.md) | 2015-09-25 | Corredores | Mal elevado o mal admitido | El recurso extraordinario de revisión no cumplía los requisitos y se rechazó sin entrar al fondo: no cabe la apelación. |
 | [TCA Sección III 318-2015](Recurso%20extraordinario%20de%20revisión/TCA%20Sección%20III%20318-2015.md) | 2015-06-25 | Santa Bárbara | Con lugar: anula lo impugnado | La revisión cumplía los requisitos de admisibilidad: la Alcaldía debe resolverla por el fondo. |
 | [TCA Sección III 237-2015](Recurso%20extraordinario%20de%20revisión/TCA%20Sección%20III%20237-2015.md) | 2015-05-14 | San José | Rechazo de plano | La Municipalidad ya respondió el recurso de revisión: no queda omisión que corregir. |
@@ -2769,18 +2760,21 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección X 111-2009](Tributos%20nacionales%20y%20aduanas/TCA%20Sección%20X%20111-2009.md) | 2009-10-14 |  | Parcialmente con lugar | El acto no explicó de dónde salió la suma del ajuste de ingresos: carece de fundamentación y es nulo. |
 | [TCA Sección VI 40-2008](Tributos%20nacionales%20y%20aduanas/TCA%20Sección%20VI%2040-2008.md) | 2008-06-27 |  | Sin lugar | El ajuste al valor aduanero se funda en un acto válido y firme, y no se probó un trato discriminatorio. |
 
-### Uso del suelo, planes reguladores y construcciones (34)
+### Uso del suelo, planes reguladores y construcciones (37)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
 | [TCA 9041-2025](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%209041-2025.md) | 2025-09-10 | San Pablo | Sin lugar | El condominio no puede suprimir las aceras exigidas en su diseño, aunque los condóminos estén de acuerdo. |
 | [TCA 3471-2024](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%203471-2024.md) | 2024-05-31 | Desamparados | Sin lugar | La torre se levantó sin permiso y el reglamento municipal de telecomunicaciones sí es aplicable: la denegatoria es válida. |
 | [TCA 3305-2023](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%203305-2023.md) | 2023-09-13 | Mora | Sin lugar | El principio preventivo impide conceder licencias para un relleno sanitario sin certeza sobre su sostenibilidad ambiental. |
+| [TCA Sección III 203-2023](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20203-2023.md) | 2023-05-30 | Santa Ana | Con lugar: anula lo impugnado | El certificado de uso de suelo es un acto reglado: si la zonificación permite la actividad, la municipalidad debe expedirlo sin agregar limitaciones. |
 | [Sentencia TCA III 2023-000111](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/Sentencia%20TCA%20III%202023-000111.md) | 2023-03-22 | Cartago | Parcialmente con lugar | Afectar la mitad de la finca por una zona protectora exige un sustento técnico que el acuerdo no tiene. |
 | [TCA Sección III 298-2022](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20298-2022.md) | 2022-06-30 | Buenos Aires | Con lugar: anula lo impugnado | El uso solicitado es conforme con la zonificación vigente: la Municipalidad debe expedir el certificado. |
 | [TCA Sección III 279-2022](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20279-2022.md) | 2022-06-30 | Alajuela | Con lugar | Probado que no hay naciente, no se aplica el retiro de la Ley Forestal: procede el uso de suelo industrial. |
 | [TCA Sección III 275-2021](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20275-2021.md) | 2021-06-29 | Desamparados | Sin lugar | La orden de demolición recae sobre el copropietario registral; la localización de su derecho en el plano no lo excluye. |
+| [TCA Sección III 171-2021](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20171-2021.md) | 2021-04-29 | Tibás | Con lugar: anula lo impugnado | Para dar un certificado de uso de suelo no se puede exigir que el dueño del inmueble esté al día con la CCSS cuando no es quien lo solicita. |
 | [TCA Sección III 613-2020](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20613-2020.md) | 2020-10-30 | Tibás | Con lugar: anula lo impugnado | No se probó que hubiera una construcción en proceso: la clausura es nula. |
+| [TCA Sección III 378-2020](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20378-2020.md) | 2020-06-29 | Santo Domingo | Con lugar: anula lo impugnado | La municipalidad debe respetar el uso no conforme preexistente y certificarlo si la actividad es la misma, sin pedir la intervención de otra institución. |
 | [TCA Sección III 318-2020](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20318-2020.md) | 2020-05-28 | San José | Sin lugar | La construcción sin permiso y sin retiro no se regulariza alegando propiedad; el acto está bien motivado. |
 | [TCA Sección III 203-2020](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20203-2020.md) | 2020-04-01 | Puriscal | Con lugar: anula lo impugnado | La Municipalidad no verificó técnicamente si la construcción afecta la naciente: su orden es nula. |
 | [TCA Sección III 442-2019](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20442-2019.md) | 2019-08-30 | Vázquez de Coronado | Sin lugar | No procede la licencia para modificar un inmueble ajeno, y la ilegalidad de los vecinos no la justifica. |
@@ -2925,7 +2919,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección I 287-2006](Veto%20municipal%20-%20trámite%20ante%20el%20Concejo%20y%20expediente%20mal%20elevado/TCA%20Sección%20I%20287-2006.md) | 2006-06-21 | Santa Ana | Mal elevado o mal admitido | El Concejo debe analizar los motivos del veto y razonar su rechazo antes de elevarlo. |
 | [TCA Sección I 189-2005](Veto%20municipal%20-%20trámite%20ante%20el%20Concejo%20y%20expediente%20mal%20elevado/TCA%20Sección%20I%20189-2005.md) | 2005-05-11 | Moravia | Mal elevado o mal admitido | El Concejo no rechazó ni tramitó formalmente el veto: el asunto fue mal elevado. |
 
-### Zona marítimo terrestre - concesiones y permisos (27)
+### Zona marítimo terrestre - concesiones y permisos (28)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -2949,6 +2943,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 105-2011](Zona%20marítimo%20terrestre%20-%20concesiones%20y%20permisos/TCA%20Sección%20III%20105-2011.md) | 2011-04-08 | Cóbano | Sin lugar | El avalúo del canon que no se impugnó a tiempo queda firme, y no puede pedirse otro antes de cinco años. |
 | [TCA Sección III 25-2011](Zona%20marítimo%20terrestre%20-%20concesiones%20y%20permisos/TCA%20Sección%20III%2025-2011.md) | 2011-01-31 | Liberia | Sin lugar | El avalúo del canon quedó firme porque no se recurrió: el cobro de la concesión es exigible. |
 | [TCA Sección III 24-2011](Zona%20marítimo%20terrestre%20-%20concesiones%20y%20permisos/TCA%20Sección%20III%2024-2011.md) | 2011-01-31 | Liberia | Sin lugar | El avalúo del canon quedó firme porque no se recurrió: el cobro de la concesión es exigible. |
+| [TCA Sección IX 55-2010](Zona%20marítimo%20terrestre%20-%20concesiones%20y%20permisos/TCA%20Sección%20IX%2055-2010.md) | 2010-05-31 | Talamanca | Sin lugar | Quien no prueba una ocupación real del lote no tiene derecho ni interés legítimo para exigir un permiso de uso en la zona marítimo terrestre. |
 | [TCA Sección III 1174-2010](Zona%20marítimo%20terrestre%20-%20concesiones%20y%20permisos/TCA%20Sección%20III%201174-2010.md) | 2010-03-25 | Parrita | Con lugar | La solicitud de prórroga de la concesión no era extemporánea: la Municipalidad debe valorarla según la Ley sobre la Zona Marítimo Terrestre. |
 | [Sentencia TCA VI 2009-000063](Zona%20marítimo%20terrestre%20-%20concesiones%20y%20permisos/Sentencia%20TCA%20VI%202009-000063.md) | 2009-01-19 | Osa | Con lugar | El plan regulador costero y las concesiones se aprobaron en un área boscosa del Estado: son nulos. |
 | [TCA Sección III 288-2006](Zona%20marítimo%20terrestre%20-%20concesiones%20y%20permisos/TCA%20Sección%20III%20288-2006.md) | 2006-07-28 | Hojancha | Sin lugar | Las solicitudes presentadas después del plazo de oposición no dan mejor derecho a la concesión. |
