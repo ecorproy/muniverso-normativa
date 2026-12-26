@@ -261,7 +261,7 @@ def ya_guardada(numero, expediente):
         _YA = {}
         for base in [r for _, r in RAICES] + [OTROS]:
             for p in (RAIZ / base).rglob("*.md"):
-                if p.name in ("README.md", "Índice temático.md"):
+                if p.name == "README.md" or p.name.startswith("Índice "):
                     continue
                 cab = p.read_text(encoding="utf-8")[:2500].split("\n---\n", 1)[0]
                 num, exp = ((re.search(rf'^{c}: "(.*)"', cab, re.M) or [None, ""])[1] for c in ("numero", "expediente"))

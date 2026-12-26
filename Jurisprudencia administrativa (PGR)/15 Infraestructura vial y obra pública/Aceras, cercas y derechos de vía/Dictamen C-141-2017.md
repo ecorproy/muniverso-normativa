@@ -15,6 +15,7 @@ ratio: "La Ley 9329 no derogó el artículo 75 del Código Municipal: el dueño 
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "Santa Ana. Reitera C-188-2016, C-239-2016, C-258-2016, C-264-2016 y C-013-2017."
+norma_posterior: "La Ley 9976 (9 de abril de 2021) cambió el régimen de aceras: el artículo 84 inciso d) del Código Municipal obliga a construirlas cuando se trate de una obra nueva, y el 83 bis permite que la municipalidad las construya y traslade el costo."
 ---
 # Dictamen C-141-2017
 

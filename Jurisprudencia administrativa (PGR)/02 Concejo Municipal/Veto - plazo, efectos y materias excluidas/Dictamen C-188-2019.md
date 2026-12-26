@@ -14,6 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Si el Alcalde no veta el acuerdo dentro del quinto día, está obligado a ejecutarlo; el secretario debe comunicárselo."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
+norma_posterior: "La Ley 10856 (19 de febrero de 2026) reformó el artículo 167 del Código Municipal: el veto se interpone dentro del quinto día hábil, contado desde el día siguiente a la comunicación oficial del acuerdo firme."
 ---
 # Dictamen C-188-2019
 

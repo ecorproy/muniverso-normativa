@@ -15,6 +15,7 @@ ratio: "La Municipalidad de Flores no puede aplicar las sanciones del Título II
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "Mantiene el C-334-2011. Comparar con las reformas posteriores del Código."
+norma_posterior: "El artículo 77 bis del Código Municipal (Ley 9722, de 14 de agosto de 2019) dio a las municipalidades las facultades del Título III del Código Tributario; sobre sus límites, ver C-162-2025."
 ---
 # Dictamen C-456-2014
 

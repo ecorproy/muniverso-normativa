@@ -15,6 +15,7 @@ ratio: "Flores no puede aplicar el régimen sancionatorio del Título III del C�
 considerando_ratio: "Conclusiones"
 leyes_locales: "Ley 7702 Flores"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
+norma_posterior: "El artículo 77 bis del Código Municipal (Ley 9722, de 14 de agosto de 2019) dio a las municipalidades las facultades del Título III del Código Tributario; sobre sus límites, ver C-162-2025."
 ---
 # Dictamen C-334-2011
 

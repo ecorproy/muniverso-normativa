@@ -72,7 +72,7 @@ def vocabulario_sentencias(tope=1500):
     if _VOCAB is None:
         v = collections.Counter(); n = 0
         for p in sorted(TCA.rglob("*.md")) + sorted(TSE.rglob("*.md")):
-            if p.name in ("README.md", "Índice temático.md"):
+            if p.name == "README.md" or p.name.startswith("Índice "):
                 continue
             t = p.read_text(encoding="utf-8").partition("\n---\n")[2]
             if re.search(rf"[{_LET}] [{_ACC}] [{_LET}]", t):

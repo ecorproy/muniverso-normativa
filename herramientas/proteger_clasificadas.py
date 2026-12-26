@@ -11,7 +11,7 @@ import subprocess, sys, pathlib
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 MARCA = '\nclasificacion: "Por '
-PROPIOS = ("README.md", "Índice temático.md")
+PROPIOS = ("README.md", "Índice temático.md", "Índice por artículo del Código Municipal.md")
 
 
 def git(*a, ok=False):

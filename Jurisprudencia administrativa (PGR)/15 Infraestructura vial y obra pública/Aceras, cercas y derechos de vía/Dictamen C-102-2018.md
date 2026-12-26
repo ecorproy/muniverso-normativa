@@ -15,6 +15,7 @@ ratio: "Limpiar la vegetación y mantener las aceras corresponde al propietario;
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "Tibás. Aclara el C-013-2017."
+norma_posterior: "La Ley 9976 (9 de abril de 2021) cambió el régimen de aceras: el artículo 84 inciso d) del Código Municipal obliga a construirlas cuando se trate de una obra nueva, y el 83 bis permite que la municipalidad las construya y traslade el costo."
 ---
 # Dictamen C-102-2018
 

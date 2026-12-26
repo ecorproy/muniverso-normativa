@@ -15,6 +15,7 @@ ratio: "El artículo 5 de la Ley 9329 no elimina la obligación de los propietar
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "San Carlos. Reitera la línea del C-188-2016."
+norma_posterior: "La Ley 9976 (9 de abril de 2021) cambió el régimen de aceras: el artículo 84 inciso d) del Código Municipal obliga a construirlas cuando se trate de una obra nueva, y el 83 bis permite que la municipalidad las construya y traslade el costo."
 ---
 # Dictamen C-231-2017
 

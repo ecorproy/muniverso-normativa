@@ -15,6 +15,7 @@ ratio: "Las municipalidades no pueden aplicar la multa por mora de los artículo
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "Ver C-162-2025, posterior al artículo 77 bis del Código Municipal."
+norma_posterior: "El artículo 77 bis del Código Municipal (Ley 9722, de 14 de agosto de 2019) dio a las municipalidades las facultades del Título III del Código Tributario; sobre sus límites, ver C-162-2025."
 ---
 # Dictamen C-176-2002
 

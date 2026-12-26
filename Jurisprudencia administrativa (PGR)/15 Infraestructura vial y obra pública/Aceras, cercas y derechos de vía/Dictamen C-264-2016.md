@@ -15,6 +15,7 @@ ratio: "La municipalidad puede exigir las aceras, construirlas con cargo al prop
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "San José. Sobre las rutas nacionales, la Ley 9976 cambió la regla: C-231-2022 y C-246-2022."
+norma_posterior: "La Ley 9976 (9 de abril de 2021) cambió el régimen de aceras: el artículo 84 inciso d) del Código Municipal obliga a construirlas cuando se trate de una obra nueva, y el 83 bis permite que la municipalidad las construya y traslade el costo."
 ---
 # Dictamen C-264-2016
 

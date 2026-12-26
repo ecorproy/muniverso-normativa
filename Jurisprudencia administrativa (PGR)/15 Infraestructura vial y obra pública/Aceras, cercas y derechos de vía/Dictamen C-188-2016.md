@@ -15,6 +15,7 @@ ratio: "La Ley 9329 no es incompatible con la obligación de los propietarios de
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "Esparza. Es el primero de la línea que reiteran C-258-2016, C-264-2016, C-141-2017 y C-231-2017."
+norma_posterior: "La Ley 9976 (9 de abril de 2021) cambió el régimen de aceras: el artículo 84 inciso d) del Código Municipal obliga a construirlas cuando se trate de una obra nueva, y el 83 bis permite que la municipalidad las construya y traslade el costo."
 ---
 # Dictamen C-188-2016
 

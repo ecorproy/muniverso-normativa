@@ -15,6 +15,7 @@ ratio: "El plazo de cinco días hábiles para vetar corre desde el día siguient
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "El C-154-2019 habla de días naturales, con la norma posterior."
+norma_posterior: "La Ley 10856 (19 de febrero de 2026) reformó el artículo 167 del Código Municipal: el veto se interpone dentro del quinto día hábil, contado desde el día siguiente a la comunicación oficial del acuerdo firme."
 ---
 # Dictamen C-264-2009
 

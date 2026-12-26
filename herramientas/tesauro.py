@@ -152,7 +152,7 @@ def escribir(p, cab, cuerpo, ts):
 
 def documentos(coleccion, carpeta):
     for p in sorted(carpeta.rglob("*.md")):
-        if p.name in ("README.md", "Índice temático.md"):
+        if p.name == "README.md" or p.name.startswith("Índice "):
             continue
         if coleccion in ("TCA", "SC") and "NexusPJ (Poder Judicial)" not in p.read_text(encoding="utf-8")[:3000]:
             continue
