@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**19.527 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**19.552 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -14,10 +14,10 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Jurisprudencia administrativa (PGR)/** | 2.925 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Dentro de ellas, los ya leídos están en la subcarpeta del punto jurídico que resolvieron, resumido en `ratio`; si otro dictamen los reconsideró, lo dice `reconsiderado_por`. Lo nuevo entra a «Por clasificar». Fuente: SINALEVI. |
 | **Criterios de la Contraloría (CGR)/** | 5.016 | Oficios y resoluciones de la Contraloría General de la República, todos en la carpeta del punto jurídico que resolvieron: la ficha lo resume en `ratio`, con el sentido de la decisión. Lo nuevo entra a «Criterios y pronunciamientos». Fuente: buscador de la CGR. |
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
-| **Jurisprudencia contencioso administrativa (TCA)/** | 2.490 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
-| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.468 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
-| **Jurisprudencia de casación (Sala Primera)/** | 208 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
-| **Jurisprudencia judicial (NexusPJ)/** | 618 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia contencioso administrativa (TCA)/** | 2.502 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.469 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
+| **Jurisprudencia de casación (Sala Primera)/** | 209 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia judicial (NexusPJ)/** | 629 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». |
 | **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
 | **Jurisprudencia penal juvenil (Tribunal de Apelación)/** | 1 | Una sentencia reunida para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
@@ -215,6 +215,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Zona marítimo terrestre - concesiones y permisos: 27
 
 Las 2.174 sentencias que venían de las búsquedas «Apelación contra acuerdos del Concejo» (599), «Veto municipal» (464), «Jerarquía impropia municipal» (445), «Apelación por inadmisión» (400), «Apelación contra actos de funcionarios municipales» (162) y «Apelación contra actos del alcalde» (104) están en la carpeta de su ratio decidendi: el campo `ratio` de la ficha la resume y `materia` conserva la búsqueda. Las otras 260 (procesos judiciales, reajuste de precios, la colección «Municipal» y colecciones pequeñas) también están ya por ratio decidendi; la colección «Municipal» conserva su índice en `Municipal/README.md`. Las 28 que entraron el 24 de diciembre de 2026 ya se leyeron y están en su carpeta. Lo nuevo entra a «Por clasificar».
+- Por clasificar: 12
 
 ### Jurisprudencia constitucional (Sala Constitucional)
 
@@ -318,6 +319,7 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Tutela judicial - cobro y títulos ejecutivos: 1
 - Zona marítimo terrestre y dominio público: 4
 - Órganos colegiados - privacidad de las sesiones: 2
+- Por clasificar: 1
 
 ### Jurisprudencia de casación (Sala Primera)
 
@@ -363,6 +365,7 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Uso del suelo, planes reguladores y construcciones: 3
 
 Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre de 2026; antes estaban en la carpeta de la búsqueda que las trajo.
+- Por clasificar: 1
 
 ### Jurisprudencia judicial (NexusPJ)
 
@@ -426,6 +429,7 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Responsabilidad patrimonial del Estado: 1
 - Riesgos del trabajo: 1
 - Suspensión del proceso por acción de inconstitucionalidad pendiente: 5
+- Por clasificar: 11
 
 ### Jurisprudencia electoral (TSE)
 
