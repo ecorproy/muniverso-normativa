@@ -79,19 +79,19 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - 02 Concejo Municipal: 273
 - 03 Alcaldía: 134
 - 04 Organización administrativa: 182
-- 05 Legalidad, reglamentos y procedimiento: 967
+- 05 Legalidad, reglamentos y procedimiento: 973
 - 06 Planificación y participación ciudadana: 4
 - 07 Presupuesto municipal: 80
-- 08 Tributación municipal: 368
+- 08 Tributación municipal: 348
 - 09 Contabilidad, tesorería y patrimonio: 138
 - 10 Contratación pública: 29
-- 11 Empleo público municipal: 451
+- 11 Empleo público municipal: 452
 - 12 Servicios municipales: 48
 - 13 Gestión ambiental: 27
-- 14 Ordenamiento territorial y urbanismo: 201
-- 15 Infraestructura vial y obra pública: 102
+- 14 Ordenamiento territorial y urbanismo: 202
+- 15 Infraestructura vial y obra pública: 103
 - 16 Catastro, valoración y bienes inmuebles: 51
-- 17 Licencias comerciales y desarrollo económico: 119
+- 17 Licencias comerciales y desarrollo económico: 130
 - 18 Seguridad y gestión del riesgo: 34
 - 19 Desarrollo social, cultura y deporte: 122
 - 20 Control interno, probidad y transparencia: 86

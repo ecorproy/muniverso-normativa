@@ -8,7 +8,7 @@ temas: "Código Municipal; Ley 7794"
 
 Pronunciamientos sobre cada artículo del Código Municipal, en su numeración actual. Reúne la lista oficial de SINALEVI (consulta del 2026-12-26) y los demás que citan el artículo en su texto, porque esa lista no los trae todos. Se resumen los que aplican o interpretan el artículo; los demás van solo con su número.
 
-- Pronunciamientos: 1796, de los cuales 231 no figuran en la lista de SINALEVI. De ellos, 1796 están en esta biblioteca y 1790 ya tienen resumida su ratio decidendi.
+- Pronunciamientos: 1796, de los cuales 231 no figuran en la lista de SINALEVI. De ellos, 1796 están en esta biblioteca y 1796 ya tienen resumida su ratio decidendi.
 - «Reforma posterior»: el artículo cambió después del pronunciamiento; antes de citarlo hay que comparar el inciso.
 - Los marcados con ° no tienen todavía su texto en la biblioteca.
 
@@ -1473,7 +1473,7 @@ Otros: C-180-2022, C-028-2010, C-107-2008, C-195-2006, OJ-003-2004, C-097-1998.
 - **[C-014-2018](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20284&param2=0)** (2018): Al dar una patente a un local con acceso por servidumbre, la municipalidad valora que la actividad no agrave el fundo sirviente.
 - **[C-196-2009](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15973&param2=0)** (2009): Se permiten las máquinas de juego que dependen de la destreza y no del azar; la municipalidad lo examina caso por caso.
 - **[C-192-2009](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15953&param2=0)** (2009): No se otorga licencia comercial en un inmueble con acceso por servidumbre si la zonificación o el título de la servidumbre no lo permiten.
-- **[C-104-2009](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15837&param2=0)** (2009): texto bajado, pendiente de clasificar.
+- **[C-104-2009](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15837&param2=0)** (2009): Vencidos los diez años de exención, la empresa de zona franca con patente anterior solo pide una nueva si cambió de actividad.
 - **[C-400-2005](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13547&param2=0)** (2005): No se da patente para máquinas de juego prohibidas; negar la renovación exige un acto motivado y con prueba, no basta el vencimiento.
 - **[OJ-147-2005](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13422&param2=0)** (2005): La excepción a las distancias mínimas para vender licores es discrecional, pero la municipalidad debe motivar por qué la concede o la niega. *La Ley 9047 (25 de junio de 2012) regula hoy la venta de bebidas con contenido alcohólico y derogó casi todos los artículos de la Ley 10, incluidos los de patentes y horarios.*
 - **[C-281-2005](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13331&param2=0)** (2005): Las distancias del Reglamento a la Ley de Licores no se aplican por analogía a las salas de juegos; la municipalidad puede reglamentarlas.
@@ -1598,7 +1598,7 @@ Otros: C-385-2003.
 
 - **[OJ-121-2024](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24648&param2=0)** (2024): Inadmisible la consulta sobre el proyecto de modernización del trámite presupuestario municipal. Reforma posterior: Ley 10795 (2025-11-18).
 - **[C-012-2010](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16184&param2=0)** (2010): El concejo puede aprobar el traspaso de locales del mercado si una norma eficaz lo autoriza; el reglamento de Grecia no lo era por falta de publicación. El traspaso de la licencia de licores también exige su autorización. Reforma posterior: Ley 10795 (2025-11-18).
-- **[C-214-2000](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=8525&param2=0)** (2000): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10795 (2025-11-18).
+- **[C-214-2000](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=8525&param2=0)** (2000): El tributo del artículo 18 de la Ley 7562 lo paga la empresa de transporte marítimo bajo cuya responsabilidad se expide la nave, sea o no su dueña. Reforma posterior: Ley 10795 (2025-11-18).
 
 ## Artículo 106 (antes, 97)
 
@@ -1619,7 +1619,7 @@ Otros: C-315-2015, C-165-2012, C-116-2012, OJ-076-2007, C-211-2006, C-213-2006, 
 *Si el presupuesto ordinario no fuere presentado oportunamente a la Contraloría General de la República, el presupuesto del año anterior regi…*
 
 - **[C-012-2010](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16184&param2=0)** (2010): El concejo puede aprobar el traspaso de locales del mercado si una norma eficaz lo autoriza; el reglamento de Grecia no lo era por falta de publicación. El traspaso de la licencia de licores también exige su autorización.
-- **[C-214-2000](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=8525&param2=0)** (2000): texto bajado, pendiente de clasificar.
+- **[C-214-2000](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=8525&param2=0)** (2000): El tributo del artículo 18 de la Ley 7562 lo paga la empresa de transporte marítimo bajo cuya responsabilidad se expide la nave, sea o no su dueña.
 
 Otros: C-198-2016, OJ-163-2014, C-302-2011.
 
