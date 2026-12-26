@@ -8,7 +8,7 @@ temas: "Código Municipal; Ley 7794"
 
 Pronunciamientos sobre cada artículo del Código Municipal, en su numeración actual. Reúne la lista oficial de SINALEVI (consulta del 2026-12-26) y los demás que citan el artículo en su texto, porque esa lista no los trae todos. Se resumen los que aplican o interpretan el artículo; los demás van solo con su número.
 
-- Pronunciamientos: 2190, de los cuales 625 no figuran en la lista de SINALEVI. De ellos, 2190 están en esta biblioteca y 2189 ya tienen resumida su ratio decidendi.
+- Pronunciamientos: 2190, de los cuales 625 no figuran en la lista de SINALEVI. De ellos, 2190 están en esta biblioteca y 2190 ya tienen resumida su ratio decidendi.
 - «Reforma posterior»: el artículo cambió después del pronunciamiento; antes de citarlo hay que comparar el inciso.
 - Los marcados con ° no tienen todavía su texto en la biblioteca.
 
