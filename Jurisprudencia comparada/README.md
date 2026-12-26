@@ -47,6 +47,12 @@ Sentencias de otros países, ordenadas por ratio decidendi: la carpeta es la raz
 |---|---|---|---|---|
 | [STSJ Illes Balears 408-2026 (Sala Social, denuncia de acoso no probada)](Despido%20-%20garantía%20de%20indemnidad/STSJ%20Illes%20Balears%20408-2026%20%28Sala%20Social,%20denuncia%20de%20acoso%20no%20probada%29.md) | España | 2026-10-05 | Con lugar: despido nulo | Calificar hechos ciertos como acoso no es denuncia falsa: despedir por esa queja, sin abuso deliberado, vulnera la garantía de indemnidad y el despido es nulo. |
 
+## Discapacidad en el empleo - funciones esenciales del puesto
+
+| Sentencia | País | Fecha | Resultado | Ratio |
+|---|---|---|---|---|
+| [Huffman v. United States Steel (S.D. Ill. 2026, IA en la audiencia)](Discapacidad%20en%20el%20empleo%20-%20funciones%20esenciales%20del%20puesto/Huffman%20v.%20United%20States%20Steel%20%28S.D.%20Ill.%202026,%20IA%20en%20la%20audiencia%29.md) | Estados Unidos | 2026-11-30 | Con lugar: sentencia sumaria para la empleadora | Quien no puede cumplir las funciones esenciales del puesto, ni con ajustes, no es persona cualificada según la ADA; despedirlo por no entregar documentos médicos no es represalia. |
+
 ## Drones - régimen aeronáutico
 
 | Sentencia | País | Fecha | Resultado | Ratio |
