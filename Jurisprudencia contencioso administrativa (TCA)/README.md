@@ -48,7 +48,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 856-2002](Actos%20no%20recurribles%20-%20confirmatorios,%20ineficaces%20o%20que%20resuelven%20recursos/TCA%20Sección%20III%20856-2002.md) | 2002-10-18 | Pérez Zeledón | Sin lugar | El dictamen es de trámite interno y el segundo acto solo ratifica: ninguno admite apelación. |
 | [TCA Sección III 3837-1995](Actos%20no%20recurribles%20-%20confirmatorios,%20ineficaces%20o%20que%20resuelven%20recursos/TCA%20Sección%20III%203837-1995.md) | 1995-04-07 | Garabito | Mal elevado o mal admitido | El acto solo resuelve un recurso anterior y no produce efectos propios: contra él no cabe otra apelación. |
 
-### Actos no recurribles - de trámite, preparatorios o de ejecución (262)
+### Actos no recurribles - de trámite, preparatorios o de ejecución (263)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -262,6 +262,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 176-2013](Actos%20no%20recurribles%20-%20de%20trámite,%20preparatorios%20o%20de%20ejecución/TCA%20Sección%20III%20176-2013.md) | 2013-04-30 | Osa | Mal elevado o mal admitido | La juramentación de los miembros del comité de deportes solo ejecuta el nombramiento y no tiene recurso. |
 | [TCA Sección III 135-2013](Actos%20no%20recurribles%20-%20de%20trámite,%20preparatorios%20o%20de%20ejecución/TCA%20Sección%20III%20135-2013.md) | 2013-04-04 | Naranjo | Inadmisible | El acuerdo que aprueba un proyecto de ley de patentes es un acto de trámite dentro de la formación de la ley. |
 | [TCA Sección III 98-2013](Actos%20no%20recurribles%20-%20de%20trámite,%20preparatorios%20o%20de%20ejecución/TCA%20Sección%20III%2098-2013.md) | 2013-03-15 | Escazú | Sin lugar | Iniciar un procedimiento para determinar si hubo incumplimiento contractual es un acto de trámite que no admite veto. |
+| [TCA Sección III 467-2012](Actos%20no%20recurribles%20-%20de%20trámite,%20preparatorios%20o%20de%20ejecución/TCA%20Sección%20III%20467-2012.md) | 2012-10-31 | Vázquez de Coronado | Mal elevado o mal admitido | La notificación que da plazo para poner a derecho una construcción, sin ordenar la demolición, es un acto de trámite y no tiene apelación. |
 | [TCA Sección III 377-2012](Actos%20no%20recurribles%20-%20de%20trámite,%20preparatorios%20o%20de%20ejecución/TCA%20Sección%20III%20377-2012.md) | 2012-09-20 | San José | Mal elevado o mal admitido | El acto impugnado es de mero trámite o de ejecución y no admite apelación: se discute con el acto final. |
 | [TCA Sección III 189-2012](Actos%20no%20recurribles%20-%20de%20trámite,%20preparatorios%20o%20de%20ejecución/TCA%20Sección%20III%20189-2012.md) | 2012-05-25 | Naranjo | Sin lugar | El acuerdo vetado es de mero trámite y no admite veto. |
 | [TCA Sección III 152-2012](Actos%20no%20recurribles%20-%20de%20trámite,%20preparatorios%20o%20de%20ejecución/TCA%20Sección%20III%20152-2012.md) | 2012-04-27 | Tibás | Rechazo de plano | El acto impugnado es de mero trámite o de ejecución y no admite apelación: se discute con el acto final. |
@@ -445,7 +446,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 111-2005](Anulación%20de%20actos%20favorables%20-%20lesividad%20y%20artículo%20173%20de%20la%20LGAP/TCA%20Sección%20III%20111-2005.md) | 2005-04-18 | Alajuela | Con lugar: anula lo impugnado | La Municipalidad no puede desconocer sus actos previos sobre un proyecto sin seguir el procedimiento de revocación o anulación. |
 | [TCA Sección III 4518-1995](Anulación%20de%20actos%20favorables%20-%20lesividad%20y%20artículo%20173%20de%20la%20LGAP/TCA%20Sección%20III%204518-1995.md) | 1995-10-27 | Montes de Oca | Con lugar: anula lo impugnado | La Municipalidad no puede archivar el asunto y dejar vigente una anulación hecha sin el trámite del artículo 173 de la LGAP. |
 
-### Apelación per saltum - requisitos (39)
+### Apelación per saltum - requisitos (40)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -458,6 +459,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 310-2019](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20310-2019.md) | 2019-06-19 | Curridabat | Inadmisible | La apelación per saltum no procede si el recurso ya se rechazó o si la apelación ya fue elevada. |
 | [TCA Sección III 454-2016](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20454-2016.md) | 2016-10-21 | San Pablo | Inadmisible | Si el alcalde no resuelve la apelación, procede el amparo de legalidad o la vía judicial, no la apelación per saltum. |
 | [TCA Sección III 466-2015](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20466-2015.md) | 2015-09-23 | Alajuela | Inadmisible | La falta de respuesta a una revisión no abre el per saltum; debía apelarse la resolución que la declaró sin lugar. |
+| [TCA Sección III 484-2013](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20484-2013.md) | 2013-11-20 | Desamparados | Inadmisible | No hay per saltum sin un acto previo del Alcalde o del Concejo y un recurso contra él; el silencio municipal se discute por amparo de legalidad. |
 | [TCA Sección III 320-2012](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20320-2012.md) | 2012-08-09 | Nicoya | Rechaza el per saltum | El per saltum solo cabe por la falta de respuesta a la revocatoria o a la apelación, no por la inactividad ante un recurso extraordinario de revisión. |
 | [TCA Sección III 236-2012](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20236-2012.md) | 2012-06-15 | San Isidro | Rechazo de plano | Contra la denegatoria de la apelación cabe la apelación por inadmisión, no el per saltum. |
 | [TCA Sección III 177-2012](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20177-2012.md) | 2012-05-11 | La Unión | Sin lugar | El per saltum exige que el Concejo o el Alcalde hayan resuelto el fondo: suple el silencio al tramitar la apelación, no la falta de decisión. |
@@ -2225,15 +2227,6 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 5000-1996](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%205000-1996.md) | 1996-03-08 | Matina | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 4328-1995](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%204328-1995.md) | 1995-09-22 | Belén | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 
-### Por clasificar (4)
-
-| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
-|---|---|---|---|---|
-| [TCA Sección III 225-2021](Por%20clasificar/TCA%20Sección%20III%20225-2021.md) | 2021-05-27 | Montes de Oca | Con lugar (se acoge) |  |
-| [TCA Sección III 516-2019](Por%20clasificar/TCA%20Sección%20III%20516-2019.md) | 2019-09-30 | Naranjo | Sin lugar (se rechaza o confirma) |  |
-| [TCA Sección III 484-2013](Por%20clasificar/TCA%20Sección%20III%20484-2013.md) | 2013-11-20 | Desamparados | Inadmisible |  |
-| [TCA Sección III 467-2012](Por%20clasificar/TCA%20Sección%20III%20467-2012.md) | 2012-10-31 | Vázquez de Coronado | Mal elevado |  |
-
 ### Potestad disciplinaria en el empleo público (31)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
@@ -2600,7 +2593,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección VII 58-2020](Terminación%20anticipada%20del%20proceso/TCA%20Sección%20VII%2058-2020.md) | 2020-05-29 | Escazú | Homologa la transacción | Las partes llegaron a un acuerdo conforme a derecho: se homologa la transacción, con efecto de cosa juzgada. |
 | [TCA Sección I 70-2006](Terminación%20anticipada%20del%20proceso/TCA%20Sección%20I%2070-2006.md) | 2006-02-17 |  | Sin lugar | El proceso estuvo inactivo durante el plazo legal por causa del actor: procede la caducidad del proceso. |
 
-### Trámite del recurso ante la Municipalidad y expediente mal elevado (112)
+### Trámite del recurso ante la Municipalidad y expediente mal elevado (113)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -2610,6 +2603,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA 4139-2023](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%204139-2023.md) | 2023-10-05 | Atenas | Mal elevado o mal admitido | El Concejo debe analizar el recurso de revocatoria antes de elevar el expediente. |
 | [TCA Sección III 146-2023](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%20146-2023.md) | 2023-04-21 | Escazú | Mal elevado o mal admitido | Sin recurso de apelación contra la resolución de la Alcaldía, el expediente fue mal elevado y se archiva. |
 | [TCA Sección III 595-2019](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%20595-2019.md) | 2019-11-22 | Tibás | Inadmisible | La apelación se presenta ante la Municipalidad, no directamente ante el Tribunal. |
+| [TCA Sección III 516-2019](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%20516-2019.md) | 2019-09-30 | Naranjo | Remite el expediente al órgano que corresponde | La apelación se presenta ante la Municipalidad: no cabe acudir directamente al Tribunal. |
 | [TCA Sección III 360-2019](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%20360-2019.md) | 2019-07-15 | Santa Ana | Inadmisible | Sin recurso contra el acuerdo, el Tribunal no tiene competencia para revisarlo. |
 | [TCA Sección III 255-2019](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%20255-2019.md) | 2019-05-22 | Quepos | Inadmisible | Sin recurso de apelación interpuesto, el jerarca impropio no puede conocer el asunto; además, ya no hay interés actual. |
 | [TCA Sección III 34-2019](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%2034-2019.md) | 2019-01-30 | Nicoya | Mal elevado o mal admitido | El recurso lo resolvió un órgano incompetente y no se emplazó a las partes: la Municipalidad debe corregir el trámite. |
@@ -2776,7 +2770,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección X 111-2009](Tributos%20nacionales%20y%20aduanas/TCA%20Sección%20X%20111-2009.md) | 2009-10-14 |  | Parcialmente con lugar | El acto no explicó de dónde salió la suma del ajuste de ingresos: carece de fundamentación y es nulo. |
 | [TCA Sección VI 40-2008](Tributos%20nacionales%20y%20aduanas/TCA%20Sección%20VI%2040-2008.md) | 2008-06-27 |  | Sin lugar | El ajuste al valor aduanero se funda en un acto válido y firme, y no se probó un trato discriminatorio. |
 
-### Uso del suelo, planes reguladores y construcciones (37)
+### Uso del suelo, planes reguladores y construcciones (38)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -2788,6 +2782,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 298-2022](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20298-2022.md) | 2022-06-30 | Buenos Aires | Con lugar: anula lo impugnado | El uso solicitado es conforme con la zonificación vigente: la Municipalidad debe expedir el certificado. |
 | [TCA Sección III 279-2022](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20279-2022.md) | 2022-06-30 | Alajuela | Con lugar | Probado que no hay naciente, no se aplica el retiro de la Ley Forestal: procede el uso de suelo industrial. |
 | [TCA Sección III 275-2021](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20275-2021.md) | 2021-06-29 | Desamparados | Sin lugar | La orden de demolición recae sobre el copropietario registral; la localización de su derecho en el plano no lo excluye. |
+| [TCA Sección III 225-2021](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20225-2021.md) | 2021-05-27 | Montes de Oca | Con lugar: anula lo impugnado | El límite de 500 m² del plan regulador para hogares de personas adultas mayores se aplica al área destinada a la actividad, no a la cabida registral del lote. |
 | [TCA Sección III 171-2021](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20171-2021.md) | 2021-04-29 | Tibás | Con lugar: anula lo impugnado | Para dar un certificado de uso de suelo no se puede exigir que el dueño del inmueble esté al día con la CCSS cuando no es quien lo solicita. |
 | [TCA Sección III 613-2020](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20613-2020.md) | 2020-10-30 | Tibás | Con lugar: anula lo impugnado | No se probó que hubiera una construcción en proceso: la clausura es nula. |
 | [TCA Sección III 378-2020](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20378-2020.md) | 2020-06-29 | Santo Domingo | Con lugar: anula lo impugnado | La municipalidad debe respetar el uso no conforme preexistente y certificarlo si la actividad es la misma, sin pedir la intervención de otra institución. |
