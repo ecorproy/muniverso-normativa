@@ -8,8 +8,8 @@ hora: "09:00"
 expediente: "110019071027CA"
 clase: "Apelación Municipal"
 redactor: "Elías Baltodano Gómez"
-materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Por clasificar"
+materia: "Municipal (Legitimación para recurrir)"
+serie: "Legitimación para recurrir"
 resultado: "Sin lugar (se rechaza o confirma)"
 municipalidad: "Santo Domingo"
 descriptores: "Recurso jerárquico impropio, Legitimación en el procedimiento administrativo"
@@ -18,6 +18,10 @@ descargado: "2026-12-26"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Ordenamiento territorial y urbanismo; Concejo Municipal"
 
+sentido_del_fallo: "Sin lugar"
+ratio: "El recurso extraordinario de revisión exige un interés propio: no basta defender la legalidad si el acto no beneficia ni perjudica al recurrente."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 224-2012 — Tribunal Contencioso Administrativo Sección III
 

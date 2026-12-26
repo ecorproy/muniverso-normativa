@@ -9,11 +9,16 @@ expediente: "050041880007CO"
 clase: "Recurso de amparo"
 resultado: "De Fondo"
 redactor: "Teresita Rodríguez Arroyo"
-materia: "Por clasificar (búsqueda: Jerarquía impropia municipal)"
+materia: "Municipal (Justicia administrativa pronta y cumplida (demora en resolver))"
+serie: "Justicia administrativa pronta y cumplida (demora en resolver)"
 descriptores: "Derecho de petición y pronta resolución, Municipalidad"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-331692"
 descargado: "2026-12-26"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "No hay lesión si la municipalidad ya resolvió el reclamo y elevó la apelación al jerarca impropio."
+considerando_ratio: "Único"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 11445-2005 — Sala Constitucional
 

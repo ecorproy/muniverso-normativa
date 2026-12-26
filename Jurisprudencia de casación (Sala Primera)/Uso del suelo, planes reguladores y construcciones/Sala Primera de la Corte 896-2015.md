@@ -9,11 +9,16 @@ expediente: "120013001027CA"
 clase: "Proceso de conocimiento declarado de puro derecho"
 resultado: "De Fondo"
 redactor: "Román Solís Zelaya"
-materia: "Por clasificar (búsqueda: Jerarquía impropia municipal)"
+materia: "Municipal (Uso del suelo, planes reguladores y construcciones)"
+serie: "Uso del suelo, planes reguladores y construcciones"
 descriptores: "Parques urbanos, jardines y zonas verdes, Permiso de construcción, Municipalidad de Oreamuno"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-647016"
 descargado: "2026-12-26"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "El lote previsto como parque en el mapa oficial es de dominio público aunque no se haya traspasado, y la municipalidad debe negar el permiso de construcción."
+considerando_ratio: "IX"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 896-2015 — Sala Primera de la Corte
 

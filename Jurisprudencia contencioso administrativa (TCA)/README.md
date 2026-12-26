@@ -9,7 +9,7 @@ Total: 0 · actualizado 2026-12-26
 
 ## Sentencias ordenadas por ratio decidendi
 
-2526 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
+2533 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
 
 ### Acceso a la información pública (2)
 
@@ -48,7 +48,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 856-2002](Actos%20no%20recurribles%20-%20confirmatorios,%20ineficaces%20o%20que%20resuelven%20recursos/TCA%20Sección%20III%20856-2002.md) | 2002-10-18 | Pérez Zeledón | Sin lugar | El dictamen es de trámite interno y el segundo acto solo ratifica: ninguno admite apelación. |
 | [TCA Sección III 3837-1995](Actos%20no%20recurribles%20-%20confirmatorios,%20ineficaces%20o%20que%20resuelven%20recursos/TCA%20Sección%20III%203837-1995.md) | 1995-04-07 | Garabito | Mal elevado o mal admitido | El acto solo resuelve un recurso anterior y no produce efectos propios: contra él no cabe otra apelación. |
 
-### Actos no recurribles - de trámite, preparatorios o de ejecución (261)
+### Actos no recurribles - de trámite, preparatorios o de ejecución (262)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -265,6 +265,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 377-2012](Actos%20no%20recurribles%20-%20de%20trámite,%20preparatorios%20o%20de%20ejecución/TCA%20Sección%20III%20377-2012.md) | 2012-09-20 | San José | Mal elevado o mal admitido | El acto impugnado es de mero trámite o de ejecución y no admite apelación: se discute con el acto final. |
 | [TCA Sección III 189-2012](Actos%20no%20recurribles%20-%20de%20trámite,%20preparatorios%20o%20de%20ejecución/TCA%20Sección%20III%20189-2012.md) | 2012-05-25 | Naranjo | Sin lugar | El acuerdo vetado es de mero trámite y no admite veto. |
 | [TCA Sección III 152-2012](Actos%20no%20recurribles%20-%20de%20trámite,%20preparatorios%20o%20de%20ejecución/TCA%20Sección%20III%20152-2012.md) | 2012-04-27 | Tibás | Rechazo de plano | El acto impugnado es de mero trámite o de ejecución y no admite apelación: se discute con el acto final. |
+| [TCA Sección III 80-2012](Actos%20no%20recurribles%20-%20de%20trámite,%20preparatorios%20o%20de%20ejecución/TCA%20Sección%20III%2080-2012.md) | 2012-02-23 | Garabito | Rechazo de plano | No es apelable la resolución del Alcalde que abre un procedimiento y da plazo para referirse a los hechos, porque es de mero trámite. |
 | [TCA Sección III 58-2012](Actos%20no%20recurribles%20-%20de%20trámite,%20preparatorios%20o%20de%20ejecución/TCA%20Sección%20III%2058-2012.md) | 2012-02-17 | Turrialba | Mal elevado o mal admitido | La decisión de gestionar la nulidad de un permiso de construcción es un acto previo y no tiene recurso. |
 | [TCA Sección III 57-2012](Actos%20no%20recurribles%20-%20de%20trámite,%20preparatorios%20o%20de%20ejecución/TCA%20Sección%20III%2057-2012.md) | 2012-02-17 | Cartago | Mal elevado o mal admitido | El acto impugnado es de mero trámite o de ejecución y no admite apelación: se discute con el acto final. |
 | [TCA Sección III 24-2012](Actos%20no%20recurribles%20-%20de%20trámite,%20preparatorios%20o%20de%20ejecución/TCA%20Sección%20III%2024-2012.md) | 2012-01-27 | Matina | Sin lugar | La solicitud de un informe al alcalde es un acto de trámite que no admite veto. |
@@ -376,12 +377,13 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 364-2008](Actos%20no%20recurribles%20-%20reglamentarios%20o%20de%20alcance%20general/TCA%20Sección%20III%20364-2008.md) | 2008-06-05 | Belén | Mal elevado o mal admitido | El transitorio de un reglamento es una norma y no tiene recurso en esta vía (art. 154 d del Código Municipal). |
 | [TCA Sección I 462-2006](Actos%20no%20recurribles%20-%20reglamentarios%20o%20de%20alcance%20general/TCA%20Sección%20I%20462-2006.md) | 2006-10-18 | Tibás | Con lugar | El acuerdo que aprueba un reglamento no tiene recurso de revisión: el Concejo no podía revocarlo por esa vía. |
 
-### Agotamiento de la vía administrativa y caducidad de la acción (20)
+### Agotamiento de la vía administrativa y caducidad de la acción (21)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 59-2026](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2059-2026.md) | 2026-03-26 |  | Sin lugar | Demandar ante un órgano incompetente no evita la caducidad: la acción se presentó vencido el plazo. |
 | [TCA 6531-2025](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%206531-2025.md) | 2025-07-02 |  | Inadmisible | La acción contra el decreto tarifario se presentó fuera de plazo, porque sus efectos se agotaron de inmediato: hay caducidad. |
+| [TCA 6963-2024](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%206963-2024.md) | 2024-10-10 | Limón | Inadmisible | En materia municipal el agotamiento de la vía administrativa es obligatorio: es inadmisible la demanda si el jerarca impropio laboral no la ha dado por agotada. |
 | [TCA Sección III 264-2022](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%20Sección%20III%20264-2022.md) | 2022-06-11 | San Mateo | Inadmisible | La Municipalidad dio por agotada la vía, prerrogativa a la que puede renunciar: el jerarca impropio ya no puede conocer. |
 | [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 116-2022](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20116-2022.md) | 2022-04-01 | Alajuela | Sin lugar | El actor no probó haber recurrido ante el jerarca impropio municipal: la demanda es inadmisible por no agotar la vía. |
 | [TCA Sección II 11-2022](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%20Sección%20II%2011-2022.md) | 2022-02-24 | Escazú | Inadmisible | La demanda se presentó después de vencido el plazo de caducidad: es inadmisible. |
@@ -1765,13 +1767,14 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 7208-1997](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20III%207208-1997.md) | 1997-10-09 | Curridabat | Desistimiento acogido | Las partes llegaron a un acuerdo sobre la sede: el Tribunal tiene por desistido el veto. |
 | [TCA Sección III 2667-1994](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20III%202667-1994.md) | 1994-06-28 | San Pablo | Archivo o rechazo por falta de interés actual | La Municipalidad ya revocó el acuerdo apelado: no hay interés actual. |
 
-### Ejecución de sentencias (11)
+### Ejecución de sentencias (12)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
 | [TCA 8218-2024](Ejecución%20de%20sentencias/TCA%208218-2024.md) | 2024-11-13 |  | Parcialmente con lugar | Los intereses de los salarios caídos se calculan desde que cada extremo debió pagarse, según la sentencia que se ejecuta. |
 | [TCA 5624-2024](Ejecución%20de%20sentencias/TCA%205624-2024.md) | 2024-08-30 | Garabito | Con lugar | La Municipalidad se allanó al monto liquidado: el reajuste se fija en esa suma. |
 | [TCA 1895-2024](Ejecución%20de%20sentencias/TCA%201895-2024.md) | 2024-03-25 |  | Parcialmente con lugar | La liquidación solo se aprueba en lo que quedó probado y se ajusta a la sentencia que se ejecuta. |
+| [TCA 675-2020](Ejecución%20de%20sentencias/TCA%20675-2020.md) | 2020-11-24 | Santa Cruz | Parcialmente con lugar | Si el proceso tiene trascendencia económica, las costas personales se calculan con la tarifa del decreto de honorarios sobre lo concedido. |
 | [TCA 181-2020](Ejecución%20de%20sentencias/TCA%20181-2020.md) | 2020-02-13 | Cartago | Parcialmente con lugar | La ejecución del amparo de legalidad se limita a las costas del amparo; la liquidación no genera nuevas costas. |
 | [TCA 18-2020](Ejecución%20de%20sentencias/TCA%2018-2020.md) | 2020-01-09 |  | Parcialmente con lugar | La ejecución del amparo de legalidad solo cubre las costas: los daños por el reajuste de precios son ajenos a lo resuelto. |
 | [TCA 17-2020](Ejecución%20de%20sentencias/TCA%2017-2020.md) | 2020-01-09 |  | Parcialmente con lugar | La ejecución del amparo de legalidad solo cubre las costas: los daños por el reajuste de precios son ajenos a lo resuelto. |
@@ -1925,7 +1928,7 @@ Total: 0 · actualizado 2026-12-26
 |---|---|---|---|---|
 | [TCA 3989-2026](Legitimación%20en%20procesos%20judiciales/TCA%203989-2026.md) | 2026-06-17 | San Carlos | Sin lugar | La empresa integrante de un consorcio no puede demandar sola por derechos del contrato sin poder de las demás. |
 
-### Legitimación para recurrir (39)
+### Legitimación para recurrir (40)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -1956,6 +1959,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 446-2015](Legitimación%20para%20recurrir/TCA%20Sección%20III%20446-2015.md) | 2015-09-08 | San José | Mal elevado o mal admitido | Solo el concesionario del puesto puede impugnar el acto que lo afecta; los demás no están legitimados. |
 | [TCA Sección III 295-2015](Legitimación%20para%20recurrir/TCA%20Sección%20III%20295-2015.md) | 2015-06-17 | Cartago | Inadmisible | El sindicato no tiene arriendo con la Municipalidad ni acreditó representar a un inquilino: carece de legitimación para apelar. |
 | [TCA Sección III 305-2012](Legitimación%20para%20recurrir/TCA%20Sección%20III%20305-2012.md) | 2012-07-31 | Santa Bárbara | Mal elevado o mal admitido | Los regidores no pueden apelar para defender la legalidad de la elección del directorio: debían usar el recurso interno de revisión. |
+| [TCA Sección III 224-2012](Legitimación%20para%20recurrir/TCA%20Sección%20III%20224-2012.md) | 2012-06-08 | Santo Domingo | Sin lugar | El recurso extraordinario de revisión exige un interés propio: no basta defender la legalidad si el acto no beneficia ni perjudica al recurrente. |
 | [TCA Sección III 168-2012](Legitimación%20para%20recurrir/TCA%20Sección%20III%20168-2012.md) | 2012-05-11 | Nicoya | Sin lugar | Los regidores, como tales, solo pueden pedir la revisión del acuerdo antes de su firmeza; apelar queda para quien sufre una afectación personal. |
 | [TCA Sección III 184-2011](Legitimación%20para%20recurrir/TCA%20Sección%20III%20184-2011.md) | 2011-05-26 | Liberia | Sin lugar | Quien no demuestra un interés propio afectado carece de legitimación para apelar: en esta vía no hay acción popular. |
 | [TCA Sección III 158-2011](Legitimación%20para%20recurrir/TCA%20Sección%20III%20158-2011.md) | 2011-05-12 | Liberia | Inadmisible | El vecino que no demuestra un perjuicio propio carece de legitimación para apelar el acuerdo sobre el calendario de sesiones. |
@@ -2587,7 +2591,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección VII 58-2020](Terminación%20anticipada%20del%20proceso/TCA%20Sección%20VII%2058-2020.md) | 2020-05-29 | Escazú | Homologa la transacción | Las partes llegaron a un acuerdo conforme a derecho: se homologa la transacción, con efecto de cosa juzgada. |
 | [TCA Sección I 70-2006](Terminación%20anticipada%20del%20proceso/TCA%20Sección%20I%2070-2006.md) | 2006-02-17 |  | Sin lugar | El proceso estuvo inactivo durante el plazo legal por causa del actor: procede la caducidad del proceso. |
 
-### Trámite del recurso ante la Municipalidad y expediente mal elevado (109)
+### Trámite del recurso ante la Municipalidad y expediente mal elevado (112)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -2652,6 +2656,7 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 3120-2010](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%203120-2010.md) | 2010-08-20 | Palmares | Mal elevado o mal admitido | El recurso rechazado por extemporáneo no puede elevarse de oficio: la parte debe presentar la apelación por inadmisión. |
 | [TCA Sección III 3012-2010](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%203012-2010.md) | 2010-08-12 | Siquirres | Sin lugar | No se presentaron los recursos ordinarios contra el oficio: no cabe acudir directamente al Tribunal. |
 | [TCA Sección III 2405-2010](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%202405-2010.md) | 2010-06-24 | Desamparados | Sin lugar | La apelación se presenta ante la Municipalidad: no cabe acudir directamente al Tribunal. |
+| [TCA Sección III 2219-2010](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%202219-2010.md) | 2010-06-10 | Belén | Rechazo de plano | La apelación contra el rechazo del recurso extraordinario de revisión se presenta ante la municipalidad y no directamente al Tribunal. |
 | [TCA Sección III 2187-2010](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%202187-2010.md) | 2010-06-07 | Desamparados | Rechazo de plano | La apelación se presenta ante la Municipalidad, no directamente ante el Tribunal. |
 | [TCA Sección III 2091-2010](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%202091-2010.md) | 2010-05-31 | Golfito | Rechazo de plano | La apelación se presenta ante la Municipalidad, no directamente ante el Tribunal. |
 | [TCA Sección III 1774-2010](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%201774-2010.md) | 2010-05-13 | Golfito | Rechazo de plano | La apelación se presenta ante la Municipalidad, no directamente ante el Tribunal. |
@@ -2659,6 +2664,8 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 1190-2010](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%201190-2010.md) | 2010-03-25 | Nandayure | Sin lugar | La apelación se presenta ante la Municipalidad: no cabe acudir directamente al Tribunal. |
 | [TCA Sección III 1179-2010](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%201179-2010.md) | 2010-03-25 | Nandayure | Rechazo de plano | La apelación se presenta ante la Municipalidad, no directamente ante el Tribunal. |
 | [TCA Sección III 1178-2010](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%201178-2010.md) | 2010-03-25 | San José | Sin lugar | La apelación se presenta ante la Municipalidad, que siempre puede corregir su decisión: no cabe acudir directamente al Tribunal. |
+| [TCA Sección III 1079-2010](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%201079-2010.md) | 2010-03-18 | San José | Rechazo de plano | La apelación contra un acuerdo se presenta ante la municipalidad, que la revisa, emplaza y eleva; no cabe presentarla directamente al Tribunal. |
+| [TCA Sección III 1078-2010](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%201078-2010.md) | 2010-03-18 | San José | Rechazo de plano | La apelación contra un acuerdo se presenta ante la municipalidad, que la revisa, emplaza y eleva; no cabe presentarla directamente al Tribunal. |
 | [TCA Sección III 1071-2010](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%201071-2010.md) | 2010-03-18 | Osa | Sin lugar | La apelación se presenta ante la Municipalidad, que debe resolver antes la revocatoria: no cabe acudir directamente al Tribunal. |
 | [TCA Sección III 713-2010](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%20713-2010.md) | 2010-02-25 | Vázquez de Coronado | Sin lugar | La apelación se presenta ante la Municipalidad, que siempre puede corregir su decisión: no cabe acudir directamente al Tribunal. |
 | [TCA Sección III 2755-2009](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%202755-2009.md) | 2009-12-04 | Naranjo | Rechazo de plano | La apelación contra el acto de un funcionario la resuelve la Alcaldía: debe devolverse para que lo haga. |

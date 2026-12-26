@@ -9,11 +9,16 @@ expediente: "050054860007CO"
 clase: "Recurso de amparo"
 resultado: "De Fondo"
 redactor: "José Luis Molina Quesada"
-materia: "Por clasificar (búsqueda: Jerarquía impropia municipal)"
+materia: "Municipal (Justicia administrativa pronta y cumplida (demora en resolver))"
+serie: "Justicia administrativa pronta y cumplida (demora en resolver)"
 descriptores: "Tribunal Contencioso Administrativo, Principio constitucional de justicia pronta y cumplida, Derecho de petición y pronta resolución, Condena en costas, daños y perjuicios al Estado, Municipalidad"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-329159"
 descargado: "2026-12-26"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "La municipalidad que tarda cuatro años en remitir el expediente y el jerarca impropio que no lo exige violan el derecho a un procedimiento pronto y cumplido."
+considerando_ratio: "VII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 14510-2005 — Sala Constitucional
 

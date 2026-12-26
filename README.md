@@ -132,10 +132,10 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 - Acceso a la información pública: 2
 - Actos no recurribles - confirmatorios, ineficaces o que resuelven recursos: 25
-- Actos no recurribles - de trámite, preparatorios o de ejecución: 261
+- Actos no recurribles - de trámite, preparatorios o de ejecución: 262
 - Actos no recurribles - presupuestarios: 16
 - Actos no recurribles - reglamentarios o de alcance general: 35
-- Agotamiento de la vía administrativa y caducidad de la acción: 19
+- Agotamiento de la vía administrativa y caducidad de la acción: 20
 - Amparo de legalidad - demora en resolver: 19
 - Anulación de actos favorables - lesividad y artículo 173 de la LGAP: 13
 - Apelación per saltum - requisitos: 39
@@ -165,7 +165,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Cumplimiento de sentencias firmes: 2
 - Debido proceso en sede municipal: 26
 - Desistimiento, falta de interés actual y archivo: 141
-- Ejecución de sentencias: 11
+- Ejecución de sentencias: 12
 - Empleo público (nombramiento, estabilidad y cese): 12
 - Empleo público (salarios y equiparaciones): 3
 - Estacionómetros: 3
@@ -177,7 +177,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Junta Vial Cantonal - integración y dictamen previo: 4
 - Juntas de educación y administrativas - destitución: 2
 - Legitimación en procesos judiciales: 1
-- Legitimación para recurrir: 38
+- Legitimación para recurrir: 39
 - Licencias comerciales: 24
 - Licencias de licores: 18
 - Litisconsorcio, integración de partes y acumulación: 8
@@ -205,7 +205,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Terminación anticipada del proceso: 8
 - Tributos municipales - cobro, prescripción y sanciones: 46
 - Tributos nacionales y aduanas: 2
-- Trámite del recurso ante la Municipalidad y expediente mal elevado: 109
+- Trámite del recurso ante la Municipalidad y expediente mal elevado: 112
 - Uso del suelo, planes reguladores y construcciones: 37
 - Veto municipal - audiencia a los terceros interesados: 6
 - Veto municipal - deber del Concejo de resolverlo con motivación: 13
@@ -278,7 +278,7 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Intangibilidad de los actos propios: 2
 - Intimidad, datos personales y secreto de las comunicaciones: 4
 - Jerarquía impropia municipal: 2
-- Justicia administrativa pronta y cumplida (demora en resolver): 131
+- Justicia administrativa pronta y cumplida (demora en resolver): 133
 - Justicia pronta y cumplida en sede judicial: 2
 - Legitimación del Alcalde ante la Sala: 2
 - Libertad de asociación: 1
@@ -360,7 +360,7 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Revisión de sentencias firmes: 5
 - Servicios públicos - tarifas y concesiones: 9
 - Tributos municipales - cobro, prescripción y sanciones: 2
-- Uso del suelo, planes reguladores y construcciones: 3
+- Uso del suelo, planes reguladores y construcciones: 4
 
 Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre de 2026; antes estaban en la carpeta de la búsqueda que las trajo.
 
@@ -377,6 +377,7 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Apelación por inadmisión en procesos judiciales - requisitos: 12
 - Arrendamiento de inmuebles - precio y reajuste: 5
 - Cesión de créditos: 4
+- Competencia del jerarca impropio - conflicto entre jerarcas impropios: 1
 - Competencia del jerarca impropio - materia laboral: 19
 - Competencia entre tribunales: 3
 - Convenciones colectivas en el sector privado: 8
@@ -418,7 +419,7 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Pensiones y jubilaciones: 2
 - Potestad disciplinaria en el empleo público: 57
 - Prescripción de derechos laborales: 4
-- Procesos judiciales - nulidad y apelación de sentencias: 6
+- Procesos judiciales - nulidad y apelación de sentencias: 7
 - Propiedad, contratos y obligaciones civiles y comerciales: 1
 - Recurso de casación - admisibilidad y técnica: 4
 - Recursos en los procesos judiciales - procedencia y requisitos: 9

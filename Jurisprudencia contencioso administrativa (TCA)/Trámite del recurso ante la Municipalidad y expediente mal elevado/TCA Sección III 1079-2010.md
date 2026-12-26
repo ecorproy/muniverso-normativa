@@ -8,8 +8,8 @@ hora: "15:45"
 expediente: "090032941027CA"
 clase: "Recurso de apelación directa"
 redactor: "Silvia Consuelo Fernández Brenes"
-materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Por clasificar"
+materia: "Municipal (Trámite del recurso ante la Municipalidad y expediente mal elevado)"
+serie: "Trámite del recurso ante la Municipalidad y expediente mal elevado"
 resultado: "Sin lugar (se rechaza o confirma)"
 municipalidad: "San José"
 descriptores: ""
@@ -18,6 +18,10 @@ descargado: "2026-12-26"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos"
 
+sentido_del_fallo: "Rechazo de plano"
+ratio: "La apelación contra un acuerdo se presenta ante la municipalidad, que la revisa, emplaza y eleva; no cabe presentarla directamente al Tribunal."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 1079-2010 — Tribunal Contencioso Administrativo Sección III
 

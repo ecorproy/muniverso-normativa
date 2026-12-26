@@ -8,8 +8,8 @@ hora: "11:15"
 expediente: "100014562010CA"
 clase: "Apelación Municipal"
 redactor: "Hubert Fernández Argüello"
-materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Por clasificar"
+materia: "Municipal (Trámite del recurso ante la Municipalidad y expediente mal elevado)"
+serie: "Trámite del recurso ante la Municipalidad y expediente mal elevado"
 resultado: "Sin lugar (se rechaza o confirma)"
 municipalidad: "Belén"
 descriptores: ""
@@ -18,6 +18,10 @@ descargado: "2026-12-26"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos"
 
+sentido_del_fallo: "Rechazo de plano"
+ratio: "La apelación contra el rechazo del recurso extraordinario de revisión se presenta ante la municipalidad y no directamente al Tribunal."
+considerando_ratio: "I"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 2219-2010 — Tribunal Contencioso Administrativo Sección III
 

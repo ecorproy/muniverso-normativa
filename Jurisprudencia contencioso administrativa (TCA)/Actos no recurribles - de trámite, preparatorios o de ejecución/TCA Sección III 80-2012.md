@@ -8,8 +8,8 @@ hora: "14:55"
 expediente: "110073471027CA"
 clase: "Apelación Municipal"
 redactor: "Alcevith Godínez Prado"
-materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Por clasificar"
+materia: "Municipal (Actos no recurribles - de trámite, preparatorios o de ejecución)"
+serie: "Actos no recurribles - de trámite, preparatorios o de ejecución"
 resultado: "Sin lugar (se rechaza o confirma)"
 municipalidad: "Garabito"
 descriptores: ""
@@ -18,6 +18,10 @@ descargado: "2026-12-26"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Ordenamiento territorial y urbanismo; Veto y recursos contra acuerdos; Alcaldía"
 
+sentido_del_fallo: "Rechazo de plano"
+ratio: "No es apelable la resolución del Alcalde que abre un procedimiento y da plazo para referirse a los hechos, porque es de mero trámite."
+considerando_ratio: "IX"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 80-2012 — Tribunal Contencioso Administrativo Sección III
 

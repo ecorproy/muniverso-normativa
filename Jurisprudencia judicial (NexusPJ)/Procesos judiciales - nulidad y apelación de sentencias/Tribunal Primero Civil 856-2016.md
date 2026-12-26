@@ -9,11 +9,16 @@ expediente: "140205101012CJ"
 clase: "Ejecución hipotecaria"
 resultado: "De Fondo"
 redactor: "Juan Carlos Meoño Nimo"
-materia: "Municipal (Jerarquía impropia municipal)"
+materia: "Municipal (Procesos judiciales - nulidad y apelación de sentencias)"
+serie: "Procesos judiciales - nulidad y apelación de sentencias"
 descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-676876"
 descargado: "2026-12-26"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Anula la sentencia y ordena dictar otra"
+ratio: "Es nula la resolución que omite el argumento central de la municipalidad: que el jerarca impropio ya había resuelto en firme la procedencia del cobro."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 856-2016 — Tribunal Primero Civil
 
