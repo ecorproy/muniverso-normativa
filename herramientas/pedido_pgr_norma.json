@@ -40,34 +40,23 @@
   },
   {
    "q": "Código Municipal",
-   "desde": 1970,
-   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])|(?<![\\d.\\-])4[.\\s]?574(?![\\d/\\-])",
+   "desde": 1998,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
    "norma": "Código Municipal"
   },
   {
    "q": "7794",
    "desde": 1998,
-   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])|(?<![\\d.\\-])4[.\\s]?574(?![\\d/\\-])",
-   "norma": "Código Municipal"
-  },
-  {
-   "q": "4574",
-   "desde": 1970,
-   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])|(?<![\\d.\\-])4[.\\s]?574(?![\\d/\\-])",
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
    "norma": "Código Municipal"
   }
  ],
- "corrida": 5,
+ "corrida": 6,
  "indices": [
   {
    "norma": "Ley 7794",
    "url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=40197&param2=152716&param3=1",
    "minimo": 20
-  },
-  {
-   "norma": "Ley 4574",
-   "url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=5561&param2=5896&param3=1",
-   "minimo": 2
   }
  ],
  "carpeta_indice": "01 Autonomía y régimen municipal",

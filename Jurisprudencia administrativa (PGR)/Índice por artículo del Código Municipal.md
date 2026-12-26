@@ -8,7 +8,7 @@ temas: "Código Municipal; Ley 7794"
 
 Pronunciamientos sobre cada artículo del Código Municipal, en su numeración actual. Reúne la lista oficial de SINALEVI (consulta del 2026-12-26) y los demás que citan el artículo en su texto, porque esa lista no los trae todos. Se resumen los que aplican o interpretan el artículo; los demás van solo con su número.
 
-- Pronunciamientos: 1801, de los cuales 225 no figuran en la lista de SINALEVI. De ellos, 1682 están en esta biblioteca y 1404 ya tienen resumida su ratio decidendi.
+- Pronunciamientos: 1801, de los cuales 225 no figuran en la lista de SINALEVI. De ellos, 1722 están en esta biblioteca y 1404 ya tienen resumida su ratio decidendi.
 - «Reforma posterior»: el artículo cambió después del pronunciamiento; antes de citarlo hay que comparar el inciso.
 - Los marcados con ° no tienen todavía su texto en la biblioteca.
 
@@ -28,7 +28,7 @@ Otros: C-018-2021, C-222-2015, C-263-2013, C-418-2008, C-298-2008, C-245-2008, O
 - **[C-308-2018](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20878&param2=0)** (2018): Se reitera que corresponde al Concejo autorizar y aprobar las convenciones colectivas municipales.
 - **[C-256-2017](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20130&param2=0)** (2017): El Concejo autoriza la negociación, aprueba la convención colectiva y faculta al Alcalde a firmarla.
 
-Otros: OJ-037-2026, OJ-034-2026, OJ-087-2024, C-118-2021, OJ-074-2020, C-006-2019, C-251-2018, C-304-2017, C-480-2014, C-372-2014, C-092-2014, C-036-2012, C-035-2010, C-298-2008, C-245-2008, C-322-2005, C-288-2004, C-078-2004, OJ-214-2003, C-249-2003, C-049-2002°, C-157-2000°.
+Otros: OJ-037-2026, OJ-034-2026, OJ-087-2024, C-118-2021, OJ-074-2020, C-006-2019, C-251-2018, C-304-2017, C-480-2014, C-372-2014, C-092-2014, C-036-2012, C-035-2010, C-298-2008, C-245-2008, C-322-2005, C-288-2004, C-078-2004, OJ-214-2003, C-249-2003, C-049-2002, C-157-2000°.
 
 ## Artículo 3
 
@@ -42,8 +42,9 @@ Otros: OJ-037-2026, OJ-034-2026, OJ-087-2024, C-118-2021, OJ-074-2020, C-006-201
 - **[C-245-2008](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15276&param2=0)** (2008): El Presidente prepara el orden del día; el Concejo no puede conocer lo que no consta en él, salvo moción aprobada por dos tercios. Reforma posterior: Ley 10780 (2025-11-04).
 - **[OJ-012-2005](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12991&param2=0)** (2005): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10780 (2025-11-04).
 - **[OJ-004-2005](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12944&param2=0)** (2005): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10780 (2025-11-04).
+- **[OJ-021-2002](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11000&param2=0)** (2002): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10780 (2025-11-04).
 
-Otros: C-049-2026, OJ-012-2026, C-243-2024, C-180-2022, C-007-2021, OJ-162-2020, C-239-2019, C-304-2017, OJ-011-2017, OJ-151-2016, C-298-2015, C-232-2015, C-015-2013, OJ-004-2013, C-321-2011, C-315-2009, OJ-124-2008, C-322-2005, C-059-2005, OJ-172-2004, OJ-141-2004, C-004-2004, OJ-214-2003, OJ-021-2002°, OJ-103-1999.
+Otros: C-049-2026, OJ-012-2026, C-243-2024, C-180-2022, C-007-2021, OJ-162-2020, C-239-2019, C-304-2017, OJ-011-2017, OJ-151-2016, C-298-2015, C-232-2015, C-015-2013, OJ-004-2013, C-321-2011, C-315-2009, OJ-124-2008, C-322-2005, C-059-2005, OJ-172-2004, OJ-141-2004, C-004-2004, OJ-214-2003, OJ-103-1999.
 
 ## Artículo 4
 
@@ -89,7 +90,7 @@ Otros: C-049-2026, OJ-012-2026, C-243-2024, C-180-2022, C-007-2021, OJ-162-2020,
 - **[OJ-248-2003](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12253&param2=0)** (2003): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10804 (2025-11-13).
 - **[OJ-080-2000](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=7605&param2=0)** (2000): El proyecto de ley para financiar la policía municipal es insuficiente y tiene problemas de constitucionalidad. Reforma posterior: Ley 10804 (2025-11-13).
 
-Otros: C-118-2026, OJ-012-2026, OJ-171-2025, OJ-147-2025, OJ-133-2025, C-117-2025, OJ-077-2025, C-071-2025, C-287-2024, C-275-2024, C-237-2024, OJ-118-2024, OJ-109-2024, C-266-2023, C-230-2022, C-240-2021, C-223-2021, C-118-2021, C-114-2021, C-331-2020, C-199-2020, C-162-2020, C-134-2020, C-116-2020, C-065-2020, C-031-2020, C-324-2019, C-285-2019, OJ-109-2019, C-161-2019, C-160-2019, OJ-044-2019, OJ-126-2018, C-265-2018, C-304-2017, C-311-2017, OJ-089-2017, C-005-2017, OJ-151-2016, C-199-2016, C-162-2016, C-157-2016, C-126-2016, C-119-2016, C-007-2016, C-282-2015, C-212-2015, C-480-2014, C-421-2014, C-372-2014, C-346-2014, C-201-2014, C-186-2014, C-144-2014, C-101-2014, C-098-2014, C-087-2014, OJ-004-2013, C-045-2012, OJ-003-2012, C-271-2011, C-166-2011, C-130-2011, OJ-023-2011, C-229-2010, OJ-051-2010, C-137-2010, C-071-2010, C-035-2010, C-018-2010, C-156-2009, C-362-2008, C-346-2008, C-298-2008, C-245-2008, C-221-2008, OJ-023-2008, C-449-2007, C-250-2007, C-025-2007, C-416-2006, C-329-2005, C-322-2005, C-382-2004, OJ-164-2004, C-334-2004, C-321-2004, C-270-2004, C-162-2004, C-402-2003, C-249-2003, C-193-2003, C-016-2003, OJ-002-2003, C-243-2002, C-064-2002°, C-331-2001°, C-315-2001, OJ-126-2001, C-239-2001, C-111-2001°, C-010-2001°, OJ-131-2000, C-277-2000°, C-254-2000°, OJ-089-2000, C-185-2000, OJ-009-2000°, C-015-2000, C-007-2000°, C-254-1999, OJ-155-1999°, C-238-1999°, OJ-103-1999, C-169-1999°, C-100-1999°, OJ-109-1998°.
+Otros: C-118-2026, OJ-012-2026, OJ-171-2025, OJ-147-2025, OJ-133-2025, C-117-2025, OJ-077-2025, C-071-2025, C-287-2024, C-275-2024, C-237-2024, OJ-118-2024, OJ-109-2024, C-266-2023, C-230-2022, C-240-2021, C-223-2021, C-118-2021, C-114-2021, C-331-2020, C-199-2020, C-162-2020, C-134-2020, C-116-2020, C-065-2020, C-031-2020, C-324-2019, C-285-2019, OJ-109-2019, C-161-2019, C-160-2019, OJ-044-2019, OJ-126-2018, C-265-2018, C-304-2017, C-311-2017, OJ-089-2017, C-005-2017, OJ-151-2016, C-199-2016, C-162-2016, C-157-2016, C-126-2016, C-119-2016, C-007-2016, C-282-2015, C-212-2015, C-480-2014, C-421-2014, C-372-2014, C-346-2014, C-201-2014, C-186-2014, C-144-2014, C-101-2014, C-098-2014, C-087-2014, OJ-004-2013, C-045-2012, OJ-003-2012, C-271-2011, C-166-2011, C-130-2011, OJ-023-2011, C-229-2010, OJ-051-2010, C-137-2010, C-071-2010, C-035-2010, C-018-2010, C-156-2009, C-362-2008, C-346-2008, C-298-2008, C-245-2008, C-221-2008, OJ-023-2008, C-449-2007, C-250-2007, C-025-2007, C-416-2006, C-329-2005, C-322-2005, C-382-2004, OJ-164-2004, C-334-2004, C-321-2004, C-270-2004, C-162-2004, C-402-2003, C-249-2003, C-193-2003, C-016-2003, OJ-002-2003, C-243-2002, C-064-2002, C-331-2001, C-315-2001, OJ-126-2001, C-239-2001, C-111-2001, C-010-2001, OJ-131-2000, C-277-2000°, C-254-2000°, OJ-089-2000, C-185-2000, OJ-009-2000°, C-015-2000, C-007-2000°, C-254-1999, OJ-155-1999°, C-238-1999°, OJ-103-1999, C-169-1999°, C-100-1999°, OJ-109-1998°.
 
 ## Artículo 5
 
@@ -124,7 +125,7 @@ Otros: C-013-2024, C-125-2022, OJ-013-2022, C-302-2020, C-351-2019, OJ-011-2017,
 - **[OJ-003-2012](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17031&param2=0)** (2012): La Caja Costarricense de Seguro Social decide dónde ubica sus centros de salud; sus edificios no requieren licencia municipal, pero debe coordinar. Reforma posterior: Ley 10780 (2025-11-04).
 - **[C-171-2009](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15919&param2=0)** (2009): El ICE no requiere permiso municipal de construcción, pero debe comunicar sus obras con anticipación. Reforma posterior: Ley 10780 (2025-11-04).
 
-Otros: C-243-2024, C-266-2023, C-125-2022, C-341-2020, OJ-011-2017, C-202-2016, C-024-2016, C-274-2015, C-135-2015, C-107-2014, C-045-2012, C-009-2010, C-136-2009, OJ-237-2003, C-193-2003, C-031-2002, OJ-064-2001°.
+Otros: C-243-2024, C-266-2023, C-125-2022, C-341-2020, OJ-011-2017, C-202-2016, C-024-2016, C-274-2015, C-135-2015, C-107-2014, C-045-2012, C-009-2010, C-136-2009, OJ-237-2003, C-193-2003, C-031-2002, OJ-064-2001.
 
 ## Artículo 8
 
@@ -143,8 +144,9 @@ Otros: C-243-2024, C-266-2023, C-125-2022, C-341-2020, OJ-011-2017, C-202-2016, 
 - **[C-243-2002](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11484&param2=0)** (2002): La exención del artículo 8 del Código Municipal no alcanza a las federaciones, que son entes distintos de las municipalidades.
 - **[C-225-2002](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11482&param2=0)** (2002): texto bajado, pendiente de clasificar.
 - **[C-136-2002](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11195&param2=0)** (2002): Los comités cantonales de deportes forman parte de la municipalidad y los beneficia la exención del artículo 8 del Código Municipal.
+- **[C-331-2001](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10809&param2=0)** (2001): texto bajado, pendiente de clasificar.
 
-Otros: OJ-051-2024, C-066-2024, OJ-027-2017, C-036-2006, C-331-2001°, C-246-2001, OJ-050-2000°.
+Otros: OJ-051-2024, C-066-2024, OJ-027-2017, C-036-2006, C-246-2001, OJ-050-2000°.
 
 ## Artículo 9
 
@@ -156,7 +158,7 @@ Otros: OJ-051-2024, C-066-2024, OJ-027-2017, C-036-2006, C-331-2001°, C-246-200
 - **[C-250-2007](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14671&param2=0)** (2007): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10780 (2025-11-04).
 - **[OJ-214-2003](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12178&param2=0)** (2003): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10780 (2025-11-04).
 
-Otros: C-160-2023, C-421-2014, C-144-2014, C-298-2008, C-059-2005, C-243-2002, C-331-2001°, C-007-2000°, C-238-1999°, OJ-103-1999, C-100-1999°.
+Otros: C-160-2023, C-421-2014, C-144-2014, C-298-2008, C-059-2005, C-243-2002, C-331-2001, C-007-2000°, C-238-1999°, OJ-103-1999, C-100-1999°.
 
 ## Artículo 10
 
@@ -171,7 +173,7 @@ Otros: C-160-2023, C-421-2014, C-144-2014, C-298-2008, C-059-2005, C-243-2002, C
 - **[C-195-2013](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17777&param2=0)** (2013): La federación de municipalidades es un ente público local independiente de sus miembros, no un órgano del Estado ni una institución autónoma.
 - **[C-035-2010](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16219&param2=0)** (2010): Una federación de municipalidades puede expropiar para sus fines; lo acuerda su asamblea general.
 
-Otros: C-013-2024, C-160-2023, OJ-099-2022, C-358-2021, C-276-2020, C-186-2020, OJ-131-2019, C-186-2018, C-093-2017, C-120-2016, C-372-2014, C-089-2008, C-132-2004, C-285-2002, C-243-2002, C-154-2002, C-331-2001°, C-308-2001°.
+Otros: C-013-2024, C-160-2023, OJ-099-2022, C-358-2021, C-276-2020, C-186-2020, OJ-131-2019, C-186-2018, C-093-2017, C-120-2016, C-372-2014, C-089-2008, C-132-2004, C-285-2002, C-243-2002, C-154-2002, C-331-2001, C-308-2001.
 
 ## Artículo 11
 
@@ -270,7 +272,7 @@ Otros: C-147-2025, C-061-2025, C-297-2024, C-022-2024, C-050-2023, C-292-2022, C
 - **[C-249-2003](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12009&param2=0)** (2003): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10974 (2026-10-07).
 - **[OJ-109-2002](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11357&param2=0)** (2002): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10974 (2026-10-07).
 
-Otros: OJ-050-2026, C-058-2026, C-018-2026, C-220-2025, OJ-164-2025, C-206-2025, OJ-040-2025, OJ-003-2025, C-002-2025, OJ-157-2024, C-249-2024, C-226-2024, OJ-109-2024, OJ-102-2024, C-088-2024, OJ-022-2024, C-252-2023, C-250-2023, C-190-2023, C-166-2023, OJ-068-2023, C-076-2023, C-045-2023, C-230-2022, C-210-2022, C-169-2022, C-114-2022, OJ-023-2022, OJ-013-2022, C-240-2021, C-231-2021, C-223-2021, C-206-2021, OJ-105-2021, C-113-2021, C-069-2021, C-413-2020, C-331-2020, C-218-2020, C-199-2020, C-134-2020, C-116-2020, C-065-2020, C-340-2019, C-324-2019, OJ-109-2019, C-239-2019, C-237-2019, C-226-2019, C-161-2019, C-160-2019, OJ-044-2019, C-145-2019, C-135-2019, C-319-2018, C-251-2018, C-177-2018, C-150-2018, C-140-2018, C-132-2018, C-111-2018, C-304-2017, C-283-2017, C-254-2017, C-242-2017, C-182-2017, OJ-093-2017, C-117-2017, C-089-2017, C-066-2017, C-046-2017, OJ-162-2016, OJ-151-2016, C-138-2016, C-089-2016, OJ-047-2016, C-061-2016, C-007-2016, C-350-2015, C-267-2015, C-222-2015, C-212-2015, C-192-2015, C-185-2015, C-142-2015, C-115-2015, C-082-2015, C-421-2014, C-320-2014, C-277-2014, C-234-2014, C-221-2014, C-189-2014, C-107-2014, C-092-2014, C-183-2013, C-141-2013, C-063-2013, OJ-006-2013, C-001-2013, C-211-2012, C-174-2012, C-138-2012, C-077-2012, C-045-2012, OJ-010-2012, C-321-2011, C-308-2011, C-273-2011, C-185-2011, C-166-2011, C-133-2011, C-085-2011, C-064-2011, C-060-2011, C-050-2011, C-017-2011, C-273-2010, C-209-2010, C-195-2010, C-180-2010, C-137-2010, C-101-2010, C-095-2010, C-071-2010, C-028-2010, C-300-2009, C-288-2009, C-248-2009, C-153-2009, C-382-2008, OJ-103-2008, C-346-2008, OJ-037-2008, C-096-2008, OJ-132-2007, OJ-082-2007, C-250-2007, C-159-2007, C-150-2007, C-058-2007, C-021-2007, C-003-2007, C-457-2006, C-455-2006, OJ-121-2006, C-303-2006, C-322-2005, C-317-2005, C-261-2005, C-111-2005, C-059-2005, C-055-2005, C-382-2004, OJ-164-2004, C-334-2004, C-321-2004, C-204-2004, C-162-2004, C-151-2004, C-048-2004, C-380-2003, C-187-2003, OJ-018-2003, C-331-2001°, C-315-2001, C-260-2001°, OJ-082-2001°, C-158-2001°, C-111-2001°, C-010-2001°, C-304-2000°, C-277-2000°, C-257-2000°, C-254-2000°, OJ-108-2000°, C-143-2000, C-007-2000°, C-238-1999°, C-235-1999, OJ-123-1999°, OJ-115-1999°, C-178-1999°, OJ-103-1999, C-169-1999°, C-116-1999°, C-100-1999°, C-103-1999°.
+Otros: OJ-050-2026, C-058-2026, C-018-2026, C-220-2025, OJ-164-2025, C-206-2025, OJ-040-2025, OJ-003-2025, C-002-2025, OJ-157-2024, C-249-2024, C-226-2024, OJ-109-2024, OJ-102-2024, C-088-2024, OJ-022-2024, C-252-2023, C-250-2023, C-190-2023, C-166-2023, OJ-068-2023, C-076-2023, C-045-2023, C-230-2022, C-210-2022, C-169-2022, C-114-2022, OJ-023-2022, OJ-013-2022, C-240-2021, C-231-2021, C-223-2021, C-206-2021, OJ-105-2021, C-113-2021, C-069-2021, C-413-2020, C-331-2020, C-218-2020, C-199-2020, C-134-2020, C-116-2020, C-065-2020, C-340-2019, C-324-2019, OJ-109-2019, C-239-2019, C-237-2019, C-226-2019, C-161-2019, C-160-2019, OJ-044-2019, C-145-2019, C-135-2019, C-319-2018, C-251-2018, C-177-2018, C-150-2018, C-140-2018, C-132-2018, C-111-2018, C-304-2017, C-283-2017, C-254-2017, C-242-2017, C-182-2017, OJ-093-2017, C-117-2017, C-089-2017, C-066-2017, C-046-2017, OJ-162-2016, OJ-151-2016, C-138-2016, C-089-2016, OJ-047-2016, C-061-2016, C-007-2016, C-350-2015, C-267-2015, C-222-2015, C-212-2015, C-192-2015, C-185-2015, C-142-2015, C-115-2015, C-082-2015, C-421-2014, C-320-2014, C-277-2014, C-234-2014, C-221-2014, C-189-2014, C-107-2014, C-092-2014, C-183-2013, C-141-2013, C-063-2013, OJ-006-2013, C-001-2013, C-211-2012, C-174-2012, C-138-2012, C-077-2012, C-045-2012, OJ-010-2012, C-321-2011, C-308-2011, C-273-2011, C-185-2011, C-166-2011, C-133-2011, C-085-2011, C-064-2011, C-060-2011, C-050-2011, C-017-2011, C-273-2010, C-209-2010, C-195-2010, C-180-2010, C-137-2010, C-101-2010, C-095-2010, C-071-2010, C-028-2010, C-300-2009, C-288-2009, C-248-2009, C-153-2009, C-382-2008, OJ-103-2008, C-346-2008, OJ-037-2008, C-096-2008, OJ-132-2007, OJ-082-2007, C-250-2007, C-159-2007, C-150-2007, C-058-2007, C-021-2007, C-003-2007, C-457-2006, C-455-2006, OJ-121-2006, C-303-2006, C-322-2005, C-317-2005, C-261-2005, C-111-2005, C-059-2005, C-055-2005, C-382-2004, OJ-164-2004, C-334-2004, C-321-2004, C-204-2004, C-162-2004, C-151-2004, C-048-2004, C-380-2003, C-187-2003, OJ-018-2003, C-331-2001, C-315-2001, C-260-2001, OJ-082-2001, C-158-2001, C-111-2001, C-010-2001, C-304-2000°, C-277-2000°, C-257-2000°, C-254-2000°, OJ-108-2000°, C-143-2000, C-007-2000°, C-238-1999°, C-235-1999, OJ-123-1999°, OJ-115-1999°, C-178-1999°, OJ-103-1999, C-169-1999°, C-116-1999°, C-100-1999°, C-103-1999°.
 
 ## Artículo 14
 
@@ -322,8 +324,9 @@ Otros: OJ-050-2026, C-058-2026, C-018-2026, C-220-2025, OJ-164-2025, C-206-2025,
 - **[C-109-2008](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15107&param2=0)** (2008): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10183 (2022-04-05).
 - **[C-242-2007](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14664&param2=0)** (2007): No se conoce la consulta porque quien la firma no es jerarca de la auditoría interna. Reforma posterior: Ley 10183 (2022-04-05).
 - **[C-178-2002](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11224&param2=0)** (2002): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10183 (2022-04-05).
+- **[C-065-2002](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10991&param2=0)** (2002): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10183 (2022-04-05).
 
-Otros: C-159-2026, OJ-054-2026, OJ-139-2025, C-147-2025, C-116-2023, OJ-060-2022, OJ-175-2021, C-142-2021, C-012-2020, OJ-167-2019, OJ-044-2019, OJ-058-2018, C-074-2018, C-032-2018, C-026-2018, C-181-2017, C-024-2017, C-243-2016, C-161-2016, C-133-2016, C-095-2016, OJ-024-2016, C-035-2015, OJ-006-2014, OJ-037-2013, C-141-2013, OJ-010-2012, C-323-2011, C-246-2011, C-232-2011, C-164-2011, C-128-2011, C-121-2011, C-041-2009, C-150-2007, OJ-134-2006, C-079-2006, C-145-2004, C-240-2003, C-208-2003, C-173-2003, OJ-060-2003, OJ-026-2003, OJ-138-2002, C-228-2002, C-065-2002°, OJ-191-2001°, C-093-2001, C-011-2001°, C-289-2000°, OJ-085-2000°, C-022-2000°, C-134-1998°.
+Otros: C-159-2026, OJ-054-2026, OJ-139-2025, C-147-2025, C-116-2023, OJ-060-2022, OJ-175-2021, C-142-2021, C-012-2020, OJ-167-2019, OJ-044-2019, OJ-058-2018, C-074-2018, C-032-2018, C-026-2018, C-181-2017, C-024-2017, C-243-2016, C-161-2016, C-133-2016, C-095-2016, OJ-024-2016, C-035-2015, OJ-006-2014, OJ-037-2013, C-141-2013, OJ-010-2012, C-323-2011, C-246-2011, C-232-2011, C-164-2011, C-128-2011, C-121-2011, C-041-2009, C-150-2007, OJ-134-2006, C-079-2006, C-145-2004, C-240-2003, C-208-2003, C-173-2003, OJ-060-2003, OJ-026-2003, OJ-138-2002, C-228-2002, OJ-191-2001, C-093-2001, C-011-2001, C-289-2000°, OJ-085-2000°, C-022-2000°, C-134-1998°.
 
 ## Artículo 14 bis
 
@@ -336,7 +339,10 @@ Otros: C-159-2026, OJ-054-2026, OJ-139-2025, C-147-2025, C-116-2023, OJ-060-2022
 
 *Para ser alcalde municipal, se requiere: a) Ser costarricense y ciudadano en ejercicio. b) Pertenecer al estado seglar. c) Estar inscrito el…*
 
-Otros: OJ-191-2001°, C-292-2001°, C-011-2001°, OJ-135-2000°, C-289-2000°, C-116-1999°.
+- **[OJ-191-2001](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10919&param2=0)** (2001): texto bajado, pendiente de clasificar.
+- **[C-292-2001](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10761&param2=0)** (2001): texto bajado, pendiente de clasificar.
+
+Otros: C-011-2001, OJ-135-2000°, C-289-2000°, C-116-1999°.
 
 ## Artículo 16
 
@@ -345,7 +351,7 @@ Otros: OJ-191-2001°, C-292-2001°, C-011-2001°, OJ-135-2000°, C-289-2000°, C
 - **[OJ-046-2019](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21492&param2=0)** (2019): Impedir que alcaldes y regidores se postulen sin renunciar seis meses antes debería regularse también en el Código Electoral.
 - **[C-340-2014](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18430&param2=0)** (2014): El Concejo no puede reglamentar la participación política del Alcalde, regulada en la ley; tampoco procede asignarle vehículo de uso discrecional.
 
-Otros: OJ-113-2022, OJ-024-2016, C-372-2014, C-011-2001°.
+Otros: OJ-113-2022, OJ-024-2016, C-372-2014, C-011-2001.
 
 ## Artículo 17
 
@@ -410,9 +416,10 @@ Otros: OJ-113-2022, OJ-024-2016, C-372-2014, C-011-2001°.
 - **[OJ-062-2005](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13214&param2=0)** (2005): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10804 (2025-11-13).
 - **[OJ-032-2005](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13046&param2=0)** (2005): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10804 (2025-11-13).
 - **[C-135-2003](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11841&param2=0)** (2003): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10804 (2025-11-13).
+- **[C-065-2002](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10991&param2=0)** (2002): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10804 (2025-11-13).
 - **[C-093-2001](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10372&param2=0)** (2001): El Concejo declara la nulidad absoluta, evidente y manifiesta de los actos municipales declaratorios de derechos, con recurso ante el jerarca impropio. Reforma posterior: Ley 10804 (2025-11-13).
 
-Otros: OJ-133-2026, OJ-118-2026, C-018-2026, C-147-2025, C-101-2025, C-005-2025, C-127-2024, C-132-2024, C-050-2023, C-251-2022, C-084-2021, C-062-2021, OJ-176-2020, C-385-2020, C-218-2020, OJ-013-2020, OJ-109-2019, OJ-044-2019, C-145-2019, C-135-2019, OJ-126-2018, C-319-2018, C-140-2018, C-029-2018, C-026-2018, OJ-107-2017, C-089-2017, C-024-2017, C-259-2016, C-133-2016, OJ-047-2016, C-007-2016, C-343-2015, C-267-2015, C-250-2015, C-192-2015, C-035-2015, C-174-2014, C-153-2014, C-107-2014, C-258-2013, C-148-2013, OJ-037-2013, OJ-023-2013, C-062-2013, OJ-006-2013, C-007-2013, C-297-2012, C-125-2012, C-077-2012, C-024-2012, C-323-2011, OJ-089-2011, C-246-2011, C-153-2011, C-083-2011, C-064-2011, C-060-2011, C-209-2010, C-180-2010, C-028-2010, C-179-2009, C-041-2009, C-427-2008, OJ-020-2008, C-442-2007, C-437-2007, C-411-2007, C-261-2007, OJ-170-2006, C-455-2006, C-457-2006, C-448-2006, C-229-2006, C-210-2006, C-317-2005, C-111-2005, C-100-2005, C-042-2005, C-161-2004, C-145-2004, C-048-2004, C-249-2003, C-208-2003, C-173-2003, C-065-2002°.
+Otros: OJ-133-2026, OJ-118-2026, C-018-2026, C-147-2025, C-101-2025, C-005-2025, C-127-2024, C-132-2024, C-050-2023, C-251-2022, C-084-2021, C-062-2021, OJ-176-2020, C-385-2020, C-218-2020, OJ-013-2020, OJ-109-2019, OJ-044-2019, C-145-2019, C-135-2019, OJ-126-2018, C-319-2018, C-140-2018, C-029-2018, C-026-2018, OJ-107-2017, C-089-2017, C-024-2017, C-259-2016, C-133-2016, OJ-047-2016, C-007-2016, C-343-2015, C-267-2015, C-250-2015, C-192-2015, C-035-2015, C-174-2014, C-153-2014, C-107-2014, C-258-2013, C-148-2013, OJ-037-2013, OJ-023-2013, C-062-2013, OJ-006-2013, C-007-2013, C-297-2012, C-125-2012, C-077-2012, C-024-2012, C-323-2011, OJ-089-2011, C-246-2011, C-153-2011, C-083-2011, C-064-2011, C-060-2011, C-209-2010, C-180-2010, C-028-2010, C-179-2009, C-041-2009, C-427-2008, OJ-020-2008, C-442-2007, C-437-2007, C-411-2007, C-261-2007, OJ-170-2006, C-455-2006, C-457-2006, C-448-2006, C-229-2006, C-210-2006, C-317-2005, C-111-2005, C-100-2005, C-042-2005, C-161-2004, C-145-2004, C-048-2004, C-249-2003, C-208-2003, C-173-2003.
 
 ## Artículo 18
 
@@ -423,7 +430,7 @@ Otros: OJ-133-2026, OJ-118-2026, C-018-2026, C-147-2025, C-101-2025, C-005-2025,
 - **[C-316-2011](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16950&param2=0)** (2011): El vicealcalde primero no tiene estabilidad estatutaria ni horario, pero responde ante el Tribunal Supremo de Elecciones si incumple sus deberes. Reforma posterior: Ley 10235 (2022-05-03).
 - **[C-283-2009](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16075&param2=0)** (2009): El Alcalde informa al Concejo cuándo tomará su descanso, pero no necesita su permiso, ni para salir del país. Reforma posterior: Ley 10235 (2022-05-03).
 
-Otros: C-195-2023, C-024-2023, C-148-2018, C-074-2018, OJ-107-2017, OJ-070-2015, C-109-2014, OJ-010-2012, C-185-2011, C-049-2011, C-041-2007, OJ-157-2004, C-145-2004, C-111-2001°, OJ-135-2000°, OJ-085-2000°.
+Otros: C-195-2023, C-024-2023, C-148-2018, C-074-2018, OJ-107-2017, OJ-070-2015, C-109-2014, OJ-010-2012, C-185-2011, C-049-2011, C-041-2007, OJ-157-2004, C-145-2004, C-111-2001, OJ-135-2000°, OJ-085-2000°.
 
 ## Artículo 19
 
@@ -438,7 +445,7 @@ Otros: C-195-2023, C-024-2023, C-148-2018, C-074-2018, OJ-107-2017, OJ-070-2015,
 - **[OJ-134-2006](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14136&param2=0)** (2006): texto bajado, pendiente de clasificar. Reforma posterior: Ley 8611 (2007-11-12).
 - **[C-151-2004](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12531&param2=0)** (2004): texto bajado, pendiente de clasificar. Reforma posterior: Ley 8611 (2007-11-12).
 
-Otros: C-127-2024, OJ-068-2024, C-195-2023, C-056-2023, C-249-2021, OJ-044-2017, OJ-047-2016, OJ-006-2014, OJ-010-2012, C-323-2011, C-185-2011, C-052-2010, C-235-2008, OJ-020-2008, C-469-2006, C-048-2004, C-011-2001°, OJ-085-2000°, C-116-1999°.
+Otros: C-127-2024, OJ-068-2024, C-195-2023, C-056-2023, C-249-2021, OJ-044-2017, OJ-047-2016, OJ-006-2014, OJ-010-2012, C-323-2011, C-185-2011, C-052-2010, C-235-2008, OJ-020-2008, C-469-2006, C-048-2004, C-011-2001, OJ-085-2000°, C-116-1999°.
 
 ## Artículo 20
 
@@ -508,7 +515,9 @@ Otros: OJ-190-2025, C-284-2024, OJ-157-2024, OJ-051-2024, C-142-2021, OJ-176-202
 
 *En cada municipalidad, el número de regidores, propietarios y suplentes se regirá por las siguientes reglas: a) Cantones con menos del uno p…*
 
-Otros: C-147-2024, C-005-2022, C-305-2017, C-206-2003, OJ-014-2002°, OJ-153-1999°.
+- **[OJ-014-2002](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10996&param2=0)** (2002): texto bajado, pendiente de clasificar.
+
+Otros: C-147-2024, C-005-2022, C-305-2017, C-206-2003, OJ-153-1999°.
 
 ## Artículo 22
 
@@ -532,7 +541,7 @@ Otros: OJ-113-2022, OJ-046-2019, C-203-2012, OJ-115-1999°.
 - **[C-129-2012](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17197&param2=0)** (2012): El funcionario que emitió un criterio técnico errado responde si se prueba dolo o culpa grave; el regidor que lo siguió, según el caso. Reforma posterior: Ley 10235 (2022-05-03).
 - **[C-117-2011](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16710&param2=0)** (2011): El vicealcalde sustituye al Alcalde ausente en forma automática, sin publicación, e incluye la representación judicial. Reforma posterior: Ley 10235 (2022-05-03).
 
-Otros: C-195-2023, OJ-012-2022, C-148-2018, C-178-2013, C-203-2012, C-190-2011, C-185-2011, C-053-2011, C-228-2002, OJ-163-2001°, OJ-021-1999°.
+Otros: C-195-2023, OJ-012-2022, C-148-2018, C-178-2013, C-203-2012, C-190-2011, C-185-2011, C-053-2011, C-228-2002, OJ-163-2001, OJ-021-1999°.
 
 ## Artículo 25
 
@@ -541,7 +550,7 @@ Otros: C-195-2023, OJ-012-2022, C-148-2018, C-178-2013, C-203-2012, C-190-2011, 
 - **[C-129-2012](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17197&param2=0)** (2012): El funcionario que emitió un criterio técnico errado responde si se prueba dolo o culpa grave; el regidor que lo siguió, según el caso.
 - **[C-117-2011](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16710&param2=0)** (2011): El vicealcalde sustituye al Alcalde ausente en forma automática, sin publicación, e incluye la representación judicial.
 
-Otros: C-195-2023, C-212-2019, C-148-2018, C-074-2018, C-258-2013, C-178-2013, OJ-010-2012, C-007-2012, C-005-2012, C-323-2011, C-303-2011, C-202-2011, C-190-2011, C-185-2011, C-053-2011, C-049-2011, C-008-2008, C-041-2007, OJ-134-2006, C-030-2003, OJ-080-2001°, OJ-011-1999°.
+Otros: C-195-2023, C-212-2019, C-148-2018, C-074-2018, C-258-2013, C-178-2013, OJ-010-2012, C-007-2012, C-005-2012, C-323-2011, C-303-2011, C-202-2011, C-190-2011, C-185-2011, C-053-2011, C-049-2011, C-008-2008, C-041-2007, OJ-134-2006, C-030-2003, OJ-080-2001, OJ-011-1999°.
 
 ## Artículo 26
 
@@ -626,8 +635,9 @@ Otros: C-044-2026, C-156-2020, C-139-2011, C-441-2008, C-351-2008, OJ-042-2000°
 - **[OJ-095-2004](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12654&param2=0)** (2004): texto bajado, pendiente de clasificar. Reforma posterior: Ley 9635 (2018-12-03).
 - **[C-086-2004](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12456&param2=0)** (2004): texto bajado, pendiente de clasificar. Reforma posterior: Ley 9635 (2018-12-03).
 - **[C-177-2003](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11889&param2=0)** (2003): texto bajado, pendiente de clasificar. Reforma posterior: Ley 9635 (2018-12-03).
+- **[OJ-014-2002](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10996&param2=0)** (2002): texto bajado, pendiente de clasificar. Reforma posterior: Ley 9635 (2018-12-03).
 
-Otros: C-013-2026, OJ-190-2025, OJ-179-2022, C-199-2022, C-125-2021, C-350-2020, C-229-2020, C-194-2019, C-020-2019, C-240-2016, C-054-2016, C-208-2013, C-124-2009, C-427-2008, OJ-068-2007, C-074-2006, C-040-2006, C-240-2005, C-006-2005, OJ-021-2003, OJ-142-2002, C-228-2002, C-116-2002, C-088-2002, OJ-014-2002°, C-103-1999°, OJ-011-1999°, C-153-1998°.
+Otros: C-013-2026, OJ-190-2025, OJ-179-2022, C-199-2022, C-125-2021, C-350-2020, C-229-2020, C-194-2019, C-020-2019, C-240-2016, C-054-2016, C-208-2013, C-124-2009, C-427-2008, OJ-068-2007, C-074-2006, C-040-2006, C-240-2005, C-006-2005, OJ-021-2003, OJ-142-2002, C-228-2002, C-116-2002, C-088-2002, C-103-1999°, OJ-011-1999°, C-153-1998°.
 
 ## Artículo 31
 
@@ -648,7 +658,7 @@ Otros: C-013-2026, OJ-190-2025, OJ-179-2022, C-199-2022, C-125-2021, C-350-2020,
 - **[C-131-2006](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13791&param2=0)** (2006): texto bajado, pendiente de clasificar.
 - **[C-100-2005](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13038&param2=0)** (2005): texto bajado, pendiente de clasificar.
 
-Otros: C-135-2024, OJ-043-2024, C-096-2022, C-022-2022, C-105-2020, C-316-2018, C-253-2018, C-075-2015, C-196-2014, C-297-2012, C-203-2012, C-022-2009, C-318-2007, C-231-2007, C-307-2005, OJ-128-2004, C-240-2003, C-011-2001°, C-304-2000°, OJ-112-2000°, C-252-1998°.
+Otros: C-135-2024, OJ-043-2024, C-096-2022, C-022-2022, C-105-2020, C-316-2018, C-253-2018, C-075-2015, C-196-2014, C-297-2012, C-203-2012, C-022-2009, C-318-2007, C-231-2007, C-307-2005, OJ-128-2004, C-240-2003, C-011-2001, C-304-2000°, OJ-112-2000°, C-252-1998°.
 
 ## Artículo 32
 
@@ -680,7 +690,7 @@ Otros: C-061-2025, C-278-2016, C-320-2014, C-202-2011, C-022-2009, C-240-2005.
 - **[C-441-2008](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15655&param2=0)** (2008): Si el Presidente del Concejo renuncia debe elegirse otro: el vicepresidente solo suple ausencias temporales y un suplente no puede ocupar esos cargos.
 - **[C-080-1999](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=7901&param2=0)** (1999): La presidencia y vicepresidencia del Concejo duran dos años y solo votan por ellas los regidores propietarios.
 
-Otros: C-351-2008, C-186-2001°, OJ-042-2000°, OJ-077-1998°.
+Otros: C-351-2008, C-186-2001, OJ-042-2000°, OJ-077-1998°.
 
 ## Artículo 34
 
@@ -713,8 +723,9 @@ Otros: OJ-054-2026, OJ-167-2025, OJ-040-2025, C-252-2023, C-139-2021, C-039-2020
 - **[C-083-2015](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18801&param2=0)** (2015): La municipalidad puede regular sus notificaciones si respeta los derechos de los notificados; la LGAP rige solo en ausencia de regulación.
 - **[C-081-2012](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17126&param2=0)** (2012): El Concejo puede cambiar el día y la hora de sus sesiones ordinarias por acuerdo publicado.
 - **[C-039-2009](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15727&param2=0)** (2009): Basta publicar una vez el día y la hora de las sesiones ordinarias; no hace falta publicar cada fecha.
+- **[C-109-2001](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10349&param2=0)** (2001): texto bajado, pendiente de clasificar.
 
-Otros: C-022-2024, C-374-2020, C-077-2019, C-054-2016, C-246-2015, C-083-2011, C-441-2008, C-427-2008, C-245-2008, C-145-2004, C-319-2002, C-109-2001°, C-143-2000, OJ-042-2000°, OJ-115-1999°.
+Otros: C-022-2024, C-374-2020, C-077-2019, C-054-2016, C-246-2015, C-083-2011, C-441-2008, C-427-2008, C-245-2008, C-145-2004, C-319-2002, C-143-2000, OJ-042-2000°, OJ-115-1999°.
 
 ## Artículo 36 (antes, 148)
 
@@ -729,7 +740,7 @@ Otros: C-022-2024, C-374-2020, C-077-2019, C-054-2016, C-246-2015, C-083-2011, C
 - **[C-148-2018](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20502&param2=0)** (2018): Alcaldes y regidores responden administrativa, civil y penalmente; cancelar sus credenciales compete al Tribunal Supremo de Elecciones. Reforma posterior: Ley 10458 (2024-03-20).
 - **[C-442-2007](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14947&param2=0)** (2007): Sin convocatoria a todos los miembros, con agenda, fecha, hora y lugar, lo acordado en sesión extraordinaria puede ser nulo. Reforma posterior: Ley 10458 (2024-03-20).
 
-Otros: C-121-2026, C-053-2026, C-039-2020, C-240-2016, C-083-2011, C-427-2008, C-245-2008, C-210-2006, C-109-2001°, C-143-2000, OJ-042-2000°, C-153-1998°.
+Otros: C-121-2026, C-053-2026, C-039-2020, C-240-2016, C-083-2011, C-427-2008, C-245-2008, C-210-2006, C-109-2001, C-143-2000, OJ-042-2000°, C-153-1998°.
 
 ## Artículo 37
 
@@ -931,7 +942,7 @@ Otros: OJ-167-2025, C-297-2024, C-252-2023, C-045-2023, C-455-2020, C-137-2019, 
 - **[C-329-2006](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14089&param2=0)** (2006): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10714 (2025-05-07).
 - **[C-082-2006](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13738&param2=0)** (2006): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10714 (2025-05-07).
 
-Otros: C-226-2024, C-232-2022, C-057-2014, OJ-133-2002, C-356-2001°, OJ-085-1999°, C-134-1998°.
+Otros: C-226-2024, C-232-2022, C-057-2014, OJ-133-2002, C-356-2001, OJ-085-1999°, C-134-1998°.
 
 ## Artículo 52
 
@@ -948,7 +959,7 @@ Otros: C-226-2024, C-232-2022, C-057-2014, OJ-133-2002, C-356-2001°, OJ-085-199
 - **[C-329-2006](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14089&param2=0)** (2006): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10881 (2026-03-16).
 - **[C-082-2006](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13738&param2=0)** (2006): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10881 (2026-03-16).
 
-Otros: C-226-2024, C-285-2021, C-181-2019, C-145-2019, C-067-2017, C-320-2014, C-057-2014, C-085-2011, C-101-2010, C-411-2007, C-377-2007, C-159-2007, C-055-2005, OJ-179-2003, OJ-133-2002, C-356-2001°, C-257-2000°, C-090-1999°, C-067-1999°, C-226-1998°, C-134-1998°.
+Otros: C-226-2024, C-285-2021, C-181-2019, C-145-2019, C-067-2017, C-320-2014, C-057-2014, C-085-2011, C-101-2010, C-411-2007, C-377-2007, C-159-2007, C-055-2005, OJ-179-2003, OJ-133-2002, C-356-2001, C-257-2000°, C-090-1999°, C-067-1999°, C-226-1998°, C-134-1998°.
 
 ## Artículo 53
 
@@ -967,8 +978,9 @@ Otros: C-226-2024, C-285-2021, C-181-2019, C-145-2019, C-067-2017, C-320-2014, C
 - **[C-202-2011](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16812&param2=0)** (2011): El regidor incapacitado no puede asistir a sesiones ni cobrar dietas; lo pagado se recupera por procedimiento administrativo. Reforma posterior: Ley 10714 (2025-05-07).
 - **[C-096-2008](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15137&param2=0)** (2008): El Alcalde no puede girar directrices administrativas al auditor interno, que depende del Concejo, salvo delegación que no afecte su labor. Reforma posterior: Ley 10714 (2025-05-07).
 - **[OJ-133-2002](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11431&param2=0)** (2002): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10714 (2025-05-07).
+- **[C-261-2001](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10684&param2=0)** (2001): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10714 (2025-05-07).
 
-Otros: C-022-2024, C-277-2021, C-264-2021, C-405-2020, C-339-2020, C-181-2019, C-135-2019, C-319-2018, C-309-2018, C-072-2018, C-089-2017, C-231-2016, C-132-2016, C-056-2016, C-321-2015, C-298-2015, C-160-2015, C-174-2012, C-155-2012, C-085-2011, C-072-2011, C-195-2010, C-185-2010, C-062-2010, C-194-2008, C-458-2007, C-416-2007, C-277-2005, C-029-2004, C-208-2003, C-173-2003, C-153-2003, C-261-2001°, C-143-2000, C-098-2000°, C-134-1998°.
+Otros: C-022-2024, C-277-2021, C-264-2021, C-405-2020, C-339-2020, C-181-2019, C-135-2019, C-319-2018, C-309-2018, C-072-2018, C-089-2017, C-231-2016, C-132-2016, C-056-2016, C-321-2015, C-298-2015, C-160-2015, C-174-2012, C-155-2012, C-085-2011, C-072-2011, C-195-2010, C-185-2010, C-062-2010, C-194-2008, C-458-2007, C-416-2007, C-277-2005, C-029-2004, C-208-2003, C-173-2003, C-153-2003, C-143-2000, C-098-2000°, C-134-1998°.
 
 ## Artículo 54
 
@@ -984,8 +996,9 @@ Otros: OJ-013-2026, C-084-2020, C-181-2019, C-132-2018, C-005-2018, C-203-2012, 
 *Los Concejos de Distrito estarán integrados por cinco miembros propietarios; uno de ellos será el síndico propietario referido en el artícul…*
 
 - **[C-246-2020](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22298&param2=0)** (2020): El concejo de distrito sesiona con al menos tres de sus cinco miembros; sin ese cuórum, sus actos tienen nulidad absoluta.
+- **[OJ-014-2002](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10996&param2=0)** (2002): texto bajado, pendiente de clasificar.
 
-Otros: C-077-2025, C-269-2019, C-132-2018, C-098-2018, C-020-2018, C-005-2018, C-243-2016, C-203-2012, C-070-2010, OJ-002-2007, C-333-2002, C-228-2002, OJ-014-2002°.
+Otros: C-077-2025, C-269-2019, C-132-2018, C-098-2018, C-020-2018, C-005-2018, C-243-2016, C-203-2012, C-070-2010, OJ-002-2007, C-333-2002, C-228-2002.
 
 ## Artículo 56
 
@@ -1113,8 +1126,9 @@ Otros: C-048-2016.
 - **[C-339-2002](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11588&param2=0)** (2002): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10713 (2025-05-07).
 - **[OJ-173-2002](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11598&param2=0)** (2002): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10713 (2025-05-07).
 - **[OJ-119-2002](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11341&param2=0)** (2002): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10713 (2025-05-07).
+- **[C-010-2002](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10903&param2=0)** (2002): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10713 (2025-05-07).
 
-Otros: C-234-2025, OJ-212-2025, OJ-214-2025, OJ-157-2025, OJ-128-2025, OJ-127-2025, OJ-007-2025, OJ-169-2024, OJ-005-2024, OJ-082-2023, OJ-068-2023, OJ-005-2023, OJ-106-2022, C-094-2022, C-206-2021, OJ-105-2021, OJ-046-2021, OJ-041-2021, OJ-049-2021, OJ-074-2020, OJ-050-2020, OJ-129-2019, OJ-092-2019, OJ-091-2019, C-106-2019, OJ-009-2018, OJ-002-2018, OJ-003-2018, OJ-112-2017, OJ-102-2017, OJ-027-2017, OJ-041-2016, OJ-039-2016, C-024-2016, OJ-113-2015, OJ-114-2015, C-232-2015, C-222-2015, C-097-2015, C-307-2014, C-028-2014, C-157-2013, C-141-2013, OJ-010-2013, C-204-2012, C-189-2012, C-075-2012, C-233-2011, C-052-2011, C-249-2010, OJ-017-2010, C-340-2009, OJ-091-2009, OJ-049-2009, C-298-2008, OJ-096-2007, OJ-027-2007, OJ-020-2007, OJ-109-2006, OJ-100-2006, OJ-196-2005, OJ-086-2005, OJ-178-2002, OJ-164-2002, C-051-2002°, C-010-2002°, C-224-2001°, C-053-2001°, OJ-081-2000°, C-157-2000°, OJ-050-2000°, OJ-151-1999°, C-238-1999°, C-222-1999°, OJ-103-1999.
+Otros: C-234-2025, OJ-212-2025, OJ-214-2025, OJ-157-2025, OJ-128-2025, OJ-127-2025, OJ-007-2025, OJ-169-2024, OJ-005-2024, OJ-082-2023, OJ-068-2023, OJ-005-2023, OJ-106-2022, C-094-2022, C-206-2021, OJ-105-2021, OJ-046-2021, OJ-041-2021, OJ-049-2021, OJ-074-2020, OJ-050-2020, OJ-129-2019, OJ-092-2019, OJ-091-2019, C-106-2019, OJ-009-2018, OJ-002-2018, OJ-003-2018, OJ-112-2017, OJ-102-2017, OJ-027-2017, OJ-041-2016, OJ-039-2016, C-024-2016, OJ-113-2015, OJ-114-2015, C-232-2015, C-222-2015, C-097-2015, C-307-2014, C-028-2014, C-157-2013, C-141-2013, OJ-010-2013, C-204-2012, C-189-2012, C-075-2012, C-233-2011, C-052-2011, C-249-2010, OJ-017-2010, C-340-2009, OJ-091-2009, OJ-049-2009, C-298-2008, OJ-096-2007, OJ-027-2007, OJ-020-2007, OJ-109-2006, OJ-100-2006, OJ-196-2005, OJ-086-2005, OJ-178-2002, OJ-164-2002, C-051-2002, C-224-2001, C-053-2001, OJ-081-2000°, C-157-2000°, OJ-050-2000°, OJ-151-1999°, C-238-1999°, C-222-1999°, OJ-103-1999.
 
 ## Artículo 72 (antes, 63)
 
@@ -1139,7 +1153,7 @@ Otros: OJ-008-2016.
 - **[C-166-2023](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24046&param2=0)** (2023): La municipalidad no puede construir aceras dentro de propiedad privada; si la vía es más angosta que lo reglamentario, aplica el artículo 7 de la Ley 5060. Reforma posterior: Ley 10714 (2025-05-07).
 - **[OJ-133-2002](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11431&param2=0)** (2002): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10714 (2025-05-07).
 
-Otros: C-315-2015, C-111-2001°, C-098-2000°.
+Otros: C-315-2015, C-111-2001, C-098-2000°.
 
 ## Artículo 76 (antes, 67)
 
@@ -1172,7 +1186,7 @@ Otros: C-082-2026, OJ-028-2023, OJ-035-2022, C-165-2018, OJ-046-2017, OJ-041-201
 - **[C-307-2001](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10780&param2=0)** (2001): El cobro por rótulos no puede crearse por reglamento: hace falta ley aprobada a iniciativa de la municipalidad.
 - **[OJ-080-2000](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=7605&param2=0)** (2000): El proyecto de ley para financiar la policía municipal es insuficiente y tiene problemas de constitucionalidad.
 
-Otros: OJ-220-2025, OJ-171-2025, OJ-133-2025, OJ-077-2025, OJ-060-2025, OJ-118-2024, C-035-2024, C-263-2023, C-091-2021, C-180-2016, C-147-2016, C-421-2014, C-382-2014, C-321-2014, C-303-2013, C-166-2011, C-101-2009, C-024-2009, C-382-2008, OJ-145-2007, OJ-123-2007, C-162-2004, C-004-2004, C-333-2003, C-167-2003, C-315-2001, C-301-2001, C-289-2001°, C-010-2001°, C-277-2000°, C-175-2000°, C-007-2000°, C-166-1999°, C-169-1999°, OJ-076-1999°, C-100-1999°, C-005-1999°.
+Otros: OJ-220-2025, OJ-171-2025, OJ-133-2025, OJ-077-2025, OJ-060-2025, OJ-118-2024, C-035-2024, C-263-2023, C-091-2021, C-180-2016, C-147-2016, C-421-2014, C-382-2014, C-321-2014, C-303-2013, C-166-2011, C-101-2009, C-024-2009, C-382-2008, OJ-145-2007, OJ-123-2007, C-162-2004, C-004-2004, C-333-2003, C-167-2003, C-315-2001, C-301-2001, C-289-2001, C-010-2001, C-277-2000°, C-175-2000°, C-007-2000°, C-166-1999°, C-169-1999°, OJ-076-1999°, C-100-1999°, C-005-1999°.
 
 ## Artículo 77 bis
 
@@ -1197,8 +1211,9 @@ Otros: OJ-055-2026, OJ-218-2025, OJ-133-2025, OJ-093-2025, OJ-077-2025, OJ-032-2
 - **[C-225-2004](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12655&param2=0)** (2004): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10421 (2023-11-14).
 - **[C-072-2003](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11772&param2=0)** (2003): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10421 (2023-11-14).
 - **[C-176-2002](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11282&param2=0)** (2002): Las municipalidades no pueden aplicar la multa por mora de los artículos 80 y 80 bis del Código Tributario a ningún tributo municipal. *El artículo 77 bis del Código Municipal (Ley 9722, de 14 de agosto de 2019) dio a las municipalidades las facultades del Título III del Código Tributario; sobre sus límites, ver C-162-2025.*
+- **[C-010-2001](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10226&param2=0)** (2001): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10421 (2023-11-14).
 
-Otros: C-240-2020, C-165-2018, C-147-2016, C-334-2011, C-166-2011, C-024-2009, C-012-2009, C-382-2008, C-111-2001°, C-010-2001°, C-125-2000°, C-015-2000, C-075-1999.
+Otros: C-240-2020, C-165-2018, C-147-2016, C-334-2011, C-166-2011, C-024-2009, C-012-2009, C-382-2008, C-111-2001, C-125-2000°, C-015-2000, C-075-1999.
 
 ## Artículo 79 (antes, 70)
 
@@ -1234,7 +1249,9 @@ Otros: C-315-2015, C-062-2014, C-159-2007, C-098-2000°, C-226-1998°, C-134-199
 
 *Los tributos municipales prescribirán en cinco años y los funcionarios que los dejen prescribir responderán por su pago personalmente. (Corr…*
 
-Otros: C-216-2022, C-279-2015, OJ-036-2012, OJ-101-2010, OJ-093-2009, C-073-2009, C-438-2008, C-284-2008, C-289-2007, C-357-2004, C-343-2004, C-334-2001°, C-181-2000, C-166-1999°, C-050-1999°.
+- **[C-334-2001](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10833&param2=0)** (2001): texto bajado, pendiente de clasificar.
+
+Otros: C-216-2022, C-279-2015, OJ-036-2012, OJ-101-2010, OJ-093-2009, C-073-2009, C-438-2008, C-284-2008, C-289-2007, C-357-2004, C-343-2004, C-181-2000, C-166-1999°, C-050-1999°.
 
 ## Artículo 83 (antes, 74)
 
@@ -1395,9 +1412,10 @@ Otros: OJ-093-2025, OJ-164-2004.
 - **[C-428-2005](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13564&param2=0)** (2005): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10594 (2024-11-05).
 - **[C-162-2005](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13157&param2=0)** (2005): En Paraíso, si en el período no hubo ingresos brutos ni renta líquida, el impuesto es cero, aunque se conserve la licencia; se mantienen los deberes formales. Reforma posterior: Ley 10594 (2024-11-05).
 - **[OJ-162-2003](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12054&param2=0)** (2003): La cooperativa que distribuye productos con lucro en Esparza paga patente en proporción a esa actividad. Reforma posterior: Ley 10594 (2024-11-05).
+- **[OJ-168-2001](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10783&param2=0)** (2001): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10594 (2024-11-05).
 - **[C-108-2000](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=2815&param2=0)** (2000): Toda actividad lucrativa, también la ambulante, requiere licencia y pago de patente, y la municipalidad debe impedir que se ejerza sin ella. Reforma posterior: Ley 10594 (2024-11-05).
 
-Otros: C-202-2026, C-047-2026, OJ-012-2025, OJ-032-2023, C-043-2023, C-197-2022, C-142-2022, C-069-2022, OJ-105-2021, C-154-2021, OJ-162-2020, C-251-2020, C-212-2020, C-290-2019, C-179-2019, C-070-2019, C-225-2018, C-296-2017, C-291-2017, C-283-2017, C-266-2017, C-230-2017, C-202-2016, C-139-2016, C-355-2015, OJ-139-2015, C-337-2015, C-291-2015, C-274-2015, OJ-070-2015, C-036-2015, C-022-2015, C-461-2014, C-412-2014, C-346-2014, C-321-2014, C-287-2014, C-160-2014, C-081-2014, OJ-021-2014, C-004-2014, C-220-2013, C-210-2013, C-073-2013, C-279-2012, C-234-2012, C-202-2012, C-117-2012, C-107-2012, C-064-2012, C-052-2012, C-307-2011, C-258-2011, C-097-2011, OJ-023-2011, C-243-2010, C-208-2010, C-172-2010, C-120-2010, C-121-2010, C-046-2010, C-028-2010, C-268-2009, C-236-2009, C-214-2009, C-196-2009, C-175-2009, OJ-031-2009, C-074-2009, C-032-2009, C-024-2009, C-317-2008, C-155-2008, OJ-017-2008, C-462-2007, C-441-2007, C-317-2007, C-176-2007, C-151-2007, C-062-2007, C-335-2006, C-195-2006, C-405-2005, C-388-2005, C-356-2005, OJ-141-2005, C-267-2005, C-132-2005, C-087-2005, C-001-2005, OJ-003-2004, C-369-2003, C-303-2003, C-286-2003, C-172-2003, C-259-2002, C-220-2002, OJ-111-2002, C-126-2002, C-079-2002, C-023-2002°, C-349-2001, OJ-168-2001°, C-165-2001°, C-129-2001°, C-077-2001°, C-007-2001, OJ-139-2000, C-060-2000, C-254-1999, C-153-1999, C-278-1998°, C-097-1998.
+Otros: C-202-2026, C-047-2026, OJ-012-2025, OJ-032-2023, C-043-2023, C-197-2022, C-142-2022, C-069-2022, OJ-105-2021, C-154-2021, OJ-162-2020, C-251-2020, C-212-2020, C-290-2019, C-179-2019, C-070-2019, C-225-2018, C-296-2017, C-291-2017, C-283-2017, C-266-2017, C-230-2017, C-202-2016, C-139-2016, C-355-2015, OJ-139-2015, C-337-2015, C-291-2015, C-274-2015, OJ-070-2015, C-036-2015, C-022-2015, C-461-2014, C-412-2014, C-346-2014, C-321-2014, C-287-2014, C-160-2014, C-081-2014, OJ-021-2014, C-004-2014, C-220-2013, C-210-2013, C-073-2013, C-279-2012, C-234-2012, C-202-2012, C-117-2012, C-107-2012, C-064-2012, C-052-2012, C-307-2011, C-258-2011, C-097-2011, OJ-023-2011, C-243-2010, C-208-2010, C-172-2010, C-120-2010, C-121-2010, C-046-2010, C-028-2010, C-268-2009, C-236-2009, C-214-2009, C-196-2009, C-175-2009, OJ-031-2009, C-074-2009, C-032-2009, C-024-2009, C-317-2008, C-155-2008, OJ-017-2008, C-462-2007, C-441-2007, C-317-2007, C-176-2007, C-151-2007, C-062-2007, C-335-2006, C-195-2006, C-405-2005, C-388-2005, C-356-2005, OJ-141-2005, C-267-2005, C-132-2005, C-087-2005, C-001-2005, OJ-003-2004, C-369-2003, C-303-2003, C-286-2003, C-172-2003, C-259-2002, C-220-2002, OJ-111-2002, C-126-2002, C-079-2002, C-023-2002, C-349-2001, C-165-2001, C-129-2001, C-077-2001, C-007-2001, OJ-139-2000, C-060-2000, C-254-1999, C-153-1999, C-278-1998°, C-097-1998.
 
 ## Artículo 89 (antes, 80)
 
@@ -1453,7 +1471,7 @@ Otros: OJ-215-2025, C-191-2019, C-245-2016, C-004-2014, C-081-2009, C-073-2009, 
 
 - **[C-012-2010](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16184&param2=0)** (2010): El concejo puede aprobar el traspaso de locales del mercado si una norma eficaz lo autoriza; el reglamento de Grecia no lo era por falta de publicación. El traspaso de la licencia de licores también exige su autorización.
 
-Otros: OJ-003-2004, C-231-2001°, C-097-1998.
+Otros: OJ-003-2004, C-231-2001, C-097-1998.
 
 ## Artículo 92 (antes, 83)
 
@@ -1461,7 +1479,7 @@ Otros: OJ-003-2004, C-231-2001°, C-097-1998.
 
 - **[C-458-2020](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22466&param2=0)** (2020): Corresponde al Concejo aprobar o denegar las licencias de expendio de licores al detalle, según el reglamento municipal.
 
-Otros: OJ-215-2025, C-078-2023, C-039-2023, C-190-2017, C-163-2017, OJ-172-2016, C-280-2016, C-435-2014, C-143-2013, C-223-2012, OJ-017-2008, C-038-2008, C-165-2001°, C-077-2001°, C-091-2000°, C-154-1999°, C-097-1998.
+Otros: OJ-215-2025, C-078-2023, C-039-2023, C-190-2017, C-163-2017, OJ-172-2016, C-280-2016, C-435-2014, C-143-2013, C-223-2012, OJ-017-2008, C-038-2008, C-165-2001, C-077-2001, C-091-2000°, C-154-1999°, C-097-1998.
 
 ## Artículo 93 (antes, 84)
 
@@ -1679,7 +1697,7 @@ Otros: C-159-2007.
 
 - **[C-267-2011](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16906&param2=0)** (2011): El puesto municipal exige los requisitos del manual; el nombrado solo puede hacer las labores propias de su profesión.
 
-Otros: C-158-2026, OJ-118-2026, C-058-2026, C-147-2025, C-064-2025, C-138-2018, C-256-2016, C-173-2016, C-137-2016, C-007-2016, C-003-2016, C-002-2016, C-148-O-2015, C-058-2015, C-246-2014, C-108-2014, C-099-2014, C-089-2014, C-020-2014, C-166-2013, C-312-2011, C-085-2011, C-069-2011, C-241-2010, C-224-2010, C-195-2010, C-146-2010, C-071-2010, C-149-2009, C-150-2009, C-119-2009, C-056-2009, C-041-2009, C-365-2008, C-249-2008, C-099-2008, C-397-2007, C-377-2007, C-261-2007, C-499-2006, C-247-2005, C-114-2005, C-132-2004, C-249-2003, C-135-2003, OJ-054-2003, OJ-058-2002, C-049-2002°, C-260-2001°, OJ-109-1998°, OJ-054-1998°.
+Otros: C-158-2026, OJ-118-2026, C-058-2026, C-147-2025, C-064-2025, C-138-2018, C-256-2016, C-173-2016, C-137-2016, C-007-2016, C-003-2016, C-002-2016, C-148-O-2015, C-058-2015, C-246-2014, C-108-2014, C-099-2014, C-089-2014, C-020-2014, C-166-2013, C-312-2011, C-085-2011, C-069-2011, C-241-2010, C-224-2010, C-195-2010, C-146-2010, C-071-2010, C-149-2009, C-150-2009, C-119-2009, C-056-2009, C-041-2009, C-365-2008, C-249-2008, C-099-2008, C-397-2007, C-377-2007, C-261-2007, C-499-2006, C-247-2005, C-114-2005, C-132-2004, C-249-2003, C-135-2003, OJ-054-2003, OJ-058-2002, C-049-2002, C-260-2001, OJ-109-1998°, OJ-054-1998°.
 
 ## Artículo 125 (antes, 116)
 
@@ -1688,7 +1706,7 @@ Otros: C-158-2026, OJ-118-2026, C-058-2026, C-147-2025, C-064-2025, C-138-2018, 
 - **[C-099-2014](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18072&param2=0)** (2014): La municipalidad debe admitir a los interinos en los concursos internos, pero no puede ascenderlos en propiedad en forma directa.
 - **[C-033-2010](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16217&param2=0)** (2010): La plaza municipal se llena en orden: ascenso directo, concurso interno y concurso externo, que puede repetirse si hay razones válidas.
 
-Otros: C-158-2026, C-058-2026, C-147-2025, C-064-2025, C-008-2022, C-302-2021, C-191-2021, C-422-2020, C-274-2020, C-138-2018, C-256-2016, C-173-2016, C-137-2016, C-007-2016, C-002-2016, C-003-2016, C-058-2015, C-309-2014, C-089-2014, C-020-2014, C-146-2010, C-071-2010, C-093-2009, C-056-2009, C-099-2008, C-397-2007, C-132-2004, C-078-2004, C-135-2003, C-260-2001°.
+Otros: C-158-2026, C-058-2026, C-147-2025, C-064-2025, C-008-2022, C-302-2021, C-191-2021, C-422-2020, C-274-2020, C-138-2018, C-256-2016, C-173-2016, C-137-2016, C-007-2016, C-002-2016, C-003-2016, C-058-2015, C-309-2014, C-089-2014, C-020-2014, C-146-2010, C-071-2010, C-093-2009, C-056-2009, C-099-2008, C-397-2007, C-132-2004, C-078-2004, C-135-2003, C-260-2001.
 
 ## Artículo 126 (antes, 117)
 
@@ -1697,7 +1715,7 @@ Otros: C-158-2026, C-058-2026, C-147-2025, C-064-2025, C-008-2022, C-302-2021, C
 - **[C-192-2010](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16436&param2=0)** (2010): Sostuvo que el interino municipal no puede participar en los concursos internos. Reconsiderado por C-166-2013.
 - **[C-291-2006](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14018&param2=0)** (2006): texto bajado, pendiente de clasificar.
 
-Otros: C-099-2008, C-261-2007, C-132-2004, OJ-111-2003, C-135-2003, C-262-2001°.
+Otros: C-099-2008, C-261-2007, C-132-2004, OJ-111-2003, C-135-2003, C-262-2001.
 
 ## Artículo 127 (antes, 118)
 
@@ -1742,8 +1760,9 @@ Otros: C-099-2008, C-261-2007, C-132-2004, OJ-111-2003, C-135-2003, C-262-2001°
 - **[C-291-2006](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14018&param2=0)** (2006): texto bajado, pendiente de clasificar.
 - **[C-131-2005](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13083&param2=0)** (2005): texto bajado, pendiente de clasificar.
 - **[C-029-2004](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12348&param2=0)** (2004): texto bajado, pendiente de clasificar.
+- **[C-262-2001](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10722&param2=0)** (2001): texto bajado, pendiente de clasificar.
 
-Otros: C-164-2024, C-205-2021, C-410-2020, C-302-2020, C-246-2019, C-097-2018, C-069-2018, C-138-2017, C-008-2017, C-017-2016, C-308-2015, C-301-2015, C-157-2015, C-148-O-2015, C-409-2014, C-153-2014, C-007-2013, C-198-2012, C-187-2012, C-283-2011, C-048-2011, C-011-2011, C-224-2010, C-018-2010, C-331-2009, C-300-2009, C-149-2009, C-119-2009, C-365-2008, C-422-2007, C-411-2007, C-377-2007, C-261-2007, C-184-2007, C-247-2005, C-288-2004, C-151-2004, C-132-2004, OJ-111-2003, C-153-2003, C-049-2002°, C-262-2001°, C-257-2000°, C-070-1999°.
+Otros: C-164-2024, C-205-2021, C-410-2020, C-302-2020, C-246-2019, C-097-2018, C-069-2018, C-138-2017, C-008-2017, C-017-2016, C-308-2015, C-301-2015, C-157-2015, C-148-O-2015, C-409-2014, C-153-2014, C-007-2013, C-198-2012, C-187-2012, C-283-2011, C-048-2011, C-011-2011, C-224-2010, C-018-2010, C-331-2009, C-300-2009, C-149-2009, C-119-2009, C-365-2008, C-422-2007, C-411-2007, C-377-2007, C-261-2007, C-184-2007, C-247-2005, C-288-2004, C-151-2004, C-132-2004, OJ-111-2003, C-153-2003, C-049-2002, C-257-2000°, C-070-1999°.
 
 ## Artículo 128 (antes, 119)
 
@@ -1771,7 +1790,7 @@ Otros: C-164-2024, C-205-2021, C-410-2020, C-302-2020, C-246-2019, C-097-2018, C
 - **[C-499-2006](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14321&param2=0)** (2006): texto bajado, pendiente de clasificar.
 - **[C-132-2004](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12499&param2=0)** (2004): texto bajado, pendiente de clasificar.
 
-Otros: C-064-2025, C-008-2022, C-302-2021, C-191-2021, C-422-2020, C-340-2020, C-274-2020, C-155-2020, C-068-2019, C-334-2018, C-173-2016, C-018-2016, C-007-2016, C-003-2016, C-002-2016, C-065-2015, C-058-2015, C-040-2015, C-035-2015, C-309-2014, C-108-2014, C-089-2014, C-258-2013, C-167-2013, C-286-2012, C-267-2011, C-069-2011, C-146-2010, OJ-035-2010, C-071-2010, C-323-2009, C-149-2009, C-093-2009, C-066-2009, C-056-2009, C-041-2009, C-365-2008, C-397-2007, C-329-2005, C-288-2004, OJ-054-2003, C-049-2002°, OJ-054-1998°.
+Otros: C-064-2025, C-008-2022, C-302-2021, C-191-2021, C-422-2020, C-340-2020, C-274-2020, C-155-2020, C-068-2019, C-334-2018, C-173-2016, C-018-2016, C-007-2016, C-003-2016, C-002-2016, C-065-2015, C-058-2015, C-040-2015, C-035-2015, C-309-2014, C-108-2014, C-089-2014, C-258-2013, C-167-2013, C-286-2012, C-267-2011, C-069-2011, C-146-2010, OJ-035-2010, C-071-2010, C-323-2009, C-149-2009, C-093-2009, C-066-2009, C-056-2009, C-041-2009, C-365-2008, C-397-2007, C-329-2005, C-288-2004, OJ-054-2003, C-049-2002, OJ-054-1998°.
 
 ## Artículo 129 (antes, 120)
 
@@ -1786,8 +1805,9 @@ Otros: C-064-2025, C-008-2022, C-302-2021, C-191-2021, C-422-2020, C-340-2020, C
 - **[OJ-035-2010](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16356&param2=0)** (2010): Quien recibe un recargo de funciones debe cumplir los requisitos del puesto recargado.
 - **[C-095-2010](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16286&param2=0)** (2010): La municipalidad puede pedir directamente al Servicio Civil ayuda para su manual de puestos, y el Concejo fija la política salarial.
 - **[C-071-2010](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16255&param2=0)** (2010): El manual general de puestos de la Unión Nacional de Gobiernos Locales no obliga a la municipalidad: la política salarial es del Concejo.
+- **[C-260-2001](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10724&param2=0)** (2001): texto bajado, pendiente de clasificar.
 
-Otros: C-024-2026, C-027-2025, C-232-2022, C-230-2022, C-097-2022, C-061-2022, C-346-2021, C-347-2021, C-422-2020, C-199-2020, C-155-2020, C-019-2020, OJ-044-2019, C-068-2019, C-035-2019, C-071-2018, C-066-2018, C-304-2017, C-305-2017, C-137-2017, C-256-2016, C-173-2016, C-144-2016, C-137-2016, C-013-2016, C-002-2016, C-003-2016, C-040-2015, C-465-2014, C-361-2014, C-099-2014, C-201-2013, C-200-2013, C-033-2013, C-029-2013, C-023-2013, C-218-2012, C-267-2011, C-057-2011, C-181-2010, C-146-2010, C-056-2009, C-295-2008, C-047-2008, C-397-2007, C-499-2006, C-416-2006, C-260-2001°, OJ-109-1998°, OJ-054-1998°.
+Otros: C-024-2026, C-027-2025, C-232-2022, C-230-2022, C-097-2022, C-061-2022, C-346-2021, C-347-2021, C-422-2020, C-199-2020, C-155-2020, C-019-2020, OJ-044-2019, C-068-2019, C-035-2019, C-071-2018, C-066-2018, C-304-2017, C-305-2017, C-137-2017, C-256-2016, C-173-2016, C-144-2016, C-137-2016, C-013-2016, C-002-2016, C-003-2016, C-040-2015, C-465-2014, C-361-2014, C-099-2014, C-201-2013, C-200-2013, C-033-2013, C-029-2013, C-023-2013, C-218-2012, C-267-2011, C-057-2011, C-181-2010, C-146-2010, C-056-2009, C-295-2008, C-047-2008, C-397-2007, C-499-2006, C-416-2006, OJ-109-1998°, OJ-054-1998°.
 
 ## Artículo 130 (antes, 121)
 
@@ -1835,7 +1855,7 @@ Otros: C-066-2024, C-274-2020, C-145-2019, C-305-2017, C-058-2015, C-246-2014, C
 - **[C-033-2010](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16217&param2=0)** (2010): La plaza municipal se llena en orden: ascenso directo, concurso interno y concurso externo, que puede repetirse si hay razones válidas. Reforma posterior: Ley 9748 (2019-10-23).
 - **[OJ-062-2005](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13214&param2=0)** (2005): texto bajado, pendiente de clasificar. Reforma posterior: Ley 9748 (2019-10-23).
 
-Otros: C-008-2022, C-302-2021, C-191-2021, C-422-2020, C-274-2020, C-137-2016, C-058-2015, C-035-2015, C-108-2014, C-089-2014, C-020-2014, C-201-2013, C-167-2013, C-286-2012, C-146-2010, C-093-2009, C-056-2009, C-372-2008, C-288-2004, C-078-2004, OJ-054-2003, C-049-2002°.
+Otros: C-008-2022, C-302-2021, C-191-2021, C-422-2020, C-274-2020, C-137-2016, C-058-2015, C-035-2015, C-108-2014, C-089-2014, C-020-2014, C-201-2013, C-167-2013, C-286-2012, C-146-2010, C-093-2009, C-056-2009, C-372-2008, C-288-2004, C-078-2004, OJ-054-2003, C-049-2002.
 
 ## Artículo 135 (antes, 126)
 
@@ -1843,7 +1863,7 @@ Otros: C-008-2022, C-302-2021, C-191-2021, C-422-2020, C-274-2020, C-137-2016, C
 
 - **[OJ-062-2005](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13214&param2=0)** (2005): texto bajado, pendiente de clasificar.
 
-Otros: C-260-2001°.
+Otros: C-260-2001.
 
 ## Artículo 136 (antes, 127)
 
@@ -1904,7 +1924,7 @@ Otros: C-018-2025, C-269-2022, C-218-2020, C-149-2020, C-172-2018, C-061-2017, C
 - **[C-132-2004](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12499&param2=0)** (2004): texto bajado, pendiente de clasificar. Reforma posterior: (2025-10-07).
 - **[C-078-2004](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12420&param2=0)** (2004): texto bajado, pendiente de clasificar. Reforma posterior: (2025-10-07).
 
-Otros: C-034-2026, C-152-2024, C-274-2020, C-162-2017, C-017-2016, C-301-2015, C-108-2014, C-020-2014, C-167-2013, C-036-2012, C-241-2010, C-224-2010, C-323-2009, C-093-2009, C-066-2009, C-041-2009, C-372-2008, C-365-2008, C-377-2007, C-261-2007, C-049-2002°.
+Otros: C-034-2026, C-152-2024, C-274-2020, C-162-2017, C-017-2016, C-301-2015, C-108-2014, C-020-2014, C-167-2013, C-036-2012, C-241-2010, C-224-2010, C-323-2009, C-093-2009, C-066-2009, C-041-2009, C-372-2008, C-365-2008, C-377-2007, C-261-2007, C-049-2002.
 
 ## Artículo 138 (antes, 129)
 
@@ -1939,7 +1959,7 @@ Otros: C-034-2026, C-152-2024, C-274-2020, C-162-2017, C-017-2016, C-301-2015, C
 - **[C-365-2008](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15506&param2=0)** (2008): El nombramiento interino de dos meses durante el concurso no se prorroga, salvo inopia. Reforma posterior: Ley 9748 (2019-10-23).
 - **[OJ-062-2005](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13214&param2=0)** (2005): texto bajado, pendiente de clasificar. Reforma posterior: Ley 9748 (2019-10-23).
 
-Otros: C-034-2026, C-035-2026, C-059-2025, C-274-2020, C-322-2019, C-138-2017, C-137-2016, C-108-2014, C-020-2014, C-036-2012, C-149-2009, C-049-2002°.
+Otros: C-034-2026, C-035-2026, C-059-2025, C-274-2020, C-322-2019, C-138-2017, C-137-2016, C-108-2014, C-020-2014, C-036-2012, C-149-2009, C-049-2002.
 
 ## Artículo 140 (antes, 131)
 
@@ -2254,7 +2274,7 @@ Otros: C-092-2026, C-237-2019, C-304-2017, C-062-2011, C-317-2005, C-055-2003, C
 - **[C-293-2005](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13347&param2=0)** (2005): texto bajado, pendiente de clasificar. Reforma posterior: Ley 8508 (2006-04-28).
 - **[C-003-2004](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12354&param2=0)** (2004): texto bajado, pendiente de clasificar. Reforma posterior: Ley 8508 (2006-04-28).
 
-Otros: C-037-2023, C-304-2017, C-285-2006, C-356-2003, C-154-2001°, C-238-2000°, C-143-2000, C-125-1998°, C-174-1988°.
+Otros: C-037-2023, C-304-2017, C-285-2006, C-356-2003, C-154-2001, C-238-2000°, C-143-2000, C-125-1998°, C-174-1988°.
 
 ## Artículo 167 (antes, 158)
 
@@ -2354,8 +2374,9 @@ Otros: C-154-2008, C-285-2006, C-317-2005, C-058-2003, C-143-2000.
 - **[OJ-118-2005](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13338&param2=0)** (2005): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10626 (2024-12-12).
 - **[C-272-2004](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12743&param2=0)** (2004): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10626 (2024-12-12).
 - **[C-007-2004](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12356&param2=0)** (2004): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10626 (2024-12-12).
+- **[C-174-2001](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10519&param2=0)** (2001): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10626 (2024-12-12).
 
-Otros: C-192-2026, C-150-2025, OJ-123-2024, C-107-2024, OJ-066-2024, C-039-2024, C-266-2023, C-219-2023, C-083-2023, C-149-2021, C-098-2021, C-048-2021, C-311-2020, C-239-2019, C-025-2017, C-177-2016, C-122-2016, C-317-2015, C-303-2015, C-304-2015, C-289-2015, C-290-2015, C-120-2015, C-051-2015, C-358-2014, C-286-2014, C-045-2014, C-010-2014, C-146-2013, C-093-2011, C-053-2011, C-051-2011, C-140-2009, C-366-2006, C-352-2006, C-419-2005, OJ-138-2004, C-053-2003, C-136-2002, C-174-2001°, OJ-074-2000°.
+Otros: C-192-2026, C-150-2025, OJ-123-2024, C-107-2024, OJ-066-2024, C-039-2024, C-266-2023, C-219-2023, C-083-2023, C-149-2021, C-098-2021, C-048-2021, C-311-2020, C-239-2019, C-025-2017, C-177-2016, C-122-2016, C-317-2015, C-303-2015, C-304-2015, C-289-2015, C-290-2015, C-120-2015, C-051-2015, C-358-2014, C-286-2014, C-045-2014, C-010-2014, C-146-2013, C-093-2011, C-053-2011, C-051-2011, C-140-2009, C-366-2006, C-352-2006, C-419-2005, OJ-138-2004, C-053-2003, C-136-2002, OJ-074-2000°.
 
 ## Artículo 174 (antes, 165)
 
@@ -2407,7 +2428,7 @@ Otros: C-247-2025, C-248-2023, C-270-2018, C-092-2017, C-148-2009, C-140-2009, C
 - **[C-069-2018](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20406&param2=0)** (2018): Un asesor de confianza de una fracción puede integrar el comité de deportes si no hay superposición horaria. Reforma posterior: Ley 10626 (2024-12-12).
 - **[C-350-2006](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14112&param2=0)** (2006): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10626 (2024-12-12).
 
-Otros: C-150-2025, C-093-2011, C-047-2008, C-366-2006, OJ-164-2001°.
+Otros: C-150-2025, C-093-2011, C-047-2008, C-366-2006, OJ-164-2001.
 
 ## Artículo 178 (antes, 169)
 
@@ -2436,8 +2457,11 @@ Otros: C-217-2025, C-150-2025, C-181-2024, C-126-2024, C-066-2024, C-248-2023, C
 - **[C-047-2008](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15043&param2=0)** (2008): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10626 (2024-12-12).
 - **[OJ-138-2004](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12806&param2=0)** (2004): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10626 (2024-12-12).
 - **[C-272-2004](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12743&param2=0)** (2004): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10626 (2024-12-12).
+- **[C-029-2002](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10909&param2=0)** (2002): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10626 (2024-12-12).
+- **[OJ-141-2001](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10705&param2=0)** (2001): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10626 (2024-12-12).
+- **[C-174-2001](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10519&param2=0)** (2001): texto bajado, pendiente de clasificar. Reforma posterior: Ley 10626 (2024-12-12).
 
-Otros: C-150-2025, OJ-066-2024, C-066-2024, C-248-2023, C-062-2018, C-319-2017, C-055-2016, C-031-2014, C-137-2010, C-110-2010, C-366-2006, C-303-2005, C-007-2004, C-029-2002°, OJ-141-2001°, C-174-2001°, OJ-074-2000°, C-218-1998°, C-134-1998°.
+Otros: C-150-2025, OJ-066-2024, C-066-2024, C-248-2023, C-062-2018, C-319-2017, C-055-2016, C-031-2014, C-137-2010, C-110-2010, C-366-2006, C-303-2005, C-007-2004, OJ-074-2000°, C-218-1998°, C-134-1998°.
 
 ## Artículo 180 (antes, 171)
 
@@ -2543,11 +2567,11 @@ Otros: C-186-2018, OJ-082-2016, OJ-003-2004, OJ-119-2002, C-252-1998°.
 
 ## Transitorio 1
 
-Otros: C-260-2001°, OJ-054-1998°.
+Otros: C-260-2001, OJ-054-1998°.
 
 ## Transitorio 2
 
-Otros: OJ-191-2001°, C-292-2001°, C-011-2001°, C-289-2000°, C-031-1999°.
+Otros: OJ-191-2001, C-292-2001, C-011-2001, C-289-2000°, C-031-1999°.
 
 ## Transitorio 3
 
@@ -2560,36 +2584,3 @@ Otros: C-217-2016.
 ## Citan el Código Municipal sin artículo identificado
 
 C-143-2026, C-114-2026, C-089-2026, C-062-2026, C-046-2026, C-023-2026, C-005-2026, C-170-2025, C-172-2025, C-081-2025, C-055-2025, C-024-2025, C-012-2025, C-271-2024, C-198-2024, C-161-2024, C-154-2024, C-158-2024, C-096-2024, C-101-2024, C-043-2024, C-037-2024, C-028-2024, C-007-2024, C-161-2023, C-132-2023, C-033-2023, C-181-2022, C-149-2022, C-130-2022, C-095-2022, C-078-2022, C-058-2022, C-038-2022, C-197-2021, C-196-2021, C-071-2021, C-024-2021, C-440-2020, C-408-2020, C-399-2020, C-336-2020, C-319-2020, C-299-2020, C-291-2020, C-230-2020, C-217-2020, C-174-2020, C-049-2020, C-339-2019, C-331-2019, C-313-2019, C-264-2019, C-232-2019, C-157-2019, C-143-2019, C-105-2019, C-096-2019, C-076-2019, C-248-2018, C-174-2018, C-044-2018, C-011-2018, OJ-007-2018, C-314-2017, C-287-2017, C-245-2017, C-243-2017, C-206-2017, C-194-2017, C-172-2017, C-157-2017, C-128-2017, C-123-2017, C-115-2017, C-113-2017, C-083-2017, C-077-2017, C-020-2017, C-009-2017, C-232-2016, C-174-2016, C-171-2016, C-066-2016, C-045-2016, C-036-2016, C-188-2015, OJ-066-2015, C-177-2015, C-143-2015, OJ-052-2015, C-124-2015, C-116-2015, C-037-2015, C-029-2015, C-472-2014, C-381-2014, C-355-2014, C-345-2014, C-276-2014, C-230-2014, C-097-2014, C-003-2014, C-306-2013, C-291-2013, C-164-2013, C-008-2013, C-258-2012, C-135-2011, C-159-2010, C-092-2010, C-066-2010, C-049-2010, C-327-2009, C-359-2008, C-133-2008, C-051-2008, C-341-2007, C-143-2007, C-109-2007, OJ-179-2006, C-351-2006, C-327-2006, C-248-2005, C-215-2003, C-078-2003, C-175-2002, C-054-2001, C-068-1999.
-
-## Sobre el Código Municipal anterior (Ley 4574, de 1970)
-
-- **C-083-1998** (1998): Dictamen favorable para declarar la nulidad absoluta del acuerdo recurrido en revisión (art. 175 del Código Municipal entonces vigente).
-- **C-048-1998** (1998): Procede pagar las anualidades por todo el tiempo laborado en otras instituciones del Estado, salvo diferencias declaradas prescritas.
-- **C-032-1998** (1998): El plan regulador es obligatorio: no puede autorizarse una urbanización de alta densidad en una zona de protección de baja densidad.
-- **C-030-1998** (1998): Las empresas generadoras de electricidad realizan una actividad lucrativa y pagan patente en Poás.
-- **C-243-1997** (1997): La municipalidad puede tener sus propios mercados libres, pero sin llamarlos «feria del agricultor».
-- **C-154-1997** (1997): La sola instalación de antenas y torres en el cantón no genera el impuesto de patentes; hace falta que ahí se realice una actividad lucrativa.
-- **C-131-1997** (1997): La policía municipal puede crearse para velar por el orden público en los intereses locales, dentro del cantón y en coordinación con la policía nacional.
-- **C-130-1997** (1997): El aguinaldo del INFOCOOP se calcula sobre el último salario, como dice su convención, menos las suspensiones imputables al servidor.
-- **C-123-1997** (1997): No procede pagar dietas por sesiones suspendidas al coincidir con un feriado.
-- **C-197-1996** (1996): Criterio desfavorable: la gestión no expresaba motivos de nulidad ni constaba que el acto siguiera surtiendo efectos.
-- **C-196-1996** (1996): El terreno que queda entre los mojones y las propiedades colindantes pertenece a la zona restringida, no a la zona pública.
-- **C-091-1996** (1996): Sin prueba de si se apeló el acuerdo ni peritaje sobre la superposición de terrenos, no puede dictaminarse el recurso de revisión.
-- **C-064-1996** (1996): Exigir a la municipalidad una concesión y un canon por el agua de su acueducto es incompatible con la autonomía municipal, pero solo la Sala Constitucional puede anular esas normas.
-- **C-015-1996** (1996): A la policía municipal no se le aplica el estatuto de la Ley General de Policía; cada municipalidad puede reglamentar sus incentivos.
-- **C-240-1995** (1995): La Municipalidad de Puntarenas opera el alcantarillado pluvial y puede cobrar una tarifa mientras el AyA no asuma ese servicio.
-- **C-017-1995** (1995): La multa por construir sin licencia se rige por la Ley de Construcciones, no por la multa por mora del Código Municipal.
-- **C-164-1994** (1994): La Ley 4325, sobre publicidad en radio y televisión, no se aplica a los gobiernos municipales.
-- **C-154-1994** (1994): Es nula en forma evidente y manifiesta la patente otorgada en contra del plan regulador.
-- **C-062-1994** (1994): La municipalidad puede reglamentar sus licencias de construcción, conforme a la Ley de Planificación Urbana y al uso definido para el terreno.
-- **C-009-1994** (1994): No pueden darse concesiones en las áreas verdes de la zona marítimo terrestre, aunque estén en la zona restringida.
-- **C-151-1993** (1993): Las cooperativas no están sujetas a patente porque la ley les impide dedicarse a actividades lucrativas.
-- **C-098-1993** (1993): Mientras no haya límites definidos por ley, deben respetarse los de la División Territorial Administrativa vigente.
-- **C-097-1993** (1993): Las cooperativas no están exentas del impuesto de patentes y lo pagan si realizan actividad lucrativa.
-- **C-160-1992** (1992): Es nula en forma evidente y manifiesta la licencia para instalar oficinas en contra del plan regulador.
-- **C-200-1989** (1989): La municipalidad debe desalojar a quien ocupe sin permiso la zona marítimo terrestre y tramitar las concesiones que cumplan los requisitos.
-- **C-141-1989** (1989): Las zonas procesadoras de exportación pagan el impuesto de patentes de Cartago.
-- **C-101-1989** (1989): La Municipalidad de San José puede verificar en Tributación solo la renta, los ingresos o las ventas declarados para el impuesto de patentes.
-- **C-161-1988** (1988): El informe trimestral de ejecución presupuestaria a la Contraloría lo rendía el contador municipal.
-- **C-071-1987** (1987): La audiencia pública del artículo 17 de la Ley de Planificación Urbana es obligatoria para los planes reguladores, no para otros proyectos en la zona marítimo terrestre.
-- **C-051-1986** (1986): El SENARA no puede cobrar a los propietarios las obras de riego con base en la Ley 74 de 1916: necesita una ley que lo faculte.
