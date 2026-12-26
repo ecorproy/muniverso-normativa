@@ -49,9 +49,289 @@
    "desde": 1998,
    "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
    "norma": "Código Municipal"
+  },
+  {
+   "q": "Concejo Municipal",
+   "desde": 2005,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "Concejo Municipal",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "Concejo Municipal",
+   "desde": 2014,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "Concejo Municipal",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "alcalde municipal",
+   "desde": 2005,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "alcalde municipal",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "alcalde municipal",
+   "desde": 2014,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "alcalde municipal",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "regidores",
+   "desde": 2005,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "regidores",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "regidores",
+   "desde": 2014,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "regidores",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "municipalidad",
+   "desde": 2005,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "municipalidad",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "municipalidad",
+   "desde": 2014,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "municipalidad",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "corporación municipal",
+   "desde": 2005,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "corporación municipal",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "corporación municipal",
+   "desde": 2014,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "corporación municipal",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "autonomía municipal",
+   "desde": 2005,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "autonomía municipal",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "autonomía municipal",
+   "desde": 2014,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "autonomía municipal",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "licencia municipal",
+   "desde": 2005,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "licencia municipal",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "licencia municipal",
+   "desde": 2014,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "licencia municipal",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "servidores municipales",
+   "desde": 2005,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "servidores municipales",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "servidores municipales",
+   "desde": 2014,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "servidores municipales",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "gobierno local",
+   "desde": 2005,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "gobierno local",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "gobierno local",
+   "desde": 2014,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "gobierno local",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "impuestos municipales",
+   "desde": 2005,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "impuestos municipales",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "impuestos municipales",
+   "desde": 2014,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
+  },
+  {
+   "q": "impuestos municipales",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
   }
  ],
- "corrida": 6,
+ "corrida": 7,
  "indices": [
   {
    "norma": "Ley 7794",
