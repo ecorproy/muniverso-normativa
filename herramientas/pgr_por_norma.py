@@ -12,7 +12,7 @@ Sin «desde», la consulta se hace una sola vez, para todos los años (SINALEVI 
 hay que pedirla por año, con «desde» y, si se quiere, «hasta»). Con «opiniones»: true en el pedido, entran también las
 opiniones jurídicas. Con «indices» se lee, además, la lista oficial de pronunciamientos por artículo que SINALEVI trae en la
 página de la norma ([{"norma": "Ley 7794", "url": "..."}]); queda en el estado, en «indices». Un pedido sin consultas solo lee
-índices y no baja nada. Un pronunciamiento descartado en un pedido anterior se vuelve a examinar si sale en una consulta nueva.
+índices y no baja nada, salvo que traiga «carpeta_indice»: entonces baja lo que el índice cita y no está en la biblioteca. Un pronunciamiento descartado en un pedido anterior se vuelve a examinar si sale en una consulta nueva.
 """
 import json
 import os
@@ -191,14 +191,22 @@ def main():
         pg = nav.new_page(locale="es-CR")
         # 0. Índices oficiales por artículo
         for x in pedido.get("indices", []):
-            if estado.setdefault("indices", {}).get(x["norma"], {}).get("paginas", 0) >= x.get("minimo", 1):
-                continue
-            try:
-                estado["indices"][x["norma"]] = indice(pg, x["url"])
-                print(f"{x['norma']}: {estado['indices'][x['norma']]['paginas']} páginas, {sum(map(len, estado['indices'][x['norma']]['articulos'].values()))} citas", flush=True)
-            except Exception as ex:
-                print(f"índice de {x['norma']}: {str(ex)[:300]}", flush=True)
-            guardar(estado)
+            if estado.setdefault("indices", {}).get(x["norma"], {}).get("paginas", 0) < x.get("minimo", 1):
+                try:
+                    estado["indices"][x["norma"]] = indice(pg, x["url"])
+                    print(f"{x['norma']}: {estado['indices'][x['norma']]['paginas']} páginas, {sum(map(len, estado['indices'][x['norma']]['articulos'].values()))} citas", flush=True)
+                except Exception as ex:
+                    print(f"índice de {x['norma']}: {str(ex)[:300]}", flush=True)
+                guardar(estado)
+            if pedido.get("carpeta_indice"):   # lo que el índice cita y no está en la biblioteca también se baja
+                for filas in estado["indices"].get(x["norma"], {}).get("articulos", {}).values():
+                    for i, num, fecha in filas:
+                        if re.match(r"(C|OJ)-\d", num):
+                            v = estado["inv"].setdefault(i, {"numero": num, "fecha": "/".join(reversed(fecha.split("-"))), "consultante": "", "institucion": "", "consultas": []})
+                            v["indice"] = x["norma"]
+                            if estado["descartados"].get(i):
+                                estado["descartados"].pop(i)
+                guardar(estado)
         # 1. Inventario
         for c in pedido["consultas"]:
             for anio in (range(c["desde"], c.get("hasta", hoy) + 1) if "desde" in c else [""]):
@@ -232,8 +240,10 @@ def main():
         presentes = ya_en_biblioteca()
         carpeta = os.path.join(PGR, pedido["carpeta"], "Por clasificar")   # la carpeta definitiva es el punto jurídico resuelto: se decide al leerlo
         os.makedirs(carpeta, exist_ok=True)
-        for i, v in sorted(estado["inv"].items(), key=lambda kv: kv[1]["fecha"][-4:] + kv[1]["fecha"][3:5] + kv[1]["fecha"][:2], reverse=True):
-            if not exige or i in estado["bajados"] or i in estado["descartados"] or not tiempo():
+        c_ind = os.path.join(PGR, pedido.get("carpeta_indice") or pedido["carpeta"], "Por clasificar")
+        os.makedirs(c_ind, exist_ok=True)
+        for i, v in sorted(estado["inv"].items(), key=lambda kv: ("1" if kv[1].get("indice") else "0") + kv[1]["fecha"][-4:] + kv[1]["fecha"][3:5] + kv[1]["fecha"][:2], reverse=True):
+            if not (exige or v.get("indice")) or i in estado["bajados"] or i in estado["descartados"] or not tiempo():
                 continue
             if v["numero"] in presentes:
                 estado["bajados"][i] = "ya estaba"
@@ -252,7 +262,7 @@ def main():
                 nav = pw.chromium.launch()
                 pg = nav.new_page(locale="es-CR")
                 continue
-            if not any(e.search(c) for e in exige):
+            if not v.get("indice") and not any(e.search(c) for e in exige):
                 estado["descartados"][i] = "no cita la norma"
                 guardar(estado)
                 continue
@@ -260,9 +270,9 @@ def main():
             q = lambda s: str(s or "").replace('"', "'")
             clase = "Opinión jurídica" if v["numero"].startswith("OJ") else "Dictamen"
             fm = ["---", f'numero: "{v["numero"]}"', f'tipo: "{clase} de la Procuraduría General de la República"', f'fecha: "{iso(v["fecha"])}"',
-                  f'consultante: "{q(v["consultante"])}"', f'institucion: "{q(v["institucion"])}"', f'materia: "{pedido["materia"]}"',
-                  f'temas: "{q("; ".join(v["consultas"]))}"', f'enlace: "{url}"', f'descargado: "{date.today().isoformat()}"', "---", ""]
-            open(os.path.join(carpeta, f"{clase} {v['numero']}.md"), "w", encoding="utf-8").write("\n".join(fm) + f"# {clase} {v['numero']}\n\n" + cuerpo + "\n")
+                  f'consultante: "{q(v["consultante"])}"', f'institucion: "{q(v["institucion"])}"', f'materia: "{pedido.get("materia_indice") if v.get("indice") else pedido["materia"]}"',
+                  f'temas: "{q("; ".join(v["consultas"] or [v.get("indice", "")]))}"', f'enlace: "{url}"', f'descargado: "{date.today().isoformat()}"', "---", ""]
+            open(os.path.join(c_ind if v.get("indice") else carpeta, f"{clase} {v['numero']}.md"), "w", encoding="utf-8").write("\n".join(fm) + f"# {clase} {v['numero']}\n\n" + cuerpo + "\n")
             estado["bajados"][i] = v["numero"]
             presentes.add(v["numero"])
             print(f"  bajado {v['numero']}", flush=True)
