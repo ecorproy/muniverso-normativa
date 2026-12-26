@@ -9,7 +9,7 @@ Total: 0 · actualizado 2026-12-26
 
 ## Sentencias ordenadas por ratio decidendi
 
-2533 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
+2537 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
 
 ### Acceso a la información pública (2)
 
@@ -2224,6 +2224,15 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 7902-1998](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%207902-1998.md) | 1998-05-29 | Heredia | Sin lugar | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 5000-1996](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%205000-1996.md) | 1996-03-08 | Matina | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 4328-1995](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%204328-1995.md) | 1995-09-22 | Belén | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
+
+### Por clasificar (4)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [TCA Sección III 225-2021](Por%20clasificar/TCA%20Sección%20III%20225-2021.md) | 2021-05-27 | Montes de Oca | Con lugar (se acoge) |  |
+| [TCA Sección III 516-2019](Por%20clasificar/TCA%20Sección%20III%20516-2019.md) | 2019-09-30 | Naranjo | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 484-2013](Por%20clasificar/TCA%20Sección%20III%20484-2013.md) | 2013-11-20 | Desamparados | Inadmisible |  |
+| [TCA Sección III 467-2012](Por%20clasificar/TCA%20Sección%20III%20467-2012.md) | 2012-10-31 | Vázquez de Coronado | Mal elevado |  |
 
 ### Potestad disciplinaria en el empleo público (31)
 
