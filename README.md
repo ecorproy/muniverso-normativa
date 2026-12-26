@@ -75,31 +75,31 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ### Jurisprudencia administrativa (PGR)
 
-- 01 Autonomía y régimen municipal: 375
-- 02 Concejo Municipal: 279
-- 03 Alcaldía: 140
-- 04 Organización administrativa: 201
-- 05 Legalidad, reglamentos y procedimiento: 1141
-- 06 Planificación y participación ciudadana: 4
-- 07 Presupuesto municipal: 84
-- 08 Tributación municipal: 360
-- 09 Contabilidad, tesorería y patrimonio: 149
-- 10 Contratación pública: 32
-- 11 Empleo público municipal: 483
-- 12 Servicios municipales: 52
-- 13 Gestión ambiental: 30
-- 14 Ordenamiento territorial y urbanismo: 236
-- 15 Infraestructura vial y obra pública: 115
-- 16 Catastro, valoración y bienes inmuebles: 54
-- 17 Licencias comerciales y desarrollo económico: 140
-- 18 Seguridad y gestión del riesgo: 38
-- 19 Desarrollo social, cultura y deporte: 129
-- 20 Control interno, probidad y transparencia: 91
-- 21 Gobierno digital y gestión documental: 19
-- 22 Empleo público (Ley Marco y Ley de Salarios): 276
-- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 83
+- 01 Autonomía y régimen municipal: 78
+- 02 Concejo Municipal: 291
+- 03 Alcaldía: 141
+- 04 Organización administrativa: 229
+- 05 Legalidad, reglamentos y procedimiento: 1239
+- 06 Planificación y participación ciudadana: 5
+- 07 Presupuesto municipal: 86
+- 08 Tributación municipal: 375
+- 09 Contabilidad, tesorería y patrimonio: 155
+- 10 Contratación pública: 35
+- 11 Empleo público municipal: 509
+- 12 Servicios municipales: 59
+- 13 Gestión ambiental: 34
+- 14 Ordenamiento territorial y urbanismo: 267
+- 15 Infraestructura vial y obra pública: 120
+- 16 Catastro, valoración y bienes inmuebles: 59
+- 17 Licencias comerciales y desarrollo económico: 153
+- 18 Seguridad y gestión del riesgo: 39
+- 19 Desarrollo social, cultura y deporte: 138
+- 20 Control interno, probidad y transparencia: 101
+- 21 Gobierno digital y gestión documental: 20
+- 22 Empleo público (Ley Marco y Ley de Salarios): 285
+- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 91
 - 24 Ley 7789 (Empresa de Servicios Públicos de Heredia): 0
-- 25 Sector eléctrico: 10
+- 25 Sector eléctrico: 12
 
 ### Criterios de la Contraloría (CGR)
 
