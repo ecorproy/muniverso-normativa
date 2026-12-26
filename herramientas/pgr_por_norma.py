@@ -10,7 +10,9 @@ cumple «exige» (para descartar coincidencias de número que no son la ley). Un
 el avance queda en herramientas/pgr_norma_estado.json; si se agota el tiempo, la próxima corrida sigue donde quedó.
 Sin «desde», la consulta se hace una sola vez, para todos los años (SINALEVI corta esos listados en 100: si llega ahí,
 hay que pedirla por año, con «desde» y, si se quiere, «hasta»). Con «opiniones»: true en el pedido, entran también las
-opiniones jurídicas. Un pronunciamiento descartado en un pedido anterior se vuelve a examinar si sale en una consulta nueva.
+opiniones jurídicas. Con «indices» se lee, además, la lista oficial de pronunciamientos por artículo que SINALEVI trae en la
+página de la norma ([{"norma": "Ley 7794", "url": "..."}]); queda en el estado, en «indices». Un pedido sin consultas solo lee
+índices y no baja nada. Un pronunciamiento descartado en un pedido anterior se vuelve a examinar si sale en una consulta nueva.
 """
 import json
 import os
@@ -127,6 +129,47 @@ def texto(pg, i):
     return url, re.sub(r"\n+[ \t]*Ir al menú de pronunciamientos[ \t]*$", "", cuerpo)   # resto de navegación del sitio
 
 
+LISTA = """()=>{const o=[];let a='';
+  for(const e of document.querySelectorAll('a')){const h=e.getAttribute('href')||'';const t=e.innerText.trim();
+    const m=t.match(/^Art[íi]culo:?\\s*(.+)$/i); if(m&&/param3=3/.test(h)){a=m[1].trim();continue}
+    const p=h.match(/ResultadosPronunciamiento\\/Informacion\\?param1=(\\d+)/); if(p&&e.closest('p')) o.push([a,p[1],e.closest('p').innerText.replace(/\\s+/g,' ').trim()]);}
+  return o}"""
+
+
+def indice(pg, url):
+    """Pronunciamientos de la PGR por artículo, según la página de la norma (de 5 en 5 artículos por página)."""
+    pg.goto(url, timeout=120000, wait_until="domcontentloaded")
+    pg.wait_for_selector("text=Ficha Artículo", state="attached", timeout=120000)
+    pg.evaluate("()=>[...document.querySelectorAll('button')].find(b=>b.innerText.trim()==='Pronunciamientos de la PGR'||b.textContent.trim()==='Pronunciamientos de la PGR').click()")
+    todo, antes, paginas = [], None, 0
+    while paginas < 200:
+        for _ in range(60):
+            pg.wait_for_timeout(1000)
+            r = pg.evaluate(LISTA)
+            if r and r != antes:
+                break
+        else:
+            break
+        todo += r
+        antes = r
+        paginas += 1
+        sigue = pg.evaluate("""()=>{const b=[...document.querySelectorAll('button')].find(x=>/página siguiente/i.test((x.getAttribute('aria-label')||'')+(x.title||'')+x.textContent));
+          if(!b||b.disabled) return false; b.click(); return true}""")
+        if not sigue:
+            break
+        time.sleep(1)
+    salida = {}
+    for art, i, t in todo:
+        m = re.search(r"(Dictamen|Opini[^:]*):\s*(\S+).*?del:?\s*(\d\d/\d\d/\d{4})", t)
+        if m:
+            fila = [i, f"{'OJ' if m[1].startswith('Opini') else 'C'}-{re.match(r'[0-9]+', m[2])[0].zfill(3)}-{m[3][-4:]}" if re.match(r"\d", m[2]) else m[2], iso(m[3])]
+            if fila not in salida.setdefault(art, []):
+                salida[art].append(fila)
+        else:
+            salida.setdefault("sin leer", []).append([art, i, t])
+    return {"paginas": paginas, "leido": date.today().isoformat(), "articulos": salida}
+
+
 def ya_en_biblioteca():
     vistos = set()
     for base, _, archivos in os.walk(PGR):
@@ -146,6 +189,16 @@ def main():
     with sync_playwright() as pw:
         nav = pw.chromium.launch()
         pg = nav.new_page(locale="es-CR")
+        # 0. Índices oficiales por artículo
+        for x in pedido.get("indices", []):
+            if x["norma"] in estado.setdefault("indices", {}):
+                continue
+            try:
+                estado["indices"][x["norma"]] = indice(pg, x["url"])
+                print(f"{x['norma']}: {estado['indices'][x['norma']]['paginas']} páginas, {sum(map(len, estado['indices'][x['norma']]['articulos'].values()))} citas", flush=True)
+            except Exception as ex:
+                print(f"índice de {x['norma']}: {str(ex)[:300]}", flush=True)
+            guardar(estado)
         # 1. Inventario
         for c in pedido["consultas"]:
             for anio in (range(c["desde"], c.get("hasta", hoy) + 1) if "desde" in c else [""]):
@@ -180,7 +233,7 @@ def main():
         carpeta = os.path.join(PGR, pedido["carpeta"], "Por clasificar")   # la carpeta definitiva es el punto jurídico resuelto: se decide al leerlo
         os.makedirs(carpeta, exist_ok=True)
         for i, v in sorted(estado["inv"].items(), key=lambda kv: kv[1]["fecha"][-4:] + kv[1]["fecha"][3:5] + kv[1]["fecha"][:2], reverse=True):
-            if i in estado["bajados"] or i in estado["descartados"] or not tiempo():
+            if not exige or i in estado["bajados"] or i in estado["descartados"] or not tiempo():
                 continue
             if v["numero"] in presentes:
                 estado["bajados"][i] = "ya estaba"

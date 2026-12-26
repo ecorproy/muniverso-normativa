@@ -2,42 +2,11 @@
  "carpeta": "08 Tributación municipal",
  "materia": "Tributación municipal",
  "opiniones": true,
- "consultas": [
+ "indices": [
   {
-   "q": "impuesto de patente",
-   "desde": 1982,
-   "hasta": 2014,
-   "exige": "(?:impuestos? (?:de|sobre) (?:las )?patentes?|patentes? municipal(?:es)?|leyes? de patentes?)(?:[\\s\\S]*?(?:impuestos? (?:de|sobre) (?:las )?patentes?|patentes? municipal(?:es)?|leyes? de patentes?)){2}"
-  },
-  {
-   "q": "impuesto de patentes",
-   "desde": 1982,
-   "hasta": 2009,
-   "exige": "(?:impuestos? (?:de|sobre) (?:las )?patentes?|patentes? municipal(?:es)?|leyes? de patentes?)(?:[\\s\\S]*?(?:impuestos? (?:de|sobre) (?:las )?patentes?|patentes? municipal(?:es)?|leyes? de patentes?)){2}"
-  },
-  {
-   "q": "patente municipal",
-   "desde": 1982,
-   "hasta": 2013,
-   "exige": "(?:impuestos? (?:de|sobre) (?:las )?patentes?|patentes? municipal(?:es)?|leyes? de patentes?)(?:[\\s\\S]*?(?:impuestos? (?:de|sobre) (?:las )?patentes?|patentes? municipal(?:es)?|leyes? de patentes?)){2}"
-  },
-  {
-   "q": "patentes municipales",
-   "desde": 1982,
-   "hasta": 2008,
-   "exige": "(?:impuestos? (?:de|sobre) (?:las )?patentes?|patentes? municipal(?:es)?|leyes? de patentes?)(?:[\\s\\S]*?(?:impuestos? (?:de|sobre) (?:las )?patentes?|patentes? municipal(?:es)?|leyes? de patentes?)){2}"
-  },
-  {
-   "q": "ley de patentes",
-   "desde": 1982,
-   "hasta": 2006,
-   "exige": "(?:impuestos? (?:de|sobre) (?:las )?patentes?|patentes? municipal(?:es)?|leyes? de patentes?)(?:[\\s\\S]*?(?:impuestos? (?:de|sobre) (?:las )?patentes?|patentes? municipal(?:es)?|leyes? de patentes?)){2}"
-  },
-  {
-   "q": "(leyes locales)",
-   "desde": 2027,
-   "exige": "(?:ley(?:es)?|n\\s?[°º.]|n[úu]mero)[^.;\\n]{0,40}?(?<![\\d.\\-])(?:8[.\\s]?236|10[.\\s]?340|7[.\\s]?947|7[.\\s]?339|7[.\\s]?341|7[.\\s]?322|6[.\\s]?687|7[.\\s]?246|8[.\\s]?241|9[.\\s]?017|9[.\\s]?932|7[.\\s]?773|9[.\\s]?646|7[.\\s]?951|7[.\\s]?958|1[.\\s]?470|7[.\\s]?181|8[.\\s]?391|7[.\\s]?463|7[.\\s]?248|9[.\\s]?237|7[.\\s]?924|8[.\\s]?824|7[.\\s]?161|7[.\\s]?140|7[.\\s]?803|8[.\\s]?260|7[.\\s]?159|7[.\\s]?177|9[.\\s]?109|10[.\\s]?687|7[.\\s]?368|7[.\\s]?158|7[.\\s]?166|8[.\\s]?235|7[.\\s]?162|10[.\\s]?934|7[.\\s]?988|7[.\\s]?182|9[.\\s]?505|7[.\\s]?288|9[.\\s]?102|7[.\\s]?702|5[.\\s]?329|6[.\\s]?650|9[.\\s]?023|7[.\\s]?364|9[.\\s]?620|9[.\\s]?713|7[.\\s]?180|7[.\\s]?119|9[.\\s]?935|9[.\\s]?504|6[.\\s]?717|10[.\\s]?640|8[.\\s]?582|7[.\\s]?176|10[.\\s]?933|7[.\\s]?424|7[.\\s]?139|7[.\\s]?459|3[.\\s]?856|5[.\\s]?837|7[.\\s]?325|9[.\\s]?111|7[.\\s]?173|7[.\\s]?505|7[.\\s]?578|10[.\\s]?904|7[.\\s]?847|7[.\\s]?585|7[.\\s]?866|3[.\\s]?308|7[.\\s]?457|8[.\\s]?649|7[.\\s]?547|8[.\\s]?113|9[.\\s]?185|9[.\\s]?110|7[.\\s]?734|8[.\\s]?988|7[.\\s]?682|8[.\\s]?735|7[.\\s]?212|7[.\\s]?462|10[.\\s]?927|10[.\\s]?334|9[.\\s]?015|8[.\\s]?821|5[.\\s]?694|6[.\\s]?194|7[.\\s]?245|7[.\\s]?584|8[.\\s]?523|6[.\\s]?203|6[.\\s]?900|7[.\\s]?777)(?![\\d/\\-])"
+   "norma": "Ley 7794",
+   "url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=40197&param2=152716&param3=1"
   }
  ],
- "corrida": 9
+ "consultas": []
 }
