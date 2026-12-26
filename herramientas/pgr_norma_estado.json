@@ -649,7 +649,47 @@
   "impuestos municipales|2014": "15 resultados (15 dictámenes) en 2 página(s)",
   "impuestos municipales|2015": "8 resultados (8 dictámenes) en 1 página(s)",
   "impuestos municipales|2016": "11 resultados (11 dictámenes) en 2 página(s)",
-  "impuestos municipales|2020": "7 resultados (7 dictámenes) en 1 página(s)"
+  "impuestos municipales|2020": "7 resultados (7 dictámenes) en 1 página(s)",
+  "OJ-173-2004|2004": "1 resultados (1 dictámenes) en 1 página(s)",
+  "C-127-2008|2008": "1 resultados (1 dictámenes) en 1 página(s)",
+  "C-106-2016|2016": "1 resultados (1 dictámenes) en 1 página(s)",
+  "C-150-2003|2003": "3 resultados (3 dictámenes) en 1 página(s)",
+  "C-183-2010|2010": "1 resultados (1 dictámenes) en 1 página(s)",
+  "C-203-2002|2002": "2 resultados (2 dictámenes) en 1 página(s)",
+  "C-193-2008|2008": "2 resultados (2 dictámenes) en 1 página(s)",
+  "C-151-2002|2002": "4 resultados (4 dictámenes) en 1 página(s)",
+  "C-065-2021|2021": "59 resultados (59 dictámenes) en 6 página(s)",
+  "C-004-2021|2021": "9 resultados (9 dictámenes) en 1 página(s)",
+  "C-128-2013|2013": "1 resultados (1 dictámenes) en 1 página(s)",
+  "C-225-2024|2024": "0 resultados (0 dictámenes) en 1 página(s)",
+  "C-229-2004|2004": "2 resultados (2 dictámenes) en 1 página(s)",
+  "C-068-2014|2014": "2 resultados (2 dictámenes) en 1 página(s)",
+  "C-109-2016|2016": "2 resultados (2 dictámenes) en 1 página(s)",
+  "OJ-116-2019|2019": "1 resultados (1 dictámenes) en 1 página(s)",
+  "C-023-2004|2004": "2 resultados (2 dictámenes) en 1 página(s)",
+  "C-046-2003|2003": "2 resultados (2 dictámenes) en 1 página(s)",
+  "C-073-2019|2019": "0 resultados (0 dictámenes) en 1 página(s)",
+  "C-140-2016|2016": "2 resultados (2 dictámenes) en 1 página(s)",
+  "C-335-2001|2001": "1 resultados (1 dictámenes) en 1 página(s)",
+  "C-118-2006|2006": "1 resultados (1 dictámenes) en 1 página(s)",
+  "C-247-2007|2007": "1 resultados (1 dictámenes) en 1 página(s)",
+  "OJ-055-2021|2021": "8 resultados (8 dictámenes) en 1 página(s)",
+  "C-017-2006|2006": "2 resultados (2 dictámenes) en 1 página(s)",
+  "C-288-2017|2017": "1 resultados (1 dictámenes) en 1 página(s)",
+  "C-313-2002|2002": "1 resultados (1 dictámenes) en 1 página(s)",
+  "C-283-2022|2022": "0 resultados (0 dictámenes) en 1 página(s)",
+  "C-241-2003|2003": "2 resultados (2 dictámenes) en 1 página(s)",
+  "C-319-2014|2014": "1 resultados (1 dictámenes) en 1 página(s)",
+  "OJ-004-2010|2010": "2 resultados (2 dictámenes) en 1 página(s)",
+  "C-109-2000|2000": "1 resultados (1 dictámenes) en 1 página(s)",
+  "C-248-2004|2004": "1 resultados (1 dictámenes) en 1 página(s)",
+  "C-048-2003|2003": "2 resultados (2 dictámenes) en 1 página(s)",
+  "C-309-2017|2017": "1 resultados (1 dictámenes) en 1 página(s)",
+  "C-132-2001|2001": "2 resultados (2 dictámenes) en 1 página(s)",
+  "C-012-2003|2003": "2 resultados (2 dictámenes) en 1 página(s)",
+  "OJ-113-2007|2007": "1 resultados (1 dictámenes) en 1 página(s)",
+  "C-151-2001|2001": "1 resultados (1 dictámenes) en 1 página(s)",
+  "C-348-2005|2005": "2 resultados (2 dictámenes) en 1 página(s)"
  },
  "inv": {
   "23683": {
@@ -1888,8 +1928,10 @@
    "institucion": "Defensoría de los Habitantes de la República",
    "consultas": [
     "Ley de Salarios de la Administración Pública",
-    "2166"
-   ]
+    "2166",
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
   },
   "22790": {
    "numero": "C-161-2021",
@@ -3939,8 +3981,10 @@
    "consultante": "Araya Porras Ana Miriam",
    "institucion": "Ministerio de Hacienda",
    "consultas": [
-    "2166"
-   ]
+    "2166",
+    "OJ-055-2021"
+   ],
+   "norma": "Código Municipal"
   },
   "22635": {
    "numero": "C-073-2021",
@@ -4511,8 +4555,10 @@
    "institucion": "Municipalidad de Santa Bárbara",
    "consultas": [
     "Ley de Salarios de la Administración Pública",
-    "Código de Trabajo"
-   ]
+    "Código de Trabajo",
+    "C-004-2021"
+   ],
+   "norma": "Código Municipal"
   },
   "22580": {
    "numero": "C-043-2021",
@@ -9859,7 +9905,8 @@
    "institucion": "Junta de Educación de San José",
    "consultas": [
     "Código de Trabajo",
-    "Código Municipal"
+    "Código Municipal",
+    "C-203-2002"
    ],
    "norma": "Código Municipal"
   },
@@ -13459,7 +13506,8 @@
    "institucion": "Instituto Nac de Innovación y Transferencia en Tecnología Agropecuaria",
    "consultas": [
     "Código de Trabajo",
-    "gobierno local"
+    "gobierno local",
+    "C-193-2008"
    ],
    "norma": "Código Municipal"
   },
@@ -19615,8 +19663,10 @@
    "consultante": "Vargas Aguirre Julio César",
    "institucion": "Municipalidad de Garabito",
    "consultas": [
-    "Código de Trabajo"
-   ]
+    "Código de Trabajo",
+    "C-004-2021"
+   ],
+   "norma": "Código Municipal"
   },
   "23677": {
    "numero": "C-272-2022",
@@ -20907,8 +20957,10 @@
    "institucion": "Municipalidad de Belén",
    "consultas": [
     "impuesto de patente",
-    "impuesto de patentes"
-   ]
+    "impuesto de patentes",
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
   },
   "23380": {
    "numero": "C-104-2021",
@@ -27405,8 +27457,10 @@
    "consultante": "Carmona Ruiz María Ester",
    "institucion": "Municipalidad de Nicoya",
    "consultas": [
-    "6650"
-   ]
+    "6650",
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
   },
   "21194": {
    "numero": "C-132-2019",
@@ -34073,7 +34127,8 @@
    "institucion": "",
    "consultas": [
     "Código Municipal",
-    "7794"
+    "7794",
+    "C-004-2021"
    ],
    "indice": "Ley 7794",
    "norma": "Código Municipal"
@@ -37623,7 +37678,8 @@
    "consultante": "",
    "institucion": "",
    "consultas": [
-    "Código Municipal"
+    "Código Municipal",
+    "C-004-2021"
    ],
    "indice": "Ley 7794",
    "norma": "Código Municipal"
@@ -38146,7 +38202,8 @@
    "institucion": "",
    "consultas": [
     "Código Municipal",
-    "7794"
+    "7794",
+    "C-012-2003"
    ],
    "indice": "Ley 7794",
    "norma": "Código Municipal"
@@ -43273,7 +43330,8 @@
    "consultante": "",
    "institucion": "",
    "consultas": [
-    "Código Municipal"
+    "Código Municipal",
+    "C-065-2021"
    ],
    "indice": "Ley 7794",
    "norma": "Código Municipal"
@@ -45246,7 +45304,8 @@
    "consultante": "Ana Cristina Jiménez Zamora",
    "institucion": "Municipalidad de Valverde Vega",
    "consultas": [
-    "Código Municipal"
+    "Código Municipal",
+    "C-151-2002"
    ],
    "norma": "Código Municipal"
   },
@@ -51157,7 +51216,8 @@
    "institucion": "Municipalidad de San Rafael de Heredia",
    "consultas": [
     "Código Municipal",
-    "7794"
+    "7794",
+    "C-065-2021"
    ],
    "norma": "Código Municipal"
   },
@@ -52327,7 +52387,8 @@
    "consultante": "Manuel Aguilar Murillo",
    "institucion": "Municipalidad de Curridabat",
    "consultas": [
-    "7794"
+    "7794",
+    "C-151-2002"
    ],
    "norma": "Código Municipal"
   },
@@ -52337,7 +52398,8 @@
    "consultante": "Elías Retana Aguilar",
    "institucion": "Municipalidad de Mora",
    "consultas": [
-    "7794"
+    "7794",
+    "C-151-2002"
    ],
    "norma": "Código Municipal"
   },
@@ -55777,7 +55839,8 @@
    "institucion": "Contraloría General de la República",
    "consultas": [
     "Concejo Municipal",
-    "municipalidad"
+    "municipalidad",
+    "C-109-2016"
    ],
    "norma": "Código Municipal"
   },
@@ -57525,7 +57588,8 @@
    "institucion": "Municipalidad de San José",
    "consultas": [
     "municipalidad",
-    "corporación municipal"
+    "corporación municipal",
+    "C-348-2005"
    ],
    "norma": "Código Municipal"
   },
@@ -60271,6 +60335,1126 @@
    "institucion": "Municipalidad de Aserrí",
    "consultas": [
     "impuestos municipales"
+   ],
+   "norma": "Código Municipal"
+  },
+  "12868": {
+   "numero": "OJ-173-2004",
+   "fecha": "14/12/2004",
+   "consultante": "Vicenti Medina Martínez",
+   "institucion": "Municipalidad de Puntarenas",
+   "consultas": [
+    "OJ-173-2004"
+   ],
+   "norma": "Código Municipal"
+  },
+  "15146": {
+   "numero": "C-127-2008",
+   "fecha": "21/04/2008",
+   "consultante": "Anabelle Castillo López",
+   "institucion": "Fondo Nacional de Becas",
+   "consultas": [
+    "C-127-2008"
+   ],
+   "norma": "Código Municipal"
+  },
+  "20099": {
+   "numero": "C-106-2016",
+   "fecha": "03/05/2016",
+   "consultante": "Walter Jiménez Sorio",
+   "institucion": "Poder Judicial",
+   "consultas": [
+    "C-106-2016"
+   ],
+   "norma": "Código Municipal"
+  },
+  "12233": {
+   "numero": "C-360-2003",
+   "fecha": "14/11/2003",
+   "consultante": "Aracelly Pacheco Salazar",
+   "institucion": "Autoridad Reguladora de los Servicios Públicos",
+   "consultas": [
+    "C-150-2003"
+   ],
+   "norma": "Código Municipal"
+  },
+  "12195": {
+   "numero": "C-350-2003",
+   "fecha": "10/11/2003",
+   "consultante": "Antonio Ayales",
+   "institucion": "Asamblea Legislativa",
+   "consultas": [
+    "C-150-2003"
+   ],
+   "norma": "Código Municipal"
+  },
+  "11846": {
+   "numero": "C-150-2003",
+   "fecha": "27/05/2003",
+   "consultante": "Alejandro Bermúdez Mora",
+   "institucion": "Tribunal Supremo de Elecciones",
+   "consultas": [
+    "C-150-2003"
+   ],
+   "norma": "Código Municipal"
+  },
+  "16415": {
+   "numero": "C-183-2010",
+   "fecha": "26/08/2010",
+   "consultante": "Ginneth Bolaños Arguedas",
+   "institucion": "Municipalidad de Palmares",
+   "consultas": [
+    "C-183-2010"
+   ],
+   "norma": "Código Municipal"
+  },
+  "11415": {
+   "numero": "C-203-2002",
+   "fecha": "13/08/2002",
+   "consultante": "José Fallas D.",
+   "institucion": "Comisión de Juntas de Educación",
+   "consultas": [
+    "C-203-2002"
+   ],
+   "norma": "Código Municipal"
+  },
+  "15204": {
+   "numero": "C-193-2008",
+   "fecha": "04/06/2008",
+   "consultante": "David Alfaro Mata",
+   "institucion": "Colegio de Ingenieros Agrónomos de Costa Rica",
+   "consultas": [
+    "C-193-2008"
+   ],
+   "norma": "Código Municipal"
+  },
+  "11190": {
+   "numero": "C-151-2002",
+   "fecha": "12/06/2002",
+   "consultante": "Rodrigo Campos Hidalgo y Berny Vargas Mejía",
+   "institucion": "Instituto Mixto de Ayuda Social",
+   "consultas": [
+    "C-151-2002"
+   ],
+   "norma": "Código Municipal"
+  },
+  "23104": {
+   "numero": "C-335-2021",
+   "fecha": "08/12/2021",
+   "consultante": "Ortega Calderón Alejandro",
+   "institucion": "Instituto de Fomento Cooperativo",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "23084": {
+   "numero": "C-332-2021",
+   "fecha": "07/12/2021",
+   "consultante": "González Cortés Steven",
+   "institucion": "Ministerio de Educación Pública",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "23088": {
+   "numero": "C-327-2021",
+   "fecha": "26/11/2021",
+   "consultante": "Mora Chaverri Fabián",
+   "institucion": "Instituto Nacional de Vivienda y Urbanismo",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "23363": {
+   "numero": "C-326-2021",
+   "fecha": "26/11/2021",
+   "consultante": "Mora Valdez Oslean",
+   "institucion": "Junta Administradora del Fondo de Jubilaciones y Pensiones del Poder Judicial",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "23364": {
+   "numero": "C-328-2021",
+   "fecha": "26/11/2021",
+   "consultante": "Alan Corea Luis Alonso",
+   "institucion": "Municipalidad de La Cruz",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "23365": {
+   "numero": "C-329-2021",
+   "fecha": "26/11/2021",
+   "consultante": "Montoya Rodríguez Jeffry",
+   "institucion": "Municipalidad de Pérez Zeledón",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "23087": {
+   "numero": "C-323-2021",
+   "fecha": "25/11/2021",
+   "consultante": "Rivera Meneses Adriana",
+   "institucion": "Colegio San Luis Gonzaga de Cartago",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "23103": {
+   "numero": "C-317-2021",
+   "fecha": "23/11/2021",
+   "consultante": "Mora Calvo Versalio",
+   "institucion": "Comisión para el Ordenamiento y Manejo de la Cuenca del Río Reventazón",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "23043": {
+   "numero": "C-313-2021",
+   "fecha": "18/11/2021",
+   "consultante": "Vargas Ramírez Paula María",
+   "institucion": "Municipalidad de San José",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "23042": {
+   "numero": "C-312-2021",
+   "fecha": "12/11/2021",
+   "consultante": "Ortega Calderón Alejandro",
+   "institucion": "Instituto Nacional de Fomento Cooperativo",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "23027": {
+   "numero": "C-304-2021",
+   "fecha": "01/11/2021",
+   "consultante": "Alfaro Araya Bernardo",
+   "institucion": "Banco Nacional de Costa Rica",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "23361": {
+   "numero": "C-303-2021",
+   "fecha": "01/11/2021",
+   "consultante": "Fernández Quirós Lissette",
+   "institucion": "Municipalidad de Jiménez",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "23360": {
+   "numero": "C-301-2021",
+   "fecha": "27/10/2021",
+   "consultante": "Araya Solís Ronald",
+   "institucion": "Municipalidad de Zarcero",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "23024": {
+   "numero": "C-298-2021",
+   "fecha": "27/10/2021",
+   "consultante": "Fernández Madrigal Fernando",
+   "institucion": "Colegio Técnico Profesional de Puntarenas",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22997": {
+   "numero": "C-292-2021",
+   "fecha": "15/10/2021",
+   "consultante": "Benavides Vílchez Allan",
+   "institucion": "Empresa de Servicios Públicos de Heredia",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22998": {
+   "numero": "C-289-2021",
+   "fecha": "08/10/2021",
+   "consultante": "Noguera Vega Gerardo",
+   "institucion": "Colegio de Físicos",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22999": {
+   "numero": "C-280-2021",
+   "fecha": "29/09/2021",
+   "consultante": "Marín Navarro María Auxiliadora",
+   "institucion": "Municipalidad de Dota",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22975": {
+   "numero": "C-281-2021",
+   "fecha": "29/09/2021",
+   "consultante": "Vargas Solís Ivania",
+   "institucion": "Municipalidad de Naranjo",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22941": {
+   "numero": "C-257-2021",
+   "fecha": "09/09/2021",
+   "consultante": "Rojas Guzmán Guillermo",
+   "institucion": "Comisión para Promover la Competencia, MEIC",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22928": {
+   "numero": "C-254-2021",
+   "fecha": "07/09/2021",
+   "consultante": "Alemán Cortés Karla y otro",
+   "institucion": "Consejo Nacional del Deporte y la Recreación",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22929": {
+   "numero": "C-255-2021",
+   "fecha": "07/09/2021",
+   "consultante": "Hidalgo Méndez Eithel",
+   "institucion": "Municipalidad de Palmares",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22922": {
+   "numero": "C-250-2021",
+   "fecha": "31/08/2021",
+   "consultante": "Arroyo Herrera Iris",
+   "institucion": "Municipalidad de Puriscal",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22909": {
+   "numero": "C-246-2021",
+   "fecha": "24/08/2021",
+   "consultante": "Chinchilla Quesada Carolina",
+   "institucion": "Colegio de Enfermeras de Costa Rica",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22963": {
+   "numero": "C-242-2021",
+   "fecha": "23/08/2021",
+   "consultante": "Sáenz Fonseca Jorge Arturo",
+   "institucion": "Colegio de Trabajadores Sociales de Costa Rica",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22903": {
+   "numero": "C-237-2021",
+   "fecha": "18/08/2021",
+   "consultante": "Pineda Alvarado Eduardo",
+   "institucion": "Municipalidad de Hojancha",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "23358": {
+   "numero": "C-235-2021",
+   "fecha": "17/08/2021",
+   "consultante": "Soto Soto Rosa",
+   "institucion": "Municipalidad de San José",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22893": {
+   "numero": "C-226-2021",
+   "fecha": "10/08/2021",
+   "consultante": "Hernández Morales Ana Lucía",
+   "institucion": "Escuela República Dominicana",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22888": {
+   "numero": "C-219-2021",
+   "fecha": "05/08/2021",
+   "consultante": "Hernández Vázquez Daguer",
+   "institucion": "Dirección General de Migración y Extranjería",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22889": {
+   "numero": "C-220-2021",
+   "fecha": "05/08/2021",
+   "consultante": "Lara Povedano Silvia",
+   "institucion": "Ministerio de Trabajo y Seguridad Social",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22890": {
+   "numero": "C-221-2021",
+   "fecha": "05/08/2021",
+   "consultante": "Mattis Williams Néstor",
+   "institucion": "Municipalidad de Limón",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22885": {
+   "numero": "C-215-2021",
+   "fecha": "29/07/2021",
+   "consultante": "Moya García Luis Fernando",
+   "institucion": "Municipalidad de Desamparados",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22886": {
+   "numero": "C-216-2021",
+   "fecha": "29/07/2021",
+   "consultante": "Quirós González Oldin y otros",
+   "institucion": "Municipalidad de Pérez Zeledón",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22851": {
+   "numero": "C-211-2021",
+   "fecha": "19/07/2021",
+   "consultante": "Castro Chaves Laura",
+   "institucion": "Empresa de Servicios Públicos de Heredia",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22849": {
+   "numero": "C-209-2021",
+   "fecha": "16/07/2021",
+   "consultante": "Barrantes Núñez Steven",
+   "institucion": "Municipalidad de Coto Brus",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22827": {
+   "numero": "C-200-2021",
+   "fecha": "12/07/2021",
+   "consultante": "Mojica Betancourt Fernando J",
+   "institucion": "Colegio de Ingenieros Agrónomos de Costa Rica",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22828": {
+   "numero": "C-201-2021",
+   "fecha": "12/07/2021",
+   "consultante": "López Chacón Favio",
+   "institucion": "Concejo Municipal de Distrito de Cóbano",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22825": {
+   "numero": "C-195-2021",
+   "fecha": "02/07/2021",
+   "consultante": "Arce Arce Lilliana",
+   "institucion": "Colegio de Profesionales en Secretariado de Costa Rica",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22810": {
+   "numero": "C-187-2021",
+   "fecha": "29/06/2021",
+   "consultante": "Pérez Zumbado Viviana y otro",
+   "institucion": "Colegio de Terapeutas de Costa Rica",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22798": {
+   "numero": "C-174-2021",
+   "fecha": "21/06/2021",
+   "consultante": "Navas Alvarado Lissette",
+   "institucion": "Instituto Costarricense de Investigación y Enseñanza en Nutrición y Salud",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22793": {
+   "numero": "C-167-2021",
+   "fecha": "16/06/2021",
+   "consultante": "Señores",
+   "institucion": "Colegio de Profesionales en Informática y Computación",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22794": {
+   "numero": "C-168-2021",
+   "fecha": "16/06/2021",
+   "consultante": "Alpízar Castro Ignacio",
+   "institucion": "Asamblea Legislativa",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22795": {
+   "numero": "C-169-2021",
+   "fecha": "16/06/2021",
+   "consultante": "Alan Corea Luis Alonso",
+   "institucion": "Municipalidad de La Cruz",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22792": {
+   "numero": "C-165-2021",
+   "fecha": "10/06/2021",
+   "consultante": "Céspedes Salazar Wálter",
+   "institucion": "Municipalidad de Matina",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22759": {
+   "numero": "C-144-2021",
+   "fecha": "26/05/2021",
+   "consultante": "Morales Sánchez Giovanni",
+   "institucion": "Ministerio de Justicia y Paz",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22761": {
+   "numero": "C-143-2021",
+   "fecha": "26/05/2021",
+   "consultante": "Sandí Delgado Carlos",
+   "institucion": "Caja Costarricense de Seguro Social",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22749": {
+   "numero": "C-137-2021",
+   "fecha": "20/05/2021",
+   "consultante": "Guzmán Soto Jairo Emilio",
+   "institucion": "Municipalidad de San Mateo",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22692": {
+   "numero": "C-105-2021",
+   "fecha": "19/04/2021",
+   "consultante": "Bravo Castro Cindy",
+   "institucion": "Instituto de Desarrollo Rural",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22694": {
+   "numero": "C-093-2021",
+   "fecha": "07/04/2021",
+   "consultante": "Calvo Chaves Asdrúbal",
+   "institucion": "Municipalidad de Esparza",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22656": {
+   "numero": "C-086-2021",
+   "fecha": "23/03/2021",
+   "consultante": "Vega Villalobos Manuel",
+   "institucion": "Consejo de Transporte Público",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22697": {
+   "numero": "C-096-2021",
+   "fecha": "12/03/2021",
+   "consultante": "Morera Víquez Patricio",
+   "institucion": "Instituto de Fomento y Asesoría Municipal",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22646": {
+   "numero": "C-077-2021",
+   "fecha": "12/03/2021",
+   "consultante": "Donato Sancho Mauricio",
+   "institucion": "Fondo Nacional de Becas",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22641": {
+   "numero": "C-067-2021",
+   "fecha": "08/03/2021",
+   "consultante": "Muñoz Alvarado María del Pilar",
+   "institucion": "Municipalidad de Alajuela",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22642": {
+   "numero": "C-068-2021",
+   "fecha": "08/03/2021",
+   "consultante": "Calvo Solano Luis Francisco",
+   "institucion": "Junta Administrativa del Servicio Eléctrico Municipal de Cartago",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22640": {
+   "numero": "C-065-2021",
+   "fecha": "04/03/2021",
+   "consultante": "Ramírez Porras Eilyn",
+   "institucion": "Municipalidad de San Rafael de Heredia",
+   "consultas": [
+    "C-065-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "23067": {
+   "numero": "C-341-2021",
+   "fecha": "09/12/2021",
+   "consultante": "Salazar Rojas Fiorella",
+   "institucion": "Ministerio de Justicia y Paz",
+   "consultas": [
+    "C-004-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22961": {
+   "numero": "C-268-2021",
+   "fecha": "16/09/2021",
+   "consultante": "Arce Astorga Daniel",
+   "institucion": "Municipalidad de Goicoechea",
+   "consultas": [
+    "C-004-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22768": {
+   "numero": "C-153-2021",
+   "fecha": "31/05/2021",
+   "consultante": "Mata Acuña Alfredo",
+   "institucion": "Sistema Nacional de Acreditación de la Educación Superior",
+   "consultas": [
+    "C-004-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22548": {
+   "numero": "C-014-2021",
+   "fecha": "20/01/2021",
+   "consultante": "Jiménez Gómez Roberto",
+   "institucion": "Autoridad Reguladora de los Servicios Públicos",
+   "consultas": [
+    "C-004-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22549": {
+   "numero": "C-004-2021",
+   "fecha": "07/01/2021",
+   "consultante": "Ureña Vega Roger",
+   "institucion": "Dirección Nacional de Notariado",
+   "consultas": [
+    "C-004-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "17635": {
+   "numero": "C-128-2013",
+   "fecha": "04/07/2013",
+   "consultante": "Melvin Villalobos Argüello",
+   "institucion": "Municipalidad de San Isidro de Heredia",
+   "consultas": [
+    "C-128-2013"
+   ],
+   "norma": "Código Municipal"
+  },
+  "12727": {
+   "numero": "C-275-2004",
+   "fecha": "29/09/2004",
+   "consultante": "Alfredo Hasbum Camacho",
+   "institucion": "Junta de Pensiones y Jubilaciones del Magisterio Nacional",
+   "consultas": [
+    "C-229-2004"
+   ],
+   "norma": "Código Municipal"
+  },
+  "12662": {
+   "numero": "C-229-2004",
+   "fecha": "26/07/2004",
+   "consultante": "Roy González Rojas",
+   "institucion": "Banco Central de Costa Rica",
+   "consultas": [
+    "C-229-2004"
+   ],
+   "norma": "Código Municipal"
+  },
+  "18105": {
+   "numero": "C-138-2014",
+   "fecha": "05/05/2014",
+   "consultante": "Jorge Fernández Chacón",
+   "institucion": "Dirección General de Aviación Civil",
+   "consultas": [
+    "C-068-2014"
+   ],
+   "norma": "Código Municipal"
+  },
+  "18007": {
+   "numero": "C-068-2014",
+   "fecha": "04/03/2014",
+   "consultante": "Valverde González German",
+   "institucion": "Consejo de Seguridad Vial",
+   "consultas": [
+    "C-068-2014"
+   ],
+   "norma": "Código Municipal"
+  },
+  "19411": {
+   "numero": "C-109-2016",
+   "fecha": "05/05/2016",
+   "consultante": "Espinoza Vindas Karen",
+   "institucion": "Sistema Nacional de Áreas de Conservación",
+   "consultas": [
+    "C-109-2016"
+   ],
+   "norma": "Código Municipal"
+  },
+  "21553": {
+   "numero": "OJ-116-2019",
+   "fecha": "12/09/2019",
+   "consultante": "Ana Lucía Delgado Orozco",
+   "institucion": "Asamblea Legislativa",
+   "consultas": [
+    "OJ-116-2019"
+   ],
+   "norma": "Código Municipal"
+  },
+  "12459": {
+   "numero": "OJ-044-2004",
+   "fecha": "30/03/2004",
+   "consultante": "Angelo Altamura Carriero",
+   "institucion": "Instituto Nacional de Vivienda y Urbanismo",
+   "consultas": [
+    "C-023-2004"
+   ],
+   "norma": "Código Municipal"
+  },
+  "12334": {
+   "numero": "C-023-2004",
+   "fecha": "20/01/2004",
+   "consultante": "Angelo Altamura Carriero",
+   "institucion": "Instituto Nacional de Vivienda y Urbanismo",
+   "consultas": [
+    "C-023-2004"
+   ],
+   "norma": "Código Municipal"
+  },
+  "11802": {
+   "numero": "OJ-070-2003",
+   "fecha": "05/05/2003",
+   "consultante": "Max Alberto Esquivel Faerron",
+   "institucion": "Defensoría de los Habitantes de la República",
+   "consultas": [
+    "C-046-2003"
+   ],
+   "norma": "Código Municipal"
+  },
+  "11720": {
+   "numero": "C-046-2003",
+   "fecha": "19/02/2003",
+   "consultante": "Patricia Vega Herrera",
+   "institucion": "Ministerio de Justicia y Gracia",
+   "consultas": [
+    "C-046-2003"
+   ],
+   "norma": "Código Municipal"
+  },
+  "19497": {
+   "numero": "C-153-2016",
+   "fecha": "07/07/2016",
+   "consultante": "Quesada Rodríguez Alba",
+   "institucion": "Instituto Costarricense del Deporte y la Recreación",
+   "consultas": [
+    "C-140-2016"
+   ],
+   "norma": "Código Municipal"
+  },
+  "19475": {
+   "numero": "C-140-2016",
+   "fecha": "16/06/2016",
+   "consultante": "Iván Andrey Brenes Reyes",
+   "institucion": "Comisión Nacional de Prevención de Riesgos y Atención de Emergencias",
+   "consultas": [
+    "C-140-2016"
+   ],
+   "norma": "Código Municipal"
+  },
+  "10812": {
+   "numero": "C-335-2001",
+   "fecha": "05/12/2001",
+   "consultante": "Leda Jiménez Cerdas",
+   "institucion": "Promotora de Comercio Exterior",
+   "consultas": [
+    "C-335-2001"
+   ],
+   "norma": "Código Municipal"
+  },
+  "13758": {
+   "numero": "C-118-2006",
+   "fecha": "20/03/2006",
+   "consultante": "Igor Fernando Zuñiga Garita",
+   "institucion": "Colegio de Ingenieros Agrónomos de Costa Rica",
+   "consultas": [
+    "C-118-2006"
+   ],
+   "norma": "Código Municipal"
+  },
+  "14693": {
+   "numero": "C-247-2007",
+   "fecha": "20/07/2007",
+   "consultante": "Giancarlo Protti Ramírez",
+   "institucion": "Teatro Melico Salazar",
+   "consultas": [
+    "C-247-2007"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22972": {
+   "numero": "OJ-159-2021",
+   "fecha": "29/09/2021",
+   "consultante": "Diputados",
+   "institucion": "Asamblea Legislativa",
+   "consultas": [
+    "OJ-055-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "23293": {
+   "numero": "OJ-149-2021",
+   "fecha": "15/09/2021",
+   "consultante": "Agüero Bermúdez Daniella",
+   "institucion": "Asamblea Legislativa",
+   "consultas": [
+    "OJ-055-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22950": {
+   "numero": "OJ-148-2021",
+   "fecha": "14/09/2021",
+   "consultante": "Comisión Permanente de Asuntos Sociales",
+   "institucion": "Asamblea Legislativa",
+   "consultas": [
+    "OJ-055-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22883": {
+   "numero": "OJ-122-2021",
+   "fecha": "30/07/2021",
+   "consultante": "Comisión Permanente Especial Investigadora de la Provincia de Heredia",
+   "institucion": "Asamblea Legislativa",
+   "consultas": [
+    "OJ-055-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22843": {
+   "numero": "OJ-117-2021",
+   "fecha": "20/07/2021",
+   "consultante": "Comisión Permanente de Asuntos Jurídicos",
+   "institucion": "Asamblea Legislativa",
+   "consultas": [
+    "OJ-055-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22817": {
+   "numero": "OJ-108-2021",
+   "fecha": "01/07/2021",
+   "consultante": "Diputados (as)",
+   "institucion": "Asamblea Legislativa",
+   "consultas": [
+    "OJ-055-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "22634": {
+   "numero": "OJ-055-2021",
+   "fecha": "08/03/2021",
+   "consultante": "Diputados",
+   "institucion": "Asamblea Legislativa",
+   "consultas": [
+    "OJ-055-2021"
+   ],
+   "norma": "Código Municipal"
+  },
+  "13824": {
+   "numero": "C-153-2006",
+   "fecha": "20/04/2006",
+   "consultante": "Silvia Navarro Rumanini",
+   "institucion": "Corte Suprema de Justicia",
+   "consultas": [
+    "C-017-2006"
+   ],
+   "norma": "Código Municipal"
+  },
+  "13603": {
+   "numero": "C-017-2006",
+   "fecha": "18/01/2006",
+   "consultante": "Silvia Navarro Romanini",
+   "institucion": "Corte Suprema de Justicia",
+   "consultas": [
+    "C-017-2006"
+   ],
+   "norma": "Código Municipal"
+  },
+  "20193": {
+   "numero": "C-288-2017",
+   "fecha": "07/12/2017",
+   "consultante": "Michael Arce Sancho",
+   "institucion": "Asamblea Legislativa",
+   "consultas": [
+    "C-288-2017"
+   ],
+   "norma": "Código Municipal"
+  },
+  "11550": {
+   "numero": "C-313-2002",
+   "fecha": "20/11/2002",
+   "consultante": "Juan Antonio Vargas Guillén",
+   "institucion": "Banco Popular y Desarrollo Comunal",
+   "consultas": [
+    "C-313-2002"
+   ],
+   "norma": "Código Municipal"
+  },
+  "12179": {
+   "numero": "OJ-220-2003",
+   "fecha": "04/11/2003",
+   "consultante": "Anabelle Barboza Castro",
+   "institucion": "Municipalidad de La Unión",
+   "consultas": [
+    "C-241-2003"
+   ],
+   "norma": "Código Municipal"
+  },
+  "12007": {
+   "numero": "C-241-2003",
+   "fecha": "08/08/2003",
+   "consultante": "José E. Calderón Solano",
+   "institucion": "Universidad Estatal a Distancia",
+   "consultas": [
+    "C-241-2003"
+   ],
+   "norma": "Código Municipal"
+  },
+  "18398": {
+   "numero": "C-319-2014",
+   "fecha": "06/10/2014",
+   "consultante": "Gamboa Sánchez Celso",
+   "institucion": "Ministro de Gobernación y Policía",
+   "consultas": [
+    "C-319-2014"
+   ],
+   "norma": "Código Municipal"
+  },
+  "16367": {
+   "numero": "OJ-039-2010",
+   "fecha": "22/07/2010",
+   "consultante": "Guillermo Zúñiga Chaves",
+   "institucion": "Asamblea Legislativa",
+   "consultas": [
+    "OJ-004-2010"
+   ],
+   "norma": "Código Municipal"
+  },
+  "16193": {
+   "numero": "OJ-004-2010",
+   "fecha": "18/01/2010",
+   "consultante": "Gilberto Jeréz Rojas",
+   "institucion": "Asamblea Legislativa",
+   "consultas": [
+    "OJ-004-2010"
+   ],
+   "norma": "Código Municipal"
+  },
+  "8435": {
+   "numero": "C-109-2000",
+   "fecha": "17/05/2000",
+   "consultante": "Rodolfo E. Piza Rocafort",
+   "institucion": "Caja Costarricense de Seguro Social",
+   "consultas": [
+    "C-109-2000"
+   ],
+   "norma": "Código Municipal"
+  },
+  "12712": {
+   "numero": "C-248-2004",
+   "fecha": "27/08/2004",
+   "consultante": "Javier Cascante E. y otros",
+   "institucion": "Superintendencia General de Entidades Financieras",
+   "consultas": [
+    "C-248-2004"
+   ],
+   "norma": "Código Municipal"
+  },
+  "12256": {
+   "numero": "C-339-2003",
+   "fecha": "31/10/2003",
+   "consultante": "Eliecer Leitón C.",
+   "institucion": "Municipalidad de Belén",
+   "consultas": [
+    "C-048-2003"
+   ],
+   "norma": "Código Municipal"
+  },
+  "11708": {
+   "numero": "C-048-2003",
+   "fecha": "21/02/2003",
+   "consultante": "Jhonny Araya Monge",
+   "institucion": "Municipalidad de San José",
+   "consultas": [
+    "C-048-2003"
+   ],
+   "norma": "Código Municipal"
+  },
+  "20248": {
+   "numero": "C-309-2017",
+   "fecha": "15/12/2017",
+   "consultante": "Alfaro Salas Sergio",
+   "institucion": "Ministro de la Presidencia",
+   "consultas": [
+    "C-309-2017"
+   ],
+   "norma": "Código Municipal"
+  },
+  "10753": {
+   "numero": "C-291-2001",
+   "fecha": "22/10/2001",
+   "consultante": "Iván Vincenti Rojas",
+   "institucion": "Ministerio de Ambiente, Energía y Telecomunicaciones",
+   "consultas": [
+    "C-132-2001"
+   ],
+   "norma": "Código Municipal"
+  },
+  "10421": {
+   "numero": "C-132-2001",
+   "fecha": "07/05/2001",
+   "consultante": "Oscar Mena Redondo",
+   "institucion": "Colegio de Profesionales en Ciencias Económicas de Costa Rica",
+   "consultas": [
+    "C-132-2001"
+   ],
+   "norma": "Código Municipal"
+  },
+  "11629": {
+   "numero": "C-012-2003",
+   "fecha": "23/01/2003",
+   "consultante": "Juan Antonio Vargas Guillén",
+   "institucion": "Banco Popular y Desarrollo Comunal",
+   "consultas": [
+    "C-012-2003"
+   ],
+   "norma": "Código Municipal"
+  },
+  "14856": {
+   "numero": "OJ-113-2007",
+   "fecha": "02/11/2007",
+   "consultante": "Silma Bolaños Cerdas",
+   "institucion": "Asamblea Legislativa",
+   "consultas": [
+    "OJ-113-2007"
+   ],
+   "norma": "Código Municipal"
+  },
+  "10476": {
+   "numero": "C-151-2001",
+   "fecha": "25/05/2001",
+   "consultante": "Delia Villalobos A.",
+   "institucion": "Instituto Costarricense del Deporte y la Recreación",
+   "consultas": [
+    "C-151-2001"
+   ],
+   "norma": "Código Municipal"
+  },
+  "13443": {
+   "numero": "C-348-2005",
+   "fecha": "07/10/2005",
+   "consultante": "Alejandro Bermúdez Mora",
+   "institucion": "Tribunal Supremo de Elecciones",
+   "consultas": [
+    "C-348-2005"
    ],
    "norma": "Código Municipal"
   }
@@ -63667,7 +64851,18 @@
   "9999": "C-021-1998",
   "10023": "OJ-008-1998",
   "10019": "OJ-006-1998",
-  "6199": "C-003-1998"
+  "6199": "C-003-1998",
+  "23365": "ya estaba",
+  "23358": "ya estaba",
+  "22885": "ya estaba",
+  "22886": "ya estaba",
+  "22828": "ya estaba",
+  "22749": "ya estaba",
+  "22656": "ya estaba",
+  "22646": "ya estaba",
+  "22548": "ya estaba",
+  "12256": "ya estaba",
+  "11415": "C-203-2002"
  },
  "descartados": {
   "25033": "no cita la norma",
@@ -63712,7 +64907,6 @@
   "22719": "no cita la norma",
   "22633": "no cita la norma",
   "22551": "no cita la norma",
-  "22512": "no cita la norma",
   "22483": "no cita la norma",
   "22476": "no cita la norma",
   "22434": "no cita la norma",
@@ -64729,7 +65923,6 @@
   "23348": "no cita la norma",
   "23036": "no cita la norma",
   "22915": "no cita la norma",
-  "22814": "no cita la norma",
   "22518": "no cita la norma",
   "22876": "no cita la norma",
   "22872": "no cita la norma",
@@ -65359,7 +66552,6 @@
   "15253": "no cita la norma",
   "15289": "no cita la norma",
   "15290": "no cita la norma",
-  "15201": "no cita la norma",
   "15194": "no cita la norma",
   "15203": "no cita la norma",
   "15188": "no cita la norma",
@@ -65575,7 +66767,6 @@
   "13514": "no cita la norma",
   "13496": "no cita la norma",
   "13519": "no cita la norma",
-  "13521": "no cita la norma",
   "13503": "no cita la norma",
   "13512": "no cita la norma",
   "13485": "no cita la norma",
@@ -65644,7 +66835,112 @@
   "12971": "no cita la norma",
   "12935": "no cita la norma",
   "12903": "no cita la norma",
-  "12914": "no cita la norma"
+  "12914": "no cita la norma",
+  "23067": "no cita la norma",
+  "23104": "no cita la norma",
+  "23084": "no cita la norma",
+  "23088": "no cita la norma",
+  "23363": "no cita la norma",
+  "23364": "no cita la norma",
+  "23087": "no cita la norma",
+  "23103": "no cita la norma",
+  "23043": "no cita la norma",
+  "23042": "no cita la norma",
+  "23027": "no cita la norma",
+  "23361": "no cita la norma",
+  "23360": "no cita la norma",
+  "23024": "no cita la norma",
+  "22997": "no cita la norma",
+  "22998": "no cita la norma",
+  "22999": "no cita la norma",
+  "22975": "no cita la norma",
+  "22972": "no cita la norma",
+  "22961": "no cita la norma",
+  "23293": "no cita la norma",
+  "22950": "no cita la norma",
+  "22941": "no cita la norma",
+  "22928": "no cita la norma",
+  "22929": "no cita la norma",
+  "22922": "no cita la norma",
+  "22909": "no cita la norma",
+  "22963": "no cita la norma",
+  "22903": "no cita la norma",
+  "22893": "no cita la norma",
+  "22888": "no cita la norma",
+  "22889": "no cita la norma",
+  "22890": "no cita la norma",
+  "22883": "no cita la norma",
+  "22843": "no cita la norma",
+  "22851": "no cita la norma",
+  "22849": "no cita la norma",
+  "22827": "no cita la norma",
+  "22825": "no cita la norma",
+  "22817": "no cita la norma",
+  "22810": "no cita la norma",
+  "22814": "no cita la norma",
+  "22798": "no cita la norma",
+  "22793": "no cita la norma",
+  "22794": "no cita la norma",
+  "22795": "no cita la norma",
+  "22792": "no cita la norma",
+  "22768": "no cita la norma",
+  "22759": "no cita la norma",
+  "22761": "no cita la norma",
+  "22692": "no cita la norma",
+  "22694": "no cita la norma",
+  "22697": "no cita la norma",
+  "22641": "no cita la norma",
+  "22642": "no cita la norma",
+  "22634": "no cita la norma",
+  "22640": "no cita la norma",
+  "22512": "no cita la norma",
+  "22549": "no cita la norma",
+  "21553": "no cita la norma",
+  "20248": "no cita la norma",
+  "20193": "no cita la norma",
+  "19497": "no cita la norma",
+  "19475": "no cita la norma",
+  "19411": "no cita la norma",
+  "20099": "no cita la norma",
+  "18398": "no cita la norma",
+  "18105": "no cita la norma",
+  "18007": "no cita la norma",
+  "17635": "no cita la norma",
+  "16415": "no cita la norma",
+  "16367": "no cita la norma",
+  "16193": "no cita la norma",
+  "15201": "no cita la norma",
+  "15204": "no cita la norma",
+  "15146": "no cita la norma",
+  "14856": "no cita la norma",
+  "14693": "no cita la norma",
+  "13824": "no cita la norma",
+  "13758": "no cita la norma",
+  "13603": "no cita la norma",
+  "13521": "no cita la norma",
+  "13443": "no cita la norma",
+  "12868": "no cita la norma",
+  "12727": "no cita la norma",
+  "12712": "no cita la norma",
+  "12662": "no cita la norma",
+  "12459": "no cita la norma",
+  "12334": "no cita la norma",
+  "12233": "no cita la norma",
+  "12195": "no cita la norma",
+  "12179": "no cita la norma",
+  "12007": "no cita la norma",
+  "11846": "no cita la norma",
+  "11802": "no cita la norma",
+  "11708": "no cita la norma",
+  "11720": "no cita la norma",
+  "11629": "no cita la norma",
+  "11550": "no cita la norma",
+  "11190": "no cita la norma",
+  "10812": "no cita la norma",
+  "10753": "no cita la norma",
+  "10476": "no cita la norma",
+  "10421": "no cita la norma",
+  "8435": "no cita la norma"
  },
  "indices": {
   "Ley 7794": {
