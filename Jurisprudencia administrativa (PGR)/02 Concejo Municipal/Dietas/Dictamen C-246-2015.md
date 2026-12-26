@@ -14,6 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Solo se paga una sesión ordinaria por semana: no se remuneran las que se adelanten o trasladen a la misma semana."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "Adicionado por el C-054-2016."
 ---
 # Dictamen C-246-2015
 

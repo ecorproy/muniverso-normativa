@@ -14,6 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "A la municipalidad le toca comprobar si su director de planificación urbana cumple funciones tributarias que den derecho a prohibición."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "SINALEVI lo marca como aclarado; no se identificó el pronunciamiento que lo hizo."
 ---
 # Dictamen C-186-2014
 

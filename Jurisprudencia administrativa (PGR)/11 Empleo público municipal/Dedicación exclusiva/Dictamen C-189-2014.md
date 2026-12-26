@@ -14,6 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El Concejo puede reformar el reglamento de dedicación exclusiva, pero no extenderla a quien no sea profesional."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "SINALEVI lo marca como aclarado; no se identificó el pronunciamiento que lo hizo."
 ---
 # Dictamen C-189-2014
 

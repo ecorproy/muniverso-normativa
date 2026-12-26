@@ -14,6 +14,7 @@ sentido_del_dictamen: "Consulta inadmisible"
 ratio: "Inadmisible la consulta sobre la incompatibilidad de regidores y síndicos con juntas administradoras, por ser materia electoral."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+reconsiderado_por: "C-005-2018"
 ---
 # Dictamen C-075-2015
 
