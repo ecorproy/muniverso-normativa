@@ -4,10 +4,16 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2012-01-26"
 consultante: "Adriana Lizano Villareal"
 institucion: "Municipalidad de San Mateo"
-materia: "Autonomía y régimen municipal"
+materia: "Legalidad, reglamentos y procedimiento"
 temas: "C-028-2012"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17163&param2=0"
 descargado: "2026-12-26"
+fondo: "Legalidad, reglamentos y procedimiento"
+punto_juridico: "Función consultiva - consultas inadmisibles"
+sentido_del_dictamen: "Consulta inadmisible"
+ratio: "Es inadmisible la consulta sobre ceder en administración un bien municipal a un tercero: la competencia es prevalente de la Contraloría."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Dictamen C-028-2012
 

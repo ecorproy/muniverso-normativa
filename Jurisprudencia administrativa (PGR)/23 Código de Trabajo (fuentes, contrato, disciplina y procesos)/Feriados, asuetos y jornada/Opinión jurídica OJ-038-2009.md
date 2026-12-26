@@ -4,10 +4,16 @@ tipo: "Opinión jurídica de la Procuraduría General de la República"
 fecha: "2009-04-30"
 consultante: "Carlos Gutiérrez Gómez"
 institucion: "Asamblea Legislativa"
-materia: "Autonomía y régimen municipal"
+materia: "Código de Trabajo (fuentes, contrato, disciplina y procesos)"
 temas: "OJ-038-2009; C-003-2009"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15836&param2=0"
 descargado: "2026-12-26"
+fondo: "Código de Trabajo (fuentes, contrato, disciplina y procesos)"
+punto_juridico: "Feriados, asuetos y jornada"
+sentido_del_dictamen: "Emite opinión"
+ratio: "La jornada de los bomberos permanentes es especial, de hasta 12 horas diarias y 72 semanales; la Administración no puede desaplicar por sí sola la convención colectiva."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Opinión jurídica OJ-038-2009
 

@@ -4,10 +4,16 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2002-02-13"
 consultante: "José Max Barrenechea Espinoza"
 institucion: "Municipalidad de Limón"
-materia: "Autonomía y régimen municipal"
+materia: "Legalidad, reglamentos y procedimiento"
 temas: "C-040-2002"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10953&param2=0"
 descargado: "2026-12-26"
+fondo: "Legalidad, reglamentos y procedimiento"
+punto_juridico: "Función consultiva - consultas inadmisibles"
+sentido_del_dictamen: "Consulta inadmisible"
+ratio: "Un regidor no puede consultar por sí solo, sin acuerdo del Concejo; además, la contratación con fondos públicos le corresponde a la Contraloría."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Dictamen C-040-2002
 

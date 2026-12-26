@@ -4,10 +4,17 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2003-02-18"
 consultante: "Johanna María Moreno Bustos"
 institucion: "Municipalidad de Liberia"
-materia: "Autonomía y régimen municipal"
+materia: "Licencias comerciales y desarrollo económico"
 temas: "C-041-2003"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11685&param2=0"
 descargado: "2026-12-26"
+fondo: "Licencias comerciales y desarrollo económico"
+punto_juridico: "Licencias de licores"
+sentido_del_dictamen: "Evacúa en parte; inadmisible en lo demás"
+ratio: "La licencia de licores no se cancela por lesividad si se discute el incumplimiento de requisitos y no la nulidad del acto: cabe un procedimiento ordinario."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "Se declaró inadmisible por ser un caso concreto; la orientación se dio como colaboración."
 ---
 # Dictamen C-041-2003
 

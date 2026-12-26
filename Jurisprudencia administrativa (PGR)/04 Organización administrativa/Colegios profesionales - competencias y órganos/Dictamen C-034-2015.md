@@ -4,10 +4,16 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2015-02-24"
 consultante: "Salas Castro Felix Ángel"
 institucion: "Colegio de Licenciados y Profesores en Letras, Filosofía, Ciencias y Artes"
-materia: "Autonomía y régimen municipal"
+materia: "Organización administrativa"
 temas: "C-034-2015"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18748&param2=0"
 descargado: "2026-12-26"
+fondo: "Organización administrativa"
+punto_juridico: "Colegios profesionales - competencias y órganos"
+sentido_del_dictamen: "Evacúa la consulta"
+ratio: "El reglamento de un colegio profesional no puede contradecir el procedimiento de suplencias que fija su ley orgánica: prevalece la ley."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Dictamen C-034-2015
 

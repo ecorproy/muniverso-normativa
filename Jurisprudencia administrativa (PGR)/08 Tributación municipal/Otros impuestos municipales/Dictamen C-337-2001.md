@@ -4,10 +4,16 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2001-12-05"
 consultante: "Víctor Fernández Mora"
 institucion: "Concejo Municipal de Distrito de Colorado de Abangares"
-materia: "Autonomía y régimen municipal"
+materia: "Tributación municipal"
 temas: "C-337-2001"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10869&param2=0"
 descargado: "2026-12-26"
+fondo: "Tributación municipal"
+punto_juridico: "Otros impuestos municipales"
+sentido_del_dictamen: "Evacúa la consulta"
+ratio: "El impuesto al cemento de la Ley 5420 es municipal y no lo alcanza la exención de la Ley 7473; la cementera también debe pagar el del artículo 36 del Código de Minería."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Dictamen C-337-2001
 

@@ -4,10 +4,16 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2011-01-31"
 consultante: "Luis Alvarez Soto"
 institucion: "Ministerio de Economía, Industria y Comercio"
-materia: "Autonomía y régimen municipal"
+materia: "Empleo público (Ley Marco y Ley de Salarios)"
 temas: "C-022-2011"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16588&param2=0"
 descargado: "2026-12-26"
+fondo: "Empleo público (Ley Marco y Ley de Salarios)"
+punto_juridico: "Anualidades"
+sentido_del_dictamen: "Evacúa la consulta"
+ratio: "El tiempo servido en un cargo de elección popular se reconoce para anualidades al pasar a otro puesto público, aunque no se paguen mientras se ejerce el cargo."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Dictamen C-022-2011
 

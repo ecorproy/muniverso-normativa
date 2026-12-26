@@ -8,6 +8,12 @@ materia: "Autonomía y régimen municipal"
 temas: "OJ-013-2025; OJ-034-2025"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25138&param2=0"
 descargado: "2026-12-26"
+fondo: "Autonomía y régimen municipal"
+punto_juridico: "Autonomía municipal - alcance y límites"
+sentido_del_dictamen: "Emite opinión"
+ratio: "Una ley que condona de forma automática deudas municipales de agua, sin dejar decidir a la municipalidad ni medir el costo, roza la autonomía municipal y la razonabilidad técnica."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Opinión jurídica OJ-150-2025
 

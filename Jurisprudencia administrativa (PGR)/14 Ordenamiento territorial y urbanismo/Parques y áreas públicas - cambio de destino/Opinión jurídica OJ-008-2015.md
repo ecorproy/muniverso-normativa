@@ -4,10 +4,16 @@ tipo: "Opinión jurídica de la Procuraduría General de la República"
 fecha: "2015-02-10"
 consultante: "Ericka Ugalde Camacho"
 institucion: "Asamblea Legislativa"
-materia: "Autonomía y régimen municipal"
+materia: "Ordenamiento territorial y urbanismo"
 temas: "OJ-008-2015"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19576&param2=0"
 descargado: "2026-12-26"
+fondo: "Ordenamiento territorial y urbanismo"
+punto_juridico: "Parques y áreas públicas - cambio de destino"
+sentido_del_dictamen: "Emite opinión"
+ratio: "El área destinada a parque no puede cambiar de destino, ni siquiera por ley, sin compensar el espacio; donarla exige desafectarla y hacerlo a favor del Estado."
+considerando_ratio: "Sin apartado de conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Opinión jurídica OJ-008-2015
 

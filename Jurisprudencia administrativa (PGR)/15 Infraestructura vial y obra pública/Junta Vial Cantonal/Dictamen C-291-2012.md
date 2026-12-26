@@ -4,10 +4,17 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2012-12-03"
 consultante: "Chacón Paniagua Vitinio"
 institucion: "Municipalidad de Upala"
-materia: "Autonomía y régimen municipal"
+materia: "Infraestructura vial y obra pública"
 temas: "C-291-2012"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17475&param2=0"
 descargado: "2026-12-26"
+fondo: "Infraestructura vial y obra pública"
+punto_juridico: "Junta Vial Cantonal"
+sentido_del_dictamen: "Evacúa la consulta"
+ratio: "Las asociaciones de desarrollo no pueden nombrar a un miembro del Concejo como su representante en la Junta Vial Cantonal; el nombramiento es nulo."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "Resuelto con el Decreto 34624-MOPT; verificar la norma vigente antes de citarlo."
 ---
 # Dictamen C-291-2012
 

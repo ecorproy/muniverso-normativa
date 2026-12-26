@@ -4,10 +4,17 @@ tipo: "Opinión jurídica de la Procuraduría General de la República"
 fecha: "2023-08-01"
 consultante: "Reales Noboa Edel"
 institucion: "Asamblea Legislativa"
-materia: "Autonomía y régimen municipal"
+materia: "Organización administrativa"
 temas: "OJ-077-2023"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24509&param2=0"
 descargado: "2026-12-26"
+fondo: "Organización administrativa"
+punto_juridico: "Órganos colegiados no municipales - integración, sesiones y mayorías"
+sentido_del_dictamen: "Emite opinión"
+ratio: "Los órganos colegiados sesionan en forma presencial y solo por excepción o por ley en forma virtual; el proyecto que lo autoriza en la LGAP tiene problemas de técnica legislativa."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "La conclusión solo da por evacuada la consulta; la ratio sale del análisis."
 ---
 # Opinión jurídica OJ-077-2023
 

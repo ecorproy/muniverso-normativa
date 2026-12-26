@@ -4,10 +4,17 @@ tipo: "Opinión jurídica de la Procuraduría General de la República"
 fecha: "2003-02-14"
 consultante: "José Francisco Salas Ramos"
 institucion: "Asamblea Legislativa"
-materia: "Autonomía y régimen municipal"
+materia: "Ordenamiento territorial y urbanismo"
 temas: "OJ-023-2003"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11794&param2=0"
 descargado: "2026-12-26"
+fondo: "Ordenamiento territorial y urbanismo"
+punto_juridico: "Parques y áreas públicas - cambio de destino"
+sentido_del_dictamen: "Emite opinión"
+ratio: "Las áreas recreativas de una urbanización son de dominio público; convertir la plaza en estadio no cambia su destino si los vecinos pueden usarlo."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "Declina resolver el caso concreto y remite a lo resuelto por la Sala Constitucional."
 ---
 # Opinión jurídica OJ-023-2003
 

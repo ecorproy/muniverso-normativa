@@ -4,10 +4,16 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2006-10-30"
 consultante: "Walter Robinson Davis"
 institucion: "Junta de Administración Portuaria y de Desarrollo Económico de la Vertiente Atlántica"
-materia: "Autonomía y régimen municipal"
+materia: "Legalidad, reglamentos y procedimiento"
 temas: "C-436-2006; C-313-2006; C-004-2006"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14240&param2=0"
 descargado: "2026-12-26"
+fondo: "Legalidad, reglamentos y procedimiento"
+punto_juridico: "Nulidad del artículo 173 de la LGAP - vicios del procedimiento o del expediente"
+sentido_del_dictamen: "Devuelve sin dictamen favorable"
+ratio: "No procede el dictamen favorable: hubo vicios en el nombramiento del órgano director y falta el acta de la audiencia oral y privada."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Dictamen C-436-2006
 

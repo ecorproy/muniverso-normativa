@@ -4,10 +4,17 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2021-04-26"
 consultante: "Brenes Jaubert Ana Cristina"
 institucion: "Municipalidad de San Rafael de Heredia"
-materia: "Autonomía y régimen municipal"
+materia: "Legalidad, reglamentos y procedimiento"
 temas: "C-002-2021; C-112-2021"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22709&param2=0"
 descargado: "2026-12-26"
+fondo: "Legalidad, reglamentos y procedimiento"
+punto_juridico: "Función consultiva - consultas inadmisibles"
+sentido_del_dictamen: "Consulta inadmisible"
+ratio: "Es inadmisible la consulta del auditor interno que no la relaciona con un estudio o informe previsto en su plan de trabajo."
+considerando_ratio: "Sin apartado de conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "No resolvió si la exención de bienes inmuebles de la Ley Forestal alcanza a las tasas del artículo 83 del Código Municipal."
 ---
 # Dictamen C-112-2021
 
