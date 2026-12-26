@@ -15,6 +15,7 @@ ratio: "La municipalidad no puede cobrar por supletoriedad las multas del Códig
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reitera el C-176-2002."
+norma_posterior: "El artículo 77 bis del Código Municipal (Ley 9722, de 14 de agosto de 2019) dio a las municipalidades las facultades del Título III del Código Tributario; sobre sus límites, ver C-162-2025."
 ---
 # Dictamen C-072-2003
 
