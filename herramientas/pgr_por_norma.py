@@ -144,8 +144,8 @@ def indice(pg, url):
     todo, antes, paginas = [], None, 0
     while paginas < 200:
         for _ in range(60):
-            pg.wait_for_timeout(1000)
-            r = pg.evaluate(LISTA)
+            pg.wait_for_timeout(1500)
+            r = [x for x in pg.evaluate(LISTA) if x[0]]   # sin artículo: enlaces del texto de la norma, no del índice
             if r and r != antes:
                 break
         else:
@@ -191,7 +191,7 @@ def main():
         pg = nav.new_page(locale="es-CR")
         # 0. Índices oficiales por artículo
         for x in pedido.get("indices", []):
-            if x["norma"] in estado.setdefault("indices", {}):
+            if estado.setdefault("indices", {}).get(x["norma"], {}).get("paginas", 0) >= x.get("minimo", 1):
                 continue
             try:
                 estado["indices"][x["norma"]] = indice(pg, x["url"])

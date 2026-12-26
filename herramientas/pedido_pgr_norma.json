@@ -5,7 +5,8 @@
  "indices": [
   {
    "norma": "Ley 7794",
-   "url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=40197&param2=152716&param3=1"
+   "url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=40197&param2=152716&param3=1",
+   "minimo": 20
   }
  ],
  "consultas": []
