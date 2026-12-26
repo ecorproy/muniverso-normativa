@@ -7927,9 +7927,6409 @@
    "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
    "norma": "Código Municipal",
    "por_numero": true
+  },
+  {
+   "q": "OJ-043-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-045-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-049-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-053-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-060-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-063-2024",
+   "desde": 2024,
+   "hasta": 2024,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-064-2019",
+   "desde": 2019,
+   "hasta": 2019,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-065-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-065-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-066-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-069-2023",
+   "desde": 2023,
+   "hasta": 2023,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-073-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-079-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-080-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-080-2011",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-081-2020",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-088-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-096-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-100-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-107-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-109-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-113-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-115-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-115-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-118-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-119-2022",
+   "desde": 2022,
+   "hasta": 2022,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-120-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-121-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-122-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-122-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-122-2023",
+   "desde": 2023,
+   "hasta": 2023,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-127-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-128-2019",
+   "desde": 2019,
+   "hasta": 2019,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-132-2016",
+   "desde": 2016,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-135-2022",
+   "desde": 2022,
+   "hasta": 2022,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-143-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-148-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-155-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-161-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-168-2025",
+   "desde": 2025,
+   "hasta": 2025,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-174-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-178-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-188-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-190-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-196-2022",
+   "desde": 2022,
+   "hasta": 2022,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-203-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-229-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-251-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-305-2019",
+   "desde": 2019,
+   "hasta": 2019,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-325-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-000-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-002-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-004-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-004-2022",
+   "desde": 2022,
+   "hasta": 2022,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-005-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-005-2020",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-006-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-006-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-010-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-011-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-011-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-012-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-012-2012",
+   "desde": 2012,
+   "hasta": 2012,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-012-2026",
+   "desde": 2026,
+   "hasta": 2026,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-013-1998",
+   "desde": 1998,
+   "hasta": 1998,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-013-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-014-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-014-2012",
+   "desde": 2012,
+   "hasta": 2012,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-014-2022",
+   "desde": 2022,
+   "hasta": 2022,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-014-2025",
+   "desde": 2025,
+   "hasta": 2025,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-015-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-015-2019",
+   "desde": 2019,
+   "hasta": 2019,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-015-2022",
+   "desde": 2022,
+   "hasta": 2022,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-016-1999",
+   "desde": 1999,
+   "hasta": 1999,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-016-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-016-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-016-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-017-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-017-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-017-2020",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-018-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-018-2018",
+   "desde": 2018,
+   "hasta": 2018,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-020-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-020-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-020-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-020-2011",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-021-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-021-2016",
+   "desde": 2016,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-022-2018",
+   "desde": 2018,
+   "hasta": 2018,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-023-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-023-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-024-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-025-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-025-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-025-2016",
+   "desde": 2016,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-026-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-027-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-028-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-028-2016",
+   "desde": 2016,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-031-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-031-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-031-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-031-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-033-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-033-2011",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-033-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-033-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-034-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-035-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-035-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-036-2018",
+   "desde": 2018,
+   "hasta": 2018,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-037-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-037-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-037-2020",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-038-2024",
+   "desde": 2024,
+   "hasta": 2024,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-039-2019",
+   "desde": 2019,
+   "hasta": 2019,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-043-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-045-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-045-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-046-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-046-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-047-1998",
+   "desde": 1998,
+   "hasta": 1998,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-047-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-047-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-047-2020",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-048-2019",
+   "desde": 2019,
+   "hasta": 2019,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-050-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-050-2022",
+   "desde": 2022,
+   "hasta": 2022,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-051-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-052-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-052-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-053-1999",
+   "desde": 1999,
+   "hasta": 1999,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-053-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-053-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-054-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-055-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-055-2023",
+   "desde": 2023,
+   "hasta": 2023,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-058-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-058-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-058-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-061-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-061-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-061-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-061-2012",
+   "desde": 2012,
+   "hasta": 2012,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-062-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-063-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-063-2011",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-064-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-064-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-065-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-065-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-066-1999",
+   "desde": 1999,
+   "hasta": 1999,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-066-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-067-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-067-2024",
+   "desde": 2024,
+   "hasta": 2024,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-068-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-069-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-069-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-070-2012",
+   "desde": 2012,
+   "hasta": 2012,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-070-2015",
+   "desde": 2015,
+   "hasta": 2015,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-071-1999",
+   "desde": 1999,
+   "hasta": 1999,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-071-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-071-2011",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-071-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-071-2024",
+   "desde": 2024,
+   "hasta": 2024,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-074-1999",
+   "desde": 1999,
+   "hasta": 1999,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-074-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-075-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-075-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-076-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-076-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-079-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-079-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-079-2016",
+   "desde": 2016,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-080-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-081-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-082-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-082-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-084-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-084-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-084-2022",
+   "desde": 2022,
+   "hasta": 2022,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-085-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-085-2025",
+   "desde": 2025,
+   "hasta": 2025,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-086-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-087-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-087-2025",
+   "desde": 2025,
+   "hasta": 2025,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-088-2011",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-090-2011",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-090-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-090-2016",
+   "desde": 2016,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-092-2012",
+   "desde": 2012,
+   "hasta": 2012,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-093-1999",
+   "desde": 1999,
+   "hasta": 1999,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-094-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-095-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-096-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-097-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-097-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-097-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-097-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-097-2019",
+   "desde": 2019,
+   "hasta": 2019,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-098-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-099-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-100-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-103-1998",
+   "desde": 1998,
+   "hasta": 1998,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-103-2018",
+   "desde": 2018,
+   "hasta": 2018,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-103-2019",
+   "desde": 2019,
+   "hasta": 2019,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-104-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-104-2015",
+   "desde": 2015,
+   "hasta": 2015,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-104-2023",
+   "desde": 2023,
+   "hasta": 2023,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-106-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-106-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-106-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-106-2012",
+   "desde": 2012,
+   "hasta": 2012,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-106-2018",
+   "desde": 2018,
+   "hasta": 2018,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-107-1999",
+   "desde": 1999,
+   "hasta": 1999,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-107-2016",
+   "desde": 2016,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-108-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-108-2011",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-108-2018",
+   "desde": 2018,
+   "hasta": 2018,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-109-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-110-2016",
+   "desde": 2016,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-110-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-110-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-111-1999",
+   "desde": 1999,
+   "hasta": 1999,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-111-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-111-2019",
+   "desde": 2019,
+   "hasta": 2019,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-112-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-112-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-113-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-114-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-115-2016",
+   "desde": 2016,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-115-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-116-2019",
+   "desde": 2019,
+   "hasta": 2019,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-117-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-117-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-118-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-118-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-118-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-118-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-118-2019",
+   "desde": 2019,
+   "hasta": 2019,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-118-2024",
+   "desde": 2024,
+   "hasta": 2024,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-120-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-121-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-121-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-122-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-122-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-123-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-124-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-124-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-125-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-125-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-125-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-126-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-126-2019",
+   "desde": 2019,
+   "hasta": 2019,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-127-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-128-2020",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-129-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-129-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-129-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-129-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-130-2015",
+   "desde": 2015,
+   "hasta": 2015,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-131-2025",
+   "desde": 2025,
+   "hasta": 2025,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-133-1998",
+   "desde": 1998,
+   "hasta": 1998,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-133-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-134-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-134-2023",
+   "desde": 2023,
+   "hasta": 2023,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-135-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-136-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-136-2024",
+   "desde": 2024,
+   "hasta": 2024,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-137-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-138-2024",
+   "desde": 2024,
+   "hasta": 2024,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-139-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-139-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-139-2018",
+   "desde": 2018,
+   "hasta": 2018,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-140-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-140-2012",
+   "desde": 2012,
+   "hasta": 2012,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-141-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-141-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-142-2023",
+   "desde": 2023,
+   "hasta": 2023,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-143-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-143-2012",
+   "desde": 2012,
+   "hasta": 2012,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-143-2018",
+   "desde": 2018,
+   "hasta": 2018,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-144-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-144-2022",
+   "desde": 2022,
+   "hasta": 2022,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-144-2023",
+   "desde": 2023,
+   "hasta": 2023,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-145-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-146-2015",
+   "desde": 2015,
+   "hasta": 2015,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-147-2011",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-147-2022",
+   "desde": 2022,
+   "hasta": 2022,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-148-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-148-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-148-2011",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-148-2019",
+   "desde": 2019,
+   "hasta": 2019,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-149-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-149-2012",
+   "desde": 2012,
+   "hasta": 2012,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-149-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-150-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-150-2015",
+   "desde": 2015,
+   "hasta": 2015,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-151-1998",
+   "desde": 1998,
+   "hasta": 1998,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-151-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-153-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-154-1998",
+   "desde": 1998,
+   "hasta": 1998,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-154-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-156-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-157-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-159-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-161-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-162-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-163-2018",
+   "desde": 2018,
+   "hasta": 2018,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-164-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-164-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-164-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-165-2015",
+   "desde": 2015,
+   "hasta": 2015,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-166-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-167-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-167-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-168-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-168-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-169-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-169-2012",
+   "desde": 2012,
+   "hasta": 2012,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-171-2018",
+   "desde": 2018,
+   "hasta": 2018,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-173-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-174-2024",
+   "desde": 2024,
+   "hasta": 2024,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-175-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-176-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-178-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-178-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-178-2012",
+   "desde": 2012,
+   "hasta": 2012,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-179-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-179-2011",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-179-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-180-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-182-2019",
+   "desde": 2019,
+   "hasta": 2019,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-184-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-184-2018",
+   "desde": 2018,
+   "hasta": 2018,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-185-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-185-2012",
+   "desde": 2012,
+   "hasta": 2012,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-187-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-187-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-188-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-189-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-190-1998",
+   "desde": 1998,
+   "hasta": 1998,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-190-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-190-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-190-2016",
+   "desde": 2016,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-191-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-192-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-192-2024",
+   "desde": 2024,
+   "hasta": 2024,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-193-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-193-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-193-2026",
+   "desde": 2026,
+   "hasta": 2026,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-195-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-197-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-197-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-197-2011",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-198-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-199-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-200-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-201-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-202-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-203-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-203-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-204-2015",
+   "desde": 2015,
+   "hasta": 2015,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-205-1998",
+   "desde": 1998,
+   "hasta": 1998,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-205-2020",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-206-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-207-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-207-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-208-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-211-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-212-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-212-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-213-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-216-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-217-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-217-2011",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-218-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-221-2023",
+   "desde": 2023,
+   "hasta": 2023,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-222-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-222-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-222-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-222-2019",
+   "desde": 2019,
+   "hasta": 2019,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-223-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-223-2019",
+   "desde": 2019,
+   "hasta": 2019,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-224-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-224-2024",
+   "desde": 2024,
+   "hasta": 2024,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-227-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-228-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-230-2015",
+   "desde": 2015,
+   "hasta": 2015,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-231-2015",
+   "desde": 2015,
+   "hasta": 2015,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-232-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-233-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-233-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-234-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-235-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-236-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-236-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-237-2020",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-238-2015",
+   "desde": 2015,
+   "hasta": 2015,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-238-2022",
+   "desde": 2022,
+   "hasta": 2022,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-240-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-241-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-241-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-243-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-244-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-244-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-244-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-245-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-245-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-246-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-247-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-247-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-247-2022",
+   "desde": 2022,
+   "hasta": 2022,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-249-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-249-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-251-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-251-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-252-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-253-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-254-2022",
+   "desde": 2022,
+   "hasta": 2022,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-255-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-257-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-257-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-258-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-258-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-260-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-260-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-260-2022",
+   "desde": 2022,
+   "hasta": 2022,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-261-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-261-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-263-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-265-2020",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-266-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-266-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-266-2024",
+   "desde": 2024,
+   "hasta": 2024,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-267-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-267-2020",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-268-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-269-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-269-2012",
+   "desde": 2012,
+   "hasta": 2012,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-271-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-272-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-272-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-272-2012",
+   "desde": 2012,
+   "hasta": 2012,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-272-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-273-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-274-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-274-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-275-2015",
+   "desde": 2015,
+   "hasta": 2015,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-275-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-277-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-277-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-278-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-278-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-279-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-280-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-280-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-280-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-280-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-281-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-281-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-281-2015",
+   "desde": 2015,
+   "hasta": 2015,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-281-2022",
+   "desde": 2022,
+   "hasta": 2022,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-282-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-283-2018",
+   "desde": 2018,
+   "hasta": 2018,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-285-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-286-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-287-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-287-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-288-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-288-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-288-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-290-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-290-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-291-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-292-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-292-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-292-2024",
+   "desde": 2024,
+   "hasta": 2024,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-294-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-294-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-294-2024",
+   "desde": 2024,
+   "hasta": 2024,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-295-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-295-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-295-2024",
+   "desde": 2024,
+   "hasta": 2024,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-296-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-296-2015",
+   "desde": 2015,
+   "hasta": 2015,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-297-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-300-2012",
+   "desde": 2012,
+   "hasta": 2012,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-301-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-301-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-302-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-302-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-302-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-303-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-305-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-305-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-305-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-307-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-307-2012",
+   "desde": 2012,
+   "hasta": 2012,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-307-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-308-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-308-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-309-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-309-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-313-2015",
+   "desde": 2015,
+   "hasta": 2015,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-314-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-315-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-316-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-316-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-318-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-320-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-321-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-321-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-323-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-325-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-326-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-326-2015",
+   "desde": 2015,
+   "hasta": 2015,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-328-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-328-2011",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-333-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-333-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-338-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-339-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-340-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-344-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-345-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-345-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-345-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-346-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-347-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-347-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-348-2015",
+   "desde": 2015,
+   "hasta": 2015,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-352-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-355-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-358-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-360-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-363-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-363-2019",
+   "desde": 2019,
+   "hasta": 2019,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-367-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-376-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-377-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-378-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-379-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-382-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-383-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-384-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-385-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-388-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-389-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-390-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-391-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-393-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-395-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-397-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-397-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-397-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-398-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-399-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-399-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-401-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-410-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-411-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-414-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-420-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-423-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-426-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-431-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-434-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-447-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-448-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-448-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-451-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-453-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-454-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-455-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-459-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-461-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-475-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "C-477-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-001-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-003-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-004-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-004-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-004-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-004-2012",
+   "desde": 2012,
+   "hasta": 2012,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-005-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-005-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-006-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-007-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-008-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-008-2011",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-009-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-009-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-009-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-009-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-010-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-011-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-011-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-011-2011",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-011-2023",
+   "desde": 2023,
+   "hasta": 2023,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-012-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-013-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-014-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-014-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-015-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-015-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-015-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-015-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-016-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-016-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-017-2015",
+   "desde": 2015,
+   "hasta": 2015,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-018-2016",
+   "desde": 2016,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-018-2020",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-019-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-020-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-021-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-021-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-022-1999",
+   "desde": 1999,
+   "hasta": 1999,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-022-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-022-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-022-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-022-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-022-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-022-2019",
+   "desde": 2019,
+   "hasta": 2019,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-022-2025",
+   "desde": 2025,
+   "hasta": 2025,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-024-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-024-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-025-2025",
+   "desde": 2025,
+   "hasta": 2025,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-026-2016",
+   "desde": 2016,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-027-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-029-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-029-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-030-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-030-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-032-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-032-2018",
+   "desde": 2018,
+   "hasta": 2018,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-033-2011",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-034-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-035-2019",
+   "desde": 2019,
+   "hasta": 2019,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-036-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-036-2023",
+   "desde": 2023,
+   "hasta": 2023,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-037-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-037-2016",
+   "desde": 2016,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-038-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-038-2026",
+   "desde": 2026,
+   "hasta": 2026,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-039-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-039-2012",
+   "desde": 2012,
+   "hasta": 2012,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-039-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-040-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-041-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-042-1998",
+   "desde": 1998,
+   "hasta": 1998,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-042-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-044-2012",
+   "desde": 2012,
+   "hasta": 2012,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-044-2022",
+   "desde": 2022,
+   "hasta": 2022,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-045-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-045-2025",
+   "desde": 2025,
+   "hasta": 2025,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-047-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-047-2022",
+   "desde": 2022,
+   "hasta": 2022,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-048-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-048-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-049-1999",
+   "desde": 1999,
+   "hasta": 1999,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-049-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-049-2024",
+   "desde": 2024,
+   "hasta": 2024,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-049-2025",
+   "desde": 2025,
+   "hasta": 2025,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-049-2026",
+   "desde": 2026,
+   "hasta": 2026,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-050-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-050-2024",
+   "desde": 2024,
+   "hasta": 2024,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-051-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-051-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-052-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-052-2020",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-053-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-054-1999",
+   "desde": 1999,
+   "hasta": 1999,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-054-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-056-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-056-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-056-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-057-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-057-2024",
+   "desde": 2024,
+   "hasta": 2024,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-058-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-059-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-059-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-060-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-061-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-061-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-061-2012",
+   "desde": 2012,
+   "hasta": 2012,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-061-2024",
+   "desde": 2024,
+   "hasta": 2024,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-062-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-062-2015",
+   "desde": 2015,
+   "hasta": 2015,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-062-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-064-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-066-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-066-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-068-2015",
+   "desde": 2015,
+   "hasta": 2015,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-069-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-069-2012",
+   "desde": 2012,
+   "hasta": 2012,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-070-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-072-2020",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-072-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-073-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-073-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-073-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-073-2023",
+   "desde": 2023,
+   "hasta": 2023,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-074-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-076-2016",
+   "desde": 2016,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-077-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-077-2013",
+   "desde": 2013,
+   "hasta": 2013,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-077-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-079-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-081-2012",
+   "desde": 2012,
+   "hasta": 2012,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-082-2018",
+   "desde": 2018,
+   "hasta": 2018,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-082-2025",
+   "desde": 2025,
+   "hasta": 2025,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-083-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-084-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-084-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-084-2018",
+   "desde": 2018,
+   "hasta": 2018,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-085-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-085-2019",
+   "desde": 2019,
+   "hasta": 2019,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-088-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-088-2015",
+   "desde": 2015,
+   "hasta": 2015,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-089-2020",
+   "desde": 2020,
+   "hasta": 2020,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-090-1999",
+   "desde": 1999,
+   "hasta": 1999,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-090-2011",
+   "desde": 2011,
+   "hasta": 2011,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-090-2012",
+   "desde": 2012,
+   "hasta": 2012,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-090-2022",
+   "desde": 2022,
+   "hasta": 2022,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-091-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-091-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-092-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-093-2016",
+   "desde": 2016,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-094-1999",
+   "desde": 1999,
+   "hasta": 1999,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-094-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-094-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-095-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-095-2018",
+   "desde": 2018,
+   "hasta": 2018,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-096-2016",
+   "desde": 2016,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-097-2019",
+   "desde": 2019,
+   "hasta": 2019,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-097-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-099-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-099-2023",
+   "desde": 2023,
+   "hasta": 2023,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-101-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-102-2022",
+   "desde": 2022,
+   "hasta": 2022,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-104-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-104-2010",
+   "desde": 2010,
+   "hasta": 2010,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-107-2000",
+   "desde": 2000,
+   "hasta": 2000,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-107-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-107-2018",
+   "desde": 2018,
+   "hasta": 2018,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-107-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-108-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-108-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-108-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-109-2009",
+   "desde": 2009,
+   "hasta": 2009,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-110-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-111-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-111-2018",
+   "desde": 2018,
+   "hasta": 2018,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-113-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-115-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-115-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-115-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-116-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-116-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-117-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-119-2008",
+   "desde": 2008,
+   "hasta": 2008,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-119-2015",
+   "desde": 2015,
+   "hasta": 2015,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-120-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-120-2025",
+   "desde": 2025,
+   "hasta": 2025,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-122-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-125-2015",
+   "desde": 2015,
+   "hasta": 2015,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-127-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-127-2026",
+   "desde": 2026,
+   "hasta": 2026,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-130-2007",
+   "desde": 2007,
+   "hasta": 2007,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-130-2015",
+   "desde": 2015,
+   "hasta": 2015,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-132-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-133-2021",
+   "desde": 2021,
+   "hasta": 2021,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-135-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-136-2023",
+   "desde": 2023,
+   "hasta": 2023,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-137-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-139-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-145-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-146-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-148-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-149-2006",
+   "desde": 2006,
+   "hasta": 2006,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-149-2024",
+   "desde": 2024,
+   "hasta": 2024,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-150-2014",
+   "desde": 2014,
+   "hasta": 2014,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-155-2017",
+   "desde": 2017,
+   "hasta": 2017,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-158-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-158-2016",
+   "desde": 2016,
+   "hasta": 2016,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-158-2019",
+   "desde": 2019,
+   "hasta": 2019,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-160-2003",
+   "desde": 2003,
+   "hasta": 2003,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-161-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-165-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-165-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-166-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-167-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-171-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-172-2002",
+   "desde": 2002,
+   "hasta": 2002,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-173-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-174-2005",
+   "desde": 2005,
+   "hasta": 2005,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-177-2004",
+   "desde": 2004,
+   "hasta": 2004,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-178-2001",
+   "desde": 2001,
+   "hasta": 2001,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
+  },
+  {
+   "q": "OJ-180-2024",
+   "desde": 2024,
+   "hasta": 2024,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal",
+   "por_numero": true
   }
  ],
- "corrida": 10,
+ "corrida": 11,
  "indices": [
   {
    "norma": "Ley 7794",
