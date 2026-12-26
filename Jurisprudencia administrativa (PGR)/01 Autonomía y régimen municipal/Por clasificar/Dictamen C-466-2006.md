@@ -8,6 +8,7 @@ materia: "Autonomía y régimen municipal"
 temas: "Código de Trabajo; Código Municipal; Concejo Municipal; alcalde municipal; municipalidad"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14252&param2=0"
 descargado: "2026-12-26"
+reconsiderado_por: "C-285-2011"
 ---
 # Dictamen C-466-2006
 

@@ -15,6 +15,7 @@ ratio: "Sostuvo que el artículo 19 de la Ley 3859 no autoriza por sí mismo a d
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Aclarada por el C-138-2009."
+reconsiderado_por: "C-138-2009"
 ---
 # Opinión jurídica OJ-009-2009
 

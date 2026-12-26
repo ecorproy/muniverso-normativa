@@ -14,7 +14,8 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El salario escolar municipal requiere reglamentarse y no se aplica al Alcalde ni a los vicealcaldes."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
-clasificacion_duda: "SINALEVI lo marca como reconsiderado de oficio en parte; no se identificó el dictamen que lo hizo. Comparar con el C-285-2018."
+clasificacion_duda: "SINALEVI lo marca como reconsiderado de oficio en parte; lo hizo el C-136-2017, según relata el C-249-2018 (salario escolar como componente salarial). Comparar con el C-285-2018."
+reconsiderado_por: "C-136-2017"
 ---
 # Dictamen C-121-2012
 

@@ -14,6 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Los centros agrícolas cantonales son asociaciones privadas y pagan el impuesto de construcciones con la misma tarifa que los demás."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
+reconsiderado_por: "C-029-2023"
 ---
 # Dictamen C-113-2010
 

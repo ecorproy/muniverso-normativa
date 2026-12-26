@@ -16,6 +16,7 @@ ratio: "Las áreas públicas de una urbanización pasan al dominio municipal cua
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "Reconsidera en parte el C-059-2002. Aclarado por el C-194-2017."
+reconsiderado_por: "C-194-2017"
 ---
 # Dictamen C-380-2003
 

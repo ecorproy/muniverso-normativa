@@ -8,6 +8,7 @@ materia: "Autonomía y régimen municipal"
 temas: "Código Municipal; corporación municipal; autonomía municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13784&param2=0"
 descargado: "2026-12-26"
+reconsiderado_por: "C-029-2023"
 ---
 # Dictamen C-110-2006
 

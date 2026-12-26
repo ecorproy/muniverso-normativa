@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**20.493 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**21.180 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -11,7 +11,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Leyes y decretos nacionales/** | 698 | Leyes, códigos, decretos ejecutivos y tratados, por materia (18 carpetas). Fuente: SINALEVI. |
 | **Leyes locales/** | 99 | Leyes de patentes, impuestos municipales y licencias de un cantón, por provincia y cantón. Fuente: SINALEVI. |
 | **Reglamentos municipales/** | 5.030 | Reglamentos de cada municipalidad y concejo municipal de distrito, por provincia y cantón; los de federaciones, UNGL e IFAM van en «Entes intermunicipales». Fuente: SINALEVI. |
-| **Jurisprudencia administrativa (PGR)/** | 3.834 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Dentro de ellas, los ya leídos están en la subcarpeta del punto jurídico que resolvieron, resumido en `ratio`; si otro dictamen los reconsideró, lo dice `reconsiderado_por`. `Índice por artículo del Código Municipal.md` ordena por artículo lo que la PGR ha dicho de la Ley 7794; `norma_posterior` avisa si la norma cambió después. Lo nuevo entra a «Por clasificar». Fuente: SINALEVI. |
+| **Jurisprudencia administrativa (PGR)/** | 4.521 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Dentro de ellas, los ya leídos están en la subcarpeta del punto jurídico que resolvieron, resumido en `ratio`; si otro dictamen los reconsideró, lo dice `reconsiderado_por`. `Índice por artículo del Código Municipal.md` ordena por artículo lo que la PGR ha dicho de la Ley 7794; `norma_posterior` avisa si la norma cambió después. Lo nuevo entra a «Por clasificar». Fuente: SINALEVI. |
 | **Criterios de la Contraloría (CGR)/** | 5.016 | Oficios y resoluciones de la Contraloría General de la República, todos en la carpeta del punto jurídico que resolvieron: la ficha lo resume en `ratio`, con el sentido de la decisión. Lo nuevo entra a «Criterios y pronunciamientos». Fuente: buscador de la CGR. |
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
 | **Jurisprudencia contencioso administrativa (TCA)/** | 2.526 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
@@ -75,29 +75,29 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ### Jurisprudencia administrativa (PGR)
 
-- 01 Autonomía y régimen municipal: 59
-- 02 Concejo Municipal: 273
-- 03 Alcaldía: 134
-- 04 Organización administrativa: 182
-- 05 Legalidad, reglamentos y procedimiento: 973
+- 01 Autonomía y régimen municipal: 375
+- 02 Concejo Municipal: 279
+- 03 Alcaldía: 140
+- 04 Organización administrativa: 201
+- 05 Legalidad, reglamentos y procedimiento: 1141
 - 06 Planificación y participación ciudadana: 4
-- 07 Presupuesto municipal: 80
-- 08 Tributación municipal: 348
-- 09 Contabilidad, tesorería y patrimonio: 138
-- 10 Contratación pública: 29
-- 11 Empleo público municipal: 452
-- 12 Servicios municipales: 48
-- 13 Gestión ambiental: 27
-- 14 Ordenamiento territorial y urbanismo: 202
-- 15 Infraestructura vial y obra pública: 103
-- 16 Catastro, valoración y bienes inmuebles: 51
-- 17 Licencias comerciales y desarrollo económico: 130
-- 18 Seguridad y gestión del riesgo: 34
-- 19 Desarrollo social, cultura y deporte: 122
-- 20 Control interno, probidad y transparencia: 86
+- 07 Presupuesto municipal: 84
+- 08 Tributación municipal: 360
+- 09 Contabilidad, tesorería y patrimonio: 149
+- 10 Contratación pública: 32
+- 11 Empleo público municipal: 483
+- 12 Servicios municipales: 52
+- 13 Gestión ambiental: 30
+- 14 Ordenamiento territorial y urbanismo: 236
+- 15 Infraestructura vial y obra pública: 115
+- 16 Catastro, valoración y bienes inmuebles: 54
+- 17 Licencias comerciales y desarrollo económico: 140
+- 18 Seguridad y gestión del riesgo: 38
+- 19 Desarrollo social, cultura y deporte: 129
+- 20 Control interno, probidad y transparencia: 91
 - 21 Gobierno digital y gestión documental: 19
-- 22 Empleo público (Ley Marco y Ley de Salarios): 259
-- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 71
+- 22 Empleo público (Ley Marco y Ley de Salarios): 276
+- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 83
 - 24 Ley 7789 (Empresa de Servicios Públicos de Heredia): 0
 - 25 Sector eléctrico: 10
 
