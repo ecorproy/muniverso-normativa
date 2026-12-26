@@ -14,6 +14,7 @@ sentido_del_dictamen: "Consulta inadmisible"
 ratio: "No se conoce si el presupuesto del comité de deportes puede financiar obras, por ser materia exclusiva de la Contraloría."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+norma_posterior: "La Ley 10626 (12 de diciembre de 2024) reformó los artículos del Código Municipal sobre los comités cantonales de deportes."
 ---
 # Dictamen C-105-2015
 

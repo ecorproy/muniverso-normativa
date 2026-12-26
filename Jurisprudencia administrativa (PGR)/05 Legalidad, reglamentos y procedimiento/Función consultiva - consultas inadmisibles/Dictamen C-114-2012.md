@@ -14,6 +14,7 @@ sentido_del_dictamen: "Consulta inadmisible"
 ratio: "No se conoce una consulta sobre el presupuesto del comité de deportes de Nandayure, por ser competencia de la Contraloría."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+norma_posterior: "La Ley 10626 (12 de diciembre de 2024) reformó los artículos del Código Municipal sobre los comités cantonales de deportes."
 ---
 # Dictamen C-114-2012
 

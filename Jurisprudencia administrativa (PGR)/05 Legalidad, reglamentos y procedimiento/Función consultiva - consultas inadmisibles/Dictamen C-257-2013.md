@@ -14,6 +14,7 @@ sentido_del_dictamen: "Consulta inadmisible"
 ratio: "No se conoce si el comité de deportes puede invertir en instalaciones de centros educativos, por ser materia de la Contraloría."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+norma_posterior: "La Ley 10626 (12 de diciembre de 2024) reformó los artículos del Código Municipal sobre los comités cantonales de deportes."
 ---
 # Dictamen C-257-2013
 

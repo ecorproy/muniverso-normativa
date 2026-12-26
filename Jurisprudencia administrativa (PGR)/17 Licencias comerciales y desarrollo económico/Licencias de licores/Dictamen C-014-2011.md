@@ -14,6 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Crear un distrito no permite al patentado escoger dónde explotar su licencia de licores, porque se otorgó según la población."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+norma_posterior: "La Ley 9047 (25 de junio de 2012) regula hoy la venta de bebidas con contenido alcohólico y derogó casi todos los artículos de la Ley 10, incluidos los de patentes y horarios."
 ---
 # Dictamen C-014-2011
 

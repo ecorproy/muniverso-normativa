@@ -14,6 +14,7 @@ sentido_del_dictamen: "Consulta inadmisible"
 ratio: "No se conoce la consulta sobre cómo calcular el tres por ciento del comité de deportes, por faltar el acuerdo del órgano y el criterio legal."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+norma_posterior: "La Ley 10626 (12 de diciembre de 2024) reformó los artículos del Código Municipal sobre los comités cantonales de deportes."
 ---
 # Dictamen C-057-2023
 

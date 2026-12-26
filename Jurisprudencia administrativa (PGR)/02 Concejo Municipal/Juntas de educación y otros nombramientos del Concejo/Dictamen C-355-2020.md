@@ -14,6 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El divorcio o la muerte del cónyuge extingue el parentesco por afinidad, y con él el impedimento para integrar la misma junta de educación."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+norma_posterior: "La Ley 10806 (13 de noviembre de 2025) reformó el artículo 13 inciso g) del Código Municipal y remite al procedimiento de la Ley 10631, cuyo artículo 5 mantiene el nombramiento con base en las ternas de los centros educativos (OJ-083-2025, OJ-164-2025)."
 ---
 # Dictamen C-355-2020
 
