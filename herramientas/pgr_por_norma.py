@@ -65,8 +65,15 @@ def leer_resultados(pg):
 TOPE = 1000  # cantidadResultados: SINALEVI devuelve como máximo esa cantidad, de 10 en 10 por página
 
 
-def busqueda(pg, q, anio, diag):
-    """Todos los resultados de una búsqueda: página 1 por dirección y las siguientes con clic en el paginador."""
+def es_numero(q, resultados):
+    """¿Está ya en los resultados el pronunciamiento cuyo número se busca (C-203-2002, OJ-173-2004)?"""
+    clase, n, anio = q.split("-")
+    return any(t[2][-4:] == anio and t[0].startswith("Opini") == (clase == "OJ") and (re.match(r"\d+", t[1].strip()) or [""])[0].zfill(3) == n for t, _ in resultados)
+
+
+def busqueda(pg, q, anio, diag, por_numero=False):
+    """Todos los resultados de una búsqueda: página 1 por dirección y las siguientes con clic en el paginador.
+    Con «por_numero» deja de pasar páginas en cuanto aparece el pronunciamiento buscado."""
     u = (f"https://sinalevi.go.cr/BusquedaSimple/Resultados?pagina=1&radioBtnGroup=2&opcionSelected=2&textBuscar={quote(q)}"
          f"&textAnnio={anio}&selectedBuscarEn=T&TipoNorma=&TipoPronunciamiento=&ClaseAsunto=&cantidadResultados={TOPE}")
     for intento in range(3):
@@ -82,7 +89,7 @@ def busqueda(pg, q, anio, diag):
             if not diag.get("paginador"):
                 diag["paginador"] = pg.evaluate("()=>{const p=document.querySelector('.pagination,.paginacion,.pager,nav ul');return p?p.outerHTML.slice(0,600):'(sin contenedor de paginación)'}")
             n = 2
-            while n <= TOPE // 10 + 1:
+            while n <= TOPE // 10 + 1 and not (por_numero and es_numero(q, todos)):
                 antes = {i for _, i in todos[-10:]}
                 if not pg.evaluate(PAGINADOR, n):
                     break
@@ -240,7 +247,7 @@ def main():
                 clave = f"{c['q']}|{anio}"
                 if clave in estado["busquedas"] or not tiempo():
                     continue
-                r, total_sinalevi, paginas = busqueda(pg, c["q"], anio, diag)
+                r, total_sinalevi, paginas = busqueda(pg, c["q"], anio, diag, c.get("por_numero", False))
                 time.sleep(3)
                 if r is None:
                     estado["busquedas"][clave] = "sin respuesta"
