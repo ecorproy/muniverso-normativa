@@ -1,3 +1,9 @@
+---
+numero: "Índice"
+nombre: "Índice por artículo del Código Municipal (Ley 7794)"
+materia: "municipal"
+temas: "Código Municipal; Ley 7794"
+---
 # Índice por artículo: Código Municipal (Ley 7794) en la jurisprudencia administrativa de la PGR
 
 Pronunciamientos que SINALEVI relaciona con cada artículo del Código Municipal, en su numeración actual (consulta del 2026-12-26). Se resumen los que aplican o interpretan el artículo; los demás van solo con su número.
