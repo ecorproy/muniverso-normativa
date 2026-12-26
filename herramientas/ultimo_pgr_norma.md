@@ -1,6 +1,6 @@
 # Dictámenes de la PGR por norma · 2026-12-26
 
-Inventario: 2761 dictámenes. Bajados nuevos: 431. Ya estaban: 541. Descartados (no citan la norma): 1634. Pendientes: 155.
+Inventario: 3899 dictámenes. Bajados nuevos: 1340. Ya estaban: 1010. Descartados (no citan la norma): 1549. Pendientes: 0.
 
 ## Búsquedas
 
@@ -432,6 +432,18 @@ Inventario: 2761 dictámenes. Bajados nuevos: 431. Ya estaban: 541. Descartados 
 - ley de patentes|1992: 0 resultados (0 dictámenes) en 1 página(s)
 - ley de patentes|1993: 1 resultados (1 dictámenes) en 1 página(s)
 - ley de patentes|1994: 0 resultados (0 dictámenes) en 1 página(s)
+- ley de patentes|1995: 1 resultados (1 dictámenes) en 1 página(s)
+- ley de patentes|1996: 0 resultados (0 dictámenes) en 1 página(s)
+- ley de patentes|1997: 1 resultados (1 dictámenes) en 1 página(s)
+- ley de patentes|1998: 1 resultados (1 dictámenes) en 1 página(s)
+- ley de patentes|1999: 3 resultados (3 dictámenes) en 1 página(s)
+- ley de patentes|2000: 5 resultados (5 dictámenes) en 1 página(s)
+- ley de patentes|2001: 2 resultados (2 dictámenes) en 1 página(s)
+- ley de patentes|2002: 3 resultados (3 dictámenes) en 1 página(s)
+- ley de patentes|2003: 2 resultados (2 dictámenes) en 1 página(s)
+- ley de patentes|2004: 1 resultados (1 dictámenes) en 1 página(s)
+- ley de patentes|2005: 4 resultados (4 dictámenes) en 1 página(s)
+- ley de patentes|2006: 5 resultados (5 dictámenes) en 1 página(s)
 - patente municipal|: 100 resultados (100 dictámenes) en 10 página(s)
 - patente municipal|1982: 0 resultados (0 dictámenes) en 1 página(s)
 - patente municipal|1983: 0 resultados (0 dictámenes) en 1 página(s)
