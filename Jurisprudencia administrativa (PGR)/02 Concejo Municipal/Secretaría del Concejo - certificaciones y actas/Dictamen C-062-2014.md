@@ -16,7 +16,8 @@ considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 marca_oficial: "Reconsiderado de oficio parcialmente"
 clasificacion_duda: "El encabezado oficial lo marca como «Reconsiderado de oficio parcialmente»; el dictamen posterior no consta en el acervo."
-norma_posterior: "La Ley 10714 (7 de mayo de 2025) limitó las certificaciones de la secretaría a los asuntos propios del Concejo; ver C-083-2026."
+reconsiderado_por: "C-234-2025"
+norma_posterior: "La Ley 10714 (7 de mayo de 2025) limitó las certificaciones de la secretaría a los asuntos propios del Concejo; ver C-234-2025 y C-083-2026."
 ---
 # Dictamen C-062-2014
 

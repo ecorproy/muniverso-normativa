@@ -16,6 +16,7 @@ ratio: "El comité cantonal de deportes no puede funcionar con un puesto vacante
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "El encabezado oficial lo marca como «Reconsiderado de oficio parcialmente»; el dictamen posterior no consta en el acervo. Inadmisible en lo relativo a contratación y fondos."
+reconsiderado_por: "C-234-2025"
 ---
 # Dictamen C-315-2015
 
