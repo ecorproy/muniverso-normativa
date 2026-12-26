@@ -17,6 +17,7 @@ página de la norma ([{"norma": "Ley 7794", "url": "..."}]); queda en el estado,
 import json
 import os
 import re
+import subprocess
 import time
 from datetime import date
 from urllib.parse import quote
@@ -170,6 +171,29 @@ def indice(pg, url):
     return {"paginas": paginas, "leido": date.today().isoformat(), "articulos": salida}
 
 
+def publicar(n):
+    """En GitHub Actions, sube la tanda bajada sin esperar al final: si la corrida se corta, no se pierde nada.
+    Sin detección de carpetas renombradas: si entretanto se clasificó «Por clasificar», Git mandaría lo nuevo a otra carpeta."""
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return
+    g = lambda *a: subprocess.run(["git", "-C", RAIZ, *a], capture_output=True, text=True)
+    g("config", "user.name", "Muniverso (dictámenes PGR)")
+    g("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
+    g("add", "-A", "Jurisprudencia administrativa (PGR)", "herramientas/pgr_norma_estado.json")
+    if g("diff", "--cached", "--quiet").returncode == 0:
+        return
+    g("commit", "-q", "-m", f"Dictámenes y opiniones jurídicas de la PGR: {n} textos bajados de SINALEVI")
+    for _ in range(3):
+        r = g("pull", "-q", "--rebase", "origin", "main")
+        if r.returncode:
+            g("rebase", "--abort")
+            print("  no se pudo combinar:", (r.stdout + r.stderr)[-300:], flush=True)
+        elif g("push", "-q", "origin", "HEAD:main").returncode == 0:
+            print(f"  tanda subida ({n})", flush=True)
+            return
+        time.sleep(15)
+
+
 def ya_en_biblioteca():
     vistos = set()
     for base, _, archivos in os.walk(PGR):
@@ -184,6 +208,8 @@ def main():
     pedido = json.load(open(PEDIDO, encoding="utf-8"))
     estado = json.load(open(ESTADO, encoding="utf-8")) if os.path.exists(ESTADO) else {"busquedas": {}, "inv": {}, "bajados": {}, "descartados": {}}
     hoy = date.today().year
+    if os.environ.get("GITHUB_ACTIONS"):
+        subprocess.run(["git", "-C", RAIZ, "config", "merge.directoryRenames", "false"])
     diag = {}
     from playwright.sync_api import sync_playwright
     with sync_playwright() as pw:
@@ -237,6 +263,7 @@ def main():
                 guardar(estado)
         # 2. Descarga
         exige = [re.compile(c["exige"], re.I) for c in pedido["consultas"]]
+        tanda = 0
         presentes = ya_en_biblioteca()
         carpeta = os.path.join(PGR, pedido["carpeta"], "Por clasificar")   # la carpeta definitiva es el punto jurídico resuelto: se decide al leerlo
         os.makedirs(carpeta, exist_ok=True)
@@ -277,6 +304,9 @@ def main():
             presentes.add(v["numero"])
             print(f"  bajado {v['numero']}", flush=True)
             guardar(estado)
+            tanda += 1
+            if tanda % 40 == 0:
+                publicar(tanda)
         nav.close()
     guardar(estado)
     faltan = [v["numero"] for i, v in estado["inv"].items() if i not in estado["bajados"] and i not in estado["descartados"]]
