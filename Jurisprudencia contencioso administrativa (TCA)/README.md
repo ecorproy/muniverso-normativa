@@ -5,11 +5,11 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 0 · actualizado 2026-12-26
+Total: 0 · actualizado 2026-12-27
 
 ## Sentencias ordenadas por ratio decidendi
 
-2537 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
+2548 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
 
 ### Acceso a la información pública (2)
 
@@ -2226,6 +2226,22 @@ Total: 0 · actualizado 2026-12-26
 | [TCA Sección III 7902-1998](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%207902-1998.md) | 1998-05-29 | Heredia | Sin lugar | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 5000-1996](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%205000-1996.md) | 1996-03-08 | Matina | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 4328-1995](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%204328-1995.md) | 1995-09-22 | Belén | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
+
+### Por clasificar (11)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 367-2026](Por%20clasificar/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20367-2026.md) | 2026-10-01 | Carrillo | Rechazo de plano |  |
+| [TCA 1634-2021](Por%20clasificar/TCA%201634-2021.md) | 2021-11-23 | San Pablo | Sin lugar (se rechaza o confirma) |  |
+| [TCA 22-2019](Por%20clasificar/TCA%2022-2019.md) | 2019-01-23 | Esparza | Otro |  |
+| [TCA Sección III 19-2019](Por%20clasificar/TCA%20Sección%20III%2019-2019.md) | 2019-01-22 | Curridabat | Mal elevado |  |
+| [TCA Sección II 20-2019](Por%20clasificar/TCA%20Sección%20II%2020-2019.md) | 2019-01-22 | Mora | Mal elevado |  |
+| [TCA Sección III 341-2016](Por%20clasificar/TCA%20Sección%20III%20341-2016.md) | 2016-07-28 | San José | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 553-2015](Por%20clasificar/TCA%20Sección%20III%20553-2015.md) | 2015-11-17 | Desamparados | Inadmisible |  |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 119-2015](Por%20clasificar/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20119-2015.md) | 2015-03-16 | Siquirres | Rechazo de plano |  |
+| [TCA Sección III 91-2015](Por%20clasificar/TCA%20Sección%20III%2091-2015.md) | 2015-03-10 | Santa Cruz | Con lugar (se acoge) |  |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 86-2015](Por%20clasificar/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2086-2015.md) | 2015-02-25 | Pococí | Rechazo de plano |  |
+| [TCA Sección III 209-2013](Por%20clasificar/TCA%20Sección%20III%20209-2013.md) | 2013-05-23 | Aserrí | Con lugar (se acoge) |  |
 
 ### Potestad disciplinaria en el empleo público (31)
 
