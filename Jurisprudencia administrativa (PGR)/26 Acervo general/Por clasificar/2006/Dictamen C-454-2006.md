@@ -1,0 +1,79 @@
+---
+numero: "C-454-2006"
+tipo: "Dictamen de la Procuraduría General de la República"
+fecha: "2006-11-10"
+consultante: "Roberto Amador Sibaja"
+institucion: "Instituto Nac de Innovación y Transferencia en Tecnología Agropecuaria"
+materia: "Acervo general de la PGR (por clasificar)"
+enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14245&param2=0"
+descargado: "2026-12-27"
+---
+# Dictamen C-454-2006
+
+Dictamen : 454 - del 10/11/2006
+
+C-454-2006
+
+10 de noviembre de 2006
+
+MBA Roberto Amador Sibaja
+
+Director Administrativo Financiero
+
+Instituto Nacional de Innovación y Transferencia
+
+en Tecnología Agropecuaria
+
+Presente
+
+Estimado señor:
+
+Con la aprobación de la señora Procuradora General de la República me es grato referirme a su oficio DAF-INTA-245-06 del 02 de noviembre del 2006, por medio del cual se solicita el criterio de la Procuraduría General de la República sobre los siguientes aspectos:
+
+“1) Es un órgano de máxima desconcentración adscrito a un Ministerio, órgano adscrito en el que funciona una Junta Directiva, con representación de diversos sectores de la sociedad:
+
+a)        Quién es el Superior Jerarca, la Junta Directiva o el Ministro o Viceministro?
+
+b)        Siendo la Junta Directiva, el Superior Jerarca del órgano adscrito, le corresponden las definiciones de políticas y directrices para la eficaz y eficiente funcionalidad en su administración de recursos físicos, financieros y de recursos humanos?
+
+c)         Siendo el Ministro del ramo, el Superior Jerarca, del órgano adscrito (y del Ministerio podría disponer de los recursos físicos, financieros y de recursos humanos para fortalecer la gestión Ministerial, en menoscabo del objetivo y operatividad del órgano adscrito?
+
+d)        Cómo se establecen las responsabilidades en uno y otros caso, ante eventuales omisiones, del bloque de legalidad, que todos los funcionarios públicos debemos observar?”.
+
+II.-       IMPOSIBILIDAD DE EJERCER LA FUNCIÓN CONSULTIVA EN EL ASUNTO PLANTEADO.
+
+En vista de que nuestra Ley Orgánica solo les otorga legitimación a los jerarcas de los  órganos y entes de la Administración Pública, tal y como ha sido la jurisprudencia administrativa del Órgano Asesor, no podemos abordar los asuntos que se nos plantean. Como es bien sabido, la función consultiva que el Ordenamiento Jurídico ha atribuido a la Procuraduría General de la República está sujeta al cumplimiento de una serie de requisitos que se derivan de la Ley N° 6815 del 27 de setiembre de 1982 y sus reformas. En este sentido, en el dictamen C-151-2002 de 12 de junio del año 2002 se elaboró sobre el tema de esos preceptos de orden legal lo siguiente:
+
+‘Conviene recordar, en primera instancia, varias disposiciones de la Ley Orgánica de la Procuraduría General de la República (Ley N° 6815 de 27 de setiembre de 1982 y sus reformas) que resultan atinentes al presente caso y que fijan los requisitos para que un órgano o institución de la Administración Pública requiera de nuestro criterio técnico-jurídico:
+
+‘Artículo 4.  Consultas:
+
+Los órganos de la Administración Pública, por medio de los jerarcas de los diferentes niveles administrativos, podrán consultar el criterio técnico-jurídico de la Procuraduría, debiendo, en cada caso, acompañar la opinión de la asesoría legal respectiva.
+
+La consulta será obligada para el Poder Central, cuando se trate de reclamaciones administrativas cuya resolución final pueda ocasionar considerables egresos, de acuerdo con la determinación que al efecto se hará en el reglamento.’ (Nota: Este numeral fue reformado por el inciso c del artículo 45 de la Ley n. 8292 de 31 de julio de 2002, Ley General de Control Interno).
+
+‘Artículo 5.  No obstante lo dispuesto en los artículos anteriores, no son consultables los asuntos propios de los órganos administrativos que posean una jurisdicción especial establecida por ley.’
+
+                                                           Las anteriores normas, en relación con el artículo 3 inciso b) de la misma Ley que indica que los dictámenes, pronunciamientos y asesoramiento que brinde la Procuraduría General se harán sobre ‘… cuestiones jurídicas…’, han permitido a la jurisprudencia administrativa emanada de este Órgano Asesor el establecimiento de los siguientes requisitos mínimos de admisibilidad, que han ser analizados previo al estudio de fondo de las solicitudes que nos presentan:
+
+* Que la consulta la formule el jerarca administrativo del respectivo órgano u institución pública.
+
+* Que se acompañe el criterio legal que sobre el tema en consulta tenga la respectiva asesoría jurídica del órgano u institución pública.  Dicho dictamen debe ser un estudio específico sobre las variables jurídicas que, en criterio del profesional correspondiente, tienen relación con la inquietud que se presenta a nuestra consideración.
+
+* Las consultas versan sobre “cuestiones jurídicas” en genérico, es decir, sin que pueda identificarse un caso concreto que esté en estudio o vaya a ser decidido por parte de la administración consultante.  Esto por cuanto estaríamos contraviniendo la naturaleza de órgano superior consultivo que nos confiere la ley, transformándonos en parte de la administración activa”.
+
+En el caso que nos ocupa, de conformidad con la Ley n.° 8149 de 05 de noviembre del 2001, Ley del Instituto Nacional de Innovación y Transferencia en Tecnología Agropecuaria, quienes tienen legitimación para consultar al Órgano Asesor son la Junta Directiva y el Director Ejecutivo, de conformidad con los numerales 7, 13 y 14 de ese cuerpo normativo, ya que son los jerarcas del órgano consultante.
+
+III.-     CONCLUSIÓN.
+
+En vista de que la consulta la presenta un funcionario que carece de legitimación para consultar, la Procuraduría General de la República no puede ejercer la función consultiva, por lo que su solicitud no será tramitada. Se ordena su archivo.
+
+De usted, con toda consideración y estima,
+
+Dr. Fernando Castillo Víquez
+
+Procurador Constitucional
+
+FCV/mvc
+
+ 
