@@ -1581,6 +1581,12 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección III 44-2011](Contratación%20pública%20-%20potestades%20del%20Concejo%20y%20la%20Alcaldía/TCA%20Sección%20III%2044-2011.md) | 2011-02-11 | Belén | Sin lugar | El Concejo puede no aprobar una contratación que juzga desmedida si hay personal y estudios para hacer el trabajo. |
 | [TCA Sección III 282-2008](Contratación%20pública%20-%20potestades%20del%20Concejo%20y%20la%20Alcaldía/TCA%20Sección%20III%20282-2008.md) | 2008-05-07 | Montes de Oro | Sin lugar | Sin una delegación expresa en la Alcaldía, la contratación compete al Concejo, que puede conocer antes el expediente. |
 
+### Cosa juzgada (1)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [TCA 678-2019](Cosa%20juzgada/TCA%20678-2019.md) | 2019-04-23 | Santa Cruz | Rechaza la defensa de cosa juzgada material | Lo que resuelve un juzgado de trabajo como jerarca impropio agota la vía administrativa y no produce cosa juzgada material en el proceso contencioso. |
+
 ### Costas del proceso (4)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
