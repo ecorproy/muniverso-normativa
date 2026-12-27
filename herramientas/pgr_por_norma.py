@@ -31,7 +31,7 @@ PGR = os.path.join(RAIZ, "Jurisprudencia administrativa (PGR)")
 LIMITE = float(os.environ.get("MINUTOS", "270")) * 60
 T0 = time.time()
 
-TARJETA = re.compile(r"\n\s*\d+\.\s+(Dictamen|Opinión Jurídica|Pronunciamiento[^:]*):\s*([^\n]+?)\s+del\s+(\d\d/\d\d/\d{4})\s*\n"
+TARJETA = re.compile(r"\n\s*\d+\.\s+([A-ZÁÉÍÓÚ][^:\n]{3,60}):\s*([^\n]+?)\s+del\s+(\d\d/\d\d/\d{4})\s*\n"
                      r"(?:Ver descriptores\s*\n)?\s*(?:Consultante:\s*([^\n]*)\n)?\s*(?:Institución:\s*([^\n]*)\n)?")
 IDS = "()=>[...document.querySelectorAll('[onclick]')].map(e=>e.getAttribute('onclick')).filter(s=>/obtenerTextoCompleto\\(\\d+,0\\)/.test(s)).map(s=>s.match(/\\d+/)[0])"
 
@@ -68,7 +68,7 @@ TOPE = 1000  # cantidadResultados: SINALEVI devuelve como máximo esa cantidad, 
 def es_numero(q, resultados):
     """¿Está ya en los resultados el pronunciamiento cuyo número se busca (C-203-2002, OJ-173-2004)?"""
     clase, n, anio = q.split("-")
-    return any(t[2][-4:] == anio and t[0].startswith("Opini") == (clase == "OJ") and (re.match(r"\d+", t[1].strip()) or [""])[0].zfill(3) == n for t, _ in resultados)
+    return any(t[2][-4:] == anio and (t[0] == "Dictamen" and clase == "C" or t[0].startswith("Opinión Jur") and clase == "OJ") and (re.match(r"\d+", t[1].strip()) or [""])[0].zfill(3) == n for t, _ in resultados)
 
 
 def busqueda(pg, q, anio, diag, por_numero=False):
@@ -237,10 +237,14 @@ def publicar(n):
         time.sleep(15)
 
 
+def clase_de(numero):
+    return {"OJ": "Opinión jurídica", "OL": "Opinión legal"}.get(numero.split("-")[0], "Dictamen")
+
+
 def general(estado, pedido, i, v, url, c):
     """Guarda en el acervo general un pronunciamiento que no cita la norma pedida, en una carpeta por año, sin clasificar todavía."""
     q = lambda s: str(s or "").replace('"', "'")
-    clase = "Opinión jurídica" if v["numero"].startswith("OJ") else "Dictamen"
+    clase = clase_de(v["numero"])
     carpeta = os.path.join(PGR, pedido["guardar_todo"], "Por clasificar", v["fecha"][-4:])
     os.makedirs(carpeta, exist_ok=True)
     fm = ["---", f'numero: "{v["numero"]}"', f'tipo: "{clase} de la Procuraduría General de la República"', f'fecha: "{iso(v["fecha"])}"', f'consultante: "{q(v["consultante"])}"',
@@ -254,7 +258,7 @@ def ya_en_biblioteca():
     vistos = set()
     for base, _, archivos in os.walk(PGR):
         for f in archivos:
-            m = re.match(r"(?:Dictamen|Opinión jurídica) ((?:C|OJ)-\d+-\d{4})\.md$", f)
+            m = re.match(r"(?:Dictamen|Opinión jurídica|Opinión legal) ((?:C|OJ|OL)-\d+-\d{4})\.md$", f)
             if m:
                 vistos.add(m.group(1))
     return vistos
@@ -302,15 +306,19 @@ def main():
                 else:
                     dict_n = 0
                     for (tipo, num, fecha, cons, inst), i in r:
-                        oj = tipo.startswith("Opini")
-                        if tipo != "Dictamen" and not (oj and pedido.get("opiniones")):
+                        sigla = {"Dictamen": "C", "Opinión Jurídica": "OJ", "Opinión Legal": "OL"}.get(tipo.strip())   # la opinión legal lleva numeración propia
+                        if not sigla:
+                            estado.setdefault("otros_tipos", {})[i] = [tipo, num, fecha]
                             continue
+                        if sigla != "C" and not pedido.get("opiniones"):
+                            continue
+                        oj = sigla != "C"
                         dict_n += 1
                         if not c.get("todos") or not estado["inv"].get(i, {}).get("norma"):   # lo ya examinado para esta norma no se baja otra vez
                             estado["descartados"].pop(i, None)
                         if i not in estado["inv"]:
                             num = re.match(r"\d+", num.strip()).group(0) if oj else num.strip().replace(" ", "")
-                            estado["inv"][i] = {"numero": f"{'OJ' if oj else 'C'}-{num.zfill(3)}-{fecha[-4:]}", "fecha": fecha, "consultante": cons.strip(),
+                            estado["inv"][i] = {"numero": f"{sigla}-{num.zfill(3)}-{fecha[-4:]}", "fecha": fecha, "consultante": cons.strip(),
                                                 "institucion": inst.strip(), "consultas": [] if c.get("todos") else [c["q"]]}
                         elif not c.get("todos") and c["q"] not in estado["inv"][i]["consultas"]:
                             estado["inv"][i]["consultas"].append(c["q"])
@@ -359,7 +367,7 @@ def main():
                 continue
             cuerpo = re.sub(r"\n{3,}", "\n\n", re.sub(r"[ \t\u00a0]+\n", "\n", c))
             q = lambda s: str(s or "").replace('"', "'")
-            clase = "Opinión jurídica" if v["numero"].startswith("OJ") else "Dictamen"
+            clase = clase_de(v["numero"])
             fm = ["---", f'numero: "{v["numero"]}"', f'tipo: "{clase} de la Procuraduría General de la República"', f'fecha: "{iso(v["fecha"])}"',
                   f'consultante: "{q(v["consultante"])}"', f'institucion: "{q(v["institucion"])}"', f'materia: "{pedido.get("materia_indice") if v.get("indice") or v.get("norma") else pedido["materia"]}"',
                   f'temas: "{q("; ".join(v["consultas"] or [v.get("indice", "")]))}"', f'enlace: "{url}"', f'descargado: "{date.today().isoformat()}"', "---", ""]

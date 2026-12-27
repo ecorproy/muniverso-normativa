@@ -22320,7 +22320,7 @@
    "norma": "Código Municipal"
   }
  ],
- "corrida": 13,
+ "corrida": 14,
  "indices": [
   {
    "norma": "Ley 7794",
@@ -22329,5 +22329,6 @@
   }
  ],
  "carpeta_indice": "01 Autonomía y régimen municipal",
- "materia_indice": "Autonomía y régimen municipal"
+ "materia_indice": "Autonomía y régimen municipal",
+ "guardar_todo": "26 Acervo general"
 }
