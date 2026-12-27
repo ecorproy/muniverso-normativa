@@ -9,7 +9,7 @@ Total: 0 · actualizado 2026-12-27
 
 ## Sentencias ordenadas por ratio decidendi
 
-2548 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
+2562 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
 
 ### Acceso a la información pública (2)
 
@@ -2231,6 +2231,25 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección III 7902-1998](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%207902-1998.md) | 1998-05-29 | Heredia | Sin lugar | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 5000-1996](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%205000-1996.md) | 1996-03-08 | Matina | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 4328-1995](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%204328-1995.md) | 1995-09-22 | Belén | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
+
+### Por clasificar (14)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [TCA 10193-2025](Por%20clasificar/TCA%2010193-2025.md) | 2025-10-28 | Desamparados | Otro |  |
+| [TCA 9972-2025](Por%20clasificar/TCA%209972-2025.md) | 2025-10-20 | San Ramón | Otro |  |
+| [TCA 678-2019](Por%20clasificar/TCA%20678-2019.md) | 2019-04-23 | Santa Cruz | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 25-2016](Por%20clasificar/TCA%20Sección%20III%2025-2016.md) | 2016-01-26 | San José | Inadmisible |  |
+| [TCA Sección III 135-2015](Por%20clasificar/TCA%20Sección%20III%20135-2015.md) | 2015-03-23 | Alajuela | Con lugar (se acoge) |  |
+| [TCA Sección III 426-2014](Por%20clasificar/TCA%20Sección%20III%20426-2014.md) | 2014-09-09 | Nicoya | Con lugar (se acoge) |  |
+| [TCA Sección III 399-2014](Por%20clasificar/TCA%20Sección%20III%20399-2014.md) | 2014-08-28 | Osa | Con lugar (se acoge) |  |
+| [TCA Sección III 300-2014](Por%20clasificar/TCA%20Sección%20III%20300-2014.md) | 2014-06-30 | Oreamuno | Con lugar (se acoge) |  |
+| [TCA Sección III 243-2014](Por%20clasificar/TCA%20Sección%20III%20243-2014.md) | 2014-05-21 | Goicoechea | Con lugar (se acoge) |  |
+| [TCA Sección III 242-2014](Por%20clasificar/TCA%20Sección%20III%20242-2014.md) | 2014-05-21 | Santo Domingo | Con lugar (se acoge) |  |
+| [TCA Sección III 216-2014](Por%20clasificar/TCA%20Sección%20III%20216-2014.md) | 2014-04-30 | San Isidro | Otro |  |
+| [TCA Sección III 546-2013](Por%20clasificar/TCA%20Sección%20III%20546-2013.md) | 2013-12-19 | Desamparados | Con lugar (se acoge) |  |
+| [TCA Sección III 532-2013](Por%20clasificar/TCA%20Sección%20III%20532-2013.md) | 2013-12-11 | Curridabat | Inadmisible |  |
+| [TCA Sección III 404-2013](Por%20clasificar/TCA%20Sección%20III%20404-2013.md) | 2013-10-13 | San José | Otro |  |
 
 ### Potestad disciplinaria en el empleo público (31)
 
