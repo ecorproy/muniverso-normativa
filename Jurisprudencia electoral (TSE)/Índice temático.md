@@ -6,13 +6,13 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Tema | Documentos |
 |---|---|
 | Credenciales y cargos de elección popular | 385 |
-| Concejo Municipal | 282 |
-| Alcaldía | 149 |
-| Control interno, probidad y transparencia | 106 |
-| Partidos y procesos internos | 95 |
+| Concejo Municipal | 286 |
+| Alcaldía | 152 |
+| Control interno, probidad y transparencia | 104 |
+| Partidos y procesos internos | 94 |
 | Paridad y participación política | 83 |
 | Amparo electoral y derechos políticos | 49 |
-| Empleo público municipal | 38 |
+| Empleo público municipal | 32 |
 | Legalidad, reglamentos y procedimiento | 29 |
 | Contratación pública | 14 |
 | Ordenamiento territorial y urbanismo | 14 |
@@ -22,7 +22,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 | Veda publicitaria y beligerancia | 7 |
 | Organización administrativa | 6 |
 | Violencia política | 5 |
-| Desarrollo social, cultura y deporte | 3 |
+| Desarrollo social, cultura y deporte | 2 |
 | Tributación municipal | 2 |
 | Gobierno digital y gestión documental | 2 |
 | Catastro, valoración y bienes inmuebles | 2 |
@@ -418,7 +418,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0006-M-2001](Cancelación%20de%20credenciales%20-%20requisitos%20y%20trámite%20de%20la%20gestión/Resolución%20TSE%200006-M-2001.md)
 - [Resolución TSE 0001-M-2001](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%200001-M-2001.md)
 
-## Concejo Municipal (282)
+## Concejo Municipal (286)
 
 - [Resolución TSE 9789-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%209789-M-2026.md)
 - [Resolución TSE 9188-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%209188-M-2026.md)
@@ -490,6 +490,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 4862-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%204862-M-2026.md)
 - [Resolución TSE 4822-M-2019](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%204822-M-2019.md)
 - [Resolución TSE 4814-E1-2025](Consultas%20populares%20municipales/Resolución%20TSE%204814-E1-2025.md)
+- [Resolución TSE 4810-E1-2025](Partidos%20políticos%20-%20asambleas%20y%20procesos%20internos/Resolución%20TSE%204810-E1-2025.md)
 - [Resolución TSE 4801-M-2019](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%204801-M-2019.md)
 - [Resolución TSE 4760-M-2013](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%204760-M-2013.md)
 - [Resolución TSE 4682-M-2013](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%204682-M-2013.md)
@@ -568,6 +569,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 2388-M-2018](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%202388-M-2018.md)
 - [Resolución TSE 2388-M-2011](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%202388-M-2011.md)
 - [Resolución TSE 2356-M-2026](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%202356-M-2026.md)
+- [Resolución TSE 2354-M-2009](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%202354-M-2009.md)
 - [Resolución TSE 2324-M-2006](Suspensión%20del%20alcalde%20-%20ejecución%20de%20la%20sanción/Resolución%20TSE%202324-M-2006.md)
 - [Resolución TSE 2320-M-2006](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202320-M-2006.md)
 - [Resolución TSE 2297-1999](Cancelación%20de%20credenciales%20-%20zona%20marítimo%20terrestre/Resolución%20TSE%202297-1999.md)
@@ -590,6 +592,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 2125-M-2011](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202125-M-2011.md)
 - [Resolución TSE 2120-M-SE-2017](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%202120-M-SE-2017.md)
 - [Resolución TSE 2079-M-2011](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202079-M-2011.md)
+- [Resolución TSE 2033-M-2016](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%202033-M-2016.md)
 - [Resolución TSE 2027-M-2006](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%202027-M-2006.md)
 - [Resolución TSE 2026-1999](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%202026-1999.md)
 - [Resolución TSE 2014-M-2002](Falta%20de%20interés%20actual/Resolución%20TSE%202014-M-2002.md)
@@ -648,6 +651,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 1149-M-2008](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%201149-M-2008.md)
 - [Resolución TSE 1133-M-2001](Cancelación%20de%20credenciales%20-%20cambio%20de%20domicilio/Resolución%20TSE%201133-M-2001.md)
 - [Resolución TSE 1047-M-2012](Plebiscito%20revocatorio%20de%20mandato/Resolución%20TSE%201047-M-2012.md)
+- [Resolución TSE 1034-M-2005](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%201034-M-2005.md)
 - [Resolución TSE 10154-E3-2023](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%2010154-E3-2023.md)
 - [Resolución TSE 1011-M-2007](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%201011-M-2007.md)
 - [Resolución TSE 10008-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%2010008-M-2026.md)
@@ -703,7 +707,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0006-M-2001](Cancelación%20de%20credenciales%20-%20requisitos%20y%20trámite%20de%20la%20gestión/Resolución%20TSE%200006-M-2001.md)
 - [Resolución TSE 0001-M-2001](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%200001-M-2001.md)
 
-## Alcaldía (149)
+## Alcaldía (152)
 
 - [Resolución TSE 9746-E1-2026](Alcaldía%20-%20ausencias%20y%20sustitución/Resolución%20TSE%209746-E1-2026.md)
 - [Resolución TSE 9049-E1-2019](Debates%20electorales%20y%20acceso%20a%20los%20medios/Resolución%20TSE%209049-E1-2019.md)
@@ -746,6 +750,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 4018-M-2019](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%204018-M-2019.md)
 - [Resolución TSE 3951-M-2012](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%203951-M-2012.md)
 - [Resolución TSE 3907-M-2009](Suspensión%20del%20alcalde%20-%20ejecución%20de%20la%20sanción/Resolución%20TSE%203907-M-2009.md)
+- [Resolución TSE 3896-M-2008](Cancelación%20de%20credenciales%20-%20inhabilitación%20y%20condena%20penal/Resolución%20TSE%203896-M-2008.md)
 - [Resolución TSE 3803-E1-2017](Vicealcaldía%20-%20funciones%20y%20ejercicio%20del%20cargo/Resolución%20TSE%203803-E1-2017.md)
 - [Resolución TSE 3775-M-2026](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%203775-M-2026.md)
 - [Resolución TSE 3769-M-2009](Suspensión%20del%20alcalde%20-%20ejecución%20de%20la%20sanción/Resolución%20TSE%203769-M-2009.md)
@@ -790,6 +795,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 2144-M-SE-2026](Cancelación%20de%20credenciales%20-%20ausencias%20injustificadas/Resolución%20TSE%202144-M-SE-2026.md)
 - [Resolución TSE 2120-M-SE-2017](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%202120-M-SE-2017.md)
 - [Resolución TSE 2103-M-2018](Cancelación%20de%20credenciales%20-%20inhabilitación%20y%20condena%20penal/Resolución%20TSE%202103-M-2018.md)
+- [Resolución TSE 2100-M-SE-2018](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%202100-M-SE-2018.md)
 - [Resolución TSE 2012-E-2002](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%202012-E-2002.md)
 - [Resolución TSE 1940-E8-2017](Opinión%20consultiva%20-%20admisibilidad/Resolución%20TSE%201940-E8-2017.md)
 - [Resolución TSE 1896-M-2006](Falta%20de%20interés%20actual/Resolución%20TSE%201896-M-2006.md)
@@ -835,6 +841,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0566-E-2005](Alcaldía%20-%20ausencias%20y%20sustitución/Resolución%20TSE%200566-E-2005.md)
 - [Resolución TSE 0551-M-SE-2026](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%200551-M-SE-2026.md)
 - [Resolución TSE 0550-M-SE-2026](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%200550-M-SE-2026.md)
+- [Resolución TSE 0546-M-SE-2026](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%200546-M-SE-2026.md)
 - [Resolución TSE 0509-E1-2025](Vicealcaldía%20-%20funciones%20y%20ejercicio%20del%20cargo/Resolución%20TSE%200509-E1-2025.md)
 - [Resolución TSE 0467-M-2007](Falta%20de%20interés%20actual/Resolución%20TSE%200467-M-2007.md)
 - [Resolución TSE 0452-M-2005](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%200452-M-2005.md)
@@ -855,7 +862,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0025-E1-2009](Alcaldía%20-%20ausencias%20y%20sustitución/Resolución%20TSE%200025-E1-2009.md)
 - [Resolución TSE 0006-M-2001](Cancelación%20de%20credenciales%20-%20requisitos%20y%20trámite%20de%20la%20gestión/Resolución%20TSE%200006-M-2001.md)
 
-## Control interno, probidad y transparencia (106)
+## Control interno, probidad y transparencia (104)
 
 - [Resolución TSE 8370-M-2018](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%208370-M-2018.md)
 - [Resolución TSE 8197-M-2015](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%208197-M-2015.md)
@@ -895,7 +902,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 2629-1999](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%202629-1999.md)
 - [Resolución TSE 2616-M-2005](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%202616-M-2005.md)
 - [Resolución TSE 2604-M-2008](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%202604-M-2008.md)
-- [Resolución TSE 2589-1999](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%202589-1999.md)
 - [Resolución TSE 2555-M-2005](Suspensión%20del%20alcalde%20-%20ejecución%20de%20la%20sanción/Resolución%20TSE%202555-M-2005.md)
 - [Resolución TSE 2540-M-SE-2019](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%202540-M-SE-2019.md)
 - [Resolución TSE 2521-M-2006](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%202521-M-2006.md)
@@ -910,7 +916,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 2254-M-SE-2019](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%202254-M-SE-2019.md)
 - [Resolución TSE 2253-E6-2011](Cancelación%20de%20credenciales%20-%20incompatibilidad%20entre%20cargos/Resolución%20TSE%202253-E6-2011.md)
 - [Resolución TSE 2248-M-2005](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%202248-M-2005.md)
-- [Resolución TSE 2204-M-2008](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%202204-M-2008.md)
 - [Resolución TSE 2199-M-2005](Recursos%20contra%20las%20resoluciones%20del%20Tribunal/Resolución%20TSE%202199-M-2005.md)
 - [Resolución TSE 2191-M-2009](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%202191-M-2009.md)
 - [Resolución TSE 2157-M-2005](Suspensión%20del%20alcalde%20-%20ejecución%20de%20la%20sanción/Resolución%20TSE%202157-M-2005.md)
@@ -964,7 +969,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0060-M-2007](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%200060-M-2007.md)
 - [Resolución TSE 0006-M-2001](Cancelación%20de%20credenciales%20-%20requisitos%20y%20trámite%20de%20la%20gestión/Resolución%20TSE%200006-M-2001.md)
 
-## Partidos y procesos internos (95)
+## Partidos y procesos internos (94)
 
 - [Resolución TSE 9538-E3-2023](Paridad%20de%20género%20-%20paridad%20horizontal/Resolución%20TSE%209538-E3-2023.md)
 - [Resolución TSE 8960-E3-2019](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%208960-E3-2019.md)
@@ -1055,7 +1060,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 1011-M-2007](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%201011-M-2007.md)
 - [Resolución TSE 10020-E3-2023](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%2010020-E3-2023.md)
 - [Resolución TSE 10019-E3-2023](Paridad%20de%20género%20-%20alternancia%20y%20reacomodo%20de%20nóminas/Resolución%20TSE%2010019-E3-2023.md)
-- [Resolución TSE 10014-E3-2023](Paridad%20de%20género%20-%20alternancia%20y%20reacomodo%20de%20nóminas/Resolución%20TSE%2010014-E3-2023.md)
 - [Resolución TSE 10011-E3-2023](Paridad%20de%20género%20-%20alternancia%20y%20reacomodo%20de%20nóminas/Resolución%20TSE%2010011-E3-2023.md)
 - [Resolución TSE 10008-E3-2023](Inscripción%20de%20candidaturas%20-%20requisitos%20y%20plazos/Resolución%20TSE%2010008-E3-2023.md)
 - [Resolución TSE 0474-M-2005](Cancelación%20de%20credenciales%20-%20renuncia/Resolución%20TSE%200474-M-2005.md)
@@ -1200,25 +1204,20 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 0437-E1-2023](Violencia%20política%20contra%20las%20mujeres/Resolución%20TSE%200437-E1-2023.md)
 - [Resolución TSE 0025-E1-2009](Alcaldía%20-%20ausencias%20y%20sustitución/Resolución%20TSE%200025-E1-2009.md)
 
-## Empleo público municipal (38)
+## Empleo público municipal (32)
 
 - [Resolución TSE 9629-E3-2026](Paridad%20de%20género%20-%20estructuras%20y%20asambleas%20de%20los%20partidos/Resolución%20TSE%209629-E3-2026.md)
 - [Resolución TSE 8370-M-2018](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%208370-M-2018.md)
 - [Resolución TSE 8197-M-2015](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%208197-M-2015.md)
 - [Resolución TSE 8184-M-2011](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%208184-M-2011.md)
 - [Resolución TSE 7264-M-SE-2024](Falta%20de%20interés%20actual/Resolución%20TSE%207264-M-SE-2024.md)
-- [Resolución TSE 6673-M-2011](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%206673-M-2011.md)
-- [Resolución TSE 6259-M-SE-2017](Cancelación%20de%20credenciales%20-%20incompatibilidad%20entre%20cargos/Resolución%20TSE%206259-M-SE-2017.md)
 - [Resolución TSE 5984-M-SE-2023](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%205984-M-SE-2023.md)
 - [Resolución TSE 5708-M-SE-2026](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%205708-M-SE-2026.md)
 - [Resolución TSE 5415-M-2012](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%205415-M-2012.md)
 - [Resolución TSE 5066-E3-2021](Paridad%20de%20género%20-%20estructuras%20y%20asambleas%20de%20los%20partidos/Resolución%20TSE%205066-E3-2021.md)
 - [Resolución TSE 4917-E3-2021](Partidos%20políticos%20-%20asambleas%20y%20procesos%20internos/Resolución%20TSE%204917-E3-2021.md)
-- [Resolución TSE 4578-M-SE-2017](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%204578-M-SE-2017.md)
 - [Resolución TSE 4497-E1-2018](Vicealcaldía%20-%20funciones%20y%20ejercicio%20del%20cargo/Resolución%20TSE%204497-E1-2018.md)
-- [Resolución TSE 4335-M-SE-2018](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%204335-M-SE-2018.md)
 - [Resolución TSE 4262-M-SE-2025](Falta%20de%20interés%20actual/Resolución%20TSE%204262-M-SE-2025.md)
-- [Resolución TSE 3896-M-2008](Cancelación%20de%20credenciales%20-%20inhabilitación%20y%20condena%20penal/Resolución%20TSE%203896-M-2008.md)
 - [Resolución TSE 3544-M-2008](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%203544-M-2008.md)
 - [Resolución TSE 3509-M-2007](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%203509-M-2007.md)
 - [Resolución TSE 3412-M-2010](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%203412-M-2010.md)
@@ -1233,7 +1232,6 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 1149-M-2008](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%201149-M-2008.md)
 - [Resolución TSE 1114-M-2009](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%201114-M-2009.md)
 - [Resolución TSE 0856-M-2005](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%200856-M-2005.md)
-- [Resolución TSE 0854-M-SE-2018](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%200854-M-SE-2018.md)
 - [Resolución TSE 0734-M-2005](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%200734-M-2005.md)
 - [Resolución TSE 0715-M-2005](Cancelación%20de%20credenciales%20-%20causales%20taxativas%20y%20competencia%20del%20Tribunal/Resolución%20TSE%200715-M-2005.md)
 - [Resolución TSE 0713-M-2008](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%200713-M-2008.md)
@@ -1371,9 +1369,8 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 - [Resolución TSE 10468-E1-2026](Amparo%20electoral%20-%20admisibilidad%20y%20alcance/Resolución%20TSE%2010468-E1-2026.md)
 - [Resolución TSE 0437-E1-2023](Violencia%20política%20contra%20las%20mujeres/Resolución%20TSE%200437-E1-2023.md)
 
-## Desarrollo social, cultura y deporte (3)
+## Desarrollo social, cultura y deporte (2)
 
-- [Resolución TSE 4579-M-SE-2017](Cancelación%20de%20credenciales%20-%20intervención%20previa%20de%20la%20Contraloría/Resolución%20TSE%204579-M-SE-2017.md)
 - [Resolución TSE 1681-M-2011](Cancelación%20de%20credenciales%20-%20incompatibilidad%20entre%20cargos/Resolución%20TSE%201681-M-2011.md)
 - [Resolución TSE 0185-M-2007](Cancelación%20de%20credenciales%20-%20faltas%20contra%20la%20Hacienda%20Pública/Resolución%20TSE%200185-M-2007.md)
 
