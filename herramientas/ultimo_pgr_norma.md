@@ -1,38 +1,38 @@
 # Dictámenes de la PGR por norma · 2026-12-27
 
-Inventario: 12136 dictámenes. Bajados nuevos: 2057. Ya estaban: 1884. Descartados (no citan la norma): 7248. Pendientes: 947.
+Inventario: 15366 dictámenes. Bajados nuevos: 2072. Ya estaban: 2408. Descartados (no citan la norma): 10886. Pendientes: 0.
 
 ## Búsquedas
 
-- (todos)|1998: 250 resultados (250 dictámenes) en 25 página(s) · INCOMPLETO: SINALEVI anuncia 391
-- (todos)|1999: 351 resultados (351 dictámenes) en 35 página(s) · INCOMPLETO: SINALEVI anuncia 411
+- (todos)|1998: 391 resultados (391 dictámenes) en 40 página(s)
+- (todos)|1999: 411 resultados (411 dictámenes) en 42 página(s)
 - (todos)|2000: 458 resultados (458 dictámenes) en 46 página(s)
-- (todos)|2001: 10 resultados (10 dictámenes) en 1 página(s) · INCOMPLETO: SINALEVI anuncia 559
-- (todos)|2002: 61 resultados (61 dictámenes) en 6 página(s) · INCOMPLETO: SINALEVI anuncia 536
-- (todos)|2003: 40 resultados (40 dictámenes) en 4 página(s) · INCOMPLETO: SINALEVI anuncia 672
-- (todos)|2004: 280 resultados (280 dictámenes) en 28 página(s) · INCOMPLETO: SINALEVI anuncia 568
+- (todos)|2001: 558 resultados (558 dictámenes) en 56 página(s)
+- (todos)|2002: 536 resultados (536 dictámenes) en 54 página(s)
+- (todos)|2003: 672 resultados (672 dictámenes) en 68 página(s)
+- (todos)|2004: 568 resultados (568 dictámenes) en 57 página(s)
 - (todos)|2005: 655 resultados (655 dictámenes) en 66 página(s)
 - (todos)|2006: 687 resultados (687 dictámenes) en 69 página(s)
 - (todos)|2007: 612 resultados (612 dictámenes) en 62 página(s)
-- (todos)|2008: 510 resultados (510 dictámenes) en 51 página(s) · INCOMPLETO: SINALEVI anuncia 587
-- (todos)|2009: 250 resultados (250 dictámenes) en 25 página(s) · INCOMPLETO: SINALEVI anuncia 479
-- (todos)|2010: 122 resultados (122 dictámenes) en 12 página(s) · INCOMPLETO: SINALEVI anuncia 395
-- (todos)|2011: 111 resultados (111 dictámenes) en 11 página(s) · INCOMPLETO: SINALEVI anuncia 437
-- (todos)|2012: 310 resultados (310 dictámenes) en 31 página(s) · INCOMPLETO: SINALEVI anuncia 417
-- (todos)|2013: 132 resultados (132 dictámenes) en 13 página(s) · INCOMPLETO: SINALEVI anuncia 414
-- (todos)|2014: 210 resultados (210 dictámenes) en 21 página(s) · INCOMPLETO: SINALEVI anuncia 675
-- (todos)|2015: 81 resultados (81 dictámenes) en 8 página(s) · INCOMPLETO: SINALEVI anuncia 521
-- (todos)|2016: 130 resultados (130 dictámenes) en 13 página(s) · INCOMPLETO: SINALEVI anuncia 457
-- (todos)|2017: 221 resultados (221 dictámenes) en 22 página(s) · INCOMPLETO: SINALEVI anuncia 492
-- (todos)|2018: 120 resultados (120 dictámenes) en 12 página(s) · INCOMPLETO: SINALEVI anuncia 476
-- (todos)|2019: 130 resultados (130 dictámenes) en 13 página(s) · INCOMPLETO: SINALEVI anuncia 551
-- (todos)|2020: 101 resultados (101 dictámenes) en 10 página(s) · INCOMPLETO: SINALEVI anuncia 678
-- (todos)|2021: 421 resultados (421 dictámenes) en 42 página(s) · INCOMPLETO: SINALEVI anuncia 591
-- (todos)|2022: 310 resultados (310 dictámenes) en 31 página(s) · INCOMPLETO: SINALEVI anuncia 496
+- (todos)|2008: 587 resultados (587 dictámenes) en 59 página(s)
+- (todos)|2009: 479 resultados (479 dictámenes) en 48 página(s)
+- (todos)|2010: 395 resultados (395 dictámenes) en 40 página(s)
+- (todos)|2011: 437 resultados (437 dictámenes) en 44 página(s)
+- (todos)|2012: 417 resultados (417 dictámenes) en 42 página(s)
+- (todos)|2013: 414 resultados (414 dictámenes) en 42 página(s)
+- (todos)|2014: 675 resultados (675 dictámenes) en 68 página(s)
+- (todos)|2015: 521 resultados (521 dictámenes) en 53 página(s)
+- (todos)|2016: 457 resultados (457 dictámenes) en 46 página(s)
+- (todos)|2017: 492 resultados (492 dictámenes) en 50 página(s)
+- (todos)|2018: 476 resultados (476 dictámenes) en 48 página(s)
+- (todos)|2019: 551 resultados (551 dictámenes) en 56 página(s)
+- (todos)|2020: 678 resultados (678 dictámenes) en 68 página(s)
+- (todos)|2021: 591 resultados (591 dictámenes) en 60 página(s)
+- (todos)|2022: 496 resultados (496 dictámenes) en 50 página(s)
 - (todos)|2023: 409 resultados (409 dictámenes) en 41 página(s)
-- (todos)|2024: 440 resultados (440 dictámenes) en 44 página(s) · INCOMPLETO: SINALEVI anuncia 487
-- (todos)|2025: 62 resultados (62 dictámenes) en 6 página(s) · INCOMPLETO: SINALEVI anuncia 477
-- (todos)|2026: 160 resultados (160 dictámenes) en 16 página(s) · INCOMPLETO: SINALEVI anuncia 355
+- (todos)|2024: 487 resultados (487 dictámenes) en 49 página(s)
+- (todos)|2025: 477 resultados (477 dictámenes) en 48 página(s)
+- (todos)|2026: 355 resultados (355 dictámenes) en 36 página(s)
 - 10159|2022: 8 resultados (3 dictámenes) en 1 página(s)
 - 10159|2023: 16 resultados (14 dictámenes) en 2 página(s)
 - 10159|2024: 50 resultados (43 dictámenes) en 5 página(s)
@@ -2678,7 +2678,7 @@ Inventario: 12136 dictámenes. Bajados nuevos: 2057. Ya estaban: 1884. Descartad
 - OJ-022-1999|1999: 1 resultados (1 dictámenes) en 1 página(s)
 - OJ-022-2001|2001: 2 resultados (2 dictámenes) en 1 página(s)
 - OJ-022-2002|2002: 1 resultados (1 dictámenes) en 1 página(s)
-- OJ-022-2003|2003: sin respuesta
+- OJ-022-2003|2003: 1 resultados (1 dictámenes) en 1 página(s)
 - OJ-022-2008|2008: 1 resultados (1 dictámenes) en 1 página(s)
 - OJ-022-2010|2010: 1 resultados (1 dictámenes) en 1 página(s)
 - OJ-022-2017|2017: 1 resultados (1 dictámenes) en 1 página(s)
@@ -3502,30 +3502,3 @@ Inventario: 12136 dictámenes. Bajados nuevos: 2057. Ya estaban: 1884. Descartad
 (no se leyó)
 ```
 
-## Sin respuesta (se reintenta en la próxima corrida)
-
-- OJ-022-2003|2003
-- (todos)|1998
-- (todos)|1999
-- (todos)|2001
-- (todos)|2002
-- (todos)|2003
-- (todos)|2004
-- (todos)|2008
-- (todos)|2009
-- (todos)|2010
-- (todos)|2011
-- (todos)|2012
-- (todos)|2013
-- (todos)|2014
-- (todos)|2015
-- (todos)|2016
-- (todos)|2017
-- (todos)|2018
-- (todos)|2019
-- (todos)|2020
-- (todos)|2021
-- (todos)|2022
-- (todos)|2024
-- (todos)|2025
-- (todos)|2026
