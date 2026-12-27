@@ -3489,7 +3489,8 @@
   "(todos)|2022": "496 resultados (496 dictámenes) en 50 página(s)",
   "(todos)|2024": "487 resultados (487 dictámenes) en 49 página(s)",
   "(todos)|2025": "477 resultados (477 dictámenes) en 48 página(s)",
-  "(todos)|2026": "355 resultados (355 dictámenes) en 36 página(s)"
+  "(todos)|2026": "355 resultados (355 dictámenes) en 36 página(s)",
+  "(todos)|2001": "558 resultados (558 dictámenes) en 56 página(s)"
  },
  "inv": {
   "23683": {
@@ -13031,7 +13032,8 @@
    "institucion": "Banco Nacional de Costa Rica",
    "consultas": [
     "Código de Trabajo"
-   ]
+   ],
+   "norma": "Código Municipal"
   },
   "10276": {
    "numero": "C-051-2001",
@@ -13040,7 +13042,8 @@
    "institucion": "Ministerio de Agricultura y Ganadería",
    "consultas": [
     "Código de Trabajo"
-   ]
+   ],
+   "norma": "Código Municipal"
   },
   "10469": {
    "numero": "C-048-2001",
@@ -13049,7 +13052,8 @@
    "institucion": "Banco Crédito Agrícola de Cartago",
    "consultas": [
     "Código de Trabajo"
-   ]
+   ],
+   "norma": "Código Municipal"
   },
   "10470": {
    "numero": "C-045-2001",
@@ -13058,7 +13062,8 @@
    "institucion": "Banco Crédito Agrícola de Cartago",
    "consultas": [
     "Código de Trabajo"
-   ]
+   ],
+   "norma": "Código Municipal"
   },
   "10471": {
    "numero": "C-043-2001",
@@ -13067,7 +13072,8 @@
    "institucion": "Banco Crédito Agrícola de Cartago",
    "consultas": [
     "Código de Trabajo"
-   ]
+   ],
+   "norma": "Código Municipal"
   },
   "10472": {
    "numero": "C-044-2001",
@@ -13076,7 +13082,8 @@
    "institucion": "Banco Crédito Agrícola de Cartago",
    "consultas": [
     "Código de Trabajo"
-   ]
+   ],
+   "norma": "Código Municipal"
   },
   "10308": {
    "numero": "C-042-2001",
@@ -13085,7 +13092,8 @@
    "institucion": "Dirección General de Archivos Nacionales",
    "consultas": [
     "Código de Trabajo"
-   ]
+   ],
+   "norma": "Código Municipal"
   },
   "10411": {
    "numero": "C-030-2001",
@@ -13094,7 +13102,8 @@
    "institucion": "Banco Popular y Desarrollo Comunal",
    "consultas": [
     "Código de Trabajo"
-   ]
+   ],
+   "norma": "Código Municipal"
   },
   "10247": {
    "numero": "C-028-2001",
@@ -13103,7 +13112,8 @@
    "institucion": "Colegio de Contadores Privados de Costa Rica",
    "consultas": [
     "Código de Trabajo"
-   ]
+   ],
+   "norma": "Código Municipal"
   },
   "10410": {
    "numero": "C-019-2001",
@@ -13112,7 +13122,8 @@
    "institucion": "Instituto Nacional de Aprendizaje",
    "consultas": [
     "Código de Trabajo"
-   ]
+   ],
+   "norma": "Código Municipal"
   },
   "10252": {
    "numero": "C-016-2001",
@@ -13121,7 +13132,8 @@
    "institucion": "Instituto Nacional de Seguros",
    "consultas": [
     "Código de Trabajo"
-   ]
+   ],
+   "norma": "Código Municipal"
   },
   "10455": {
    "numero": "C-015-2001",
@@ -13130,7 +13142,8 @@
    "institucion": "Banco Crédito Agrícola de Cartago",
    "consultas": [
     "Código de Trabajo"
-   ]
+   ],
+   "norma": "Código Municipal"
   },
   "10239": {
    "numero": "C-011-2001",
@@ -13152,7 +13165,8 @@
    "institucion": "Ministerio de Hacienda",
    "consultas": [
     "Código de Trabajo"
-   ]
+   ],
+   "norma": "Código Municipal"
   },
   "10250": {
    "numero": "C-001-2001",
@@ -13161,7 +13175,8 @@
    "institucion": "Junta Liquidadora de Transportes Metropolitanos S.A.",
    "consultas": [
     "Código de Trabajo"
-   ]
+   ],
+   "norma": "Código Municipal"
   },
   "11613": {
    "numero": "C-342-2002",
@@ -29588,7 +29603,8 @@
    "institucion": "Superintendencia General de Entidades Financieras",
    "consultas": [
     "6687"
-   ]
+   ],
+   "norma": "Código Municipal"
   },
   "8301": {
    "numero": "C-245-1999",
@@ -31499,7 +31515,8 @@
    "institucion": "Ministerio de Hacienda",
    "consultas": [
     "7158"
-   ]
+   ],
+   "norma": "Código Municipal"
   },
   "10237": {
    "numero": "C-024-2001",
@@ -152689,6 +152706,270 @@
    "institucion": "Asamblea Legislativa",
    "consultas": [],
    "norma": "Código Municipal"
+  },
+  "10566": {
+   "numero": "C-057-2001",
+   "fecha": "02/03/2001",
+   "consultante": "Marcelo Prieto Jiménez",
+   "institucion": "Municipalidad de Alajuela",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10297": {
+   "numero": "C-056-2001",
+   "fecha": "02/03/2001",
+   "consultante": "Walter Niehaus Bonilla",
+   "institucion": "Instituto Costarricense de Turismo",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10296": {
+   "numero": "C-055-2001",
+   "fecha": "27/02/2001",
+   "consultante": "Juan Diego Castro Fernández",
+   "institucion": "Colegio de Abogados y Abogadas",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10272": {
+   "numero": "C-052-2001",
+   "fecha": "23/02/2001",
+   "consultante": "Bernardo J. Alfaro Araya",
+   "institucion": "Superintendencia General de Entidades Financieras",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10295": {
+   "numero": "C-050-2001",
+   "fecha": "22/02/2001",
+   "consultante": "Gerardo Sanabria Piretti",
+   "institucion": "Banco Crédito Agrícola de Cartago",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10328": {
+   "numero": "OJ-015-2001",
+   "fecha": "22/02/2001",
+   "consultante": "Vanessa Castro Mora",
+   "institucion": "Asamblea Legislativa",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10468": {
+   "numero": "C-049-2001",
+   "fecha": "21/02/2001",
+   "consultante": "Renán Sancho Cubero",
+   "institucion": "Banco Crédito Agrícola de Cartago",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10271": {
+   "numero": "C-047-2001",
+   "fecha": "21/02/2001",
+   "consultante": "Leda Jiménez Cerdas",
+   "institucion": "Promotora de Comercio Exterior",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10539": {
+   "numero": "OJ-013-2001",
+   "fecha": "21/02/2001",
+   "consultante": "Sonia Picado Sotela",
+   "institucion": "Asamblea Legislativa",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10324": {
+   "numero": "C-046-2001",
+   "fecha": "20/02/2001",
+   "consultante": "Alvaro Fernández Salas",
+   "institucion": "Operadora de Pensiones Complementarias y Capitalización de la CCSS",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10294": {
+   "numero": "C-041-2001",
+   "fecha": "20/02/2001",
+   "consultante": "Virginia Marín Navarro",
+   "institucion": "Registro de Propiedad Industrial",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10303": {
+   "numero": "OJ-012-2001",
+   "fecha": "20/02/2001",
+   "consultante": "Alicia Fournier Vargas",
+   "institucion": "Asamblea Legislativa",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10257": {
+   "numero": "C-038-2001",
+   "fecha": "19/02/2001",
+   "consultante": "Eduardo Vílchez Alfaro",
+   "institucion": "Dirección General de Migración y Extranjería",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10509": {
+   "numero": "C-036-2001",
+   "fecha": "16/02/2001",
+   "consultante": "Isabel Vega Mesén",
+   "institucion": "Junta de Desarrollo Regional de la Zona Sur",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10256": {
+   "numero": "C-034-2001",
+   "fecha": "15/02/2001",
+   "consultante": "Bernardo Benavides Benavides",
+   "institucion": "Ministerio de Trabajo y Seguridad Social",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10278": {
+   "numero": "C-031-2001",
+   "fecha": "13/02/2001",
+   "consultante": "Josefa Falcón Calero",
+   "institucion": "Junta de Pensiones y Jubilaciones del Magisterio Nacional",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10273": {
+   "numero": "C-029-2001",
+   "fecha": "08/02/2001",
+   "consultante": "Renán Murillo Pizarro",
+   "institucion": "Banco Popular y Desarrollo Comunal",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10246": {
+   "numero": "C-027-2001",
+   "fecha": "08/02/2001",
+   "consultante": "Adrián Torrealba Navas",
+   "institucion": "Dirección General de Tributación Directa",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10254": {
+   "numero": "C-025-2001",
+   "fecha": "07/02/2001",
+   "consultante": "Juan de Dios Araya Navarro",
+   "institucion": "Ministerio de Seguridad Pública",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10240": {
+   "numero": "C-022-2001",
+   "fecha": "01/02/2001",
+   "consultante": "Rogelio Ramos Martínez",
+   "institucion": "Ministerio de Gobernación y Policía",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10235": {
+   "numero": "OJ-010-2001",
+   "fecha": "01/02/2001",
+   "consultante": "Sonia Picado Sotela",
+   "institucion": "Asamblea Legislativa",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10241": {
+   "numero": "C-018-2001",
+   "fecha": "24/01/2001",
+   "consultante": "Efraím Vargas C",
+   "institucion": "Fondo Nacional de Contingencias Agrícolas",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10568": {
+   "numero": "C-017-2001",
+   "fecha": "24/01/2001",
+   "consultante": "Rafael Martínez Araya",
+   "institucion": "Municipalidad de Cervantes",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10747": {
+   "numero": "OJ-014-2001",
+   "fecha": "21/01/2001",
+   "consultante": "Manuel A. Bolaños Salas",
+   "institucion": "Asamblea Legislativa",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10242": {
+   "numero": "C-014-2001",
+   "fecha": "19/01/2001",
+   "consultante": "William Hayden Q",
+   "institucion": "Banco Nacional de Costa Rica",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10248": {
+   "numero": "OJ-007-2001",
+   "fecha": "19/01/2001",
+   "consultante": "Sonia Picado Sotela",
+   "institucion": "Asamblea Legislativa",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10236": {
+   "numero": "OJ-005-2001",
+   "fecha": "16/01/2001",
+   "consultante": "Miguel Herrera Ulate",
+   "institucion": "Ministerio de Relaciones Exteriores",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10220": {
+   "numero": "OJ-006-2001",
+   "fecha": "16/01/2001",
+   "consultante": "Guillermo Ruiz Castro",
+   "institucion": "Instituto Costarricense de Puertos del Pacífico",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10223": {
+   "numero": "C-005-2001",
+   "fecha": "15/01/2001",
+   "consultante": "Gerardo Álvarez Herrera",
+   "institucion": "Instituto Nacional de Vivienda y Urbanismo",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10219": {
+   "numero": "OJ-004-2001",
+   "fecha": "11/01/2001",
+   "consultante": "William Hayden Quintero",
+   "institucion": "Banco Nacional de Costa Rica",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10222": {
+   "numero": "OJ-003-2001",
+   "fecha": "11/01/2001",
+   "consultante": "Enrique Montealegre Martín",
+   "institucion": "Instituto Costarricense de Puertos del Pacífico",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10233": {
+   "numero": "C-003-2001",
+   "fecha": "10/01/2001",
+   "consultante": "Guillermo Vargas Salazar",
+   "institucion": "Ministerio de Educación Pública",
+   "consultas": [],
+   "norma": "Código Municipal"
+  },
+  "10221": {
+   "numero": "OJ-002-2001",
+   "fecha": "05/01/2001",
+   "consultante": "Sonia Picado Sotela",
+   "institucion": "Asamblea Legislativa",
+   "consultas": [],
+   "norma": "Código Municipal"
   }
  },
  "bajados": {
@@ -156810,23 +157091,56 @@
   "22855": "ya estaba",
   "21832": "ya estaba",
   "21778": "ya estaba",
-  "22047": "ya estaba"
+  "22047": "ya estaba",
+  "21870": "OJ-017-2020",
+  "21871": "OJ-019-2020",
+  "22059": "ya estaba",
+  "21746": "ya estaba",
+  "21729": "ya estaba",
+  "21543": "ya estaba",
+  "21561": "ya estaba",
+  "21520": "ya estaba",
+  "21537": "ya estaba",
+  "22115": "ya estaba",
+  "21467": "ya estaba",
+  "21441": "ya estaba",
+  "21435": "ya estaba",
+  "21351": "ya estaba",
+  "21357": "ya estaba",
+  "21497": "ya estaba",
+  "21229": "ya estaba",
+  "21264": "ya estaba",
+  "21203": "ya estaba",
+  "21199": "ya estaba",
+  "21196": "ya estaba",
+  "21193": "ya estaba",
+  "21192": "ya estaba",
+  "21191": "ya estaba",
+  "21188": "ya estaba",
+  "21257": "ya estaba",
+  "21155": "ya estaba",
+  "21185": "ya estaba",
+  "21180": "ya estaba",
+  "21184": "ya estaba",
+  "21147": "ya estaba",
+  "21154": "ya estaba",
+  "21149": "ya estaba",
+  "21176": "ya estaba",
+  "21124": "ya estaba",
+  "21086": "ya estaba",
+  "21135": "ya estaba",
+  "21126": "ya estaba",
+  "21057": "ya estaba",
+  "21152": "ya estaba",
+  "21050": "ya estaba",
+  "21127": "ya estaba",
+  "21017": "ya estaba",
+  "21029": "ya estaba",
+  "21136": "ya estaba",
+  "21033": "ya estaba",
+  "20969": "ya estaba"
  },
  "descartados": {
-  "10301": "no cita la norma",
-  "10276": "no cita la norma",
-  "10469": "no cita la norma",
-  "10470": "no cita la norma",
-  "10471": "no cita la norma",
-  "10472": "no cita la norma",
-  "10308": "no cita la norma",
-  "10411": "no cita la norma",
-  "10247": "no cita la norma",
-  "10410": "no cita la norma",
-  "10252": "no cita la norma",
-  "10455": "no cita la norma",
-  "10234": "no cita la norma",
-  "10250": "no cita la norma",
   "9961": "no cita la norma",
   "9875": "no cita la norma",
   "9851": "no cita la norma",
@@ -157155,7 +157469,6 @@
   "15301": "no cita la norma",
   "325": "no cita la norma",
   "14369": "no cita la norma",
-  "10244": "no cita la norma",
   "2507": "no cita la norma",
   "1057": "no cita la norma",
   "1049": "no cita la norma",
@@ -164230,7 +164543,154 @@
   "21831": "no cita la norma",
   "21873": "no cita la norma",
   "21867": "no cita la norma",
-  "21766": "no cita la norma"
+  "21766": "no cita la norma",
+  "21777": "no cita la norma",
+  "21760": "no cita la norma",
+  "22053": "no cita la norma",
+  "22562": "no cita la norma",
+  "21775": "no cita la norma",
+  "21751": "no cita la norma",
+  "21791": "no cita la norma",
+  "21767": "no cita la norma",
+  "21795": "no cita la norma",
+  "22058": "no cita la norma",
+  "21745": "no cita la norma",
+  "21753": "no cita la norma",
+  "22069": "no cita la norma",
+  "22057": "no cita la norma",
+  "21616": "no cita la norma",
+  "21615": "no cita la norma",
+  "21588": "no cita la norma",
+  "21593": "no cita la norma",
+  "21992": "no cita la norma",
+  "21590": "no cita la norma",
+  "21652": "no cita la norma",
+  "21582": "no cita la norma",
+  "22242": "no cita la norma",
+  "21604": "no cita la norma",
+  "21560": "no cita la norma",
+  "21555": "no cita la norma",
+  "21603": "no cita la norma",
+  "21563": "no cita la norma",
+  "21564": "no cita la norma",
+  "21559": "no cita la norma",
+  "21535": "no cita la norma",
+  "21598": "no cita la norma",
+  "21599": "no cita la norma",
+  "21602": "no cita la norma",
+  "21600": "no cita la norma",
+  "21557": "no cita la norma",
+  "21995": "no cita la norma",
+  "21730": "no cita la norma",
+  "21562": "no cita la norma",
+  "21554": "no cita la norma",
+  "21547": "no cita la norma",
+  "21519": "no cita la norma",
+  "21522": "no cita la norma",
+  "22185": "no cita la norma",
+  "21536": "no cita la norma",
+  "21738": "no cita la norma",
+  "21469": "no cita la norma",
+  "21486": "no cita la norma",
+  "21482": "no cita la norma",
+  "22065": "no cita la norma",
+  "21994": "no cita la norma",
+  "22160": "no cita la norma",
+  "21478": "no cita la norma",
+  "21461": "no cita la norma",
+  "21601": "no cita la norma",
+  "21460": "no cita la norma",
+  "21477": "no cita la norma",
+  "21445": "no cita la norma",
+  "21468": "no cita la norma",
+  "21444": "no cita la norma",
+  "21426": "no cita la norma",
+  "21404": "no cita la norma",
+  "22241": "no cita la norma",
+  "21440": "no cita la norma",
+  "21381": "no cita la norma",
+  "21434": "no cita la norma",
+  "21737": "no cita la norma",
+  "21416": "no cita la norma",
+  "21375": "no cita la norma",
+  "21304": "no cita la norma",
+  "21305": "no cita la norma",
+  "21306": "no cita la norma",
+  "21335": "no cita la norma",
+  "21279": "no cita la norma",
+  "21294": "no cita la norma",
+  "21341": "no cita la norma",
+  "21273": "no cita la norma",
+  "21275": "no cita la norma",
+  "21354": "no cita la norma",
+  "21493": "no cita la norma",
+  "21584": "no cita la norma",
+  "21270": "no cita la norma",
+  "21274": "no cita la norma",
+  "21526": "no cita la norma",
+  "21262": "no cita la norma",
+  "21353": "no cita la norma",
+  "21527": "no cita la norma",
+  "21529": "no cita la norma",
+  "21249": "no cita la norma",
+  "21252": "no cita la norma",
+  "21236": "no cita la norma",
+  "21251": "no cita la norma",
+  "21250": "no cita la norma",
+  "21253": "no cita la norma",
+  "21220": "no cita la norma",
+  "21217": "no cita la norma",
+  "21355": "no cita la norma",
+  "21414": "no cita la norma",
+  "21212": "no cita la norma",
+  "21226": "no cita la norma",
+  "21209": "no cita la norma",
+  "21213": "no cita la norma",
+  "21258": "no cita la norma",
+  "21187": "no cita la norma",
+  "21263": "no cita la norma",
+  "21142": "no cita la norma",
+  "21505": "no cita la norma",
+  "21156": "no cita la norma",
+  "21182": "no cita la norma",
+  "21494": "no cita la norma",
+  "21089": "no cita la norma",
+  "21189": "no cita la norma",
+  "21092": "no cita la norma",
+  "21091": "no cita la norma",
+  "22230": "no cita la norma",
+  "22231": "no cita la norma",
+  "21056": "no cita la norma",
+  "21062": "no cita la norma",
+  "21051": "no cita la norma",
+  "21061": "no cita la norma",
+  "21151": "no cita la norma",
+  "21148": "no cita la norma",
+  "21211": "no cita la norma",
+  "21055": "no cita la norma",
+  "21076": "no cita la norma",
+  "21030": "no cita la norma",
+  "21031": "no cita la norma",
+  "21070": "no cita la norma",
+  "21027": "no cita la norma",
+  "21028": "no cita la norma",
+  "21502": "no cita la norma",
+  "21011": "no cita la norma",
+  "21014": "no cita la norma",
+  "21100": "no cita la norma",
+  "21171": "no cita la norma",
+  "22199": "no cita la norma",
+  "21013": "no cita la norma",
+  "21000": "no cita la norma",
+  "21001": "no cita la norma",
+  "21403": "no cita la norma",
+  "20999": "no cita la norma",
+  "20998": "no cita la norma",
+  "21010": "no cita la norma",
+  "21043": "no cita la norma",
+  "21021": "no cita la norma",
+  "20984": "no cita la norma",
+  "20983": "no cita la norma"
  },
  "indices": {
   "Ley 7794": {
@@ -182272,6 +182732,162 @@
   "21831": "OJ-023-2020",
   "21873": "OJ-016-2020",
   "21867": "OJ-021-2020",
-  "21766": "OJ-020-2020"
+  "21766": "OJ-020-2020",
+  "21777": "C-015-2020",
+  "21760": "OJ-014-2020",
+  "22053": "OJ-012-2020",
+  "22562": "OJ-011-2020",
+  "21775": "C-010-2020",
+  "21751": "OL-001-2020",
+  "21791": "OJ-010-2020",
+  "21767": "OJ-006-2020",
+  "21795": "OJ-007-2020",
+  "22058": "OJ-005-2020",
+  "21745": "OJ-003-2020",
+  "21753": "OJ-004-2020",
+  "22069": "C-001-2020",
+  "22057": "OJ-001-2020",
+  "21616": "OL-005-2019",
+  "21615": "OJ-124-2019",
+  "21588": "OL-004-2019",
+  "21593": "OJ-123-2019",
+  "21992": "OJ-122-2019",
+  "21590": "C-289-2019",
+  "21652": "C-284-2019",
+  "21582": "C-278-2019",
+  "22242": "OJ-118-2019",
+  "21604": "OJ-117-2019",
+  "21560": "OJ-115-2019",
+  "21555": "OJ-114-2019",
+  "21603": "OJ-107-2019",
+  "21563": "OJ-108-2019",
+  "21564": "OJ-112-2019",
+  "21559": "OJ-113-2019",
+  "21535": "OJ-110-2019",
+  "21598": "OJ-104-2019",
+  "21599": "OJ-102-2019",
+  "21602": "OJ-103-2019",
+  "21600": "C-258-2019",
+  "21557": "OJ-099-2019",
+  "21995": "OJ-095-2019",
+  "21730": "OJ-096-2019",
+  "21562": "OJ-106-2019",
+  "21554": "OJ-105-2019",
+  "21547": "OJ-094-2019",
+  "21519": "C-242-2019",
+  "21522": "C-243-2019",
+  "22185": "OJ-093-2019",
+  "21536": "OJ-089-2019",
+  "21738": "C-234-2019",
+  "21469": "OJ-087-2019",
+  "21486": "C-230-2019",
+  "21482": "OJ-082-2019",
+  "22065": "OJ-079-2019",
+  "21994": "OJ-086-2019",
+  "22160": "OJ-078-2019",
+  "21478": "OJ-080-2019",
+  "21461": "OJ-084-2019",
+  "21601": "OJ-083-2019",
+  "21460": "OJ-077-2019",
+  "21477": "OJ-076-2019",
+  "21445": "C-217-2019",
+  "21468": "OJ-074-2019",
+  "21444": "C-214-2019",
+  "21426": "C-213-2019",
+  "21404": "OJ-071-2019",
+  "22241": "C-208-2019",
+  "21440": "C-206-2019",
+  "21381": "C-204-2019",
+  "21434": "OL-003-2019",
+  "21737": "C-195-2019",
+  "21416": "C-186-2019",
+  "21375": "C-183-2019",
+  "21304": "OJ-070-2019",
+  "21305": "C-180-2019",
+  "21306": "OJ-069-2019",
+  "21335": "C-177-2019",
+  "21279": "C-169-2019",
+  "21294": "C-168-2019",
+  "21341": "OJ-067-2019",
+  "21273": "C-164-2019",
+  "21275": "OJ-062-2019",
+  "21354": "OJ-063-2019",
+  "21493": "OJ-064-2019",
+  "21584": "OJ-065-2019",
+  "21270": "C-163-2019",
+  "21274": "OJ-060-2019",
+  "21526": "OJ-053-2019",
+  "21262": "OJ-054-2019",
+  "21353": "OJ-059-2019",
+  "21527": "OJ-055-2019",
+  "21529": "OJ-056-2019",
+  "21249": "OJ-051-2019",
+  "21252": "OJ-049-2019",
+  "21236": "OJ-050-2019",
+  "21251": "OJ-047-2019",
+  "21250": "OJ-043-2019",
+  "21253": "OJ-042-2019",
+  "21220": "C-144-2019",
+  "21217": "OJ-037-2019",
+  "21355": "OJ-034-2019",
+  "21414": "C-138-2019",
+  "21212": "OJ-033-2019",
+  "21226": "OJ-032-2019",
+  "21209": "C-124-2019",
+  "21213": "C-122-2019",
+  "21258": "C-121-2019",
+  "21187": "C-114-2019",
+  "21263": "C-110-2019",
+  "21142": "C-100-2019",
+  "21505": "C-103-2019",
+  "21156": "C-098-2019",
+  "21182": "C-090-2019",
+  "21494": "C-082-2019",
+  "21089": "OJ-029-2019",
+  "21189": "OJ-028-2019",
+  "21092": "C-073-2019",
+  "21091": "C-074-2019",
+  "22230": "C-065-2019",
+  "22231": "C-066-2019",
+  "21056": "C-064-2019",
+  "21062": "OJ-024-2019",
+  "21051": "C-060-2019",
+  "21061": "OJ-023-2019",
+  "21151": "C-058-2019",
+  "21148": "C-057-2019",
+  "21211": "OJ-021-2019",
+  "21055": "C-054-2019",
+  "21076": "OL-002-2019",
+  "21030": "C-051-2019",
+  "21031": "C-052-2019",
+  "21070": "OJ-020-2019",
+  "21027": "C-048-2019",
+  "21028": "C-042-2019",
+  "21502": "OJ-027-2019",
+  "21011": "C-044-2019",
+  "21014": "OJ-018-2019",
+  "21100": "OJ-016-2019",
+  "21171": "OJ-019-2019",
+  "22199": "C-036-2019",
+  "21013": "OJ-015-2019",
+  "21000": "C-037-2019",
+  "21001": "C-039-2019",
+  "21403": "C-047-2019",
+  "20999": "OJ-014-2019",
+  "20998": "OJ-013-2019",
+  "21010": "OJ-012-2019",
+  "21043": "C-029-2019",
+  "21021": "C-030-2019",
+  "20984": "C-028-2019",
+  "20983": "C-026-2019"
+ },
+ "sin_texto": {
+  "Dictamen 59 06/03/2001": [
+   "Dictamen",
+   "59",
+   "06/03/2001",
+   "dfdfd",
+   "Asamblea Legislativa"
+  ]
  }
 }
