@@ -8,8 +8,8 @@ hora: "13:45"
 expediente: "130005581027CA"
 clase: "Jerarquía Impropia"
 redactor: "No indica redactor"
-materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+materia: "Municipal (Litisconsorcio, integración de partes y acumulación)"
+serie: "Litisconsorcio, integración de partes y acumulación"
 resultado: "Otro"
 municipalidad: "San José"
 descriptores: ""
@@ -18,6 +18,10 @@ descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Alcaldía"
 
+sentido_del_fallo: "Ordena acumular"
+ratio: "Se acumulan al expediente más antiguo dos apelaciones de la misma parte contra resoluciones de la Alcaldía sobre la misma exoneración de bienes inmuebles."
+considerando_ratio: "No indica"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-27"
 ---
 # Resolución N.° 404-2013 — Tribunal Contencioso Administrativo Sección III
 

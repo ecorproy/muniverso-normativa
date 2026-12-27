@@ -9,11 +9,16 @@ expediente: "180000191529LA"
 clase: "Recurso de apelación"
 resultado: "De Fondo"
 redactor: "Silvia Elena Vargas Soto"
-materia: "Municipal (Jerarquía impropia municipal)"
+materia: "Municipal (Resoluciones del jerarca impropio - adición, aclaración e impugnación)"
+serie: "Resoluciones del jerarca impropio - adición, aclaración e impugnación"
 descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-952899"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Mal admitido"
+ratio: "No tiene apelación lo que resuelve el juzgado de trabajo como jerarca impropio: el artículo 583 del Código de Trabajo no la prevé."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-27"
 ---
 # Resolución N.° 1331-2019 — Tribunal de Apelación de Trabajo del I Circuito Judicial de San José
 

@@ -9,11 +9,16 @@ expediente: "240000010941LA"
 clase: "Jerarquía Impropia"
 resultado: "De Fondo"
 redactor: "Mariela Iveth Cortés García"
-materia: "Municipal (Jerarquía impropia municipal)"
+materia: "Municipal (Competencia del jerarca impropio - materia laboral)"
+serie: "Competencia del jerarca impropio - materia laboral"
 descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1254409"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Incompetencia: remite el asunto"
+ratio: "La apelación contra el despido de un servidor municipal la conoce en primera instancia el juzgado de trabajo, no el tribunal de apelación."
+considerando_ratio: "No indica"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-27"
 ---
 # Resolución N.° 128-2024 — Tribunal de Apelación Civil y Trabajo Guanacaste Sede Liberia Materia Laboral
 

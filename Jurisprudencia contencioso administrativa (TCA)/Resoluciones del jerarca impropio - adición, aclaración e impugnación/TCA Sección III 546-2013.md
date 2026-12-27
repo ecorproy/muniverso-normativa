@@ -8,8 +8,8 @@ hora: "11:05"
 expediente: "130038591027CA"
 clase: "Recurso de apelación"
 redactor: "No indica redactor"
-materia: "Municipal (Apelación contra actos del alcalde)"
-serie: "Por clasificar"
+materia: "Municipal (Resoluciones del jerarca impropio - adición, aclaración e impugnación)"
+serie: "Resoluciones del jerarca impropio - adición, aclaración e impugnación"
 resultado: "Con lugar (se acoge)"
 municipalidad: "Desamparados"
 descriptores: ""
@@ -18,6 +18,10 @@ descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos"
 
+sentido_del_fallo: "Anula un voto propio"
+ratio: "El Tribunal anula de oficio el voto que por error se consignó en el libro como recurso mal elevado, cuando la apelación seguía pendiente de análisis."
+considerando_ratio: "Único"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-27"
 ---
 # Resolución N.° 546-2013 — Tribunal Contencioso Administrativo Sección III
 

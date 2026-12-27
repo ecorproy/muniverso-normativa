@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**28.973 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**28.991 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -14,10 +14,10 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Jurisprudencia administrativa (PGR)/** | 12.243 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Dentro de ellas, los ya leídos están en la subcarpeta del punto jurídico que resolvieron, resumido en `ratio`; si otro dictamen los reconsideró, lo dice `reconsiderado_por`. `Índice por artículo del Código Municipal.md` ordena por artículo lo que la PGR ha dicho de la Ley 7794; `norma_posterior` avisa si la norma cambió después. Lo nuevo entra a «Por clasificar». Fuente: SINALEVI. |
 | **Criterios de la Contraloría (CGR)/** | 5.016 | Oficios y resoluciones de la Contraloría General de la República, todos en la carpeta del punto jurídico que resolvieron: la ficha lo resume en `ratio`, con el sentido de la decisión. Lo nuevo entra a «Criterios y pronunciamientos». Fuente: buscador de la CGR. |
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
-| **Jurisprudencia contencioso administrativa (TCA)/** | 2.541 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
-| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.476 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
-| **Jurisprudencia de casación (Sala Primera)/** | 221 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
-| **Jurisprudencia judicial (NexusPJ)/** | 673 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia contencioso administrativa (TCA)/** | 2.555 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.477 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
+| **Jurisprudencia de casación (Sala Primera)/** | 222 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia judicial (NexusPJ)/** | 675 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». |
 | **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
 | **Jurisprudencia penal juvenil (Tribunal de Apelación)/** | 1 | Una sentencia reunida para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
@@ -133,12 +133,12 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Acceso a la información pública: 2
 - Actos no recurribles - confirmatorios, ineficaces o que resuelven recursos: 25
 - Actos no recurribles - de trámite, preparatorios o de ejecución: 263
-- Actos no recurribles - presupuestarios: 16
+- Actos no recurribles - presupuestarios: 17
 - Actos no recurribles - reglamentarios o de alcance general: 35
 - Agotamiento de la vía administrativa y caducidad de la acción: 21
 - Amparo de legalidad - demora en resolver: 19
 - Anulación de actos favorables - lesividad y artículo 173 de la LGAP: 13
-- Apelación per saltum - requisitos: 40
+- Apelación per saltum - requisitos: 41
 - Apelación por inadmisión - procedencia: 149
 - Auditoría interna municipal: 9
 - Autonomía municipal - límites frente a la competencia nacional: 1
@@ -161,6 +161,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Contratación pública - ejecución, terminación y pago: 34
 - Contratación pública - multas, cláusula penal y garantías: 9
 - Contratación pública - potestades del Concejo y la Alcaldía: 6
+- Cosa juzgada: 1
 - Costas del proceso: 4
 - Cumplimiento de sentencias firmes: 2
 - Debido proceso en sede municipal: 26
@@ -180,8 +181,8 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Legitimación para recurrir: 39
 - Licencias comerciales: 25
 - Licencias de licores: 18
-- Litisconsorcio, integración de partes y acumulación: 8
-- Medidas cautelares en la jerarquía impropia: 43
+- Litisconsorcio, integración de partes y acumulación: 10
+- Medidas cautelares en la jerarquía impropia: 44
 - Medidas cautelares en procesos judiciales: 12
 - Mercados municipales - arrendamiento y tarifas: 19
 - Motivación del acto administrativo: 31
@@ -197,7 +198,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Recurso de casación - admisibilidad y técnica: 6
 - Recurso extraordinario de revisión: 63
 - Rendición de cuentas del alcalde: 3
-- Resoluciones del jerarca impropio - adición, aclaración e impugnación: 30
+- Resoluciones del jerarca impropio - adición, aclaración e impugnación: 37
 - Responsabilidad administrativa en la Hacienda Pública: 6
 - Responsabilidad patrimonial del Estado: 9
 - Servicios públicos - tarifas y concesiones: 24
@@ -205,7 +206,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Terminación anticipada del proceso: 8
 - Tributos municipales - cobro, prescripción y sanciones: 46
 - Tributos nacionales y aduanas: 2
-- Trámite del recurso ante la Municipalidad y expediente mal elevado: 115
+- Trámite del recurso ante la Municipalidad y expediente mal elevado: 116
 - Uso del suelo, planes reguladores y construcciones: 38
 - Veto municipal - audiencia a los terceros interesados: 6
 - Veto municipal - deber del Concejo de resolverlo con motivación: 13
@@ -241,7 +242,7 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Colegios profesionales - retiro de los agremiados: 5
 - Competencia de la Sala - asuntos de legalidad ordinaria: 177
 - Competencia de la Sala - conflictos de competencia constitucional: 1
-- Competencia de la Sala - cumplimiento y trámite ante el jerarca impropio: 22
+- Competencia de la Sala - cumplimiento y trámite ante el jerarca impropio: 23
 - Competencia de la Sala - demora administrativa ante la jurisdicción contencioso administrativa: 32
 - Competencia de la Sala - materia electoral ante el Tribunal Supremo de Elecciones: 5
 - Competencia de la Sala - sanciones municipales ante la jurisdicción laboral: 10
@@ -327,7 +328,7 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Arrendamiento de inmuebles - precio y reajuste: 3
 - Calles y caminos públicos: 1
 - Competencia del jerarca impropio - conflicto entre jerarcas impropios: 19
-- Competencia del jerarca impropio - materia laboral: 19
+- Competencia del jerarca impropio - materia laboral: 20
 - Competencia del jerarca impropio - otras materias y límites del control: 6
 - Competencia entre tribunales: 20
 - Contratación pública - ejecución, terminación y pago: 15
@@ -378,7 +379,7 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Arrendamiento de inmuebles - precio y reajuste: 5
 - Cesión de créditos: 4
 - Competencia del jerarca impropio - conflicto entre jerarcas impropios: 3
-- Competencia del jerarca impropio - materia laboral: 19
+- Competencia del jerarca impropio - materia laboral: 20
 - Competencia entre tribunales: 3
 - Convenciones colectivas en el sector privado: 8
 - Convenciones colectivas en el sector público: 39
@@ -425,7 +426,7 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Recurso de casación - admisibilidad y técnica: 4
 - Recursos en los procesos judiciales - procedencia y requisitos: 9
 - Relación laboral y servicios profesionales: 5
-- Resoluciones del jerarca impropio - adición, aclaración e impugnación: 13
+- Resoluciones del jerarca impropio - adición, aclaración e impugnación: 14
 - Responsabilidad civil de los jueces: 1
 - Responsabilidad patrimonial del Estado: 1
 - Riesgos del trabajo: 1

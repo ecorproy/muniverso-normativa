@@ -316,10 +316,11 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección III 845-2002](Actos%20no%20recurribles%20-%20de%20trámite,%20preparatorios%20o%20de%20ejecución/TCA%20Sección%20III%20845-2002.md) | 2002-10-11 | Santa Cruz | Sin lugar | El acuerdo suspende la solicitud hasta que informe una comisión: es de trámite y no admite apelación. |
 | [TCA Sección III 986-2001](Actos%20no%20recurribles%20-%20de%20trámite,%20preparatorios%20o%20de%20ejecución/TCA%20Sección%20III%20986-2001.md) | 2001-11-30 | Grecia | Mal elevado o mal admitido | El acuerdo que abre el procedimiento por construir sin licencia (art. 93 de la Ley de Construcciones) es de trámite y no tiene recurso. |
 
-### Actos no recurribles - presupuestarios (17)
+### Actos no recurribles - presupuestarios (18)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
+| [TCA 9972-2025](Actos%20no%20recurribles%20-%20presupuestarios/TCA%209972-2025.md) | 2025-10-20 | San Ramón | Rechazo de plano | No es apelable el oficio que convoca a sesión extraordinaria del Concejo para conocer el presupuesto ordinario: es un acto de mero trámite, según el artículo 163 inciso b) del Código Municipal. |
 | [TCA 3613-2024](Actos%20no%20recurribles%20-%20presupuestarios/TCA%203613-2024.md) | 2024-06-06 | La Unión | Inadmisible | No cabe veto contra el acuerdo del Concejo sobre su propio presupuesto, que se integra al proyecto presupuestario. |
 | [TCA 256-2023](Actos%20no%20recurribles%20-%20presupuestarios/TCA%20256-2023.md) | 2023-06-26 | Liberia | Inadmisible | Los acuerdos que aprueban el presupuesto y sus modificaciones no tienen recurso (art. 163 c del Código Municipal), y lo demás era de trámite. |
 | [TCA Sección III 52-2019](Actos%20no%20recurribles%20-%20presupuestarios/TCA%20Sección%20III%2052-2019.md) | 2019-01-30 | Cartago | Inadmisible | Las partidas específicas forman parte del presupuesto, y los acuerdos que lo aprueban no tienen recurso (art. 163 c del Código Municipal). |
@@ -447,7 +448,7 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección III 111-2005](Anulación%20de%20actos%20favorables%20-%20lesividad%20y%20artículo%20173%20de%20la%20LGAP/TCA%20Sección%20III%20111-2005.md) | 2005-04-18 | Alajuela | Con lugar: anula lo impugnado | La Municipalidad no puede desconocer sus actos previos sobre un proyecto sin seguir el procedimiento de revocación o anulación. |
 | [TCA Sección III 4518-1995](Anulación%20de%20actos%20favorables%20-%20lesividad%20y%20artículo%20173%20de%20la%20LGAP/TCA%20Sección%20III%204518-1995.md) | 1995-10-27 | Montes de Oca | Con lugar: anula lo impugnado | La Municipalidad no puede archivar el asunto y dejar vigente una anulación hecha sin el trámite del artículo 173 de la LGAP. |
 
-### Apelación per saltum - requisitos (40)
+### Apelación per saltum - requisitos (41)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -460,6 +461,7 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección III 310-2019](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20310-2019.md) | 2019-06-19 | Curridabat | Inadmisible | La apelación per saltum no procede si el recurso ya se rechazó o si la apelación ya fue elevada. |
 | [TCA Sección III 454-2016](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20454-2016.md) | 2016-10-21 | San Pablo | Inadmisible | Si el alcalde no resuelve la apelación, procede el amparo de legalidad o la vía judicial, no la apelación per saltum. |
 | [TCA Sección III 466-2015](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20466-2015.md) | 2015-09-23 | Alajuela | Inadmisible | La falta de respuesta a una revisión no abre el per saltum; debía apelarse la resolución que la declaró sin lugar. |
+| [TCA Sección III 532-2013](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20532-2013.md) | 2013-12-11 | Curridabat | Inadmisible | Es inadmisible el escrito contra un cobro municipal presentado directamente ante el Tribunal, sin haber planteado antes los recursos ante la Municipalidad. |
 | [TCA Sección III 484-2013](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20484-2013.md) | 2013-11-20 | Desamparados | Inadmisible | No hay per saltum sin un acto previo del Alcalde o del Concejo y un recurso contra él; el silencio municipal se discute por amparo de legalidad. |
 | [TCA Sección III 320-2012](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20320-2012.md) | 2012-08-09 | Nicoya | Rechaza el per saltum | El per saltum solo cabe por la falta de respuesta a la revocatoria o a la apelación, no por la inactividad ante un recurso extraordinario de revisión. |
 | [TCA Sección III 236-2012](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20236-2012.md) | 2012-06-15 | San Isidro | Rechazo de plano | Contra la denegatoria de la apelación cabe la apelación por inadmisión, no el per saltum. |
@@ -2031,7 +2033,7 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección I 54-2007](Licencias%20de%20licores/TCA%20Sección%20I%2054-2007.md) | 2007-02-09 | Upala | Sin lugar | El traslado de la patente de licores a otro local exige cumplir las distancias vigentes: no es aplicación retroactiva de la ley. |
 | [TCA Sección III 173-2003](Licencias%20de%20licores/TCA%20Sección%20III%20173-2003.md) | 2003-06-20 | Pococí | Sin lugar | El Concejo puede negar la venta de licor en actividades de asociaciones por razones de salud pública. |
 
-### Litisconsorcio, integración de partes y acumulación (8)
+### Litisconsorcio, integración de partes y acumulación (10)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -2041,10 +2043,12 @@ Total: 0 · actualizado 2026-12-27
 | [TCA 6900-2024](Litisconsorcio,%20integración%20de%20partes%20y%20acumulación/TCA%206900-2024.md) | 2024-10-09 |  | Ordena integrar a otra parte | El Estado debe integrarse al proceso en que se impugna un informe de la Contraloría. |
 | [TCA 1092-2020](Litisconsorcio,%20integración%20de%20partes%20y%20acumulación/TCA%201092-2020.md) | 2020-06-26 |  | Ordena integrar a otra parte | El Ministerio de Educación comparte la responsabilidad por la obra escolar: el Estado debe integrarse como parte demandada. |
 | [TCA 1022-2020](Litisconsorcio,%20integración%20de%20partes%20y%20acumulación/TCA%201022-2020.md) | 2020-06-15 | Escazú | Rechaza integrar a otra parte | La demanda solo se dirige contra la Municipalidad y una empresa: no hace falta integrar a terceros sin relación con el daño reclamado. |
+| [TCA Sección III 216-2014](Litisconsorcio,%20integración%20de%20partes%20y%20acumulación/TCA%20Sección%20III%20216-2014.md) | 2014-04-30 | San Isidro | Ordena acumular | Se acumulan al expediente más antiguo las apelaciones de distintos recurrentes contra la misma conducta municipal, para evitar fallos contradictorios. |
 | [TCA Sección V 24-2014](Litisconsorcio,%20integración%20de%20partes%20y%20acumulación/TCA%20Sección%20V%2024-2014.md) | 2014-04-04 |  | Ordena acumular los procesos | Los dos procesos son conexos: se acumulan, y el más avanzado espera al otro. |
+| [TCA Sección III 404-2013](Litisconsorcio,%20integración%20de%20partes%20y%20acumulación/TCA%20Sección%20III%20404-2013.md) | 2013-10-13 | San José | Ordena acumular | Se acumulan al expediente más antiguo dos apelaciones de la misma parte contra resoluciones de la Alcaldía sobre la misma exoneración de bienes inmuebles. |
 | [TCA Sección VI 4313-2010](Litisconsorcio,%20integración%20de%20partes%20y%20acumulación/TCA%20Sección%20VI%204313-2010.md) | 2010-11-17 |  | Ordena integrar a otra parte | Se pide anular un artículo del reglamento de reajustes: el Estado debe integrarse al proceso. |
 
-### Medidas cautelares en la jerarquía impropia (43)
+### Medidas cautelares en la jerarquía impropia (44)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -2060,6 +2064,7 @@ Total: 0 · actualizado 2026-12-27
 | [TCA 11371-2025](Medidas%20cautelares%20en%20la%20jerarquía%20impropia/TCA%2011371-2025.md) | 2025-12-17 | San Ramón | Sin lugar | La medida cautelar se rechaza si no se demuestran el daño grave y los demás presupuestos que exige la ley. |
 | [TCA 11144-2025](Medidas%20cautelares%20en%20la%20jerarquía%20impropia/TCA%2011144-2025.md) | 2025-12-08 | La Cruz | Sin lugar | La medida cautelar perdió instrumentalidad porque el recurso principal ya se resolvió o archivó. |
 | [TCA 10975-2025](Medidas%20cautelares%20en%20la%20jerarquía%20impropia/TCA%2010975-2025.md) | 2025-11-27 | Goicoechea | Sin lugar | La solicitud no argumentó ni probó los presupuestos de la medida cautelar. |
+| [TCA 10193-2025](Medidas%20cautelares%20en%20la%20jerarquía%20impropia/TCA%2010193-2025.md) | 2025-10-28 | Desamparados | Archiva la medida cautelar | La medida cautelar es accesoria de la apelación: rechazada esta de plano, corre la misma suerte y se archiva. |
 | [TCA 8192-2025](Medidas%20cautelares%20en%20la%20jerarquía%20impropia/TCA%208192-2025.md) | 2025-08-13 | Belén | Sin lugar | La solicitud no argumentó ni probó los presupuestos de la medida cautelar. |
 | [TCA 6454-2025](Medidas%20cautelares%20en%20la%20jerarquía%20impropia/TCA%206454-2025.md) | 2025-06-30 | Goicoechea | Sin lugar | La medida cautelar carece de instrumentalidad si no se dirige contra un acto del Concejo o de la Alcaldía que sea objeto del recurso. |
 | [TCA 3127-2025](Medidas%20cautelares%20en%20la%20jerarquía%20impropia/TCA%203127-2025.md) | 2025-03-31 | Santa Cruz | Sin lugar | La medida cautelar no procede si no cumple el requisito de instrumentalidad respecto del recurso. |
@@ -2231,25 +2236,6 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección III 7902-1998](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%207902-1998.md) | 1998-05-29 | Heredia | Sin lugar | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 5000-1996](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%205000-1996.md) | 1996-03-08 | Matina | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 4328-1995](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%204328-1995.md) | 1995-09-22 | Belén | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
-
-### Por clasificar (14)
-
-| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
-|---|---|---|---|---|
-| [TCA 10193-2025](Por%20clasificar/TCA%2010193-2025.md) | 2025-10-28 | Desamparados | Otro |  |
-| [TCA 9972-2025](Por%20clasificar/TCA%209972-2025.md) | 2025-10-20 | San Ramón | Otro |  |
-| [TCA 678-2019](Por%20clasificar/TCA%20678-2019.md) | 2019-04-23 | Santa Cruz | Sin lugar (se rechaza o confirma) |  |
-| [TCA Sección III 25-2016](Por%20clasificar/TCA%20Sección%20III%2025-2016.md) | 2016-01-26 | San José | Inadmisible |  |
-| [TCA Sección III 135-2015](Por%20clasificar/TCA%20Sección%20III%20135-2015.md) | 2015-03-23 | Alajuela | Con lugar (se acoge) |  |
-| [TCA Sección III 426-2014](Por%20clasificar/TCA%20Sección%20III%20426-2014.md) | 2014-09-09 | Nicoya | Con lugar (se acoge) |  |
-| [TCA Sección III 399-2014](Por%20clasificar/TCA%20Sección%20III%20399-2014.md) | 2014-08-28 | Osa | Con lugar (se acoge) |  |
-| [TCA Sección III 300-2014](Por%20clasificar/TCA%20Sección%20III%20300-2014.md) | 2014-06-30 | Oreamuno | Con lugar (se acoge) |  |
-| [TCA Sección III 243-2014](Por%20clasificar/TCA%20Sección%20III%20243-2014.md) | 2014-05-21 | Goicoechea | Con lugar (se acoge) |  |
-| [TCA Sección III 242-2014](Por%20clasificar/TCA%20Sección%20III%20242-2014.md) | 2014-05-21 | Santo Domingo | Con lugar (se acoge) |  |
-| [TCA Sección III 216-2014](Por%20clasificar/TCA%20Sección%20III%20216-2014.md) | 2014-04-30 | San Isidro | Otro |  |
-| [TCA Sección III 546-2013](Por%20clasificar/TCA%20Sección%20III%20546-2013.md) | 2013-12-19 | Desamparados | Con lugar (se acoge) |  |
-| [TCA Sección III 532-2013](Por%20clasificar/TCA%20Sección%20III%20532-2013.md) | 2013-12-11 | Curridabat | Inadmisible |  |
-| [TCA Sección III 404-2013](Por%20clasificar/TCA%20Sección%20III%20404-2013.md) | 2013-10-13 | San José | Otro |  |
 
 ### Potestad disciplinaria en el empleo público (31)
 
@@ -2512,7 +2498,7 @@ Total: 0 · actualizado 2026-12-27
 | [Sentencia TCA III 2010-001483](Rendición%20de%20cuentas%20del%20alcalde/Sentencia%20TCA%20III%202010-001483.md) | 2010-04-23 | Puntarenas | Sin lugar | La presentación tardía del informe del alcalde no lo anula ni impide que el Concejo lo conozca. |
 | [Sentencia TCA III 2009-001155](Rendición%20de%20cuentas%20del%20alcalde/Sentencia%20TCA%20III%202009-001155.md) | 2009-06-19 | Pérez Zeledón | Sin lugar | Rendir cuentas ante el Concejo es un deber del alcalde: el acuerdo que se lo exige es válido. |
 
-### Resoluciones del jerarca impropio - adición, aclaración e impugnación (30)
+### Resoluciones del jerarca impropio - adición, aclaración e impugnación (37)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -2533,11 +2519,18 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección III 111-2017](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20111-2017.md) | 2017-03-31 | Vázquez de Coronado | Rechazo de plano | La aclaración se pidió casi dos años después; además, el Tribunal no evacua consultas. |
 | [TCA Sección III 234-2016](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20234-2016.md) | 2016-06-08 | Cartago | Inadmisible | No cabe reconsideración y no hay nada oscuro ni omiso que aclarar en la resolución. |
 | [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 171-2015](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20171-2015.md) | 2015-04-15 | Santa Ana | Rechazo de plano | La jerarquía impropia es función administrativa: contra lo que resuelve no cabe apelación ante los tribunales de alzada. |
+| [TCA Sección III 135-2015](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20135-2015.md) | 2015-03-23 | Alajuela | Anula un voto propio | El Tribunal anula de oficio el voto que por error se consignó en el libro como inadmisión, cuando la apelación seguía pendiente de análisis. |
 | [TCA Sección III 126-2015](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20126-2015.md) | 2015-03-20 | Escazú | Con lugar: anula lo impugnado | La Municipalidad indujo a error al Tribunal al negar que había apelación presentada: se anula el voto anterior. |
 | [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 119-2015](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20119-2015.md) | 2015-03-16 | Siquirres | Rechazo de plano | No cabe apelación contra lo que resuelve el Tribunal como jerarca impropio: su función es administrativa y no jurisdiccional. |
 | [TCA Sección III 91-2015](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%2091-2015.md) | 2015-03-10 | Santa Cruz | Anula un voto consignado por error | El Tribunal anula el voto que por error se anotó en el libro si el asunto seguía pendiente de análisis. |
 | [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 86-2015](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2086-2015.md) | 2015-02-25 | Pococí | Rechazo de plano | No cabe apelación contra lo que resuelve el Tribunal como jerarca impropio: su función es administrativa y no jurisdiccional. |
+| [TCA Sección III 426-2014](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20426-2014.md) | 2014-09-09 | Nicoya | Anula un voto propio | El Tribunal anula de oficio el voto que por error se consignó en el libro como recurso mal elevado, cuando la apelación por inadmisión seguía pendiente de análisis. |
+| [TCA Sección III 399-2014](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20399-2014.md) | 2014-08-28 | Osa | Anula un voto propio | El Tribunal anula de oficio el voto que por error se consignó en el libro como recurso mal elevado, cuando la apelación seguía pendiente de análisis. |
+| [TCA Sección III 300-2014](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20300-2014.md) | 2014-06-30 | Oreamuno | Anula un voto propio | El Tribunal anula de oficio el voto que por error se consignó en el libro como recurso mal elevado, cuando la apelación seguía pendiente de análisis. |
+| [TCA Sección III 242-2014](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20242-2014.md) | 2014-05-21 | Santo Domingo | Anula un voto propio | El Tribunal anula de oficio el voto que por error se consignó en el libro como recurso mal admitido, cuando la apelación seguía pendiente de análisis. |
+| [TCA Sección III 243-2014](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20243-2014.md) | 2014-05-21 | Goicoechea | Anula un voto propio | El Tribunal anula de oficio el voto que por error se consignó en el libro como inadmisión, cuando el recurso contra el acuerdo del Concejo seguía pendiente de análisis. |
 | [TCA Sección III 213-2014](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20213-2014.md) | 2014-04-30 | Moravia | Con lugar: anula lo impugnado | El voto se consignó por error en el libro cuando el asunto seguía pendiente: se anula para resolverlo. |
+| [TCA Sección III 546-2013](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20546-2013.md) | 2013-12-19 | Desamparados | Anula un voto propio | El Tribunal anula de oficio el voto que por error se consignó en el libro como recurso mal elevado, cuando la apelación seguía pendiente de análisis. |
 | [TCA Sección III 250-2013](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20250-2013.md) | 2013-06-20 | Nicoya | Con lugar: anula lo impugnado | El voto se consignó por error en el libro cuando el asunto seguía pendiente: se anula para resolverlo. |
 | [TCA Sección III 117-2013](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20117-2013.md) | 2013-03-22 | Naranjo | Con lugar: anula lo impugnado | El voto se consignó por error en el libro cuando el asunto seguía pendiente: se anula para resolverlo. |
 | [TCA Sección III 387-2012](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20387-2012.md) | 2012-10-10 | Abangares | Corrige un error material de la sentencia | Se corrige el error material del fallo que identificó mal el acuerdo anulado. |
@@ -2621,7 +2614,7 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección VII 58-2020](Terminación%20anticipada%20del%20proceso/TCA%20Sección%20VII%2058-2020.md) | 2020-05-29 | Escazú | Homologa la transacción | Las partes llegaron a un acuerdo conforme a derecho: se homologa la transacción, con efecto de cosa juzgada. |
 | [TCA Sección I 70-2006](Terminación%20anticipada%20del%20proceso/TCA%20Sección%20I%2070-2006.md) | 2006-02-17 |  | Sin lugar | El proceso estuvo inactivo durante el plazo legal por causa del actor: procede la caducidad del proceso. |
 
-### Trámite del recurso ante la Municipalidad y expediente mal elevado (115)
+### Trámite del recurso ante la Municipalidad y expediente mal elevado (116)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -2643,6 +2636,7 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección III 616-2018](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%20616-2018.md) | 2018-12-18 | La Unión | Mal elevado o mal admitido | La Alcaldía elevó el recurso sin dar el emplazamiento de cinco días ante el jerarca impropio. |
 | [TCA Sección III 260-2018](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%20260-2018.md) | 2018-06-26 | Curridabat | Inadmisible | La apelación es prematura: se presentó antes de que se resolviera el recurso extraordinario de revisión. |
 | [TCA Sección III 90-2018](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%2090-2018.md) | 2018-02-26 | Goicoechea | Mal elevado o mal admitido | No consta apelación contra lo resuelto y el recurso condicionado a un rechazo futuro es prematuro. |
+| [TCA Sección III 25-2016](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%2025-2016.md) | 2016-01-26 | San José | Inadmisible | Sin prueba de que se presentó un recurso contra el acuerdo municipal, no hay apelación que habilite al jerarca impropio. |
 | [TCA Sección III 369-2015](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%20369-2015.md) | 2015-07-23 | Nicoya | Parcialmente con lugar | El Concejo no conoce la apelación contra actos de la Alcaldía, y esta debe resolver por el fondo la prescripción alegada. |
 | [TCA Sección III 38-2015](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%2038-2015.md) | 2015-01-30 | Esparza | Mal elevado o mal admitido | El Alcalde admitió como revisión lo que era una apelación: debe resolverla antes de elevar el asunto. |
 | [TCA Sección III 18-2015](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%2018-2015.md) | 2015-01-26 | Nicoya | Inadmisible | No hay apelación presentada contra lo resuelto por la Alcaldía: nada habilita la competencia del Tribunal. |

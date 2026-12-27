@@ -8,8 +8,8 @@ hora: "16:15"
 expediente: "130071131027CA"
 clase: "Jerarquía Impropia"
 redactor: "No indica redactor"
-materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+materia: "Municipal (Apelación per saltum - requisitos)"
+serie: "Apelación per saltum - requisitos"
 resultado: "Inadmisible"
 municipalidad: "Curridabat"
 descriptores: ""
@@ -18,6 +18,10 @@ descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Servicios municipales"
 
+sentido_del_fallo: "Inadmisible"
+ratio: "Es inadmisible el escrito contra un cobro municipal presentado directamente ante el Tribunal, sin haber planteado antes los recursos ante la Municipalidad."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-27"
 ---
 # Resolución N.° 532-2013 — Tribunal Contencioso Administrativo Sección III
 

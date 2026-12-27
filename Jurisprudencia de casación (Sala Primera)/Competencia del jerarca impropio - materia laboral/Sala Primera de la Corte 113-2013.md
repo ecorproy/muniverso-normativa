@@ -9,11 +9,16 @@ expediente: "110002780942LA"
 clase: ""
 resultado: "De Fondo"
 redactor: "No indica redactor"
-materia: "Por clasificar (búsqueda: Jerarquía impropia municipal)"
+materia: "Municipal (Competencia del jerarca impropio - materia laboral)"
+serie: "Competencia del jerarca impropio - materia laboral"
 descriptores: "Conflicto de competencia"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-767722"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Improcedente la consulta de competencia"
+ratio: "El juzgado de trabajo que revisa un despido municipal actúa como jerarca impropio y agota la vía administrativa; por eso no cabe la consulta de competencia, y la Municipalidad puede discutir el asunto en la vía plenaria."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-27"
 ---
 # Resolución N.° 113-2013 — Sala Primera de la Corte
 

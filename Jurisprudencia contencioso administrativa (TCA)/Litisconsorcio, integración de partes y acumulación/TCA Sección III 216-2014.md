@@ -8,8 +8,8 @@ hora: "16:00"
 expediente: "130083861027CA"
 clase: "Jerarquía Impropia"
 redactor: "No indica redactor"
-materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+materia: "Municipal (Litisconsorcio, integración de partes y acumulación)"
+serie: "Litisconsorcio, integración de partes y acumulación"
 resultado: "Otro"
 municipalidad: "San Isidro"
 descriptores: ""
@@ -18,6 +18,10 @@ descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos"
 
+sentido_del_fallo: "Ordena acumular"
+ratio: "Se acumulan al expediente más antiguo las apelaciones de distintos recurrentes contra la misma conducta municipal, para evitar fallos contradictorios."
+considerando_ratio: "No indica"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-27"
 ---
 # Resolución N.° 216-2014 — Tribunal Contencioso Administrativo Sección III
 

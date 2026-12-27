@@ -8,8 +8,8 @@ hora: "15:30"
 expediente: "150040731027CA"
 clase: "Jerarquía Impropia"
 redactor: "No indica redactor"
-materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Por clasificar"
+materia: "Municipal (Trámite del recurso ante la Municipalidad y expediente mal elevado)"
+serie: "Trámite del recurso ante la Municipalidad y expediente mal elevado"
 resultado: "Inadmisible"
 municipalidad: "San José"
 descriptores: ""
@@ -18,6 +18,10 @@ descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Concejo Municipal"
 
+sentido_del_fallo: "Inadmisible"
+ratio: "Sin prueba de que se presentó un recurso contra el acuerdo municipal, no hay apelación que habilite al jerarca impropio."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-27"
 ---
 # Resolución N.° 25-2016 — Tribunal Contencioso Administrativo Sección III
 
