@@ -237,6 +237,19 @@ def publicar(n):
         time.sleep(15)
 
 
+def general(estado, pedido, i, v, url, c):
+    """Guarda en el acervo general un pronunciamiento que no cita la norma pedida, en una carpeta por año, sin clasificar todavía."""
+    q = lambda s: str(s or "").replace('"', "'")
+    clase = "Opinión jurídica" if v["numero"].startswith("OJ") else "Dictamen"
+    carpeta = os.path.join(PGR, pedido["guardar_todo"], "Por clasificar", v["fecha"][-4:])
+    os.makedirs(carpeta, exist_ok=True)
+    fm = ["---", f'numero: "{v["numero"]}"', f'tipo: "{clase} de la Procuraduría General de la República"', f'fecha: "{iso(v["fecha"])}"', f'consultante: "{q(v["consultante"])}"',
+          f'institucion: "{q(v["institucion"])}"', 'materia: "Acervo general de la PGR (por clasificar)"', f'enlace: "{url}"', f'descargado: "{date.today().isoformat()}"', "---", ""]
+    cuerpo = re.sub(r"\n{3,}", "\n\n", re.sub(r"[ \t\u00a0]+\n", "\n", c))
+    open(os.path.join(carpeta, f"{clase} {v['numero']}.md"), "w", encoding="utf-8").write("\n".join(fm) + f"# {clase} {v['numero']}\n\n" + cuerpo + "\n")
+    estado.setdefault("generales", {})[i] = v["numero"]
+
+
 def ya_en_biblioteca():
     vistos = set()
     for base, _, archivos in os.walk(PGR):
@@ -337,6 +350,11 @@ def main():
                 continue
             if not v.get("indice") and not any(e.search(c) for e in exige):
                 estado["descartados"][i] = "no cita la norma"
+                if pedido.get("guardar_todo"):
+                    general(estado, pedido, i, v, url, c)
+                    tanda += 1
+                    if tanda % 150 == 0:
+                        publicar(tanda)
                 guardar(estado)
                 continue
             cuerpo = re.sub(r"\n{3,}", "\n\n", re.sub(r"[ \t\u00a0]+\n", "\n", c))
@@ -352,6 +370,34 @@ def main():
             guardar(estado)
             tanda += 1
             if tanda % 40 == 0:
+                publicar(tanda)
+        # 3. Acervo general: lo ya examinado que no cita la norma también se conserva, si el pedido lo dice
+        for i in sorted(estado["descartados"], key=lambda i: "".join(reversed(estado["inv"][i]["fecha"].split("/"))), reverse=True) if pedido.get("guardar_todo") else []:
+            v = estado["inv"][i]
+            if i in estado.setdefault("generales", {}) or not tiempo():
+                continue
+            if v["numero"] in presentes:
+                estado["generales"][i] = "ya estaba"
+                continue
+            try:
+                url, c = texto(pg, i)
+                time.sleep(3)
+                if len(c) < 500:
+                    raise RuntimeError("texto vacío")
+            except Exception as ex:
+                print(f"  {v['numero']}: {str(ex)[:120]}", flush=True)
+                try:
+                    nav.close()
+                except Exception as ex2:
+                    print(f"  cierre: {ex2}", flush=True)
+                nav = pw.chromium.launch()
+                pg = nav.new_page(locale="es-CR")
+                continue
+            general(estado, pedido, i, v, url, c)
+            presentes.add(v["numero"])
+            guardar(estado)
+            tanda += 1
+            if tanda % 150 == 0:
                 publicar(tanda)
         nav.close()
     guardar(estado)
