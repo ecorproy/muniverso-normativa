@@ -9,11 +9,16 @@ expediente: "250028511027CA"
 clase: "Jerarquía Impropia"
 resultado: "Competencia"
 redactor: "Luis Guillermo Rivas Loáiciga"
-materia: "Por clasificar (búsqueda: Jerarquía impropia municipal)"
+materia: "Municipal (Competencia del jerarca impropio - conflicto entre jerarcas impropios)"
+serie: "Competencia del jerarca impropio - conflicto entre jerarcas impropios"
 descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-1337968"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Omite pronunciamiento y remite el expediente"
+ratio: "El conflicto entre el Tribunal Contencioso Administrativo y un juzgado de trabajo como jerarcas impropios lo resuelve el Consejo Superior del Poder Judicial."
+considerando_ratio: "No indica"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 1395-2025 — Sala Primera de la Corte
 

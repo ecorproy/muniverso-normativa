@@ -10,10 +10,15 @@ clase: "Proceso abreviado de reconocimiento de unión de hecho"
 resultado: "De Fondo"
 redactor: "Randall Esquivel Quirós"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Unión de hecho, Proceso de reconocimiento de unión de hecho"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-421071"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Quien rompe la convivencia sin justificación no puede pedir alimentos; quien reclama un bien como ganancial debe probarlo."
+considerando_ratio: "Sétimo"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 1451-2008 — Tribunal de Familia
 

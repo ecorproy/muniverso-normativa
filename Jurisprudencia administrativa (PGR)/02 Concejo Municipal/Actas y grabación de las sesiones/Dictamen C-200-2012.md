@@ -4,10 +4,16 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2012-08-20"
 consultante: "María de los Ángeles Ulate Alfaro"
 institucion: "Municipalidad de Flores"
-materia: "Autonomía y régimen municipal"
+materia: "Concejo Municipal"
 temas: "C-200-2012"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17266&param2=0"
 descargado: "2026-12-27"
+fondo: "Concejo Municipal"
+punto_juridico: "Actas y grabación de las sesiones"
+sentido_del_dictamen: "Evacúa la consulta"
+ratio: "La Municipalidad puede reglamentar la antelación con que las actas deben estar a disposición de los regidores: es un reglamento autónomo de organización."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Dictamen C-200-2012
 

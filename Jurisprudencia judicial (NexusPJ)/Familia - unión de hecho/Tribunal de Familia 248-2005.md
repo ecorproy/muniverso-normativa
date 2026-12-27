@@ -10,10 +10,15 @@ clase: "Proceso abreviado de reconocimiento de unión de hecho"
 resultado: "De Fondo"
 redactor: "Ana María Trejos Zamora"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Unión de hecho"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-299428"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "La acción para reconocer la unión de hecho caduca a los dos años de la ruptura, aunque las partes sigan en el mismo domicilio."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 248-2005 — Tribunal de Familia
 

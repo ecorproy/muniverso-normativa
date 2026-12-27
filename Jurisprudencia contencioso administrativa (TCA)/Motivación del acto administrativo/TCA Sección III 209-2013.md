@@ -8,8 +8,8 @@ hora: "16:10"
 expediente: "110024771027CA"
 clase: "Recurso de apelación"
 redactor: "Marianella Alvarez Molina"
-materia: "Municipal (Apelación contra acuerdos del Concejo)"
-serie: "Por clasificar"
+materia: "Municipal (Motivación del acto administrativo)"
+serie: "Motivación del acto administrativo"
 resultado: "Con lugar (se acoge)"
 municipalidad: "Aserrí"
 descriptores: ""
@@ -18,6 +18,11 @@ descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Concejo Municipal; Servicios municipales; Catastro, valoración y bienes inmuebles; Infraestructura vial y obra pública"
 
+sentido_del_fallo: "Con lugar: anula lo impugnado"
+ratio: "El Concejo que se aparta de lo recomendado por el órgano director sobre un camino público debe analizar toda la prueba; si no lo hace, el acuerdo es nulo."
+considerando_ratio: "VI"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
+clasificacion_duda: "Mantiene la medida cautelar que reabrió el camino hasta que haya un nuevo acto final."
 ---
 # Resolución N.° 209-2013 — Tribunal Contencioso Administrativo Sección III
 

@@ -10,10 +10,15 @@ clase: "Proceso abreviado de reconocimiento de unión de hecho"
 resultado: "De Fondo"
 redactor: "No indica redactor"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Fuero de atracción del proceso sucesorio, Proceso sucesorio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-233408"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Resuelve el conflicto de competencia"
+ratio: "Si uno de los convivientes murió, el reconocimiento de la unión de hecho lo conoce el juzgado civil que tramita la sucesión."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 186-2003 — Sala Segunda de la Corte
 

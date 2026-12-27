@@ -8,8 +8,8 @@ hora: "15:45"
 expediente: "140072851027CA"
 clase: "Recurso de apelación"
 redactor: "Otto González Vilchez"
-materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+materia: "Municipal (Resoluciones del jerarca impropio - adición, aclaración e impugnación)"
+serie: "Resoluciones del jerarca impropio - adición, aclaración e impugnación"
 resultado: "Rechazo de plano"
 municipalidad: "Siquirres"
 descriptores: ""
@@ -18,6 +18,10 @@ descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos"
 
+sentido_del_fallo: "Rechazo de plano"
+ratio: "No cabe apelación contra lo que resuelve el Tribunal como jerarca impropio: su función es administrativa y no jurisdiccional."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 119-2015 — Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda
 

@@ -10,10 +10,16 @@ clase: "Proceso abreviado de reconocimiento de unión de hecho"
 resultado: "De Fondo"
 redactor: "Olga Marta Muñoz González"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Unión de hecho"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-242227"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "No hay unión de hecho si la convivencia se interrumpió y no completó tres años continuos con aptitud legal para casarse."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
+clasificacion_duda: "Acoge la apelación del demandado y rechaza la de la actora."
 ---
 # Resolución N.° 539-2003 — Tribunal de Familia
 

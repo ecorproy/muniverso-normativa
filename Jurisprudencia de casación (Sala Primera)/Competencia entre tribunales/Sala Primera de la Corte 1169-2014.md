@@ -9,11 +9,16 @@ expediente: "130074171027CA"
 clase: ""
 resultado: "De Fondo"
 redactor: "No indica redactor"
-materia: "Por clasificar (búsqueda: Jerarquía impropia municipal)"
+materia: "Municipal (Competencia entre tribunales)"
+serie: "Competencia entre tribunales"
 descriptores: "Conflicto de competencias"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-768983"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Resuelve el conflicto de competencia"
+ratio: "Quien ya apeló su despido ante el juzgado de trabajo como jerarca impropio puede pedir la nulidad del acto en la jurisdicción contencioso-administrativa."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 1169-2014 — Sala Primera de la Corte
 

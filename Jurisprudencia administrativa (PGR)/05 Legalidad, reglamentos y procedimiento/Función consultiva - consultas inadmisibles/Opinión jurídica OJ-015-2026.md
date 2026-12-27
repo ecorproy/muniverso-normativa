@@ -4,10 +4,17 @@ tipo: "Opinión jurídica de la Procuraduría General de la República"
 fecha: "2026-01-23"
 consultante: "Izquierdo Sandí Óscar"
 institucion: "Asamblea Legislativa"
-materia: "Autonomía y régimen municipal"
+materia: "Legalidad, reglamentos y procedimiento"
 temas: "OJ-015-2026"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25283&param2=0"
 descargado: "2026-12-27"
+fondo: "Legalidad, reglamentos y procedimiento"
+punto_juridico: "Función consultiva - consultas inadmisibles"
+sentido_del_dictamen: "Consulta inadmisible"
+ratio: "Es inadmisible la consulta de un legislador que no acredita su relación con el control político y parece de interés particular."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "Aun así, resume su criterio sobre vacaciones y permisos sin goce: durante el permiso se conserva la plaza y sigue rigiendo el deber de probidad."
 ---
 # Opinión jurídica OJ-015-2026
 

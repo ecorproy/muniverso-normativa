@@ -9,11 +9,16 @@ expediente: "190023041027CA"
 clase: "Jerarquía Impropia"
 resultado: "Competencia"
 redactor: "Luis Guillermo Rivas Loáiciga"
-materia: "Por clasificar (búsqueda: Jerarquía impropia municipal)"
+materia: "Municipal (Competencia del jerarca impropio - conflicto entre jerarcas impropios)"
+serie: "Competencia del jerarca impropio - conflicto entre jerarcas impropios"
 descriptores: "Conflicto de competencias"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-1209317"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Resuelve el conflicto de competencia"
+ratio: "La Sala Primera no resuelve conflictos entre órganos administrativos; en beneficio del usuario, devuelve el asunto al Tribunal Contencioso Administrativo como jerarca impropio."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 49-2024 — Sala Primera de la Corte
 

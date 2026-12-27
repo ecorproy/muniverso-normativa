@@ -9,11 +9,16 @@ expediente: "260130470007CO"
 clase: "Recurso de amparo"
 resultado: "Desconocido"
 redactor: "Fernando Castillo Víquez"
-materia: "Por clasificar (búsqueda: Jerarquía impropia municipal)"
+materia: "Municipal (Competencia de la Sala - cumplimiento y trámite ante el jerarca impropio)"
+serie: "Competencia de la Sala - cumplimiento y trámite ante el jerarca impropio"
 descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1392046"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Rechazo de plano"
+ratio: "No le toca a la Sala Constitucional ordenar que se cumpla la resolución del jerarca impropio que anuló un despido: es un asunto de legalidad."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 15999-2026 — Sala Constitucional
 

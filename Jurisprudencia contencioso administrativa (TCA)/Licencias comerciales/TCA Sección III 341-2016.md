@@ -8,8 +8,8 @@ hora: "14:25"
 expediente: "150110991027CA"
 clase: "Jerarquía Impropia"
 redactor: "Francisco José Chaves Torres"
-materia: "Municipal (Apelación contra actos de funcionarios municipales)"
-serie: "Por clasificar"
+materia: "Municipal (Licencias comerciales)"
+serie: "Licencias comerciales"
 resultado: "Sin lugar (se rechaza o confirma)"
 municipalidad: "San José"
 descriptores: ""
@@ -18,6 +18,10 @@ descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Alcaldía"
 
+sentido_del_fallo: "Sin lugar"
+ratio: "Presentar la solicitud de patente no autoriza a operar: sin licencia otorgada procede la clausura, y no hay igualdad en la ilegalidad."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 341-2016 — Tribunal Contencioso Administrativo Sección III
 

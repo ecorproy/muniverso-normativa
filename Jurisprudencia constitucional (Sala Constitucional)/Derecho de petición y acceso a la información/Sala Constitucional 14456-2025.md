@@ -9,11 +9,17 @@ expediente: "250088920007CO"
 clase: "Recurso de amparo"
 resultado: "Desconocido"
 redactor: "Paul Rueda Leal"
-materia: "Por clasificar (búsqueda: Jerarquía impropia municipal)"
+materia: "Municipal (Derecho de petición y acceso a la información)"
+serie: "Derecho de petición y acceso a la información"
 descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1291306"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "La Municipalidad debe responder en forma puntual cada solicitud de información; enviar un memorial general durante el amparo no basta."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
+clasificacion_duda: "Las solicitudes preguntaban por expedientes de jerarquía impropia de despidos."
 ---
 # Resolución N.° 14456-2025 — Sala Constitucional
 

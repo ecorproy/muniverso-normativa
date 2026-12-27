@@ -9,11 +9,16 @@ expediente: "200000421537LA"
 clase: "Jerarquía Impropia"
 resultado: "De Fondo"
 redactor: "Luis Carlos Alvarado Valverde"
-materia: "Municipal (Jerarquía impropia municipal)"
+materia: "Municipal (Competencia del jerarca impropio - conflicto entre jerarcas impropios)"
+serie: "Competencia del jerarca impropio - conflicto entre jerarcas impropios"
 descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1008482"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Incompetencia: remite el asunto"
+ratio: "El conflicto entre juzgados de trabajo que actúan como jerarcas impropios lo resuelve el Consejo Superior del Poder Judicial, no el Tribunal de Apelación, porque su función es administrativa."
+considerando_ratio: "No indica"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 388-2020 — Tribunal de Apelación Civil y Trabajo Zona Atlántica Sede Limón Materia Laboral
 

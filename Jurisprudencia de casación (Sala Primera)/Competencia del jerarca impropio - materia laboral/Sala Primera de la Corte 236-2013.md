@@ -9,11 +9,16 @@ expediente: "110000040028LA"
 clase: ""
 resultado: "De Fondo"
 redactor: "No indica redactor"
-materia: "Por clasificar (búsqueda: Jerarquía impropia municipal)"
+materia: "Municipal (Competencia del jerarca impropio - materia laboral)"
+serie: "Competencia del jerarca impropio - materia laboral"
 descriptores: "Conflicto de competencia"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-767806"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Resuelve el conflicto de competencia"
+ratio: "La apelación contra el despido municipal la conoce el juzgado de trabajo, no en función jurisdiccional sino como jerarca impropio."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 236-2013 — Sala Primera de la Corte
 

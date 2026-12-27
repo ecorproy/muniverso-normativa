@@ -8,8 +8,8 @@ hora: "13:11"
 expediente: "240069661027CA"
 clase: "Medida cautelar"
 redactor: "Ricardo Antonio Madrigal Jiménez"
-materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+materia: "Municipal (Resoluciones del jerarca impropio - adición, aclaración e impugnación)"
+serie: "Resoluciones del jerarca impropio - adición, aclaración e impugnación"
 resultado: "Rechazo de plano"
 municipalidad: "Carrillo"
 descriptores: ""
@@ -18,6 +18,10 @@ descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos"
 
+sentido_del_fallo: "Rechazo de plano"
+ratio: "No cabe apelación contra el auto del jerarca impropio que deniega una medida cautelar: no se le aplican los artículos 30 y 133 del CPCA."
+considerando_ratio: "I"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 367-2026 — Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda
 

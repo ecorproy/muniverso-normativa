@@ -8,8 +8,8 @@ hora: "14:37"
 expediente: "130016201027CA"
 clase: "Jerarquía Impropia"
 redactor: "Otto González Vilchez"
-materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+materia: "Municipal (Resoluciones del jerarca impropio - adición, aclaración e impugnación)"
+serie: "Resoluciones del jerarca impropio - adición, aclaración e impugnación"
 resultado: "Rechazo de plano"
 municipalidad: "Pococí"
 descriptores: ""
@@ -18,6 +18,10 @@ descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos"
 
+sentido_del_fallo: "Rechazo de plano"
+ratio: "No cabe apelación contra lo que resuelve el Tribunal como jerarca impropio: su función es administrativa y no jurisdiccional."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 86-2015 — Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda
 

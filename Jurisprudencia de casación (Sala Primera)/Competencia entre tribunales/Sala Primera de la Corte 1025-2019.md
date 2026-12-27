@@ -9,11 +9,16 @@ expediente: "170036811027CA"
 clase: "Proceso de conocimiento"
 resultado: "Competencia"
 redactor: "Luis Guillermo Rivas Loáiciga"
-materia: "Por clasificar (búsqueda: Jerarquía impropia municipal)"
+materia: "Municipal (Competencia entre tribunales)"
+serie: "Competencia entre tribunales"
 descriptores: "Conflicto de competencias"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-925906"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Resuelve el conflicto de competencia"
+ratio: "La demanda de una municipalidad para anular lo que resolvió el juzgado de trabajo como jerarca impropio la conoce la jurisdicción contencioso-administrativa."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 1025-2019 — Sala Primera de la Corte
 

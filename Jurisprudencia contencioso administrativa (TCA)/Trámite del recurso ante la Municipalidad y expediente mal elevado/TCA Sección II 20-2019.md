@@ -8,8 +8,8 @@ hora: "08:30"
 expediente: "180085001027CA"
 clase: "Recurso de apelación"
 redactor: "Juan Pablo Zeledon Hernandez"
-materia: "Municipal (Apelación contra actos del alcalde)"
-serie: "Por clasificar"
+materia: "Municipal (Trámite del recurso ante la Municipalidad y expediente mal elevado)"
+serie: "Trámite del recurso ante la Municipalidad y expediente mal elevado"
 resultado: "Mal elevado"
 municipalidad: "Mora"
 descriptores: ""
@@ -18,6 +18,10 @@ descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Alcaldía"
 
+sentido_del_fallo: "Mal elevado o mal admitido"
+ratio: "Antes de elevar la apelación, la Municipalidad debe emplazar por cinco días a la parte; si no lo hace, el asunto está mal elevado."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 20-2019 — Tribunal Contencioso Administrativo Sección II
 

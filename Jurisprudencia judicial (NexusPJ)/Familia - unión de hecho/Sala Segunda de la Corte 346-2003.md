@@ -10,10 +10,15 @@ clase: "Proceso abreviado de reconocimiento de unión de hecho"
 resultado: "De Fondo"
 redactor: "Victor Francisco Cruz Lopez"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Proceso de reconocimiento de unión de hecho, Fuero de atracción del proceso sucesorio, Valoración de la prueba en materia de familia, Unión de hecho"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-241210"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Probada la convivencia, la separación por enfermedad no la rompe: quien alega una separación definitiva debe acreditarla."
+considerando_ratio: "VI"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 346-2003 — Sala Segunda de la Corte
 

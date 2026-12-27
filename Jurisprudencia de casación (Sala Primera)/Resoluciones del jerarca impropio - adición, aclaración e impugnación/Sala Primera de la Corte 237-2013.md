@@ -9,11 +9,16 @@ expediente: "110002690942LA"
 clase: ""
 resultado: "De Fondo"
 redactor: "No indica redactor"
-materia: "Por clasificar (búsqueda: Jerarquía impropia municipal)"
+materia: "Municipal (Resoluciones del jerarca impropio - adición, aclaración e impugnación)"
+serie: "Resoluciones del jerarca impropio - adición, aclaración e impugnación"
 descriptores: "Conflicto de competencia"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-767807"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Improcedente la consulta: devuelve el expediente"
+ratio: "Lo que resuelve el juzgado de trabajo como jerarca impropio agota la vía y no tiene apelación; la Municipalidad puede discutirlo en la vía plenaria."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 237-2013 — Sala Primera de la Corte
 

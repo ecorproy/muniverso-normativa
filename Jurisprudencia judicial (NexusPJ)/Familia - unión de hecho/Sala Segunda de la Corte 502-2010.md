@@ -10,10 +10,15 @@ clase: "Proceso ordinario de reconocimiento de unión de hecho"
 resultado: "De Fondo"
 redactor: "Eva María Camacho Vargas"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Unión de hecho"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-465528"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "La convivencia anterior a la Ley 7532 cuenta para el plazo si la unión continuó después de su vigencia: no hay aplicación retroactiva."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 502-2010 — Sala Segunda de la Corte
 

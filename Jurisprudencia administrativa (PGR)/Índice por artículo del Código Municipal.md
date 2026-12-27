@@ -8,7 +8,7 @@ temas: "Código Municipal; Ley 7794"
 
 Pronunciamientos sobre cada artículo del Código Municipal, en su numeración actual. Reúne la lista oficial de SINALEVI (consulta del 2026-12-26) y los demás que citan el artículo en su texto, porque esa lista no los trae todos. Se resumen los que aplican o interpretan el artículo; los demás van solo con su número.
 
-- Pronunciamientos: 2203, de los cuales 638 no figuran en la lista de SINALEVI. De ellos, 2203 están en esta biblioteca y 2203 ya tienen resumida su ratio decidendi.
+- Pronunciamientos: 2207, de los cuales 642 no figuran en la lista de SINALEVI. De ellos, 2207 están en esta biblioteca y 2207 ya tienen resumida su ratio decidendi.
 - «Reforma posterior»: el artículo cambió después del pronunciamiento; antes de citarlo hay que comparar el inciso.
 - Los marcados con ° no tienen todavía su texto en la biblioteca.
 
@@ -735,7 +735,7 @@ Otros: C-135-2024, OJ-043-2024, C-096-2022, C-022-2022, C-105-2020, C-316-2018, 
 - **[C-131-2006](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13791&param2=0)** (2006): El regidor debe votar todos los asuntos; ni un reglamento puede permitirle abstenerse fuera de los casos de ley.
 - **[C-178-2005](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13188&param2=0)** (2005): Los integrantes del Consejo Directivo de la federación no cobran dieta si se ausentan, aunque estén representándola.
 
-Otros: C-061-2025, C-278-2016, C-320-2014, C-202-2011, OJ-019-2009, C-022-2009, C-240-2005.
+Otros: OJ-015-2026, C-061-2025, C-278-2016, C-320-2014, C-202-2011, OJ-019-2009, C-022-2009, C-240-2005.
 
 ## Artículo 33
 
@@ -944,7 +944,7 @@ Otros: C-210-2020, OJ-154-2016, C-208-2008.
 - **[C-301-2019](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21785&param2=0)** (2019): Los regidores no tienen derecho a que sus intervenciones se transcriban literalmente; sí al registro de su voto negativo y sus razones.
 - **[C-077-2019](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21504&param2=0)** (2019): El Alcalde debe asistir a las sesiones ordinarias sin que lo convoquen, y a él corresponde convocar las extraordinarias cuando lo pida el Concejo o los regidores.
 
-Otros: C-283-2024, C-022-2024, C-278-2020, C-210-2020, C-156-2020, C-155-2019, C-309-2018, C-132-2018, C-303-2017, OJ-154-2016, C-205-2016, C-215-2012, C-216-2011, C-203-2011, C-184-2010, C-144-2006, C-223-2003.
+Otros: C-283-2024, C-022-2024, C-278-2020, C-210-2020, C-156-2020, C-155-2019, C-309-2018, C-132-2018, C-303-2017, OJ-154-2016, C-205-2016, C-215-2012, C-200-2012, C-216-2011, C-203-2011, C-184-2010, C-144-2006, C-223-2003.
 
 ## Artículo 48
 
@@ -957,7 +957,7 @@ Otros: C-283-2024, C-022-2024, C-278-2020, C-210-2020, C-156-2020, C-155-2019, C
 - **[C-077-2019](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21504&param2=0)** (2019): El Alcalde debe asistir a las sesiones ordinarias sin que lo convoquen, y a él corresponde convocar las extraordinarias cuando lo pida el Concejo o los regidores.
 - **[C-303-2017](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=20263&param2=0)** (2017): Cualquier regidor puede pedir la revisión de un acuerdo antes de aprobarse el acta, aunque no asistiera a la sesión anterior (art. 48 del Código Municipal).
 
-Otros: C-155-2019, C-309-2018, C-221-2018, C-205-2016, C-153-2014, C-215-2012, C-116-2012, C-216-2011, C-203-2011, C-184-2010, C-173-2009, C-285-2006, C-144-2006, C-223-2003, C-143-2000.
+Otros: C-155-2019, C-309-2018, C-221-2018, C-205-2016, C-153-2014, C-215-2012, C-200-2012, C-116-2012, C-216-2011, C-203-2011, C-184-2010, C-173-2009, C-285-2006, C-144-2006, C-223-2003, C-143-2000.
 
 ## Artículo 49
 
@@ -1738,7 +1738,7 @@ Otros: C-022-2022, OJ-164-2016, C-134-1998.
 - **[C-012-2010](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16184&param2=0)** (2010): El concejo puede aprobar el traspaso de locales del mercado si una norma eficaz lo autoriza; el reglamento de Grecia no lo era por falta de publicación. El traspaso de la licencia de licores también exige su autorización. Reforma posterior: Ley 10795 (2025-11-18).
 - **[C-123-2002](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11133&param2=0)** (2002): El Concejo puede autorizar el cambio de destino de un local del mercado, incluso para una casa de empeño. Reforma posterior: Ley 10795 (2025-11-18).
 
-Otros: C-123-2026, OJ-164-2016, C-146-2012, OJ-058-2010, C-158-2004.
+Otros: C-123-2026, OJ-164-2016, C-146-2012, OJ-058-2010, C-158-2004, C-011-2003.
 
 ## Artículo 112 (antes, 103)
 
@@ -2405,7 +2405,7 @@ Otros: C-206-2025, C-181-2024.
 - **[C-073-2010](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16279&param2=0)** (2010): La Administración debe resolver por sí misma, según los precedentes citados, si continúa el procedimiento después de que el jerarca impropio agota la vía.
 - **[C-028-2010](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16252&param2=0)** (2010): La gestión ordinaria es del Alcalde; son del Concejo las competencias que la ley le da y las que exigen ponderar intereses generales.
 
-Otros: C-092-2026, C-237-2019, C-304-2017, C-062-2011, C-216-2007, OJ-191-2005, C-334-2005, C-317-2005, OJ-059-2004, C-055-2003, C-271-2002, C-143-2000.
+Otros: C-092-2026, C-237-2019, C-304-2017, C-066-2014, C-062-2011, C-216-2007, OJ-191-2005, C-334-2005, C-317-2005, OJ-059-2004, C-055-2003, C-271-2002, C-143-2000.
 
 ## Artículo 166 (antes, 157)
 

@@ -10,10 +10,15 @@ clase: ""
 resultado: "De Fondo"
 redactor: "María Alexandra Bogantes Rodríguez"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Caducidad, Unión de hecho"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0005-813879"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "Aunque se anuló la norma, se reconoce la unión de hecho irregular que ya cumplía sus requisitos: es una situación jurídica consolidada. La acción caduca a los dos años de la muerte."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 1067-2010 — Sala Segunda de la Corte
 

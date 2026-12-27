@@ -4,10 +4,16 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2003-01-23"
 consultante: "Delia Villalobos A."
 institucion: "Instituto Costarricense del Deporte y la Recreación"
-materia: "Autonomía y régimen municipal"
+materia: "Licencias comerciales y desarrollo económico"
 temas: "C-011-2003"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11634&param2=0"
 descargado: "2026-12-27"
+fondo: "Licencias comerciales y desarrollo económico"
+punto_juridico: "Licencias de licores"
+sentido_del_dictamen: "Evacúa la consulta"
+ratio: "El ICODER no puede limitar por acto general el licor alrededor de las instalaciones deportivas; en las públicas, quien las administra sí puede impedir su consumo e ingreso."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Dictamen C-011-2003
 

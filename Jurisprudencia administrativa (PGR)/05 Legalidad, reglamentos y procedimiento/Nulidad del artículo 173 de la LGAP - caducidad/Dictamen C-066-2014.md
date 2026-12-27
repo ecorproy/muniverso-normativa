@@ -4,10 +4,16 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2014-03-04"
 consultante: "Jannina Villalobos Solís"
 institucion: "Municipalidad de Tibás"
-materia: "Autonomía y régimen municipal"
+materia: "Legalidad, reglamentos y procedimiento"
 temas: "C-066-2014"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18151&param2=0"
 descargado: "2026-12-27"
+fondo: "Legalidad, reglamentos y procedimiento"
+punto_juridico: "Nulidad del artículo 173 de la LGAP - caducidad"
+sentido_del_dictamen: "Devuelve sin dictamen favorable"
+ratio: "No procede el dictamen favorable: el plazo para anular de oficio el acuerdo que autorizó el traspaso de la patente ya había caducado."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Dictamen C-066-2014
 

@@ -8,8 +8,8 @@ hora: "11:00"
 expediente: "130045261027CA"
 clase: "Jerarquía Impropia"
 redactor: "No indica redactor"
-materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+materia: "Municipal (Resoluciones del jerarca impropio - adición, aclaración e impugnación)"
+serie: "Resoluciones del jerarca impropio - adición, aclaración e impugnación"
 resultado: "Con lugar (se acoge)"
 municipalidad: "Santa Cruz"
 descriptores: ""
@@ -18,6 +18,11 @@ descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos"
 
+sentido_del_fallo: "Anula un voto consignado por error"
+ratio: "El Tribunal anula el voto que por error se anotó en el libro si el asunto seguía pendiente de análisis."
+considerando_ratio: "Único"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
+clasificacion_duda: "No resuelve el fondo."
 ---
 # Resolución N.° 91-2015 — Tribunal Contencioso Administrativo Sección III
 

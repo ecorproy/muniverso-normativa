@@ -8,8 +8,8 @@ hora: "08:40"
 expediente: "150049611027CA"
 clase: "Jerarquía Impropia"
 redactor: "No indica redactor"
-materia: "Municipal (Jerarquía impropia municipal)"
-serie: "Por clasificar"
+materia: "Municipal (Competencia del jerarca impropio - otras materias y límites del control)"
+serie: "Competencia del jerarca impropio - otras materias y límites del control"
 resultado: "Inadmisible"
 municipalidad: "Desamparados"
 descriptores: ""
@@ -18,6 +18,10 @@ descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
 fondo: "Veto y recursos contra acuerdos; Servicios municipales"
 
+sentido_del_fallo: "Inadmisible"
+ratio: "El jerarca impropio revisa la legalidad de lo impugnado según los agravios: no evacúa consultas ni orienta sobre cómo resolver un problema con la Municipalidad."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 553-2015 — Tribunal Contencioso Administrativo Sección III
 

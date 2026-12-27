@@ -9,11 +9,16 @@ expediente: "120013731027CA"
 clase: ""
 resultado: "De Fondo"
 redactor: "No indica redactor"
-materia: "Por clasificar (búsqueda: Jerarquía impropia municipal)"
+materia: "Municipal (Competencia entre tribunales)"
+serie: "Competencia entre tribunales"
 descriptores: "Conflicto de competencias"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-767697"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Resuelve el conflicto de competencia"
+ratio: "El servidor municipal puede renunciar a la apelación ante el jerarca impropio y pedir la nulidad de su cese en la jurisdicción contencioso-administrativa."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-26"
 ---
 # Resolución N.° 1650-2012 — Sala Primera de la Corte
 

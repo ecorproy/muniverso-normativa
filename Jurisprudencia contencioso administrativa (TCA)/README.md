@@ -378,7 +378,7 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección III 364-2008](Actos%20no%20recurribles%20-%20reglamentarios%20o%20de%20alcance%20general/TCA%20Sección%20III%20364-2008.md) | 2008-06-05 | Belén | Mal elevado o mal admitido | El transitorio de un reglamento es una norma y no tiene recurso en esta vía (art. 154 d del Código Municipal). |
 | [TCA Sección I 462-2006](Actos%20no%20recurribles%20-%20reglamentarios%20o%20de%20alcance%20general/TCA%20Sección%20I%20462-2006.md) | 2006-10-18 | Tibás | Con lugar | El acuerdo que aprueba un reglamento no tiene recurso de revisión: el Concejo no podía revocarlo por esa vía. |
 
-### Agotamiento de la vía administrativa y caducidad de la acción (21)
+### Agotamiento de la vía administrativa y caducidad de la acción (22)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -389,6 +389,7 @@ Total: 0 · actualizado 2026-12-27
 | [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 116-2022](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20116-2022.md) | 2022-04-01 | Alajuela | Sin lugar | El actor no probó haber recurrido ante el jerarca impropio municipal: la demanda es inadmisible por no agotar la vía. |
 | [TCA Sección II 11-2022](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%20Sección%20II%2011-2022.md) | 2022-02-24 | Escazú | Inadmisible | La demanda se presentó después de vencido el plazo de caducidad: es inadmisible. |
 | [TCA 209-2022](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%20209-2022.md) | 2022-02-10 | Heredia | Inadmisible | La actora no demostró haber agotado la vía ante el jerarca impropio, requisito en materia municipal. |
+| [TCA 1634-2021](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%201634-2021.md) | 2021-11-23 | San Pablo | Rechaza la excepción de falta de agotamiento | Quien solo reclama daños y perjuicios a la Municipalidad, sin pedir nulidades, no está obligado a agotar la vía ante el jerarca impropio. |
 | [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 311-2021](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20311-2021.md) | 2021-08-23 | Sarapiquí | Inadmisible | La demanda es inadmisible: no se agotó la vía, porque faltó apelar ante el Tribunal lo resuelto por el alcalde. |
 | [TCA 2136-2019](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%202136-2019.md) | 2019-11-25 | Curridabat | Inadmisible | La demanda contra el despido es inadmisible: no se probó haber agotado la vía con la apelación ante el tribunal de trabajo. |
 | [TCA 1930-2019](Agotamiento%20de%20la%20vía%20administrativa%20y%20caducidad%20de%20la%20acción/TCA%201930-2019.md) | 2019-10-22 | Curridabat | Inadmisible | El pago del reajuste es un acto de efecto instantáneo: la Municipalidad pidió la lesividad después del año y la acción caducó. |
@@ -797,7 +798,7 @@ Total: 0 · actualizado 2026-12-27
 | [Sentencia TCA III 2014-000108](Competencia%20del%20jerarca%20impropio%20-%20materia%20electoral/Sentencia%20TCA%20III%202014-000108.md) | 2014-03-12 | Siquirres | Mal elevado o mal admitido | La convocatoria a un plebiscito para revocar el mandato del alcalde es materia electoral: el Tribunal no es competente. |
 | [Sentencia TCA III 2012-000300](Competencia%20del%20jerarca%20impropio%20-%20materia%20electoral/Sentencia%20TCA%20III%202012-000300.md) | 2012-07-31 | Pérez Zeledón | Mal elevado o mal admitido | El plebiscito para revocar el mandato del alcalde es materia electoral: el Tribunal no es competente. |
 
-### Competencia del jerarca impropio - materia laboral (268)
+### Competencia del jerarca impropio - materia laboral (269)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -963,6 +964,7 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección III 69-2019](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%2069-2019.md) | 2019-01-31 | San José | Incompetencia: remite el asunto | Lo resuelto por la Alcaldía en materia laboral se apela ante el juzgado de trabajo, como jerarca impropio, y no ante este Tribunal. |
 | [TCA Sección III 67-2019](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%2067-2019.md) | 2019-01-31 | Escazú | Incompetencia: remite el asunto | Lo resuelto por la Alcaldía en materia laboral se apela ante el juzgado de trabajo, como jerarca impropio, y no ante este Tribunal. |
 | [TCA Sección III 66-2019](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%2066-2019.md) | 2019-01-31 | San José | Incompetencia: remite el asunto | Lo resuelto por la Alcaldía en materia laboral se apela ante el juzgado de trabajo, como jerarca impropio, y no ante este Tribunal. |
+| [TCA 22-2019](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%2022-2019.md) | 2019-01-23 | Esparza | Incompetencia: remite el asunto | El cobro de salarios por recargo de funciones es laboral: lo conoce el juzgado de trabajo como jerarca impropio, no el Tribunal Contencioso Administrativo. |
 | [TCA Sección III 14-2019](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%2014-2019.md) | 2019-01-18 | San José | Incompetencia: remite el asunto | Lo resuelto por la Alcaldía en materia laboral se apela ante el juzgado de trabajo, como jerarca impropio, y no ante este Tribunal. |
 | [TCA Sección III 10-2019](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%2010-2019.md) | 2019-01-17 | San José | Incompetencia: remite el asunto | Lo resuelto por la Alcaldía en materia laboral se apela ante el juzgado de trabajo, como jerarca impropio, y no ante este Tribunal. |
 | [TCA Sección III 8-2019](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%208-2019.md) | 2019-01-15 | Heredia | Incompetencia: remite el asunto | Lo resuelto por la Alcaldía en materia laboral se apela ante el juzgado de trabajo, como jerarca impropio, y no ante este Tribunal. |
@@ -1165,7 +1167,7 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección III 611-2002](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%20Sección%20III%20611-2002.md) | 2002-07-05 | Belén | Mal elevado o mal admitido | El acuerdo que confirma el impuesto sobre canteras es tributario y no tiene recurso en esta vía. |
 | [TCA Sección III 125-2001](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%20Sección%20III%20125-2001.md) | 2001-02-09 |  | Rechazo de plano | El cobro de un tributo municipal se impugna en el proceso especial tributario, no ante el jerarca impropio. |
 
-### Competencia del jerarca impropio - otras materias y límites del control (113)
+### Competencia del jerarca impropio - otras materias y límites del control (114)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -1215,6 +1217,7 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección III 61-2017](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%2061-2017.md) | 2017-02-16 | Curridabat | Remite el asunto a la Presidencia de la República | El conflicto de competencia entre el ICE y la Municipalidad se remite a la Presidencia de la República, que debe indicar el órgano competente. |
 | [TCA Sección III 455-2016](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%20455-2016.md) | 2016-10-21 | Heredia | Mal elevado o mal admitido | La devolución de tributos ya pagados se reclama ante los tribunales, no ante el jerarca impropio. |
 | [TCA Sección III 383-2016](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%20383-2016.md) | 2016-08-31 | Aserrí | Sin lugar | En esta vía solo se revisa si el acuerdo es legal: el incumplimiento de lo resuelto por el Tribunal Ambiental Administrativo se reclama por la ejecución de ese acto. |
+| [TCA Sección III 553-2015](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%20553-2015.md) | 2015-11-17 | Desamparados | Inadmisible | El jerarca impropio revisa la legalidad de lo impugnado según los agravios: no evacúa consultas ni orienta sobre cómo resolver un problema con la Municipalidad. |
 | [TCA Sección III 442-2015](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%20442-2015.md) | 2015-09-08 | Pococí | Inadmisible | La sanción de un alcalde electo la deciden el Tribunal Supremo de Elecciones y la Contraloría: el acuerdo solo la recomienda. |
 | [TCA Sección III 441-2015](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%20441-2015.md) | 2015-09-07 | Pococí | Inadmisible | La sanción de una vicealcaldesa electa la deciden el Tribunal Supremo de Elecciones y la Contraloría: el acuerdo solo la recomienda. |
 | [TCA Sección III 313-2015](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%20313-2015.md) | 2015-06-23 | Guatuso | Inadmisible | El jerarca impropio no controla omisiones ni actuaciones materiales: solo conoce apelaciones contra actos formales. |
@@ -1975,7 +1978,7 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección III 4449-1995](Legitimación%20para%20recurrir/TCA%20Sección%20III%204449-1995.md) | 1995-10-09 |  | Mal elevado o mal admitido | El regidor y el vecino sin una lesión directa y personal carecen de legitimación para apelar el nombramiento de la comisión de festejos. |
 | [TCA Sección III 3151-1994](Legitimación%20para%20recurrir/TCA%20Sección%20III%203151-1994.md) | 1994-11-08 | Parrita | Con lugar | Quien defiende un interés difuso está legitimado para recurrir el acuerdo municipal. |
 
-### Licencias comerciales (24)
+### Licencias comerciales (25)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -1989,6 +1992,7 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección III 445-2017](Licencias%20comerciales/TCA%20Sección%20III%20445-2017.md) | 2017-10-31 | Limón | Con lugar: anula lo impugnado | La licencia de ventas estacionarias solo se revoca con el procedimiento que exige la ley, no por decisión directa. |
 | [TCA Sección III 385-2017](Licencias%20comerciales/TCA%20Sección%20III%20385-2017.md) | 2017-09-29 | Orotina | Sin lugar | El cierre del local es proporcional: modificó la construcción sin permiso, y puede reabrir cuando lo obtenga. |
 | [TCA Sección III 60-2017](Licencias%20comerciales/TCA%20Sección%20III%2060-2017.md) | 2017-02-16 | Jiménez | Sin lugar | La licencia de una actividad no cubre otras: cada actividad requiere obtener antes su propia licencia. |
+| [TCA Sección III 341-2016](Licencias%20comerciales/TCA%20Sección%20III%20341-2016.md) | 2016-07-28 | San José | Sin lugar | Presentar la solicitud de patente no autoriza a operar: sin licencia otorgada procede la clausura, y no hay igualdad en la ilegalidad. |
 | [TCA Sección III 304-2016](Licencias%20comerciales/TCA%20Sección%20III%20304-2016.md) | 2016-07-08 | Orotina | Sin lugar | El recurrente no desvirtuó que ejercía una actividad lucrativa sin licencia municipal. |
 | [TCA Sección I 39-2016](Licencias%20comerciales/TCA%20Sección%20I%2039-2016.md) | 2016-05-10 | Osa | Parcialmente con lugar | La patente no puede revocarse de hecho, sin procedimiento previo, aunque se presente como una aclaración. |
 | [TCA Sección IV 43-2016](Licencias%20comerciales/TCA%20Sección%20IV%2043-2016.md) | 2016-04-29 | Belén | Con lugar | Suspender la patente sin procedimiento y por faltas de un tercero es ilegítimo y obliga a indemnizar. |
@@ -2130,7 +2134,7 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección III 129-2001](Mercados%20municipales%20-%20arrendamiento%20y%20tarifas/TCA%20Sección%20III%20129-2001.md) | 2001-02-16 | San José | Sin lugar | La cesión del local del mercado sin autorización municipal carece de valor y permite resolver el contrato. |
 | [TCA Sección III 33-2001](Mercados%20municipales%20-%20arrendamiento%20y%20tarifas/TCA%20Sección%20III%2033-2001.md) | 2001-01-19 | Pérez Zeledón | Sin lugar | La base para calcular el alquiler del mercado se discute en la vía judicial, y no hubo indefensión: recurrieron en tiempo y con abogado. |
 
-### Motivación del acto administrativo (30)
+### Motivación del acto administrativo (31)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -2156,6 +2160,7 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección III 643-2014](Motivación%20del%20acto%20administrativo/TCA%20Sección%20III%20643-2014.md) | 2014-12-18 | Pérez Zeledón | Con lugar: anula lo impugnado | La Alcaldía omitió pronunciarse sobre una de las licencias solicitadas. |
 | [TCA Sección III 385-2013](Motivación%20del%20acto%20administrativo/TCA%20Sección%20III%20385-2013.md) | 2013-09-26 | Siquirres | Parcialmente con lugar | Es nula la destitución de un miembro de la junta administrativa si el Concejo no examinó sus alegatos de defensa. |
 | [TCA Sección III 330-2013](Motivación%20del%20acto%20administrativo/TCA%20Sección%20III%20330-2013.md) | 2013-08-22 | Siquirres | Sin lugar | El acuerdo está motivado y el veto no combate sus fundamentos: el Tribunal no puede revisarlo de oficio. |
+| [TCA Sección III 209-2013](Motivación%20del%20acto%20administrativo/TCA%20Sección%20III%20209-2013.md) | 2013-05-23 | Aserrí | Con lugar: anula lo impugnado | El Concejo que se aparta de lo recomendado por el órgano director sobre un camino público debe analizar toda la prueba; si no lo hace, el acuerdo es nulo. |
 | [TCA Sección III 504-2012](Motivación%20del%20acto%20administrativo/TCA%20Sección%20III%20504-2012.md) | 2012-11-22 | Moravia | Con lugar: anula lo impugnado | Prohibir por completo los plaguicidas en los parques es desproporcionado: procede regular su uso con criterios técnicos. |
 | [TCA Sección III 368-2011](Motivación%20del%20acto%20administrativo/TCA%20Sección%20III%20368-2011.md) | 2011-09-30 | Naranjo | Con lugar: anula lo impugnado | El acuerdo no explicó cómo consideró los estudios sobre el agua y los bosques de la finca: es nulo por falta de motivación. |
 | [TCA Sección III 356-2011](Motivación%20del%20acto%20administrativo/TCA%20Sección%20III%20356-2011.md) | 2011-09-22 | San José | Con lugar: anula lo impugnado | La orden de pintar la fachada no explicó las razones estéticas, higiénicas o de otro tipo que la justificaban: es nula. |
@@ -2226,22 +2231,6 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección III 7902-1998](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%207902-1998.md) | 1998-05-29 | Heredia | Sin lugar | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 5000-1996](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%205000-1996.md) | 1996-03-08 | Matina | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 4328-1995](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%204328-1995.md) | 1995-09-22 | Belén | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
-
-### Por clasificar (11)
-
-| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
-|---|---|---|---|---|
-| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 367-2026](Por%20clasificar/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20367-2026.md) | 2026-10-01 | Carrillo | Rechazo de plano |  |
-| [TCA 1634-2021](Por%20clasificar/TCA%201634-2021.md) | 2021-11-23 | San Pablo | Sin lugar (se rechaza o confirma) |  |
-| [TCA 22-2019](Por%20clasificar/TCA%2022-2019.md) | 2019-01-23 | Esparza | Otro |  |
-| [TCA Sección III 19-2019](Por%20clasificar/TCA%20Sección%20III%2019-2019.md) | 2019-01-22 | Curridabat | Mal elevado |  |
-| [TCA Sección II 20-2019](Por%20clasificar/TCA%20Sección%20II%2020-2019.md) | 2019-01-22 | Mora | Mal elevado |  |
-| [TCA Sección III 341-2016](Por%20clasificar/TCA%20Sección%20III%20341-2016.md) | 2016-07-28 | San José | Sin lugar (se rechaza o confirma) |  |
-| [TCA Sección III 553-2015](Por%20clasificar/TCA%20Sección%20III%20553-2015.md) | 2015-11-17 | Desamparados | Inadmisible |  |
-| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 119-2015](Por%20clasificar/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20119-2015.md) | 2015-03-16 | Siquirres | Rechazo de plano |  |
-| [TCA Sección III 91-2015](Por%20clasificar/TCA%20Sección%20III%2091-2015.md) | 2015-03-10 | Santa Cruz | Con lugar (se acoge) |  |
-| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 86-2015](Por%20clasificar/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2086-2015.md) | 2015-02-25 | Pococí | Rechazo de plano |  |
-| [TCA Sección III 209-2013](Por%20clasificar/TCA%20Sección%20III%20209-2013.md) | 2013-05-23 | Aserrí | Con lugar (se acoge) |  |
 
 ### Potestad disciplinaria en el empleo público (31)
 
@@ -2504,11 +2493,12 @@ Total: 0 · actualizado 2026-12-27
 | [Sentencia TCA III 2010-001483](Rendición%20de%20cuentas%20del%20alcalde/Sentencia%20TCA%20III%202010-001483.md) | 2010-04-23 | Puntarenas | Sin lugar | La presentación tardía del informe del alcalde no lo anula ni impide que el Concejo lo conozca. |
 | [Sentencia TCA III 2009-001155](Rendición%20de%20cuentas%20del%20alcalde/Sentencia%20TCA%20III%202009-001155.md) | 2009-06-19 | Pérez Zeledón | Sin lugar | Rendir cuentas ante el Concejo es un deber del alcalde: el acuerdo que se lo exige es válido. |
 
-### Resoluciones del jerarca impropio - adición, aclaración e impugnación (26)
+### Resoluciones del jerarca impropio - adición, aclaración e impugnación (30)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
 | [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 424-2026](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20424-2026.md) | 2026-11-02 | Coto Brus | Mal elevado o mal admitido | La jerarquía impropia es función administrativa: contra lo que resuelve no cabe apelación ante los tribunales de alzada. |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 367-2026](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20367-2026.md) | 2026-10-01 | Carrillo | Rechazo de plano | No cabe apelación contra el auto del jerarca impropio que deniega una medida cautelar: no se le aplican los artículos 30 y 133 del CPCA. |
 | [TCA 6011-2026](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%206011-2026.md) | 2026-08-28 | Vázquez de Coronado | Rechazo de plano | Dictada la resolución que agota la vía, termina la competencia del jerarca impropio y no cabe incidente de nulidad. |
 | [TCA 10020-2025](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%2010020-2025.md) | 2025-10-21 | Moravia | Rechazo de plano | La adición y aclaración no sirve para impugnar lo resuelto: el fallo no era oscuro y los particulares no pueden apelar acuerdos reglamentarios. |
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 39-2024](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2039-2024.md) | 2024-03-21 | Siquirres | Rechazo de plano | La jerarquía impropia es función administrativa: contra lo que resuelve no cabe apelación ante los tribunales de alzada. |
@@ -2525,6 +2515,9 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección III 234-2016](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20234-2016.md) | 2016-06-08 | Cartago | Inadmisible | No cabe reconsideración y no hay nada oscuro ni omiso que aclarar en la resolución. |
 | [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 171-2015](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20171-2015.md) | 2015-04-15 | Santa Ana | Rechazo de plano | La jerarquía impropia es función administrativa: contra lo que resuelve no cabe apelación ante los tribunales de alzada. |
 | [TCA Sección III 126-2015](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20126-2015.md) | 2015-03-20 | Escazú | Con lugar: anula lo impugnado | La Municipalidad indujo a error al Tribunal al negar que había apelación presentada: se anula el voto anterior. |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 119-2015](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20119-2015.md) | 2015-03-16 | Siquirres | Rechazo de plano | No cabe apelación contra lo que resuelve el Tribunal como jerarca impropio: su función es administrativa y no jurisdiccional. |
+| [TCA Sección III 91-2015](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%2091-2015.md) | 2015-03-10 | Santa Cruz | Anula un voto consignado por error | El Tribunal anula el voto que por error se anotó en el libro si el asunto seguía pendiente de análisis. |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 86-2015](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2086-2015.md) | 2015-02-25 | Pococí | Rechazo de plano | No cabe apelación contra lo que resuelve el Tribunal como jerarca impropio: su función es administrativa y no jurisdiccional. |
 | [TCA Sección III 213-2014](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20213-2014.md) | 2014-04-30 | Moravia | Con lugar: anula lo impugnado | El voto se consignó por error en el libro cuando el asunto seguía pendiente: se anula para resolverlo. |
 | [TCA Sección III 250-2013](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20250-2013.md) | 2013-06-20 | Nicoya | Con lugar: anula lo impugnado | El voto se consignó por error en el libro cuando el asunto seguía pendiente: se anula para resolverlo. |
 | [TCA Sección III 117-2013](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20117-2013.md) | 2013-03-22 | Naranjo | Con lugar: anula lo impugnado | El voto se consignó por error en el libro cuando el asunto seguía pendiente: se anula para resolverlo. |
@@ -2609,7 +2602,7 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección VII 58-2020](Terminación%20anticipada%20del%20proceso/TCA%20Sección%20VII%2058-2020.md) | 2020-05-29 | Escazú | Homologa la transacción | Las partes llegaron a un acuerdo conforme a derecho: se homologa la transacción, con efecto de cosa juzgada. |
 | [TCA Sección I 70-2006](Terminación%20anticipada%20del%20proceso/TCA%20Sección%20I%2070-2006.md) | 2006-02-17 |  | Sin lugar | El proceso estuvo inactivo durante el plazo legal por causa del actor: procede la caducidad del proceso. |
 
-### Trámite del recurso ante la Municipalidad y expediente mal elevado (113)
+### Trámite del recurso ante la Municipalidad y expediente mal elevado (115)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -2624,6 +2617,8 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección III 255-2019](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%20255-2019.md) | 2019-05-22 | Quepos | Inadmisible | Sin recurso de apelación interpuesto, el jerarca impropio no puede conocer el asunto; además, ya no hay interés actual. |
 | [TCA Sección III 34-2019](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%2034-2019.md) | 2019-01-30 | Nicoya | Mal elevado o mal admitido | El recurso lo resolvió un órgano incompetente y no se emplazó a las partes: la Municipalidad debe corregir el trámite. |
 | [TCA Sección III 17-2019](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%2017-2019.md) | 2019-01-22 | Carrillo | Mal elevado o mal admitido | La Alcaldía elevó el recurso sin dar el emplazamiento de cinco días ante el jerarca impropio. |
+| [TCA Sección II 20-2019](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20II%2020-2019.md) | 2019-01-22 | Mora | Mal elevado o mal admitido | Antes de elevar la apelación, la Municipalidad debe emplazar por cinco días a la parte; si no lo hace, el asunto está mal elevado. |
+| [TCA Sección III 19-2019](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%2019-2019.md) | 2019-01-22 | Curridabat | Mal elevado o mal admitido | Antes de elevar la apelación, la Municipalidad debe emplazar por cinco días a la parte; si no lo hace, el asunto está mal elevado. |
 | [TCA 30636-2018](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%2030636-2018.md) | 2018-12-21 | Siquirres | Mal elevado o mal admitido | La Alcaldía elevó el recurso sin dar el emplazamiento de cinco días ante el jerarca impropio. |
 | [TCA Sección III 628-2018](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%20628-2018.md) | 2018-12-20 | Escazú | Con lugar: anula lo impugnado | El inferior no puede rechazar la apelación: debe elevarla al superior, que decide si es admisible y la resuelve. |
 | [TCA Sección III 616-2018](Trámite%20del%20recurso%20ante%20la%20Municipalidad%20y%20expediente%20mal%20elevado/TCA%20Sección%20III%20616-2018.md) | 2018-12-18 | La Unión | Mal elevado o mal admitido | La Alcaldía elevó el recurso sin dar el emplazamiento de cinco días ante el jerarca impropio. |
