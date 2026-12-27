@@ -1,0 +1,160 @@
+---
+numero: "C-412-2007"
+tipo: "Dictamen de la Procuraduría General de la República"
+fecha: "2007-11-19"
+consultante: "Ana Virginia Arce León"
+institucion: "Municipalidad de Heredia"
+materia: "Acervo general de la PGR (por clasificar)"
+enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14924&param2=0"
+descargado: "2026-12-27"
+---
+# Dictamen C-412-2007
+
+Dictamen : 412 - del 19/11/2007
+
+C-412-2007
+
+19 de noviembre de 2007
+
+Licenciada
+Ana Virginia Arce León
+
+Auditora Interna
+
+Municipalidad de Heredia
+
+Estimada señora:
+
+Con la aprobación de la señora Procuradora General de la República, me es grato referirme a su oficio N° AIM-210-2007 de fecha 23 de octubre del 2007, mediante el cual solicita el criterio de este Despacho sobre la procedencia de aplicar el artículo 14 de la Ley Contra la Corrupción y el Enriquecimiento Ilícito en la Función Pública y el artículo 27 de su Reglamento, a los directores administrativos del sector público, entre ellos los municipales.
+
+I.-        El puesto de director administrativo a la luz del régimen de prohibición contenido en la Ley N° 8422
+
+Vistos los términos de la consulta planteada, conviene, en primer término, transcribir lo que dispone el numeral 14 de la Ley N° 8422 y el artículo 27 del respectivo reglamento
+[1]
+, cuyos textos señalan:
+
+“Artículo 14.—Prohibición para ejercer profesiones liberales. No podrán ejercer profesiones liberales, el presidente de la República, los vicepresidentes, los magistrados del Poder Judicial y del Tribunal Supremo de Elecciones, los ministros, el contralor y el subcontralor generales de la República, el defensor y el defensor adjunto de los habitantes, el procurador general y el procurador general adjunto de la República, el regulador general de la República, el fiscal general de la República, los viceministros, los oficiales mayores, los presidentes ejecutivos, los gerentes y los directores administrativos de entidades descentralizadas, instituciones autónomas, semiautónomas y empresas públicas, los superintendentes de entidades financieras, de valores y de pensiones, sus respectivos intendentes, así como los alcaldes municipales y los subgerentes y los subdirectores administrativos, los contralores y los subcontralores internos, los auditores y los subauditores internos de la Administración Pública, así como los directores y subdirectores de departamento y los titulares de proveeduría del Sector Público. Dentro del presente Artículo quedan comprendidas las otras profesiones que el funcionario posea, aunque no constituyan requisito para ocupar el respectivo cargo público.
+
+De la prohibición anterior se exceptúan la docencia en centros de enseñanza superior fuera de la jornada ordinaria y la atención de los asuntos en los que sean parte el funcionario afectado, su cónyuge, compañero o compañera, o alguno de sus parientes por consanguinidad o afinidad hasta el tercer grado inclusive. En tales casos, no deberá afectarse el desempeño normal e imparcial del cargo; tampoco deberá producirse en asuntos que se atiendan en la misma entidad pública o Poder del Estado en que se labora”.
+
+“Artículo 27.—Prohibición para ejercer profesiones liberales. No podrán ejercer profesiones liberales, el Presidente de la República, los vicepresidentes, los magistrados propietarios tanto del Poder Judicial como del Tribunal Supremo de Elecciones (incluidos en este último caso los que asuman tal condición con arreglo a lo que establece el artículo 100 de la Constitución Política), los ministros y viceministros de gobierno, el Contralor y el Subcontralor Generales de la República, el Defensor y el Defensor adjunto de los Habitantes, el Procurador general y el Procurador General adjunto de la República, el Regulador General de la República, el Fiscal General de la República, los oficiales mayores, los presidentes ejecutivos, los gerentes generales y los gerentes y subgerentes que orgánicamente dependan de éstos, así como los directores y subdirectores generales de los órganos desconcentrados, y también los directores y subdirectores de las áreas, unidades, departamentos o dependencias -según la nomenclatura interna que corresponda- administrativas de la Administración Pública, los superintendentes de entidades financieras, de valores y de pensiones y sus respectivos intendentes, los alcaldes municipales, los auditores y los subauditores internos –sin importar la nomenclatura que éstos reciban siempre que realicen funciones y tareas como tales– de la Administración Pública. También quedarán cubiertos por esta prohibición los jefes o encargados de las áreas, unidades o dependencias de proveeduría del sector público. Para tal efecto, la mención que el artículo 14 de la Ley, hace en cuanto a los directores y subdirectores de departamento, debe entenderse referida exclusivamente a la persona o personas que ocupen un puesto de jefatura en las proveedurías del sector público. Dentro del presente artículo quedan comprendidas las otras profesiones que el funcionario posea, aunque no constituyan requisito para ocupar el respectivo cargo público.” (el resaltado es nuestro)
+
+En relación con el punto específico que atañe a la consulta, valga mencionar que este tema ha sido consultado expresamente a la Contraloría General de la República en múltiples ocasiones, de ahí que ese órgano contralor haya emitido una serie de reiterados pronunciamientos que abordan con profundidad el tema, lo cual guarda especial importancia tomando en cuenta que ya hemos señalado que la Contraloría es la competente, en última instancia, para pronunciarse en forma vinculante sobre si un determinado puesto debe quedar sujeto o no al régimen de prohibición, de conformidad con la Ley N° 8422.
+[2]
+
+En este contexto, mediante el dictamen N° C-421-2005 del 7 de diciembre de 2005 (reiterado mediante dictamen N° C-010-2006 del 16 de enero del 2006), este órgano asesor resolvió el punto consultado y expuso las siguientes consideraciones:
+
+“En consecuencia, por encontrarse fijada una postura clara sobre este aspecto, valga traer a colación las consideraciones expuestas en el oficio de la Contraloría General N° 7154 del 20 de junio del 2005, el cual explica ampliamente los alcances de las categorías de puestos respecto de las cuales se plantea la consulta, en los siguiente términos:
+
+“Ahora bien en lo que aquí interesa, en el artículo 14 de la Ley Nº 8442 se hacen dos referencias que han ocasionado algunas dudas e inquietudes ya atendidas por este Despacho y aclaradas por el Reglamento Ejecutivo a dicha norma legal, al incluir dentro de los sujetos cubiertos por dicha prohibición, a los “(...) directores y subdirectores de departamento y los titulares de proveeduría del Sector Público”, así como a los “directores y subdirectores administrativos”, referencias que dada su redacción poco clara, han llevado a tener que determinar si el interés del legislador
+[3]
+plasmado en la norma legal, fue hacer o no extensivo este régimen de prohibición a las personas que ocuparan cargos de jefatura en los órganos y entidades del sector público.
+
+En cuanto a la primera de estas referencias, debe tenerse presente que este Despacho ha tenido oportunidad de analizar el punto, y con fundamento en los antecedentes legislativos incorporados en el expediente Nº 13715, ha indicado que la mención incorporada en el numeral de cita, se encuentra referida en exclusivo a las personas que ocupen un puesto de jefatura dentro de las proveedurías del sector público, descartando con ello la inclusión de personas que ocupen puestos de jefatura diversos en órganos y entes públicos.
+
+En este sentido y no obstante su considerable extensión, nos permitimos traer a colación y transcribir las consideraciones formuladas en nuestro memorial Nº 3724 (DAGJ-829-2005) del 4 de abril de 2005
+[4]
+,  en el cual indicamos lo siguiente:
+
+“(...) Aunado a lo anterior, y con relación esta vez a la mención que la norma hace a los directores y subdirectores de departamento y los titulares de proveeduría del sector público, sin perjuicio de lo que disponga el reglamento ejecutivo por emitirse, conviene tener presente que la revisión de los antecedentes legislativos de la Ley Nº 8422, y particularmente de la moción de reiteración presentada por la diputada Laura Chinchilla Miranda a instancia de la Unión Nacional de Gobierno Locales (ver acta de la Sesión Plenaria Nº 091 del 14 de octubre de 2002), la cual condujo a la aprobación del texto otorgado finalmente al artículo 14, evidencia que el legislador quiso hacer referencia no a los directores de departamento de órganos y entidades de la Administración Pública, sino en realidad a las personas que ostenten la jefatura o sean los encargados de las proveedurías del sector público, sea que su cargo se denomine director -subdirector en caso que lo haya- o titular.
+
+En este sentido la revisión de los antecedentes legislativos, permite advertir que la mención de los cargos de director, subdirector y titular estuvo referida en los todos los casos exclusivamente a las proveedurías del sector público
+[5]
+, tomando en cuenta para ello la nomenclatura tan variada que reciben los puestos de jefatura en las proveedurías de toda la Administración Pública, sea como directores, jefes, encargados o titulares, en algunas de las cuales además de un director existe un subdirector, de ahí la amplitud de la forma en la que se encuentra redactada la norma en cuanto a este aspecto.
+
+Sobre este particular y por su pertinencia en la especie, nos permitimos transcribir las consideraciones formuladas por la diputada Chinchilla Miranda al momento de justificar la moción en comentario en los siguientes términos:
+
+“(....) En realidad lo que se adiciona a este artículo 15, se extiende la prohibición a los siguientes funcionarios: los directores y subdirectores de departamento y titulares de proveeduría del sector público.
+
+Se solicitó la incorporación a solicitud, fundamentalmente, de la Unión de Gobiernos Locales, quienes habiendo estudiado el artículo del proyecto, en discusión, consideraron que, dado que dentro de las municipalidades no existen, por ejemplo, los proveedores como tal, sino simplemente titulares o encargados de proveeduría y además para efectos de igualar los cargos de directores y subdirectores de las entidades municipales era necesario incorporar este párrafo adicional.
+
+Es decir, la idea es básicamente que haya consistencia en la extensión de la prohibición a los funcionarios de estos niveles, de las municipalidades que están siendo considerados para la Administración Pública central y descentralizada; no obstante, no se había incluido en el caso de los gobiernos locales y como les manifiesto fue planteado, precisamente, por parte de la Unión de Gobiernos Locales (...)”.
+
+Como se aprecia, basta analizar la génesis de la iniciativa de reforma al proyecto de ley original para comprender los alcances de la inclusión de la frase “así como los directores y subdirectores de departamento y los titulares de proveeduría del Sector Público”, la cual no regula más que una sola categoría de cargos, que son como ya se ha dicho, los referidos a los directores –incluso subdirector si lo hubiera-, jefes, encargados o titulares de las proveedurías institucionales que operan en toda la Administración Pública.
+
+Finalmente y a mayor abundamiento, debe advertirse que en la versión original del proyecto remitido por la Contraloría General a la Asamblea Legislativa, y durante la discusión de dicha iniciativa, no se contempló ni se habló en ningún momento de hacer extensiva la prohibición a la que se viene haciendo referencia, a los directores de departamento de los órganos y entes públicos, mención que tal y como se indicó es incorporada en el texto de la norma con motivo de la aprobación de la moción presentada por la diputada Laura Chinchilla Miranda a instancia de la Unión de Gobiernos Locales, y cuyo contenido con sustento en lo dicho líneas atrás, debe ser entendido en su correcto sentido”.
+
+En todo caso y a mayor abundamiento, importa advertir que el artículo 27 del Reglamento Ejecutivo a la Ley Nº 8422, aclara el punto y haciendo eco de lo anterior, señala en lo que interesa que “(...) Para tal efecto, la mención que el artículo 14 de la Ley, hace en cuanto a los directores y subdirectores de departamento, debe entenderse referida exclusivamente a la persona o personas que ocupen un puesto de jefatura en las proveedurías del sector público”. (el subrayado es nuestro)
+
+Por otra parte en cuanto a la segunda de las referencias legales extensiva a los directores y subdirectores administrativos, debe tomarse en cuenta el desarrollo aclaratorio que el Reglamento Ejecutivo a la Ley Nº 8422 dispone sobre el particular, normando en su artículo 27 que dentro de los sujetos vinculados por la prohibición de mérito, se incluye “(...) a  los directores y subdirectores de las áreas, unidades, departamentos o dependencias -según la nomenclatura interna que corresponda- administrativas de la Administración Pública”. (el destacado es nuestro)
+
+Este desarrollo reglamentario ha sido advertido por este Despacho, descartando la posibilidad de pensar que dicha norma, incurrió en un supuesto exceso normativo o fue más allá de lo dispuesto en la Ley Nº 8422 -como algunos lo han sostenido-, toda vez que tal y como lo hemos indicado, el numeral 27 tuvo por objeto único aclarar la referencia que el artículo 27 de la Ley Nº 8422 hace en cuanto a los directores y subdirectores administrativos, siendo éstos y solo ellos en lo que aquí interesa, los puestos de jefatura cubiertos por la prohibición de mérito. Sobre el particular en nuestro oficio Nº 3698 (DAGJ-1471) del 3 de junio de 2005 señalamos lo siguiente:
+
+“(...) Por otra parte en cuanto al artículo 27 del Reglamento Ejecutivo a la Ley Nº 8422, debe advertirse que la mención responde a la intención de dicha norma reglamentaria, de desarrollar el enunciado contenido en la Ley, en lo que toca a los directores y subdirectores administrativos de la Administración Pública.
+
+En este sentido y dado que las personas que ostentan un puesto de jefatura en las áreas o unidades administrativas, no necesariamente ostentan la condición de directores, y que de igual forma, estas áreas o unidades administrativas no necesariamente están estructuradas u organizadas como direcciones, o bien tienen una nomenclatura diversa, la norma reglamentaria reconoce estas situaciones y por ello echa mano de una redacción bastante general, sin embargo única y exclusivamente referida a las, áreas, unidades, departamentos, dependencias o cualesquiera otra nomenclatura que se utilice, administrativas en la persona de su director y su subdirector, no siendo extensiva la prohibición entonces a personas que ocupen un puesto de jefatura en áreas, unidades, departamentos o dependencias que no sean administrativas, lo cual reiteramos no constituye una novedad del reglamento sino una regulación ya prevista en la Ley. En este sentido en nuestro oficio Nº 5800 (DAGJ-1314) del 20 de mayo de 2005, indicamos en lo que interesa lo siguiente:
+
+“(...) Quizás la duda sobre la posible cobertura de la prohibición aludida a otro tipo de jefaturas  ha persistido, en virtud de otra frase incluida en el mismo ordinal reglamentario que dice: “...y también los directores y subdirectores de las áreas, unidades, departamentos o dependencias –según la nomenclatura interna que corresponda- administrativas de la Administración Pública...”, expresión que sin embargo tiene totalmente otra connotación, cual es desarrollar en un sentido amplio las nomenclaturas que suelen recibir en las distintas dependencias públicas lo que el artículo 14 de la Ley No.8422 llama: los directores administrativos de entidades descentralizadas, instituciones autónomas, semiautónomas y empresas públicas y subdirectores administrativos”.(el destacado es nuestro)
+
+Así las cosas y en lo que aquí interesa, en criterio de este Despacho son aquellas personas que ostentan un cargo de jefatura en las proveedurías del sector público, así como en las áreas, unidades, departamentos o dependencias administrativas –o cualesquiera otra denominación que éstas reciban- de la Administración Pública, las que se encuentran cubiertas por la prohibición para el ejercicio de las profesiones liberales, y en consecuencia resultan acreedoras a la retribución económica prevista en los artículos 15 de la Ley Nº 8422 y 31 de su Reglamento Ejecutivo, en la medida claro está que cumplan a plenitud con los requerimientos establecidos para tal efecto en dichos numerales.” (ver en igual sentido el oficio N° 9054 del 28 de julio del 2005).
+
+A mayor abundamiento, no debe perderse de vista que este régimen está concebido para sujetar a aquellos funcionarios que ocupan los puestos de alta jerarquía dentro de las diversas instituciones, así como algunos cargos estratégicos dentro de la gestión administrativa, respecto de los cuales resulta especialmente importante que exista una dedicación íntegra al servicio público, además de prevenir cualquier conflicto de intereses que pueda surgir en virtud de un ejercicio liberal de la profesión.
+
+En este contexto, debe advertirse que la intención de la norma no es cubrir a la generalidad de las jefaturas de dirección que existen en las estructuras orgánicas de las diversas instituciones, sino únicamente las correspondientes a las áreas administrativas y de proveeduría.
+
+En el caso del área administrativa, ello puede considerarse razonable tomando en cuenta lo sensible que resulta toda la gestión presupuestaria y financiera que llevan a cabo las entidades, que involucra la responsabilidad y la toma de decisiones en cuanto al manejo de los fondos de la institución. Por su parte, la proveeduría, en tanto le concierne todo lo relacionado con las contrataciones administrativas que desarrolla la institución, igualmente se trata de un departamento que juega un importante papel dentro de la administración de los recursos institucionales.  De ahí que en el contexto de los fines que persigue la Ley contra la Corrupción y el Enriquecimiento Ilícito –como parte del régimen preventivo– se ha considerado importante que los titulares de estas áreas se encuentren cubiertos por el régimen y a su vez perciban la correspondiente compensación salarial.
+
+Por lo anterior, la redacción utilizada por el numeral 14 de la normativa en cuestión tiene como finalidad resultar comprensiva de cualquier nomenclatura que se utilice en las entidades públicas, pero siempre dirigida a cubrir únicamente a los cargos que ostentan la naturaleza mencionada, y no a las demás jefaturas de dirección que existen dentro de la Administración, cuyas funciones sustantivas no se relacionan con la gestión financiera ni de contratación administrativa. Así es como debe ser correctamente entendido el alcance de las disposiciones en cuestión.
+
+En este tema, no debe perderse de vista que el régimen de los derechos fundamentales se caracteriza por el principio de reserva de ley en su regulación, así como por el principio "pro libertatis" que informa su interpretación, determinando este último que toda norma jurídica debe ser interpretada en forma que favorezca la libertad. Bajo esa premisa básica, debe entenderse que la prohibición para el ejercicio de profesiones liberales constituye un régimen que impone limitaciones al ejercicio de una libertad, de ahí que su interpretación necesariamente deba ser de corte restrictivo, y por consiguiente, no puede pretenderse extender su aplicación a supuestos no contemplados en la norma.
+[6]
+
+Por lo anterior, resultaría improcedente que se pretenda someter al régimen de prohibición a la generalidad de las jefaturas de dirección, cuando se trata de un régimen que limita el ejercicio de una libertad fundamental y por ende deben observarse de modo estricto los límites establecidos por la ley que lo regula, según ha quedado explicado.
+
+Además, cabe mencionar que la retribución económica prevista por el artículo 15 de la Ley N° 8422 es estrictamente de carácter indemnizatorio, justamente porque esa limitación que se impone al ejercicio liberal de la profesión conlleva la posibilidad de generar un perjuicio, cual es el costo de oportunidad que implica no ejercer en forma privada la profesión.
+
+Así las cosas, el común de los servidores cuyo puesto no está contemplado por  la normativa en cuestión, deben continuar rigiéndose –si fuera del caso– por las normas y procedimientos que los han venido regulando (Ley de prohibición, contratos de dedicación exclusiva, leyes especiales, etc.).
+
+En relación con este tema, deberá tener presente esa Municipalidad al momento de aplicar el régimen de prohibición, los pronunciamientos de esta Procuraduría General que han desarrollado el concepto de profesión liberal, así como los requisitos con que debe contar el funcionario a efectos de someterse a este régimen, entre ellos contar con un grado académico que lo faculte para el ejercicio de una profesión y estar debidamente incorporado al correspondiente colegio profesional.
+[7]
+
+Volviendo al tema puntual de la consulta, debemos indicar, con apoyo en los criterios ya citados,  que el artículo 27 del reglamento a la Ley contra la Corrupción y el Enriquecimiento Ilícito vino a reforzar y a clarificar –y no a contradecir, como afirma el criterio legal que acompaña la consulta– el espíritu de la norma, con estricto apego a la voluntad del legislador, en lo que se refiere a la sujeción a este régimen para los directores y subdirectores administrativos.
+
+En este sentido, resulta importante reiterar que, tal como se desprende del artículo 14 analizado, por una parte se menciona a los directores y subdirectores administrativos, y por otra, a los directores y subdirectores de departamento, estos últimos, como ya se vio, comprensivos única y exclusivamente de los jefes o  encargados de las proveedurías del sector público.
+
+Nótese que estamos ante dos grupos claramente diferenciados, los cuales confunde en su análisis la asesoría legal de esa municipalidad, pretendiendo derivar la posible sujeción al régimen de los directores administrativos de la categoría incluida en la norma que está referida a los directores de las proveedurías.
+
+Es decir, en un primer momento, cuando recién empezó a regir la Ley N° 8422, las dudas surgieron fundamentalmente en relación con la segunda categoría mencionada, y respecto de ella es que hubo que esperar la emisión del reglamento y la interpretación de sus alcances que efectuó la Contraloría, lo cual finalmente llevó a sentar la posición de que este grupo se refiere exclusivamente a los directores, jefes, encargados, etc. de las proveedurías institucionales.
+
+Dado que la consulta de mérito se refiere precisa y exclusivamente a la posibilidad de aplicar el régimen de prohibición a los directores administrativos de las municipalidades, a la luz de todo lo dicho, es claro que sí procede la sujeción al régimen para los funcionarios que ocupen ese cargo.  Y sobre esto –tal como quedó claramente expresado líneas atrás– no existe una contradicción o exceso del reglamento sobre la ley, como erradamente lo afirma el criterio legal que se adjuntó a la gestión que aquí nos ocupa.
+
+II.-       CONCLUSIONES
+
+1.-        De conformidad con lo expuesto, el alcance del artículo 14 de la Ley N° 8422 debe ser interpretado en el sentido de que la intención de la norma es que se encuentren sujetos al régimen de prohibición los jefes de dirección o departamento de las áreas administrativas y de proveeduría.
+
+2.-        En efecto, tal como se desprende del artículo 14 analizado, por una parte se menciona a los directores y subdirectores administrativos, y por otra, a los directores y subdirectores de departamento, estos últimos comprensivos única y exclusivamente de los jefes o  encargados de las proveedurías del sector público.
+
+3.-        Por lo anterior, nótese que estamos ante dos grupos claramente diferenciados, los cuales confunde en su análisis la asesoría legal de esa municipalidad, pretendiendo derivar la posible sujeción al régimen de los directores administrativos de la categoría incluida en la norma que está referida a los directores de las proveedurías.
+
+4.-        Dado que la consulta de mérito se refiere precisa y exclusivamente a la posibilidad de aplicar el régimen de prohibición a los directores administrativos de las municipalidades, a la luz de todo lo dicho, es claro que sí procede la sujeción al régimen para los funcionarios que ocupen ese cargo.  Y sobre esto no existe una contradicción o exceso del reglamento sobre la ley, como erradamente lo afirma el criterio legal que se adjuntó a la gestión que aquí nos ocupa.
+
+De usted con toda consideración, atenta suscribe,
+
+Andrea Calderón Gassmann
+
+Procuradora Adjunta
+
+ACG/gaga
+
+[1]
+Decreto Ejecutivo N° 32333 publicado en el Alcance N° 11 al Diario Oficial La Gaceta N° 82 del 29 de abril del 2005.
+
+[2]
+Al respecto pueden consultarse nuestros dictámenes números C-422-2005 del 7 de diciembre del 2007, C-140-2007 del 7 de mayo del 2007, así como la opinión jurídica número OJ-129-2005 del 31 de agosto del 2005.
+
+[3]
+Nos permitimos señalar que en la redacción del artículo relativo a la prohibición para el ejercicio de profesiones liberales, contenido en el proyecto original de la Ley contra la corrupción y el enriquecimiento ilícito en la función pública que fue remitido por la Contraloría General a la Asamblea Legislativa, no se incluyó la mención de “(...) directores y subdirectores de departamento y titulares de proveeduría del Sector Público”.
+
+[4]
+En igual sentido puede verse nuestro memorial Nº 4363 (DAGJ-975) del 19 de abril  de 2005.
+
+[5]
+Sobre el particular en el Acta de la Sesión Plenaria Nº 177 del 31 de abril de 2003, se encuentran manifestaciones del diputado Carlos Salazar Ramírez, en las que se destaca que la intención legislativa plasmada en el texto finalmente aprobado al momento de referirse tanto a los directores como a los subdirectores de departamento, se encontró referida a las proveedurías del sector público, indicando para ello que “Es muy importante este proyecto; es importante reflexionar sobre la posibilidad de aprobar una prohibición para el ejercicio de la profesión liberal, para subdirectores, directores y titulares de proveeduría de las instituciones públicas”. (el subrayado es nuestro)
+
+[6]
+Al respecto, puede verse nuestra opinión jurídica N° OJ-200-2003 del 21 de octubre del 2003.
+
+[7]
+Ver entre otros el dictamen N° C-379-2005 del 7 de noviembre del 2005, y el N° C-383-2004 del 23 de diciembre de 2004.
+
+ 
