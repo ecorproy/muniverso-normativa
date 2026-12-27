@@ -1,4 +1,4 @@
-(salto «"jerarquía impropia" AND municipalidad» por fallo de red bajando documento)
+(salto «"jerarquía impropia" AND municipalidad» por: search: no devolvió datos (posible verificación del sitio))
 (salto «"jerárquico impropio" AND municipal» por: search: no devolvió datos (posible verificación del sitio))
 (salto «"concurso ideal"» por: search: no devolvió datos (posible verificación del sitio))
 (salto «"concurso ideal" AND "una sola acción"» por: search: no devolvió datos (posible verificación del sitio))
