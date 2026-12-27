@@ -4,10 +4,16 @@ tipo: "Opinión jurídica de la Procuraduría General de la República"
 fecha: "2000-02-08"
 consultante: "José Manuel Núñez González"
 institucion: "Asamblea Legislativa"
-materia: "Autonomía y régimen municipal"
+materia: "Empleo público (Ley Marco y Ley de Salarios)"
 temas: ""
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=8109&param2=0"
 descargado: "2026-12-27"
+fondo: "Empleo público (Ley Marco y Ley de Salarios)"
+punto_juridico: "Cesantía, preaviso e indemnizaciones"
+sentido_del_dictamen: "Emite opinión"
+ratio: "Quien cesa por reestructuración en un puesto obtenido por idoneidad comprobada recibe un mes de indemnización por cada año o fracción de seis meses o más, según el artículo 37 inciso f) del Estatuto de Servicio Civil."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Opinión jurídica OJ-012-2000
 

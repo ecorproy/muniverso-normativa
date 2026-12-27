@@ -8,6 +8,13 @@ materia: "Autonomía y régimen municipal"
 temas: "OJ-022-2003"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11666&param2=0"
 descargado: "2026-12-27"
+fondo: "Autonomía y régimen municipal"
+punto_juridico: "Autonomía municipal - alcance y límites"
+sentido_del_dictamen: "Emite opinión"
+ratio: "Es dudosamente constitucional que comités comunales creados por los concejos fiscalicen la eficiencia de todo el sector público: como órganos municipales, su competencia se limita a lo local."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "SINALEVI la lista como «Opinión Legal», pero el texto lleva el número OJ-022-2003; es la que cita el C-214-2007."
 ---
 # Opinión legal OL-022-2003
 

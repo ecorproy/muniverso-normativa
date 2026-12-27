@@ -4,10 +4,17 @@ tipo: "Opinión jurídica de la Procuraduría General de la República"
 fecha: "2015-02-27"
 consultante: "Nery Agüero Montero"
 institucion: "Asamblea Legislativa"
-materia: "Autonomía y régimen municipal"
+materia: "Legalidad, reglamentos y procedimiento"
 temas: ""
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18886&param2=0"
 descargado: "2026-12-27"
+fondo: "Legalidad, reglamentos y procedimiento"
+punto_juridico: "Proyectos de ley - técnica legislativa"
+sentido_del_dictamen: "Emite opinión"
+ratio: "El proyecto que reforma los artículos 1 y 6 de la Ley de Iniciativa Popular y le agrega el 5 bis (18.771) no presenta problemas de constitucionalidad ni de legalidad; aprobarlo es decisión legislativa."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "Trata de la iniciativa popular; no hay carpeta propia sobre participación ciudadana en la formación de la ley."
 ---
 # Opinión jurídica OJ-018-2015
 

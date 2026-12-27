@@ -4,10 +4,17 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2014-01-15"
 consultante: "Navarro Esquivel Edier"
 institucion: "Junta de Desarrollo Regional de la Zona Sur"
-materia: "Autonomía y régimen municipal"
+materia: "Empleo público municipal"
 temas: "Código de Trabajo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17939&param2=0"
 descargado: "2026-12-27"
+fondo: "Empleo público municipal"
+punto_juridico: "Manual de puestos, requisitos e idoneidad"
+sentido_del_dictamen: "Evacúa en parte; inadmisible en lo demás"
+ratio: "Es nulo el nombramiento, interino o en propiedad, de quien no cumple los requisitos mínimos del puesto, incluidos los del manual."
+considerando_ratio: "Sin apartado de conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "La consulta trataba de un caso concreto (JUDESUR); la Procuraduría la respondió en términos generales, con criterios anteriores y sin carácter vinculante para el caso."
 ---
 # Dictamen C-012-2014
 

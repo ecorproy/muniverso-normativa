@@ -4,10 +4,16 @@ tipo: "Opinión jurídica de la Procuraduría General de la República"
 fecha: "2020-01-21"
 consultante: "Vilchez Obando Nancy"
 institucion: "Asamblea Legislativa"
-materia: "Autonomía y régimen municipal"
+materia: "Contabilidad, tesorería y patrimonio"
 temas: ""
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21870&param2=0"
 descargado: "2026-12-27"
+fondo: "Contabilidad, tesorería y patrimonio"
+punto_juridico: "Donación y disposición de bienes públicos"
+sentido_del_dictamen: "Emite opinión"
+ratio: "La municipalidad puede donar bienes patrimoniales a las asociaciones de desarrollo comunal sin otra ley; si el terreno está afecto a un uso público, sí hace falta que la ley lo desafecte."
+considerando_ratio: "Sin apartado de conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Opinión jurídica OJ-017-2020
 

@@ -4,10 +4,16 @@ tipo: "Opinión jurídica de la Procuraduría General de la República"
 fecha: "1999-09-20"
 consultante: "RUDIN ARIAS GERARDO"
 institucion: "Refinadora Costarricense de Petróleo"
-materia: "Autonomía y régimen municipal"
+materia: "Legalidad, reglamentos y procedimiento"
 temas: ""
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=8019&param2=0"
 descargado: "2026-12-27"
+fondo: "Legalidad, reglamentos y procedimiento"
+punto_juridico: "Función consultiva - consultas inadmisibles"
+sentido_del_dictamen: "Consulta inadmisible"
+ratio: "No cabe dictaminar sobre un asunto concreto que podría terminar en un procedimiento administrativo: viciaría su resultado final. Le toca decidir a la Administración activa."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Opinión jurídica OJ-112-1999
 

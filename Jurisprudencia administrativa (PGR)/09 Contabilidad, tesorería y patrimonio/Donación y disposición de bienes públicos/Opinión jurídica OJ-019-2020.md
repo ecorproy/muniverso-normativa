@@ -4,10 +4,16 @@ tipo: "Opinión jurídica de la Procuraduría General de la República"
 fecha: "2020-01-21"
 consultante: "Vilchez Obando Nancy"
 institucion: "Asamblea Legislativa"
-materia: "Autonomía y régimen municipal"
+materia: "Contabilidad, tesorería y patrimonio"
 temas: ""
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21871&param2=0"
 descargado: "2026-12-27"
+fondo: "Contabilidad, tesorería y patrimonio"
+punto_juridico: "Donación y disposición de bienes públicos"
+sentido_del_dictamen: "Emite opinión"
+ratio: "En la donación municipal de lotes para vivienda, autorizada por ley, la finca puede segregarse en un acto y titularse por etapas; el destino habitacional debe conservarse, sin la palabra «exclusivamente»."
+considerando_ratio: "Sin apartado de conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Opinión jurídica OJ-019-2020
 

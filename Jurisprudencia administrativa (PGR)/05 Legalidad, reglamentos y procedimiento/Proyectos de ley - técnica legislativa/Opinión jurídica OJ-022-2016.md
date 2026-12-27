@@ -4,10 +4,16 @@ tipo: "Opinión jurídica de la Procuraduría General de la República"
 fecha: "2016-03-09"
 consultante: "Licda. Nery Agüero Montero"
 institucion: "Asamblea Legislativa"
-materia: "Autonomía y régimen municipal"
+materia: "Legalidad, reglamentos y procedimiento"
 temas: ""
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=19347&param2=0"
 descargado: "2026-12-27"
+fondo: "Legalidad, reglamentos y procedimiento"
+punto_juridico: "Proyectos de ley - técnica legislativa"
+sentido_del_dictamen: "Emite opinión"
+ratio: "El proyecto de Ley Orgánica de las Administraciones Públicas (19.405) tiene un defecto de técnica legislativa: regula institutos que las leyes vigentes ya regulan de forma semejante o idéntica."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Opinión jurídica OJ-022-2016
 

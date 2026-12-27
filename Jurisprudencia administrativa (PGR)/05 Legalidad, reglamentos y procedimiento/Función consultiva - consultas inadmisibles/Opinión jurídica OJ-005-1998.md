@@ -4,10 +4,16 @@ tipo: "Opinión jurídica de la Procuraduría General de la República"
 fecha: "1998-01-27"
 consultante: "Hernández Ruiz Pedro"
 institucion: "Instituto Nacional de Vivienda y Urbanismo"
-materia: "Autonomía y régimen municipal"
+materia: "Legalidad, reglamentos y procedimiento"
 temas: ""
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10017&param2=0"
 descargado: "2026-12-27"
+fondo: "Legalidad, reglamentos y procedimiento"
+punto_juridico: "Función consultiva - consultas inadmisibles"
+sentido_del_dictamen: "Consulta inadmisible"
+ratio: "No cabe dictaminar sobre un reclamo concreto; como simple opinión, las diferencias fáciles de calcular que derivan de una norma anulada se pagan sin exigir la ejecución de sentencia."
+considerando_ratio: "Sin apartado de conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Opinión jurídica OJ-005-1998
 

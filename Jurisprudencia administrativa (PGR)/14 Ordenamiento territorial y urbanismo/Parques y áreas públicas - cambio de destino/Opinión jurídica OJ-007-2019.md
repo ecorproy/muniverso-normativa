@@ -4,10 +4,17 @@ tipo: "Opinión jurídica de la Procuraduría General de la República"
 fecha: "2019-01-25"
 consultante: "Durán Barquero Hannia"
 institucion: "Asamblea Legislativa"
-materia: "Autonomía y régimen municipal"
+materia: "Ordenamiento territorial y urbanismo"
 temas: ""
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21164&param2=0"
 descargado: "2026-12-27"
+fondo: "Ordenamiento territorial y urbanismo"
+punto_juridico: "Parques y áreas públicas - cambio de destino"
+sentido_del_dictamen: "Emite opinión"
+ratio: "La autorización para destinar terrenos municipales a huertas urbanas solo alcanza a los patrimoniales o a los demaniales con esa vocación; un convenio no puede mutar el destino de parques o plazas."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "La conclusión solo dice que se evacua la consulta; la ratio sale del apartado sobre el uso de inmuebles municipales."
 ---
 # Opinión jurídica OJ-007-2019
 

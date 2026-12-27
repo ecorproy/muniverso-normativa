@@ -4,10 +4,17 @@ tipo: "Opinión jurídica de la Procuraduría General de la República"
 fecha: "2011-01-12"
 consultante: "Xinia Espinoza Espinoza"
 institucion: "Asamblea Legislativa"
-materia: "Autonomía y régimen municipal"
+materia: "Legalidad, reglamentos y procedimiento"
 temas: ""
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16566&param2=0"
 descargado: "2026-12-27"
+fondo: "Legalidad, reglamentos y procedimiento"
+punto_juridico: "Proyectos de ley - técnica legislativa"
+sentido_del_dictamen: "Emite opinión"
+ratio: "Una ley no puede agregar consultas obligatorias al procedimiento legislativo; la del artículo 13 de la Ley 7600 no se aplica a la Asamblea Legislativa."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "También podría ir en «Personas con discapacidad»."
 ---
 # Opinión jurídica OJ-001-2011
 

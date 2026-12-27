@@ -4,10 +4,17 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2001-05-25"
 consultante: "Alejandro Elizondo Castillo"
 institucion: "Municipalidad de Montes de Oca"
-materia: "Autonomía y régimen municipal"
+materia: "Tributación municipal"
 temas: ""
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10500&param2=0"
 descargado: "2026-12-27"
+fondo: "Tributación municipal"
+punto_juridico: "Multas por obligaciones urbanísticas"
+sentido_del_dictamen: "Evacúa la consulta"
+ratio: "La municipalidad no puede imponer por construir sin licencia una multa inferior al uno por ciento del valor de la obra; rebajarla exige ley."
+considerando_ratio: "Sin apartado de conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "Advierte que la consulta podría ser inadmisible por falta de requisitos, pero responde con el C-183-2000."
 ---
 # Dictamen C-152-2001
 

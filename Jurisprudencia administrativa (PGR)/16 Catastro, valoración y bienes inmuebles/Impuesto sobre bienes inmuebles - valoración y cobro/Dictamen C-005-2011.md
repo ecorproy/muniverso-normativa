@@ -4,10 +4,16 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2011-01-12"
 consultante: "Oscar Figueroa Fieujeam"
 institucion: "Municipalidad de Goicoechea"
-materia: "Autonomía y régimen municipal"
+materia: "Catastro, valoración y bienes inmuebles"
 temas: ""
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16577&param2=0"
 descargado: "2026-12-27"
+fondo: "Catastro, valoración y bienes inmuebles"
+punto_juridico: "Impuesto sobre bienes inmuebles - valoración y cobro"
+sentido_del_dictamen: "Evacúa la consulta"
+ratio: "El avalúo de viviendas del INVU adjudicadas sin traspaso inscrito debe notificarse tanto al Instituto, propietario registral, como a los adjudicatarios."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Dictamen C-005-2011
 

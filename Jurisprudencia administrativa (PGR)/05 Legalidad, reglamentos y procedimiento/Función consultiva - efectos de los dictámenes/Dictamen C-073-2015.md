@@ -4,10 +4,16 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2015-04-09"
 consultante: "Hidalgo Méndez Eithel"
 institucion: "Municipalidad de Palmares"
-materia: "Autonomía y régimen municipal"
+materia: "Legalidad, reglamentos y procedimiento"
 temas: ""
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=18798&param2=0"
 descargado: "2026-12-27"
+fondo: "Legalidad, reglamentos y procedimiento"
+punto_juridico: "Función consultiva - efectos de los dictámenes"
+sentido_del_dictamen: "Evacúa la consulta"
+ratio: "El dictamen solo vincula a la administración que consultó; para las demás municipalidades es jurisprudencia administrativa."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Dictamen C-073-2015
 

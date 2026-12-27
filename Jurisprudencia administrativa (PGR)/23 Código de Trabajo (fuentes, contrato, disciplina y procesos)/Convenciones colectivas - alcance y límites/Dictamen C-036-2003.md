@@ -4,10 +4,16 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2003-02-13"
 consultante: "Adrián Chinchilla Miranda"
 institucion: "Municipalidad de Escazú"
-materia: "Autonomía y régimen municipal"
+materia: "Código de Trabajo (fuentes, contrato, disciplina y procesos)"
 temas: "Código de Trabajo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11661&param2=0"
 descargado: "2026-12-27"
+fondo: "Código de Trabajo (fuentes, contrato, disciplina y procesos)"
+punto_juridico: "Convenciones colectivas - alcance y límites"
+sentido_del_dictamen: "Evacúa la consulta"
+ratio: "La convención colectiva de Escazú solo cubre a quienes no realizan gestión pública; la Municipalidad califica cada caso, y los excluidos conservan el monto global de salario que ya percibían."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Dictamen C-036-2003
 
