@@ -4,10 +4,16 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2010-10-04"
 consultante: "Ivonne G. Campos Romero"
 institucion: "Municipalidad de Vázquez de Coronado"
-materia: "Autonomía y régimen municipal"
+materia: "Ordenamiento territorial y urbanismo"
 temas: ""
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16462&param2=0"
 descargado: "2026-12-27"
+fondo: "Ordenamiento territorial y urbanismo"
+punto_juridico: "Construcciones sin licencia - inspección y regularización"
+sentido_del_dictamen: "Evacúa la consulta"
+ratio: "Quien construyó sin licencia queda a derecho si cumple los requisitos dentro de los treinta días del apercibimiento; si no, la Municipalidad debe aplicar las sanciones de la Ley de Construcciones."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Dictamen C-202-2010
 

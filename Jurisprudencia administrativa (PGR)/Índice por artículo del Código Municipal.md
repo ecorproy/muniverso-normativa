@@ -8,7 +8,7 @@ temas: "Código Municipal; Ley 7794"
 
 Pronunciamientos sobre cada artículo del Código Municipal, en su numeración actual. Reúne la lista oficial de SINALEVI (consulta del 2026-12-26) y los demás que citan el artículo en su texto, porque esa lista no los trae todos. Se resumen los que aplican o interpretan el artículo; los demás van solo con su número.
 
-- Pronunciamientos: 2387, de los cuales 822 no figuran en la lista de SINALEVI. De ellos, 2387 están en esta biblioteca y 2387 ya tienen resumida su ratio decidendi.
+- Pronunciamientos: 2392, de los cuales 827 no figuran en la lista de SINALEVI. De ellos, 2392 están en esta biblioteca y 2392 ya tienen resumida su ratio decidendi.
 - «Reforma posterior»: el artículo cambió después del pronunciamiento; antes de citarlo hay que comparar el inciso.
 - Los marcados con ° no tienen todavía su texto en la biblioteca.
 
@@ -101,7 +101,7 @@ Otros: C-049-2026, OJ-012-2026, C-243-2024, C-066-2024, OJ-142-2022, C-180-2022,
 - **[C-169-1999](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=8779&param2=0)** (1999): El tratamiento de desechos sólidos es servicio municipal: la municipalidad lo regula y fija su tarifa, aunque lo preste un tercero. Reforma posterior: Ley 10804 (2025-11-13).
 - **[C-100-1999](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=6251&param2=0)** (1999): Si la municipalidad presta el tratamiento de desechos fija la tarifa; sostuvo que la ARESEP la fija cuando lo presta un particular. Reconsiderado por C-169-1999. Reforma posterior: Ley 10804 (2025-11-13).
 
-Otros: C-118-2026, C-046-2026, OJ-012-2026, OJ-171-2025, OJ-147-2025, OJ-143-2025, OJ-138-2025, OJ-133-2025, C-117-2025, OJ-077-2025, C-071-2025, C-287-2024, C-275-2024, C-237-2024, OJ-118-2024, OJ-109-2024, C-007-2024, C-266-2023, OJ-122-2023, C-033-2023, C-230-2022, OJ-116-2022, C-128-2022, C-038-2022, OJ-180-2021, C-240-2021, C-223-2021, C-118-2021, C-114-2021, C-024-2021, OJ-183-2020, C-426-2020, C-331-2020, C-199-2020, C-162-2020, C-134-2020, C-116-2020, C-065-2020, C-049-2020, C-031-2020, C-324-2019, C-285-2019, OJ-109-2019, C-161-2019, C-160-2019, OJ-044-2019, C-135-2019, C-018-2019, OJ-126-2018, C-265-2018, OJ-085-2018, C-304-2017, C-311-2017, OJ-162-2017, OJ-161-2017, OJ-105-2017, OJ-089-2017, C-077-2017, C-005-2017, OJ-164-2016, OJ-151-2016, C-199-2016, C-178-2016, C-162-2016, C-157-2016, C-126-2016, C-119-2016, C-069-2016, C-007-2016, OJ-155-2015, C-282-2015, C-212-2015, C-178-2015, C-116-2015, C-053-2015, C-029-2015, C-480-2014, C-421-2014, C-381-2014, C-379-2014, C-372-2014, C-346-2014, C-201-2014, C-186-2014, C-144-2014, C-101-2014, C-098-2014, C-087-2014, OJ-004-2014, C-182-2013, OJ-004-2013, C-102-2012, C-045-2012, OJ-003-2012, C-306-2011, C-300-2011, C-271-2011, C-198-2011, C-166-2011, C-130-2011, C-096-2011, OJ-023-2011, C-004-2011, OJ-098-2010, C-236-2010, C-229-2010, OJ-088-2010, OJ-051-2010, C-137-2010, C-136-2010, C-080-2010, C-071-2010, C-035-2010, C-018-2010, C-220-2009, C-156-2009, C-362-2008, C-346-2008, C-298-2008, C-256-2008, C-245-2008, C-221-2008, OJ-023-2008, C-064-2008, C-051-2008, C-449-2007, OJ-134-2007, C-341-2007, C-338-2007, C-269-2007, C-250-2007, C-093-2007, C-025-2007, C-416-2006, C-304-2006, OJ-086-2006, C-058-2006, C-379-2005, C-353-2005, C-329-2005, C-326-2005, C-322-2005, C-062-2005, OJ-017-2005, C-382-2004, OJ-164-2004, C-334-2004, OJ-145-2004, C-321-2004, C-312-2004, C-270-2004, C-162-2004, C-035-2004, C-402-2003, C-249-2003, C-193-2003, C-016-2003, OJ-002-2003, C-336-2002, C-321-2002, C-257-2002, C-243-2002, OJ-130-2002, OJ-096-2002, OJ-072-2002, C-064-2002, C-031-2002, C-331-2001, C-330-2001, C-315-2001, OJ-126-2001, C-239-2001, OJ-069-2001, C-111-2001, C-010-2001, C-006-2001, OJ-131-2000, C-277-2000, C-194-2000, OJ-089-2000, C-185-2000, C-122-2000, OJ-009-2000, C-015-2000, C-007-2000, C-254-1999, C-244-1999, C-238-1999, OJ-103-1999, C-052-1999, C-002-1999, OJ-109-1998.
+Otros: C-118-2026, C-046-2026, OJ-012-2026, OJ-171-2025, OJ-147-2025, OJ-143-2025, OJ-138-2025, OJ-133-2025, C-117-2025, OJ-077-2025, C-071-2025, C-287-2024, C-275-2024, C-237-2024, OJ-118-2024, OJ-109-2024, C-007-2024, C-266-2023, OJ-122-2023, C-033-2023, C-230-2022, OJ-116-2022, C-128-2022, C-038-2022, OJ-180-2021, C-240-2021, C-223-2021, C-118-2021, C-114-2021, C-024-2021, OJ-183-2020, C-426-2020, C-331-2020, C-199-2020, C-162-2020, C-134-2020, C-116-2020, C-065-2020, C-049-2020, C-031-2020, C-324-2019, C-285-2019, OJ-109-2019, C-161-2019, C-160-2019, OJ-044-2019, C-135-2019, C-018-2019, OJ-126-2018, C-265-2018, OJ-085-2018, C-304-2017, C-311-2017, OJ-162-2017, OJ-161-2017, OJ-105-2017, OJ-089-2017, C-077-2017, C-005-2017, OJ-164-2016, OJ-151-2016, C-199-2016, C-178-2016, C-162-2016, C-157-2016, C-126-2016, C-119-2016, C-069-2016, C-007-2016, OJ-155-2015, C-282-2015, C-212-2015, C-178-2015, C-116-2015, C-053-2015, C-029-2015, C-480-2014, C-421-2014, C-381-2014, C-379-2014, C-372-2014, C-346-2014, C-201-2014, C-186-2014, C-144-2014, C-101-2014, C-098-2014, C-087-2014, OJ-004-2014, C-182-2013, OJ-004-2013, C-102-2012, C-045-2012, OJ-003-2012, C-306-2011, C-300-2011, C-271-2011, C-198-2011, C-166-2011, C-130-2011, C-096-2011, OJ-023-2011, C-004-2011, OJ-098-2010, C-236-2010, C-229-2010, OJ-088-2010, OJ-051-2010, C-137-2010, C-136-2010, C-080-2010, C-071-2010, C-035-2010, C-018-2010, C-220-2009, C-156-2009, C-362-2008, C-346-2008, C-298-2008, C-256-2008, C-245-2008, C-221-2008, OJ-023-2008, C-064-2008, C-051-2008, C-449-2007, OJ-134-2007, C-341-2007, C-338-2007, C-269-2007, C-250-2007, C-093-2007, C-025-2007, C-416-2006, C-304-2006, OJ-086-2006, C-058-2006, C-379-2005, C-353-2005, C-329-2005, C-326-2005, C-322-2005, OJ-063-2005, C-062-2005, OJ-017-2005, C-382-2004, OJ-164-2004, C-334-2004, OJ-145-2004, C-321-2004, C-312-2004, C-270-2004, C-162-2004, C-035-2004, C-402-2003, C-249-2003, C-193-2003, C-016-2003, OJ-002-2003, C-336-2002, C-321-2002, C-257-2002, C-243-2002, OJ-130-2002, OJ-096-2002, OJ-072-2002, C-064-2002, C-031-2002, C-331-2001, C-330-2001, C-315-2001, OJ-126-2001, C-239-2001, OJ-069-2001, C-111-2001, C-010-2001, C-006-2001, OJ-131-2000, C-277-2000, C-194-2000, OJ-089-2000, C-185-2000, C-122-2000, OJ-009-2000, C-015-2000, C-007-2000, C-254-1999, C-244-1999, C-238-1999, OJ-103-1999, C-052-1999, C-002-1999, OJ-109-1998.
 
 ## Artículo 5
 
@@ -109,7 +109,7 @@ Otros: C-118-2026, C-046-2026, OJ-012-2026, OJ-171-2025, OJ-147-2025, OJ-143-202
 
 - **[C-013-2024](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24216&param2=0)** (2024): Las municipalidades deben seguir informando al COSEVI sobre el uso de los fondos por multas de tránsito.
 
-Otros: C-102-2023, C-351-2019, C-237-2016, C-202-2016, C-274-2015, C-022-2015, OJ-095-2011, OJ-077-2011, C-272-2011, OJ-055-2011, OJ-009-2011, OJ-109-2010, OJ-041-2010, C-010-2008, C-304-2006, C-365-2005, C-361-2005, C-344-2005, OJ-068-2005, C-156-2005, C-041-2005, C-310-2004, C-070-2004, OJ-242-2003, OJ-237-2003, OJ-074-2003, C-123-2002, C-244-1999.
+Otros: OJ-178-2024, C-102-2023, C-351-2019, C-237-2016, C-202-2016, C-274-2015, C-022-2015, OJ-095-2011, OJ-077-2011, C-272-2011, OJ-055-2011, OJ-009-2011, OJ-109-2010, OJ-041-2010, C-010-2008, C-304-2006, C-365-2005, C-361-2005, C-344-2005, OJ-068-2005, C-156-2005, C-041-2005, C-310-2004, C-070-2004, OJ-242-2003, OJ-237-2003, OJ-074-2003, C-123-2002, C-244-1999.
 
 ## Artículo 6
 
@@ -1165,7 +1165,7 @@ Otros: C-182-2024.
 
 *Regulación de armerías Las armerías de las diferentes policías municipales tendrán que someterse a las medidas de seguridad que la Dirección…*
 
-Otros: OJ-035-2022.
+Otros: OJ-035-2022, OJ-101-2021.
 
 ## Artículo 68
 
@@ -1846,7 +1846,7 @@ Otros: C-159-2007.
 
 - **[C-267-2011](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16906&param2=0)** (2011): El puesto municipal exige los requisitos del manual; el nombrado solo puede hacer las labores propias de su profesión.
 
-Otros: C-158-2026, OJ-118-2026, C-094-2026, C-058-2026, C-147-2025, C-064-2025, C-138-2018, C-256-2016, C-173-2016, C-137-2016, C-007-2016, C-003-2016, C-002-2016, C-148-O-2015, C-058-2015, C-409-2014, C-361-2014, C-246-2014, C-108-2014, C-099-2014, C-089-2014, C-020-2014, OJ-082-2013, C-200-2013, C-184-2013, C-166-2013, C-312-2011, C-085-2011, C-069-2011, C-057-2011, C-241-2010, C-224-2010, C-195-2010, C-146-2010, C-071-2010, C-327-2009, C-149-2009, C-150-2009, C-119-2009, C-056-2009, C-041-2009, C-365-2008, C-249-2008, C-099-2008, C-423-2007, C-397-2007, C-377-2007, C-261-2007, C-499-2006, C-247-2005, C-114-2005, C-132-2004, OJ-002-2004, C-249-2003, C-135-2003, OJ-054-2003, OJ-058-2002, C-049-2002, C-260-2001, OJ-109-1998, OJ-054-1998.
+Otros: C-158-2026, OJ-118-2026, C-094-2026, C-058-2026, C-147-2025, C-064-2025, C-138-2018, C-256-2016, C-173-2016, C-137-2016, C-007-2016, C-003-2016, C-002-2016, C-148-O-2015, C-058-2015, C-409-2014, C-361-2014, C-246-2014, C-108-2014, C-099-2014, C-089-2014, C-020-2014, OJ-082-2013, C-200-2013, C-184-2013, C-166-2013, C-312-2011, C-085-2011, C-069-2011, C-057-2011, C-241-2010, C-224-2010, C-195-2010, C-146-2010, C-071-2010, C-327-2009, C-149-2009, C-150-2009, C-119-2009, C-056-2009, C-041-2009, C-365-2008, C-258-2008, C-249-2008, C-099-2008, C-423-2007, C-397-2007, C-377-2007, C-261-2007, C-499-2006, C-247-2005, C-114-2005, C-132-2004, OJ-002-2004, C-249-2003, C-135-2003, OJ-054-2003, OJ-058-2002, C-049-2002, C-260-2001, OJ-109-1998, OJ-054-1998.
 
 ## Artículo 125 (antes, 116)
 
@@ -2247,7 +2247,7 @@ Otros: C-275-2012, C-411-2007.
 - **[C-246-2011](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16859&param2=0)** (2011): Los permisos y licencias de los funcionarios municipales no se aplican al alcalde ni a los vicealcaldes; los concede el Concejo según el artículo 32 del Código. Reforma posterior: Ley 9080 (2012-10-12).
 - **[C-101-2010](https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16302&param2=0)** (2010): Sin regulación interna, el Alcalde puede fraccionar los permisos sin goce de salario; los del contador le tocan al Concejo. Reforma posterior: Ley 9080 (2012-10-12).
 
-Otros: C-254-2019, C-156-2016, OJ-045-2012, C-102-2011, C-142-2008, C-096-2008, C-078-2008, OJ-058-2002.
+Otros: C-254-2019, C-156-2016, OJ-045-2012, C-102-2011, C-142-2008, C-096-2008, C-078-2008, C-065-2005, OJ-058-2002.
 
 ## Artículo 155 (antes, 146)
 
@@ -3095,6 +3095,10 @@ Mencionan el Código en general, sin que se reconozca un artículo. Cada uno est
 ### Ordenamiento territorial y urbanismo · Certificados de uso de suelo
 
 - [OJ-007-2018](14%20Ordenamiento%20territorial%20y%20urbanismo/Certificados%20de%20uso%20de%20suelo/Opinión%20jurídica%20OJ-007-2018.md) (2018): La patente municipal no sustituye la certificación de uso de suelo que se exige para el permiso sanitario.
+
+### Ordenamiento territorial y urbanismo · Construcciones sin licencia - inspección y regularización
+
+- [C-202-2010](14%20Ordenamiento%20territorial%20y%20urbanismo/Construcciones%20sin%20licencia%20-%20inspección%20y%20regularización/Dictamen%20C-202-2010.md) (2010): Quien construyó sin licencia queda a derecho si cumple los requisitos dentro de los treinta días del apercibimiento; si no, la Municipalidad debe aplicar las sanciones de la Ley de Construcciones.
 
 ### Ordenamiento territorial y urbanismo · Licencias de construcción
 

@@ -4,10 +4,16 @@ tipo: "Opinión jurídica de la Procuraduría General de la República"
 fecha: "2005-05-23"
 consultante: "Sonia Mata Valle"
 institucion: "Asamblea Legislativa"
-materia: "Autonomía y régimen municipal"
+materia: "Servicios municipales"
 temas: ""
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13180&param2=0"
 descargado: "2026-12-27"
+fondo: "Servicios municipales"
+punto_juridico: "Acueductos y recurso hídrico"
+sentido_del_dictamen: "Emite opinión"
+ratio: "El proyecto sobre hidrantes debe definir quién los instala y mantiene: conviene que sea el ente que administra el acueducto y que la municipalidad solo fiscalice."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Opinión jurídica OJ-063-2005
 

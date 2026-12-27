@@ -4,10 +4,16 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2005-02-14"
 consultante: "Edgardo Moreira González"
 institucion: "Asamblea Legislativa"
-materia: "Autonomía y régimen municipal"
+materia: "Empleo público (Ley Marco y Ley de Salarios)"
 temas: "Código de Trabajo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12999&param2=0"
 descargado: "2026-12-27"
+fondo: "Empleo público (Ley Marco y Ley de Salarios)"
+punto_juridico: "Vacaciones del personal"
+sentido_del_dictamen: "Evacúa la consulta"
+ratio: "En la Asamblea Legislativa solo cabe adelantar o retrasar vacaciones para hacerlas coincidir con el receso; sin reglamento vigente no hay base para licencias deducibles de las vacaciones."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Dictamen C-065-2005
 

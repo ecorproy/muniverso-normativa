@@ -4,10 +4,16 @@ tipo: "Opinión jurídica de la Procuraduría General de la República"
 fecha: "2024-12-16"
 consultante: "Hernández Aguilar Guiselle"
 institucion: "Asamblea Legislativa"
-materia: "Autonomía y régimen municipal"
+materia: "Ordenamiento territorial y urbanismo"
 temas: ""
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=25396&param2=0"
 descargado: "2026-12-27"
+fondo: "Ordenamiento territorial y urbanismo"
+punto_juridico: "Planes reguladores - elaboración, aprobación y publicación"
+sentido_del_dictamen: "Emite opinión"
+ratio: "El proyecto que vuelve solo recomendatorio el Plan Nacional de Desarrollo Urbano y quita al INVU el visado de fraccionamientos rompe la coordinación constitucional entre lo local y lo nacional."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 ---
 # Opinión jurídica OJ-178-2024
 

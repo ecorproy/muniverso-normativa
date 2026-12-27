@@ -4,10 +4,17 @@ tipo: "Opinión jurídica de la Procuraduría General de la República"
 fecha: "2021-05-26"
 consultante: "Bolaños Guevara Alejandra"
 institucion: "Asamblea Nacional Constituyente"
-materia: "Autonomía y régimen municipal"
+materia: "Contabilidad, tesorería y patrimonio"
 temas: ""
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22774&param2=0"
 descargado: "2026-12-27"
+fondo: "Contabilidad, tesorería y patrimonio"
+punto_juridico: "Donación y disposición de bienes públicos"
+sentido_del_dictamen: "Emite opinión"
+ratio: "Desafectar un inmueble municipal de uso público para venderlo es competencia exclusiva del legislador; la conveniencia de la venta queda a su discrecionalidad."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "Trata de un inmueble de la Municipalidad de San Ramón."
 ---
 # Opinión jurídica OJ-101-2021
 

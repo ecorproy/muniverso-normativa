@@ -4,10 +4,17 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2008-07-23"
 consultante: "Fernando Varela Zúñiga"
 institucion: "Colegio Universitario de Puntarenas"
-materia: "Autonomía y régimen municipal"
+materia: "Legalidad, reglamentos y procedimiento"
 temas: "Código de Trabajo"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15310&param2=0"
 descargado: "2026-12-27"
+fondo: "Legalidad, reglamentos y procedimiento"
+punto_juridico: "Potestad reglamentaria - límites y jerarquía normativa"
+sentido_del_dictamen: "Evacúa la consulta"
+ratio: "Los beneficios laborales de un reglamento autónomo se examinan uno por uno: son válidos si resultan razonables y se otorgan con controles idóneos."
+considerando_ratio: "Sin apartado de conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "No trae conclusiones; la ratio sale del análisis de cada inciso del reglamento del Colegio Universitario de Puntarenas. La carpeta podría ser también la de incentivos salariales."
 ---
 # Dictamen C-258-2008
 
