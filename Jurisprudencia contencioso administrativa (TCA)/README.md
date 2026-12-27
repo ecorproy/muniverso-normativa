@@ -9,7 +9,7 @@ Total: 0 · actualizado 2026-12-27
 
 ## Sentencias ordenadas por ratio decidendi
 
-2562 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
+2595 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
 
 ### Acceso a la información pública (2)
 
@@ -2243,6 +2243,44 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección III 5000-1996](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%205000-1996.md) | 1996-03-08 | Matina | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 4328-1995](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%204328-1995.md) | 1995-09-22 | Belén | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 
+### Por clasificar (33)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [TCA 10141-2025](Por%20clasificar/TCA%2010141-2025.md) | 2025-10-24 | Alajuela | Otro |  |
+| [TCA Sección III 113-2023](Por%20clasificar/TCA%20Sección%20III%20113-2023.md) | 2023-03-22 | Zarcero | Con lugar (se acoge) |  |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 63-2023](Por%20clasificar/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2063-2023.md) | 2023-02-09 |  | Rechazo de plano |  |
+| [TCA Sección III 485-2021](Por%20clasificar/TCA%20Sección%20III%20485-2021.md) | 2021-10-29 | San José | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 205-2021](Por%20clasificar/TCA%20Sección%20III%20205-2021.md) | 2021-04-30 | Santa Ana | Con lugar (se acoge) |  |
+| [TCA Sección III 3-2021](Por%20clasificar/TCA%20Sección%20III%203-2021.md) | 2021-01-27 | Flores | Con lugar (se acoge) |  |
+| [TCA Sección III 621-2020](Por%20clasificar/TCA%20Sección%20III%20621-2020.md) | 2020-10-30 | La Unión | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 487-2020](Por%20clasificar/TCA%20Sección%20III%20487-2020.md) | 2020-08-25 | Cartago | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 79-2019](Por%20clasificar/TCA%20Sección%20III%2079-2019.md) | 2019-02-15 | Desamparados | Inadmisible |  |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 307-2016](Por%20clasificar/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20307-2016.md) | 2016-07-08 | Desamparados | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 307-2016](Por%20clasificar/TCA%20Sección%20III%20307-2016.md) | 2016-07-08 | Desamparados | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 262-2016](Por%20clasificar/TCA%20Sección%20III%20262-2016.md) | 2016-06-16 | Desamparados | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 261-2016](Por%20clasificar/TCA%20Sección%20III%20261-2016.md) | 2016-06-16 | Desamparados | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 260-2016](Por%20clasificar/TCA%20Sección%20III%20260-2016.md) | 2016-06-16 | Desamparados | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 259-2016](Por%20clasificar/TCA%20Sección%20III%20259-2016.md) | 2016-06-16 | Desamparados | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 258-2016](Por%20clasificar/TCA%20Sección%20III%20258-2016.md) | 2016-06-16 | Desamparados | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 257-2016](Por%20clasificar/TCA%20Sección%20III%20257-2016.md) | 2016-06-16 | Desamparados | Sin lugar (se rechaza o confirma) |  |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 572-2015](Por%20clasificar/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20572-2015.md) | 2015-11-27 | Aserrí | Rechazo de plano |  |
+| [TCA Sección III 397-2014](Por%20clasificar/TCA%20Sección%20III%20397-2014.md) | 2014-08-28 | San José | Inadmisible |  |
+| [TCA Sección III 258-2013](Por%20clasificar/TCA%20Sección%20III%20258-2013.md) | 2013-06-27 | Alvarado | Otro |  |
+| [TCA Sección III 241-2013](Por%20clasificar/TCA%20Sección%20III%20241-2013.md) | 2013-06-18 | Pérez Zeledón | Otro |  |
+| [TCA Sección III 240-2013](Por%20clasificar/TCA%20Sección%20III%20240-2013.md) | 2013-06-18 | La Cruz | Otro |  |
+| [TCA Sección III 212-2013](Por%20clasificar/TCA%20Sección%20III%20212-2013.md) | 2013-05-28 | Flores | Otro |  |
+| [TCA Sección III 206-2013](Por%20clasificar/TCA%20Sección%20III%20206-2013.md) | 2013-05-23 | Quepos | Otro |  |
+| [TCA Sección III 192-2013](Por%20clasificar/TCA%20Sección%20III%20192-2013.md) | 2013-05-14 | Grecia | Mal elevado |  |
+| [TCA Sección III 184-2013](Por%20clasificar/TCA%20Sección%20III%20184-2013.md) | 2013-05-09 | Heredia | Otro |  |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 227-2013](Por%20clasificar/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20227-2013.md) | 2013-04-12 | Puriscal | Rechazo de plano |  |
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 23-2013](Por%20clasificar/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2023-2013.md) | 2013-01-17 | Aserrí | Rechazo de plano |  |
+| [TCA Sección III 1534-2009](Por%20clasificar/TCA%20Sección%20III%201534-2009.md) | 2009-08-06 | Alajuela | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 426-2006](Por%20clasificar/TCA%20Sección%20III%20426-2006.md) | 2006-10-10 | Alajuela | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección III 123-2006](Por%20clasificar/TCA%20Sección%20III%20123-2006.md) | 2006-04-06 | Alajuela | Sin lugar (se rechaza o confirma) |  |
+| [TCA Sección II 103-2006](Por%20clasificar/TCA%20Sección%20II%20103-2006.md) | 2006-03-08 | Barva | Rechazo de plano |  |
+| [TCA Sección III 189-2003](Por%20clasificar/TCA%20Sección%20III%20189-2003.md) | 2003-07-04 | San Ramón | Sin lugar (se rechaza o confirma) |  |
+
 ### Potestad disciplinaria en el empleo público (31)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
@@ -2533,8 +2571,8 @@ Total: 0 · actualizado 2026-12-27
 | [TCA Sección III 426-2014](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20426-2014.md) | 2014-09-09 | Nicoya | Anula un voto propio | El Tribunal anula de oficio el voto que por error se consignó en el libro como recurso mal elevado, cuando la apelación por inadmisión seguía pendiente de análisis. |
 | [TCA Sección III 399-2014](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20399-2014.md) | 2014-08-28 | Osa | Anula un voto propio | El Tribunal anula de oficio el voto que por error se consignó en el libro como recurso mal elevado, cuando la apelación seguía pendiente de análisis. |
 | [TCA Sección III 300-2014](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20300-2014.md) | 2014-06-30 | Oreamuno | Anula un voto propio | El Tribunal anula de oficio el voto que por error se consignó en el libro como recurso mal elevado, cuando la apelación seguía pendiente de análisis. |
-| [TCA Sección III 242-2014](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20242-2014.md) | 2014-05-21 | Santo Domingo | Anula un voto propio | El Tribunal anula de oficio el voto que por error se consignó en el libro como recurso mal admitido, cuando la apelación seguía pendiente de análisis. |
 | [TCA Sección III 243-2014](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20243-2014.md) | 2014-05-21 | Goicoechea | Anula un voto propio | El Tribunal anula de oficio el voto que por error se consignó en el libro como inadmisión, cuando el recurso contra el acuerdo del Concejo seguía pendiente de análisis. |
+| [TCA Sección III 242-2014](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20242-2014.md) | 2014-05-21 | Santo Domingo | Anula un voto propio | El Tribunal anula de oficio el voto que por error se consignó en el libro como recurso mal admitido, cuando la apelación seguía pendiente de análisis. |
 | [TCA Sección III 213-2014](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20213-2014.md) | 2014-04-30 | Moravia | Con lugar: anula lo impugnado | El voto se consignó por error en el libro cuando el asunto seguía pendiente: se anula para resolverlo. |
 | [TCA Sección III 546-2013](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20546-2013.md) | 2013-12-19 | Desamparados | Anula un voto propio | El Tribunal anula de oficio el voto que por error se consignó en el libro como recurso mal elevado, cuando la apelación seguía pendiente de análisis. |
 | [TCA Sección III 250-2013](Resoluciones%20del%20jerarca%20impropio%20-%20adición,%20aclaración%20e%20impugnación/TCA%20Sección%20III%20250-2013.md) | 2013-06-20 | Nicoya | Con lugar: anula lo impugnado | El voto se consignó por error en el libro cuando el asunto seguía pendiente: se anula para resolverlo. |
