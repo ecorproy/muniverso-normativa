@@ -10,7 +10,7 @@ cumple «exige» (para descartar coincidencias de número que no son la ley). Un
 el avance queda en herramientas/pgr_norma_estado.json; si se agota el tiempo, la próxima corrida sigue donde quedó.
 Sin «desde», la consulta se hace una sola vez, para todos los años (SINALEVI corta esos listados en 100: si llega ahí,
 hay que pedirla por año, con «desde» y, si se quiere, «hasta»). Con «opiniones»: true en el pedido, entran también las
-opiniones jurídicas. Con «indices» se lee, además, la lista oficial de pronunciamientos por artículo que SINALEVI trae en la
+opiniones jurídicas. Una consulta con «todos»: true no busca texto: hace el inventario completo de cada año. Con «indices» se lee, además, la lista oficial de pronunciamientos por artículo que SINALEVI trae en la
 página de la norma ([{"norma": "Ley 7794", "url": "..."}]); queda en el estado, en «indices». Un pedido sin consultas solo lee
 índices y no baja nada, salvo que traiga «carpeta_indice»: entonces baja lo que el índice cita y no está en la biblioteca. Una consulta con «norma» manda lo que
 baje a «carpeta_indice»: sirve para completar la lista oficial, que SINALEVI no trae entera. Un pronunciamiento descartado en un pedido anterior se vuelve a examinar si sale en una consulta nueva.
@@ -115,6 +115,41 @@ def busqueda(pg, q, anio, diag, por_numero=False):
             print(f"  reintento {intento + 1} «{q}» {anio}: {str(ex)[:120]}", flush=True)
             time.sleep(20 * (intento + 1))
     return None, None, 0
+
+
+SIGUIENTE = """()=>{const b=[...document.querySelectorAll('button,a')].find(x=>/página siguiente/i.test((x.getAttribute('aria-label')||'')+(x.title||'')+x.textContent));
+  if(!b||b.disabled||b.getAttribute('aria-disabled')==='true'||/disabled/.test(b.className)) return false; b.scrollIntoView(); b.click(); return true}"""
+MOSTRADOS = re.compile(r"Elementos mostrados\s+(\d+)\s*-\s*(\d+)\s+de\s+([\d.,]+)")
+
+
+def todo_el_anio(pg, anio):
+    """Todos los pronunciamientos de un año, con la búsqueda selectiva de SINALEVI: no tiene el tope de 100 de la búsqueda por texto."""
+    u = ("https://sinalevi.go.cr/ResultadosPronunciamiento/BusquedaSelectiva?ListaTipoDictamen=&NumeroPronunciamiento=&radioFechas=1&rangos=1"
+         f"&AnnioDesde={anio}&FechaDesde=&FechaDesdeString=&AnnioHasta={anio}&FechaHasta=&FechaHastaString=&Consultante=&Cargo=&DescEnteEmisor="
+         "&CedulaFuncionario_input=&CedulaFuncionario=&CantidadResultados=-1")
+    mejor, total, paginas = {}, None, 0
+    for intento in range(3):
+        try:
+            pg.goto(u, timeout=180000, wait_until="domcontentloaded")
+            pg.wait_for_function("()=>/Elementos mostrados\\s+1\\s/.test(document.body.innerText)", timeout=120000)
+            paginas = 0
+            while tiempo():
+                pg.wait_for_timeout(400)
+                r, _ = leer_resultados(pg)
+                m = MOSTRADOS.search(pg.evaluate("()=>document.body.innerText"))
+                total = int(re.sub(r"[.,]", "", m[3]))
+                mejor.update({i: t for t, i in r})
+                paginas += 1
+                if int(m[2]) >= total or not pg.evaluate(SIGUIENTE):
+                    break
+                pg.wait_for_function("(d)=>{const m=document.body.innerText.match(/Elementos mostrados\\s+(\\d+)/);return m&&+m[1]===d}", arg=int(m[2]) + 1, timeout=60000)
+                time.sleep(0.6)
+            if total is not None and len(mejor) >= total:
+                break
+        except Exception as ex:
+            print(f"  reintento {intento + 1} del año {anio} ({len(mejor)} de {total}): {str(ex)[:160]}", flush=True)
+            time.sleep(20 * (intento + 1))
+    return ([(t, i) for i, t in mejor.items()] or None), total, paginas
 
 
 def iso(fecha):
@@ -247,7 +282,7 @@ def main():
                 clave = f"{c['q']}|{anio}"
                 if clave in estado["busquedas"] or not tiempo():
                     continue
-                r, total_sinalevi, paginas = busqueda(pg, c["q"], anio, diag, c.get("por_numero", False))
+                r, total_sinalevi, paginas = todo_el_anio(pg, anio) if c.get("todos") else busqueda(pg, c["q"], anio, diag, c.get("por_numero", False))
                 time.sleep(3)
                 if r is None:
                     estado["busquedas"][clave] = "sin respuesta"
@@ -258,21 +293,22 @@ def main():
                         if tipo != "Dictamen" and not (oj and pedido.get("opiniones")):
                             continue
                         dict_n += 1
-                        estado["descartados"].pop(i, None)
+                        if not c.get("todos") or not estado["inv"].get(i, {}).get("norma"):   # lo ya examinado para esta norma no se baja otra vez
+                            estado["descartados"].pop(i, None)
                         if i not in estado["inv"]:
                             num = re.match(r"\d+", num.strip()).group(0) if oj else num.strip().replace(" ", "")
                             estado["inv"][i] = {"numero": f"{'OJ' if oj else 'C'}-{num.zfill(3)}-{fecha[-4:]}", "fecha": fecha, "consultante": cons.strip(),
-                                                "institucion": inst.strip(), "consultas": [c["q"]]}
-                        elif c["q"] not in estado["inv"][i]["consultas"]:
+                                                "institucion": inst.strip(), "consultas": [] if c.get("todos") else [c["q"]]}
+                        elif not c.get("todos") and c["q"] not in estado["inv"][i]["consultas"]:
                             estado["inv"][i]["consultas"].append(c["q"])
                         if c.get("norma"):   # la consulta busca una norma: va a la carpeta del índice, pero el texto debe cumplir «exige»
                             estado["inv"][i]["norma"] = c["norma"]
-                    completo = f" · INCOMPLETO: llegó al tope de {TOPE}" if len(r) >= TOPE else ""
+                    completo = (f" · INCOMPLETO: SINALEVI anuncia {total_sinalevi}" if len(r) < (total_sinalevi or 0) else "") if c.get("todos") else f" · INCOMPLETO: llegó al tope de {TOPE}" if len(r) >= TOPE else ""
                     estado["busquedas"][clave] = f"{len(r)} resultados ({dict_n} dictámenes) en {paginas} página(s){completo}"
                 print(f"«{c['q']}» {anio}: {estado['busquedas'].get(clave)}", flush=True)
                 guardar(estado)
         # 2. Descarga
-        exige = [re.compile(c["exige"], re.I) for c in pedido["consultas"]]
+        exige = [re.compile(e, re.I) for e in dict.fromkeys(c["exige"] for c in pedido["consultas"])]
         tanda = 0
         presentes = ya_en_biblioteca()
         carpeta = os.path.join(PGR, pedido["carpeta"], "Por clasificar")   # la carpeta definitiva es el punto jurídico resuelto: se decide al leerlo

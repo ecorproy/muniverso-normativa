@@ -22311,9 +22311,16 @@
    "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
    "norma": "Código Municipal",
    "por_numero": true
+  },
+  {
+   "q": "(todos)",
+   "todos": true,
+   "desde": 1998,
+   "exige": "c[oó]digo\\s+municipal|(?<![\\d.\\-])7[.\\s]?794(?![\\d/\\-])",
+   "norma": "Código Municipal"
   }
  ],
- "corrida": 12,
+ "corrida": 13,
  "indices": [
   {
    "norma": "Ley 7794",
