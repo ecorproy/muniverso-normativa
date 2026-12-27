@@ -41,6 +41,8 @@ def tiempo():
 
 
 def guardar(estado):
+    if SIN_TEXTO:
+        estado.setdefault("sin_texto", {}).update(SIN_TEXTO)
     json.dump(estado, open(ESTADO, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
@@ -122,6 +124,28 @@ SIGUIENTE = """()=>{const b=[...document.querySelectorAll('button,a')].find(x=>/
 MOSTRADOS = re.compile(r"Elementos mostrados\s+(\d+)\s*-\s*(\d+)\s+de\s+([\d.,]+)")
 
 
+TARJETAS = """()=>[...document.querySelectorAll('li,[role=listitem]')].filter(e=>/^\\s*\\d+\\.\\s/.test(e.innerText)).map(e=>{
+  const o=[...e.querySelectorAll('[onclick]')].map(x=>x.getAttribute('onclick').match(/obtenerTextoCompleto\\((\\d+),0\\)/)).find(Boolean); return ['\\n'+e.innerText+'\\n', o?o[1]:null]})"""
+
+
+def leer_anio(pg):
+    """Como leer_resultados, pero empareja tarjeta por tarjeta: SINALEVI lista algunos pronunciamientos sin texto completo."""
+    try:
+        return leer_resultados(pg)[0], []
+    except RuntimeError:
+        con, sin = [], []
+        for t, i in pg.evaluate(TARJETAS):
+            m = TARJETA.search(t)
+            if m:
+                con.append((m.groups(), i)) if i else sin.append(m.groups())
+        if not con and not sin:
+            raise
+        return con, sin
+
+
+SIN_TEXTO = {}
+
+
 def todo_el_anio(pg, anio):
     """Todos los pronunciamientos de un año, con la búsqueda selectiva de SINALEVI: no tiene el tope de 100 de la búsqueda por texto."""
     u = ("https://sinalevi.go.cr/ResultadosPronunciamiento/BusquedaSelectiva?ListaTipoDictamen=&NumeroPronunciamiento=&radioFechas=1&rangos=1"
@@ -135,7 +159,8 @@ def todo_el_anio(pg, anio):
             paginas = 0
             while tiempo():
                 pg.wait_for_timeout(400)
-                r, _ = leer_resultados(pg)
+                r, sin = leer_anio(pg)
+                SIN_TEXTO.update({" ".join(x[:3]): list(x) for x in sin})
                 m = MOSTRADOS.search(pg.evaluate("()=>document.body.innerText"))
                 total = int(re.sub(r"[.,]", "", m[3]))
                 mejor.update({i: t for t, i in r})
@@ -144,7 +169,7 @@ def todo_el_anio(pg, anio):
                     break
                 pg.wait_for_function("(d)=>{const m=document.body.innerText.match(/Elementos mostrados\\s+(\\d+)/);return m&&+m[1]===d}", arg=int(m[2]) + 1, timeout=60000)
                 time.sleep(0.6)
-            if total is not None and len(mejor) >= total:
+            if total is not None and len(mejor) + sum(x[2].endswith(str(anio)) for x in SIN_TEXTO.values()) >= total:
                 break
         except Exception as ex:
             print(f"  reintento {intento + 1} del año {anio} ({len(mejor)} de {total}): {str(ex)[:160]}", flush=True)
@@ -324,7 +349,7 @@ def main():
                             estado["inv"][i]["consultas"].append(c["q"])
                         if c.get("norma"):   # la consulta busca una norma: va a la carpeta del índice, pero el texto debe cumplir «exige»
                             estado["inv"][i]["norma"] = c["norma"]
-                    completo = (f" · INCOMPLETO: SINALEVI anuncia {total_sinalevi}" if len(r) < (total_sinalevi or 0) else "") if c.get("todos") else f" · INCOMPLETO: llegó al tope de {TOPE}" if len(r) >= TOPE else ""
+                    completo = (f" · INCOMPLETO: SINALEVI anuncia {total_sinalevi}" if len(r) + sum(x[2].endswith(str(anio)) for x in SIN_TEXTO.values()) < (total_sinalevi or 0) else "") if c.get("todos") else f" · INCOMPLETO: llegó al tope de {TOPE}" if len(r) >= TOPE else ""
                     estado["busquedas"][clave] = f"{len(r)} resultados ({dict_n} dictámenes) en {paginas} página(s){completo}"
                 print(f"«{c['q']}» {anio}: {estado['busquedas'].get(clave)}", flush=True)
                 guardar(estado)
@@ -371,6 +396,7 @@ def main():
             fm = ["---", f'numero: "{v["numero"]}"', f'tipo: "{clase} de la Procuraduría General de la República"', f'fecha: "{iso(v["fecha"])}"',
                   f'consultante: "{q(v["consultante"])}"', f'institucion: "{q(v["institucion"])}"', f'materia: "{pedido.get("materia_indice") if v.get("indice") or v.get("norma") else pedido["materia"]}"',
                   f'temas: "{q("; ".join(v["consultas"] or [v.get("indice", "")]))}"', f'enlace: "{url}"', f'descargado: "{date.today().isoformat()}"', "---", ""]
+            os.makedirs(c_ind if v.get("indice") or v.get("norma") else carpeta, exist_ok=True)   # al subir una tanda, Git quita la carpeta si quedó vacía
             open(os.path.join(c_ind if v.get("indice") or v.get("norma") else carpeta, f"{clase} {v['numero']}.md"), "w", encoding="utf-8").write("\n".join(fm) + f"# {clase} {v['numero']}\n\n" + cuerpo + "\n")
             estado["bajados"][i] = v["numero"]
             presentes.add(v["numero"])
