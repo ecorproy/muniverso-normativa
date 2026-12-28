@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**32.302 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**32.303 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -17,7 +17,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Jurisprudencia contencioso administrativa (TCA)/** | 2.596 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia constitucional (Sala Constitucional)/** | 1.483 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
 | **Jurisprudencia de casación (Sala Primera)/** | 226 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
-| **Jurisprudencia judicial (NexusPJ)/** | 729 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia judicial (NexusPJ)/** | 730 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». |
 | **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
 | **Jurisprudencia penal juvenil (Tribunal de Apelación)/** | 1 | Una sentencia reunida para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
@@ -75,29 +75,29 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ### Jurisprudencia administrativa (PGR)
 
-- 01 Autonomía y régimen municipal: 82
+- 01 Autonomía y régimen municipal: 85
 - 02 Concejo Municipal: 298
 - 03 Alcaldía: 144
 - 04 Organización administrativa: 240
-- 05 Legalidad, reglamentos y procedimiento: 1989
+- 05 Legalidad, reglamentos y procedimiento: 2016
 - 06 Planificación y participación ciudadana: 5
 - 07 Presupuesto municipal: 87
-- 08 Tributación municipal: 404
-- 09 Contabilidad, tesorería y patrimonio: 160
+- 08 Tributación municipal: 419
+- 09 Contabilidad, tesorería y patrimonio: 162
 - 10 Contratación pública: 39
-- 11 Empleo público municipal: 572
-- 12 Servicios municipales: 62
+- 11 Empleo público municipal: 581
+- 12 Servicios municipales: 64
 - 13 Gestión ambiental: 34
-- 14 Ordenamiento territorial y urbanismo: 341
-- 15 Infraestructura vial y obra pública: 140
-- 16 Catastro, valoración y bienes inmuebles: 79
-- 17 Licencias comerciales y desarrollo económico: 185
+- 14 Ordenamiento territorial y urbanismo: 350
+- 15 Infraestructura vial y obra pública: 141
+- 16 Catastro, valoración y bienes inmuebles: 83
+- 17 Licencias comerciales y desarrollo económico: 194
 - 18 Seguridad y gestión del riesgo: 39
 - 19 Desarrollo social, cultura y deporte: 138
-- 20 Control interno, probidad y transparencia: 120
+- 20 Control interno, probidad y transparencia: 121
 - 21 Gobierno digital y gestión documental: 20
-- 22 Empleo público (Ley Marco y Ley de Salarios): 313
-- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 112
+- 22 Empleo público (Ley Marco y Ley de Salarios): 318
+- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 116
 - 24 Ley 7789 (Empresa de Servicios Públicos de Heredia): 0
 - 25 Sector eléctrico: 12
 
@@ -405,7 +405,7 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Penal - acción civil resarcitoria: 4
 - Penal - allanamiento: 2
 - Penal - autoría y participación: 6
-- Penal - concurso de delitos: 24
+- Penal - concurso de delitos: 25
 - Penal - dolo eventual y culpa: 10
 - Penal - error de prohibición: 6
 - Penal - error de tipo: 8

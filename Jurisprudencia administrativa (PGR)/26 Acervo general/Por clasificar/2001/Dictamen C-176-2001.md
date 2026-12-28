@@ -7,6 +7,7 @@ institucion: "Dirección General de Aviación Civil"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10534&param2=0"
 descargado: "2026-12-27"
+reconsiderado_por: "C-221-2001"
 ---
 # Dictamen C-176-2001
 

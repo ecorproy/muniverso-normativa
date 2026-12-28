@@ -14,7 +14,8 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Las dietas de los regidores no se declaran como actividad lucrativa, criterio que vale para todos los del país."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
-clasificacion_duda: "SINALEVI lo marca como reconsiderado de oficio; no se identificó el dictamen que lo hizo."
+clasificacion_duda: "Reconsiderado desde el 1 de agosto de 2001, por la Ley 8114: todas las dietas pagan ese impuesto."
+reconsiderado_por: "C-221-2001"
 ---
 # Dictamen C-237-1998
 

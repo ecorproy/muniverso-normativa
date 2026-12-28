@@ -7,6 +7,7 @@ institucion: "Instituto Costarricense de Pesca y Acuicultura"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10350&param2=0"
 descargado: "2026-12-27"
+reconsiderado_por: "C-221-2001"
 ---
 # Dictamen C-107-2001
 
