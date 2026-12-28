@@ -9,7 +9,7 @@ Total: 0 · actualizado 2026-12-28
 
 ## Sentencias ordenadas por ratio decidendi
 
-2595 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
+2596 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
 
 ### Acceso a la información pública (2)
 
@@ -2576,7 +2576,7 @@ Total: 0 · actualizado 2026-12-28
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 44-2019](Responsabilidad%20administrativa%20en%20la%20Hacienda%20Pública/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2044-2019.md) | 2019-03-26 | Coto Brus | Parcialmente con lugar | La Contraloría puede intervenir en el procedimiento contra el alcalde, pero su reclamo contra lo resuelto por el TSE caducó. |
 | [TCA Sección III 251-2003](Responsabilidad%20administrativa%20en%20la%20Hacienda%20Pública/TCA%20Sección%20III%20251-2003.md) | 2003-07-31 | Aserrí | Con lugar | El Concejo no puede desistir de la querella por peculado contra un exalcalde: hay un interés público de por medio. |
 
-### Responsabilidad patrimonial del Estado (9)
+### Responsabilidad patrimonial del Estado (10)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -2587,6 +2587,7 @@ Total: 0 · actualizado 2026-12-28
 | [TCA Sección IV 4613-2025](Responsabilidad%20patrimonial%20del%20Estado/TCA%20Sección%20IV%204613-2025.md) | 2025-05-16 | Escazú | Sin lugar | La acción contra el Estado y la Municipalidad de Escazú había prescrito y no se probó el daño atribuido a la obra. |
 | [TCA Sección VI 20-2022](Responsabilidad%20patrimonial%20del%20Estado/TCA%20Sección%20VI%2020-2022.md) | 2022-02-28 | Escazú | Sin lugar | El reclamo indemnizatorio contra la Municipalidad ya había prescrito. |
 | [TCA Sección V 45-2021](Responsabilidad%20patrimonial%20del%20Estado/TCA%20Sección%20V%2045-2021.md) | 2021-05-27 | Escazú | Parcialmente con lugar | Negar ilegítimamente el uso de las licencias de licores obliga a pagar los arrendamientos perdidos y probados. |
+| [TCA Sección VI 63-2020](Responsabilidad%20patrimonial%20del%20Estado/TCA%20Sección%20VI%2063-2020.md) | 2020-05-26 |  | Sin lugar | No hay indemnización por error judicial, ni responsabilidad personal del perito, si el yerro no fue declarado antes en el propio proceso o por la vía recursiva: la jurisdicción contencioso administrativa no puede declararlo. |
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 120-2015](Responsabilidad%20patrimonial%20del%20Estado/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20120-2015.md) | 2015-11-05 | San Carlos | Parcialmente con lugar | El Colegio de Ingenieros responde por los daños: su informe errado sobre una suspensión llevó a la Municipalidad a despedir al ingeniero. |
 | [TCA Sección II 2-2014](Responsabilidad%20patrimonial%20del%20Estado/TCA%20Sección%20II%202-2014.md) | 2014-01-30 | Abangares | Sin lugar | El demandante no aportó prueba idónea del daño: no procede la indemnización. |
 
