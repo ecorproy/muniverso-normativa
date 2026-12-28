@@ -1,35 +1,3 @@
-- Jurisprudencia de casación (Sala Primera)/Por clasificar/Sala Primera de la Corte 111-2013.md
-- Jurisprudencia de casación (Sala Primera)/Por clasificar/Sala Primera de la Corte 1452-2023.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 572-2015.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA 10141-2025.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 79-2019.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 192-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 227-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 23-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 397-2014.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 258-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 241-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 240-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 212-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 206-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 184-2013.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 307-2016.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 307-2016.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 262-2016.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 261-2016.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 260-2016.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 259-2016.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 258-2016.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 257-2016.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 487-2020.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección II 103-2006.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 63-2023.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 621-2020.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 189-2003.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 426-2006.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 123-2006.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 205-2021.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 3-2021.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 1534-2009.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 113-2023.md
-- Jurisprudencia contencioso administrativa (TCA)/Por clasificar/TCA Sección III 485-2021.md
+(pausa de 2 minutos: document: sin conexión (timed out))
+(pausa de 2 minutos: document: sin conexión (timed out))
+(pausa de 2 minutos: document: sin conexión (timed out))
