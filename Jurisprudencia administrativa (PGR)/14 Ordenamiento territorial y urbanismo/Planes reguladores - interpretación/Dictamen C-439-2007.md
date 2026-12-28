@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "En la zona especial de protección de la Gran Área Metropolitana, el límite de una vivienda por lote no rige para urbanizaciones en áreas de expansión de cuadrantes ni en fincas junto al límite de contención."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-28"
-clasificacion_duda: "El Decreto 33757 estaba impugnado ante la Sala Constitucional (expediente 07-11509); falta revisar el resultado."
+clasificacion_duda: "Perdió su base: el Decreto 33757, que aplicaba, fue anulado con efectos retroactivos por el voto 3684-2009 de la Sala Constitucional, sin perjuicio de derechos adquiridos de buena fe."
 ---
 # Dictamen C-439-2007
 
