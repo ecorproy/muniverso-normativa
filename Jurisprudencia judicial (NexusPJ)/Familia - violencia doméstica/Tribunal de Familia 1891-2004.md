@@ -10,10 +10,15 @@ clase: "Proceso de violencia doméstica"
 resultado: "De Fondo"
 redactor: "Nidya Sánchez Boschini"
 materia: "Familia (violencia doméstica)"
+serie: "Familia - violencia doméstica"
 descriptores: "Principio in dubio pro agredido, Violencia doméstica"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-289379"
 descargado: "2026-12-28"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Confirma"
+ratio: "Una disfunción de pareja sin relación asimétrica no es violencia doméstica; la duda a favor de la persona agredida exige un mínimo de prueba y una duda objetiva."
+considerando_ratio: "III y IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 1891-2004 — Tribunal de Familia
 

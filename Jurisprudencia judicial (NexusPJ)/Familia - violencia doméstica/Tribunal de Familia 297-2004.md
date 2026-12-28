@@ -10,10 +10,15 @@ clase: "Solicitud de medidas de protección contra la violencia doméstica"
 resultado: "De Fondo"
 redactor: "Diego Benavides Santos"
 materia: "Familia (violencia doméstica)"
+serie: "Familia - violencia doméstica"
 descriptores: "Violencia doméstica"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-260777"
 descargado: "2026-12-28"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Revoca en lo apelado"
+ratio: "Las disfunciones en el ejercicio del rol de madre o padre no son violencia doméstica: privar del contacto con los hijos por ello es desproporcionado y corresponde a otras vías."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 297-2004 — Tribunal de Familia
 

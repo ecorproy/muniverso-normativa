@@ -10,10 +10,15 @@ clase: "Solicitud de medidas de protección contra la violencia doméstica"
 resultado: "De Fondo"
 redactor: "Diego Benavides Santos"
 materia: "Familia (violencia doméstica)"
+serie: "Familia - violencia doméstica"
 descriptores: "Principio in dubio pro agredido, Violencia doméstica"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-338969"
 descargado: "2026-12-28"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Confirma"
+ratio: "El testimonio de la hija en común, sin indicios de ser tendencioso, basta para mantener las medidas de protección: la prueba se valora según la dinámica de la agresión."
+considerando_ratio: "II y III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 318-2006 — Tribunal de Familia
 

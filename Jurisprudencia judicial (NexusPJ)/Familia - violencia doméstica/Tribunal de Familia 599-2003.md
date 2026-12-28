@@ -10,10 +10,15 @@ clase: "Solicitud de medidas de protección contra la violencia doméstica"
 resultado: "De Fondo"
 redactor: "No indica redactor"
 materia: "Familia (violencia doméstica)"
+serie: "Familia - violencia doméstica"
 descriptores: "Principio in dubio pro agredido, Violencia doméstica"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-242261"
 descargado: "2026-12-28"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Confirma por otras razones"
+ratio: "La duda a favor de la persona agredida exige un mínimo de prueba y una duda objetiva; las discusiones sobre bienes gananciales no se ventilan en la vía de violencia doméstica."
+considerando_ratio: "III y IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 599-2003 — Tribunal de Familia
 

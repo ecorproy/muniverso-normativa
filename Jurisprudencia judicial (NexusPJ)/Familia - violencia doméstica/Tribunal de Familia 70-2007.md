@@ -10,10 +10,15 @@ clase: "Solicitud de medidas de protección contra la violencia doméstica"
 resultado: "De Fondo"
 redactor: "Diego Benavides Santos"
 materia: "Familia (violencia doméstica)"
+serie: "Familia - violencia doméstica"
 descriptores: "Proceso de violencia doméstica, Debido proceso de familia"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-370751"
 descargado: "2026-12-28"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Anula"
+ratio: "Viola el debido proceso levantar las medidas de protección y archivar el asunto antes de la comparecencia ya señalada: debe celebrarse y resolverse después."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 70-2007 — Tribunal de Familia
 
