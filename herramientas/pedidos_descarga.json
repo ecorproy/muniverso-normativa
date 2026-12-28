@@ -1,6 +1,14 @@
 [
  {
   "tipo": "Ley",
+  "numero": "7484",
+  "carpeta": "Comercial",
+  "solo_vigentes": true,
+  "prioridad": "Convenio de París, marcas notorias",
+  "anio": "1995"
+ },
+ {
+  "tipo": "Ley",
   "numero": "8151",
   "solo_vigentes": true,
   "prioridad": "consolidar reforma (10982 u 8823)",
