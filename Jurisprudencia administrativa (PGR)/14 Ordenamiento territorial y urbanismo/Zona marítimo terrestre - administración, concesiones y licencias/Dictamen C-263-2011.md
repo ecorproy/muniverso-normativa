@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Puede autorizarse el paso de tuberías por la zona marítimo terrestre para desalinizar agua tomada directamente del mar; los pozos playeros solo en zona restringida. Los astilleros exigen concesión, de quince años a lo sumo."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-28"
-clasificacion_duda: "Lo supedita a la acción de inconstitucionalidad 11-003730-0007-CO."
+clasificacion_duda: "La acción de inconstitucionalidad 11-003730-0007-CO, a la que lo supeditaba, se declaró sin lugar por el voto 1283-2012: el artículo 3 del Decreto 35870 se mantiene y el criterio del SENARA es obligatorio para los pozos."
 ---
 # Dictamen C-263-2011
 
