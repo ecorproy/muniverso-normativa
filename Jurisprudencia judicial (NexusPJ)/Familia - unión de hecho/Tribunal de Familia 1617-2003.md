@@ -10,10 +10,15 @@ clase: "Proceso abreviado de reconocimiento de unión de hecho"
 resultado: "De Fondo"
 redactor: "Diego Benavides Santos"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Unión de hecho, Bienes gananciales"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-258694"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "Aunque el inmueble se compró antes de la convivencia, son gananciales las cuotas de la hipoteca pagadas y las mejoras hechas durante ella."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 1617-2003 — Tribunal de Familia
 

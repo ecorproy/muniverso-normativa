@@ -10,10 +10,15 @@ clase: "Solicitud de medidas de protección contra la violencia doméstica"
 resultado: "De Fondo"
 redactor: "Alberto Jiménez Mata"
 materia: "Familia (violencia doméstica)"
+serie: "Familia - violencia doméstica"
 descriptores: "Medidas de protección en violencia doméstica, Proceso de violencia doméstica, Violencia doméstica"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-389261"
 descargado: "2026-12-28"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Confirma"
+ratio: "No proceden medidas de protección por un desacuerdo entre cónyuges sobre un negocio si no hay una relación asimétrica ni de vulnerabilidad."
+considerando_ratio: "No indica"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 1415-2007 — Tribunal de Familia
 

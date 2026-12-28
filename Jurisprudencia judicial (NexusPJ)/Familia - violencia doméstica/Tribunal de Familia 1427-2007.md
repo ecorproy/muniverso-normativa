@@ -10,10 +10,15 @@ clase: "Solicitud de medidas de protección contra la violencia doméstica"
 resultado: "De Fondo"
 redactor: "Olga Marta Muñoz González"
 materia: "Familia (violencia doméstica)"
+serie: "Familia - violencia doméstica"
 descriptores: "Medidas de protección en violencia doméstica, Proceso de violencia doméstica, Violencia doméstica"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-390616"
 descargado: "2026-12-28"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Confirma"
+ratio: "Sin relación afectiva ni dependencia entre las partes no hay violencia doméstica; el conflicto se lleva a otra vía."
+considerando_ratio: "No indica"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 1427-2007 — Tribunal de Familia
 

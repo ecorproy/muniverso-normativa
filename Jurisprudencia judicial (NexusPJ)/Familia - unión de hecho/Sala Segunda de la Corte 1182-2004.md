@@ -10,10 +10,15 @@ clase: "Proceso abreviado de reconocimiento de unión de hecho"
 resultado: "De Fondo"
 redactor: "Bernardo Van Der Laat Echeverría"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Unión de hecho, Principio de irretroactividad de la ley"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-297535"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "La regulación de la unión de hecho no se aplica a una convivencia que terminó antes de existir, ni se completa el plazo con el tiempo del matrimonio posterior."
+considerando_ratio: "VII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 1182-2004 — Sala Segunda de la Corte
 

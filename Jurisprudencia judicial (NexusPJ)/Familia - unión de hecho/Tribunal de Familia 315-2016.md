@@ -10,10 +10,15 @@ clase: "Proceso abreviado de reconocimiento de unión de hecho"
 resultado: "De Fondo"
 redactor: "Ana María Picado Brenes"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Unión de hecho, Proceso sucesorio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-664545"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Confirma"
+ratio: "El Tribunal de Familia reconoce la unión de hecho, pero no puede declarar heredera a la conviviente: eso es del proceso sucesorio."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 315-2016 — Tribunal de Familia
 

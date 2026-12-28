@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**32.196 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**32.232 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -14,10 +14,10 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Jurisprudencia administrativa (PGR)/** | 15.448 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Dentro de ellas, los ya leídos están en la subcarpeta del punto jurídico que resolvieron, resumido en `ratio`; si otro dictamen los reconsideró, lo dice `reconsiderado_por`. `Índice por artículo del Código Municipal.md` ordena por artículo lo que la PGR ha dicho de la Ley 7794; `norma_posterior` avisa si la norma cambió después. Lo nuevo entra a «Por clasificar». Fuente: SINALEVI. |
 | **Criterios de la Contraloría (CGR)/** | 5.016 | Oficios y resoluciones de la Contraloría General de la República, todos en la carpeta del punto jurídico que resolvieron: la ficha lo resume en `ratio`, con el sentido de la decisión. Lo nuevo entra a «Criterios y pronunciamientos». Fuente: buscador de la CGR. |
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
-| **Jurisprudencia contencioso administrativa (TCA)/** | 2.555 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia contencioso administrativa (TCA)/** | 2.588 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia constitucional (Sala Constitucional)/** | 1.477 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
-| **Jurisprudencia de casación (Sala Primera)/** | 222 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
-| **Jurisprudencia judicial (NexusPJ)/** | 675 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia de casación (Sala Primera)/** | 224 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia judicial (NexusPJ)/** | 676 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». |
 | **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
 | **Jurisprudencia penal juvenil (Tribunal de Apelación)/** | 1 | Una sentencia reunida para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
@@ -79,16 +79,16 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - 02 Concejo Municipal: 292
 - 03 Alcaldía: 142
 - 04 Organización administrativa: 231
-- 05 Legalidad, reglamentos y procedimiento: 1397
+- 05 Legalidad, reglamentos y procedimiento: 1481
 - 06 Planificación y participación ciudadana: 5
 - 07 Presupuesto municipal: 86
-- 08 Tributación municipal: 379
+- 08 Tributación municipal: 380
 - 09 Contabilidad, tesorería y patrimonio: 158
 - 10 Contratación pública: 36
-- 11 Empleo público municipal: 512
+- 11 Empleo público municipal: 513
 - 12 Servicios municipales: 60
 - 13 Gestión ambiental: 34
-- 14 Ordenamiento territorial y urbanismo: 273
+- 14 Ordenamiento territorial y urbanismo: 274
 - 15 Infraestructura vial y obra pública: 121
 - 16 Catastro, valoración y bienes inmuebles: 60
 - 17 Licencias comerciales y desarrollo económico: 156
@@ -96,8 +96,8 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - 19 Desarrollo social, cultura y deporte: 138
 - 20 Control interno, probidad y transparencia: 102
 - 21 Gobierno digital y gestión documental: 20
-- 22 Empleo público (Ley Marco y Ley de Salarios): 290
-- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 93
+- 22 Empleo público (Ley Marco y Ley de Salarios): 291
+- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 95
 - 24 Ley 7789 (Empresa de Servicios Públicos de Heredia): 0
 - 25 Sector eléctrico: 12
 
@@ -138,20 +138,20 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Agotamiento de la vía administrativa y caducidad de la acción: 21
 - Amparo de legalidad - demora en resolver: 19
 - Anulación de actos favorables - lesividad y artículo 173 de la LGAP: 13
-- Apelación per saltum - requisitos: 41
+- Apelación per saltum - requisitos: 43
 - Apelación por inadmisión - procedencia: 149
 - Auditoría interna municipal: 9
 - Autonomía municipal - límites frente a la competencia nacional: 1
 - Bienes municipales - permisos de uso y arrendamiento: 25
-- Calles y caminos públicos: 26
+- Calles y caminos públicos: 27
 - Comités cantonales de deportes - competencias y bienes: 5
 - Comités cantonales de deportes - elección: 2
-- Competencia del jerarca impropio - contratación pública: 42
+- Competencia del jerarca impropio - contratación pública: 44
 - Competencia del jerarca impropio - materia electoral: 2
-- Competencia del jerarca impropio - materia laboral: 269
+- Competencia del jerarca impropio - materia laboral: 270
 - Competencia del jerarca impropio - materia tributaria: 90
-- Competencia del jerarca impropio - otras materias y límites del control: 114
-- Competencia del jerarca impropio - reclamos de daños: 35
+- Competencia del jerarca impropio - otras materias y límites del control: 115
+- Competencia del jerarca impropio - reclamos de daños: 36
 - Competencia entre tribunales: 5
 - Competencias municipales y de otros entes - salud y construcciones: 1
 - Concejo Municipal - federaciones y uniones de municipalidades: 9
@@ -169,7 +169,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Ejecución de sentencias: 12
 - Empleo público (nombramiento, estabilidad y cese): 12
 - Empleo público (salarios y equiparaciones): 3
-- Estacionómetros: 3
+- Estacionómetros: 4
 - Expropiación - justiprecio: 6
 - Fraccionamiento, urbanizaciones y visado de planos: 13
 - Fundamentación del recurso - agravios y prueba: 41
@@ -181,7 +181,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Legitimación para recurrir: 39
 - Licencias comerciales: 25
 - Licencias de licores: 18
-- Litisconsorcio, integración de partes y acumulación: 10
+- Litisconsorcio, integración de partes y acumulación: 16
 - Medidas cautelares en la jerarquía impropia: 44
 - Medidas cautelares en procesos judiciales: 12
 - Mercados municipales - arrendamiento y tarifas: 19
@@ -198,16 +198,16 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Recurso de casación - admisibilidad y técnica: 6
 - Recurso extraordinario de revisión: 63
 - Rendición de cuentas del alcalde: 3
-- Resoluciones del jerarca impropio - adición, aclaración e impugnación: 37
+- Resoluciones del jerarca impropio - adición, aclaración e impugnación: 41
 - Responsabilidad administrativa en la Hacienda Pública: 6
 - Responsabilidad patrimonial del Estado: 9
 - Servicios públicos - tarifas y concesiones: 24
 - Subvenciones y ayudas municipales: 2
 - Terminación anticipada del proceso: 8
-- Tributos municipales - cobro, prescripción y sanciones: 46
+- Tributos municipales - cobro, prescripción y sanciones: 47
 - Tributos nacionales y aduanas: 2
-- Trámite del recurso ante la Municipalidad y expediente mal elevado: 116
-- Uso del suelo, planes reguladores y construcciones: 38
+- Trámite del recurso ante la Municipalidad y expediente mal elevado: 117
+- Uso del suelo, planes reguladores y construcciones: 50
 - Veto municipal - audiencia a los terceros interesados: 6
 - Veto municipal - deber del Concejo de resolverlo con motivación: 13
 - Veto municipal - interés personal del alcalde: 17
@@ -327,8 +327,8 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Arbitraje - nulidad del laudo: 9
 - Arrendamiento de inmuebles - precio y reajuste: 3
 - Calles y caminos públicos: 1
-- Competencia del jerarca impropio - conflicto entre jerarcas impropios: 19
-- Competencia del jerarca impropio - materia laboral: 20
+- Competencia del jerarca impropio - conflicto entre jerarcas impropios: 20
+- Competencia del jerarca impropio - materia laboral: 21
 - Competencia del jerarca impropio - otras materias y límites del control: 6
 - Competencia entre tribunales: 20
 - Contratación pública - ejecución, terminación y pago: 15
@@ -392,7 +392,7 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Empleo público (reajuste salarial de profesionales, DG-078-89): 66
 - Empleo público (salarios y equiparaciones): 66
 - Familia - unión de hecho: 10
-- Familia: 5
+- Familia: 6
 - Honorarios profesionales - cobro: 1
 - Huelga y conflictos colectivos: 5
 - Irrenunciabilidad, transacción y finiquito laboral: 11

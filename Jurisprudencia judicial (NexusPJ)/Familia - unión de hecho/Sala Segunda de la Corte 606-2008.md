@@ -10,10 +10,15 @@ clase: "Proceso abreviado de reconocimiento de unión de hecho"
 resultado: "De Fondo"
 redactor: "Eva María Camacho Vargas"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Bienes gananciales, Unión de hecho"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-413427"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "Si el inmueble se pagó en cuotas durante la convivencia, la participación es la mitad del valor en proporción a lo pagado en ese período."
+considerando_ratio: "No indica"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 606-2008 — Sala Segunda de la Corte
 

@@ -10,10 +10,15 @@ clase: "Proceso abreviado de reconocimiento de unión de hecho"
 resultado: "De Fondo"
 redactor: "Diego Benavides Santos"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Unión de hecho"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-323401"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Confirma"
+ratio: "En materia de familia la prueba se valora con flexibilidad; las diferencias de fechas entre testigos se resuelven con los detalles que coinciden."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 1192-2005 — Tribunal de Familia
 

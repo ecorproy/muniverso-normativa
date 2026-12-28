@@ -10,10 +10,15 @@ clase: "Proceso abreviado de reconocimiento de unión de hecho"
 resultado: "De Fondo"
 redactor: "Francisco L. Vargas Soto"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Proceso de reconocimiento de unión de hecho, Unión de hecho"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-393003"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "Probada la convivencia por décadas, procede reconocer la unión de hecho, con gananciales y derecho a reclamar alimentos."
+considerando_ratio: "No indica"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 1321-2007 — Tribunal de Familia
 

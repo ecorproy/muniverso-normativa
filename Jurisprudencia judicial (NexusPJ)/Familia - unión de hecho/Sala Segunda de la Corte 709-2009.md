@@ -10,10 +10,15 @@ clase: ""
 resultado: "De Fondo"
 redactor: "Zarella María Villanueva Monge"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Bienes gananciales, Recurso de casación, Unión de hecho"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0005-813912"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "La afectación a patrimonio familiar no impide declarar ganancial un inmueble, porque el derecho es personal y no de copropiedad."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 709-2009 — Sala Segunda de la Corte
 

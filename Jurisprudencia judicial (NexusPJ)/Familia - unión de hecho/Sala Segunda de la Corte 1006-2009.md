@@ -10,10 +10,15 @@ clase: ""
 resultado: "De Fondo"
 redactor: "Eva María Camacho Vargas"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Unión de hecho, Efectos patrimoniales de la unión de hecho"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0005-814104"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Reconocida la unión de hecho, sus efectos patrimoniales corren desde el día en que comenzó y dan derecho a gananciales sobre los bienes adquiridos desde entonces."
+considerando_ratio: "No indica"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 1006-2009 — Sala Segunda de la Corte
 

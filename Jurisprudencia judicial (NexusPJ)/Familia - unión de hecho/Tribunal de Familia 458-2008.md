@@ -10,10 +10,15 @@ clase: "Proceso abreviado de reconocimiento de unión de hecho"
 resultado: "De Fondo"
 redactor: "Carlos Leandro Solano"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Unión de hecho, Proceso de reconocimiento de unión de hecho"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-412967"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Confirma"
+ratio: "Se rechaza la unión de hecho si quien la alega no aportó, por descuido propio, la prueba que se le admitió."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 458-2008 — Tribunal de Familia
 

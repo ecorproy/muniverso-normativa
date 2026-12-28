@@ -10,10 +10,15 @@ clase: "Proceso abreviado de reconocimiento de unión de hecho"
 resultado: "De Fondo"
 redactor: "Bernardo Van Der Laat Echeverría"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Unión de hecho, Bienes gananciales, Simulación de actos y contratos"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-148293"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "La venta simulada entre madre e hijo para burlar a la conviviente es nula, y el bien vuelve al patrimonio sobre el que ella participa."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 642-2000 — Sala Segunda de la Corte
 

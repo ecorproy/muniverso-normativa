@@ -10,10 +10,15 @@ clase: "Solicitud de medidas de protección contra la violencia doméstica"
 resultado: "De Fondo"
 redactor: "Nidya Sánchez Boschini"
 materia: "Familia (violencia doméstica)"
+serie: "Familia - violencia doméstica"
 descriptores: "Medidas de protección en violencia doméstica, Violencia doméstica psicológica, Violencia doméstica patrimonial, Violencia doméstica física, Violencia doméstica sexual, Violencia doméstica"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-294727"
 descargado: "2026-12-28"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Confirma"
+ratio: "La vía de violencia doméstica es solo cautelar y exige una agresión directa o inminente; no sustituye los procesos de familia sobre autoridad parental."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 1944-2004 — Tribunal de Familia
 

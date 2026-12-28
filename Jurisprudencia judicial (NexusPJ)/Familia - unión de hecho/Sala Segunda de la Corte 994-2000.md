@@ -10,10 +10,15 @@ clase: "Procedimiento abreviado de reconocimiento de unión de hecho"
 resultado: "De Fondo"
 redactor: "Alvaro Fernández Silva"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Unión de hecho"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-168047"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Confirma"
+ratio: "La unión de hecho se reconoce solo desde la fecha que la prueba acredita, no desde la que afirma la demanda."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 994-2000 — Sala Segunda de la Corte
 

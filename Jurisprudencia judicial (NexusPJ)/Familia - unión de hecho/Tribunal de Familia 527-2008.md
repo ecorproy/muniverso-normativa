@@ -10,10 +10,15 @@ clase: "Proceso abreviado de reconocimiento de unión de hecho"
 resultado: "De Fondo"
 redactor: "Bethmann Herrera Montero"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Unión de hecho, Sociedad civil de hecho"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-418569"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Anula"
+ratio: "La caducidad del artículo 243 del Código de Familia extingue los efectos personales de la unión de hecho, no los patrimoniales."
+considerando_ratio: "No indica"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 527-2008 — Tribunal de Familia
 

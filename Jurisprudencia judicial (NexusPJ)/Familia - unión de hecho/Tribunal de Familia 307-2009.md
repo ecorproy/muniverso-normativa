@@ -10,10 +10,16 @@ clase: "Proceso abreviado de reconocimiento de unión de hecho"
 resultado: "De Fondo"
 redactor: "Diego Benavides Santos"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Proceso de reconocimiento de unión de hecho, Unión de hecho"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-436699"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Confirma"
+ratio: "El plazo de convivencia se cuenta desde que ambos tienen libertad para casarse; si falta un mes, no hay unión de hecho."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
+clasificacion_duda: "El archivo termina con el voto de minoría, que sí reconocía la unión; el sentido de la mayoría se tomó del considerando II."
 ---
 # Resolución N.° 307-2009 — Tribunal de Familia
 

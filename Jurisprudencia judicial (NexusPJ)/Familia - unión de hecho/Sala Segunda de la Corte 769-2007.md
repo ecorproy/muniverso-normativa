@@ -10,10 +10,15 @@ clase: ""
 resultado: "De Fondo"
 redactor: "María Alexandra Bogantes Rodríguez"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Caducidad, Sevicia, Unión de hecho"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0005-813739"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar el recurso de la actora"
+ratio: "Se reconoce la unión de hecho anterior al matrimonio de la misma pareja, con sus consecuencias patrimoniales."
+considerando_ratio: "IX"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 769-2007 — Sala Segunda de la Corte
 

@@ -10,10 +10,15 @@ clase: "Proceso abreviado de reconocimiento de unión de hecho"
 resultado: "De Fondo"
 redactor: "Nidya Sánchez Boschini"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Unión de hecho, Bienes gananciales"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-273730"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Confirma"
+ratio: "Si el bien pertenece a una sociedad, son gananciales las acciones del conviviente y no el bien; el traspaso se discute en otra vía."
+considerando_ratio: "No indica"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 708-2004 — Tribunal de Familia
 

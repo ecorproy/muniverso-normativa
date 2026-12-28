@@ -10,10 +10,15 @@ clase: "Proceso abreviado de reconocimiento de unión de hecho"
 resultado: "De Fondo"
 redactor: "Oscar Corrales Valverde"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Proceso de reconocimiento de unión de hecho, Unión de hecho"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-364777"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Revoca en parte"
+ratio: "El acuerdo privado sobre los bienes obliga a los convivientes: solo son gananciales los adquiridos después de su firma."
+considerando_ratio: "Cuarto"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 1998-2006 — Tribunal de Familia
 

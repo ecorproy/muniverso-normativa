@@ -10,10 +10,15 @@ clase: "Proceso abreviado de reconocimiento de unión de hecho"
 resultado: "De Fondo"
 redactor: "Alexis Vargas Soto"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Unión de hecho, Proceso de reconocimiento de unión de hecho"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-438269"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Confirma"
+ratio: "Hay singularidad aunque uno de los convivientes tuviera otra relación, si la otra parte la ignoraba y terminó la convivencia al descubrirla."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 417-2009 — Tribunal de Familia
 

@@ -10,10 +10,16 @@ clase: "Proceso abreviado de reconocimiento de unión de hecho"
 resultado: "De Fondo"
 redactor: "Jorge Hernán Rojas Sánchez"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Unión de hecho, Bienes gananciales"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-128451"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Confirma"
+ratio: "Sin aptitud legal para casarse, la conviviente no hereda; la sola convivencia tampoco prueba una sociedad de hecho."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
+clasificacion_duda: "Tiene voto salvado."
 ---
 # Resolución N.° 702-2000 — Sala Segunda de la Corte
 

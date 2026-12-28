@@ -10,10 +10,15 @@ clase: "Proceso abreviado de reconocimiento de unión de hecho"
 resultado: "De Fondo"
 redactor: "Eva María Camacho Vargas"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Bienes gananciales, Unión de hecho"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-363159"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "El conviviente que alega haber recibido el inmueble por donación debe probarlo; la ganancialidad es un derecho de valor, así que no importa que el bien se vendiera durante el proceso."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 1077-2006 — Sala Segunda de la Corte
 

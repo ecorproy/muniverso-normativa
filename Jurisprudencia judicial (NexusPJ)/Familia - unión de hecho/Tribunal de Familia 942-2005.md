@@ -10,10 +10,15 @@ clase: "Proceso abreviado de reconocimiento de unión de hecho"
 resultado: "De Fondo"
 redactor: "Nidya Sánchez Boschini"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Unión de hecho, Proceso de reconocimiento de unión de hecho"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-313963"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Confirma"
+ratio: "Una convivencia pública, estable y única de más de veinticuatro años permite reconocer la unión de hecho con los efectos patrimoniales del matrimonio."
+considerando_ratio: "No indica"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 942-2005 — Tribunal de Familia
 

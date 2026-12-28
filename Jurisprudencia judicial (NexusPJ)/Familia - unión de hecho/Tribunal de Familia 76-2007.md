@@ -10,10 +10,16 @@ clase: "Procesos ordinarios acumulados"
 resultado: "De Fondo"
 redactor: "Diego Benavides Santos"
 materia: "Familia (unión de hecho)"
+serie: "Familia - unión de hecho"
 descriptores: "Sevicia, Daño moral en materia de familia, Daños y perjuicios en materia de familia, Unión de hecho"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-373201"
 descargado: "2026-12-27"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Revoca en parte"
+ratio: "El noviazgo previo al matrimonio, aunque haya relaciones sexuales e hijos en común, no es una unión de hecho."
+considerando_ratio: "VIII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
+clasificacion_duda: "También trata del divorcio, los gananciales y los alimentos."
 ---
 # Resolución N.° 76-2007 — Tribunal de Familia
 
