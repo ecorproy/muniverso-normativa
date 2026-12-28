@@ -10,10 +10,15 @@ clase: "Proceso de violencia doméstica"
 resultado: "De Fondo"
 redactor: "Rolando Soto Castro"
 materia: "Familia (violencia doméstica)"
+serie: "Familia - violencia doméstica"
 descriptores: "Proceso de violencia doméstica, Violencia doméstica"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-449525"
 descargado: "2026-12-28"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Confirma"
+ratio: "La petición de que se vaya de la casa y el trato distante son un conflicto de pareja, no violencia doméstica, si no hay relación abusiva y vertical."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 1146-2009 — Tribunal de Familia
 

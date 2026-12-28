@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El nombramiento viciado solo se anula por lesividad, o en vía administrativa si la nulidad es absoluta, evidente y manifiesta, en el plazo de un año; mientras surta efectos puede anularse, solo hacia futuro."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-28"
-clasificacion_duda: "Advierte que una acción de inconstitucionalidad sobre ese plazo estaba pendiente (expediente 14-012592-0007-CO)."
+clasificacion_duda: "La acción de inconstitucionalidad que señalaba como pendiente (expediente 14-012592-0007-CO) se declaró sin lugar por el voto 15945-2017, según la sentencia 32-2018 del Tribunal Contencioso Administrativo, Sección VI."
 ---
 # Dictamen C-069-2015
 

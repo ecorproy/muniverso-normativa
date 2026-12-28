@@ -10,10 +10,15 @@ clase: "Solicitud de medidas de protección contra la violencia doméstica"
 resultado: "De Fondo"
 redactor: "No indica redactor"
 materia: "Familia (violencia doméstica)"
+serie: "Familia - violencia doméstica"
 descriptores: "Medidas de protección en violencia doméstica, Violencia doméstica"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-223021"
 descargado: "2026-12-28"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Confirma"
+ratio: "La prórroga de las medidas se pide antes de que venzan y es apelable; se mantiene si el recurrente no desvirtúa los hechos y pretende imponer su presencia al núcleo familiar."
+considerando_ratio: "I, III y IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 1299-2002 — Tribunal de Familia
 

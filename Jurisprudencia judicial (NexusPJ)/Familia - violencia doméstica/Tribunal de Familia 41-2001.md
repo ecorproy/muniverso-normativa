@@ -10,10 +10,15 @@ clase: "Proceso de violencia doméstica"
 resultado: "De Fondo"
 redactor: "No indica redactor"
 materia: "Familia (violencia doméstica)"
+serie: "Familia - violencia doméstica"
 descriptores: "Medidas de protección en violencia doméstica, Violencia doméstica"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-151539"
 descargado: "2026-12-28"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Da por terminado el asunto"
+ratio: "Las medidas de protección se computan desde la notificación del auto que las impuso; vencido su plazo, la apelación carece de interés actual."
+considerando_ratio: "I y II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 41-2001 — Tribunal de Familia
 
