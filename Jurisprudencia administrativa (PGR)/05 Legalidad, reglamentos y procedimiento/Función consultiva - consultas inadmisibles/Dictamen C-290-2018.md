@@ -1,0 +1,61 @@
+---
+numero: "C-290-2018"
+tipo: "Dictamen de la Procuraduría General de la República"
+fecha: "2018-11-14"
+consultante: "Guisella Zúñiga Hernández"
+institucion: "Municipalidad de Cartago"
+materia: "Legalidad, reglamentos y procedimiento"
+enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21175&param2=0"
+descargado: "2026-12-27"
+fondo: "Legalidad, reglamentos y procedimiento"
+punto_juridico: "Función consultiva - consultas inadmisibles"
+sentido_del_dictamen: "Consulta inadmisible"
+ratio: "Inadmisible la consulta de Cartago sobre la obligación de construir aceras: el oficio de otra unidad no sustituye el criterio de la asesoría jurídica."
+considerando_ratio: "Sin apartado de conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-28"
+---
+# Dictamen C-290-2018
+
+Dictamen : 290 - del 14/11/2018
+
+14 noviembre, 2018
+
+C-290-2018
+
+Señora
+
+Guisella Zúñiga Hernández
+
+Municipalidad de Cartago
+
+Secretaria del Concejo Municipal
+
+Estimada señora:
+
+            Con la aprobación del señor Procurador General de la República, damos respuesta a su oficio sin número del 22 de febrero de 2018, mediante el cual se nos comunica el acuerdo tomado por el Concejo Municipal de Cartago en el artículo XXVII, acta N.° 138-2018 de la sesión del 20 de febrero de 2018, y en el que se determinó consultar distintos temas relacionados con la obligación de los munícipes de construir las aceras contiguas a sus propiedades y sobre la obligación de que dichas construcciones se realicen conforme con lo previsto en la Ley N.° 7600 de 2 de mayo de 1996. Se anexa a la gestión, el criterio del Encargado de la Unidad Resolutoria, oficio UR-OF-022-18 de 23 de febrero de 2018.
+
+            Ahora bien, en múltiples ocasiones, esta Procuraduría ha indicado los requisitos de admisibilidad, que conforme lo previsto en los artículos 3° inciso b) y 4° y 5° de nuestra Ley Orgánica (N° 6815 del 27 de setiembre de 1982), deben cumplir las consultas que realice la administración activa a la Procuraduría General de la República, analizado las limitaciones fijadas por en el desempeño de la función consultiva.
+
+            En este sentido, en nuestra jurisprudencia administrativa se ha señalado que las gestiones de consulta que realice la administración activa, deben cumplir tres requisitos mínimos de admisibilidad de las consultas: a) Que la consulta sea formulada por el jerarca administrativo de la institución o por el auditor interno, b) Que se acompañe el criterio de la asesoría legal sobre el tema cuestionado y c) Que las interrogantes versen sobre temas jurídicos en genérico, sin que se cuestione un caso concreto que esté en estudio o que deba ser decidido por la Administración (al respecto ver dictámenes C-158-2008 del 12 de mayo de 2008, C-157-2013 del 19 de agosto de 2013, C-121-2014 del 8 de abril de 2014 y C-99-2016).
+
+            El segundo requisito expuesto es exigido expresamente por el artículo 4° de nuestra Ley Orgánica, que dispone:
+
+“Artículo 4º.—CONSULTAS: Los órganos de la Administración Pública, por medio de los jerarcas de los diferentes niveles administrativos, podrán consultar el criterio técnico-jurídico de la Procuraduría; en cada caso, deberán acompañar la opinión de la asesoría legal respectiva, salvo el caso de los auditores internos, quienes podrán realizar la consulta directamente.
+
+            Luego, debe subrayarse que el criterio escrito del asesor legal es un requisito indispensable de admisibilidad para la gestión de consulta que haga la administración activa. Al respecto, hemos indicado que el criterio del asesor legal debe ser un análisis jurídico sobre los puntos que se someten a nuestra consideración, y que éste tiene como finalidad poder determinar si después de haberse estudiado y discutido el asunto a nivel interno, persiste la necesidad de requerir nuestro pronunciamiento vinculante.
+
+            Además, se ha acotado que dicho criterio legal debe brindar insumos importantes para analizar el tema consultado tomando en cuenta el funcionamiento práctico de la institución consultante y constituye un elemento adicional para alcanzar la más adecuada asesoría que la Procuraduría está llamada a brindar a la Administración Pública. (Al respecto, véanse los dictámenes Nos. C-151-2002 de 12 de junio de 2002, C-121-2013 de 1° de julio de 2013 y C-220-2016 de 27 de octubre de 2016 y C-60-2018 de 3 de abril de 2018).
+
+            Ahora bien, debe advertirse que la gestión que nos ocupa, sea la formulada a través del oficio sin número del 22 de febrero de 2018, se ha omitido adjuntársenos el criterio escrito de la respectiva asesoría legal de la Municipalidad de Cartago, por lo que aquella solicitud debe ser tenida como inadmisible.
+
+            En este sentido, conviene puntualizar que la omisión de aportar el criterio legal de la asesoría institucional, no puede reputarse como suplida o subsanada por el hecho de que la administración consultante aporte el criterio de una unidad u órgano distinto de la asesoría legal institucional. Ergo, es claro que el hecho de que en la gestión del 22 de febrero de 2018, se aporte el oficio UR-OF-022-18 de 23 de febrero de 2018 del encargado de la Unidad Resolutoria, no suple la omisión que implica no haber aportado el criterio escrito de la asesoría jurídica institucional.
+
+            Así las cosas, de conformidad con todo lo expuesto, la consulta que se nos plantea no cumple los requisitos de admisibilidad exigidos por nuestra Ley Orgánica y por tanto, lamentablemente nos encontramos imposibilitados para emitir el dictamen requerido.
+
+                                                         De usted, atentamente,
+
+                                                                     Jorge Oviedo Álvarez
+
+                                                                      Procurador  Adjunto
+
+ 
