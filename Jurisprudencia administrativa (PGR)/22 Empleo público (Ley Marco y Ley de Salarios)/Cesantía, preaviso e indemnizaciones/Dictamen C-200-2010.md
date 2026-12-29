@@ -15,7 +15,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El rector, los vicerrectores y las jefaturas a plazo de la UNED no reciben cesantía al vencer su nombramiento."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
-clasificacion_duda: "RECONSIDERADO en parte por el C-193-2019, en cuanto a los aportes a la asociación solidarista de quienes tienen plazo fijo."
+clasificacion_duda: "RECONSIDERADO en parte por el C-230-2011, en cuanto a los aportes a la asociación solidarista de quienes tienen plazo fijo."
 reconsiderado_por: "C-230-2011 (en parte)"
 ---
 # Dictamen C-200-2010

@@ -15,7 +15,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Quien ocupa sucesivos nombramientos por plazo legal no recibe cesantía al no ser reelegido."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
-clasificacion_duda: "RECONSIDERADO en parte por el C-193-2019, en cuanto a los aportes a la asociación solidarista. CONAPE."
+clasificacion_duda: "RECONSIDERADO en parte por el C-230-2011, en cuanto a los aportes a la asociación solidarista. CONAPE."
 reconsiderado_por: "C-230-2011 (en parte)"
 ---
 # Dictamen C-298-2009
