@@ -14,6 +14,10 @@ descriptores: "Pensión alimentaria, Divorcio, Separación de hecho"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-486022"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Familia - pensión alimentaria"
+sentido_del_fallo: "Con lugar"
+ratio: "En un divorcio por separación de hecho no hay cónyuge culpable: la cónyuge puede conservar el derecho a alimentos si, por su edad y situación, lo necesita para subsistir."
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 1955-2008 — Tribunal de Familia
 

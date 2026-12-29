@@ -14,6 +14,10 @@ descriptores: "Pensión alimentaria, Pensión alimentaria provisional"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-451078"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Familia - pensión alimentaria"
+sentido_del_fallo: "Con lugar en parte"
+ratio: "La pensión provisional se fija con los indicios disponibles de la capacidad real del obligado, como bienes y sociedades, aunque su constancia de salario diga menos y la esposa tenga ingresos propios."
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 1354-2009 — Tribunal de Familia
 

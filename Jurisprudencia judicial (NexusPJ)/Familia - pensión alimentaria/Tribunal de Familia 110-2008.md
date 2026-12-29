@@ -14,6 +14,11 @@ descriptores: "Pensión alimentaria provisional"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-402683"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Familia - pensión alimentaria"
+sentido_del_fallo: "Con lugar en parte"
+ratio: "La pensión provisional es una fijación prudencial al inicio del proceso, según la capacidad económica y el nivel de vida familiar; excluir a la esposa por tener recursos propios se decide en sentencia."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-28"
 ---
 # Resolución N.° 110-2008 — Tribunal de Familia
 
