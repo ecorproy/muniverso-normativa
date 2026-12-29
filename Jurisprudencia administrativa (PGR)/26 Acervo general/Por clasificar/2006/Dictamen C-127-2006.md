@@ -7,6 +7,7 @@ institucion: "Banco Hipotecario de la Vivienda"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13778&param2=0"
 descargado: "2026-12-28"
+reconsiderado_por: "C-230-2011 (en parte)"
 ---
 # Dictamen C-127-2006
 

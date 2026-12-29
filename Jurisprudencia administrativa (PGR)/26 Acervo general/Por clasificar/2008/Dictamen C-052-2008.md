@@ -7,6 +7,7 @@ institucion: "Banco Crédito Agrícola de Cartago"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15044&param2=0"
 descargado: "2026-12-27"
+reconsiderado_por: "C-230-2011 (en parte)"
 ---
 # Dictamen C-052-2008
 

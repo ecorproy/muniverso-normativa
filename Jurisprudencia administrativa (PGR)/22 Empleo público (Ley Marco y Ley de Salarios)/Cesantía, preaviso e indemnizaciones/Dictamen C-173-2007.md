@@ -15,7 +15,7 @@ ratio: "No procede indemnizar ni aportar para cesantía a quien ocupa un cargo a
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reconsiderado de oficio en parte por el C-193-2019."
-reconsiderado_por: "C-193-2019"
+reconsiderado_por: "C-230-2011 (en parte)"
 ---
 # Dictamen C-173-2007
 

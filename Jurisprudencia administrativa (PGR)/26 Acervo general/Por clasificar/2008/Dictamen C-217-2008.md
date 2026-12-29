@@ -7,6 +7,7 @@ institucion: "Ministerio de Cultura, Juventud y Deportes"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15239&param2=0"
 descargado: "2026-12-27"
+reconsiderado_por: "C-209-2015 (en parte)"
 ---
 # Dictamen C-217-2008
 

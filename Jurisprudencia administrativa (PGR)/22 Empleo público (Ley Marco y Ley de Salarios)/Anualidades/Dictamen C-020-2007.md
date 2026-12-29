@@ -16,6 +16,7 @@ ratio: "El tiempo servido en el Instituto del Café no cuenta para las anualidad
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "Tribunal Registral Administrativo. Marca oficial: reconsiderado de oficio parcialmente; no se identificó en el acervo el pronunciamiento posterior."
+reconsiderado_por: "C-262-2007 (en parte)"
 ---
 # Dictamen C-020-2007
 
