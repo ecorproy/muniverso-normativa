@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**32.315 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**32.316 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -15,7 +15,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Criterios de la Contraloría (CGR)/** | 5.016 | Oficios y resoluciones de la Contraloría General de la República, todos en la carpeta del punto jurídico que resolvieron: la ficha lo resume en `ratio`, con el sentido de la decisión. Lo nuevo entra a «Criterios y pronunciamientos». Fuente: buscador de la CGR. |
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
 | **Jurisprudencia contencioso administrativa (TCA)/** | 2.597 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
-| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.483 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
+| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.484 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
 | **Jurisprudencia de casación (Sala Primera)/** | 227 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia judicial (NexusPJ)/** | 740 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». |
@@ -259,7 +259,7 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Declaratoria de persona non grata: 2
 - Derecho a la educación: 6
 - Derecho a la paz: 1
-- Derecho a la salud: 8
+- Derecho a la salud: 9
 - Derecho a relacionarse por medios electrónicos con la Administración: 1
 - Derecho a un ambiente sano: 77
 - Derecho de petición y acceso a la información: 101
