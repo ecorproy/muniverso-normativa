@@ -48,7 +48,7 @@ TRIBUNAL DE APELACIÓN DE TRABAJO DEL I CIRCUITO JUDICIAL DE SAN JOSÉ . SECCIÓ
 
 PREÁMBULO
 
-PROCESO ORDINARIO LABORAL establecido por [Nombre 001] , [...] , contra la JUNTA DE PROTECCIÓN SOCIAL DE SAN JOSÉ , con cédula de persona jurídica número: 3-007-045617, y representada por su Apoderada Especial Judicial, la Licenciada Ana Marcela Sánchez Quesada , abogada, con cédula de identidad número: 1-810-851, vecina de San José , con carné del Colegio de Abogados y Abogadas número: 7.856. Interviene como Apoderado Especial Judicial del actor, el Licenciado Eduardo Enrique Córdoba Herrera , abogado, con cédula de identidad número: 4-0124-0664, y con carné del Colegio de Abogados y Abogadas número: 20.725.
+PROCESO ORDINARIO LABORAL establecido por [Nombre 001] , [...] , contra la JUNTA DE PROTECCIÓN SOCIAL DE SAN JOSÉ , con cédula de persona jurídica número: 3-007-045617, y representada por su Apoderada Especial Judicial, la Licenciada Ana Marcela Sánchez Quesada , abogada, con cédula de identidad número: [cédula 1], vecina de San José , con carné del Colegio de Abogados y Abogadas número: 7.856. Interviene como Apoderado Especial Judicial del actor, el Licenciado Eduardo Enrique Córdoba Herrera , abogado, con cédula de identidad número: [cédula 2], y con carné del Colegio de Abogados y Abogadas número: 20.725.
 
 Redacta el Juez Madrigal Soto; y,
 
