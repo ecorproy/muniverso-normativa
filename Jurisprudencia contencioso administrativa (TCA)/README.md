@@ -9,7 +9,7 @@ Total: 0 · actualizado 2026-12-29
 
 ## Sentencias ordenadas por ratio decidendi
 
-2596 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
+2597 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
 
 ### Acceso a la información pública (2)
 
@@ -1512,10 +1512,11 @@ Total: 0 · actualizado 2026-12-29
 | [TCA Sección III 351-2003](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/TCA%20Sección%20III%20351-2003.md) | 2003-11-14 | Talamanca | Sin lugar | Los acuerdos sobre el uso de maquinaria y el cumplimiento de dictámenes no invaden la competencia del alcalde. |
 | [TCA Sección III 6732-1997](Concejo%20y%20Alcaldía%20-%20distribución%20de%20competencias/TCA%20Sección%20III%206732-1997.md) | 1997-07-04 | Montes de Oca | Con lugar | Los regidores no pueden asumir la negociación de la convención colectiva, que es función administrativa del ejecutivo municipal. |
 
-### Contratación pública - adjudicación y evaluación de ofertas (8)
+### Contratación pública - adjudicación y evaluación de ofertas (9)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
+| [Tribunal de Apelación Contencioso Administrativo y Civil de Hacienda 148-2026](Contratación%20pública%20-%20adjudicación%20y%20evaluación%20de%20ofertas/Tribunal%20de%20Apelación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20148-2026.md) | 2026-05-27 |  | Sin lugar | El consorcio no es persona jurídica, pero no puede adjudicársele un concurso hecho para contratar abogados como personas físicas: cada integrante debe cumplir los requisitos. El error en el motivo de la exclusión no la anula si la oferta era inelegible. |
 | [TCA 128-2022](Contratación%20pública%20-%20adjudicación%20y%20evaluación%20de%20ofertas/TCA%20128-2022.md) | 2022-12-19 |  | Sin lugar | La oferente no contestó los pedidos de aclaración sobre su precio: excluirla por precio ruinoso es válido. |
 | [TCA Sección VI 113-2014](Contratación%20pública%20-%20adjudicación%20y%20evaluación%20de%20ofertas/TCA%20Sección%20VI%20113-2014.md) | 2014-07-23 |  | Sin lugar | El precio era el único factor de evaluación y no se probó que el ofrecido fuera ruinoso: la adjudicación es válida. |
 | [TCA Sección II 14-2011](Contratación%20pública%20-%20adjudicación%20y%20evaluación%20de%20ofertas/TCA%20Sección%20II%2014-2011.md) | 2011-02-28 |  | Sin lugar | Exigir la certificación de compatibilidad de los equipos es un requisito razonable del cartel. |
