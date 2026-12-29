@@ -53,6 +53,12 @@ Sentencias de otros países, ordenadas por ratio decidendi: la carpeta es la raz
 |---|---|---|---|---|
 | [Huffman v. United States Steel (S.D. Ill. 2026, IA en la audiencia)](Discapacidad%20en%20el%20empleo%20-%20funciones%20esenciales%20del%20puesto/Huffman%20v.%20United%20States%20Steel%20%28S.D.%20Ill.%202026,%20IA%20en%20la%20audiencia%29.md) | Estados Unidos | 2026-11-30 | Con lugar: sentencia sumaria para la empleadora | Quien no puede cumplir las funciones esenciales del puesto, ni con ajustes, no es persona cualificada según la ADA; despedirlo por no entregar documentos médicos no es represalia. |
 
+## Disciplina de abogados - citas inexistentes y deber de veracidad ante el tribunal
+
+| Sentencia | País | Fecha | Resultado | Ratio |
+|---|---|---|---|---|
+| [Lnu v. Blanche (9th Cir. 2026, citas inventadas por IA)](Disciplina%20de%20abogados%20-%20citas%20inexistentes%20y%20deber%20de%20veracidad%20ante%20el%20tribunal/Lnu%20v.%20Blanche%20%289th%20Cir.%202026,%20citas%20inventadas%20por%20IA%29.md) | Estados Unidos | 2026-06-03 | Sanciona: multa y suspensión de seis meses | Firmar un escrito con precedentes inexistentes o tergiversados viola los deberes del abogado, los haya creado la IA o una persona; ocultar el origen del error agrava la sanción. |
+
 ## Drones - régimen aeronáutico
 
 | Sentencia | País | Fecha | Resultado | Ratio |
