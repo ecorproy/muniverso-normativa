@@ -20,7 +20,7 @@ sentido_del_fallo: "Sin lugar"
 ratio: "Los tribunales no pueden fijar ni comparar en abstracto los salarios de los puestos públicos, que definen los órganos técnicos: que el asesor regional gane menos que los docentes a quienes supervisa no da derecho a diferencias salariales."
 considerando_ratio: "V"
 clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
-clasificacion_duda: "Distinto de quien ejerce funciones de un puesto superior al suyo (1115-2013 y 3427-2026, con lugar; 1808-2026, sin lugar por falta de requisitos)."
+clasificacion_duda: "Distinto de quien ejerce funciones de un puesto superior al suyo (1115-2013 y 3427-2026 reconocen las diferencias; 1808-2026 las niega por falta de requisitos)."
 ---
 # Resolución N.° 1472-2026 — Sala Segunda de la Corte
 
