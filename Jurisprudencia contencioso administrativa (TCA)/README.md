@@ -9,7 +9,7 @@ Total: 0 · actualizado 2026-12-29
 
 ## Sentencias ordenadas por ratio decidendi
 
-2597 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
+2599 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
 
 ### Acceso a la información pública (2)
 
@@ -1080,18 +1080,20 @@ Total: 0 · actualizado 2026-12-29
 | [TCA Sección III 1261-2009](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20III%201261-2009.md) | 2009-06-26 | Oreamuno | Rechazo de plano | El despido de servidores municipales no llega a este Tribunal: el Código Municipal le asignaba al Concejo agotar la vía. |
 | [TCA Sección I 500-2005](Competencia%20del%20jerarca%20impropio%20-%20materia%20laboral/TCA%20Sección%20I%20500-2005.md) | 2005-11-16 | Alajuela | Sin lugar | El reclamo de la exservidora es materia laboral confiada al Alcalde y no admite apelación ante el Concejo. |
 
-### Competencia del jerarca impropio - materia tributaria (90)
+### Competencia del jerarca impropio - materia tributaria (92)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
 | [TCA 3863-2026](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%203863-2026.md) | 2026-06-12 | Alajuela | Rechaza de plano por mal elevado | La multa por no declarar a tiempo el impuesto de patentes se apela ante el Tribunal Fiscal Administrativo, no ante el jerarca impropio municipal. |
 | [TCA 1998-2026](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%201998-2026.md) | 2026-03-27 | Escazú | Incompetencia: remite el asunto | Hay conflicto de competencia con el Tribunal Fiscal Administrativo sobre una sanción tributaria: lo define el Consejo Superior. |
 | [TCA 10964-2025](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%2010964-2025.md) | 2025-11-27 | Moravia | Rechazo de plano | El impuesto sobre bienes inmuebles se recurre ante el Tribunal Fiscal Administrativo; la revisión no abre la vía del jerarca impropio. |
+| [TCA 9452-2025](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%209452-2025.md) | 2025-09-29 | Escazú | Rechazado de plano | La multa por no declarar la patente a tiempo no la conoce el jerarca impropio: rechaza la apelación mal elevada y devuelve el expediente a la Municipalidad. |
 | [TCA 8366-2025](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%208366-2025.md) | 2025-08-19 | San Pablo | Incompetencia: remite el asunto | La materia tributaria con régimen especial se recurre ante el Tribunal Fiscal Administrativo, no ante el jerarca impropio municipal. |
 | [TCA 7767-2025](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%207767-2025.md) | 2025-07-31 | Escazú | Incompetencia: remite el asunto | La multa por incumplir deberes formales tributarios se apela ante el Tribunal Fiscal Administrativo (art. 150 del Código de Normas y Procedimientos Tributarios). |
 | [TCA 7707-2025](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%207707-2025.md) | 2025-07-31 | Escazú | Incompetencia: remite el asunto | Los agravios sobre la sanción por deberes formales van al Tribunal Fiscal Administrativo; el Tribunal retiene solo el resto. |
 | [TCA 6828-2025](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%206828-2025.md) | 2025-07-09 | Alajuela | Incompetencia: remite el asunto | La materia tributaria con régimen especial se recurre ante el Tribunal Fiscal Administrativo, no ante el jerarca impropio municipal. |
 | [TCA 6713-2025](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%206713-2025.md) | 2025-07-07 | San Rafael | Incompetencia: remite al Tribunal Fiscal Administrativo | La multa por no declarar el valor del inmueble (art. 16 de la Ley 7509) se apela ante el Tribunal Fiscal Administrativo, por aplicación del Código Tributario. |
+| [TCA 6622-2025](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%206622-2025.md) | 2025-07-04 | Escazú | Incompetencia: remite el asunto | La multa por no declarar la patente a tiempo se apela ante el Tribunal Fiscal Administrativo, no ante el jerarca impropio municipal. |
 | [TCA 6572-2025](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%206572-2025.md) | 2025-07-03 | Escazú | Incompetencia: remite el asunto | La materia tributaria con régimen especial se recurre ante el Tribunal Fiscal Administrativo, no ante el jerarca impropio municipal. |
 | [TCA 5751-2025](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%205751-2025.md) | 2025-06-11 | Escazú | Incompetencia: remite el asunto | La materia tributaria con régimen especial se recurre ante el Tribunal Fiscal Administrativo, no ante el jerarca impropio municipal. |
 | [TCA 3848-2025](Competencia%20del%20jerarca%20impropio%20-%20materia%20tributaria/TCA%203848-2025.md) | 2025-04-24 | Escazú | Incompetencia: remite el asunto | La materia tributaria con régimen especial se recurre ante el Tribunal Fiscal Administrativo, no ante el jerarca impropio municipal. |
