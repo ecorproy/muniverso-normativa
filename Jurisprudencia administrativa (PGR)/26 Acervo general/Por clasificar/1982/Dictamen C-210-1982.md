@@ -7,6 +7,7 @@ institucion: "Asociación Nacional de Profesionales en Enfermería"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=5785&param2=0"
 descargado: "2026-12-28"
+reconsiderado_por: "C-241-1984"
 ---
 # Dictamen C-210-1982
 
