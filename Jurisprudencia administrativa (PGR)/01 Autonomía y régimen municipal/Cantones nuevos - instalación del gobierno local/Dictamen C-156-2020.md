@@ -16,6 +16,7 @@ considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "El encabezado oficial lo marca como reconsiderado de oficio parcialmente; el dictamen posterior no consta en el acervo."
 marca_oficial: "Reconsiderado de oficio parcialmente"
+reconsiderado_por: "C-098-2024 (en parte)"
 ---
 # Dictamen C-156-2020
 

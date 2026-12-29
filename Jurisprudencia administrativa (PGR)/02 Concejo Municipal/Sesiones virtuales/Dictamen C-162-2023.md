@@ -16,6 +16,7 @@ considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "Criterio anterior a la Ley 10.458, que reformó las reglas de sesiones virtuales: ver el C-278-2024. El encabezado oficial lo marca como «Reconsiderado de oficio parcialmente»; el dictamen posterior no consta en el acervo."
 marca_oficial: "Reconsiderado de oficio parcialmente"
+reconsiderado_por: "C-236-2023 (en parte)"
 ---
 # Dictamen C-162-2023
 

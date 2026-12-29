@@ -16,6 +16,7 @@ ratio: "La Autoridad Presupuestaria puede sesionar virtualmente en emergencia, c
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "Marca oficial: reconsiderado de oficio parcialmente; no se identificó en el acervo el pronunciamiento posterior."
+reconsiderado_por: "C-098-2024 (en parte)"
 ---
 # Dictamen C-230-2020
 

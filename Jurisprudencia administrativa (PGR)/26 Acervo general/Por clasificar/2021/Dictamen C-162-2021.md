@@ -7,6 +7,7 @@ institucion: "Ministerio de Ambiente y Energía"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22804&param2=0"
 descargado: "2026-12-27"
+reconsiderado_por: "C-009-2023 (en parte)"
 ---
 # Dictamen C-162-2021
 

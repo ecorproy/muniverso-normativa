@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**32.335 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**32.372 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -16,8 +16,8 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
 | **Jurisprudencia contencioso administrativa (TCA)/** | 2.599 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia constitucional (Sala Constitucional)/** | 1.500 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
-| **Jurisprudencia de casación (Sala Primera)/** | 227 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
-| **Jurisprudencia judicial (NexusPJ)/** | 740 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia de casación (Sala Primera)/** | 245 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia judicial (NexusPJ)/** | 759 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». |
 | **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
 | **Jurisprudencia penal juvenil (Tribunal de Apelación)/** | 1 | Una sentencia reunida para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
@@ -78,14 +78,14 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - 01 Autonomía y régimen municipal: 85
 - 02 Concejo Municipal: 298
 - 03 Alcaldía: 145
-- 04 Organización administrativa: 304
-- 05 Legalidad, reglamentos y procedimiento: 2389
+- 04 Organización administrativa: 345
+- 05 Legalidad, reglamentos y procedimiento: 2434
 - 06 Planificación y participación ciudadana: 8
 - 07 Presupuesto municipal: 110
-- 08 Tributación municipal: 468
+- 08 Tributación municipal: 469
 - 09 Contabilidad, tesorería y patrimonio: 183
 - 10 Contratación pública: 49
-- 11 Empleo público municipal: 660
+- 11 Empleo público municipal: 666
 - 12 Servicios municipales: 68
 - 13 Gestión ambiental: 34
 - 14 Ordenamiento territorial y urbanismo: 371
@@ -93,7 +93,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - 16 Catastro, valoración y bienes inmuebles: 84
 - 17 Licencias comerciales y desarrollo económico: 202
 - 18 Seguridad y gestión del riesgo: 43
-- 19 Desarrollo social, cultura y deporte: 182
+- 19 Desarrollo social, cultura y deporte: 184
 - 20 Control interno, probidad y transparencia: 143
 - 21 Gobierno digital y gestión documental: 21
 - 22 Empleo público (Ley Marco y Ley de Salarios): 416
@@ -327,6 +327,7 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Arbitraje - nulidad del laudo: 10
 - Arrendamiento de inmuebles - precio y reajuste: 3
 - Calles y caminos públicos: 1
+- Civil - accesión: 18
 - Competencia del jerarca impropio - conflicto entre jerarcas impropios: 20
 - Competencia del jerarca impropio - materia laboral: 21
 - Competencia del jerarca impropio - otras materias y límites del control: 6
@@ -378,6 +379,7 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Apelación por inadmisión en procesos judiciales - requisitos: 12
 - Arrendamiento de inmuebles - precio y reajuste: 5
 - Cesión de créditos: 4
+- Civil - accesión: 10
 - Competencia del jerarca impropio - conflicto entre jerarcas impropios: 3
 - Competencia del jerarca impropio - materia laboral: 20
 - Competencia entre tribunales: 3
@@ -392,7 +394,7 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Empleo público (reajuste salarial de profesionales, DG-078-89): 66
 - Empleo público (salarios y equiparaciones): 68
 - Empleo público (vacaciones): 2
-- Familia - pensión alimentaria: 3
+- Familia - pensión alimentaria: 12
 - Familia - unión de hecho: 42
 - Familia - violencia doméstica: 20
 - Familia: 6

@@ -7,6 +7,7 @@ institucion: "Autoridad Reguladora de los Servicios Públicos"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14727&param2=0"
 descargado: "2026-12-27"
+reconsiderado_por: "C-236-2023 (en parte)"
 ---
 # Dictamen C-298-2007
 

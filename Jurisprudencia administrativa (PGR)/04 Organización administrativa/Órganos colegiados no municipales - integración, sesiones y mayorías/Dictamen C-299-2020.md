@@ -16,6 +16,7 @@ ratio: "En emergencia sanitaria el Colegio de Periodistas puede celebrar sus asa
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "Marca oficial: reconsiderado de oficio parcialmente; no se identificó en el acervo el pronunciamiento posterior."
+reconsiderado_por: "C-098-2024 (en parte)"
 ---
 # Dictamen C-299-2020
 

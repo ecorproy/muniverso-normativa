@@ -16,6 +16,7 @@ considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "Caso del Colegio de Médicos Veterinarios. El encabezado oficial lo marca como «Reconsiderado de oficio parcialmente»; el dictamen posterior no consta en el acervo."
 marca_oficial: "Reconsiderado de oficio parcialmente"
+reconsiderado_por: "C-236-2023 (en parte)"
 ---
 # Dictamen C-027-2023
 

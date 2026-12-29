@@ -16,6 +16,7 @@ ratio: "La emergencia sanitaria no suspendió a los comités de la persona joven
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "Marca oficial: reconsiderado de oficio parcialmente; el posterior no consta. Las sesiones virtuales las regula cada municipalidad."
+reconsiderado_por: "C-098-2024 (en parte)"
 ---
 # Dictamen C-178-2020
 

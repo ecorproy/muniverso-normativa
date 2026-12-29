@@ -16,6 +16,7 @@ considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "Caso del INS. El encabezado oficial lo marca como «Reconsiderado de oficio parcialmente»; el dictamen posterior no consta en el acervo."
 marca_oficial: "Reconsiderado de oficio parcialmente"
+reconsiderado_por: "C-098-2024 (en parte)"
 ---
 # Dictamen C-094-2023
 

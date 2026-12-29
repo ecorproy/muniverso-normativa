@@ -15,6 +15,7 @@ ratio: "El Consejo Directivo del INEC no puede sesionar en forma virtual en circ
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "SINALEVI lo marca como reconsiderado de oficio en parte, sin indicar aquí por cuál dictamen."
+reconsiderado_por: "C-236-2023 (en parte)"
 ---
 # Dictamen C-100-2022
 

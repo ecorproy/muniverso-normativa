@@ -16,6 +16,7 @@ ratio: "Los órganos del Colegio de Periodistas solo pueden sesionar virtualment
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "Marca oficial: reconsiderado de oficio parcialmente; no se identificó en el acervo el pronunciamiento posterior. Reitera C-185-2020 y C-299-2020."
+reconsiderado_por: "C-098-2024 (en parte)"
 ---
 # Dictamen C-093-2023
 

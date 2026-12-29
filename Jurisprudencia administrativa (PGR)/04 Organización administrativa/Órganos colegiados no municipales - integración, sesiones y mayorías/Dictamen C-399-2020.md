@@ -16,6 +16,7 @@ ratio: "El Colegio de Optometristas puede celebrar asambleas virtuales en emerge
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "Marca oficial: reconsiderado de oficio parcialmente; no se identificó en el acervo el pronunciamiento posterior. Ley 9866: la Junta solo suple a la asamblea para aprobar presupuesto y estados financieros."
+reconsiderado_por: "C-098-2024 (en parte)"
 ---
 # Dictamen C-399-2020
 
