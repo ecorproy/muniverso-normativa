@@ -57,6 +57,8 @@ Sentencias de otros países, ordenadas por ratio decidendi: la carpeta es la raz
 
 | Sentencia | País | Fecha | Resultado | Ratio |
 |---|---|---|---|---|
+| [Landberg v. City of New York (N.Y. App. Div. 2026, citas inventadas por IA)](Disciplina%20de%20abogados%20-%20citas%20inexistentes%20y%20deber%20de%20veracidad%20ante%20el%20tribunal/Landberg%20v.%20City%20of%20New%20York%20%28N.Y.%20App.%20Div.%202026,%20citas%20inventadas%20por%20IA%29.md) | Estados Unidos | 2026-06-23 | Sanciona: 8.000 y 2.500 dólares | Presentar un escrito con casos inexistentes, citas textuales falsas y tergiversaciones, sin verificar lo que generó la IA, es conducta frívola sancionable; alcanza al despacho cuyo nombre figura en el escrito. |
+| [Payne v. State (Ga. 2026, fiscal, citas inventadas por IA en la resolución)](Disciplina%20de%20abogados%20-%20citas%20inexistentes%20y%20deber%20de%20veracidad%20ante%20el%20tribunal/Payne%20v.%20State%20%28Ga.%202026,%20fiscal,%20citas%20inventadas%20por%20IA%20en%20la%20resoluci%C3%B3n%29.md) | Estados Unidos | 2026-05-05 | Sanciona y anula la resolución | La resolución que reproduce citas inexistentes o mal atribuidas de un proyecto hecho con IA se anula, y quien presentó esas citas sin verificarlas es sancionado; el juzgado debe revisar los proyectos que recibe. |
 | [Lnu v. Blanche (9th Cir. 2026, citas inventadas por IA)](Disciplina%20de%20abogados%20-%20citas%20inexistentes%20y%20deber%20de%20veracidad%20ante%20el%20tribunal/Lnu%20v.%20Blanche%20%289th%20Cir.%202026,%20citas%20inventadas%20por%20IA%29.md) | Estados Unidos | 2026-06-03 | Sanciona: multa y suspensión de seis meses | Firmar un escrito con precedentes inexistentes o tergiversados viola los deberes del abogado, los haya creado la IA o una persona; ocultar el origen del error agrava la sanción. |
 
 ## Drones - régimen aeronáutico
@@ -94,6 +96,12 @@ Sentencias de otros países, ordenadas por ratio decidendi: la carpeta es la raz
 | Sentencia | País | Fecha | Resultado | Ratio |
 |---|---|---|---|---|
 | [Long Lake Township v. Maxon (Mich. 2024)](Prueba%20ilícita%20-%20regla%20de%20exclusión/Long%20Lake%20Township%20v.%20Maxon%20%28Mich.%202024%29.md) | Estados Unidos | 2024-05-03 | Confirma y devuelve | La regla de exclusión de la prueba no se aplica al proceso civil para hacer cumplir normas de zonificación y molestias; no se decide si el vuelo del dron fue un registro. |
+
+## Registro de profesionales de la salud - alcance de la revisión de un reporte
+
+| Sentencia | País | Fecha | Resultado | Ratio |
+|---|---|---|---|---|
+| [Irland v. HHS (S.D. Iowa 2026, advertencia sobre el agente de IA)](Registro%20de%20profesionales%20de%20la%20salud%20-%20alcance%20de%20la%20revisi%C3%B3n%20de%20un%20reporte/Irland%20v.%20HHS%20%28S.D.%20Iowa%202026,%20advertencia%20sobre%20el%20agente%20de%20IA%29.md) | Estados Unidos | 2026-12-22 | Sin lugar: desestima la demanda | El Secretario solo revisa si el hecho era reportable y si el reporte es exacto, no el mérito de la decisión del hospital; que la junta médica no hallara causa probable no obliga a retirar el reporte. |
 
 ## Relaciones de vecindad - vista e intromisión en la vivienda ajena
 
