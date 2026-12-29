@@ -14,6 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "En vacaciones el servidor municipal recibe el salario completo; para quitar un sobresueldo ilegal hay que anularlo por el artículo 173 o por lesividad."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "Reserva el promedio con horas extra para la compensación y la liquidación. Comparar con el C-104-2026 y la sentencia 3439-2026 de la Sala Segunda, que lo aplican también a las vacaciones disfrutadas."
 ---
 # Opinión jurídica OJ-160-2002
 
