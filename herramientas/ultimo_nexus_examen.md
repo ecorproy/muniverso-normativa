@@ -1,0 +1,43 @@
+- Jurisprudencia judicial (NexusPJ)/Familia - pensión alimentaria/Tribunal de Familia 156-2001.md
+- Jurisprudencia judicial (NexusPJ)/Familia - pensión alimentaria/Tribunal de Familia 90-2001.md
+- Jurisprudencia judicial (NexusPJ)/Familia - pensión alimentaria/Sala Segunda de la Corte 245-2007.md
+- Jurisprudencia judicial (NexusPJ)/Familia - pensión alimentaria/Tribunal de Familia 854-2007.md
+- Jurisprudencia judicial (NexusPJ)/Familia - pensión alimentaria/Sala Segunda de la Corte 116-2004.md
+- Jurisprudencia judicial (NexusPJ)/Familia - pensión alimentaria/Tribunal de Familia 1874-2008.md
+- Jurisprudencia judicial (NexusPJ)/Familia - pensión alimentaria/Sala Segunda de la Corte 555-2008.md
+- Jurisprudencia judicial (NexusPJ)/Familia - pensión alimentaria/Sala Segunda de la Corte 950-2006.md
+- Jurisprudencia judicial (NexusPJ)/Familia - pensión alimentaria/Tribunal de Apelación de Trabajo de San José 612-2025.md
+- Jurisprudencia de casación (Sala Primera)/Civil - accesión/Sala Primera de la Corte 765-2025.md
+- Jurisprudencia de casación (Sala Primera)/Civil - accesión/Sala Primera de la Corte 196-2022.md
+- Jurisprudencia de casación (Sala Primera)/Civil - accesión/Sala Primera de la Corte 2933-2020.md
+- Jurisprudencia de casación (Sala Primera)/Civil - accesión/Sala Primera de la Corte 766-2019.md
+- Jurisprudencia de casación (Sala Primera)/Civil - accesión/Sala Primera de la Corte 1753-2021.md
+- Jurisprudencia de casación (Sala Primera)/Civil - accesión/Sala Primera de la Corte 1613-2024.md
+- Jurisprudencia judicial (NexusPJ)/Civil - accesión/Tribunal Segundo Civil Sección II 8-2009.md
+- Jurisprudencia judicial (NexusPJ)/Civil - accesión/Tribunal Segundo Civil Sección I 29-2001.md
+- Jurisprudencia judicial (NexusPJ)/Civil - accesión/Tribunal Segundo Civil Sección I 171-2006.md
+- Jurisprudencia judicial (NexusPJ)/Civil - accesión/Tribunal Segundo Civil Sección II 155-2004.md
+- Jurisprudencia de casación (Sala Primera)/Civil - accesión/Sala Primera de la Corte 599-2013.md
+- Jurisprudencia de casación (Sala Primera)/Civil - accesión/Sala Primera de la Corte 751-2000.md
+- Jurisprudencia de casación (Sala Primera)/Civil - accesión/Sala Primera de la Corte 2427-2020.md
+- Jurisprudencia de casación (Sala Primera)/Civil - accesión/Sala Primera de la Corte 1083-2011.md
+- Jurisprudencia judicial (NexusPJ)/Civil - accesión/Tribunal Segundo Civil Sección II 110-2001.md
+- Jurisprudencia de casación (Sala Primera)/Civil - accesión/Sala Primera de la Corte 599-2013.md
+- Jurisprudencia de casación (Sala Primera)/Civil - accesión/Sala Primera de la Corte 820-2018.md
+- Jurisprudencia de casación (Sala Primera)/Civil - accesión/Sala Primera de la Corte 1385-2013.md
+- Jurisprudencia de casación (Sala Primera)/Civil - accesión/Sala Primera de la Corte 1133-2019.md
+- Jurisprudencia de casación (Sala Primera)/Civil - accesión/Sala Primera de la Corte 178-2007.md
+- Jurisprudencia de casación (Sala Primera)/Civil - accesión/Sala Primera de la Corte 1385-2013.md
+- Jurisprudencia judicial (NexusPJ)/Civil - accesión/Tribunal Segundo Civil Sección I 233-2002.md
+- Jurisprudencia judicial (NexusPJ)/Civil - accesión/Tribunal Segundo Civil Sección II 275-2003.md
+- Jurisprudencia de casación (Sala Primera)/Civil - accesión/Sala Primera de la Corte 249-2011.md
+- Jurisprudencia de casación (Sala Primera)/Civil - accesión/Sala Primera de la Corte 882-2024.md
+- Jurisprudencia de casación (Sala Primera)/Civil - accesión/Sala Primera de la Corte 2770-2020.md
+- Jurisprudencia judicial (NexusPJ)/Civil - accesión/Tribunal de Apelación Civil y Trabajo Zona Sur Sede Pérez Zeledón Materia Civil 23-2019.md
+- Jurisprudencia de casación (Sala Primera)/Civil - accesión/Sala Primera de la Corte 418-2003.md
+- Jurisprudencia de casación (Sala Primera)/Civil - accesión/Sala Primera de la Corte 178-2007.md
+- Jurisprudencia judicial (NexusPJ)/Civil - accesión/Tribunal Segundo de Apelación Civil de San José 656-2019.md
+- Jurisprudencia judicial (NexusPJ)/Civil - accesión/Tribunal Segundo Civil Sección II 147-2008.md
+
+Sentencias nuevas: 40
+Fin: límite de la tanda
