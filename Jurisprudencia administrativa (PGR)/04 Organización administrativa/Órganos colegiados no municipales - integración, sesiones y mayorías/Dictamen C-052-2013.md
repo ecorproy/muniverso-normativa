@@ -15,6 +15,7 @@ ratio: "La Junta Directiva del ICAFE sesiona con cinco de sus nueve miembros; el
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "SINALEVI lo marca como reconsiderado de oficio en parte; no se identificó el dictamen que lo hizo."
+reconsiderado_por: "C-126-2025 (en parte)"
 ---
 # Dictamen C-052-2013
 

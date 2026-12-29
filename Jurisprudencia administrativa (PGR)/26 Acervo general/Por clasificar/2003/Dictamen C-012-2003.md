@@ -7,6 +7,7 @@ institucion: "Banco Popular y Desarrollo Comunal"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11629&param2=0"
 descargado: "2026-12-28"
+reconsiderado_por: "C-126-2025 (en parte)"
 ---
 # Dictamen C-012-2003
 

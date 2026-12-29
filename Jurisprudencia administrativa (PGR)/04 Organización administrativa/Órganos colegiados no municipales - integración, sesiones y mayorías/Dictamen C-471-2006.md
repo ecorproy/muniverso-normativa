@@ -15,6 +15,7 @@ ratio: "El órgano desconcentrado subsana sus propias actas; el superior no pued
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "SINALEVI lo marca como reconsiderado de oficio en parte; no se identificó el dictamen que lo hizo."
+reconsiderado_por: "C-126-2025 (en parte)"
 ---
 # Dictamen C-471-2006
 

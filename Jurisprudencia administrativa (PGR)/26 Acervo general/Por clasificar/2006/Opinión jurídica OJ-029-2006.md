@@ -7,6 +7,7 @@ institucion: "Instituto Nacional de Seguros"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13752&param2=0"
 descargado: "2026-12-28"
+reconsiderado_por: "C-282-2009 (en parte)"
 ---
 # Opinión jurídica OJ-029-2006
 
