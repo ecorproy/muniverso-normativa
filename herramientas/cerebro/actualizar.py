@@ -24,10 +24,12 @@ for rel in archivos:
     fuente = rel.split('/')[0]; serie = '/'.join(rel.split('/')[1:-1])
     titulo = (meta.get('nombre') or meta.get('titulo') or f[:-3])[:500]
     head = ' | '.join(x for x in [titulo, meta.get('numero', ''), meta.get('materia', ''), meta.get('temas', ''), serie] if x)
+    # Jurisprudencia comparada: el texto suele estar en otro idioma. La ratio, el resultado y los descriptores de la ficha, en español, se indexan también.
+    ficha = '. '.join(meta[k].rstrip('.') for k in ('ratio', 'resultado', 'descriptores') if meta.get(k)) if fuente == 'Jurisprudencia comparada' else ''
     docs.write(json.dumps({'ruta': rel, 'fuente': fuente, 'serie': serie, 'titulo': titulo, 'numero': meta.get('numero', ''), 'fecha': meta.get('fecha', ''),
         'materia': (meta.get('materia') or meta.get('temas') or '')[:1000], 'municipalidad': meta.get('municipalidad') or meta.get('institucion') or meta.get('canton') or '',
-        'estado': meta.get('estado') or (meta.get('marca_oficial', '').lower() if re.match(r'(Reconsiderado|Aclarado|Adicionado|Ampliado)\b', meta.get('marca_oficial', '')) else ''), 'enlace': meta.get('enlace', ''), 'largo': len(limpio), 'texto': limpio[:400000]}, ensure_ascii=False) + '\n'); nd += 1
-    embs.write(json.dumps({'ruta': rel, 'titulo': titulo, 'texto': head + '\n' + limpio[:1600]}, ensure_ascii=False) + '\n')
+        'estado': meta.get('estado') or (meta.get('marca_oficial', '').lower() if re.match(r'(Reconsiderado|Aclarado|Adicionado|Ampliado)\b', meta.get('marca_oficial', '')) else ''), 'enlace': meta.get('enlace', ''), 'largo': len(limpio), 'texto': limpio[:400000] + ('\n\n' + ficha if ficha else '')}, ensure_ascii=False) + '\n'); nd += 1
+    embs.write(json.dumps({'ruta': rel, 'titulo': titulo, 'texto': head + '\n' + (ficha + '\n' if ficha else '') + limpio[:1600]}, ensure_ascii=False) + '\n')
     # Fragmentos (mismo corte que frag.py), con posiciones sobre el texto sin encabezado.
     pos = [(mm.start(), mm.end()) for mm in re.finditer(r'\S[\s\S]*?(?=\n\s*\n|\Z)', body)]
     frs = []; ini = fin = None
@@ -44,4 +46,8 @@ for rel in archivos:
     if ini is not None: emitir(ini, fin)
     for o, (a, b, txt) in enumerate(frs):
         embs.write(json.dumps({'ruta': rel, 'orden': o, 'ini': a, 'fin': b, 'titulo': titulo[:120], 'texto': txt}, ensure_ascii=False) + '\n'); nf += 1
+    if ficha and frs:   # pasajes de la ficha (orden 900 en adelante): ratio, resultado y cada grupo de descriptores por separado, con la posición del primer pasaje del texto
+        partes = [meta[k] for k in ('ratio', 'resultado') if meta.get(k)] + [x for x in re.split(r'(?<=[a-záéíóúñ)])\. (?=[A-ZÁÉÍÓÚ])', meta.get('descriptores', '')) if len(x) > 40]
+        for o, x in enumerate(partes[:12]):
+            embs.write(json.dumps({'ruta': rel, 'orden': 900 + o, 'ini': frs[0][0], 'fin': frs[0][1], 'titulo': titulo[:120], 'texto': x[:2000]}, ensure_ascii=False) + '\n'); nf += 1
 print(f'{nd} documentos nuevos, {nf} fragmentos')

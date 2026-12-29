@@ -33,6 +33,7 @@ La función calcula el vector de la consulta. Cada resultado trae `enlace` (fuen
 1. Sacar la lista de rutas indexadas (`select ruta from cerebro_docs`) y correr `python3 actualizar.py rutas.txt carpeta`.
 2. Cargar `nuevos_docs.jsonl` y `nuevos_emb.jsonl` por `cerebro-vectores` (cabecera `x-prueba`), o activando por un rato `cerebro-ingesta-temporal` con una clave nueva: en el código va solo su huella SHA-256 y una hora de vencimiento. Desactivarla al terminar.
 3. Correr `select cerebro_consolidar()`, después `select cerebro_refrescar_terminos()` y, tras cargas grandes, `vacuum full cerebro_terminos` y `vacuum full cerebro_raras`.
+   En la jurisprudencia comparada, `actualizar.py` indexa además la ratio, el resultado y los descriptores de la ficha, en español (pasajes con `orden` 900 en adelante, uno por la ratio, otro por el resultado y uno por cada grupo de descriptores, con la posición del primer pasaje del texto).
 4. Si una ficha cambió de carpeta, actualizar su `ruta` en `cerebro_docs` y en `cerebro_subtemas.rutas`: `actualizar.py` no detecta las rutas viejas.
 5. Tras cargas grandes (más de un 20 % de pasajes nuevos), reordenar la tabla: `cluster cerebro_frag using cerebro_frag_celda_idx`. Necesita espacio libre para una copia temporal de la tabla. Recalcular los centros exige generar de nuevo los vectores de los pasajes.
 
