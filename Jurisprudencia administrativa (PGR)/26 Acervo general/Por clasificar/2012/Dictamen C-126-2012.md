@@ -7,6 +7,7 @@ institucion: "Junta de Pensiones y Jubilaciones del Magisterio Nacional"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17260&param2=0"
 descargado: "2026-12-27"
+reconsiderado_por: "C-471-2014 (en parte)"
 ---
 # Dictamen C-126-2012
 

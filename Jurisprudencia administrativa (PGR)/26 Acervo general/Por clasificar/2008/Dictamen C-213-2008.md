@@ -7,6 +7,7 @@ institucion: "Colegio de Licenciados y Profesores en Letras, Filosofía, Ciencia
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15238&param2=0"
 descargado: "2026-12-27"
+reconsiderado_por: "C-471-2014 (en parte)"
 ---
 # Dictamen C-213-2008
 

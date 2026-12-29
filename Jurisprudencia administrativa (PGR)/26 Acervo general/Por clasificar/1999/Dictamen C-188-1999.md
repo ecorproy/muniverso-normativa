@@ -7,6 +7,7 @@ institucion: "Consejo Nacional de Enseñanza Superior Universitaria Privada"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=8051&param2=0"
 descargado: "2026-12-27"
+reconsiderado_por: "C-466-2014 (en parte)"
 ---
 # Dictamen C-188-1999
 
