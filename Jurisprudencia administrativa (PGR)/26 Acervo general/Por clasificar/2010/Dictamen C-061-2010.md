@@ -7,6 +7,7 @@ institucion: "Ministerio de Gobernación, Policía y Seguridad Pública"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16245&param2=0"
 descargado: "2026-12-27"
+reconsiderado_por: "C-081-2016 (en parte)"
 ---
 # Dictamen C-061-2010
 

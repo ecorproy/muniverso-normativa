@@ -15,6 +15,7 @@ ratio: "Quien está sujeto a la prohibición de control interno puede dar clases
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "SINALEVI lo marca como reconsiderado de oficio en parte; el acervo no permite identificar por cuál dictamen."
+reconsiderado_por: "C-272-2009 (en parte)"
 ---
 # Dictamen C-174-2003
 
