@@ -7,6 +7,7 @@ institucion: "Sistema de Banca para el Desarrollo"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=17330&param2=0"
 descargado: "2026-12-27"
+reconsiderado_por: "C-130-2015 (en parte)"
 ---
 # Dictamen C-235-2012
 
