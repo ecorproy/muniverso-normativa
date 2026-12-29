@@ -14,6 +14,11 @@ descriptores: "Pensión alimentaria, Recurso ante casación en materia de famili
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-412932"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Familia - pensión alimentaria"
+sentido_del_fallo: "Sin lugar"
+ratio: "En el divorcio por separación de hecho, sin cónyuge culpable, puede mantenerse la pensión ya fijada si quitarla deja a la persona en una situación económica difícil."
+considerando_ratio: "IV y V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 555-2008 — Sala Segunda de la Corte
 

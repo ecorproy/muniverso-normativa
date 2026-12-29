@@ -14,6 +14,12 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1308928"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Medidas cautelares en procesos judiciales"
+sentido_del_fallo: "Con lugar"
+ratio: "Procede la medida cautelar que suspende los rebajos por préstamos cuando dejan al trabajador sin ingresos: debe respetarse el salario mínimo inembargable."
+considerando_ratio: "VI"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
+clasificacion_duda: "Trabajador de un banco. La medida no prejuzga sobre el fondo."
 ---
 # Resolución N.° 612-2025 — Tribunal de Apelación de Trabajo de San José
 

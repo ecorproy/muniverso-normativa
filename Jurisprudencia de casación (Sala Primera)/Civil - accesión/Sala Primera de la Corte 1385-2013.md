@@ -14,6 +14,11 @@ descriptores: "Accesión, Accesión invertida, Mejoras, Acción reivindicatoria"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-591868"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Sin lugar"
+ratio: "Si el dueño sabía de las construcciones en su terreno y no se opuso, rige el artículo 509 del Código Civil y no el 508: debe pagar el valor de las obras."
+considerando_ratio: "VI"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 1385-2013 — Sala Primera de la Corte
 

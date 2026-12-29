@@ -14,6 +14,11 @@ descriptores: "Accesión invertida, Accesión, Confesión ficta"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-146607"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Sin lugar"
+ratio: "No procede demoler la casa que invade de buena fe una franja del lote vecino y vale más que ella: quien construyó paga el valor del terreno invadido (accesión invertida)."
+considerando_ratio: "XVII a XXIII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 751-2000 — Sala Primera de la Corte
 

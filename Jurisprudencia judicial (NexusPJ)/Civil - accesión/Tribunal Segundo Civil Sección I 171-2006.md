@@ -14,6 +14,11 @@ descriptores: "Principio de buena fe"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-346005"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "Quien edificó de buena fe sin consentimiento del dueño cobra el mayor valor de la finca (artículo 508 del Código Civil); la copropiedad del artículo 509 solo cabe si el dueño lo toleró."
+considerando_ratio: "XI y XII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 171-2006 — Tribunal Segundo Civil Sección I
 

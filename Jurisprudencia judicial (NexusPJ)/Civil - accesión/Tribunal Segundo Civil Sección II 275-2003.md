@@ -14,6 +14,11 @@ descriptores: "Incongruencia, Principio el juez conoce el Derecho, Analogía jur
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-241958"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "Resuelta la venta, el vendedor que recupera el terreno paga la casa que levantó de buena fe la compradora; el artículo 690 del Código Civil solo regula los aumentos naturales."
+considerando_ratio: "V y VI"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 275-2003 — Tribunal Segundo Civil Sección II
 

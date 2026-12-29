@@ -14,6 +14,11 @@ descriptores: "Contrato de arrendamiento, Mejoras, Accesión"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-509099"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Sin lugar"
+ratio: "La renuncia del arrendatario a cobrar «mejoras» abarca también las obras nuevas y las siembras, es decir, la accesión."
+considerando_ratio: "VI y VII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 249-2011 — Sala Primera de la Corte
 

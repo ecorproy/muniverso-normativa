@@ -14,6 +14,11 @@ descriptores: "Accesión"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-943932"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Sin lugar"
+ratio: "El dueño que toleró la construcción debe pagarla aunque nunca la autorizara: el artículo 509 del Código Civil exige tolerancia, no consentimiento. La falta de permisos se discute en otra vía."
+considerando_ratio: "VI y VII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 656-2019 — Tribunal Segundo de Apelación Civil de San José
 

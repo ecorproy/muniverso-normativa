@@ -14,6 +14,11 @@ descriptores: "Accesión invertida"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-195155"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Sin lugar"
+ratio: "La construcción que invade sin mala fe parte del lote vecino no se demuele: por su mayor valor, el terreno invadido pasa a ser lo accesorio."
+considerando_ratio: "VIII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 233-2002 — Tribunal Segundo Civil Sección I
 

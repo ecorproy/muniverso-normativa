@@ -14,6 +14,12 @@ descriptores: "Pensión alimentaria, Divorcio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-151562"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Familia - pensión alimentaria"
+sentido_del_fallo: "Sin lugar"
+ratio: "El derecho a alimentos entre excónyuges puede reconocerse en abstracto en el divorcio y dejar la necesidad y el monto para el proceso de pensión."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
+clasificacion_duda: "Comparar con el Tribunal de Familia 854-2007, que exige probar la necesidad en el divorcio."
 ---
 # Resolución N.° 90-2001 — Tribunal de Familia
 

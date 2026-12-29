@@ -14,6 +14,12 @@ descriptores: "Recurso de casación, Accesión, Acción de reivindicación, Dañ
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-1016493"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "El dueño que supo de las construcciones y toleró al ocupante por años queda sujeto al artículo 509 del Código Civil. Si obtiene la reivindicación, no hay vencimiento recíproco y el ocupante paga las costas."
+considerando_ratio: "IV y VIII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
+clasificacion_duda: "La casación solo prosperó en cuanto a costas."
 ---
 # Resolución N.° 2933-2020 — Sala Primera de la Corte
 

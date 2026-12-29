@@ -14,6 +14,11 @@ descriptores: "Recurso de casación, Accesión"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-1291089"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Con lugar"
+ratio: "Actúa de buena fe quien construye en el lote vecino por confundirlo con el suyo, si pidió los permisos para su propio lote; los permisos municipales correctos no prueban por sí solos mala fe."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 765-2025 — Sala Primera de la Corte
 

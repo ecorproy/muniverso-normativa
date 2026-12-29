@@ -14,6 +14,11 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-1239947"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Con lugar"
+ratio: "Quien reconstruyó de buena fe su casa en terreno ajeno tiene derecho a que el dueño actual le pague los materiales y jornales, o el mayor valor de la finca, aunque los materiales fueran donados."
+considerando_ratio: "VII a IX"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 882-2024 — Sala Primera de la Corte
 

@@ -14,6 +14,12 @@ descriptores: "Pensión alimentaria, Divorcio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-382795"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Familia - pensión alimentaria"
+sentido_del_fallo: "Con lugar"
+ratio: "No basta pedir que se mantenga la pensión: se niega al excónyuge que no prueba necesitarla y cuya demanda anterior de alimentos ya se había rechazado por tener ingresos propios."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
+clasificacion_duda: "Sigue el voto 155-2002 de la Sala Segunda."
 ---
 # Resolución N.° 854-2007 — Tribunal de Familia
 

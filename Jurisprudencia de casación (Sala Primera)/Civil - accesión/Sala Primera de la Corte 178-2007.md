@@ -14,6 +14,12 @@ descriptores: "Recurso ante casación en materia agraria, Incongruencia, Accesi�
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-388319"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "Quien adquiere la finca en remate no paga la plantación hecha antes por un tercero: el reclamo por accesión se dirige contra quien era dueño cuando se sembró."
+considerando_ratio: "IX"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
+clasificacion_duda: "También rechaza la usucapión: la buena fe cesa cuando el poseedor sabe que el terreno está inscrito a nombre de otro (considerando XV)."
 ---
 # Resolución N.° 178-2007 — Sala Primera de la Corte
 

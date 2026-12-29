@@ -14,6 +14,12 @@ descriptores: "Recurso de casación, Incongruencia, Accesión, Mejora, Prueba"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-1010737"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Procesos judiciales - nulidad y apelación de sentencias"
+sentido_del_fallo: "Con lugar"
+ratio: "Rechazar los testigos sobre la ocupación y el estado anterior del terreno causa indefensión si de esos hechos depende la accesión alegada; se anula la sentencia y se repite la audiencia."
+considerando_ratio: "VII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
+clasificacion_duda: "Proceso contra el INVU y el Estado por construcciones en terreno público; no resuelve si procede la accesión."
 ---
 # Resolución N.° 2770-2020 — Sala Primera de la Corte
 

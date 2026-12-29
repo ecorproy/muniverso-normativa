@@ -14,6 +14,11 @@ descriptores: "Mejoras, Accesión invertida"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-239391"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Sin lugar"
+ratio: "Levantar casas en terreno ajeno que era potrero es accesión y no mejora útil; los artículos 328 y 330 del Código Civil no se aplican."
+considerando_ratio: "VI y VII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 418-2003 — Sala Primera de la Corte
 

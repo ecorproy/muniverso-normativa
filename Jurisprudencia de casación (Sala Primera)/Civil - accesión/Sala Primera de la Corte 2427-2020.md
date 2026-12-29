@@ -14,6 +14,12 @@ descriptores: "Incongruencia, Recurso de casación, Debido proceso, Sentencia, A
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-1016467"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Con lugar"
+ratio: "No tiene derecho al pago de construcciones ni cultivos quien los hizo sabiendo que el terreno estaba inscrito a nombre de un tercero; el artículo 509 del Código Civil no lo ampara."
+considerando_ratio: "IX"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
+clasificacion_duda: "El terreno era de un banco público."
 ---
 # Resolución N.° 2427-2020 — Sala Primera de la Corte
 

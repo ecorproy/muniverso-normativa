@@ -14,6 +14,11 @@ descriptores: "Accesión invertida, Propiedad"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-268388"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "Si la casa invade de buena fe parte del lote vecino, no se demuele: quien construyó paga el terreno invadido y la pérdida de valor, y con ese pago adquiere la franja."
+considerando_ratio: "XVI y XVII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 155-2004 — Tribunal Segundo Civil Sección II
 

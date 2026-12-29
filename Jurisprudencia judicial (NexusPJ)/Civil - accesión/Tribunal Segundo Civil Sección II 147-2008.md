@@ -14,6 +14,11 @@ descriptores: "Copropiedad, Accesión"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-411452"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Sin lugar"
+ratio: "Ampliar una casa que ya existía es mejora y no accesión. Además, solo el dueño del terreno puede escoger entre pagar lo construido o aceptar la copropiedad del artículo 509 del Código Civil."
+considerando_ratio: "VI, VIII y IX"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 147-2008 — Tribunal Segundo Civil Sección II
 

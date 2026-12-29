@@ -14,6 +14,11 @@ descriptores: "Accesión invertida"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-436335"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Con lugar"
+ratio: "No hay accesión invertida si el terreno invadido vale más que la obra y esta puede separarse de la casa, como una piscina; se restituye el terreno y se retira la obra."
+considerando_ratio: "VII y VIII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 8-2009 — Tribunal Segundo Civil Sección II
 

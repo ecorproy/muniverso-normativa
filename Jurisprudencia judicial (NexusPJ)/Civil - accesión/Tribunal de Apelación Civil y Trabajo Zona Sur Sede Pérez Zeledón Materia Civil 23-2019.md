@@ -14,6 +14,12 @@ descriptores: "Accesión invertida, Costas, Exención en costas, Intervención a
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-908872"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "Si las obras toleradas valen más que el terreno, son lo principal: quien construyó puede conservarlas pagando el terreno en un mes; si no paga, el dueño lo recupera y paga las obras. Un copropietario puede reivindicar solo."
+considerando_ratio: "VI"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
+clasificacion_duda: "Reconoce solo la mitad del valor, por la cuota de la actora."
 ---
 # Resolución N.° 23-2019 — Tribunal de Apelación Civil y Trabajo Zona Sur Sede Pérez Zeledón Materia Civil
 

@@ -14,6 +14,11 @@ descriptores: "Incongruencia, Accesión"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-963571"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Sin lugar"
+ratio: "Quien construye amparado en opciones de compra y con tolerancia de los vendedores actúa de buena fe frente a ellos, aunque el negocio se anule por fraude de ley; procede pagarle la accesión."
+considerando_ratio: "V y VII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 1133-2019 — Sala Primera de la Corte
 

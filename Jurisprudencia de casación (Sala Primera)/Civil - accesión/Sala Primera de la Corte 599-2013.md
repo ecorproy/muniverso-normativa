@@ -14,6 +14,12 @@ descriptores: "Principio in dubio pro actione, Incongruencia en materia contenci
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-570800"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "El juez no puede dejar de resolver el reclamo por una casa construida en terreno ajeno solo porque la parte lo llamó «mejoras»; debe analizarlo como accesión."
+considerando_ratio: "VI"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
+clasificacion_duda: "Se funda en la tutela judicial efectiva (artículo 41 de la Constitución Política) y el principio pro actione."
 ---
 # Resolución N.° 599-2013 — Sala Primera de la Corte
 

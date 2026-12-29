@@ -14,6 +14,12 @@ descriptores: "Pretensión, Incongruencia, Accesión, Recurso de casación"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-1265449"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Sin lugar"
+ratio: "Quien alega la mala fe del ocupante debe probarla; si no la acredita, no procede demoler lo construido ni cobrarle frutos por el terreno ocupado."
+considerando_ratio: "V y VII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
+clasificacion_duda: "La sentencia recurrida había reconocido al ocupante el valor de la vivienda; la Sala rechaza el recurso por falta de prueba y de argumentación."
 ---
 # Resolución N.° 1613-2024 — Sala Primera de la Corte
 

@@ -14,6 +14,11 @@ descriptores: "Incongruencia, Accesión"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-925796"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Sin lugar"
+ratio: "Procede pagar las obras hechas mientras el ocupante creía tener derecho; la buena fe cesa cuando el plano catastrado le muestra que la finca está inscrita a nombre de otro."
+considerando_ratio: "VI"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 766-2019 — Sala Primera de la Corte
 

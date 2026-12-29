@@ -14,6 +14,11 @@ descriptores: "Recurso de casación, Accesión, Usucapión, Posesión, Mejora, C
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-766567"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Sin lugar"
+ratio: "No se pagan como mejoras los cultivos: son accesión, con otro régimen. Quien siguió sembrando después de saber que el terreno no podía traspasarse ya no poseía de buena fe y no tiene derecho de retención."
+considerando_ratio: "VII a X"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 1083-2011 — Sala Primera de la Corte
 

@@ -14,6 +14,11 @@ descriptores: "Mejoras, Accesión"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-150716"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Con lugar"
+ratio: "La construcción nueva que hizo el inquilino no es una mejora sino, en su caso, accesión: no puede cobrarse con base en el contrato ni en la Ley de Arrendamientos, y debe discutirse en otro proceso."
+considerando_ratio: "VI y VII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 110-2001 — Tribunal Segundo Civil Sección II
 

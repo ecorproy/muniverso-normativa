@@ -14,6 +14,11 @@ descriptores: "Caducidad en materia de familia, Matrimonio, Sevicia, Recurso ant
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-267438"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Familia - pensión alimentaria"
+sentido_del_fallo: "Sin lugar"
+ratio: "El juez de familia puede dar alimentos al cónyuge inocente en el divorcio según posibilidades y necesidades; el monto lo fija el juez de pensiones, y ese derecho no se renuncia."
+considerando_ratio: "VII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 116-2004 — Sala Segunda de la Corte
 

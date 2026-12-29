@@ -14,6 +14,12 @@ descriptores: "Recurso de casación, Accesión, Contrato de construcción"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-925780"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Sin lugar"
+ratio: "No hay accesión invertida si quien construyó podía advertir, por la medida de su plano catastrado, que ocupaba terreno ajeno: falta la buena fe."
+considerando_ratio: "VIII y XII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
+clasificacion_duda: "Resuelto por mayoría. Salva el voto la magistrada Rojas Morales, para quien esa diferencia de medida no basta para concluir mala fe."
 ---
 # Resolución N.° 820-2018 — Sala Primera de la Corte
 

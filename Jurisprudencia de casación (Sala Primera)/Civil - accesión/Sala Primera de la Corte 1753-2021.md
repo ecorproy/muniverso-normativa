@@ -14,6 +14,11 @@ descriptores: "Accesión"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-1064893"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Sin lugar"
+ratio: "En la construcción extralimitada de buena fe, el dueño de la franja invadida no puede reivindicarla ni pedir la demolición: solo le corresponde indemnización, y no se concede si no la pidió."
+considerando_ratio: "Único"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 1753-2021 — Sala Primera de la Corte
 

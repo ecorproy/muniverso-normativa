@@ -14,6 +14,11 @@ descriptores: "Divorcio, Pensión alimentaria, Derecho a la alimentación"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-382754"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Familia - pensión alimentaria"
+sentido_del_fallo: "Sin lugar"
+ratio: "La pensión a favor del excónyuge es facultativa: depende de la situación económica de cada uno, y no solo de quién tuvo la culpa; no es una sanción."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 245-2007 — Sala Segunda de la Corte
 

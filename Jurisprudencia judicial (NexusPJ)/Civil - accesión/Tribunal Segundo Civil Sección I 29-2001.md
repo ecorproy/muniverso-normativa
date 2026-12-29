@@ -14,6 +14,11 @@ descriptores: "Accesión"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-142049"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "Lo que construye el comprador con ánimo de dueño en el terreno que adquirió es mejora y no accesión, y se le paga; el derecho de llave del negocio no es una mejora."
+considerando_ratio: "VIII a X"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 29-2001 — Tribunal Segundo Civil Sección I
 

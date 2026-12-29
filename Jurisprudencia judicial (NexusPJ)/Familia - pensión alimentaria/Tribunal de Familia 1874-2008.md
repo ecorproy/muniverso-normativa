@@ -14,6 +14,11 @@ descriptores: "Divorcio, Pensión alimentaria"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-426869"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Familia - pensión alimentaria"
+sentido_del_fallo: "Sin lugar"
+ratio: "El juez puede dar alimentos al cónyuge inocente según las circunstancias, y declarar los gananciales en abstracto si hay duda sobre los bienes, para definirlos en la ejecución."
+considerando_ratio: "II y III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 1874-2008 — Tribunal de Familia
 

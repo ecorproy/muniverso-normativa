@@ -14,6 +14,11 @@ descriptores: "Pensión alimentaria"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-360585"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Familia - pensión alimentaria"
+sentido_del_fallo: "Sin lugar"
+ratio: "Si la pensión ya existía antes del divorcio, quien la recibe no tiene que probar de nuevo su necesidad; el obligado debe pedir la exoneración en la vía de pensiones."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 950-2006 — Sala Segunda de la Corte
 

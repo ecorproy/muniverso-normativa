@@ -14,6 +14,11 @@ descriptores: "Separación de hecho, Pensión alimentaria"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-144801"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Familia - pensión alimentaria"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "En el divorcio por separación de hecho no hay cónyuge culpable, así que el juez puede reconocer alimentos a uno de ellos; el monto se discute en el proceso respectivo."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 156-2001 — Tribunal de Familia
 

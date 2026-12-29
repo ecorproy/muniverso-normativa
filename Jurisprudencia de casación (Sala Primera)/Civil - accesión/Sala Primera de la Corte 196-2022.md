@@ -14,6 +14,11 @@ descriptores: "Accesión"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-1099557"
 descargado: "2026-12-29"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Civil - accesión"
+sentido_del_fallo: "Con lugar"
+ratio: "Quien construye sabiendo que la finca está inscrita a nombre de otro actúa de mala fe: rige el artículo 508 del Código Civil, sin pago ni retención, y el dueño puede exigir la demolición."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-29"
 ---
 # Resolución N.° 196-2022 — Sala Primera de la Corte
 

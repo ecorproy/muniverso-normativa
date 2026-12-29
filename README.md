@@ -327,7 +327,7 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Arbitraje - nulidad del laudo: 10
 - Arrendamiento de inmuebles - precio y reajuste: 3
 - Calles y caminos públicos: 1
-- Civil - accesión: 18
+- Civil - accesión: 17
 - Competencia del jerarca impropio - conflicto entre jerarcas impropios: 20
 - Competencia del jerarca impropio - materia laboral: 21
 - Competencia del jerarca impropio - otras materias y límites del control: 6
@@ -347,7 +347,7 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Potestad disciplinaria en el empleo público: 2
 - Procedimiento administrativo - caducidad: 2
 - Procedimiento administrativo - debido proceso: 3
-- Procesos judiciales - nulidad y apelación de sentencias: 13
+- Procesos judiciales - nulidad y apelación de sentencias: 14
 - Propiedad, contratos y obligaciones civiles y comerciales: 4
 - Reajuste de precios - derecho, fórmula y alcance: 9
 - Reajuste de precios - intereses e indexación: 3
@@ -394,7 +394,7 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Empleo público (reajuste salarial de profesionales, DG-078-89): 66
 - Empleo público (salarios y equiparaciones): 68
 - Empleo público (vacaciones): 2
-- Familia - pensión alimentaria: 12
+- Familia - pensión alimentaria: 11
 - Familia - unión de hecho: 42
 - Familia - violencia doméstica: 20
 - Familia: 6
@@ -402,7 +402,7 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Huelga y conflictos colectivos: 5
 - Irrenunciabilidad, transacción y finiquito laboral: 11
 - Jornada y horas extra en el empleo privado: 4
-- Medidas cautelares en procesos judiciales: 1
+- Medidas cautelares en procesos judiciales: 2
 - Notariado - régimen disciplinario: 3
 - Notariado - requisitos de la función: 1
 - Notificaciones judiciales - nulidad e indefensión: 1
