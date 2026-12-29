@@ -7,6 +7,7 @@ institucion: "Caja Costarricense de Seguro Social"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11409&param2=0"
 descargado: "2026-12-28"
+reconsiderado_por: "C-428-2006 (en parte)"
 ---
 # Dictamen C-235-2002
 

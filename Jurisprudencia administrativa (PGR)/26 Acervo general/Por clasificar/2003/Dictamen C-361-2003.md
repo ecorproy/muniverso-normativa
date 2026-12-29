@@ -7,6 +7,7 @@ institucion: "Colegio de Biólogos"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12234&param2=0"
 descargado: "2026-12-27"
+reconsiderado_por: "C-364-2005"
 ---
 # Dictamen C-361-2003
 

@@ -14,7 +14,7 @@ ratio: "Desde la Ley 8423, los profesionales en enfermería y nutrición tienen 
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-29"
 clasificacion_duda: "El C-428-2006 lo reconsideró en cuanto limitaba el salario a los rubros de la Ley 6836."
-reconsiderado_por: "C-428-2006 (en parte)"
+reconsiderado_por: "C-428-2006 y C-048-2007 (en parte)"
 ---
 # Dictamen C-194-2005
 

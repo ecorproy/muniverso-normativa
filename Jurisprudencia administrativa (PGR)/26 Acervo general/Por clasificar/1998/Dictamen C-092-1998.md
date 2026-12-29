@@ -7,6 +7,7 @@ institucion: "Colegio Universitario de Cartago"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=7553&param2=0"
 descargado: "2026-12-27"
+reconsiderado_por: "C-414-2006 (en parte)"
 ---
 # Dictamen C-092-1998
 
