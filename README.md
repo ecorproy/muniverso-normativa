@@ -77,27 +77,27 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 - 01 Autonomía y régimen municipal: 85
 - 02 Concejo Municipal: 298
-- 03 Alcaldía: 144
-- 04 Organización administrativa: 240
-- 05 Legalidad, reglamentos y procedimiento: 2016
+- 03 Alcaldía: 145
+- 04 Organización administrativa: 241
+- 05 Legalidad, reglamentos y procedimiento: 2041
 - 06 Planificación y participación ciudadana: 5
 - 07 Presupuesto municipal: 87
-- 08 Tributación municipal: 419
+- 08 Tributación municipal: 439
 - 09 Contabilidad, tesorería y patrimonio: 162
 - 10 Contratación pública: 39
-- 11 Empleo público municipal: 581
+- 11 Empleo público municipal: 606
 - 12 Servicios municipales: 64
 - 13 Gestión ambiental: 34
-- 14 Ordenamiento territorial y urbanismo: 350
+- 14 Ordenamiento territorial y urbanismo: 354
 - 15 Infraestructura vial y obra pública: 141
-- 16 Catastro, valoración y bienes inmuebles: 83
-- 17 Licencias comerciales y desarrollo económico: 194
+- 16 Catastro, valoración y bienes inmuebles: 84
+- 17 Licencias comerciales y desarrollo económico: 198
 - 18 Seguridad y gestión del riesgo: 39
 - 19 Desarrollo social, cultura y deporte: 138
-- 20 Control interno, probidad y transparencia: 121
+- 20 Control interno, probidad y transparencia: 122
 - 21 Gobierno digital y gestión documental: 20
-- 22 Empleo público (Ley Marco y Ley de Salarios): 318
-- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 116
+- 22 Empleo público (Ley Marco y Ley de Salarios): 336
+- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 122
 - 24 Ley 7789 (Empresa de Servicios Públicos de Heredia): 0
 - 25 Sector eléctrico: 12
 

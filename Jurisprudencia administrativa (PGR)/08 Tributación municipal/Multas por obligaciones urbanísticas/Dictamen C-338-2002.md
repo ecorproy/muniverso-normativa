@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "La Municipalidad no puede fijar en un 1 % la multa por construir sin licencia: el tope es el monto del derecho de licencia, distinto del impuesto de construcciones, cuya tarifa sí llega al 1 %."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-28"
-clasificacion_duda: "El C-183-2000 vinculó el cobro del 1 % con el artículo 70 de la Ley de Planificación Urbana."
+clasificacion_duda: "El C-183-2000 vinculó el cobro del 1 % con el artículo 70 de la Ley de Planificación Urbana. Comparar con el C-177-1999, que aceptaba el 1 % si no superaba el valor de la licencia."
 ---
 # Dictamen C-338-2002
 
