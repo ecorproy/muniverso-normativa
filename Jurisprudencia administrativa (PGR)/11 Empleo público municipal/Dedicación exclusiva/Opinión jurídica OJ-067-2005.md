@@ -14,6 +14,7 @@ ratio: "El contrato de dedicación exclusiva puede rescindirse por interés púb
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-29"
 reconsiderado_por: "C-282-2009 (en parte)"
+aclarado_por: "C-090-2016"
 ---
 # Opinión jurídica OJ-067-2005
 

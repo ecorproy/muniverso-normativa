@@ -15,7 +15,8 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "En la municipalidad reciben prohibición la auditoría interna y quienes aprueban, recaudan o administran tributos, si cumplen los requisitos."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
-clasificacion_duda: "El encabezado oficial lo marca como «Aclarado»; el dictamen posterior no consta en el acervo."
+clasificacion_duda: "Aclarado por el C-090-2016: la dedicación exclusiva solo restringe la profesión del contrato, no otras labores."
+aclarado_por: "C-090-2016"
 ---
 # Dictamen C-201-2014
 

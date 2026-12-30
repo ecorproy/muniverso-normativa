@@ -7,6 +7,7 @@ institucion: "Centro de Formación y Personal Técnico para el Desarrollo Indust
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14812&param2=0"
 descargado: "2026-12-27"
+reconsiderado_por: "C-206-2009 (en parte)"
 ---
 # Dictamen C-290-2007
 

@@ -15,7 +15,8 @@ sentido_del_dictamen: "Evacúa en parte; inadmisible en lo demás"
 ratio: "Para pagar dedicación exclusiva solo pueden exigirse los requisitos del reglamento municipal."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
-clasificacion_duda: "Paraíso. No hubo pregunta concreta. Marca oficial: aclarado; el posterior no consta."
+clasificacion_duda: "Paraíso. No hubo pregunta concreta. Aclarado por el C-090-2016: la dedicación exclusiva solo restringe la profesión del contrato, no otras labores."
+aclarado_por: "C-090-2016"
 ---
 # Dictamen C-271-2014
 

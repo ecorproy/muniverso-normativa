@@ -7,6 +7,7 @@ institucion: "Radiográfica Costarricense Sociedad Anónima"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14873&param2=0"
 descargado: "2026-12-27"
+reconsiderado_por: "C-186-2010 (en parte)"
 ---
 # Dictamen C-408-2007
 

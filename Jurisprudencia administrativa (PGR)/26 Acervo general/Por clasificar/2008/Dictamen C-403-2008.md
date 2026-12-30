@@ -7,6 +7,7 @@ institucion: "Instituto Costarricense contra el Cáncer"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15609&param2=0"
 descargado: "2026-12-27"
+adicionado_por: "C-435-2008"
 ---
 # Dictamen C-403-2008
 

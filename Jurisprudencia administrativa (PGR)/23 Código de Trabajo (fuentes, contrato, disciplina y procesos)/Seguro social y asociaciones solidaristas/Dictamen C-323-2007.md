@@ -15,7 +15,8 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El aporte patronal entregado por la asociación solidarista es cesantía y debe devolverse si el servidor vuelve al Estado."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
-clasificacion_duda: "Marca oficial: reconsiderado de oficio parcialmente. Ver C-414-2020, que exceptúa esos aportes de la devolución."
+clasificacion_duda: "Reconsiderado en parte por el C-186-2010: no se devuelve la cesantía que pagó una asociación solidarista. Ver C-414-2020, que exceptúa esos aportes de la devolución."
+reconsiderado_por: "C-186-2010 (en parte)"
 ---
 # Dictamen C-323-2007
 

@@ -15,6 +15,7 @@ ratio: "La sentencia que ordenó pagar un estudio de puestos a los demandantes n
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "Junta de Protección Social. Aclarado por el C-382-2007 en su conclusión f."
+aclarado_por: "C-382-2007"
 ---
 # Dictamen C-486-2006
 
