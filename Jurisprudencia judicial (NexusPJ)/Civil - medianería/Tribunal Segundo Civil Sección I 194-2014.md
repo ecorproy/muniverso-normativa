@@ -14,6 +14,10 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-609824"
 descargado: "2026-12-30"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Se confirma"
+ratio: "Una tapia levantada a cierta distancia del lindero real no es medianera: la presunción del artículo 386 del Código Civil cede ante la prueba pericial."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
 ---
 # Resolución N.° 194-2014 — Tribunal Segundo Civil Sección I
 

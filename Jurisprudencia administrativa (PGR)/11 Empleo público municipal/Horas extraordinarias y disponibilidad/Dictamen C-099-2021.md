@@ -15,7 +15,8 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El domingo laborado se paga doble; con salario mensual o quincenal se agrega un pago sencillo, y no deben hacerse horas extra ese día."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
-clasificacion_duda: "RECONSIDERADO en parte de oficio, según la marca oficial; el posterior no consta en el acervo. Santa Bárbara."
+clasificacion_duda: "Reconsiderado en parte por el C-164-2021: las horas extra en descanso, feriado o asueto se pagan al triple. Santa Bárbara."
+reconsiderado_por: "C-164-2021 (en parte)"
 ---
 # Dictamen C-099-2021
 

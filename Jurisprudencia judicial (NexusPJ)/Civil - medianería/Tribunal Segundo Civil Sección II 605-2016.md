@@ -14,6 +14,11 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-679675"
 descargado: "2026-12-30"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Se confirma"
+ratio: "El vecino puede pegar su construcción a la pared ajena si no edifica sobre ella: el artículo 401 del Código Civil obliga a permitirlo."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "La actora no probó que la pared fuera solo suya."
 ---
 # Resolución N.° 605-2016 — Tribunal Segundo Civil Sección II
 

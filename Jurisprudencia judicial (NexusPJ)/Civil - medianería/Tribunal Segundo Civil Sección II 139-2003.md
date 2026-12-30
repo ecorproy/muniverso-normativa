@@ -14,6 +14,10 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-238368"
 descargado: "2026-12-30"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Se confirma"
+ratio: "Quien alega que la pared divisoria es solo suya y no medianera debe probarlo."
+considerando_ratio: "XII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
 ---
 # Resolución N.° 139-2003 — Tribunal Segundo Civil Sección II
 

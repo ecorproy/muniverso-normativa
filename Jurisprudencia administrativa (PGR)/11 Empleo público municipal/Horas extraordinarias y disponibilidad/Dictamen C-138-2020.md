@@ -15,7 +15,8 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Con salario mensual y jornada de lunes a viernes, el sábado, domingo o feriado laborado se paga con un adicional sencillo."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
-clasificacion_duda: "RECONSIDERADO en parte de oficio, según la marca oficial; el posterior no consta en el acervo. Los Chiles. Ver C-180-2023."
+clasificacion_duda: "Reconsiderado en parte por el C-164-2021: las horas extra en descanso, feriado o asueto se pagan al triple. Los Chiles. Ver C-180-2023."
+reconsiderado_por: "C-164-2021 (en parte)"
 ---
 # Dictamen C-138-2020
 

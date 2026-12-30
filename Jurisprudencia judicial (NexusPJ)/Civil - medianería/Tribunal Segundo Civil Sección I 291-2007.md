@@ -14,6 +14,11 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-386635"
 descargado: "2026-12-30"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Se confirma"
+ratio: "Se presume medianera la pared que separa dos fincas con edificios a ambos lados; quien la reclama como propia debe probarlo."
+considerando_ratio: "VI y VII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código Civil, artículos 386 y 387. La casación se rechazó de plano: Sala Primera 108-2008."
 ---
 # Resolución N.° 291-2007 — Tribunal Segundo Civil Sección I
 

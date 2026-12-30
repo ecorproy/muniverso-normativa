@@ -14,6 +14,10 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-446863"
 descargado: "2026-12-30"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Se confirma"
+ratio: "No puede reclamar por la obra apoyada en una tapia quien compró sabiendo que esa pared era del vecino y no medianera."
+considerando_ratio: "VII a IX"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
 ---
 # Resolución N.° 223-2009 — Tribunal Segundo Civil Sección I
 

@@ -15,7 +15,8 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El trabajo en día de descanso se paga doble; con salario mensual o quincenal se agrega solo un pago sencillo."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
-clasificacion_duda: "RECONSIDERADO en parte de oficio, según la marca oficial; el posterior no consta en el acervo. Turrialba."
+clasificacion_duda: "Reconsiderado en parte por el C-164-2021: las horas extra en descanso, feriado o asueto se pagan al triple. Turrialba."
+reconsiderado_por: "C-164-2021 (en parte)"
 ---
 # Dictamen C-082-2018
 

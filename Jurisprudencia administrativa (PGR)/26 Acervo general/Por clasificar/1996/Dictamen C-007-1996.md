@@ -7,6 +7,7 @@ institucion: "Junta de Administración Portuaria y de Desarrollo Económico de l
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=6359&param2=0"
 descargado: "2026-12-28"
+reconsiderado_por: "C-161-1998 (en parte)"
 ---
 # Dictamen C-007-1996
 

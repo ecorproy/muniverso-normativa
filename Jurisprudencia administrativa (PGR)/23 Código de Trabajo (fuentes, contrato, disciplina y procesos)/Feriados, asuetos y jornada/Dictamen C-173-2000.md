@@ -13,7 +13,8 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El día de descanso o asueto trabajado se paga con un salario sencillo adicional, porque el mensual ya lo incluye; las horas que pasen de ocho en esos días se pagan dobles."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-29"
-clasificacion_duda: "SINALEVI lo marca como reconsiderado de oficio en parte; no se identificó el dictamen que lo hizo. El C-280-2018, el C-264-2019 y el C-138-2020 lo citan."
+clasificacion_duda: "Reconsiderado en parte por el C-164-2021: las horas extra en descanso, feriado o asueto se pagan al triple. El C-280-2018, el C-264-2019 y el C-138-2020 lo citan."
+reconsiderado_por: "C-164-2021 (en parte)"
 ---
 # Dictamen C-173-2000
 

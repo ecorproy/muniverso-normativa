@@ -14,6 +14,11 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-213539"
 descargado: "2026-12-30"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar la apelación"
+ratio: "La demanda para derribar lo construido sobre una pared medianera debe dirigirse contra el dueño registral de la finca vecina, aunque la obra la haya hecho otra persona."
+considerando_ratio: "IV y V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código Civil, artículos 386 y 389."
 ---
 # Resolución N.° 414-2002 — Tribunal Segundo Civil Sección I
 

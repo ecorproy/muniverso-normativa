@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**32.385 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**32.425 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -16,8 +16,8 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
 | **Jurisprudencia contencioso administrativa (TCA)/** | 2.599 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia constitucional (Sala Constitucional)/** | 1.500 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
-| **Jurisprudencia de casación (Sala Primera)/** | 250 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
-| **Jurisprudencia judicial (NexusPJ)/** | 763 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia de casación (Sala Primera)/** | 256 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia judicial (NexusPJ)/** | 797 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». |
 | **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
 | **Jurisprudencia penal juvenil (Tribunal de Apelación)/** | 1 | Una sentencia reunida para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
@@ -78,26 +78,26 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - 01 Autonomía y régimen municipal: 86
 - 02 Concejo Municipal: 298
 - 03 Alcaldía: 145
-- 04 Organización administrativa: 499
-- 05 Legalidad, reglamentos y procedimiento: 2876
+- 04 Organización administrativa: 506
+- 05 Legalidad, reglamentos y procedimiento: 2902
 - 06 Planificación y participación ciudadana: 8
-- 07 Presupuesto municipal: 203
+- 07 Presupuesto municipal: 205
 - 08 Tributación municipal: 555
 - 09 Contabilidad, tesorería y patrimonio: 207
 - 10 Contratación pública: 59
-- 11 Empleo público municipal: 737
-- 12 Servicios municipales: 75
-- 13 Gestión ambiental: 45
-- 14 Ordenamiento territorial y urbanismo: 391
-- 15 Infraestructura vial y obra pública: 213
-- 16 Catastro, valoración y bienes inmuebles: 88
-- 17 Licencias comerciales y desarrollo económico: 206
-- 18 Seguridad y gestión del riesgo: 61
-- 19 Desarrollo social, cultura y deporte: 225
-- 20 Control interno, probidad y transparencia: 161
+- 11 Empleo público municipal: 749
+- 12 Servicios municipales: 76
+- 13 Gestión ambiental: 46
+- 14 Ordenamiento territorial y urbanismo: 394
+- 15 Infraestructura vial y obra pública: 214
+- 16 Catastro, valoración y bienes inmuebles: 89
+- 17 Licencias comerciales y desarrollo económico: 211
+- 18 Seguridad y gestión del riesgo: 62
+- 19 Desarrollo social, cultura y deporte: 229
+- 20 Control interno, probidad y transparencia: 163
 - 21 Gobierno digital y gestión documental: 21
-- 22 Empleo público (Ley Marco y Ley de Salarios): 456
-- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 181
+- 22 Empleo público (Ley Marco y Ley de Salarios): 463
+- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 189
 - 24 Ley 7789 (Empresa de Servicios Públicos de Heredia): 0
 - 25 Sector eléctrico: 15
 
@@ -336,7 +336,7 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Contratación pública - ejecución, terminación y pago: 15
 - Contratación pública - multas, cláusula penal y garantías: 1
 - Cosa juzgada: 1
-- Costas del proceso: 6
+- Costas del proceso: 7
 - Cumplimiento de sentencias firmes: 1
 - Ejecución de sentencias: 2
 - Empleo público (salarios y equiparaciones): 1
@@ -349,17 +349,17 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Procedimiento administrativo - caducidad: 2
 - Procedimiento administrativo - debido proceso: 3
 - Procesos judiciales - nulidad y apelación de sentencias: 14
-- Propiedad, contratos y obligaciones civiles y comerciales: 4
+- Propiedad, contratos y obligaciones civiles y comerciales: 5
 - Reajuste de precios - derecho, fórmula y alcance: 9
 - Reajuste de precios - intereses e indexación: 3
 - Reajuste de precios - prescripción, finiquito y actos no impugnados: 2
 - Reajuste de precios - prueba del desequilibrio económico: 15
-- Recurso de casación - admisibilidad y técnica: 15
+- Recurso de casación - admisibilidad y técnica: 18
 - Resoluciones del jerarca impropio - adición, aclaración e impugnación: 2
 - Responsabilidad administrativa en la Hacienda Pública: 1
 - Responsabilidad civil del funcionario público: 1
 - Responsabilidad objetiva frente al consumidor: 1
-- Responsabilidad patrimonial del Estado: 8
+- Responsabilidad patrimonial del Estado: 9
 - Revisión de sentencias firmes: 5
 - Servicios públicos - tarifas y concesiones: 9
 - Tributos municipales - cobro, prescripción y sanciones: 3
@@ -374,22 +374,24 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Agotamiento de la vía administrativa y caducidad de la acción: 2
 - Aguinaldo y salario en el empleo privado: 1
 - Apelación en procesos judiciales - agravios precluidos o ajenos a lo resuelto: 12
-- Apelación en procesos judiciales - plazo: 4
+- Apelación en procesos judiciales - plazo: 5
 - Apelación en procesos judiciales - resoluciones apelables: 9
-- Apelación en procesos judiciales - resoluciones no apelables: 27
+- Apelación en procesos judiciales - resoluciones no apelables: 28
 - Apelación por inadmisión en procesos judiciales - requisitos: 12
 - Arrendamiento de inmuebles - precio y reajuste: 5
 - Cesión de créditos: 4
 - Civil - accesión: 14
+- Civil - interdictos: 9
+- Civil - medianería: 7
 - Competencia del jerarca impropio - conflicto entre jerarcas impropios: 3
 - Competencia del jerarca impropio - materia laboral: 20
 - Competencia entre tribunales: 3
 - Convenciones colectivas en el sector privado: 8
 - Convenciones colectivas en el sector público: 39
 - Cosa juzgada: 1
-- Costas del proceso: 7
+- Costas del proceso: 8
 - Despido en el empleo privado: 45
-- Ejecución de sentencias: 2
+- Ejecución de sentencias: 3
 - Empleo público (jornada y horas extra): 15
 - Empleo público (nombramiento, estabilidad y cese): 18
 - Empleo público (reajuste salarial de profesionales, DG-078-89): 66
@@ -428,11 +430,12 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Pensiones y jubilaciones: 4
 - Potestad disciplinaria en el empleo público: 57
 - Prescripción de derechos laborales: 9
-- Procesos judiciales - nulidad y apelación de sentencias: 7
-- Propiedad, contratos y obligaciones civiles y comerciales: 1
+- Procesos judiciales - nulidad y apelación de sentencias: 8
+- Propiedad, contratos y obligaciones civiles y comerciales: 6
 - Recurso de casación - admisibilidad y técnica: 4
-- Recursos en los procesos judiciales - procedencia y requisitos: 9
+- Recursos en los procesos judiciales - procedencia y requisitos: 12
 - Relación laboral y servicios profesionales: 5
+- Remates y ejecución hipotecaria: 5
 - Resoluciones del jerarca impropio - adición, aclaración e impugnación: 14
 - Responsabilidad civil de los jueces: 1
 - Responsabilidad patrimonial del Estado: 1

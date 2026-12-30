@@ -14,6 +14,11 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-174044"
 descargado: "2026-12-30"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Se confirma"
+ratio: "No es medianera la tapia construida por completo dentro de una finca; el vecino que la usa como pared propia debe retirar la obra."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código Civil, artículo 387, inciso 2."
 ---
 # Resolución N.° 440-2001 — Tribunal Segundo Civil Sección I
 

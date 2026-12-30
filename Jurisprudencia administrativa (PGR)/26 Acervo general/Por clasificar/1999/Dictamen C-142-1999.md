@@ -7,6 +7,7 @@ institucion: "Dirección General de Migración y Extranjería"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=7687&param2=0"
 descargado: "2026-12-27"
+reconsiderado_por: "C-164-2021 (en parte)"
 ---
 # Dictamen C-142-1999
 
