@@ -14,6 +14,10 @@ descriptores: "Prescripción"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1108557"
 descargado: "2026-12-30"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Si el deudor dejó pasar un plazo ya cumplido sin alegar la prescripción y el proceso siguió, renunció a ella de forma tácita y no puede invocarla después."
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código Civil, artículos 850 y 851. Código de Comercio, artículo 986."
 ---
 # Resolución N.° 997-2022 — Tribunal Primero de Apelación Civil de San José
 

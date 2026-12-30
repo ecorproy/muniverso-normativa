@@ -14,6 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Los oficiales superiores de los cuerpos policiales no tienen estabilidad en el empleo."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
+aclarado_por: "C-075-2011"
 ---
 # Dictamen C-182-2010
 

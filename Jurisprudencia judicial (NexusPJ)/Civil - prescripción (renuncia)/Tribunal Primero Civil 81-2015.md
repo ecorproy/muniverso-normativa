@@ -14,6 +14,10 @@ descriptores: "Prescripción mercantil"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-625429"
 descargado: "2026-12-30"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar en parte"
+ratio: "Los abonos que hace el deudor después de cumplida la prescripción son renuncia tácita a ella y mantienen vivo el cobro del capital."
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código Civil, artículo 851. Código de Comercio, artículo 971. Los intereses reclamados sí estaban prescritos."
 ---
 # Resolución N.° 81-2015 — Tribunal Primero Civil
 

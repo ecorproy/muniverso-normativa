@@ -15,6 +15,7 @@ ratio: "El Poder Ejecutivo puede reformar por decreto el plan de frecuencias par
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "Decreto 10015-G. Anterior a la Ley General de Telecomunicaciones."
+adicionado_por: "C-297-2003"
 ---
 # Dictamen C-261-2003
 

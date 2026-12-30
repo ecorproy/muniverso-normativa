@@ -14,6 +14,11 @@ descriptores: "Prescripción, Contrato de compra venta"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-765186"
 descargado: "2026-12-30"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "El silencio del deudor ante los requerimientos de pago no es renuncia tácita a la prescripción ya cumplida: la renuncia debe ser inequívoca y no se presume."
+considerando_ratio: "V y VI"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Tampoco se interrumpe un plazo ya vencido. Código de Comercio, artículo 970."
 ---
 # Resolución N.° 1045-2009 — Sala Primera de la Corte
 

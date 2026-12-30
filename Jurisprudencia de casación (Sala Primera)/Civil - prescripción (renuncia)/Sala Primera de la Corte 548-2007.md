@@ -14,6 +14,11 @@ descriptores: "Recurso de casación, Prescripción, Prueba"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-764521"
 descargado: "2026-12-30"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "La Administración renuncia de forma tácita a la prescripción cumplida si reconoce la deuda, y el plazo corre de nuevo desde ese reconocimiento."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código Civil, artículo 851. LGAP, artículo 198. El oficio decía que buscaría recursos para cumplir el premio ofrecido."
 ---
 # Resolución N.° 548-2007 — Sala Primera de la Corte
 

@@ -14,6 +14,11 @@ descriptores: "Proceso de ejecución prendaria, Prescripción"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-942559"
 descargado: "2026-12-30"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Los pagos parciales y el arreglo de pago hechos con la prescripción vencida, pero no declarada, son renuncia a ella y reinician el plazo."
+considerando_ratio: "VI"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código de Comercio, artículo 970. Los abonos deben imputarse a la deuda."
 ---
 # Resolución N.° 1205-2019 — Tribunal Primero de Apelación Civil de San José
 
