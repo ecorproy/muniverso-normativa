@@ -15,6 +15,7 @@ ratio: "La Junta de Protección Social puede dar ayudas técnicas a asegurados c
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "Ley 7600. Dictamen de 1999."
+aclarado_por: "C-064-1999"
 ---
 # Dictamen C-035-1999
 
