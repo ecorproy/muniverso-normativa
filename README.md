@@ -328,7 +328,7 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Arrendamiento de inmuebles - precio y reajuste: 3
 - Calles y caminos públicos: 1
 - Civil - accesión: 21
-- Civil - medianería: 1
+- Civil - medianería: 0
 - Competencia del jerarca impropio - conflicto entre jerarcas impropios: 20
 - Competencia del jerarca impropio - materia laboral: 21
 - Competencia del jerarca impropio - otras materias y límites del control: 6
@@ -336,7 +336,7 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Contratación pública - ejecución, terminación y pago: 15
 - Contratación pública - multas, cláusula penal y garantías: 1
 - Cosa juzgada: 1
-- Costas del proceso: 5
+- Costas del proceso: 6
 - Cumplimiento de sentencias firmes: 1
 - Ejecución de sentencias: 2
 - Empleo público (salarios y equiparaciones): 1

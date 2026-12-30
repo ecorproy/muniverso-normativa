@@ -14,6 +14,10 @@ descriptores: "Incongruencia, Accesión, Recurso de casación"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-1291096"
 descargado: "2026-12-30"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Al que construye con tolerancia del dueño se le paga solo lo que probó haber gastado, no el valor de toda la obra, si su aporte fue parcial (artículo 509 del Código Civil)."
+considerando_ratio: "Agravio por razones sustantivas"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
 ---
 # Resolución N.° 779-2025 — Sala Primera de la Corte
 

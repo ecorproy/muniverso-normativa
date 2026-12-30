@@ -14,6 +14,11 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-652271"
 descargado: "2026-12-30"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "La acción por haber construido de buena fe en terreno ajeno prescribe desde que la persona supo que el terreno era de otro, no desde la construcción."
+considerando_ratio: "IV y V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "El artículo 508 del Código Civil no exige el consentimiento del dueño."
 ---
 # Resolución N.° 487-2015 — Tribunal Segundo Civil Sección I
 

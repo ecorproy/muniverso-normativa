@@ -14,6 +14,11 @@ descriptores: "Error de derecho, Recurso de casación, Acción reivindicatoria, 
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-186737"
 descargado: "2026-12-30"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "El demandado en una reivindicación debe pedir las mejoras al contestar la demanda; si reclama edificaciones, que son accesión, necesita contrademanda o proceso aparte."
+considerando_ratio: "VIII y IX"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Tiene voto salvado: las mejoras se conceden aunque no se pidan en la contrademanda."
 ---
 # Resolución N.° 878-2001 — Sala Primera de la Corte
 

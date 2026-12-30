@@ -9,11 +9,16 @@ expediente: "210001101625CI"
 clase: "ORDINARIO"
 resultado: "De Fondo"
 redactor: "Jorge Leiva Poveda"
-materia: "Civil (medianería)"
+materia: "Costas del proceso"
 descriptores: "Recurso de casación, Propiedad, Costas"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-1288107"
 descargado: "2026-12-30"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "El vencimiento recíproco no exonera de costas frente al codemandado que no contrademandó: si la demanda se rechazó entera, la actora le paga las costas."
+considerando_ratio: "VII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código Procesal Civil, artículo 73.2. El proceso trataba de una pared medianera, tema que la Sala no resolvió por el fondo."
 ---
 # Resolución N.° 598-2025 — Sala Primera de la Corte
 

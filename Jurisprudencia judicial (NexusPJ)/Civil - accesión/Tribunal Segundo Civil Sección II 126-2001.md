@@ -14,6 +14,10 @@ descriptores: "Mejoras, Usucapión civil, Acción reivindicatoria"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-153508"
 descargado: "2026-12-30"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Quien compra a alguien que no es el dueño registral, y lo sabe, posee de mala fe y no usucape; lo que construyó en lote vacío no es mejora, sino eventual accesión."
+considerando_ratio: "V y VI"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
 ---
 # Resolución N.° 126-2001 — Tribunal Segundo Civil Sección II
 

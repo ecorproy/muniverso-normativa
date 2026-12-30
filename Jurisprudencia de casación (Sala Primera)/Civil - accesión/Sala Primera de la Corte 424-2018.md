@@ -14,6 +14,10 @@ descriptores: "Accesión, Mejoras"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-857166"
 descargado: "2026-12-30"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Construir algo nuevo es accesión y no mejora; pero si el contrato de arriendo dice que las obras fijas quedan para el dueño sin pago, la arrendataria no puede cobrarlas."
+considerando_ratio: "IV y V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
 ---
 # Resolución N.° 424-2018 — Sala Primera de la Corte
 

@@ -14,6 +14,10 @@ descriptores: "Accesión, Mejoras"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-917221"
 descargado: "2026-12-30"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Se presume que las obras las hizo el dueño (artículo 506 del Código Civil); quien vive en la casa y pide accesión debe probar que las pagó y para sí."
+considerando_ratio: "VII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
 ---
 # Resolución N.° 158-2019 — Tribunal Segundo de Apelación Civil de San José
 

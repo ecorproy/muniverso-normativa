@@ -14,6 +14,10 @@ descriptores: "Recurso de casación, Accesión, Contrato de asignación de tierr
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-995208"
 descargado: "2026-12-30"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "La accesión del artículo 509 del Código Civil exige que el dueño haya visto y tolerado la obra. No procede cobrarla si se construyó cuando la dueña registral ya había muerto."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
 ---
 # Resolución N.° 2188-2020 — Sala Primera de la Corte
 

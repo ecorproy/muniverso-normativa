@@ -14,6 +14,10 @@ descriptores: "Mejoras, Accesión"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-719277"
 descargado: "2026-12-30"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Construir una casa en terreno ajeno es accesión y no mejora, así que debe cobrarse por contrademanda; no basta alegarla al contestar."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
 ---
 # Resolución N.° 310-2017 — Tribunal Segundo Civil Sección I
 
