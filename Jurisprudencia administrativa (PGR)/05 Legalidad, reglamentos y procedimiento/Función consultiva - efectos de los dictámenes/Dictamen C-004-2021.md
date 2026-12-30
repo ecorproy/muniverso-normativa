@@ -4,9 +4,16 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2021-01-07"
 consultante: "Ureña Vega Roger"
 institucion: "Dirección Nacional de Notariado"
-materia: "Acervo general de la PGR (por clasificar)"
+materia: "Legalidad, reglamentos y procedimiento"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22549&param2=0"
 descargado: "2026-12-27"
+fondo: "Legalidad, reglamentos y procedimiento"
+punto_juridico: "Función consultiva - efectos de los dictámenes"
+sentido_del_dictamen: "Evacúa en parte; inadmisible en lo demás"
+ratio: "El dictamen que pide una auditoría interna solo vincula a esa auditoría; para el resto de la institución es jurisprudencia administrativa."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-30"
+clasificacion_duda: "LGAP, artículo 7. Reconsidera en parte el C-106-2016, el C-251-2019 y el C-278-2020."
 ---
 # Dictamen C-004-2021
 

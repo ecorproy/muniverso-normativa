@@ -4,9 +4,16 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2006-04-07"
 consultante: "Adolfo Lizano González"
 institucion: "Instituto del Café"
-materia: "Acervo general de la PGR (por clasificar)"
+materia: "Licencias comerciales y desarrollo económico"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13803&param2=0"
 descargado: "2026-12-28"
+fondo: "Licencias comerciales y desarrollo económico"
+punto_juridico: "Actividad cafetalera"
+sentido_del_dictamen: "Evacúa la consulta"
+ratio: "Si el Congreso Nacional Cafetalero no juramenta a un directivo que nombró, lo juramenta la Junta Directiva del ICAFE."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-30"
+clasificacion_duda: "Aclara el C-075-2006."
 ---
 # Dictamen C-146-2006
 

@@ -4,9 +4,16 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2011-09-14"
 consultante: "Irma Delgado Umaña"
 institucion: "Servicio Nacional de Aguas Subterráneas"
-materia: "Acervo general de la PGR (por clasificar)"
+materia: "Código de Trabajo (fuentes, contrato, disciplina y procesos)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16834&param2=0"
 descargado: "2026-12-27"
+fondo: "Código de Trabajo (fuentes, contrato, disciplina y procesos)"
+punto_juridico: "Seguro social y asociaciones solidaristas"
+sentido_del_dictamen: "Evacúa en parte; inadmisible en lo demás"
+ratio: "El aporte patronal solidarista puede darse a cualquier trabajador, también al nombrado a plazo fijo, tenga o no derecho a cesantía."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-30"
+clasificacion_duda: "Reconsidera en parte siete dictámenes de 2003 a 2010. Para revertir aportes mal pagados exige lesividad o nulidad, con participación de la asociación y del trabajador."
 ---
 # Dictamen C-230-2011
 

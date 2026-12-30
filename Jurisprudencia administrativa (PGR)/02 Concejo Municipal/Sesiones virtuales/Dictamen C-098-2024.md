@@ -4,9 +4,16 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "2024-05-29"
 consultante: "Monge Salas Luis Fernando"
 institucion: "Instituto Nacional de Seguros"
-materia: "Acervo general de la PGR (por clasificar)"
+materia: "Concejo Municipal"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=24415&param2=0"
 descargado: "2026-12-27"
+fondo: "Concejo Municipal"
+punto_juridico: "Sesiones virtuales"
+sentido_del_dictamen: "Evacúa en parte; inadmisible en lo demás"
+ratio: "Con la Ley 10379, los órganos colegiados pueden sesionar de forma virtual o mixta sin situación excepcional, si lo acuerdan antes y cumplen los requisitos de la LGAP."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-30"
+clasificacion_duda: "LGAP, artículos 52, inciso 5), y 53, inciso 3). Reconsidera en parte diecisiete dictámenes de 2020 a 2023. Reiterado por el C-054-2025."
 ---
 # Dictamen C-098-2024
 

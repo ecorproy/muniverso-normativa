@@ -4,10 +4,17 @@ tipo: "Dictamen de la Procuraduría General de la República"
 fecha: "1998-11-30"
 consultante: "González Rodolfo"
 institucion: "Banco Central de Costa Rica"
-materia: "Acervo general de la PGR (por clasificar)"
+materia: "Legalidad, reglamentos y procedimiento"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=7921&param2=0"
 descargado: "2026-12-28"
 reconsiderado_por: "C-137-1999 (en parte)"
+fondo: "Legalidad, reglamentos y procedimiento"
+punto_juridico: "Función consultiva - reconsideración y aclaración de dictámenes"
+sentido_del_dictamen: "Evacúa en parte; inadmisible en lo demás"
+ratio: "Se deja sin efecto un dictamen dictado sin conocer documentos esenciales; el conflicto entre entes por quién paga una deuda se resuelve por la vía de la LGAP."
+considerando_ratio: "Conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-30"
+clasificacion_duda: "LGAP, artículos 71 y siguientes. Dejó sin efecto el C-137-1998, reafirmado después por el C-137-1999."
 ---
 # Dictamen C-256-1998
 
