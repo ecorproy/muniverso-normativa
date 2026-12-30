@@ -7,6 +7,7 @@ institucion: "Dirección Nacional de Notariado"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=10624&param2=0"
 descargado: "2026-12-28"
+reconsiderado_por: "C-477-2006 (en parte)"
 ---
 # Opinión jurídica OJ-111-2001
 

@@ -15,7 +15,8 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "La Caja no puede pagar cesantía por encima de ocho años con base en un laudo inconstitucional: era solo una expectativa."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
-clasificacion_duda: "Marca oficial: reconsiderado parcialmente; no se identificó en el acervo el pronunciamiento posterior."
+clasificacion_duda: "Marca oficial: reconsiderado parcialmente; el C-349-2004 modificó la conclusión 3, y el C-443-2007 indica que prevalece el voto 17593-2006 de la Sala Constitucional."
+reconsiderado_por: "C-349-2004 (en parte) y C-443-2007 (en parte)"
 ---
 # Dictamen C-211-2003
 
