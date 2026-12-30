@@ -1,1 +1,6 @@
-(salto «"prescripción" AND "acción penal" AND plazo» por: search: respondió 404)
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
+(pausa de 2 minutos: search: sin conexión ([Errno 111] Connection refused))
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
