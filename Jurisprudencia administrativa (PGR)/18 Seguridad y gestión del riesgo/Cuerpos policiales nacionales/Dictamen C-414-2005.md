@@ -13,7 +13,8 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "La disponibilidad de los policías es propia del cargo y un incentivo fijo; un reglamento no puede ponerle requisitos que la ley no pide."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-30"
-clasificacion_duda: "Ley 7410. SINALEVI lo marca como reconsiderado, pero el C-058-2009 solo lo aclara."
+clasificacion_duda: "Ley 7410. Aclarado por el C-058-2009. Reconsiderado en parte por el C-139-2020: la disponibilidad se paga solo a quien está incorporado al Estatuto Policial."
+reconsiderado_por: "C-139-2020 (en parte)"
 ---
 # Dictamen C-414-2005
 
