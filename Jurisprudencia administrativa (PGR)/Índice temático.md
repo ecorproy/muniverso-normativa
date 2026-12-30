@@ -724,7 +724,7 @@ decide), no solo en la carpeta donde está guardado. El primer tema de cada fich
 
 ## Legalidad, reglamentos y procedimiento (539)
 
-- [Opinión legal OL-001-2026](07%20Presupuesto%20municipal/Endeudamiento%20y%20arrendamiento%20financiero/Opinión%20legal%20OL-001-2026.md)
+- [Opinión legal OL-001-2026](07%20Presupuesto%20municipal/Crédito%20público%20externo%20-%20opiniones%20legales%20sobre%20préstamos/Opinión%20legal%20OL-001-2026.md)
 - [Opinión jurídica OJ-152-2025](05%20Legalidad,%20reglamentos%20y%20procedimiento/Tratados%20y%20control%20de%20convencionalidad/Opinión%20jurídica%20OJ-152-2025.md)
 - [Dictamen C-490-2006](17%20Licencias%20comerciales%20y%20desarrollo%20económico/Cooperativas/Dictamen%20C-490-2006.md)
 - [Dictamen C-472-2014](05%20Legalidad,%20reglamentos%20y%20procedimiento/Delegación%20y%20avocación/Dictamen%20C-472-2014.md)
