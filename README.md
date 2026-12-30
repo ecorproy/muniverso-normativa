@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**32.425 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**32.430 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -14,10 +14,10 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Jurisprudencia administrativa (PGR)/** | 15.448 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Dentro de ellas, los ya leídos están en la subcarpeta del punto jurídico que resolvieron, resumido en `ratio`; si otro dictamen los reconsideró, lo dice `reconsiderado_por`. `Índice por artículo del Código Municipal.md` ordena por artículo lo que la PGR ha dicho de la Ley 7794; `norma_posterior` avisa si la norma cambió después. Lo nuevo entra a «Por clasificar». Fuente: SINALEVI. |
 | **Criterios de la Contraloría (CGR)/** | 5.016 | Oficios y resoluciones de la Contraloría General de la República, todos en la carpeta del punto jurídico que resolvieron: la ficha lo resume en `ratio`, con el sentido de la decisión. Lo nuevo entra a «Criterios y pronunciamientos». Fuente: buscador de la CGR. |
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
-| **Jurisprudencia contencioso administrativa (TCA)/** | 2.599 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia contencioso administrativa (TCA)/** | 2.603 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia constitucional (Sala Constitucional)/** | 1.500 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
 | **Jurisprudencia de casación (Sala Primera)/** | 256 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
-| **Jurisprudencia judicial (NexusPJ)/** | 797 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia judicial (NexusPJ)/** | 798 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». |
 | **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
 | **Jurisprudencia penal juvenil (Tribunal de Apelación)/** | 1 | Una sentencia reunida para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
@@ -139,7 +139,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Amparo de legalidad - demora en resolver: 19
 - Anulación de actos favorables - lesividad y artículo 173 de la LGAP: 13
 - Apelación per saltum - requisitos: 43
-- Apelación por inadmisión - procedencia: 149
+- Apelación por inadmisión - procedencia: 150
 - Auditoría interna municipal: 9
 - Autonomía municipal - límites frente a la competencia nacional: 1
 - Bienes municipales - permisos de uso y arrendamiento: 25
@@ -151,7 +151,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Competencia del jerarca impropio - materia laboral: 270
 - Competencia del jerarca impropio - materia tributaria: 92
 - Competencia del jerarca impropio - otras materias y límites del control: 115
-- Competencia del jerarca impropio - reclamos de daños: 38
+- Competencia del jerarca impropio - reclamos de daños: 39
 - Competencia entre tribunales: 5
 - Competencias municipales y de otros entes - salud y construcciones: 1
 - Concejo Municipal - federaciones y uniones de municipalidades: 9
@@ -165,7 +165,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Costas del proceso: 4
 - Cumplimiento de sentencias firmes: 2
 - Debido proceso en sede municipal: 26
-- Desistimiento, falta de interés actual y archivo: 141
+- Desistimiento, falta de interés actual y archivo: 142
 - Ejecución de sentencias: 12
 - Empleo público (nombramiento, estabilidad y cese): 12
 - Empleo público (salarios y equiparaciones): 3
@@ -208,6 +208,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Tributos nacionales y aduanas: 2
 - Trámite del recurso ante la Municipalidad y expediente mal elevado: 117
 - Uso del suelo, planes reguladores y construcciones: 50
+- Veto municipal: 1
 - Veto municipal - audiencia a los terceros interesados: 6
 - Veto municipal - deber del Concejo de resolverlo con motivación: 13
 - Veto municipal - interés personal del alcalde: 17
@@ -394,7 +395,7 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Ejecución de sentencias: 3
 - Empleo público (jornada y horas extra): 15
 - Empleo público (nombramiento, estabilidad y cese): 18
-- Empleo público (reajuste salarial de profesionales, DG-078-89): 66
+- Empleo público (reajuste salarial de profesionales, DG-078-89): 67
 - Empleo público (salarios y equiparaciones): 68
 - Empleo público (vacaciones): 2
 - Familia - pensión alimentaria: 11
