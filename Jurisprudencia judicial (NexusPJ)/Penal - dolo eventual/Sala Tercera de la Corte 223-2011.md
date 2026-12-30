@@ -9,11 +9,16 @@ expediente: "090015600065PE"
 clase: ""
 resultado: "De Fondo"
 redactor: "Carlos Alberto Chinchilla Sandí"
-materia: "Por clasificar (búsqueda: Penal - dolo eventual)"
+materia: "Penal - dolo eventual"
 descriptores: "Dolo eventual"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0006-781141"
 descargado: "2026-12-30"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Hay homicidio calificado con dolo eventual, y no preterintencional, cuando el autor abandona herida de gravedad a la víctima en un lugar sin auxilio y acepta como posible su muerte."
+considerando_ratio: "I"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Reitera Sala Tercera 312-2006. Código Penal, artículos 31, 112 y 113, inciso 2. También rechaza la falta de fundamentación por no precisarse el vicio."
 ---
 # Resolución N.° 223-2011 — Sala Tercera de la Corte
 
