@@ -15,6 +15,7 @@ ratio: "El Estado paga las deudas que dejó la liquidación del Banco Anglo, aun
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "SINALEVI lo marca como reconsiderado en parte; no se identificó el dictamen que lo hizo."
+reconsiderado_por: "C-137-1999 (en parte)"
 ---
 # Dictamen C-088-1999
 

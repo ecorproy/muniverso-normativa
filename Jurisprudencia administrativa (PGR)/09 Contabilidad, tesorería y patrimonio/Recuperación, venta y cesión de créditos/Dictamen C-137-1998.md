@@ -16,6 +16,7 @@ ratio: "Sostuvo que el Banco Central debía pagar los honorarios de los abogados
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "RECONSIDERADO: el encabezado oficial lo marca así; el dictamen posterior no consta en el acervo. Ver C-184-1999, sobre la misma cartera."
+reconsiderado_por: "C-256-1998; después reafirmado por el C-137-1999"
 ---
 # Dictamen C-137-1998
 

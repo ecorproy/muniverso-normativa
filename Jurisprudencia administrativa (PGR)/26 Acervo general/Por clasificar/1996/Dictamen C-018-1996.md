@@ -7,6 +7,7 @@ institucion: "Ministerio de Justicia y Gracia"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=6383&param2=0"
 descargado: "2026-12-28"
+reconsiderado_por: "C-364-2004 (en parte)"
 ---
 # Dictamen C-018-1996
 
