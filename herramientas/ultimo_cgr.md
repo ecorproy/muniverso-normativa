@@ -1,4 +1,4 @@
-# Documentos de la CGR · 2026-12-29
+# Documentos de la CGR · 2026-12-30
 
 Origen: Buscador de documentos de la CGR (https://cgrbuscador.cgr.go.cr/BuscadorWebCGR/buscar), exportación CSV.
 
