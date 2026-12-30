@@ -1,43 +1,37 @@
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Primero Civil 944-2007.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Segundo Civil Sección I 291-2007.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Segundo Civil Sección II 605-2016.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Primero de Apelación Civil de San José 645-2023.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Segundo Civil Sección II 439-2017.md
-- Jurisprudencia de casación (Sala Primera)/Civil - medianería/Sala Primera de la Corte 108-2008.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Primero Civil 436-2003.md
-- Jurisprudencia de casación (Sala Primera)/Civil - medianería/Sala Primera de la Corte 2185-2022.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Segundo Civil Sección I 194-2014.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal de Apelación Civil y Trabajo Alajuela Sede Alajuela Materia Civil 277-2023.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Segundo Civil Sección I 414-2002.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Segundo Civil Sección I 440-2001.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Segundo Civil Sección II 249-2003.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Primero de Apelación Civil de San José 1974-2024.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Primero de Apelación Civil de San José 275-2023.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Primero de Apelación Civil de San José 477-2026.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Primero de Apelación Civil de San José 343-2026.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Primero de Apelación Civil de San José 852-2023.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Primero de Apelación Civil de San José 405-2020.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Primero de Apelación Civil de San José 1606-2024.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Primero Civil 62-2014.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Primero Civil 398-2006.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Segundo Civil Sección II 139-2003.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Segundo Civil Sección I 223-2009.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Segundo de Apelación Civil de San José 403-2025.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Segundo Civil Sección I 313-2000.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal de Apelación Civil y Trabajo Alajuela Sede Alajuela Materia Civil 337-2020.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Segundo Civil Sección I 120-2001.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Segundo Civil Sección II 12-2000.md
-- Jurisprudencia de casación (Sala Primera)/Civil - medianería/Sala Primera de la Corte 830-2024.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Primero Civil 32-2011.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Primero Civil 460-2007.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal de Apelación Civil y Trabajo Guanacaste Sede Liberia Materia Civil 24-2024.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Primero Civil 128-2009.md
-- Jurisprudencia de casación (Sala Primera)/Civil - medianería/Sala Primera de la Corte 520-2005.md
-- Jurisprudencia de casación (Sala Primera)/Civil - medianería/Sala Primera de la Corte 75-2023.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Segundo Civil Sección II 334-2000.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Segundo Civil Sección II 115-2010.md
-- Jurisprudencia de casación (Sala Primera)/Civil - medianería/Sala Primera de la Corte 1261-2019.md
-- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal de Apelación Civil y Trabajo Cartago Sede Cartago Materia Civil 176-2020.md
+- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal de Apelación Civil y Trabajo Heredia Sede Heredia Materia Civil 251-2026.md
+- Jurisprudencia judicial (NexusPJ)/Civil - medianería/Tribunal Primero Civil 263-2010.md
+- Jurisprudencia de casación (Sala Primera)/Civil - prescripción (renuncia)/Sala Primera de la Corte 510-2014.md
+- Jurisprudencia de casación (Sala Primera)/Civil - prescripción (renuncia)/Sala Primera de la Corte 548-2007.md
+- Jurisprudencia judicial (NexusPJ)/Civil - prescripción (renuncia)/Tribunal Primero Civil 81-2015.md
+(pausa de 2 minutos: document: sin conexión (timed out))
+- Jurisprudencia de casación (Sala Primera)/Civil - prescripción (renuncia)/Sala Primera de la Corte 754-2000.md
+- Jurisprudencia de casación (Sala Primera)/Civil - prescripción (renuncia)/Sala Primera de la Corte 1045-2009.md
+- Jurisprudencia de casación (Sala Primera)/Civil - prescripción (renuncia)/Sala Primera de la Corte 505-2010.md
+- Jurisprudencia judicial (NexusPJ)/Civil - prescripción (renuncia)/Tribunal Primero Civil 1337-2005.md
+- Jurisprudencia judicial (NexusPJ)/Civil - prescripción (renuncia)/Tribunal Segundo Civil Sección I 433-2001.md
+- Jurisprudencia de casación (Sala Primera)/Civil - prescripción (renuncia)/Sala Primera de la Corte 615-2010.md
+- Jurisprudencia judicial (NexusPJ)/Civil - prescripción (renuncia)/Tribunal Primero de Apelación Civil de San José 997-2022.md
+- Jurisprudencia judicial (NexusPJ)/Civil - prescripción (renuncia)/Tribunal Segundo Civil Sección II 264-2011.md
+- Jurisprudencia judicial (NexusPJ)/Civil - prescripción (renuncia)/Tribunal Primero de Apelación Civil de San José 994-2019.md
+- Jurisprudencia judicial (NexusPJ)/Civil - prescripción (renuncia)/Tribunal Primero Civil 1321-2003.md
+- Jurisprudencia judicial (NexusPJ)/Civil - prescripción (renuncia)/Tribunal Primero Civil 507-2011.md
+(pausa de 2 minutos: document: sin conexión (timed out))
+- Jurisprudencia judicial (NexusPJ)/Civil - prescripción (renuncia)/Tribunal Primero de Apelación Civil de San José 1205-2019.md
+- Jurisprudencia judicial (NexusPJ)/Civil - prescripción (renuncia)/Tribunal Segundo Civil Sección I 86-2001.md
+- Jurisprudencia de casación (Sala Primera)/Civil - prescripción (renuncia)/Sala Primera de la Corte 840-2009.md
+- Jurisprudencia judicial (NexusPJ)/Civil - prescripción (renuncia)/Tribunal Segundo Civil Sección I 293-2012.md
+- Jurisprudencia judicial (NexusPJ)/Civil - prescripción (renuncia)/Tribunal Primero de Apelación Civil de San José 618-2025.md
+(pausa de 2 minutos: document: sin conexión (timed out))
+- Jurisprudencia de casación (Sala Primera)/Civil - prescripción (renuncia)/Sala Primera de la Corte 861-2000.md
+- Jurisprudencia judicial (NexusPJ)/Civil - prescripción (renuncia)/Tribunal Primero de Apelación Civil de San José 1032-2023.md
+(salto «"prescripción negativa" AND renuncia» por fallo de red bajando documento)
+(salto «"poseedor de mala fe"» por: search: no devolvió datos (posible verificación del sitio))
+(salto «"posesión de mala fe" AND frutos» por: search: no devolvió datos (posible verificación del sitio))
+(salto «"letra de cambio" AND requisitos» por: search: no devolvió datos (posible verificación del sitio))
+(salto «"letra de cambio" AND aval» por: search: no devolvió datos (posible verificación del sitio))
+(salto «"título valor" AND "letra de cambio"» por: search: no devolvió datos (posible verificación del sitio))
+(salto «"actos de comercio"» por: search: no devolvió datos (posible verificación del sitio))
+(salto «"acto de comercio" AND mercantil» por: search: no devolvió datos (posible verificación del sitio))
 
-Sentencias nuevas: 40
-Fin: límite de la tanda
+Sentencias nuevas: 23
+Fin: el sitio no responde tras varios intentos: search: no devolvió datos (posible verificación del sitio)
