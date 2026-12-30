@@ -16,7 +16,7 @@ ratio: "Las normas de empleo público de la Ley 9635 prevalecen sobre las conven
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "RECONSIDERADO en parte por el C-173-2020, en cuanto al tiempo servido para anualidades, y por el C-075-2022. Moravia."
-reconsiderado_por: "C-173-2020"
+reconsiderado_por: "C-173-2020 (en parte)"
 ---
 # Dictamen C-031-2020
 

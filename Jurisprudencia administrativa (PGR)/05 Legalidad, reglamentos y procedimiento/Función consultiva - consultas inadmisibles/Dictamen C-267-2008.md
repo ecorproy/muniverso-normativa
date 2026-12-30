@@ -15,7 +15,7 @@ ratio: "No se conoce la consulta de Alajuela, por no precisar lo consultado; ind
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Aclarado por el C-138-2009 en cuanto a las donaciones a asociaciones de desarrollo."
-reconsiderado_por: "C-138-2009"
+aclarado_por: "C-138-2009"
 ---
 # Dictamen C-267-2008
 

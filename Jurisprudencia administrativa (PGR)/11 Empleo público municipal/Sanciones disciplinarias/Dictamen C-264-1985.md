@@ -16,7 +16,7 @@ ratio: "La suspensión disciplinaria de quien recibe sueldo mensual o quincenal 
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "RECONSIDERADO en parte por el C-070-1988. También trata las plazas congeladas de la Ley 6955."
-reconsiderado_por: "C-070-1988"
+reconsiderado_por: "C-070-1988 (en parte)"
 ---
 # Dictamen C-264-1985
 

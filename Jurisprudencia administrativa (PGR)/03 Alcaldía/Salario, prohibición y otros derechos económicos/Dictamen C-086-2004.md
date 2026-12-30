@@ -15,7 +15,7 @@ ratio: "El salario del Alcalde y las dietas se fijan una vez al año, con el pre
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reconsiderado en parte por el C-074-2006."
-reconsiderado_por: "C-074-2006"
+reconsiderado_por: "C-074-2006 (en parte)"
 ---
 # Dictamen C-086-2004
 

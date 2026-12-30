@@ -14,7 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Los acuerdos quedan firmes al aprobarse el acta o en la misma sesión; el nuevo Concejo aprueba el acta pendiente después de discutirla."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
-reconsiderado_por: "C-126-2025"
+reconsiderado_por: "C-126-2025 (en parte)"
 ---
 # Dictamen C-184-2010
 

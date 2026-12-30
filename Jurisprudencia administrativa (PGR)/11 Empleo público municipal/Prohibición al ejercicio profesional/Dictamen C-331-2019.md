@@ -16,7 +16,7 @@ ratio: "A los servidores sujetos a prohibición se les aplican los porcentajes d
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "RECONSIDERADO en parte por el C-065-2020, reiterado en el C-102-2020."
-reconsiderado_por: "C-065-2020"
+reconsiderado_por: "C-065-2020 (en parte)"
 ---
 # Dictamen C-331-2019
 

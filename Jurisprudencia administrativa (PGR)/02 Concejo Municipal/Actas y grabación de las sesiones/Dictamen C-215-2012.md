@@ -14,7 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Los regidores entrantes aprueban el acta del Concejo saliente después de discutirla; el suplente que participó aprueba la de su sesión."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
-reconsiderado_por: "C-126-2025"
+reconsiderado_por: "C-126-2025 (en parte)"
 ---
 # Dictamen C-215-2012
 

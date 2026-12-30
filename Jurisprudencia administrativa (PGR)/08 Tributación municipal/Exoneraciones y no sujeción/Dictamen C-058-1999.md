@@ -17,7 +17,7 @@ ratio: "Sostuvo que la ESPH perdió sus exenciones al transformarse en sociedad 
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "RECONSIDERADO en parte por el C-246-2001: la Ley 7789 no derogó la exención del artículo 4 de la Ley 5889."
-reconsiderado_por: "C-246-2001"
+reconsiderado_por: "C-246-2001 (en parte)"
 ---
 # Dictamen C-058-1999
 

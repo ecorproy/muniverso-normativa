@@ -15,7 +15,7 @@ ratio: "Un directivo del ICAFE queda sujeto a las prohibiciones del funcionario 
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Aclarado por el C-146-2006, según relata el C-028-2007."
-reconsiderado_por: "C-146-2006"
+aclarado_por: "C-146-2006"
 ---
 # Dictamen C-075-2006
 

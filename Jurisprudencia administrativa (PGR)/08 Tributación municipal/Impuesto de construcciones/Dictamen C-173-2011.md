@@ -15,7 +15,7 @@ ratio: "El Concejo no puede exonerar del impuesto de construcciones a una asocia
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reconsiderado por el C-029-2023 en cuanto al rango de la tarifa del impuesto de construcciones."
-reconsiderado_por: "C-029-2023"
+reconsiderado_por: "C-029-2023 (en parte)"
 ---
 # Dictamen C-173-2011
 

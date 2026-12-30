@@ -16,7 +16,7 @@ ratio: "La prohibición de las auditorías internas se paga con los porcentajes 
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "RECONSIDERADO en parte por el C-065-2020, sobre el cambio de grado académico, y por el C-173-2020 y el C-075-2022, sobre anualidades. Liberia."
-reconsiderado_por: "C-065-2020"
+reconsiderado_por: "C-065-2020 (en parte)"
 ---
 # Dictamen C-324-2019
 

@@ -15,7 +15,7 @@ ratio: "Si la municipalidad presta el tratamiento de desechos fija la tarifa; so
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reconsiderado en parte por el C-169-1999, en cuanto a la competencia de la ARESEP."
-reconsiderado_por: "C-169-1999"
+reconsiderado_por: "C-169-1999 (en parte)"
 ---
 # Dictamen C-100-1999
 

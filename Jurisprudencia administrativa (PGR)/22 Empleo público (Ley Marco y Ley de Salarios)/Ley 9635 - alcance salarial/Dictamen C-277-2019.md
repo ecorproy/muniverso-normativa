@@ -16,7 +16,7 @@ ratio: "La municipalidad debe aplicar la Ley 9635 en dedicación exclusiva, proh
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "RECONSIDERADO en parte por el C-065-2020, sobre la prohibición de quien cambia de grado académico. La Cruz."
-reconsiderado_por: "C-065-2020"
+reconsiderado_por: "C-065-2020 (en parte)"
 ---
 # Dictamen C-277-2019
 

@@ -14,7 +14,7 @@ ratio: "El INS debe pagar el aporte del 3 % para emergencias, porque su ley no l
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-30"
 clasificacion_duda: "Reconsiderado de oficio por el C-122-2021: la Ley 8653 derogó tácitamente ese aporte para el INS."
-reconsiderado_por: "C-122-2021"
+reconsiderado_por: "C-122-2021 (en parte)"
 ---
 # Dictamen C-009-2019
 

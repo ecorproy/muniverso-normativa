@@ -16,7 +16,7 @@ considerando_ratio: "Sin apartado de conclusiones"
 leyes_locales: "Ley 7165"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Sobre las cooperativas fue reconsiderado por el C-151-1993: no pagan patente si no ejercen actividad lucrativa."
-reconsiderado_por: "C-151-1993"
+reconsiderado_por: "C-151-1993 (en parte)"
 ---
 # Dictamen C-149-1991
 

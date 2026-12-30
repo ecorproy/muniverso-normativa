@@ -14,7 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "La Feria Nacional de las Frutas de Orotina es un festejo popular y se rige por la Ley 4286."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
-reconsiderado_por: "C-233-2011"
+aclarado_por: "C-233-2011"
 ---
 # Dictamen C-080-2010
 

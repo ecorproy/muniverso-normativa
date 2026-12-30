@@ -15,7 +15,7 @@ ratio: "El comité cantonal de deportes autoriza el uso de las instalaciones que
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reconsiderado en parte por el C-174-2001 en cuanto a su representación."
-reconsiderado_por: "C-174-2001"
+reconsiderado_por: "C-174-2001 (en parte)"
 norma_posterior: "La Ley 10626 (12 de diciembre de 2024) reformó los artículos del Código Municipal sobre los comités cantonales de deportes."
 ---
 # Dictamen C-108-1998

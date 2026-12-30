@@ -15,7 +15,7 @@ ratio: "Fija plazos de diez días, un mes y dos meses para que la SUPEN resuelva
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "RECONSIDERADO en parte por el C-217-2021 (conclusiones 1, 2 y 4): los plazos los regula el CONASSIF."
-reconsiderado_por: "C-217-2021"
+reconsiderado_por: "C-217-2021 (en parte)"
 marca_oficial: "Reconsiderado de oficio parcialmente"
 ---
 # Dictamen C-079-2014

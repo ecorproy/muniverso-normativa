@@ -16,7 +16,7 @@ ratio: "Los contratos de disponibilidad municipales se renuevan según las regla
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "RECONSIDERADO en parte por el C-276-2024: la disponibilidad no es un incentivo salarial. Limón."
-reconsiderado_por: "C-276-2024"
+reconsiderado_por: "C-276-2024 (en parte)"
 ---
 # Dictamen C-132-2024
 

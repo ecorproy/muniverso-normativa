@@ -16,7 +16,7 @@ ratio: "Sostuvo que el Alcalde tiene dos semanas de vacaciones al año, pero no 
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "RECONSIDERADO en parte por el C-284-2018: sí se le pagan al terminar. Orotina."
-reconsiderado_por: "C-284-2018"
+reconsiderado_por: "C-284-2018 (en parte)"
 ---
 # Dictamen C-150-2007
 

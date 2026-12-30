@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "La sociología es una profesión, pero no liberal, para efectos de la prohibición o la dedicación exclusiva."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-28"
-reconsiderado_por: "C-100-2017"
+reconsiderado_por: "C-100-2017 (en parte)"
 ---
 # Dictamen C-249-2014
 

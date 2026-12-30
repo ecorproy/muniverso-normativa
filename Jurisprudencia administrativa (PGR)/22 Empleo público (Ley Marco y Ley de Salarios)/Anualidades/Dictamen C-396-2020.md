@@ -16,7 +16,7 @@ ratio: "Reconoce para anualidades el tiempo servido en otras instituciones; sost
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "RECONSIDERADO en parte por el C-075-2022: al ascender, las acumuladas se calculan con el monto del nuevo puesto. Defensoría."
-reconsiderado_por: "C-075-2022"
+reconsiderado_por: "C-075-2022 (en parte)"
 ---
 # Dictamen C-396-2020
 

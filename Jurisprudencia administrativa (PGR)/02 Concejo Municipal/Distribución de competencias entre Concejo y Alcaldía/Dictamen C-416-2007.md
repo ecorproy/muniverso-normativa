@@ -14,7 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El auditor, el contador y la secretaría dependen del Concejo para su nombramiento y remoción, y del Alcalde para las directrices administrativas."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
-reconsiderado_por: "C-096-2008"
+reconsiderado_por: "C-096-2008 (en parte)"
 ---
 # Dictamen C-416-2007
 

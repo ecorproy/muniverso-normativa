@@ -14,7 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El Alcalde no puede disciplinar al vicealcalde primero; las faltas fuera de la competencia del Tribunal Supremo de Elecciones y la Contraloría las conoce el Concejo."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
-reconsiderado_por: "C-101-2025"
+reconsiderado_por: "C-101-2025 (en parte)"
 ---
 # Dictamen C-211-2012
 

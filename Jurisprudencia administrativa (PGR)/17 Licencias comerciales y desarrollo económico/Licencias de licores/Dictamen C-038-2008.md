@@ -15,7 +15,7 @@ ratio: "Si no consta que la patente era solo para mayoreo, la municipalidad no p
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Interpreta la Ley 10, derogada por la Ley 9047."
-reconsiderado_por: "C-160-2010"
+reconsiderado_por: "C-160-2010 (en parte)"
 ---
 # Dictamen C-038-2008
 

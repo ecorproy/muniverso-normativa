@@ -15,7 +15,7 @@ ratio: "El remate de una patente de licores no distingue entre nacional y extran
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reconsiderado en parte por el C-062-2007 y aclarado por el C-247-2004."
-reconsiderado_por: "C-062-2007"
+reconsiderado_por: "C-062-2007 (en parte)"
 norma_posterior: "La Ley 9047 (25 de junio de 2012) regula hoy la venta de bebidas con contenido alcohólico y derogó casi todos los artículos de la Ley 10, incluidos los de patentes y horarios."
 ---
 # Dictamen C-158-2004

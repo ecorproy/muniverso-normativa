@@ -15,7 +15,7 @@ ratio: "No se dictamina la nulidad de un nombramiento, porque quien abrió el pr
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reconsiderado de oficio en parte: el C-455-2006 y el C-457-2006 cambiaron el órgano competente, y luego el C-433-2008 volvió a cambiarlo."
-reconsiderado_por: "C-457-2006"
+reconsiderado_por: "C-457-2006 (en parte)"
 ---
 # Dictamen C-233-2005
 

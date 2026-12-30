@@ -15,7 +15,7 @@ ratio: "Los dictámenes vinculan a la Administración que consulta; para las dem
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reconsiderado de oficio en parte por el C-004-2021: el dictamen que pide la auditoría solo la vincula a ella y no a toda la institución."
-reconsiderado_por: "C-004-2021"
+reconsiderado_por: "C-004-2021 (en parte)"
 ---
 # Dictamen C-278-2020
 

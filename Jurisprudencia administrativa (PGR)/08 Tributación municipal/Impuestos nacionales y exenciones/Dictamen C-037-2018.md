@@ -16,7 +16,7 @@ ratio: "El concesionario de obra pública y sus subcontratistas están exentos d
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "Artículo 44 de la Ley 7762."
-reconsiderado_por: "C-285-2022"
+reconsiderado_por: "C-285-2022 (en parte)"
 ---
 # Dictamen C-037-2018
 

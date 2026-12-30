@@ -15,7 +15,7 @@ ratio: "El Alcalde tiene derecho a vacaciones, pero no a que se le paguen las no
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reconsiderado por el C-285-2011: sí procede pagarlas al terminar el cargo."
-reconsiderado_por: "C-285-2011"
+reconsiderado_por: "C-285-2011 (en parte)"
 ---
 # Dictamen C-169-2011
 

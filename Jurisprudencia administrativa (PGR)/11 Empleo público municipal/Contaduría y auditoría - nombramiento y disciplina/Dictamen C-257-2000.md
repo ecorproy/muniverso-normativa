@@ -15,7 +15,7 @@ ratio: "El auditor depende del Concejo y no es de confianza; sostuvo que tambié
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reconsiderado por el C-096-2008, en cuanto a las directrices del Alcalde."
-reconsiderado_por: "C-096-2008"
+reconsiderado_por: "C-096-2008 (en parte)"
 ---
 # Dictamen C-257-2000
 

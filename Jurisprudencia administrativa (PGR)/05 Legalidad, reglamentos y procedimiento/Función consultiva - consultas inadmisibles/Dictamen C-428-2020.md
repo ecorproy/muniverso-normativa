@@ -16,7 +16,7 @@ ratio: "Es inadmisible la consulta de auditoría que pretende revisar decisiones
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "CONAPE; anualidades. RECONSIDERADO en parte por el C-075-2022, en cuanto remite al C-396-2020."
-reconsiderado_por: "C-075-2022"
+reconsiderado_por: "C-075-2022 (en parte)"
 ---
 # Dictamen C-428-2020
 

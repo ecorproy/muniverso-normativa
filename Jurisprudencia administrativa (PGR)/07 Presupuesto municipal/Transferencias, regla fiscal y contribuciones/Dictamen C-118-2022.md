@@ -16,7 +16,7 @@ ratio: "La ESPH está sujeta a la regla fiscal, salvo en sus actividades en comp
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "RECONSIDERADO en parte por el C-019-2024."
-reconsiderado_por: "C-019-2024"
+reconsiderado_por: "C-019-2024 (en parte)"
 ---
 # Dictamen C-118-2022
 

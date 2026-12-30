@@ -15,7 +15,7 @@ ratio: "Sostuvo que al Alcalde no se le pagan vacaciones al terminar; el directo
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "En cuanto a las vacaciones fue reconsiderado de oficio en parte; ver el C-067-2012 y el C-284-2018, que lo relatan."
-reconsiderado_por: "C-285-2011"
+reconsiderado_por: "C-285-2011 (en parte)"
 ---
 # Dictamen C-184-2007
 

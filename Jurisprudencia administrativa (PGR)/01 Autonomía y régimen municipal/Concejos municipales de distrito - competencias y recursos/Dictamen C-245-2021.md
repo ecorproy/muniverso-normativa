@@ -15,7 +15,7 @@ ratio: "Sostuvo que los concejos municipales de distrito perciben de forma direc
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "RECONSIDERADO en parte por el C-159-2022: impuestos, patentes y multas ingresan al concejo de distrito solo si hay convenio con la municipalidad."
-reconsiderado_por: "C-159-2022"
+reconsiderado_por: "C-159-2022 (en parte)"
 marca_oficial: "Reconsiderado de oficio parcialmente"
 ---
 # Dictamen C-245-2021

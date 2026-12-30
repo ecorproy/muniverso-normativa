@@ -16,7 +16,7 @@ ratio: "En el traslado horizontal definitivo el servidor pasa a la institución 
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "RECONSIDERADO en parte por el C-075-2022, en cuanto remite al C-396-2020 sobre anualidades. Defensoría."
-reconsiderado_por: "C-075-2022"
+reconsiderado_por: "C-075-2022 (en parte)"
 ---
 # Dictamen C-468-2020
 

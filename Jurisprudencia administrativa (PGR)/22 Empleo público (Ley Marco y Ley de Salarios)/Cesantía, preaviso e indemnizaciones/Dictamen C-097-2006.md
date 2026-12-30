@@ -16,7 +16,7 @@ ratio: "Quien recibió cesantía no puede trabajar en otra institución pública
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "RECONSIDERADO en parte por el C-087-2007, que mantiene vigente el C-092-2001."
-reconsiderado_por: "C-087-2007"
+reconsiderado_por: "C-087-2007 (en parte)"
 ---
 # Dictamen C-097-2006
 

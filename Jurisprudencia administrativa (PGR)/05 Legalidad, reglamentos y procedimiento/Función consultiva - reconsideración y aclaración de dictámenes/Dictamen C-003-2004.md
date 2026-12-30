@@ -15,7 +15,7 @@ ratio: "No procede reconsiderar el C-190-2003: anular un acto favorable en vía 
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reconsiderado de oficio en parte por el C-444-2006, sobre el recurso extraordinario de revisión."
-reconsiderado_por: "C-444-2006"
+reconsiderado_por: "C-444-2006 (en parte)"
 ---
 # Dictamen C-003-2004
 

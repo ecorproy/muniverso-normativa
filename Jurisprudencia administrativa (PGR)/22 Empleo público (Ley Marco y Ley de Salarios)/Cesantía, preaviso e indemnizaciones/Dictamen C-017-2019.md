@@ -16,7 +16,7 @@ ratio: "Para la cesantía municipal se reconoce el tiempo servido en otras insti
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "RECONSIDERADO en parte de oficio por el C-160-2019, en cuanto al tiempo servido y las anualidades. Consulta de la Municipalidad de Escazú. Sobre el tope, ver C-085-2026."
-reconsiderado_por: "C-160-2019"
+reconsiderado_por: "C-160-2019 (en parte)"
 ---
 # Dictamen C-017-2019
 

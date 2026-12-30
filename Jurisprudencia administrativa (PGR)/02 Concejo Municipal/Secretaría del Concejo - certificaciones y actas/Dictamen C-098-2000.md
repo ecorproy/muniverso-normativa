@@ -15,7 +15,7 @@ ratio: "Sostuvo que las certificaciones municipales las emite la Secretaría del
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reconsiderado de oficio en parte por el C-234-2025."
-reconsiderado_por: "C-234-2025"
+reconsiderado_por: "C-234-2025 (en parte)"
 norma_posterior: "La Ley 10714 (7 de mayo de 2025) limitó las certificaciones de la secretaría a los asuntos propios del Concejo; ver C-234-2025 y C-083-2026."
 ---
 # Dictamen C-098-2000

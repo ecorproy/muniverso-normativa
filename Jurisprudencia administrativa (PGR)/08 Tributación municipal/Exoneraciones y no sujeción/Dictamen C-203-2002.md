@@ -15,7 +15,7 @@ ratio: "Las juntas de educación y administrativas conservan sus exenciones ante
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reconsiderado de oficio, en lo conducente, por el C-386-2003 en cuanto a la naturaleza de las juntas de educación. Solo menciona el Código Municipal de 1970, dentro de una cita del C-128-92."
-reconsiderado_por: "C-386-2003"
+reconsiderado_por: "C-386-2003 (en parte)"
 ---
 # Dictamen C-203-2002
 

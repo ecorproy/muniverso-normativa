@@ -14,7 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Las cooperativas no están sujetas a patente porque la ley les impide dedicarse a actividades lucrativas."
 considerando_ratio: "Conclusiones"
 leyes_locales: "Ley 5694 San José"
-reconsiderado_por: "C-153-1999"
+reconsiderado_por: "C-153-1999 (en parte)"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "Superado: el C-153-1999 lo reconsideró en lo conducente."
 ---

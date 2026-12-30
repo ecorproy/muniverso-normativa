@@ -15,7 +15,7 @@ ratio: "Cambiar el uso de una concesión requiere autorización motivada de la m
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "El extracto no trae conclusiones separadas. RECONSIDERADO en parte por el C-080-2026: no es obligatorio prevenir la corrección antes de iniciar la cancelación de una concesión."
-reconsiderado_por: "C-080-2026"
+reconsiderado_por: "C-080-2026 (en parte)"
 marca_oficial: "Reconsiderado parcialmente"
 ---
 # Dictamen C-303-2014

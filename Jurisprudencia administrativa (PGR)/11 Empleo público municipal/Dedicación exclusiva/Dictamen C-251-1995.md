@@ -14,7 +14,7 @@ ratio: "La dedicación exclusiva general y la de la Ley 6836 no pueden recibirse
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-29"
 clasificacion_duda: "Reconsidera en parte el C-028-95 y el C-256-87. El C-408-2008 lo reconsideró: la dedicación exclusiva sí es compatible."
-reconsiderado_por: "C-408-2008"
+reconsiderado_por: "C-408-2008 (en parte)"
 ---
 # Dictamen C-251-1995
 

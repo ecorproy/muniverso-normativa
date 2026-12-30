@@ -16,7 +16,7 @@ ratio: "Las anualidades reconocen todo el tiempo servido en el sector público, 
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "RECONSIDERADO en parte por el C-160-2019. Zarcero."
-reconsiderado_por: "C-160-2019"
+reconsiderado_por: "C-160-2019 (en parte)"
 ---
 # Dictamen C-314-2018
 

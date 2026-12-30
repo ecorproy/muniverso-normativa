@@ -16,7 +16,7 @@ ratio: "No pueden darse licencias de construcción en una urbanización cuyas á
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "Cartago. RECONSIDERADO en parte por el C-282-2016: el silencio positivo no se aplica en materia urbanística. Aclarado por el C-194-2017."
-reconsiderado_por: "C-282-2016"
+reconsiderado_por: "C-282-2016 (en parte)"
 ---
 # Dictamen C-279-2007
 

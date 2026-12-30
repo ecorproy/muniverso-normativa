@@ -15,7 +15,7 @@ ratio: "La municipalidad no puede reglamentar las leyes que le atribuyen declara
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Aclarado por el C-210-2022: puede regular su propio trámite, sin reglamentar la ley."
-reconsiderado_por: "C-210-2022"
+aclarado_por: "C-210-2022"
 ---
 # Dictamen C-179-2013
 

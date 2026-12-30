@@ -15,7 +15,7 @@ ratio: "Contra lo que dicta el órgano director caben recursos solo en los casos
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reconsiderada de oficio en parte por el C-261-2001 en cuanto a quién integra el órgano director."
-reconsiderado_por: "C-261-2001"
+reconsiderado_por: "C-261-2001 (en parte)"
 ---
 # Opinión jurídica OJ-047-2000
 

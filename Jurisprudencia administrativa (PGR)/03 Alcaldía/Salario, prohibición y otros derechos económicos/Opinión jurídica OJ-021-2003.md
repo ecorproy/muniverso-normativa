@@ -15,7 +15,7 @@ ratio: "El salario máximo que sirve de base al del Alcalde incluye anualidades,
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reconsiderado en parte por el C-074-2006."
-reconsiderado_por: "C-074-2006"
+reconsiderado_por: "C-074-2006 (en parte)"
 ---
 # Opinión jurídica OJ-021-2003
 

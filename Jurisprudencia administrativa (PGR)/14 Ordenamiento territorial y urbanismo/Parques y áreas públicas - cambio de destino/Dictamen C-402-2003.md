@@ -15,7 +15,7 @@ ratio: "Sostuvo que la Municipalidad de San José debe dar aseo y mantenimiento 
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reconsiderado en parte por el C-162-2004."
-reconsiderado_por: "C-162-2004"
+reconsiderado_por: "C-162-2004 (en parte)"
 ---
 # Dictamen C-402-2003
 

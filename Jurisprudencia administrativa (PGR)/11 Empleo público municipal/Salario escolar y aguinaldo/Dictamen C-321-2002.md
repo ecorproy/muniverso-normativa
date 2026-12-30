@@ -15,7 +15,7 @@ ratio: "El personal de la Junta de Educación de San José tiene derecho a salar
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reconsiderado de oficio en parte por el C-386-2003 en cuanto a la naturaleza de las juntas de educación."
-reconsiderado_por: "C-386-2003"
+reconsiderado_por: "C-386-2003 (en parte)"
 ---
 # Dictamen C-321-2002
 

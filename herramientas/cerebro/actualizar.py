@@ -24,13 +24,13 @@ for rel in archivos:
     fuente = rel.split('/')[0]; serie = '/'.join(rel.split('/')[1:-1])
     titulo = (meta.get('nombre') or meta.get('titulo') or f[:-3])[:500]
     head = ' | '.join(x for x in [titulo, meta.get('numero', ''), meta.get('materia', ''), meta.get('temas', ''), serie] if x)
+    # Dictamen reconsiderado, aclarado o adicionado: el estado dice por cuál, para que la búsqueda y la respuesta lo adviertan.
+    for verbo in ('adicionado', 'aclarado', 'reconsiderado'):
+        por = meta.get(verbo + '_por', '')
+        if por:
+            quien = re.sub(r'\s*\(en parte\)', '', por).strip()
+            meta['estado'] = verbo + (' en parte' if '(en parte)' in por else '') + (' por la ' if quien.startswith('O') else ' por el ') + quien
     # Jurisprudencia comparada: el texto suele estar en otro idioma. La ratio, el resultado y los descriptores de la ficha, en español, se indexan también.
-    # Dictamen reconsiderado: el estado dice cuál lo hizo, para que la búsqueda y la respuesta lo adviertan.
-    rec = meta.get('reconsiderado_por', '')
-    if rec:
-        parte = '(en parte)' in rec or 'parcial' in (meta.get('marca_oficial', '') + meta.get('estado', '')).lower()
-        quien = rec.replace('(en parte)', '').strip()
-        meta['estado'] = 'reconsiderado ' + ('en parte ' if parte else '') + ('por la ' if quien.startswith('O') else 'por el ') + quien
     ficha = '. '.join(meta[k].rstrip('.') for k in ('ratio', 'resultado', 'descriptores') if meta.get(k)) if fuente == 'Jurisprudencia comparada' else ''
     docs.write(json.dumps({'ruta': rel, 'fuente': fuente, 'serie': serie, 'titulo': titulo, 'numero': meta.get('numero', ''), 'fecha': meta.get('fecha', ''),
         'materia': (meta.get('materia') or meta.get('temas') or '')[:1000], 'municipalidad': meta.get('municipalidad') or meta.get('institucion') or meta.get('canton') or '',

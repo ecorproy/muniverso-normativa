@@ -15,7 +15,7 @@ ratio: "El Concejo resuelve la revisión extraordinaria; sostuvo que solo puede 
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reconsiderado en ese punto por el C-444-2006."
-reconsiderado_por: "C-444-2006"
+reconsiderado_por: "C-444-2006 (en parte)"
 ---
 # Dictamen C-238-2000
 

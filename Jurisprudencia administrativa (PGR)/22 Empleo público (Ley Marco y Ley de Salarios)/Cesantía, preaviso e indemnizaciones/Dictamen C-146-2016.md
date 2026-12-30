@@ -15,7 +15,7 @@ ratio: "El auxilio de cesantía parte de un mínimo de ocho años y puede amplia
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reconsiderado de oficio por el C-136-2017 en cuanto a la naturaleza del salario escolar, que es un componente salarial."
-reconsiderado_por: "C-136-2017"
+reconsiderado_por: "C-136-2017 (en parte)"
 ---
 # Dictamen C-146-2016
 

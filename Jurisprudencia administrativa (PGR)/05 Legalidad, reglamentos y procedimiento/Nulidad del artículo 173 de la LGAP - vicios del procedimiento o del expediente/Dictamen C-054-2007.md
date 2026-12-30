@@ -15,7 +15,7 @@ ratio: "No se dictamina la nulidad de dos visados de Liberia: no hubo procedimie
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Adicionado por el C-194-2007."
-reconsiderado_por: "C-194-2007"
+adicionado_por: "C-194-2007"
 ---
 # Dictamen C-054-2007
 

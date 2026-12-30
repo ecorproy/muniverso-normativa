@@ -15,7 +15,7 @@ ratio: "El Concejo, sus comisiones y los concejos de distrito solo sesionan virt
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "RECONSIDERADO en parte por el C-278-2024: con la Ley 10.458, el Concejo puede sesionar virtualmente de forma excepcional, por acuerdo motivado y mayoría calificada."
-reconsiderado_por: "C-278-2024"
+reconsiderado_por: "C-278-2024 (en parte)"
 marca_oficial: "Reconsiderado parcialmente"
 ---
 # Dictamen C-054-2024

@@ -15,7 +15,7 @@ ratio: "El Alcalde y los vicealcaldes no reciben salario escolar, y su régimen 
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "SINALEVI lo marca como reconsiderado de oficio en parte; lo hizo el C-136-2017, según relata el C-249-2018 (salario escolar como componente salarial)."
-reconsiderado_por: "C-136-2017"
+reconsiderado_por: "C-136-2017 (en parte)"
 ---
 # Dictamen C-163-2011
 

@@ -16,7 +16,7 @@ ratio: "La jornada extraordinaria de quien trabaja de nueve de la noche a seis d
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "RECONSIDERADO en parte por el C-176-2024, en cuanto a la competencia consultiva del Ministerio de Trabajo. Asamblea Legislativa."
-reconsiderado_por: "C-176-2024"
+reconsiderado_por: "C-176-2024 (en parte)"
 ---
 # Dictamen C-186-2022
 

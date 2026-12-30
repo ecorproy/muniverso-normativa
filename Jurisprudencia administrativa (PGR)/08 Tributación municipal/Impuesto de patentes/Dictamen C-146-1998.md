@@ -17,7 +17,7 @@ ratio: "La ESPH debe pagar el impuesto de patentes en Poás, porque realiza una 
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "RECONSIDERADO en parte por el C-246-2001: la Ley 7789 no derogó la exención del artículo 4 de la Ley 5889. Sobre patentes, ver C-046-2010 y C-294-2018."
-reconsiderado_por: "C-246-2001"
+reconsiderado_por: "C-246-2001 (en parte)"
 ---
 # Dictamen C-146-1998
 

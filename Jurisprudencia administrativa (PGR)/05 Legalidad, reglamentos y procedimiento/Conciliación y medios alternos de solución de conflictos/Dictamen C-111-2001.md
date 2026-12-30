@@ -15,7 +15,7 @@ ratio: "La municipalidad puede arbitrar cómo se calcula el canon de zona marít
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reconsiderado en parte por el C-225-2004, en cuanto a las multas."
-reconsiderado_por: "C-225-2004"
+reconsiderado_por: "C-225-2004 (en parte)"
 ---
 # Dictamen C-111-2001
 

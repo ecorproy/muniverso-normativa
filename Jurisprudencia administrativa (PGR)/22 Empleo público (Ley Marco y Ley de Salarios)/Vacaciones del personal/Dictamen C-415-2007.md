@@ -15,7 +15,7 @@ ratio: "Las vacaciones deben disfrutarse completas y no acumularse, salvo excepc
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Adicionado por el C-209-2015."
-reconsiderado_por: "C-209-2015"
+adicionado_por: "C-209-2015"
 ---
 # Dictamen C-415-2007
 

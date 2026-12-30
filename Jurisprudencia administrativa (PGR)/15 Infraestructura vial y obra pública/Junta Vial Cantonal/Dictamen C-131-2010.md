@@ -15,7 +15,7 @@ ratio: "La municipalidad, y no la Junta Vial, administra el impuesto a los combu
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reconsiderado de oficio en sus conclusiones b) y c) por la OJ-093-2017."
-reconsiderado_por: "OJ-093-2017"
+reconsiderado_por: "OJ-093-2017 (en parte)"
 ---
 # Dictamen C-131-2010
 

@@ -16,7 +16,7 @@ ratio: "Sostuvo que las zonas procesadoras de exportación no pagan el impuesto 
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "RECONSIDERADO en parte por el C-141-1989: las zonas procesadoras también lo pagan. Ley 6695, anterior a la Ley 7210."
-reconsiderado_por: "C-141-1989"
+reconsiderado_por: "C-141-1989 (en parte)"
 ---
 # Dictamen C-085-1989
 

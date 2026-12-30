@@ -16,7 +16,7 @@ ratio: "Sostuvo que el vicealcalde primero tiene vacaciones y no está sujeto a 
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "RECONSIDERADO en parte por el C-101-2025: el vicealcalde primero está subordinado al Alcalde. Jiménez. La sucesión del cargo es materia del TSE."
-reconsiderado_por: "C-101-2025"
+reconsiderado_por: "C-101-2025 (en parte)"
 ---
 # Dictamen C-208-2011
 

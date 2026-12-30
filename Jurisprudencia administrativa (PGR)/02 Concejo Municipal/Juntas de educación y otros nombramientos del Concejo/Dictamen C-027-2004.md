@@ -15,7 +15,7 @@ ratio: "Sostuvo que el Concejo nombra directamente las juntas de educación y qu
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reconsiderado de oficio en parte por el C-182-2021."
-reconsiderado_por: "C-182-2021"
+reconsiderado_por: "C-182-2021 (en parte)"
 norma_posterior: "La Ley 10806 (13 de noviembre de 2025) reformó el artículo 13 inciso g) del Código Municipal y remite al procedimiento de la Ley 10631, cuyo artículo 5 mantiene el nombramiento con base en las ternas de los centros educativos (OJ-083-2025, OJ-164-2025)."
 ---
 # Dictamen C-027-2004

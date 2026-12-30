@@ -16,7 +16,7 @@ ratio: "La rectoría del MIDEPLAN en empleo público no eliminó la función ase
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "RECONSIDERADO en parte por el C-176-2024. Alvarado. El título III de la Ley 9635 se aplica a las municipalidades."
-reconsiderado_por: "C-176-2024"
+reconsiderado_por: "C-176-2024 (en parte)"
 ---
 # Dictamen C-190-2019
 

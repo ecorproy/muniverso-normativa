@@ -16,7 +16,7 @@ ratio: "La Municipalidad de Esparza no autoriza obras ni actividades en terrenos
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "RECONSIDERADO en parte por el C-047-2026: los terrenos sometidos voluntariamente siguen siendo privados, y admite la competencia municipal en áreas públicas con permiso de uso."
-reconsiderado_por: "C-047-2026"
+reconsiderado_por: "C-047-2026 (en parte)"
 ---
 # Dictamen C-346-2015
 

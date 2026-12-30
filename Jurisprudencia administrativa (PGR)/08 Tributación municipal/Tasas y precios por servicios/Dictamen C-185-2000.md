@@ -15,7 +15,7 @@ ratio: "La municipalidad no puede crear una tasa para asfaltar calles, porque es
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "RECONSIDERADO en parte por el C-280-2000: sí puede fijar una tasa por el alcantarillado pluvial."
-reconsiderado_por: "C-280-2000"
+reconsiderado_por: "C-280-2000 (en parte)"
 ---
 # Dictamen C-185-2000
 

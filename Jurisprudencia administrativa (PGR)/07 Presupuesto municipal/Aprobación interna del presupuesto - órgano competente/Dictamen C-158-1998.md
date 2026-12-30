@@ -15,7 +15,7 @@ ratio: "Sostuvo que el presupuesto del Sistema de Emergencias 9-1-1 lo aprobaba 
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "RECONSIDERADO en parte por el C-099-2020: la aprobación corresponde a la Comisión Coordinadora."
-reconsiderado_por: "C-099-2020"
+reconsiderado_por: "C-099-2020 (en parte)"
 ---
 # Dictamen C-158-1998
 

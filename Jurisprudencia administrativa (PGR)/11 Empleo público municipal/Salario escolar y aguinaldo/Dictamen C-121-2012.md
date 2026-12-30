@@ -15,7 +15,7 @@ ratio: "El salario escolar municipal requiere reglamentarse y no se aplica al Al
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "SINALEVI lo marca como reconsiderado de oficio en parte; lo hizo el C-136-2017, según relata el C-249-2018 (salario escolar como componente salarial). Comparar con el C-285-2018."
-reconsiderado_por: "C-136-2017"
+reconsiderado_por: "C-136-2017 (en parte)"
 ---
 # Dictamen C-121-2012
 

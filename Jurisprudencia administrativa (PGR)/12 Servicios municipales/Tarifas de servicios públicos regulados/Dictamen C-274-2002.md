@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El transporte de estudiantes que contrata el Ministerio se paga según la oferta adjudicada, no por tarifa de la ARESEP."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-29"
-reconsiderado_por: "C-231-2005"
+reconsiderado_por: "C-231-2005 (en parte)"
 ---
 # Dictamen C-274-2002
 

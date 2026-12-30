@@ -15,7 +15,7 @@ ratio: "Los dictámenes de la Procuraduría vinculan a la Administración consul
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "RECONSIDERADO en parte por el C-004-2021: los pedidos por la auditoría interna solo vinculan a la auditoría."
-reconsiderado_por: "C-004-2021"
+reconsiderado_por: "C-004-2021 (en parte)"
 marca_oficial: "Reconsiderado de oficio parcialmente"
 ---
 # Dictamen C-251-2019
