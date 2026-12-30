@@ -5,11 +5,17 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 0 · actualizado 2026-12-30
+Total: 1 · actualizado 2026-12-30
+
+### Veto municipal (1)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Expediente |
+|---|---|---|---|---|
+| [TCA Sección III 387-2012 - fallo del 26-9-2012](Veto%20municipal/TCA%20Sección%20III%20387-2012%20-%20fallo%20del%2026-9-2012.md) | 2012-09-26 | Abangares | Con lugar (se acoge) | 120045481027CA |
 
 ## Sentencias ordenadas por ratio decidendi
 
-2599 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
+2603 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
 
 ### Acceso a la información pública (2)
 
@@ -496,7 +502,7 @@ Total: 0 · actualizado 2026-12-30
 | [TCA Sección III 604-2002](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20III%20604-2002.md) | 2002-06-21 | Curridabat | Rechazo de plano | El Concejo ya había rechazado los recursos por extemporáneos: procedía la apelación por inadmisión y no la per saltum. |
 | [TCA Sección I 383-2002](Apelación%20per%20saltum%20-%20requisitos/TCA%20Sección%20I%20383-2002.md) | 2002-04-10 | San José | Rechazo de plano | No hay acuerdo del Concejo ni recurso pendiente de resolver: el per saltum no procede. |
 
-### Apelación por inadmisión - procedencia (149)
+### Apelación por inadmisión - procedencia (150)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -526,6 +532,7 @@ Total: 0 · actualizado 2026-12-30
 | [TCA Sección III 271-2012](Apelación%20por%20inadmisión%20-%20procedencia/TCA%20Sección%20III%20271-2012.md) | 2012-06-29 | San Rafael | Con lugar | La apelación se presentó en tiempo y forma contra un acto recurrible: denegarla fue ilegal y debe admitirse. |
 | [TCA Sección III 91-2012](Apelación%20por%20inadmisión%20-%20procedencia/TCA%20Sección%20III%2091-2012.md) | 2012-03-02 | Bagaces | Con lugar | La apelación se presentó en tiempo y forma contra un acto recurrible: denegarla fue ilegal y debe admitirse. |
 | [TCA Sección III 83-2012](Apelación%20por%20inadmisión%20-%20procedencia/TCA%20Sección%20III%2083-2012.md) | 2012-02-23 | Santa Bárbara | Con lugar | La apelación se presentó en tiempo y forma contra un acto recurrible: denegarla fue ilegal y debe admitirse. |
+| [TCA Sección III 21-2012 - fallo del 27-1-2012](Apelación%20por%20inadmisión%20-%20procedencia/TCA%20Sección%20III%2021-2012%20-%20fallo%20del%2027-1-2012.md) | 2012-01-27 | La Cruz | Con lugar | Procede la apelación por inadmisión contra el alcalde que rechaza una apelación presentada en tiempo contra su resolución; el Tribunal admite el recurso para conocerlo por el fondo. |
 | [TCA Sección III 14-2012](Apelación%20por%20inadmisión%20-%20procedencia/TCA%20Sección%20III%2014-2012.md) | 2012-01-20 | Tibás | Con lugar | La apelación se presentó en tiempo y forma contra un acto recurrible: denegarla fue ilegal y debe admitirse. |
 | [TCA Sección III 11-2012](Apelación%20por%20inadmisión%20-%20procedencia/TCA%20Sección%20III%2011-2012.md) | 2012-01-20 | San Rafael | Con lugar | La apelación se presentó en tiempo y forma contra un acto recurrible: denegarla fue ilegal y debe admitirse. |
 | [TCA Sección III 499-2011](Apelación%20por%20inadmisión%20-%20procedencia/TCA%20Sección%20III%20499-2011.md) | 2011-12-16 | San José | Rechazo de plano | El acto es de un órgano subordinado: la apelación por inadmisión la resuelve su superior municipal, no el Tribunal. |
@@ -1297,7 +1304,7 @@ Total: 0 · actualizado 2026-12-30
 | [TCA Sección III 5070-1996](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%205070-1996.md) | 1996-03-21 | Puntarenas | Sin lugar | El aumento del alquiler del mercado se rige por un procedimiento especial y no admite apelación ante el jerarca impropio. |
 | [TCA Sección III 5068-1996](Competencia%20del%20jerarca%20impropio%20-%20otras%20materias%20y%20límites%20del%20control/TCA%20Sección%20III%205068-1996.md) | 1996-03-21 | Puntarenas | Sin lugar | El aumento del alquiler del mercado se rige por un procedimiento especial y no admite apelación ante el jerarca impropio. |
 
-### Competencia del jerarca impropio - reclamos de daños (38)
+### Competencia del jerarca impropio - reclamos de daños (39)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -1319,6 +1326,7 @@ Total: 0 · actualizado 2026-12-30
 | [TCA Sección III 389-2017](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%20389-2017.md) | 2017-09-29 | Puriscal | Inadmisible | El cobro municipal por daños a la vía pública es una discusión de responsabilidad civil, que corresponde a la sede judicial. |
 | [TCA Sección III 159-2017](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%20159-2017.md) | 2017-04-24 | Alajuela | Inadmisible | El reclamo de daños y perjuicios es materia civil de hacienda: no requiere agotar la vía ante el jerarca impropio. |
 | [TCA Sección III 156-2017](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%20156-2017.md) | 2017-04-24 | San José | Mal elevado o mal admitido | El reclamo de daños y perjuicios es materia civil de hacienda: no requiere agotar la vía ante el jerarca impropio. |
+| [TCA Sección III 111-2017 - fallo del 27-3-2017](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%20111-2017%20-%20fallo%20del%2027-3-2017.md) | 2017-03-27 | Alajuela | Mal elevado | El jerarca impropio no conoce reclamos de daños contra la municipalidad: esa pretensión va a la vía judicial y no exige agotar la vía administrativa ante él. |
 | [TCA Sección III 94-2017](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%2094-2017.md) | 2017-03-13 | Santo Domingo | Inadmisible | El reclamo de daños y perjuicios es materia civil de hacienda: no requiere agotar la vía ante el jerarca impropio. |
 | [TCA Sección III 456-2016](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%20456-2016.md) | 2016-10-21 | San José | Mal elevado o mal admitido | El reclamo de daños contra la Municipalidad no se decide en la jerarquía impropia: corresponde a los tribunales. |
 | [TCA Sección III 194-2016](Competencia%20del%20jerarca%20impropio%20-%20reclamos%20de%20daños/TCA%20Sección%20III%20194-2016.md) | 2016-05-25 | Pérez Zeledón | Inadmisible | El reclamo de daños y perjuicios no se discute ante el jerarca impropio. |
@@ -1645,7 +1653,7 @@ Total: 0 · actualizado 2026-12-30
 | [TCA Sección III 199-2003](Debido%20proceso%20en%20sede%20municipal/TCA%20Sección%20III%20199-2003.md) | 2003-07-04 | La Unión | Con lugar: anula lo impugnado | La destitución de los delegados debe notificarse en persona a cada afectado antes de admitir la apelación. |
 | [TCA Sección III 931-2001](Debido%20proceso%20en%20sede%20municipal/TCA%20Sección%20III%20931-2001.md) | 2001-11-08 | Belén | Sin lugar | El acuerdo que abre el procedimiento para revocar el permiso es válido porque indicó los hechos que lo motivan. |
 
-### Desistimiento, falta de interés actual y archivo (141)
+### Desistimiento, falta de interés actual y archivo (142)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
@@ -1775,6 +1783,7 @@ Total: 0 · actualizado 2026-12-30
 | [TCA Sección III 1435-2010](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20III%201435-2010.md) | 2010-04-22 | San Ramón | Archivo o rechazo por falta de interés actual | La Municipalidad ya corrigió la denegatoria y la apelación se tramita en otro expediente: no hay interés actual. |
 | [TCA Sección III 1434-2010](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20III%201434-2010.md) | 2010-04-22 | San Ramón | Archivo o rechazo por falta de interés actual | La Municipalidad ya corrigió la denegatoria y la apelación se tramita en otro expediente: no hay interés actual. |
 | [TCA Sección III 584-2010](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20III%20584-2010.md) | 2010-02-18 | Curridabat | Sin lugar | El veto cuya tramitación se negaba ya fue resuelto; de todos modos, el Concejo debe elevar siempre el veto que rechaza. |
+| [TCA Sección I 355-2009 - fallo del 5-8-2009](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20I%20355-2009%20-%20fallo%20del%205-8-2009.md) | 2009-08-05 | San José | Se devuelve el expediente | Si la municipalidad envía dos veces la misma apelación y se abren dos expedientes, uno se devuelve a la oficina de origen. |
 | [TCA Sección I 30-2009](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20I%2030-2009.md) | 2009-01-27 | Nicoya | Sin lugar | La principal afectada se conformó con lo resuelto: el veto carece de interés actual. |
 | [TCA Sección II 10-2008](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20II%2010-2008.md) | 2008-01-17 |  | Archivo o rechazo por falta de interés actual | El órgano ya corrigió su decisión y dio trámite a la apelación: no hay interés actual. |
 | [TCA Sección II 351-2007](Desistimiento,%20falta%20de%20interés%20actual%20y%20archivo/TCA%20Sección%20II%20351-2007.md) | 2007-08-03 | Oreamuno | Desistimiento acogido | El nuevo alcalde desistió del veto: el Tribunal lo acepta y termina el asunto. |
@@ -2879,6 +2888,12 @@ Total: 0 · actualizado 2026-12-30
 | [TCA Sección III 2682-2010](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%202682-2010.md) | 2010-07-22 | San Rafael | Sin lugar | El Concejo no está obligado a aprobar el plan regulador porque ya hubo audiencia pública y visto bueno del INVU. |
 | [TCA Sección III 574-2009](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20574-2009.md) | 2009-03-27 | Tibás | Sin lugar | El certificado de uso de suelo no cambia la zona residencial: el comercio es incompatible con ella mientras no se siga el procedimiento. |
 | [TCA Sección III 529-2009](Uso%20del%20suelo,%20planes%20reguladores%20y%20construcciones/TCA%20Sección%20III%20529-2009.md) | 2009-03-20 | Desamparados | Sin lugar | El permiso de 1999 para un parqueo no autoriza a levantar otra obra contra las normas urbanísticas vigentes al pedirla. |
+
+### Veto municipal (1)
+
+| Sentencia | Fecha | Municipalidad | Resultado | Ratio |
+|---|---|---|---|---|
+| [TCA Sección III 387-2012 - fallo del 26-9-2012](Veto%20municipal/TCA%20Sección%20III%20387-2012%20-%20fallo%20del%2026-9-2012.md) | 2012-09-26 | Abangares | Con lugar (se acoge el veto) | Un reglamento municipal no puede crear recursos distintos de los del Código Municipal: lo que resuelve el Alcalde se apela ante el Tribunal, no ante el Concejo. |
 
 ### Veto municipal - audiencia a los terceros interesados (6)
 
