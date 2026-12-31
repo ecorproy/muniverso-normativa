@@ -14,6 +14,7 @@ ratio: "Los asesores legales de la Imprenta Nacional no tienen derecho al 15 % q
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-30"
 clasificacion_duda: "En igual sentido, C-271-2007. El C-029-2019 no entró a reconsiderarlo porque el tema estaba en los tribunales."
+adicionado_por: "C-264-2012"
 ---
 # Dictamen C-333-2009
 

@@ -7,6 +7,7 @@ institucion: "Consejo Nacional de Producción"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=6297&param2=0"
 descargado: "2026-12-27"
+aclarado_por: "C-179-1999"
 ---
 # Dictamen C-160-1999
 

@@ -14,7 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "La publicación electrónica de La Gaceta equivale a la impresa si se garantizan su autenticidad, integridad y conservación."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
-clasificacion_duda: "Reconsidera el C-273-2005, que exigía el medio impreso y no está en el acervo."
+clasificacion_duda: "Reconsidera el C-273-2005, que exigía el medio impreso."
 ---
 # Dictamen C-168-2010
 
