@@ -14,6 +14,11 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1153007"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "La letra puede firmarse incompleta y llenarse después según lo acordado; al deudor le toca probar que se llenó contra ese acuerdo."
+considerando_ratio: "IV y X"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 670, 727, 745, 759 y 795. También admite que la letra garantice el pago del precio de una venta."
 ---
 # Resolución N.° 222-2023 — Tribunal de Apelación Civil y Trabajo Alajuela Sede Alajuela Materia Civil
 

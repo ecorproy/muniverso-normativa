@@ -9,11 +9,16 @@ expediente: "950006040182CI"
 clase: "Proceso abreviado"
 resultado: "De Fondo"
 redactor: "Román Solís Zelaya"
-materia: "Comercial (letra de cambio)"
+materia: "Comercial - sociedades y aumento de capital"
 descriptores: "Principio de congruencia, Error de hecho, Error de derecho, Recurso de casación, Sociedad anónima, Mandato especial, Sociedades, Letra de cambio, Exención en costas"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-214921"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar en parte"
+ratio: "El aumento de capital puede pagarse con letras de cambio, y no se anula porque el acta omita sus requisitos: el defecto debe probarse en la letra misma."
+considerando_ratio: "XIV a XVI"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 18, 30, 32, 727, 728 y 731. También mantiene la nulidad de otra asamblea por falta de quórum y explica cuándo cabe revisar las costas en casación (XII y XIX)."
 ---
 # Resolución N.° 671-2002 — Sala Primera de la Corte
 

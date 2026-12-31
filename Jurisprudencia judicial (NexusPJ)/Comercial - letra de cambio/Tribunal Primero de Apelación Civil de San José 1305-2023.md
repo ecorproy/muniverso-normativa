@@ -14,6 +14,11 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1187360"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "La firma de la letra se presume auténtica: quien la niega debe probarlo al oponerse, y no en segunda instancia."
+considerando_ratio: "IV y VI"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 733. Código Procesal Civil, artículos 41.1 y 67.2."
 ---
 # Resolución N.° 1305-2023 — Tribunal Primero de Apelación Civil de San José
 

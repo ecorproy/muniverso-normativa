@@ -14,6 +14,11 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1286456"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Tramitar la oposición por escrito, sin audiencia oral, no causa indefensión si la parte pudo responder y no reclamó a tiempo; el defecto formal de la letra no impide el cobro monitorio."
+considerando_ratio: "IV y V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código Procesal Civil, artículos 33.1, 58.3 y 65.5. Código de Comercio, artículo 727. El lugar de pago no exige indicar una cuenta bancaria."
 ---
 # Resolución N.° 448-2025 — Tribunal Primero de Apelación Civil de San José
 

@@ -14,6 +14,11 @@ descriptores: "Letra de cambio, Prescripción"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1094046"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "El acto que interrumpe la prescripción contra un deudor solidario la interrumpe contra los demás, aunque se les notifique después de vencido el plazo."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 977 y 978. No se aplica el artículo 30.5 del Código Procesal Civil, que trata de plazos judiciales."
 ---
 # Resolución N.° 152-2022 — Tribunal de Apelación Civil y Trabajo Cartago Sede Cartago Materia Civil
 

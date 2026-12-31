@@ -14,6 +14,11 @@ descriptores: "Letra de cambio, Aval"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1115254"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "El avalista responde por una obligación propia: no puede invocar las defensas personales del avalado, aunque a este se le haya rechazado el cobro."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 757. Solo lo liberan los vicios de forma del título y sus propias defensas. Cita el voto 312-2014."
 ---
 # Resolución N.° 1245-2022 — Tribunal Primero de Apelación Civil de San José
 

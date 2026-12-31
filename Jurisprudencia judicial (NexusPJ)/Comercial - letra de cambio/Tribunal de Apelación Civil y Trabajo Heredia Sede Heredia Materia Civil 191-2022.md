@@ -14,6 +14,11 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1081197"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar en parte"
+ratio: "Si la letra fija un interés sin decir de qué tipo es, vale como corriente hasta el vencimiento y como moratorio desde entonces."
+considerando_ratio: "VIII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 496, 497, 498 y 731. Solo se revocó la condena en costas. Código Procesal Civil, artículo 73.2."
 ---
 # Resolución N.° 191-2022 — Tribunal de Apelación Civil y Trabajo Heredia Sede Heredia Materia Civil
 

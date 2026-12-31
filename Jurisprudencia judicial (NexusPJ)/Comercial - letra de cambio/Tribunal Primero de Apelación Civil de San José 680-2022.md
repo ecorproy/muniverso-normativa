@@ -14,6 +14,11 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1099861"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "La letra pactada en cuotas deja de valer como tal, y la prescripción de cuatro años corre desde la primera cuota que se dejó de pagar."
+considerando_ratio: "IV y V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 420, 727, 969, 977 y 984. Declara prescrita la deuda. No aplica la nulidad del artículo 758: la trata como un préstamo mercantil."
 ---
 # Resolución N.° 680-2022 — Tribunal Primero de Apelación Civil de San José
 

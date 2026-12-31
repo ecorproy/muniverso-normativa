@@ -334,7 +334,8 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Civil - prescripción (renuncia): 2
 - Civil - prescripción extintiva: 4
 - Civil - usucapión y reivindicación: 6
-- Comercial - letra de cambio: 1
+- Comercial - letra de cambio: 0
+- Comercial - sociedades y aumento de capital: 1
 - Competencia del jerarca impropio - conflicto entre jerarcas impropios: 20
 - Competencia del jerarca impropio - materia laboral: 21
 - Competencia del jerarca impropio - otras materias y límites del control: 6
