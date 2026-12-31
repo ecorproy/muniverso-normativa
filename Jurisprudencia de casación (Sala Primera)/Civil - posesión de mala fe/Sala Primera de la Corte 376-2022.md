@@ -14,6 +14,11 @@ descriptores: "Excepción, Debido proceso, Posesión, Ejecución de sentencia, M
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-1075294"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Las mejoras necesarias se pagan al poseedor sin importar su buena o mala fe, y el dueño que reclama frutos debe probar que el inmueble podía producirlos."
+considerando_ratio: "V y VII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código Civil, artículos 328, 329 y 330."
 ---
 # Resolución N.° 376-2022 — Sala Primera de la Corte
 

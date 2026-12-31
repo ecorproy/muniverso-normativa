@@ -14,6 +14,11 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-1157342"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "El poseedor declarado de buena fe conserva el pago de lo construido y el derecho de retención, y quien reivindica debe prever esa compensación."
+considerando_ratio: "IX"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código Civil, artículos 285 y 328."
 ---
 # Resolución N.° 690-2023 — Sala Primera de la Corte
 

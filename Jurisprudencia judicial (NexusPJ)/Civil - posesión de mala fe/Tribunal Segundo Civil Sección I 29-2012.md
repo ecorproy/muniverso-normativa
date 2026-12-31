@@ -14,6 +14,11 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-535490"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "A quien reivindica le toca probar la mala fe del poseedor para cobrar daños; heredar o recibir en donación el terreno sin conocer el problema indica buena fe."
+considerando_ratio: "VI"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código Civil, artículos 285, 286, 324, 325, 329 y 333. Las construcciones no se pagaron, porque no se pidió la accesión."
 ---
 # Resolución N.° 29-2012 — Tribunal Segundo Civil Sección I
 

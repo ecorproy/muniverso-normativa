@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**32.475 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**32.496 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -16,8 +16,8 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
 | **Jurisprudencia contencioso administrativa (TCA)/** | 2.603 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia constitucional (Sala Constitucional)/** | 1.500 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
-| **Jurisprudencia de casación (Sala Primera)/** | 278 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
-| **Jurisprudencia judicial (NexusPJ)/** | 819 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia de casación (Sala Primera)/** | 289 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia judicial (NexusPJ)/** | 829 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». |
 | **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
 | **Jurisprudencia penal juvenil (Tribunal de Apelación)/** | 1 | Una sentencia reunida para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
@@ -76,16 +76,16 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 ### Jurisprudencia administrativa (PGR)
 
 - 01 Autonomía y régimen municipal: 92
-- 02 Concejo Municipal: 301
+- 02 Concejo Municipal: 302
 - 03 Alcaldía: 145
-- 04 Organización administrativa: 565
-- 05 Legalidad, reglamentos y procedimiento: 3198
+- 04 Organización administrativa: 571
+- 05 Legalidad, reglamentos y procedimiento: 3272
 - 06 Planificación y participación ciudadana: 8
 - 07 Presupuesto municipal: 221
 - 08 Tributación municipal: 582
-- 09 Contabilidad, tesorería y patrimonio: 229
+- 09 Contabilidad, tesorería y patrimonio: 234
 - 10 Contratación pública: 71
-- 11 Empleo público municipal: 826
+- 11 Empleo público municipal: 827
 - 12 Servicios municipales: 96
 - 13 Gestión ambiental: 53
 - 14 Ordenamiento territorial y urbanismo: 400
@@ -93,11 +93,11 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - 16 Catastro, valoración y bienes inmuebles: 90
 - 17 Licencias comerciales y desarrollo económico: 218
 - 18 Seguridad y gestión del riesgo: 161
-- 19 Desarrollo social, cultura y deporte: 287
-- 20 Control interno, probidad y transparencia: 178
+- 19 Desarrollo social, cultura y deporte: 288
+- 20 Control interno, probidad y transparencia: 180
 - 21 Gobierno digital y gestión documental: 25
-- 22 Empleo público (Ley Marco y Ley de Salarios): 538
-- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 226
+- 22 Empleo público (Ley Marco y Ley de Salarios): 540
+- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 229
 - 24 Ley 7789 (Empresa de Servicios Públicos de Heredia): 0
 - 25 Sector eléctrico: 18
 
@@ -330,10 +330,10 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Calles y caminos públicos: 1
 - Civil - accesión: 22
 - Civil - medianería: 0
-- Civil - posesión de mala fe: 4
+- Civil - posesión de mala fe: 8
 - Civil - prescripción (renuncia): 2
 - Civil - prescripción extintiva: 4
-- Civil - usucapión y reivindicación: 4
+- Civil - usucapión y reivindicación: 6
 - Competencia del jerarca impropio - conflicto entre jerarcas impropios: 20
 - Competencia del jerarca impropio - materia laboral: 21
 - Competencia del jerarca impropio - otras materias y límites del control: 6
@@ -359,13 +359,13 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Reajuste de precios - intereses e indexación: 3
 - Reajuste de precios - prescripción, finiquito y actos no impugnados: 2
 - Reajuste de precios - prueba del desequilibrio económico: 15
-- Recurso de casación - admisibilidad y técnica: 18
+- Recurso de casación - admisibilidad y técnica: 22
 - Resoluciones del jerarca impropio - adición, aclaración e impugnación: 2
 - Responsabilidad administrativa en la Hacienda Pública: 1
 - Responsabilidad civil del funcionario público: 1
 - Responsabilidad objetiva frente al consumidor: 1
 - Responsabilidad patrimonial del Estado: 13
-- Revisión de sentencias firmes: 6
+- Revisión de sentencias firmes: 7
 - Servicios públicos - tarifas y concesiones: 9
 - Tributos municipales - cobro, prescripción y sanciones: 3
 - Tributos nacionales y aduanas: 1
@@ -389,10 +389,10 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Civil - accesión: 14
 - Civil - interdictos: 10
 - Civil - medianería: 7
-- Civil - posesión de mala fe: 1
+- Civil - posesión de mala fe: 7
 - Civil - prescripción (renuncia): 3
 - Civil - prescripción extintiva: 10
-- Civil - usucapión y reivindicación: 1
+- Civil - usucapión y reivindicación: 4
 - Competencia del jerarca impropio - conflicto entre jerarcas impropios: 3
 - Competencia del jerarca impropio - materia laboral: 20
 - Competencia entre tribunales: 5
@@ -441,7 +441,7 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Pensiones y jubilaciones: 4
 - Potestad disciplinaria en el empleo público: 57
 - Prescripción de derechos laborales: 9
-- Procesos judiciales - nulidad y apelación de sentencias: 8
+- Procesos judiciales - nulidad y apelación de sentencias: 9
 - Propiedad, contratos y obligaciones civiles y comerciales: 7
 - Recurso de casación - admisibilidad y técnica: 4
 - Recursos en los procesos judiciales - procedencia y requisitos: 12

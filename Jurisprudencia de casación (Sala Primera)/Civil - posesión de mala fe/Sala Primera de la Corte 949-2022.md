@@ -14,6 +14,11 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-1091615"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "La buena fe del poseedor se presume: quien reivindica debe probar que sabía que el terreno era ajeno, y un plano catastrado que el poseedor niega conocer no basta."
+considerando_ratio: "VIII a X"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código Civil, artículos 285, 286 y 508."
 ---
 # Resolución N.° 949-2022 — Sala Primera de la Corte
 

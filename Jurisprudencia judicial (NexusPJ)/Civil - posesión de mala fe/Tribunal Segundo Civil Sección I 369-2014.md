@@ -14,6 +14,11 @@ descriptores: "Posesión, Posesión precaria, Posesión agraria"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-620893"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar en parte"
+ratio: "La posesión que empezó con permiso del dueño se vuelve de mala fe cuando queda firme el fallo que niega la compraventa, y desde ahí se deben los alquileres."
+considerando_ratio: "X"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código Civil, artículo 285."
 ---
 # Resolución N.° 369-2014 — Tribunal Segundo Civil Sección I
 

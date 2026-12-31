@@ -14,6 +14,11 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-929737"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "No puede condenarse a pagar un alquiler a quien ocupó por mera tolerancia si no se pidió como frutos dejados de percibir ni se probó el monto."
+considerando_ratio: "VIII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código Civil, artículo 329. Tampoco se reconocieron las mejoras del ocupante, por falta de prueba."
 ---
 # Resolución N.° 137-2019 — Tribunal de Apelación Civil y Trabajo Guanacaste Sede Liberia Materia Civil
 

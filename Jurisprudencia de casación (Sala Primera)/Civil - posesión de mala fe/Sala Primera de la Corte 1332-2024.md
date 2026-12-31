@@ -14,6 +14,10 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-1253318"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Para cobrar frutos no basta probar la mala fe del poseedor: hay que indicar cuáles se produjeron y demostrarlos."
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código Civil, artículos 329, 508 y 509. También rechaza el recurso del poseedor, porque no probó que el dueño anterior supiera de la construcción."
 ---
 # Resolución N.° 1332-2024 — Sala Primera de la Corte
 

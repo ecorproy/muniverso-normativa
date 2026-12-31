@@ -14,6 +14,11 @@ descriptores: "Proceso ordinario, Derecho de posesión, Prueba pericial en mater
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-977785"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "El poseedor de buena fe debe los alquileres que cobró después de que le notificaron la demanda, no los anteriores."
+considerando_ratio: "X y XII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código Civil, artículos 286 y 327."
 ---
 # Resolución N.° 248-2020 — Tribunal Segundo de Apelación Civil de San José
 

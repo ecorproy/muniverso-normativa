@@ -14,6 +14,11 @@ descriptores: "Acción reivindicatoria, Posesión"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1189075"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "La buena fe con que se empezó a poseer cesa cuando el poseedor sabe que el terreno está inscrito a nombre de otra persona; desde entonces no puede alegarla."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código Civil, artículo 285. Los frutos se conceden desde la demanda, como se pidió."
 ---
 # Resolución N.° 54-2023 — Tribunal de Apelación Civil y Trabajo Puntarenas Sede Puntarenas Materia Civil
 
