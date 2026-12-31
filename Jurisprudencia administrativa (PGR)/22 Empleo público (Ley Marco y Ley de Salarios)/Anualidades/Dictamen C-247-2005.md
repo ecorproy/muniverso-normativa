@@ -15,6 +15,7 @@ ratio: "Se reconocen las anualidades servidas en el Banco Popular, salvo las de 
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "SINALEVI lo marca como reconsiderado de oficio en parte; el acervo no permite identificar por cuál dictamen."
+reconsiderado_por: "C-264-2011 (en parte)"
 ---
 # Dictamen C-247-2005
 

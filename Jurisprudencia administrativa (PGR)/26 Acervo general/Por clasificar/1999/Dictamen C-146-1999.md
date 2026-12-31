@@ -7,6 +7,7 @@ institucion: "Banco Nacional de Costa Rica"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=7679&param2=0"
 descargado: "2026-12-27"
+reconsiderado_por: "C-477-2006 (en parte)"
 ---
 # Dictamen C-146-1999
 
