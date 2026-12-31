@@ -1516,25 +1516,25 @@ La pregunta que deja abierta la Declaración no es si el mundo del trabajo en la
 
 - Bertranou, F. 2026a. _El Niño 2026-2027 y el mundo del trabajo en América Latina y el Caribe: una cadena causal desde el clima hasta el empleo y las instituciones laborales._ Nota de políticas. Lima: OIT.
 
-- X _. 2026b. _Trabajo, instituciones y democracia: cinco tendencias estructurales interrelacionadas que están transformando el mundo laboral en América Latina y el Caribe._ Nota de políticas. Lima: OIT.
+- _. 2026b. _Trabajo, instituciones y democracia: cinco tendencias estructurales interrelacionadas que están transformando el mundo laboral en América Latina y el Caribe._ Nota de políticas. Lima: OIT.
 
 - Bertranou, F., y S. Gontero. 2024. _Trabajo, empleo, protección laboral y social en América Latina y el Caribe, 1994- 2024._ Informes Técnicos OIT Cono Sur 50. OIT.
 
 - BM (Banco Mundial). 2026a. _Global Economic Prospects, June 2026._ Washington D. C.
 
-- X _. 2026b. _Aprovechando la transición de la IA_ . Panorama Económico de América Latina y el [Caribe, octubre de 2026. Washington D. C. https://doi.org/10.1596/978-1-4648-2393-0.](https://doi.org/10.1596/978-1-4648-2393-0)
+- _. 2026b. _Aprovechando la transición de la IA_ . Panorama Económico de América Latina y el [Caribe, octubre de 2026. Washington D. C. https://doi.org/10.1596/978-1-4648-2393-0.](https://doi.org/10.1596/978-1-4648-2393-0)
 
-- X _. 2026c. _World Development Report 2026: The Promise of Artificial Intelligence_ [. https://doi.](https://doi.org/10.1596/978-1-4648-2331-2) [org/10.1596/978-1-4648-2331-2.](https://doi.org/10.1596/978-1-4648-2331-2)
+- _. 2026c. _World Development Report 2026: The Promise of Artificial Intelligence_ [. https://doi.](https://doi.org/10.1596/978-1-4648-2331-2) [org/10.1596/978-1-4648-2331-2.](https://doi.org/10.1596/978-1-4648-2331-2)
 
 - CEPAL (Comisión Económica para América Latina y el Caribe). 2026a. _Estudio Económico de América Latina y el Caribe, 2026: Crecimiento y productividad en un contexto de alta informalidad – factores limitantes y desafíos para impulsar la formalización productiva en la región._
 
-- X _ . 2026b. _Perspectivas del Comercio Internacional de América Latina y el Caribe, 2026: la importancia de las exportaciones de servicios modernos y cómo promoverlas._ LC/PUB.2026/13-P.
+- _ . 2026b. _Perspectivas del Comercio Internacional de América Latina y el Caribe, 2026: la importancia de las exportaciones de servicios modernos y cómo promoverlas._ LC/PUB.2026/13-P.
 
-- X _. 2026c. _América Latina y el Caribe: Proyecciones de crecimiento 2026-2027_ . Octubre de 2026.
+- _. 2026c. _América Latina y el Caribe: Proyecciones de crecimiento 2026-2027_ . Octubre de 2026.
 
-- X _. 2026d. _Impactos del cambio demográfico en América Latina y el Caribe: retos y opciones para la política pública_ .
+- _. 2026d. _Impactos del cambio demográfico en América Latina y el Caribe: retos y opciones para la política pública_ .
 
-- X _. 2026e. _Los efectos del fenómeno El Niño en América Latina y el Caribe y recomendaciones para enfrentarlo_ . Informe Especial de la CEPAL núm. 3. Septiembre de 2026.
+- _. 2026e. _Los efectos del fenómeno El Niño en América Latina y el Caribe y recomendaciones para enfrentarlo_ . Informe Especial de la CEPAL núm. 3. Septiembre de 2026.
 
 - CEPAL (Comisión Económica para América Latina y el Caribe) y OIT. 2026. _Economía del cuidado y trabajo decente: Escenarios y recomendaciones para América Latina y el Caribe – Escenarios de inversión en políticas de cuidado en América Latina y el Caribe_ .
 
@@ -1544,11 +1544,11 @@ La pregunta que deja abierta la Declaración no es si el mundo del trabajo en la
 
 - FMI (Fondo Monetario Internacional). 2023. «Anexo On-line 2. Impacto potencial do El Niño na América Latina». En _Perspectivas Económicas: Las Américas_ . Washington D. C. Octubre de 2023.
 
-- X _. 2026a. _Actualización de Perspectivas de la Economía Mundial: La economía mundial entre los vientos cruzados de la guerra y la tecnología._ Washington D. C. Julio de 2026.
+- _. 2026a. _Actualización de Perspectivas de la Economía Mundial: La economía mundial entre los vientos cruzados de la guerra y la tecnología._ Washington D. C. Julio de 2026.
 
-- X _. 2026b. _World Economic Outlook: Resilience Under Strain, Urgent Choices._ Washington D. C. Octubre de 2026.
+- _. 2026b. _World Economic Outlook: Resilience Under Strain, Urgent Choices._ Washington D. C. Octubre de 2026.
 
-- X _. 2026c. _Regional Economic Outlook: Western Hemisphere – Turning Tailwinds into Lasting Gains._ Washington D. C. Octubre de 2026.
+- _. 2026c. _Regional Economic Outlook: Western Hemisphere – Turning Tailwinds into Lasting Gains._ Washington D. C. Octubre de 2026.
 
 - Gmyrek, P., M. Viollaz y H. Winkler. 2026. «Disruption without Dividend? How the Digital Divide [and Task Differences Split GenAI’s Global Impact». ILO Working Paper No. 166. OIT. https://](https://doi.org/10.54394/00033147) [doi.org/10.54394/00033147.](https://doi.org/10.54394/00033147)
 
@@ -1566,19 +1566,19 @@ La pregunta que deja abierta la Declaración no es si el mundo del trabajo en la
 
 - OIT. 2022. Resolución y Conclusiones relativas a la tercera discusión recurrente sobre el empleo. Conferencia Internacional del Trabajo, 110.ª reunión.
 
-- X _. 2023. _Panorama Laboral 2023: América Latina y el Caribe_ . Ginebra. X _. 2024a. _Estrategia de Formalización para América Latina y el Caribe 2024-2030 (FORLAC 2.0)_ . Ginebra.
+- _. 2023. _Panorama Laboral 2023: América Latina y el Caribe_ . Ginebra. X _. 2024a. _Estrategia de Formalización para América Latina y el Caribe 2024-2030 (FORLAC 2.0)_ . Ginebra.
 
-- X _. 2024b. _Panorama Laboral 2024: América Latina y el Caribe_ . Ginebra. X _. 2025. _Panorama Laboral 2025: América Latina y el Caribe_ [. Ginebra. https://doi.org/10.54394/](https://doi.org/10.54394/SCJS5838) [SCJS5838.](https://doi.org/10.54394/SCJS5838)
+- _. 2024b. _Panorama Laboral 2024: América Latina y el Caribe_ . Ginebra. X _. 2025. _Panorama Laboral 2025: América Latina y el Caribe_ [. Ginebra. https://doi.org/10.54394/](https://doi.org/10.54394/SCJS5838) [SCJS5838.](https://doi.org/10.54394/SCJS5838)
 
-- X _. 2026a. _Employment and Social Trends 2026._ World of Work Series. Ginebra. X _. 2026b. _Global Employment Trends for Youth 2026: Back to the Future._ Ginebra. X _. 2026c. _Tendencias del mercado laboral en América Latina y el Caribe 2026._ Ginebra. X _. 2026d. _Informality in the Tourism Sector in the Eastern Caribbean._ Ginebra. X _. 2026e. _AI and Developing Economies: Promoting Decent Work in a Time of Rapid Technological Change._ [Policy brief. https://doi.org/10.54394/00035656.](https://doi.org/10.54394/00035656)
+- _. 2026a. _Employment and Social Trends 2026._ World of Work Series. Ginebra. X _. 2026b. _Global Employment Trends for Youth 2026: Back to the Future._ Ginebra. X _. 2026c. _Tendencias del mercado laboral en América Latina y el Caribe 2026._ Ginebra. X _. 2026d. _Informality in the Tourism Sector in the Eastern Caribbean._ Ginebra. X _. 2026e. _AI and Developing Economies: Promoting Decent Work in a Time of Rapid Technological Change._ [Policy brief. https://doi.org/10.54394/00035656.](https://doi.org/10.54394/00035656)
 
-- X _. 2026f. _Gen AI, Occupational Segregation and Gender Equality in the World of Work_ . Research brief. Ginebra.
+- _. 2026f. _Gen AI, Occupational Segregation and Gender Equality in the World of Work_ . Research brief. Ginebra.
 
-- X _. 2026g. _Lifelong Learning and Skills for the Future: Insights for Latin America and the Caribbean._ [Regional research brief. https://doi.org/10.54394/00033435.](https://doi.org/10.54394/00033435)
+- _. 2026g. _Lifelong Learning and Skills for the Future: Insights for Latin America and the Caribbean._ [Regional research brief. https://doi.org/10.54394/00033435.](https://doi.org/10.54394/00033435)
 
-- X _. 2026h. _Enfoque sectorial para promover la transición a la economía formal en América Latina y el Caribe: fundamentos, criterios de priorización y orientaciones para la acción_ . Ginebra.
+- _. 2026h. _Enfoque sectorial para promover la transición a la economía formal en América Latina y el Caribe: fundamentos, criterios de priorización y orientaciones para la acción_ . Ginebra.
 
-- X _. 2026i. _Plan para la implementación de las prioridades definidas en la Declaración de Punta Cana_ . GB.358/INS/12 (Rev. 1).
+- _. 2026i. _Plan para la implementación de las prioridades definidas en la Declaración de Punta Cana_ . GB.358/INS/12 (Rev. 1).
 
 - OIT y CEPAL (Comisión Económica para América Latina y el Caribe). 2026. «Oportunidades para el crecimiento del empleo en distintos contextos económicos para Argentina». _Coyuntura Laboral en la Argentina_ 4 (1).
 
@@ -1917,17 +1917,17 @@ Se necesitan datos más completos, comparables y representativos para fortalecer
 
 - OIT. 2018. Resolución sobre las estadísticas de las relaciones de trabajo. 20.ª Conferencia Internacional de Estadísticos del Trabajo.
 
-- X _. 2021. _Perspectivas Sociales y del Empleo en el Mundo 2021: El papel de las plataformas digitales en la transformación del mundo del trabajo_ . Ginebra.
+- _. 2021. _Perspectivas Sociales y del Empleo en el Mundo 2021: El papel de las plataformas digitales en la transformación del mundo del trabajo_ . Ginebra.
 
-- X _. 2023. Resolución sobre las estadísticas de la economía informal. 21.ª Conferencia Internacional de Estadísticos del Trabajo.
+- _. 2023. Resolución sobre las estadísticas de la economía informal. 21.ª Conferencia Internacional de Estadísticos del Trabajo.
 
-- X _. 2024. _Hacer realidad el trabajo decente en la economía de plataformas_ . ILC.113/V (1). Informe V (1), Conferencia Internacional del Trabajo, 113.ª reunión, 2025. Ginebra.
+- _. 2024. _Hacer realidad el trabajo decente en la economía de plataformas_ . ILC.113/V (1). Informe V (1), Conferencia Internacional del Trabajo, 113.ª reunión, 2025. Ginebra.
 
-- X _. 2025. _Panorama Laboral 2025: América Latina y el Caribe_ . Lima.
+- _. 2025. _Panorama Laboral 2025: América Latina y el Caribe_ . Lima.
 
-- X _. 2026a. Convenio sobre el trabajo decente en la economía de plataformas, 2026 (núm. 193). Adoptado por la Conferencia Internacional del Trabajo, 114.ª reunión, Ginebra, junio de 2026.
+- _. 2026a. Convenio sobre el trabajo decente en la economía de plataformas, 2026 (núm. 193). Adoptado por la Conferencia Internacional del Trabajo, 114.ª reunión, Ginebra, junio de 2026.
 
-- X _. 2026b. _Seguimiento de la Resolución relativa al punto normativo sobre el trabajo decente en la economía de plataformas_ . GB.358/INS/4/2.
+- _. 2026b. _Seguimiento de la Resolución relativa al punto normativo sobre el trabajo decente en la economía de plataformas_ . GB.358/INS/4/2.
 
 - SEGIB (Secretaría General Iberoamericana), OIT y ONU-Mujeres (Entidad de las Naciones Unidas para la Igualdad de Género y el Empoderamiento de las Mujeres). 2026. _Mujeres en la economía de plataformas: desafíos y oportunidades en Iberoamérica_ . Madrid.
 
@@ -1989,7 +1989,7 @@ Este concepto incluye:
 
 salarios básicos o estándar, y
 
-- X pagos adicionales, como bonificaciones, horas extras y compensaciones por riesgos o trabajo en condiciones especiales.
+- pagos adicionales, como bonificaciones, horas extras y compensaciones por riesgos o trabajo en condiciones especiales.
 
 Este concepto excluye los pagos no relacionados directamente con el desempeño laboral, como las prestaciones sociales o los beneficios no monetarios.
 
@@ -2007,11 +2007,11 @@ Los salarios se clasifican en nominales (expresados en términos monetarios brut
 
 **subutilización de la fuerza de trabajo:** se refiere a la inadecuación entre la oferta y la demanda, lo que se traduce en situaciones de necesidad insatisfecha de trabajo a cambio de remuneración o beneficios en la población. La subutilización de la fuerza de trabajo incluye las siguientes medidas, aunque no se limita a ellas:
 
-- X **subocupación por insuficiencia de tiempo de trabajo:** cuando el tiempo de trabajo de las personas ocupadas es insuficiente en relación con otras situaciones alternativas de la ocupación que ellas desean y están disponibles para desempeñar;
+- **subocupación por insuficiencia de tiempo de trabajo:** cuando el tiempo de trabajo de las personas ocupadas es insuficiente en relación con otras situaciones alternativas de la ocupación que ellas desean y están disponibles para desempeñar;
 
-- X **desocupación:** refleja la búsqueda activa de un puesto de trabajo por parte de personas no ocupadas que se encuentran disponibles para esta forma de trabajo, y
+- **desocupación:** refleja la búsqueda activa de un puesto de trabajo por parte de personas no ocupadas que se encuentran disponibles para esta forma de trabajo, y
 
-- X **fuerza de trabajo potencial:** se define como todas las personas en edad de trabajar que, durante el periodo de referencia corto, no estaban ocupadas ni desocupadas y que habían llevado a cabo «actividades de búsqueda», no estaban «actualmente disponibles» pero lo estarían en un periodo posterior corto, establecido en función de las circunstancias nacionales (esto es, los buscadores no disponibles); o que no llevaron a cabo «actividades de búsqueda», pero que deseaban un puesto de trabajo y estaban «actualmente disponibles» (esto es, los buscadores potenciales disponibles).
+- **fuerza de trabajo potencial:** se define como todas las personas en edad de trabajar que, durante el periodo de referencia corto, no estaban ocupadas ni desocupadas y que habían llevado a cabo «actividades de búsqueda», no estaban «actualmente disponibles» pero lo estarían en un periodo posterior corto, establecido en función de las circunstancias nacionales (esto es, los buscadores no disponibles); o que no llevaron a cabo «actividades de búsqueda», pero que deseaban un puesto de trabajo y estaban «actualmente disponibles» (esto es, los buscadores potenciales disponibles).
 
 Estimación de las medidas de subutilización de la fuerza de trabajo recomendadas:
 
