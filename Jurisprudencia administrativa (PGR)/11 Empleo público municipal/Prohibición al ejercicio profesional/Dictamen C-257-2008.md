@@ -13,7 +13,8 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "La carrera de Administración de Oficinas no es profesión liberal; un título universitario no la convierte en tal, y por eso no procede la compensación por prohibición."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-28"
-clasificacion_duda: "SINALEVI lo marca como reconsiderado en parte, sin que se identificara por cuál dictamen. El C-212-2009 lo confirmó."
+clasificacion_duda: "El C-147-2022 lo reconsideró en parte: definir si una profesión es liberal le toca a la Administración activa. El C-212-2009 lo confirmó."
+reconsiderado_por: "C-147-2022 (en parte)"
 ---
 # Dictamen C-257-2008
 

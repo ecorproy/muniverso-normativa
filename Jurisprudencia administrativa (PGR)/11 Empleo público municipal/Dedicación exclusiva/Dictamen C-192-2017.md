@@ -15,7 +15,8 @@ sentido_del_dictamen: "Evacúa en parte; inadmisible en lo demás"
 ratio: "La Municipalidad de Osa puede dar dedicación exclusiva a no liberales según su reglamento, si justifica el interés público."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
-clasificacion_duda: "RECONSIDERADO en parte, según la marca oficial; el posterior no consta en el acervo. El C-323-2017 ratifica que Trabajo Social no es profesión liberal."
+clasificacion_duda: "El C-147-2022 lo reconsideró en parte: definir si una profesión es liberal le toca a la Administración activa. El C-323-2017 ratifica que Trabajo Social no es profesión liberal."
+reconsiderado_por: "C-147-2022 (en parte)"
 ---
 # Dictamen C-192-2017
 

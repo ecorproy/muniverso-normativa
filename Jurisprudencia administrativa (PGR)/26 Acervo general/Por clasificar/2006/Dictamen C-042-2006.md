@@ -7,6 +7,7 @@ institucion: "Ministerio de Planificación Nacional y Política Económica"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13660&param2=0"
 descargado: "2026-12-28"
+aclarado_por: "C-199-2006"
 ---
 # Dictamen C-042-2006
 

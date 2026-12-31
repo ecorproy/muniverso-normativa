@@ -15,7 +15,8 @@ ratio: "La prohibición y su pago se extienden al vicealcalde primero, pero no s
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 marca_oficial: "Reconsiderado parcialmente"
-clasificacion_duda: "El encabezado oficial lo marca como «Reconsiderado parcialmente»; el dictamen posterior no consta en el acervo."
+clasificacion_duda: "El C-147-2022 lo reconsideró en parte: definir si una profesión es liberal le toca a la Administración activa."
+reconsiderado_por: "C-147-2022 (en parte)"
 ---
 # Dictamen C-323-2017
 

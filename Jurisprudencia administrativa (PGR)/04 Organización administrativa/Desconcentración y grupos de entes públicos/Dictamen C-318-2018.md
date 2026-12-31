@@ -15,6 +15,7 @@ ratio: "La Ley 8660 consolidó al ICE y sus empresas como grupo, por lo que su C
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 marca_oficial: "Ampliado"
+adicionado_por: "C-352-2019 (en parte)"
 ---
 # Dictamen C-318-2018
 

@@ -14,7 +14,8 @@ sentido_del_dictamen: "Consulta inadmisible"
 ratio: "No se conoce la consulta de la auditoría del ICAFE sobre quórum y abstención, por referirse a un caso concreto ajeno a su labor."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
-clasificacion_duda: "SINALEVI lo marca como aclarado; no se identificó el dictamen que lo hizo."
+clasificacion_duda: "Aclarado y adicionado por el C-038-2009."
+aclarado_por: "C-038-2009"
 ---
 # Dictamen C-357-2008
 
