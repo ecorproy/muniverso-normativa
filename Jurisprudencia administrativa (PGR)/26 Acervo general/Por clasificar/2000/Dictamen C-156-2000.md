@@ -7,6 +7,7 @@ institucion: "Dirección General de Migración y Extranjería"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=7611&param2=0"
 descargado: "2026-12-27"
+aclarado_por: "C-038-2001"
 ---
 # Dictamen C-156-2000
 
