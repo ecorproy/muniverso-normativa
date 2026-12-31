@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Conviene que la autoridad central de los tratados con Perú se defina en notas complementarias, por el conflicto de competencias con el juez de ejecución de la pena."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-30"
-clasificacion_duda: "SINALEVI indica que reconsidera otro pronunciamiento en forma tácita y parcial; el texto no lo identifica con claridad."
+clasificacion_duda: "Reconsidera en parte y de forma tácita la OJ-028-1999, sobre los mismos tratados con Perú, según las fichas de ambas en SINALEVI."
 ---
 # Opinión jurídica OJ-011-2000
 
