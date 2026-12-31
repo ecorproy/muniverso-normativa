@@ -19,7 +19,7 @@ sentido_del_fallo: "Sin lugar"
 ratio: "El servidor investigado puede abstenerse de declarar, pero no hay que advertírselo: el artículo 36 constitucional rige en materia penal. El informe de auditoría que sirve de base puede rebatirse luego en el procedimiento."
 considerando_ratio: "II y IV"
 clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
-clasificacion_duda: "Si el expediente entregado estaba completo se discute en el propio procedimiento o en la vía ordinaria (II); comparar con la 46765-2026, que anuló la sanción por falta de acceso íntegro. Comparar con la 406-1994, que extiende al proceso sancionatorio las garantías penales del imputado en lo que resulten aplicables."
+clasificacion_duda: "Si el expediente entregado estaba completo se discute en el propio procedimiento o en la vía ordinaria (II); comparar con la 46765-2026, que anuló la sanción por falta de acceso íntegro. Comparar con la 406-1994, que extiende al proceso sancionatorio las garantías penales del imputado en lo que resulten aplicables. CRITERIO POSTERIOR: la 6007-2017 sí exige advertir al servidor, en una investigación disciplinaria formal, que puede abstenerse de declarar; el Tribunal de Casación de lo Contencioso Administrativo lo matizó en la 184-2025."
 ---
 # Resolución N.° 1946-1994 — Sala Constitucional
 

@@ -2,22 +2,22 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**32.565 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**32.583 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
 | Carpeta | Documentos | Contenido y criterio de orden |
 |---|---|---|
-| **Leyes y decretos nacionales/** | 699 | Leyes, códigos, decretos ejecutivos y tratados, por materia (18 carpetas). Fuente: SINALEVI. |
+| **Leyes y decretos nacionales/** | 702 | Leyes, códigos, decretos ejecutivos y tratados, por materia (18 carpetas). Fuente: SINALEVI. |
 | **Leyes locales/** | 99 | Leyes de patentes, impuestos municipales y licencias de un cantón, por provincia y cantón. Fuente: SINALEVI. |
 | **Reglamentos municipales/** | 5.030 | Reglamentos de cada municipalidad y concejo municipal de distrito, por provincia y cantón; los de federaciones, UNGL e IFAM van en «Entes intermunicipales». Fuente: SINALEVI. |
 | **Jurisprudencia administrativa (PGR)/** | 15.448 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Dentro de ellas, los ya leídos están en la subcarpeta del punto jurídico que resolvieron, resumido en `ratio`; si otro dictamen los reconsideró, lo dice `reconsiderado_por`. `Índice por artículo del Código Municipal.md` ordena por artículo lo que la PGR ha dicho de la Ley 7794; `norma_posterior` avisa si la norma cambió después. Lo nuevo entra a «Por clasificar». Fuente: SINALEVI. |
 | **Criterios de la Contraloría (CGR)/** | 5.016 | Oficios y resoluciones de la Contraloría General de la República, todos en la carpeta del punto jurídico que resolvieron: la ficha lo resume en `ratio`, con el sentido de la decisión. Lo nuevo entra a «Criterios y pronunciamientos». Fuente: buscador de la CGR. |
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
-| **Jurisprudencia contencioso administrativa (TCA)/** | 2.603 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
-| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.510 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
-| **Jurisprudencia de casación (Sala Primera)/** | 290 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
-| **Jurisprudencia judicial (NexusPJ)/** | 887 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia contencioso administrativa (TCA)/** | 2.604 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.517 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
+| **Jurisprudencia de casación (Sala Primera)/** | 294 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia judicial (NexusPJ)/** | 890 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». |
 | **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
 | **Jurisprudencia penal juvenil (Tribunal de Apelación)/** | 1 | Una sentencia reunida para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
@@ -44,10 +44,10 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Familia: 17
 - Hacienda pública: 20
 - Internacional: 32
-- Laboral: 45
+- Laboral: 47
 - Municipal: 60
 - Penal: 40
-- Seguridad social: 8
+- Seguridad social: 9
 - Servicios públicos: 62
 - Social: 112
 - Tributario: 47
@@ -187,6 +187,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Mercados municipales - arrendamiento y tarifas: 20
 - Motivación del acto administrativo: 31
 - Plazo para recurrir - cómputo y extemporaneidad: 57
+- Por clasificar: 1
 - Potestad disciplinaria en el empleo público: 31
 - Presupuesto municipal - elaboración, modificación y ejecución: 11
 - Procesos judiciales - nulidad y apelación de sentencias: 27
@@ -256,12 +257,12 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Convenciones colectivas: 9
 - Cosa juzgada y reiteración de gestiones: 15
 - Cumplimiento de sentencias y gestiones posteriores: 48
-- Debido proceso: 77
+- Debido proceso: 82
 - Declaratoria de persona non grata: 2
 - Derecho a la educación: 6
 - Derecho a la paz: 6
 - Derecho a la salud: 9
-- Derecho a no declarar contra sí mismo: 2
+- Derecho a no declarar contra sí mismo: 3
 - Derecho a relacionarse por medios electrónicos con la Administración: 1
 - Derecho a un ambiente sano: 78
 - Derecho de petición y acceso a la información: 101
@@ -270,7 +271,7 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Ejecución del acto recurrido y efecto suspensivo: 11
 - Ejercicio de la regiduría y funcionamiento del Concejo: 2
 - Elección popular - constitucionalidad: 7
-- Empleo público - nombramiento, estabilidad y salario: 13
+- Empleo público - nombramiento, estabilidad y salario: 14
 - Estado de necesidad y emergencia: 1
 - Función pública - probidad y prohibiciones: 2
 - Hacienda Pública - competencias de la Contraloría: 1
@@ -328,7 +329,7 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Arbitraje - competencia del tribunal arbitral: 2
 - Arbitraje - nulidad del laudo: 10
 - Arrendamiento de inmuebles - precio y reajuste: 3
-- Calles y caminos públicos: 1
+- Calles y caminos públicos: 2
 - Civil - accesión: 22
 - Civil - medianería: 0
 - Civil - posesión de mala fe: 8
@@ -352,7 +353,7 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Honorarios profesionales - cobro: 4
 - Legitimación en procesos judiciales: 4
 - Litisconsorcio, integración de partes y acumulación: 1
-- Motivación del acto administrativo: 1
+- Motivación del acto administrativo: 2
 - Potestad disciplinaria en el empleo público: 2
 - Procedimiento administrativo - caducidad: 2
 - Procedimiento administrativo - debido proceso: 3
@@ -365,9 +366,9 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Recurso de casación - admisibilidad y técnica: 22
 - Resoluciones del jerarca impropio - adición, aclaración e impugnación: 2
 - Responsabilidad administrativa en la Hacienda Pública: 1
-- Responsabilidad civil del funcionario público: 1
+- Responsabilidad civil del funcionario público: 2
 - Responsabilidad objetiva frente al consumidor: 1
-- Responsabilidad patrimonial del Estado: 13
+- Responsabilidad patrimonial del Estado: 14
 - Revisión de sentencias firmes: 7
 - Servicios públicos - tarifas y concesiones: 9
 - Tributos municipales - cobro, prescripción y sanciones: 3
@@ -408,7 +409,7 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Despido en el empleo privado: 46
 - Ejecución de sentencias: 3
 - Empleo público (jornada y horas extra): 15
-- Empleo público (nombramiento, estabilidad y cese): 18
+- Empleo público (nombramiento, estabilidad y cese): 19
 - Empleo público (reajuste salarial de profesionales, DG-078-89): 67
 - Empleo público (salarios y equiparaciones): 68
 - Empleo público (vacaciones): 2
@@ -419,7 +420,7 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Honorarios profesionales - cobro: 1
 - Huelga y conflictos colectivos: 5
 - Irrenunciabilidad, transacción y finiquito laboral: 11
-- Jornada y horas extra en el empleo privado: 4
+- Jornada y horas extra en el empleo privado: 5
 - Medidas cautelares en procesos judiciales: 2
 - Notariado - régimen disciplinario: 3
 - Notariado - requisitos de la función: 1
@@ -433,7 +434,7 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Penal - error de prohibición: 6
 - Penal - error de tipo: 8
 - Penal - fijación de la pena: 18
-- Penal - fundamentación de la sentencia: 11
+- Penal - fundamentación de la sentencia: 12
 - Penal - homicidio e incendio: 1
 - Penal - ne bis in idem: 4
 - Penal - prescripción de la acción: 23

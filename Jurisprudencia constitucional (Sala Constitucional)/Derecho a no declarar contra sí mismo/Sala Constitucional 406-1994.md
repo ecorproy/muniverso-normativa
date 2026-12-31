@@ -19,7 +19,7 @@ sentido_del_fallo: "Consulta evacuada: norma constitucional"
 ratio: "El derecho a no declarar contra sí mismo rige en materia penal y no incluye mentir: quien confiesa bajo juramento en un proceso civil debe decir la verdad, y castigar el perjurio es constitucional."
 considerando_ratio: "III a V"
 clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
-clasificacion_duda: "Constitución Política, artículo 36; Código Penal, artículo 309 según la numeración de entonces. Las garantías penales del imputado se extienden al proceso sancionatorio en lo que resulten aplicables (III). Callar no es perjurio: solo tiene efectos procesales (IV). La declaración rendida en otro proceso es un elemento de prueba más en lo penal, nunca una confesión (III)."
+clasificacion_duda: "Constitución Política, artículo 36; Código Penal, artículo 309 según la numeración de entonces. Las garantías penales del imputado se extienden al proceso sancionatorio en lo que resulten aplicables (III). Callar no es perjurio: solo tiene efectos procesales (IV). La declaración rendida en otro proceso es un elemento de prueba más en lo penal, nunca una confesión (III). En materia disciplinaria, ver las sentencias posteriores 6007-2017 (exige la advertencia) y 184-2025 del Tribunal de Casación de lo Contencioso Administrativo (la limita)."
 ---
 # Resolución N.° 406-1994 — Sala Constitucional
 
