@@ -1,24 +1,44 @@
-- Jurisprudencia de casación (Sala Primera)/Civil - posesión de mala fe/Sala Primera de la Corte 376-2022.md
-- Jurisprudencia judicial (NexusPJ)/Civil - posesión de mala fe/Tribunal Segundo Civil Sección I 787-2016.md
-- Jurisprudencia de casación (Sala Primera)/Civil - posesión de mala fe/Sala Primera de la Corte 1919-2023.md
-- Jurisprudencia judicial (NexusPJ)/Civil - posesión de mala fe/Tribunal de Apelación Civil y Trabajo Puntarenas Sede Puntarenas Materia Civil 54-2023.md
-- Jurisprudencia de casación (Sala Primera)/Civil - posesión de mala fe/Sala Primera de la Corte 1332-2024.md
-- Jurisprudencia judicial (NexusPJ)/Civil - posesión de mala fe/Tribunal Segundo Civil Sección II 336-2002.md
-- Jurisprudencia de casación (Sala Primera)/Civil - posesión de mala fe/Sala Primera de la Corte 579-2003.md
-- Jurisprudencia judicial (NexusPJ)/Civil - posesión de mala fe/Tribunal Segundo Civil Sección I 374-2005.md
-- Jurisprudencia de casación (Sala Primera)/Civil - posesión de mala fe/Sala Primera de la Corte 451-2007.md
-- Jurisprudencia judicial (NexusPJ)/Civil - posesión de mala fe/Tribunal Segundo Civil Sección I 369-2014.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia judicial (NexusPJ)/Civil - posesión de mala fe/Tribunal Segundo Civil Sección I 29-2012.md
-- Jurisprudencia de casación (Sala Primera)/Civil - posesión de mala fe/Sala Primera de la Corte 690-2023.md
-- Jurisprudencia de casación (Sala Primera)/Civil - posesión de mala fe/Sala Primera de la Corte 1902-2024.md
-- Jurisprudencia de casación (Sala Primera)/Civil - posesión de mala fe/Sala Primera de la Corte 1291-2022.md
-- Jurisprudencia judicial (NexusPJ)/Civil - posesión de mala fe/Tribunal de Apelación Civil y Trabajo Guanacaste Sede Liberia Materia Civil 137-2019.md
-- Jurisprudencia judicial (NexusPJ)/Civil - posesión de mala fe/Tribunal Segundo Civil Sección II 436-2017.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
-- Jurisprudencia judicial (NexusPJ)/Civil - posesión de mala fe/Tribunal Segundo de Apelación Civil de San José 248-2020.md
-- Jurisprudencia de casación (Sala Primera)/Civil - posesión de mala fe/Sala Primera de la Corte 1789-2025.md
-- Jurisprudencia de casación (Sala Primera)/Civil - posesión de mala fe/Sala Primera de la Corte 949-2022.md
-- Jurisprudencia judicial (NexusPJ)/Civil - posesión de mala fe/Tribunal de Apelación Civil y Trabajo Puntarenas Sede Puntarenas Materia Civil 112-2021.md
-- Jurisprudencia de casación (Sala Primera)/Civil - posesión de mala fe/Sala Primera de la Corte 404-2025.md
-(pausa de 2 minutos: document: sin conexión ([Errno 111] Connection refused))
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero de Apelación Civil de San José 448-2025.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 610-2001.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 1437-2000.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 640-2001.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero de Apelación Civil de San José 1305-2023.md
+- Jurisprudencia de casación (Sala Primera)/Comercial - letra de cambio/Sala Primera de la Corte 671-2002.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 1593-2000.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 345-2007.md
+(pausa de 2 minutos: document: sin conexión (timed out))
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 673-2001.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal de Apelación Civil y Trabajo Alajuela Sede Alajuela Materia Civil 222-2023.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 752-2001.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero de Apelación Civil de San José 680-2022.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal de Apelación Civil y Trabajo Heredia Sede Heredia Materia Civil 191-2022.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 580-2001.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 1234-2005.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 354-2004.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 297-2001.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 767-2006.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 77-2009.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 1103-2007.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 544-2007.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 873-2002.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 1078-2016.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal de Apelación Civil y Trabajo Cartago Sede Cartago Materia Civil 152-2022.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 356-2001.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 298-2001.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 121-2001.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 98-2001.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero de Apelación Civil de San José 1245-2022.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 637-2013.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 371-2005.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 719-2003.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 436-2006.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 1551-2003.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 799-2007.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 1336-2005.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 1396-2003.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 115-2007.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 1182-2003.md
+- Jurisprudencia judicial (NexusPJ)/Comercial - letra de cambio/Tribunal Primero Civil 437-2001.md
+
+Sentencias nuevas: 40
+Fin: límite de la tanda
