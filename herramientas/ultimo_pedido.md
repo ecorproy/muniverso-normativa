@@ -1,9 +1,11 @@
-# Descarga de normas pedidas · 2026-12-28
+# Descarga de normas pedidas · 2026-12-31
 
-- Ley 7484: descargada · Leyes y decretos nacionales/Comercial/Ley 7484.md · Convenio para la Protección de la Propiedad Industrial (París, 1883) · versión 2 de 2 (última)
 - Ley 8151: PENDIENTE · sin coincidencia única en SINALEVI: Reglamento 8151 Reforma Reglamento para la Contratación de Servicios Profesi (08/07/2008); Reglamento 8151 Reglamento del Programa del Régimen no Contributivo de Pensi (17/05/2007); Decreto Ejecutivo 8151 Reforma Lista Mercancías Gravadas con Impuesto Selectivo de  (15/03/1978)
 - Ley 43: PENDIENTE · texto vacío
 - Ley 74: PENDIENTE · sin coincidencia única en SINALEVI: Resolución 74 Actualiza el precio máximo al consumidor del Calzado Escolar (04/12/2026); Reglamento 74 Reforma Reglamento para la rendición de caucionaes de los fu (05/12/2025); Resolución 74 Se establece en 7,97% anual la tasa de interés tanto a cargo (21/11/2025); Reglamento municipal 74 Reglamento de fiscalización, regulación y comercialización d (28/10/2025); Reglamento municipal 74 Reglamento de caja chica Comité Cantonal de Deportes y Recre (13/10/2025); Reglamento municipal 74 Reglamento de cajas chicas (30/09/2025)
 - Ley 761: PENDIENTE · sin coincidencia única en SINALEVI: Reglamento 761 Reglamento de la Comisión de Sostenibilidad de Popular SAFI (13/04/2026); Resolución 761 Eliminación de la aplicación de las herramientas complementa (31/01/2012); Resolución 761 ARESEP: Aprueba Tarifas de Agua Localidad de Golfito (16/02/1999); Ley 761 Ley de Estructura Orgánica del Ministerio de Educación Públi (10/08/1949); Ley 761 Asigna pensión a particulares por discapacidad (28/08/1946)
 - Ley 8050: PENDIENTE · sin coincidencia única en SINALEVI: Reglamento 8050 Reglamento Incentivo por disponibilidad para directores y su (20/04/2006)
 - Ley 8653: PENDIENTE · sin coincidencia única en SINALEVI: 
+- Reglamento 8474: descargada · Leyes y decretos nacionales/Laboral/Reglamento 8474 (2010) Normativa de Relaciones Laborales CCSS.md · Normativa de Relaciones Laborales · versión 4 de 4 (última)
+- Reglamento 8712: descargada · Leyes y decretos nacionales/Seguridad social/Reglamento 8712 (2014) Licencias e incapacidades CCSS.md · Reglamento para el otorgamiento de licencias e incapacidades a los beneficiarios del seguro de salud y reforma reglamento del Seguro de Salud el interior del Trabajo, el Seguro, invalidez y muerte, el afiliación, Instructivo pago prestaciones, etc · versión 5 de 5 (última)
+- Reglamento 55: descargada · Leyes y decretos nacionales/Laboral/Reglamento 55 (1968) Reglamento Interior de Trabajo CCSS.md · Reglamento Interior de Trabajo de la Caja Costarricense de Seguro Social. · versión 4 de 4 (última)

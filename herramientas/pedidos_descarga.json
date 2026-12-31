@@ -42,29 +42,5 @@
   "ultimo": "sin coincidencia única en SINALEVI: ",
   "nombre_contiene": "Reguladora del Mercado de Seguros",
   "anio": "2008"
- },
- {
-  "tipo": "Reglamento",
-  "numero": "8474",
-  "nombre_contiene": "Normativa de Relaciones Laborales",
-  "anio": "2010",
-  "carpeta": "Laboral",
-  "archivo": "Reglamento 8474 (2010) Normativa de Relaciones Laborales CCSS"
- },
- {
-  "tipo": "Reglamento",
-  "numero": "8712",
-  "nombre_contiene": "licencias e incapacidades",
-  "anio": "2014",
-  "carpeta": "Seguridad social",
-  "archivo": "Reglamento 8712 (2014) Licencias e incapacidades CCSS"
- },
- {
-  "tipo": "Reglamento",
-  "numero": "55",
-  "nombre_contiene": "Reglamento Interior de Trabajo de la Caja",
-  "anio": "1968",
-  "carpeta": "Laboral",
-  "archivo": "Reglamento 55 (1968) Reglamento Interior de Trabajo CCSS"
  }
 ]
