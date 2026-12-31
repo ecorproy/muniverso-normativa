@@ -7,6 +7,7 @@ institucion: "Comisión para Promover la Competencia, MEIC"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=8231&param2=0"
 descargado: "2026-12-28"
+reconsiderado_por: "C-110-1999 (en parte)"
 ---
 # Dictamen C-030-1999
 

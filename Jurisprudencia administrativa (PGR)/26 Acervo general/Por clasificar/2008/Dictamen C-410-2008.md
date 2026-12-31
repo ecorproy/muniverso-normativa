@@ -7,6 +7,7 @@ institucion: "Banco de Costa Rica"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=15595&param2=0"
 descargado: "2026-12-27"
+reconsiderado_por: "C-113-2026 (en parte)"
 ---
 # Dictamen C-410-2008
 
