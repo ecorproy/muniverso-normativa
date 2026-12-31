@@ -14,6 +14,11 @@ descriptores: "Mejoras útiles, Posesión de mala fe, Daños y perjuicios"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-217844"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Las mejoras útiles se pagan al poseedor solo hasta que se le notifica la demanda en que se reclama el inmueble, no las que hizo después."
+considerando_ratio: "VIII y IX"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código Civil, artículos 285, 328 y 330. La Sala Primera, en el voto 514-2009, admite también las posteriores."
 ---
 # Resolución N.° 447-2002 — Tribunal Segundo Civil Sección I
 

@@ -9,11 +9,16 @@ expediente: "70014310185CI"
 clase: "Proceso ejecutivo sumario"
 resultado: "De Fondo"
 redactor: "Gerardo Parajeles Vindas"
-materia: "Civil (prescripción (renuncia))"
+materia: "Civil - prescripción extintiva"
 descriptores: "Prescripción, Prescripción de intereses, Proceso ejecutivo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-616634"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "En la ejecución de una sentencia por un pagaré, los actos para cobrar, como el remate y su aprobación, interrumpen la prescripción de cuatro años."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código de Comercio, artículos 795 y 802."
 ---
 # Resolución N.° 778-2009 — Tribunal Primero Civil
 

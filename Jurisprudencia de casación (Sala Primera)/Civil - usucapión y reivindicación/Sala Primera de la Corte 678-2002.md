@@ -9,11 +9,16 @@ expediente: "901607040217AG"
 clase: "Proceso ordinario"
 resultado: "De Fondo"
 redactor: "Ricardo Zeledón Zeledón"
-materia: "Civil (posesión de mala fe)"
+materia: "Civil - usucapión y reivindicación"
 descriptores: "Acción reivindicatoria agraria, Legitimación activa, Función social de la propiedad agraria, Posesión de mala fe"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-224960"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Quien empezó a poseer en nombre de otro no puede usucapir: es poseedor de mala fe, que debe probarse por hechos objetivos."
+considerando_ratio: "VIII y IX"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código Civil, artículos 285, 286, 856 y 857. Materia agraria. Tiene nota separada."
 ---
 # Resolución N.° 678-2002 — Sala Primera de la Corte
 

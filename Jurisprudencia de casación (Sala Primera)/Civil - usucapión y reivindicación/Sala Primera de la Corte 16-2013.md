@@ -9,11 +9,16 @@ expediente: "070000880699AG"
 clase: "Proceso ordinario"
 resultado: "De Fondo"
 redactor: "Carmenmaría Escoto Fernández"
-materia: "Civil (posesión de mala fe)"
+materia: "Civil - usucapión y reivindicación"
 descriptores: "Acción reivindicatoria"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-578634"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "La acción reivindicatoria no prescribe a los diez años: subsiste mientras otra persona no adquiera la propiedad por usucapión."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código Civil, artículos 320 y 868. Tiene voto salvado. Cita el voto 34-2009."
 ---
 # Resolución N.° 16-2013 — Sala Primera de la Corte
 

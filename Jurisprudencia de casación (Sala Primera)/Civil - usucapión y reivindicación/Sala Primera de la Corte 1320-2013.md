@@ -9,11 +9,16 @@ expediente: "040001590815AG"
 clase: ""
 resultado: "De Fondo"
 redactor: "Oscar González Camacho"
-materia: "Civil (posesión de mala fe)"
+materia: "Civil - usucapión y reivindicación"
 descriptores: "Usucapión"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-768165"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Quien compró al dueño registral no puede alegar usucapión: su título viene del propietario, y saber que la mitad era ajena excluye la buena fe."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código Civil, artículos 853 y 856. Materia agraria."
 ---
 # Resolución N.° 1320-2013 — Sala Primera de la Corte
 

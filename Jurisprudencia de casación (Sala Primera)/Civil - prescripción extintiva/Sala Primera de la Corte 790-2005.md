@@ -9,11 +9,16 @@ expediente: "020003750185CI"
 clase: "Proceso ordinario"
 resultado: "De Fondo"
 redactor: "Oscar González Camacho"
-materia: "Civil (prescripción (renuncia))"
+materia: "Civil - prescripción extintiva"
 descriptores: "Prescripción, Honorarios de notario"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-328358"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "El cobro de honorarios de notario hecho dentro de otro proceso interrumpe la prescripción civil, porque basta cualquier gestión judicial o extrajudicial."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código Civil, artículo 879."
 ---
 # Resolución N.° 790-2005 — Sala Primera de la Corte
 

@@ -14,6 +14,11 @@ descriptores: "Incongruencia, Principio prohibición de reforma en perjuicio, Ac
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-974250"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Aunque el poseedor de mala fe tenga derecho a las mejoras necesarias y útiles, no se le pagan si no prueba cuáles hizo, cuándo y su costo."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código Civil, artículos 328, 330 y 332."
 ---
 # Resolución N.° 1418-2020 — Sala Primera de la Corte
 

@@ -9,11 +9,16 @@ expediente: "081005790642CI"
 clase: "ORDINARIO"
 resultado: "De Fondo"
 redactor: "Luis Guillermo Rivas Loáiciga"
-materia: "Civil (posesión de mala fe)"
+materia: "Civil - accesión"
 descriptores: "Incongruencia, Sentencia, Recurso de casación, Derecho de retención, Mejora, Accesión"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-1276246"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "La accesión y el derecho de retención por mejoras son figuras distintas; aplicar la retención a una construcción sin explicar por qué vicia la sentencia."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código Civil, artículos 328 y 510. Ordena el reenvío."
 ---
 # Resolución N.° 183-2025 — Sala Primera de la Corte
 

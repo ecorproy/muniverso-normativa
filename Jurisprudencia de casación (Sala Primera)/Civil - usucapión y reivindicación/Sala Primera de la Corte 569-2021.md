@@ -9,11 +9,16 @@ expediente: "081006220642CI"
 clase: "Proceso ordinario"
 resultado: "De Fondo"
 redactor: "William Molinari Vilchez"
-materia: "Civil (posesión de mala fe)"
+materia: "Civil - usucapión y reivindicación"
 descriptores: "Aplicación normativa, Acción de reivindicación, Recurso de casación, Daños y perjuicios"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-1023615"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "El dueño que recupera su inmueble debe pedir y probar los frutos que dejó de percibir; no se conceden por la sola mala fe del poseedor."
+considerando_ratio: "X"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Cita el voto 1484-2017. El Tribunal había reconocido la accesión al poseedor."
 ---
 # Resolución N.° 569-2021 — Sala Primera de la Corte
 

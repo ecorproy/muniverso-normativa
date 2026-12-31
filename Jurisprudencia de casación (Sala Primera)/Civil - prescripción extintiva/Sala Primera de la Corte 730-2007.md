@@ -9,11 +9,16 @@ expediente: "940052910227CA"
 clase: "Incidente de prescripción"
 resultado: "De Fondo"
 redactor: "Gerardo Parajeles Vindas"
-materia: "Civil (prescripción (renuncia))"
+materia: "Civil - prescripción extintiva"
 descriptores: "Ejecución de sentencia, Prescripción, Prescripción mercantil, Proceso ejecutivo, Proceso ejecutivo prendario, Proceso ejecutivo hipotecario, Proceso monitorio, Recurso de casación"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-393278"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "En la ejecución de sentencia, liquidar intereses y pedir embargos cada año interrumpe la prescripción, aunque el embargo se levante después por inactividad."
+considerando_ratio: "VII y VIII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código de Comercio, artículos 968, 977 y 984. Tiene voto salvado."
 ---
 # Resolución N.° 730-2007 — Sala Primera de la Corte
 

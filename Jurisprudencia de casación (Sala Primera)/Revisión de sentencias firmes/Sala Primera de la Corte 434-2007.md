@@ -9,11 +9,16 @@ expediente: "070000840004CI"
 clase: "Recurso de revisión"
 resultado: "De Fondo"
 redactor: "No indica redactor"
-materia: "Civil (posesión de mala fe)"
+materia: "Revisión de sentencias firmes"
 descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-379760"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Rechazo de plano"
+ratio: "La revisión por contradicción con una sentencia anterior exige haber estado ausente, con curador procesal, y aportar ese fallo; no sirve para discutir la mala fe declarada."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código Procesal Civil anterior, artículo 619, inciso 8)."
 ---
 # Resolución N.° 434-2007 — Sala Primera de la Corte
 

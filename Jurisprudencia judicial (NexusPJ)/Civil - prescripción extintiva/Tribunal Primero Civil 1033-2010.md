@@ -9,11 +9,16 @@ expediente: "960075730266CA"
 clase: "Proceso ejecutivo simple"
 resultado: "De Fondo"
 redactor: "Gerardo Parajeles Vindas"
-materia: "Civil (prescripción (renuncia))"
+materia: "Civil - prescripción extintiva"
 descriptores: "Prescripción"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-523957"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Muerto el deudor, el acreedor debe abrir el sucesorio y notificar al albacea para interrumpir la prescripción; que los herederos conozcan la deuda no basta."
+considerando_ratio: "III y siguientes"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "El albacea no renuncia a la prescripción por pedir que se levante un embargo."
 ---
 # Resolución N.° 1033-2010 — Tribunal Primero Civil
 

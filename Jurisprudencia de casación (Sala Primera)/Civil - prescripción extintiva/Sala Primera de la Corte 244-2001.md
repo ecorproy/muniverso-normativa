@@ -9,11 +9,16 @@ expediente: "980015940185CI"
 clase: "Incidente de prescripción"
 resultado: "De Fondo"
 redactor: "Hugo Picado Odio"
-materia: "Civil (prescripción (renuncia))"
+materia: "Civil - prescripción extintiva"
 descriptores: "Cédula hipotecaria, Prescripción"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-162259"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "Notificar la demanda hipotecaria al tercero anotante antes de los diez años interrumpe la prescripción, y no puede alegarla quien conocía la deuda y su cobro."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código Civil, artículos 430 y 876."
 ---
 # Resolución N.° 244-2001 — Sala Primera de la Corte
 

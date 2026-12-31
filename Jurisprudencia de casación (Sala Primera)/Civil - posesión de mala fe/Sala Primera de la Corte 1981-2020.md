@@ -14,6 +14,10 @@ descriptores: "Recurso de casación, Usucapión, Prueba, Sociedad anónima, Repr
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-983223"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar en parte"
+ratio: "Al poseedor de mala fe se le pagan las mejoras necesarias, como la limpieza de rondas, y las útiles, como dividir el inmueble en apartos, sin derecho de retención."
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código Civil, artículos 330 y 332. Materia agraria. El monto se fija en ejecución de sentencia."
 ---
 # Resolución N.° 1981-2020 — Sala Primera de la Corte
 

@@ -9,11 +9,16 @@ expediente: "130005231170CJ"
 clase: "Proceso monitorio"
 resultado: "De Fondo"
 redactor: "Christian Quesada Vargas"
-materia: "Civil (prescripción (renuncia))"
+materia: "Civil - prescripción extintiva"
 descriptores: "Proceso monitorio dinerario, Embargo, Prescripción"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-985534"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "La retención y el depósito del salario embargado no interrumpen la prescripción si no se prueba que el deudor supo del cobro antes de notificarle la demanda."
+considerando_ratio: "VII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código de Comercio, artículo 977, inciso a). Cambia la línea anterior de ese Tribunal. En igual sentido, 618-2025."
 ---
 # Resolución N.° 895-2020 — Tribunal Primero de Apelación Civil de San José
 

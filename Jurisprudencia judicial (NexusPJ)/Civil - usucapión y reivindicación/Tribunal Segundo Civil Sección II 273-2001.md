@@ -9,11 +9,16 @@ expediente: "990003700011CI"
 clase: "Proceso ordinario civil"
 resultado: "Resolución Interlocutoria"
 redactor: "Juan Ramón Coronado Huertas"
-materia: "Civil (posesión de mala fe)"
+materia: "Civil - usucapión y reivindicación"
 descriptores: "Acción reivindicatoria, Usucapión civil"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-154479"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "El propietario inscrito puede reivindicar aunque nunca haya poseído el terreno: le basta probar su título y que coincide con lo que ocupa el demandado."
+considerando_ratio: "X y XI"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código Civil, artículos 267, 316 y 320."
 ---
 # Resolución N.° 273-2001 — Tribunal Segundo Civil Sección II
 

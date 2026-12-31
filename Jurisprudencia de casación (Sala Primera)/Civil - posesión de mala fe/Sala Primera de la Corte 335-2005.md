@@ -14,6 +14,11 @@ descriptores: "Recurso ante casación en materia agraria, Incongruencia, Posesi�
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-307661"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar en parte"
+ratio: "El poseedor de mala fe solo puede retener el inmueble por las mejoras necesarias; las útiles se le pagan por su valor, y el dueño decide si conserva lo construido o pide destruirlo."
+considerando_ratio: "XVIII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código Civil, artículos 330, 333 y 508. Materia agraria."
 ---
 # Resolución N.° 335-2005 — Sala Primera de la Corte
 

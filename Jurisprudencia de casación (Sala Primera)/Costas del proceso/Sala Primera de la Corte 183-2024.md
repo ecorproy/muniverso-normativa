@@ -9,11 +9,16 @@ expediente: "091005380642CI"
 clase: "Proceso ordinario"
 resultado: "De Fondo"
 redactor: "Iris Rocío Rojas Morales"
-materia: "Civil (posesión de mala fe)"
+materia: "Costas del proceso"
 descriptores: "Acción de reivindicación, Fruto, Ejecución de sentencia, Daños y perjuicios, Costas, Recurso de casación"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0004-1218598"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar en parte"
+ratio: "No hay vencimiento recíproco si se acoge la reivindicación y se rechaza toda la reconvención, aunque se nieguen los daños: las costas van a cargo del vencido."
+considerando_ratio: "VIII"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código Procesal Civil, artículo 73. Lo relativo a los frutos se rechazó."
 ---
 # Resolución N.° 183-2024 — Sala Primera de la Corte
 

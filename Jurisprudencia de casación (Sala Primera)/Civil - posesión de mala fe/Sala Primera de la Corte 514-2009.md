@@ -14,6 +14,11 @@ descriptores: "Mejoras, Acción reivindicatoria, Posesión de mala fe"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-461450"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Las mejoras necesarias y útiles se pagan también al poseedor de mala fe, incluso las hechas después de notificada la demanda, para evitar un enriquecimiento sin causa."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-30"
+clasificacion_duda: "Código Civil, artículos 328, 330 y 332. Comparar con el Tribunal Segundo Civil, Sección I, 447-2002."
 ---
 # Resolución N.° 514-2009 — Sala Primera de la Corte
 
