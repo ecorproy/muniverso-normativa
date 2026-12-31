@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**32.553 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**32.559 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -15,7 +15,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Criterios de la Contraloría (CGR)/** | 5.016 | Oficios y resoluciones de la Contraloría General de la República, todos en la carpeta del punto jurídico que resolvieron: la ficha lo resume en `ratio`, con el sentido de la decisión. Lo nuevo entra a «Criterios y pronunciamientos». Fuente: buscador de la CGR. |
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
 | **Jurisprudencia contencioso administrativa (TCA)/** | 2.603 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
-| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.501 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
+| **Jurisprudencia constitucional (Sala Constitucional)/** | 1.507 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
 | **Jurisprudencia de casación (Sala Primera)/** | 290 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia judicial (NexusPJ)/** | 884 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». |
@@ -241,7 +241,7 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Colegios profesionales - potestad disciplinaria: 13
 - Colegios profesionales - requisitos y examen de incorporación: 13
 - Colegios profesionales - retiro de los agremiados: 5
-- Competencia de la Sala - asuntos de legalidad ordinaria: 177
+- Competencia de la Sala - asuntos de legalidad ordinaria: 178
 - Competencia de la Sala - conflictos de competencia constitucional: 1
 - Competencia de la Sala - cumplimiento y trámite ante el jerarca impropio: 23
 - Competencia de la Sala - demora administrativa ante la jurisdicción contencioso administrativa: 32
@@ -256,7 +256,7 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Convenciones colectivas: 9
 - Cosa juzgada y reiteración de gestiones: 15
 - Cumplimiento de sentencias y gestiones posteriores: 48
-- Debido proceso: 75
+- Debido proceso: 76
 - Declaratoria de persona non grata: 2
 - Derecho a la educación: 6
 - Derecho a la paz: 6
@@ -281,12 +281,12 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Intimidad, datos personales y secreto de las comunicaciones: 4
 - Jerarquía impropia municipal: 2
 - Justicia administrativa pronta y cumplida (demora en resolver): 133
-- Justicia pronta y cumplida en sede judicial: 2
+- Justicia pronta y cumplida en sede judicial: 3
 - Legitimación del Alcalde ante la Sala: 2
 - Libertad de asociación: 1
 - Libertad de expresión e información: 6
 - Libertad de trabajo y de comercio: 6
-- Libertad personal: 4
+- Libertad personal: 6
 - Libertad religiosa y de culto: 2
 - Libertades públicas: 1
 - Licencias y actividades comerciales - potestad municipal: 6
@@ -300,7 +300,7 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Patrimonio cultural: 7
 - Pensiones y jubilaciones: 3
 - Peritos judiciales - régimen y sanciones: 1
-- Personas privadas de libertad - condiciones y derechos: 3
+- Personas privadas de libertad - condiciones y derechos: 4
 - Planificación urbana y derecho de propiedad: 11
 - Poder Ejecutivo - competencias y desconcentración: 2
 - Policía municipal - creación y competencias: 2
