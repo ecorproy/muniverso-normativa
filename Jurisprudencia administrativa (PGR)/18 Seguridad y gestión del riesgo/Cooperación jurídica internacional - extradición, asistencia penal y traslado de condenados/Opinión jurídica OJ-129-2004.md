@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "En el tratado de extradición con Trinidad y Tobago, si se niega la entrega de un nacional, el país debe poder juzgarlo, para evitar la impunidad."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-31"
-clasificacion_duda: "Voto 6766-1994 de la Sala Constitucional. Revisar frente a la reforma del artículo 32 de la Constitución de 2025."
+clasificacion_duda: "Voto 6766-1994 de la Sala Constitucional. Es anterior a la Ley 10730, que reformó el artículo 32 de la Constitución y admite extraditar costarricenses por narcotráfico y terrorismo, y a la Ley 10835, que ajustó la Ley de Extradición."
 ---
 # Opinión jurídica OJ-129-2004
 

@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El tratado de extradición con Corea no puede atender a cuándo se adquirió la nacionalidad, porque ningún costarricense puede ser extraditado."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-31"
-clasificacion_duda: "Constitución Política, artículo 32. Revisar frente a su reforma de 2025."
+clasificacion_duda: "Constitución Política, artículo 32. Es anterior a la Ley 10730, que reformó el artículo 32 de la Constitución y admite extraditar costarricenses por narcotráfico y terrorismo, y a la Ley 10835, que ajustó la Ley de Extradición."
 ---
 # Opinión jurídica OJ-082-2005
 

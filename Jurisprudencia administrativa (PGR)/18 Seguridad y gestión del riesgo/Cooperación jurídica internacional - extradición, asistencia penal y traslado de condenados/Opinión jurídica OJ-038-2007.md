@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "En el tratado de extradición con Francia, la prescripción debe regirse por la ley del Estado que pide la entrega."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-31"
-clasificacion_duda: "También recuerda que no se extradita a costarricenses, por nacimiento o naturalización. Revisar frente a la reforma del artículo 32 de la Constitución de 2025."
+clasificacion_duda: "También recuerda que no se extradita a costarricenses, por nacimiento o naturalización. Es anterior a la Ley 10730, que reformó el artículo 32 de la Constitución y admite extraditar costarricenses por narcotráfico y terrorismo, y a la Ley 10835, que ajustó la Ley de Extradición."
 ---
 # Opinión jurídica OJ-038-2007
 

@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "En el tratado con Paraguay, la extradición de nacionales debe ser motivo obligatorio de rechazo y no facultativo."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-31"
-clasificacion_duda: "Ley de Extradición, artículo 3. Revisar frente a la reforma del artículo 32 de la Constitución de 2025."
+clasificacion_duda: "Ley de Extradición, artículo 3. Es anterior a la Ley 10730, que reformó el artículo 32 de la Constitución y admite extraditar costarricenses por narcotráfico y terrorismo, y a la Ley 10835, que ajustó la Ley de Extradición."
 ---
 # Opinión jurídica OJ-085-2001
 
