@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**32.496 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**32.512 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -17,7 +17,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Jurisprudencia contencioso administrativa (TCA)/** | 2.603 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia constitucional (Sala Constitucional)/** | 1.500 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
 | **Jurisprudencia de casación (Sala Primera)/** | 289 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
-| **Jurisprudencia judicial (NexusPJ)/** | 829 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia judicial (NexusPJ)/** | 845 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». |
 | **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
 | **Jurisprudencia penal juvenil (Tribunal de Apelación)/** | 1 | Una sentencia reunida para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
@@ -422,21 +422,21 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Penal - acción civil resarcitoria: 4
 - Penal - allanamiento: 2
 - Penal - autoría y participación: 6
-- Penal - concurso de delitos: 25
+- Penal - concurso de delitos: 34
 - Penal - dolo eventual: 1
 - Penal - dolo eventual y culpa: 10
 - Penal - error de prohibición: 6
 - Penal - error de tipo: 8
-- Penal - fijación de la pena: 17
+- Penal - fijación de la pena: 18
 - Penal - fundamentación de la sentencia: 11
 - Penal - homicidio e incendio: 1
-- Penal - ne bis in idem: 3
-- Penal - prescripción de la acción: 22
+- Penal - ne bis in idem: 4
+- Penal - prescripción de la acción: 23
 - Penal - prisión preventiva: 3
 - Penal - querella y acción civil - desistimiento y representación: 7
-- Penal - recursos, revisión y trámite: 2
+- Penal - recursos, revisión y trámite: 4
 - Penal - reparación integral y conciliación: 3
-- Penal - suspensión del proceso a prueba: 7
+- Penal - suspensión del proceso a prueba: 9
 - Penal - tipicidad de los delitos patrimoniales: 3
 - Pensiones y jubilaciones: 4
 - Potestad disciplinaria en el empleo público: 57
