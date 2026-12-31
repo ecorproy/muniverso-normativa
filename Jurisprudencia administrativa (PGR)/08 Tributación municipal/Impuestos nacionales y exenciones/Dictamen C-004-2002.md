@@ -14,7 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Los contratos turísticos no dan derecho adquirido a los incentivos fiscales, que leyes posteriores pueden modificar."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
-clasificacion_duda: "Reconsidera en forma tácita y parcial dictámenes anteriores, según la marca de SINALEVI."
+clasificacion_duda: "Reconsidera en forma tácita y parcial los criterios anteriores sobre los incentivos de la Ley 6990 tras la Ley 7293, entre ellos el C-233-1998."
 ---
 # Dictamen C-004-2002
 

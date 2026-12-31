@@ -7,6 +7,7 @@ institucion: "Servicio Fitosanitario del Estado"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21402&param2=0"
 descargado: "2026-12-27"
+reconsiderado_por: "C-266-2021 (en parte)"
 ---
 # Dictamen C-283-2018
 

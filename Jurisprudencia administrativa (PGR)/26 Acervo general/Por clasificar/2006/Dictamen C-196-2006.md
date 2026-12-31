@@ -7,6 +7,7 @@ institucion: "Ministerio de Cultura, Juventud y Deportes"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14070&param2=0"
 descargado: "2026-12-28"
+reconsiderado_por: "C-090-2016 (en parte)"
 ---
 # Dictamen C-196-2006
 

@@ -16,6 +16,7 @@ ratio: "La unidad coordinadora y la agencia administradora del préstamo 1436/OC
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "El encabezado oficial lo marca como «Reconsiderado de oficio parcialmente»; el dictamen posterior no consta en el acervo."
+reconsiderado_por: "C-430-2005 (en parte)"
 ---
 # Dictamen C-095-2005
 
