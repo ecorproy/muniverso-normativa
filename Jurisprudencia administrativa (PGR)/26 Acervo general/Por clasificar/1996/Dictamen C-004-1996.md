@@ -7,6 +7,7 @@ institucion: "Consejo de Salud Ocupacional"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=233&param2=0"
 descargado: "2026-12-28"
+reconsiderado_por: "C-204-2002"
 ---
 # Dictamen C-004-1996
 
