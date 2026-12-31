@@ -14,6 +14,11 @@ descriptores: "Letra de cambio, Título ejecutivo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-147189"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Si la letra no dice dónde se paga, vale como lugar de pago el que consta junto al nombre del librado al aceptarla."
+considerando_ratio: "Único"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 727, inciso e), y 728."
 ---
 # Resolución N.° 437-2001 — Tribunal Primero Civil
 

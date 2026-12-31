@@ -14,6 +14,11 @@ descriptores: "Letra de cambio, Título ejecutivo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-259370"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "La letra que no indica el lugar de emisión, ni tiene un lugar junto al nombre del librador, no vale como letra de cambio ni es título ejecutivo."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 727, inciso g), y 728. Apeló un tercero interesado."
 ---
 # Resolución N.° 1551-2003 — Tribunal Primero Civil
 

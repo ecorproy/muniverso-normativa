@@ -14,6 +14,11 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-147279"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Al aceptar la letra no hace falta indicar lugar y fecha; la ley solo los exige para su emisión, y basta señalar como lugar de pago las oficinas del acreedor."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 727, inciso g)."
 ---
 # Resolución N.° 98-2001 — Tribunal Primero Civil
 

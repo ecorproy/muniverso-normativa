@@ -14,6 +14,11 @@ descriptores: "Letra de cambio, Prescripción mercantil"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-254346"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "La letra sin fecha de vencimiento se paga a la vista, y su prescripción de cuatro años corre desde que se presentó para el cobro."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 727, 728 y 795."
 ---
 # Resolución N.° 1396-2003 — Tribunal Primero Civil
 

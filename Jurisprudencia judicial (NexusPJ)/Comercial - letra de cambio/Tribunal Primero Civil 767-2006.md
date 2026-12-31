@@ -14,6 +14,11 @@ descriptores: "Letra de cambio, Título ejecutivo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-350498"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "La letra que no indica la moneda no es título ejecutivo, y no puede presumirse que son colones."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 727, inciso b), y 728. Decisión de mayoría; el voto salvado admitía completarla con la demanda. Igual a la 873-2002."
 ---
 # Resolución N.° 767-2006 — Tribunal Primero Civil
 

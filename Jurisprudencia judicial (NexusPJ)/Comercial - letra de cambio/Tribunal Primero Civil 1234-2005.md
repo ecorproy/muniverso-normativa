@@ -14,6 +14,11 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-330434"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar en parte"
+ratio: "Garantizar un crédito revolutivo no le quita a la letra su fuerza ejecutiva; el deudor debe probar que el pacto la condicionó o que debe menos."
+considerando_ratio: "IV y VI"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Sigue el voto 96-2002. También condena en costas a la parte vencida, que se habían exonerado."
 ---
 # Resolución N.° 1234-2005 — Tribunal Primero Civil
 

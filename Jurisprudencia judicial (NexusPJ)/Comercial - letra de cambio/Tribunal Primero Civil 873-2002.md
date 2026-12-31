@@ -14,6 +14,11 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-210967"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "La letra que no indica la moneda no es título ejecutivo, porque también puede pactarse en moneda extranjera y el documento debe bastarse a sí mismo."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 727, inciso b). Igual a la 580-2001 y a la 767-2006."
 ---
 # Resolución N.° 873-2002 — Tribunal Primero Civil
 

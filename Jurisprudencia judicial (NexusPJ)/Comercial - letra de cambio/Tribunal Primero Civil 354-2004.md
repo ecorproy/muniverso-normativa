@@ -14,6 +14,11 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-261934"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Quien alega que la letra se relaciona con otra deuda o que ya la pagó debe probarlo; el librador solo necesita aparecer con su nombre."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 727, inciso h). Código Procesal Civil anterior, artículo 317."
 ---
 # Resolución N.° 354-2004 — Tribunal Primero Civil
 

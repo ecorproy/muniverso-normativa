@@ -14,6 +14,11 @@ descriptores: "Letra de cambio, Proceso ejecutivo, Título ejecutivo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-304241"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar en parte"
+ratio: "El arreglo de pago posterior sustituye la deuda original, y la letra pierde su fuerza ejecutiva, también contra el avalista."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Decisión de mayoría, con voto salvado. Se eximió a la actora del pago de costas por su buena fe."
 ---
 # Resolución N.° 371-2005 — Tribunal Primero Civil
 

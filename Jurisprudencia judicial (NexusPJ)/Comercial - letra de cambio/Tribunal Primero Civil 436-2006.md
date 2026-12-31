@@ -14,6 +14,11 @@ descriptores: "Letra de cambio, Título ejecutivo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-342518"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "La falta del lugar de emisión se subsana con el que consta al reverso, junto a la aceptación hecha el mismo día."
+considerando_ratio: "Único"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 727, inciso g), y 728."
 ---
 # Resolución N.° 436-2006 — Tribunal Primero Civil
 

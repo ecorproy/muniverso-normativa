@@ -14,6 +14,11 @@ descriptores: "Endoso, Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-586436"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "El endoso hecho después del vencimiento sigue siendo endoso, con efectos de cesión: no exige contrato ni notificar al deudor para dar curso al cobro."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 491, 704 y 745. Tribunal unipersonal; cita un voto salvado en contra (125-2010). Lo sigue la sentencia 1078-2016."
 ---
 # Resolución N.° 637-2013 — Tribunal Primero Civil
 

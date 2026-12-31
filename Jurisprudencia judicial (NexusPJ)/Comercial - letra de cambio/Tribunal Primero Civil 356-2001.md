@@ -14,6 +14,11 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-147098"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar en parte"
+ratio: "No libera al deudor un pago que consta solo en sus propios libros, ni una cancelación de hipotecas que fue anulada."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 267. Solo se corrigió el monto de los intereses."
 ---
 # Resolución N.° 356-2001 — Tribunal Primero Civil
 

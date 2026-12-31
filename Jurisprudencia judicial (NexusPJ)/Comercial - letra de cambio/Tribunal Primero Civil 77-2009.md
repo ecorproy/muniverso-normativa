@@ -14,6 +14,11 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-430368"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "La falta de firma del librador no le quita fuerza ejecutiva a la letra si es la misma persona que la aceptó como librado."
+considerando_ratio: "Único"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 727, inciso h). El librador que no firma no responde, pero sí el librado que aceptó."
 ---
 # Resolución N.° 77-2009 — Tribunal Primero Civil
 

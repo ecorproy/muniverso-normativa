@@ -14,6 +14,11 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-151111"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "El lugar de pago queda bien definido si la letra indica el nombre de la empresa acreedora, porque el deudor conoce sus oficinas."
+considerando_ratio: "Único"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 727. Decisión de mayoría, con voto salvado."
 ---
 # Resolución N.° 673-2001 — Tribunal Primero Civil
 

@@ -14,6 +14,11 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-393260"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "La letra firmada para responder por eventuales daños, y no por una deuda de dinero, no es título ejecutivo: le falta el mandato puro y simple de pagar."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 727, inciso b). Las letras garantizaban máquinas entregadas en consignación. Se distingue del voto 96-2002."
 ---
 # Resolución N.° 1103-2007 — Tribunal Primero Civil
 

@@ -14,6 +14,11 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-151087"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar en parte"
+ratio: "Si la letra no dice cada cuánto se pagan los intereses, se entienden anuales y no mensuales, por ser lo más favorable al deudor."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "La letra sustituyó facturas vencidas y se tuvo por título ejecutivo."
 ---
 # Resolución N.° 640-2001 — Tribunal Primero Civil
 

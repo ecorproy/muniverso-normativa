@@ -14,6 +14,11 @@ descriptores: "Letra de cambio, Factura"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-379037"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "El acreedor puede tener facturas y letras por la misma deuda y cobrar con cualquiera, pero no con ambas; al deudor le toca probar que debe menos."
+considerando_ratio: "III y IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 460, 727 y 783."
 ---
 # Resolución N.° 544-2007 — Tribunal Primero Civil
 

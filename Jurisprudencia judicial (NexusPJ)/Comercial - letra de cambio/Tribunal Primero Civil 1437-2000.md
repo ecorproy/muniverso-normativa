@@ -14,6 +14,11 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-148584"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "El requisito de lugar y fecha de emisión se cumple si constan en cualquier parte del documento, por lo que debe darse curso a la demanda."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 727, inciso g)."
 ---
 # Resolución N.° 1437-2000 — Tribunal Primero Civil
 

@@ -14,6 +14,11 @@ descriptores: "Letra de cambio, Endoso"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-679026"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "El endoso posterior al vencimiento no exige las formalidades de la cesión: transmite el crédito, pero permite oponer las excepciones que cabían contra el endosante."
+considerando_ratio: "V y siguientes"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 704 y 745. La firma del aval se tuvo por falsa según la pericia, y la demanda se rechazó contra esa persona sin costas."
 ---
 # Resolución N.° 1078-2016 — Tribunal Primero Civil
 

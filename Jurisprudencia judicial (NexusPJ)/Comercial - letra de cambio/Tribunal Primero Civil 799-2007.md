@@ -14,6 +14,11 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-382819"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Cobrar menos de lo que dice la letra no demuestra que se pactara pagar en cuotas, así que no le quita su fuerza ejecutiva."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 668. Si la letra circuló, el deudor debe alegar la mala fe del endoso."
 ---
 # Resolución N.° 799-2007 — Tribunal Primero Civil
 

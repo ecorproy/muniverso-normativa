@@ -14,6 +14,11 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-150542"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "No hace falta que el librador firme la letra: basta indicar su nombre, y puede girarse a la orden del propio librador."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 727, inciso h), y 729. Los recibos que no mencionan la letra no prueban abonos."
 ---
 # Resolución N.° 1593-2000 — Tribunal Primero Civil
 

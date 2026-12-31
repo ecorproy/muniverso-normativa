@@ -14,6 +14,11 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-145388"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Al apelar el auto que despacha la ejecución no se discute el negocio que dio origen a la letra; eso se resuelve en la sentencia."
+considerando_ratio: "Único"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código Procesal Civil anterior, artículos 438 y 440."
 ---
 # Resolución N.° 297-2001 — Tribunal Primero Civil
 

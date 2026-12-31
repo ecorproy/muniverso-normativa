@@ -14,6 +14,11 @@ descriptores: "Proceso ejecutivo, Letra de cambio, Título ejecutivo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-157095"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "La letra conserva su fuerza ejecutiva si el deudor no prueba que garantizaba un contrato de tarjeta de crédito."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código Procesal Civil anterior, artículo 565, sobre no perjudicar al único apelante."
 ---
 # Resolución N.° 752-2001 — Tribunal Primero Civil
 

@@ -14,6 +14,11 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-251493"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "La letra que respalda el saldo de una compraventa conserva su fuerza ejecutiva, aunque el acreedor no se dedique a prestar dinero."
+considerando_ratio: "III y IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 727. Los pagos con otras letras debían relacionarse con la que se cobra."
 ---
 # Resolución N.° 719-2003 — Tribunal Primero Civil
 

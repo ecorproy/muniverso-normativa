@@ -14,6 +14,11 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-146984"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar en parte"
+ratio: "Si la letra circuló por endoso, el deudor no puede discutir el negocio de origen, salvo que alegue y pruebe que el endoso se hizo para perjudicarlo."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 668 y 759. El plazo de un año para presentarla se refiere al cobro extrajudicial. Solo se corrigió el monto de los intereses."
 ---
 # Resolución N.° 298-2001 — Tribunal Primero Civil
 

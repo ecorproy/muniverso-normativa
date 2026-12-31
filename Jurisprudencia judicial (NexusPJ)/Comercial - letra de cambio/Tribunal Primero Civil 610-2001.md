@@ -14,6 +14,11 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-153706"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Indicar como lugar de pago las oficinas del acreedor es suficiente, y no hace falta que el endoso tenga fecha."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 728, 759 y 795."
 ---
 # Resolución N.° 610-2001 — Tribunal Primero Civil
 

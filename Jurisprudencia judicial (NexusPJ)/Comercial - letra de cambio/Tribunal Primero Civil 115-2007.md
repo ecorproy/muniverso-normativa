@@ -14,6 +14,11 @@ descriptores: "Letra de cambio, Título ejecutivo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-370403"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "La letra que garantiza un arrendamiento pagadero en cuotas no es título ejecutivo, porque la ley declara nulas las letras con vencimientos sucesivos."
+considerando_ratio: "III y IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 758. Decisión de mayoría, con voto salvado. La relación de origen se analiza porque la letra no circuló."
 ---
 # Resolución N.° 115-2007 — Tribunal Primero Civil
 

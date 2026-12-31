@@ -14,6 +14,11 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-141832"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "La letra entregada como garantía de un contrato no es título ejecutivo, porque no contiene un mandato puro y simple de pagar."
+considerando_ratio: "III y IV"
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 727. Criterio que el propio Tribunal cambió en el voto 96-2002: ver las sentencias 1336-2005 y 1234-2005."
 ---
 # Resolución N.° 121-2001 — Tribunal Primero Civil
 

@@ -14,6 +14,10 @@ descriptores: "Letra de cambio, Proceso ejecutivo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-252632"
 descargado: "2026-12-31"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "El requisito del librador se cumple con su nombre o con su firma, y basta una sola firma si el librador y el librado son la misma persona."
+clasificacion: "Por ratio decidendi, lectura del 2026-12-31"
+clasificacion_duda: "Código de Comercio, artículo 727, inciso h)."
 ---
 # Resolución N.° 1182-2003 — Tribunal Primero Civil
 
