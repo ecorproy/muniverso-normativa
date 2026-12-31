@@ -7,6 +7,7 @@ institucion: "Instituto Costarricense de Electricidad"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=8737&param2=0"
 descargado: "2026-12-27"
+aclarado_por: "C-221-1998"
 ---
 # Dictamen C-181-1998
 

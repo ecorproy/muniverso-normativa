@@ -14,6 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "La Oficina Nacional de Semillas está sujeta a la Ley 8131 y a la Autoridad Presupuestaria, pero no a la Caja Única por sus propios recursos."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
+reconsiderado_por: "C-217-2005 (en parte)"
 ---
 # Dictamen C-339-2001
 
