@@ -14,6 +14,7 @@ ratio: "El notario con salario en un ente público no puede cobrar honorarios po
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-31"
 clasificacion_duda: "Ley Orgánica del Banco Central, artículo 173. Reconsidera de oficio doce pronunciamientos que negaban la competencia de la Procuraduría en materia notarial."
+aclarado_por: "C-016-2007"
 ---
 # Dictamen C-477-2006
 
