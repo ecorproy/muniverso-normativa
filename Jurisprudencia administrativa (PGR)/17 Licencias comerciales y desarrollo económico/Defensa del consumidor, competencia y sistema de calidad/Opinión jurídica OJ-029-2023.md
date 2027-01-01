@@ -4,9 +4,16 @@ tipo: "Opinión jurídica de la Procuraduría General de la República"
 fecha: "2023-03-17"
 consultante: "Vílchez Obando Nancy"
 institucion: "Asamblea Legislativa"
-materia: "Acervo general de la PGR (por clasificar)"
+materia: "Licencias comerciales y desarrollo económico"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23882&param2=0"
 descargado: "2026-12-27"
+fondo: "Licencias comerciales y desarrollo económico"
+punto_juridico: "Defensa del consumidor, competencia y sistema de calidad"
+sentido_del_dictamen: "Opinión sobre proyecto de ley"
+ratio: "Fijar por ley un precio máximo a los combustibles se aparta del artículo 5 de la Ley 7472: la regulación de precios es excepcional y temporal, y la dicta el Poder Ejecutivo por decreto, con parecer de la Comisión para Promover la Competencia. No es vinculante."
+considerando_ratio: "II y III"
+clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-01"
+clasificacion_duda: "Proyecto de ley 23.308. Recomienda consultar a la ARESEP y a RECOPE."
 ---
 # Opinión jurídica OJ-029-2023
 

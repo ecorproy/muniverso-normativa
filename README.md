@@ -2,13 +2,13 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**32.639 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**32.640 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
 | Carpeta | Documentos | Contenido y criterio de orden |
 |---|---|---|
-| **Leyes y decretos nacionales/** | 704 | Leyes, códigos, decretos ejecutivos, tratados y una metodología tarifaria de la ARESEP, por materia (18 carpetas). Fuente: SINALEVI. |
+| **Leyes y decretos nacionales/** | 705 | Leyes, códigos, decretos ejecutivos, tratados y dos resoluciones tarifarias de la ARESEP, por materia (18 carpetas). Fuente: SINALEVI. |
 | **Leyes locales/** | 99 | Leyes de patentes, impuestos municipales y licencias de un cantón, por provincia y cantón. Fuente: SINALEVI. |
 | **Reglamentos municipales/** | 5.030 | Reglamentos de cada municipalidad y concejo municipal de distrito, por provincia y cantón; los de federaciones, UNGL e IFAM van en «Entes intermunicipales». Fuente: SINALEVI. |
 | **Jurisprudencia administrativa (PGR)/** | 15.448 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Dentro de ellas, los ya leídos están en la subcarpeta del punto jurídico que resolvieron, resumido en `ratio`; si otro dictamen los reconsideró, lo dice `reconsiderado_por`. `Índice por artículo del Código Municipal.md` ordena por artículo lo que la PGR ha dicho de la Ley 7794; `norma_posterior` avisa si la norma cambió después. Lo nuevo entra a «Por clasificar». Fuente: SINALEVI. |
@@ -48,7 +48,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Municipal: 60
 - Penal: 40
 - Seguridad social: 10
-- Servicios públicos: 63
+- Servicios públicos: 64
 - Social: 112
 - Tributario: 47
 
@@ -91,7 +91,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - 14 Ordenamiento territorial y urbanismo: 461
 - 15 Infraestructura vial y obra pública: 247
 - 16 Catastro, valoración y bienes inmuebles: 92
-- 17 Licencias comerciales y desarrollo económico: 323
+- 17 Licencias comerciales y desarrollo económico: 325
 - 18 Seguridad y gestión del riesgo: 194
 - 19 Desarrollo social, cultura y deporte: 332
 - 20 Control interno, probidad y transparencia: 272
