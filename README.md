@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**32.588 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**32.617 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -12,7 +12,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Leyes locales/** | 99 | Leyes de patentes, impuestos municipales y licencias de un cantón, por provincia y cantón. Fuente: SINALEVI. |
 | **Reglamentos municipales/** | 5.030 | Reglamentos de cada municipalidad y concejo municipal de distrito, por provincia y cantón; los de federaciones, UNGL e IFAM van en «Entes intermunicipales». Fuente: SINALEVI. |
 | **Jurisprudencia administrativa (PGR)/** | 15.448 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Dentro de ellas, los ya leídos están en la subcarpeta del punto jurídico que resolvieron, resumido en `ratio`; si otro dictamen los reconsideró, lo dice `reconsiderado_por`. `Índice por artículo del Código Municipal.md` ordena por artículo lo que la PGR ha dicho de la Ley 7794; `norma_posterior` avisa si la norma cambió después. Lo nuevo entra a «Por clasificar». Fuente: SINALEVI. |
-| **Criterios de la Contraloría (CGR)/** | 5.016 | Oficios y resoluciones de la Contraloría General de la República, todos en la carpeta del punto jurídico que resolvieron: la ficha lo resume en `ratio`, con el sentido de la decisión. Lo nuevo entra a «Criterios y pronunciamientos». Fuente: buscador de la CGR. |
+| **Criterios de la Contraloría (CGR)/** | 5.017 | Oficios y resoluciones de la Contraloría General de la República, todos en la carpeta del punto jurídico que resolvieron: la ficha lo resume en `ratio`, con el sentido de la decisión. Lo nuevo entra a «Criterios y pronunciamientos». Fuente: buscador de la CGR. |
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
 | **Jurisprudencia contencioso administrativa (TCA)/** | 2.607 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia constitucional (Sala Constitucional)/** | 1.518 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
@@ -25,7 +25,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Jurisprudencia comparada/** | 34 | Sentencias de otros países, en la carpeta de su ratio decidendi; el país está en la ficha. |
 | **Práctica administrativa (Municipalidad de Escazú)/** | 329 | Criterios y proyectos de la Asesoría Jurídica de Escazú, anonimizados; no entran al catálogo de la app. |
 | **Índices de precios para reajuste (2018-2026)/** | 22 | Series de índices oficiales (tablas y CSV) para el reajuste y la revisión de precios. |
-| **Documentos de contexto/** | 11 | Circulares, mociones, informes internacionales y otros documentos de apoyo. |
+| **Documentos de contexto/** | 39 | Circulares, mociones, informes internacionales, doctrina y estudios nacionales y otros documentos de apoyo. |
 
 `herramientas/` contiene los programas de descarga y clasificación, sus archivos de estado y pedidos, el catálogo de la app (`herramientas/app/catalogo.tsv.gz`) y el código del índice de búsqueda (`herramientas/cerebro/`).
 
@@ -120,7 +120,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - 15 Infraestructura vial y obra pública: 114
 - 16 Catastro, valoración y bienes inmuebles: 15
 - 17 Licencias comerciales y desarrollo económico: 113
-- 18 Seguridad y gestión del riesgo: 66
+- 18 Seguridad y gestión del riesgo: 67
 - 19 Desarrollo social, cultura y deporte: 262
 - 20 Control interno, probidad y transparencia: 737
 - 21 Gobierno digital y gestión documental: 40

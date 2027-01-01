@@ -1,6 +1,6 @@
 # Criterios de la Contraloría General de la República
 
-Oficios y resoluciones de la CGR (potestad consultiva, art. 29 de la Ley Orgánica de la Contraloría, Ley 7428; contratación pública; presupuesto), ordenados por el punto jurídico que resolvieron. Los 5.016 están clasificados al 25 de diciembre de 2026. Cada archivo lleva su ficha (número, fecha, emisor, consultante, materia, temas y enlace al PDF oficial en cgrfiles.cgr.go.cr) y el texto del oficio.
+Oficios y resoluciones de la CGR (potestad consultiva, art. 29 de la Ley Orgánica de la Contraloría, Ley 7428; contratación pública; presupuesto), ordenados por el punto jurídico que resolvieron. Los 5.017 están clasificados al 31 de diciembre de 2026. Cada archivo lleva su ficha (número, fecha, emisor, consultante, materia, temas y enlace al PDF oficial en cgrfiles.cgr.go.cr) y el texto del oficio.
 
 Esta carpeta entra en la app desde Muniverso 1.1.4, en la pestaña «Contraloría y Hacienda» de la jurisprudencia, separada de los dictámenes de la PGR.
 
