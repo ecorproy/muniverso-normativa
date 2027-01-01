@@ -4,9 +4,16 @@ tipo: "Opinión jurídica de la Procuraduría General de la República"
 fecha: "2007-02-05"
 consultante: "Silma Elisa Bolaños Cerdas"
 institucion: "Asamblea Legislativa"
-materia: "Acervo general de la PGR (por clasificar)"
+materia: "Licencias comerciales y desarrollo económico"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=14375&param2=0"
 descargado: "2026-12-27"
+fondo: "Licencias comerciales y desarrollo económico"
+punto_juridico: "Defensa del consumidor, competencia y sistema de calidad"
+sentido_del_dictamen: "Opinión sobre proyecto de ley"
+ratio: "El legislador puede decidir cuándo regula precios el Estado, con el límite de la proporcionalidad; hoy la Ley 7472 solo lo permite de forma excepcional y temporal. Recomienda revisar los artículos 3, 4 y 5 del proyecto. No es vinculante."
+considerando_ratio: "II y conclusiones"
+clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-01"
+clasificacion_duda: "Proyecto de ley 16.281, sobre participación de los consumidores en la fijación de precios."
 ---
 # Opinión jurídica OJ-007-2007
 
