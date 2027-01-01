@@ -15,6 +15,7 @@ ratio: "Las actas de un órgano colegiado de una empresa pública pueden llevars
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
 clasificacion_duda: "Reconsidera de oficio el C-202-82."
+aclarado_por: "C-275-2007"
 ---
 # Dictamen C-246-2007
 
