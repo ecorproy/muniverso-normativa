@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**32.640 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**32.648 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -25,7 +25,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Jurisprudencia comparada/** | 34 | Sentencias de otros países, en la carpeta de su ratio decidendi; el país está en la ficha. |
 | **Práctica administrativa (Municipalidad de Escazú)/** | 329 | Criterios y proyectos de la Asesoría Jurídica de Escazú, anonimizados; no entran al catálogo de la app. |
 | **Índices de precios para reajuste (2018-2026)/** | 22 | Series de índices oficiales (tablas y CSV) para el reajuste y la revisión de precios. |
-| **Documentos de contexto/** | 39 | Circulares, mociones, informes internacionales, doctrina y estudios nacionales y otros documentos de apoyo. |
+| **Documentos de contexto/** | 47 | Circulares, mociones, informes internacionales, doctrina y estudios nacionales y otros documentos de apoyo. |
 
 `herramientas/` contiene los programas de descarga y clasificación, sus archivos de estado y pedidos, el catálogo de la app (`herramientas/app/catalogo.tsv.gz`) y el código del índice de búsqueda (`herramientas/cerebro/`).
 
