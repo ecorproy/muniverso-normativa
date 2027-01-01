@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Con fallos contradictorios de la Sala Constitucional, solo ella puede aclarar quién fija la tarifa de los acueductos municipales, así que no lo afirma de la ARESEP."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-31"
-clasificacion_duda: "Comparar con el C-244-1999 y el C-007-2000, que sí le daban esa competencia. Revisar la jurisprudencia posterior."
+clasificacion_duda: "Comparar con el C-244-1999 y el C-007-2000, que sí le daban esa competencia. La contradicción la resolvió la sentencia 2001-010131 de la Sala Constitucional: la tarifa la fija la municipalidad."
 ---
 # Dictamen C-202-2001
 
