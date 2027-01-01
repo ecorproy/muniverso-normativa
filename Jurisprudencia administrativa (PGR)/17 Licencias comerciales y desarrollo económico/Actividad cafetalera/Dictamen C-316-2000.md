@@ -11,10 +11,10 @@ aclarado_por: "C-256-2003"
 fondo: "Licencias comerciales y desarrollo económico"
 punto_juridico: "Actividad cafetalera"
 sentido_del_dictamen: "Evacúa la consulta"
-ratio: "El ICAFE puede demandar en nombre de los productores, como sustituto procesal, tras valorar si el derecho existe y puede probarse; en lo penal, colabora con la denuncia."
+ratio: "El ICAFE puede demandar en defensa de los productores tras valorar si el derecho existe y puede probarse; en lo penal, colabora con la denuncia."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-01"
-clasificacion_duda: "Ley 2762, artículo 9. Aclarado por el C-256-2003."
+clasificacion_duda: "Ley 2762, artículo 9. Lo trata como sustituto procesal; el C-256-2003 aclara que actúa como parte."
 ---
 # Dictamen C-316-2000
 
