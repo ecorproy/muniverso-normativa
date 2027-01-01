@@ -14,6 +14,7 @@ ratio: "La Editorial Costa Rica es un ente público no estatal, según el C-124-
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-29"
 clasificacion_duda: "SINALEVI lo marca como reconsiderado en parte; no se identificó el dictamen que lo hizo."
+reconsiderado_por: "C-052-2002 (en parte)"
 ---
 # Dictamen C-028-2002
 
