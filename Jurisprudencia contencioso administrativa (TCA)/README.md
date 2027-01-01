@@ -5,7 +5,7 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 1 · actualizado 2026-12-31
+Total: 1 · actualizado 2027-01-01
 
 ### Veto municipal (1)
 
@@ -15,7 +15,7 @@ Total: 1 · actualizado 2026-12-31
 
 ## Sentencias ordenadas por ratio decidendi
 
-2603 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
+2607 sentencias. La carpeta es la razón que decidió el caso; la búsqueda de origen queda en el campo `materia` de la ficha.
 
 ### Acceso a la información pública (2)
 
@@ -2270,12 +2270,13 @@ Total: 1 · actualizado 2026-12-31
 | [TCA Sección III 5000-1996](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%205000-1996.md) | 1996-03-08 | Matina | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 | [TCA Sección III 4328-1995](Plazo%20para%20recurrir%20-%20cómputo%20y%20extemporaneidad/TCA%20Sección%20III%204328-1995.md) | 1995-09-22 | Belén | Rechazo de plano | La apelación por inadmisión se presentó fuera del plazo que fija el Código Procesal Civil. |
 
-### Potestad disciplinaria en el empleo público (31)
+### Potestad disciplinaria en el empleo público (34)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 195-2026](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20195-2026.md) | 2026-10-22 |  | Sin lugar | Sancionar a una jueza por el atraso en resolver no invade su función jurisdiccional. |
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 178-2026](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20178-2026.md) | 2026-09-17 |  | Sin lugar | Las responsabilidades disciplinaria y penal son independientes: la absolución posterior no anula el despido. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 172-2026](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20172-2026.md) | 2026-09-10 |  | Sin lugar | La falta al deber de probidad justifica por sí sola el despido, aunque la pérdida sea pequeña: pesa la pérdida de confianza, y desestimar la causa penal no vincula en lo disciplinario. |
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 156-2026](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20156-2026.md) | 2026-08-20 |  | Sin lugar | El recurso no desvirtuó que la gestión de despido se presentó en plazo: la potestad disciplinaria no había prescrito. |
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 132-2026](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20132-2026.md) | 2026-07-22 |  | Sin lugar | El despido es proporcional a la falta, y el sobreseimiento penal no impide la sanción disciplinaria. |
 | [TCA 3759-2026](Potestad%20disciplinaria%20en%20el%20empleo%20público/TCA%203759-2026.md) | 2026-06-09 | Cañas | Sin lugar | El despido y la resolución del jerarca impropio que lo confirmó se ajustan a derecho. |
@@ -2283,6 +2284,8 @@ Total: 1 · actualizado 2026-12-31
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 58-2026](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2058-2026.md) | 2026-03-26 |  | Con lugar | El desacato y la mala fe del servidor violan el deber de probidad y justifican el despido. |
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 54-2026](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2054-2026.md) | 2026-03-19 |  | Con lugar | El plazo para el acto final se cuenta desde el día hábil siguiente a las conclusiones: la sanción se dictó a tiempo. |
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 42-2026](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2042-2026.md) | 2026-03-05 |  | Sin lugar | El plazo para sancionar corre desde que el expediente vuelve al órgano que decide; el de la Comisión es ordenatorio. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 185-2025](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20185-2025.md) | 2025-12-19 |  | Sin lugar | El despido es nulo si el hecho probado no encaja en la falta que se invoca: una actividad docente hecha con los padres presentes y de acuerdo no es desprestigio ni descuido inexcusable. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 184-2025](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20184-2025.md) | 2025-12-19 |  | Sin lugar | No advertir al servidor que puede abstenerse de declarar no causa indefensión si antes, ya notificado del traslado y de su derecho a un abogado, aceptó los hechos por su cuenta. |
 | [TCA 11412-2025](Potestad%20disciplinaria%20en%20el%20empleo%20público/TCA%2011412-2025.md) | 2025-12-18 | Pérez Zeledón | Sin lugar | El servidor no concretó los vicios del procedimiento ni atacó el acto que tuvo por perdida la confianza: no cabe la reinstalación. |
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 179-2025](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20179-2025.md) | 2025-12-11 |  | Con lugar | La potestad disciplinaria había prescrito según la Reforma Procesal Laboral: los actos sancionatorios son nulos. |
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 175-2025](Potestad%20disciplinaria%20en%20el%20empleo%20público/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20175-2025.md) | 2025-12-03 |  | Sin lugar | Violar el deber de probidad basta para cesar al servidor, sin explicar por qué no se aplicó una sanción menor. |
@@ -2444,11 +2447,12 @@ Total: 1 · actualizado 2026-12-31
 | [TCA Sección V 220-2011](Reajuste%20de%20precios%20-%20prueba%20del%20desequilibrio%20económico/TCA%20Sección%20V%20220-2011.md) | 2011-09-30 |  | Parcialmente con lugar | La contratista solo presentó solicitudes sin prueba de sus costos: no procede más reajuste, pero sí el pago de los estudiantes faltantes. |
 | [TCA Sección VI 1755-2009](Reajuste%20de%20precios%20-%20prueba%20del%20desequilibrio%20económico/TCA%20Sección%20VI%201755-2009.md) | 2009-08-27 |  | Sin lugar | El transportista de estudiantes no probó la variación de sus costos: no procede el reajuste. |
 
-### Recurso de casación - admisibilidad y técnica (6)
+### Recurso de casación - admisibilidad y técnica (7)
 
 | Sentencia | Fecha | Municipalidad | Resultado | Ratio |
 |---|---|---|---|---|
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 202-2026](Recurso%20de%20casación%20-%20admisibilidad%20y%20técnica/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20202-2026.md) | 2026-11-12 |  | Sin lugar | El recurso no explica con claridad qué normas o pruebas se infringieron ni combate el fundamento de la sentencia. |
+| [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 83-2026](Recurso%20de%20casación%20-%20admisibilidad%20y%20técnica/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2083-2026.md) | 2026-05-22 |  | Rechazo de plano | El recurso que solo muestra desacuerdo, sin precisar la norma infringida ni combatir las razones del fallo, se rechaza de plano. |
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 75-2026](Recurso%20de%20casación%20-%20admisibilidad%20y%20técnica/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%2075-2026.md) | 2026-04-23 |  | Sin lugar | El rechazo de prueba en la audiencia preliminar debe impugnarse en ese acto con revocatoria: sin ello no cabe casación. |
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 122-2025](Recurso%20de%20casación%20-%20admisibilidad%20y%20técnica/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20122-2025.md) | 2025-09-25 |  | Rechazo de plano | El recurso no explica con claridad qué normas o pruebas se infringieron ni combate el fundamento de la sentencia. |
 | [Tribunal de Casación Contencioso Administrativo y Civil de Hacienda 176-2022](Recurso%20de%20casación%20-%20admisibilidad%20y%20técnica/Tribunal%20de%20Casación%20Contencioso%20Administrativo%20y%20Civil%20de%20Hacienda%20176-2022.md) | 2022-08-18 |  | Inadmisible | Lo resuelto en apelación sobre la medida cautelar no admite casación: el Tribunal carece de competencia funcional. |
