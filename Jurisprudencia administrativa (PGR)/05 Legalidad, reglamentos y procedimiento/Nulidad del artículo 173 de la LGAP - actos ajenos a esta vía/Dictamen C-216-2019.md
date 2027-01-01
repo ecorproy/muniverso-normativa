@@ -15,7 +15,8 @@ ratio: "El reconocimiento de un hijo no es un acto administrativo y no puede anu
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 marca_oficial: "Reconsiderado de oficio parcialmente"
-clasificacion_duda: "El encabezado oficial lo marca como «Reconsiderado de oficio parcialmente»; el dictamen posterior no consta en el acervo."
+clasificacion_duda: "Reconsiderado de oficio en parte por el C-185-2021: la inscripción del reconocimiento ante el Registro Civil sí puede anularse por el artículo 173 de la LGAP."
+reconsiderado_por: "C-185-2021 (en parte)"
 ---
 # Dictamen C-216-2019
 

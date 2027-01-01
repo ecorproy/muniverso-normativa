@@ -13,6 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El CONASSIF no puede limitar por reglamento cuántos años una entidad supervisada contrata a la misma firma de auditores; eso exige ley."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-30"
+reconsiderado_por: "C-384-2003"
 ---
 # Opinión jurídica OJ-030-2003
 
