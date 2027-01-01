@@ -14,6 +14,7 @@ ratio: "El urbanizador debe entregar cerrada el área de juegos infantiles; si n
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-28"
 clasificacion_duda: "Aclarado por el C-230-2001: el cierre no puede impedir el uso público ni la visibilidad."
+aclarado_por: "C-230-2001"
 ---
 # Dictamen C-166-2001
 
