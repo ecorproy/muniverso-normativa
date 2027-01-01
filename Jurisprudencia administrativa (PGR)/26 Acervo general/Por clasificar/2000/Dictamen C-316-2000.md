@@ -7,6 +7,7 @@ institucion: "Instituto del Café"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11152&param2=0"
 descargado: "2026-12-27"
+aclarado_por: "C-256-2003"
 ---
 # Dictamen C-316-2000
 
