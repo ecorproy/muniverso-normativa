@@ -14,6 +14,7 @@ ratio: "La potestad disciplinaria prescribe en un mes, o en cinco años en la Ha
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-29"
 clasificacion_duda: "Anterior a la Reforma Procesal Laboral. Complementado por el C-329-2003."
+aclarado_por: "C-307-2004"
 ---
 # Dictamen C-340-2002
 

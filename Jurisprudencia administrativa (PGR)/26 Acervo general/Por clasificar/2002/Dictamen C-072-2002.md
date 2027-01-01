@@ -7,6 +7,7 @@ institucion: "Tibunal Administrativo de Transporte"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11011&param2=0"
 descargado: "2026-12-28"
+reconsiderado_por: "C-336-2019 (en parte)"
 ---
 # Dictamen C-072-2002
 

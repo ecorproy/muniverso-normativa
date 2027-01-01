@@ -7,6 +7,7 @@ institucion: "Tibunal Administrativo de Transporte"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=21710&param2=0"
 descargado: "2026-12-27"
+aclarado_por: "C-002-2020"
 ---
 # Dictamen C-336-2019
 

@@ -14,6 +14,7 @@ ratio: "El mes para sancionar debería correr desde que el órgano colegiado se 
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-01"
 clasificacion_duda: "Consejo Técnico de Aviación Civil. Código de Trabajo, artículo 603 anterior. La Reforma Procesal Laboral cambió el plazo."
+aclarado_por: "C-307-2004"
 ---
 # Opinión jurídica OJ-219-2003
 

@@ -13,7 +13,8 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Solo el Instituto Geográfico Nacional puede demarcar la zona pública de la zona marítimo terrestre; un decreto no puede encargarlo a topógrafos privados."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-01"
-clasificacion_duda: "Consulta de varios ministros. SINALEVI la marca como reconsiderada, sin que se identificara por cuál; la OJ-194-2005 y la OJ-108-2009 todavía la citan."
+clasificacion_duda: "Consulta de varios ministros. El C-264-2004 la reconsideró en parte: el Instituto tampoco puede autorizar a terceros con revisión posterior. En lo demás la citan la OJ-194-2005 y la OJ-108-2009."
+reconsiderado_por: "C-264-2004 (en parte)"
 ---
 # Opinión jurídica OJ-113-2000
 

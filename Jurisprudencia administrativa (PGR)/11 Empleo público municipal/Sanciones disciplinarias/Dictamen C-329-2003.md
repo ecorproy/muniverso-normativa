@@ -14,6 +14,7 @@ ratio: "El plazo de treinta días para aplicar los informes de auditoría no cam
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-29"
 clasificacion_duda: "Complementa el C-340-2002. Anterior a la Reforma Procesal Laboral."
+aclarado_por: "C-307-2004"
 ---
 # Dictamen C-329-2003
 
