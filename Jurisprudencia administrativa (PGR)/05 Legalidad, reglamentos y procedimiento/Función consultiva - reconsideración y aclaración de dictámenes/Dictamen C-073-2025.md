@@ -15,7 +15,7 @@ sentido_del_dictamen: "Consulta inadmisible"
 ratio: "La reconsideración es inadmisible; lo demás son casos concretos sin criterio legal."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
-clasificacion_duda: "Se refiere al C-153-2023. Tema: pesca del pueblo Maleku en Caño Negro."
+clasificacion_duda: "Además, amplía de oficio el C-153-2023 en materia de pesca (Ley 8436, artículo 9). Tema: pesca del pueblo Maleku en Caño Negro."
 ---
 # Dictamen C-073-2025
 

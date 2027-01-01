@@ -14,6 +14,7 @@ ratio: "Los ministerios e instituciones pueden reorganizarse por dentro sin crea
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-29"
 clasificacion_duda: "Ley 5525, Ley de Planificación Nacional."
+aclarado_por: "C-070-2007"
 ---
 # Dictamen C-084-2006
 
