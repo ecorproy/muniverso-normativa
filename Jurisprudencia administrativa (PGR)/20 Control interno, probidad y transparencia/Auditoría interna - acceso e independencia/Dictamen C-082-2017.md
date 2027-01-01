@@ -15,6 +15,7 @@ ratio: "La auditoría del CONASSIF puede consultar la información crediticia de
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
 clasificacion_duda: "Confirmado por C-264-2022. Debe guardar confidencialidad."
+aclarado_por: "C-154-2017"
 ---
 # Dictamen C-082-2017
 
