@@ -91,7 +91,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - 14 Ordenamiento territorial y urbanismo: 461
 - 15 Infraestructura vial y obra pública: 247
 - 16 Catastro, valoración y bienes inmuebles: 92
-- 17 Licencias comerciales y desarrollo económico: 330
+- 17 Licencias comerciales y desarrollo económico: 332
 - 18 Seguridad y gestión del riesgo: 194
 - 19 Desarrollo social, cultura y deporte: 332
 - 20 Control interno, probidad y transparencia: 278
