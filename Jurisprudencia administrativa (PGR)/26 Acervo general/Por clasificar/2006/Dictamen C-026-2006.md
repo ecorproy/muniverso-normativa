@@ -7,6 +7,7 @@ institucion: "Asamblea Legislativa"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=13635&param2=0"
 descargado: "2026-12-28"
+aclarado_por: "C-233-2006"
 ---
 # Dictamen C-026-2006
 
