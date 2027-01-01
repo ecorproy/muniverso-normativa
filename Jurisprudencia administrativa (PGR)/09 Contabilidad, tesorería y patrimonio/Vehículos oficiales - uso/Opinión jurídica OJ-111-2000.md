@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Quien dirige el ICODER tiene derecho a un vehículo de uso discrecional, porque la lista de la ley debe entenderse con las instituciones semiautónomas."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-01"
-clasificacion_duda: "Ley de Tránsito anterior. Sigue a la Contraloría. Criterio abandonado: el C-376-2007 la reconsideró. Ver también el C-227-2010, que trata la lista como taxativa, y con la Ley 9078."
+clasificacion_duda: "Ley de Tránsito anterior. Sigue a la Contraloría. Criterio abandonado: el C-376-2007 la reconsideró. Ver también el C-227-2010, que trata la lista como taxativa, y la Ley 9078."
 reconsiderado_por: "C-376-2007"
 ---
 # Opinión jurídica OJ-111-2000
