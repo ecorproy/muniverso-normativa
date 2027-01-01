@@ -14,7 +14,7 @@ ratio: "Si desapareció el puesto que servía de base a la pensión, la revalori
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-29"
 clasificacion_duda: "El C-431-2006 la reconsideró solo en cuanto llamaba derivado al derecho de sobrevivencia, que es originario."
-reconsiderado_por: "C-431-2006 (en parte)"
+reconsiderado_por: "C-181-2006 (en parte), reiterado por el C-431-2006"
 ---
 # Opinión jurídica OJ-090-2004
 
