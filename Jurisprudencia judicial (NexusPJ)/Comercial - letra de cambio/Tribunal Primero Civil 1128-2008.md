@@ -14,6 +14,11 @@ descriptores: "Proceso ejecutivo, Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-499237"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "La firma puesta al dorso de la letra sin las palabras «por aval» no obliga como avalista; la sola firma solo vale como aval si está en el anverso."
+considerando_ratio: "IV y V"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-01"
+clasificacion_duda: "Código de Comercio, artículo 756. Decisión de mayoría: el voto salvado admitía el aval en cualquiera de las caras."
 ---
 # Resolución N.° 1128-2008 — Tribunal Primero Civil
 

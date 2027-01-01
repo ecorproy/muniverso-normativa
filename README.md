@@ -2,7 +2,7 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**32.617 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**32.635 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
@@ -16,8 +16,8 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 | **Criterios de Hacienda (Dirección de Contratación Pública)/** | 26 | Oficios de la Dirección de Contratación Pública del Ministerio de Hacienda, por año. |
 | **Jurisprudencia contencioso administrativa (TCA)/** | 2.607 | Resoluciones del Tribunal Contencioso Administrativo (y de los tribunales de apelación y casación de lo contencioso), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia constitucional (Sala Constitucional)/** | 1.518 | Sentencias de la Sala Constitucional, por ratio decidendi. Fuente: NexusPJ. |
-| **Jurisprudencia de casación (Sala Primera)/** | 294 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
-| **Jurisprudencia judicial (NexusPJ)/** | 890 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia de casación (Sala Primera)/** | 295 | Sentencias de la Sala Primera, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
+| **Jurisprudencia judicial (NexusPJ)/** | 907 | Sentencias de los demás despachos (Sala Segunda, Sala Tercera, tribunales de trabajo y de apelación), todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». Fuente: NexusPJ. |
 | **Jurisprudencia electoral (TSE)/** | 553 | Resoluciones del Tribunal Supremo de Elecciones sobre cargos municipales, todas en la carpeta de su ratio decidendi: la ficha la resume en `ratio`, con su considerando y el resultado. Lo nuevo entra a «Por clasificar». |
 | **Jurisprudencia penal y de familia (laterales)/** | 5 | Sentencias reunidas para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
 | **Jurisprudencia penal juvenil (Tribunal de Apelación)/** | 1 | Una sentencia reunida para un proyecto de trabajo, en la carpeta de su ratio decidendi. |
@@ -336,7 +336,7 @@ En las 1.468 sentencias, la carpeta sigue la razón que decidió el caso; el cam
 - Civil - prescripción (renuncia): 2
 - Civil - prescripción extintiva: 4
 - Civil - usucapión y reivindicación: 6
-- Comercial - letra de cambio: 0
+- Comercial - letra de cambio: 1
 - Comercial - sociedades y aumento de capital: 1
 - Competencia del jerarca impropio - conflicto entre jerarcas impropios: 20
 - Competencia del jerarca impropio - materia laboral: 21
@@ -397,7 +397,7 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 - Civil - prescripción (renuncia): 3
 - Civil - prescripción extintiva: 10
 - Civil - usucapión y reivindicación: 4
-- Comercial - letra de cambio: 37
+- Comercial - letra de cambio: 54
 - Comercial - pagaré, certificaciones y otros títulos ejecutivos: 2
 - Competencia del jerarca impropio - conflicto entre jerarcas impropios: 3
 - Competencia del jerarca impropio - materia laboral: 20

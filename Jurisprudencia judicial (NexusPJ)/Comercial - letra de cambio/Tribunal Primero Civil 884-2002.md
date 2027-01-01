@@ -14,6 +14,11 @@ descriptores: "Letra de cambio, Título ejecutivo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-210938"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "Que la letra garantice una línea de crédito no le quita la fuerza ejecutiva; el pago y la transacción los prueba el deudor con documentos."
+considerando_ratio: "III y IV"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-01"
+clasificacion_duda: "Código Procesal Civil anterior, artículo 317. Cita el voto 59-2002. En igual sentido, 406-2007."
 ---
 # Resolución N.° 884-2002 — Tribunal Primero Civil
 

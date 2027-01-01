@@ -14,6 +14,11 @@ descriptores: "Letra de cambio, Aval"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-268455"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "Un error menor en el nombre de la empresa no anula la letra si la cédula jurídica demuestra que se trata de la misma persona."
+considerando_ratio: "III y IV"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-01"
+clasificacion_duda: "Código de Comercio, artículos 727 y 755 a 757."
 ---
 # Resolución N.° 839-2004 — Tribunal Primero Civil
 

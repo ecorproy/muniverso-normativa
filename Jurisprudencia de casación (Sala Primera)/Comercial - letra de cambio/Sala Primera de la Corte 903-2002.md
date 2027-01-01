@@ -14,6 +14,11 @@ descriptores: "Letra de cambio, Aval"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-220196"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "El avalista responde por su propia firma: no importa que la letra no aparezca en la contabilidad del acreedor ni que se discuta la causa de la deuda del avalado."
+considerando_ratio: "III y VII"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-01"
+clasificacion_duda: "Código de Comercio, artículo 757; Código Civil, artículos 20 a 22. Cobrar con un título hábil no es abuso del derecho."
 ---
 # Resolución N.° 903-2002 — Sala Primera de la Corte
 

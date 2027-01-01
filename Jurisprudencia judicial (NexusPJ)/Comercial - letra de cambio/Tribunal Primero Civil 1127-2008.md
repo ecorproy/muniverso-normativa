@@ -14,6 +14,11 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-499235"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar en parte"
+ratio: "La prescripción de la letra corre por separado para cada obligado, pero no se cumple si consta un pago que la interrumpió y el demandado no lo cuestionó."
+considerando_ratio: "V a VII"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-01"
+clasificacion_duda: "Código de Comercio, artículos 795, 796 y 977, inciso c). Cita el voto 313-2007. Se acogió en parte la prescripción de intereses."
 ---
 # Resolución N.° 1127-2008 — Tribunal Primero Civil
 

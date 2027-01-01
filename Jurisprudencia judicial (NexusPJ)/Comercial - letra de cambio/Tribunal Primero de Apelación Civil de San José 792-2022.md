@@ -14,6 +14,11 @@ descriptores: "Aval, Proceso monitorio dinerario, Letra de cambio, Exceso en el 
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1103757"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "La quiebra de la empresa deudora no impide seguir cobrando la letra a sus avalistas, ni es motivo para reducir el embargo de sus bienes."
+considerando_ratio: "II y III"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-01"
+clasificacion_duda: "Código Procesal Civil, artículo 154.6. El exceso de embargo solo compara el valor de los bienes con la deuda. Con nota separada."
 ---
 # Resolución N.° 792-2022 — Tribunal Primero de Apelación Civil de San José
 

@@ -14,6 +14,11 @@ descriptores: "Letra de cambio, Endoso, Subrogación, Aval"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-578228"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "El avalista que paga la letra se subroga contra el avalado, pero no puede endosarla: a quien la recibe de él no se le transmitió el título y no puede cobrarla."
+considerando_ratio: "III a V"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-01"
+clasificacion_duda: "Código de Comercio, artículo 757, párrafo segundo. Solo se revocó lo resuelto sobre la excepción de pago."
 ---
 # Resolución N.° 1-2013 — Tribunal Primero Civil
 

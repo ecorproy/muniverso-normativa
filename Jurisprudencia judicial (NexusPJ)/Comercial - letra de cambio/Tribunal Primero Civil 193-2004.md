@@ -14,6 +14,11 @@ descriptores: "Aval"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-269444"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "El avalista solo puede oponer sus propias defensas: no puede discutir el negocio que dio origen a la letra entre el deudor y el acreedor."
+considerando_ratio: "III"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-01"
+clasificacion_duda: "Código de Comercio, artículo 757. Código Procesal Civil anterior, artículo 565."
 ---
 # Resolución N.° 193-2004 — Tribunal Primero Civil
 

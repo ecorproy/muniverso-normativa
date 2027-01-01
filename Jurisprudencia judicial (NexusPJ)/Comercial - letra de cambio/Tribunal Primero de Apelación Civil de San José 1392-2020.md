@@ -14,6 +14,11 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1018241"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar en parte"
+ratio: "La prescripción de la letra se cuenta por separado para cada obligado: notificar a uno no la interrumpe para los demás."
+considerando_ratio: "IV y V"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-01"
+clasificacion_duda: "Código de Comercio, artículo 796. Cita el voto 313-2007. Quien pierde paga las costas aunque a otro demandado le prescribiera la deuda."
 ---
 # Resolución N.° 1392-2020 — Tribunal Primero de Apelación Civil de San José
 

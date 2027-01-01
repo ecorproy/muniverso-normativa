@@ -14,6 +14,11 @@ descriptores: "Letra de cambio, Prescripción mercantil"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-293045"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar en parte"
+ratio: "El abono que hace un tercero ajeno a la deuda no interrumpe la prescripción de la letra, y la interrupción contra un obligado no alcanza al avalista."
+considerando_ratio: "IV y siguientes"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-01"
+clasificacion_duda: "Código de Comercio, artículos 795 y 796. Decisión de mayoría, con voto salvado. Cita los votos 1047-2003 y 700-2004, que cambiaron el criterio anterior."
 ---
 # Resolución N.° 1743-2004 — Tribunal Primero Civil
 

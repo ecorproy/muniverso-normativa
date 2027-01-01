@@ -14,6 +14,11 @@ descriptores: "Letra de cambio, Título ejecutivo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-377493"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "Que la letra garantice una línea de crédito no le quita la fuerza ejecutiva; al deudor le toca objetar y probar el saldo."
+considerando_ratio: "IV y V"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-01"
+clasificacion_duda: "Código de Comercio, artículos 460 y 727. Decisión de mayoría: el voto salvado la tenía por condicionada e ilíquida. El acreedor no puede cobrar dos veces con facturas y letra."
 ---
 # Resolución N.° 406-2007 — Tribunal Primero Civil
 

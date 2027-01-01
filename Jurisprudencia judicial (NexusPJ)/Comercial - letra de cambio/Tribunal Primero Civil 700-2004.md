@@ -14,6 +14,11 @@ descriptores: "Letra de cambio, Prescripción mercantil"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-266090"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar en parte"
+ratio: "La interrupción de la prescripción de una letra solo afecta al obligado que fue notificado, aunque todos firmaran a la vez."
+considerando_ratio: "III y IV"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-01"
+clasificacion_duda: "Código de Comercio, artículo 796, y no el 978. Decisión de mayoría, con voto salvado. Sigue a la Sala Primera, voto 278-2000, y cambia el criterio de la 525-2002."
 ---
 # Resolución N.° 700-2004 — Tribunal Primero Civil
 

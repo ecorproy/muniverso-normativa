@@ -14,6 +14,11 @@ descriptores: "Letra de cambio, Aval"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-218082"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "La sociedad no responde por la letra si en ella no consta que su representante la firmó en ese carácter, ni que la libró o la aceptó."
+considerando_ratio: "V a VIII"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-01"
+clasificacion_duda: "Código de Comercio, artículos 727, 728 y 755 a 757. En la vía ordinaria había que probar el préstamo. La falta de legitimación se declara de oficio."
 ---
 # Resolución N.° 431-2002 — Tribunal Segundo Civil Sección II
 

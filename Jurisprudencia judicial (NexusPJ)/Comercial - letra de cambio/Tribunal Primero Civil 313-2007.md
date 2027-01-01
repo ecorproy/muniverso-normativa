@@ -14,6 +14,11 @@ descriptores: "Aval, Prescripción"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-373381"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar en parte"
+ratio: "La interrupción de la prescripción de una letra solo afecta a quien se notificó; anotar un embargo en el Registro no interrumpe, porque el deudor no se entera."
+considerando_ratio: "IV a VI"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-01"
+clasificacion_duda: "Código de Comercio, artículo 796. La retención del salario sí interrumpe. Se declaró prescrita la deuda para la avalista y se concedieron intereses futuros."
 ---
 # Resolución N.° 313-2007 — Tribunal Primero Civil
 

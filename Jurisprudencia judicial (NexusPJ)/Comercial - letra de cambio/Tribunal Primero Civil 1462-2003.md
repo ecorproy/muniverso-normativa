@@ -14,6 +14,11 @@ descriptores: "Letra de cambio, Título ejecutivo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-259390"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Sin lugar"
+ratio: "Es nula la letra que no indica dónde se emitió ni dónde se paga, si tampoco hay un lugar junto al nombre del librador."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-01"
+clasificacion_duda: "Código de Comercio, artículos 727, incisos e) y g), y 728."
 ---
 # Resolución N.° 1462-2003 — Tribunal Primero Civil
 

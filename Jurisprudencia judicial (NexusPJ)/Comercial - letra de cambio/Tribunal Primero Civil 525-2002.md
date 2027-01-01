@@ -14,6 +14,11 @@ descriptores: "Prescripción mercantil, Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-198819"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "Se sostuvo que, si los obligados firmaron la letra al mismo tiempo, la notificación a uno interrumpe la prescripción para todos."
+considerando_ratio: "Voto de mayoría"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-01"
+clasificacion_duda: "Código de Comercio, artículos 796 y 980. Decisión de mayoría, con voto salvado. Criterio que el propio Tribunal cambió en los votos 1047-2003 y 700-2004: la interrupción es individual."
 ---
 # Resolución N.° 525-2002 — Tribunal Primero Civil
 

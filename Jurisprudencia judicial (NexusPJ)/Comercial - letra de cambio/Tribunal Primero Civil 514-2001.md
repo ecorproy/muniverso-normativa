@@ -14,6 +14,11 @@ descriptores: "Letra de cambio, Prescripción mercantil"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-153561"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "A quien recibió la letra por endoso no se le oponen los pagos ni los acuerdos con el acreedor anterior, salvo que se pruebe que actuó de mala fe."
+considerando_ratio: "IV a VII"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-01"
+clasificacion_duda: "Código de Comercio, artículos 667 a 678 y 744."
 ---
 # Resolución N.° 514-2001 — Tribunal Primero Civil
 

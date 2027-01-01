@@ -14,6 +14,11 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-146987"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+sentido_del_fallo: "Con lugar"
+ratio: "Quien alega que la letra garantizaba una tarjeta de crédito debe probarlo; si no, el título se cobra por lo que dice."
+considerando_ratio: "II y siguientes"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-01"
+clasificacion_duda: "Código de Comercio, artículos 668, 727 y 783. La caducidad del artículo 759 es cambiaria y no procesal."
 ---
 # Resolución N.° 300-2001 — Tribunal Primero Civil
 
