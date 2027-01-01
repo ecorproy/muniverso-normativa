@@ -2,13 +2,13 @@
 
 Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada uno con su ficha (número, nombre o emisor, fecha, enlace oficial y, en las normas, estado y versión de SINALEVI). Lo usan la app Muniverso y su índice de búsqueda.
 
-**32.586 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
+**32.587 documentos en 18 fuentes.** Las cifras de este archivo se cuentan sobre el propio repositorio.
 
 ## Organización
 
 | Carpeta | Documentos | Contenido y criterio de orden |
 |---|---|---|
-| **Leyes y decretos nacionales/** | 702 | Leyes, códigos, decretos ejecutivos y tratados, por materia (18 carpetas). Fuente: SINALEVI. |
+| **Leyes y decretos nacionales/** | 703 | Leyes, códigos, decretos ejecutivos y tratados, por materia (18 carpetas). Fuente: SINALEVI. |
 | **Leyes locales/** | 99 | Leyes de patentes, impuestos municipales y licencias de un cantón, por provincia y cantón. Fuente: SINALEVI. |
 | **Reglamentos municipales/** | 5.030 | Reglamentos de cada municipalidad y concejo municipal de distrito, por provincia y cantón; los de federaciones, UNGL e IFAM van en «Entes intermunicipales». Fuente: SINALEVI. |
 | **Jurisprudencia administrativa (PGR)/** | 15.448 | Dictámenes y opiniones jurídicas de la Procuraduría General de la República, en 25 carpetas: 01 a 21 por tema y 22 a 25 por norma o sector. Dentro de ellas, los ya leídos están en la subcarpeta del punto jurídico que resolvieron, resumido en `ratio`; si otro dictamen los reconsideró, lo dice `reconsiderado_por`. `Índice por artículo del Código Municipal.md` ordena por artículo lo que la PGR ha dicho de la Ley 7794; `norma_posterior` avisa si la norma cambió después. Lo nuevo entra a «Por clasificar». Fuente: SINALEVI. |
@@ -47,7 +47,7 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - Laboral: 47
 - Municipal: 60
 - Penal: 40
-- Seguridad social: 9
+- Seguridad social: 10
 - Servicios públicos: 62
 - Social: 112
 - Tributario: 47
@@ -500,7 +500,7 @@ Las 207 sentencias se leyeron y ubicaron por ratio decidendi el 24 de diciembre 
 
 ## Criterios
 
-- **Normas.** Se guarda la última versión publicada en SINALEVI al momento de la descarga; las reformas sueltas no se guardan porque cada norma base ya las incorpora. El campo `estado` reproduce lo que indica SINALEVI. De las 698 leyes y decretos nacionales, 639 figuran vigentes, 26 derogadas (se conservan como referencia histórica, marcadas en su ficha) y 33 no traen estado.
+- **Normas.** Se guarda la última versión publicada en SINALEVI al momento de la descarga; las reformas sueltas no se guardan porque cada norma base ya las incorpora. El campo `estado` reproduce lo que indica SINALEVI. De las 703 leyes y decretos nacionales, 644 figuran vigentes, 26 derogadas (se conservan como referencia histórica, marcadas en su ficha) y 33 no traen estado.
 - **Reglamentos municipales y leyes locales.** «Vigente» en la ficha significa que SINALEVI no marca la norma como derogada; no garantiza que sea la que rige. Cuando un cantón tiene dos reglamentos de la misma materia sin derogatoria expresa, rige el más reciente, y hay reglamentos cuya nota de encabezado avisa que fueron sustituidos: antes de citar uno, conviene leer esa nota.
 - **Un documento sin texto no se guarda.** Si SINALEVI solo ofrece el aviso «No hay artículos disponibles para mostrar» o «Texto no disponible», o devuelve el texto de otra norma, el pedido queda pendiente; nunca se rellena.
 - **Leyes con el mismo número.** `Ley N.md` es la norma principal; la homónima antigua lleva el año en el nombre («Ley 8 (1885) Código Fiscal»).
