@@ -7,6 +7,7 @@ institucion: "Ministerio de Vivienda y Asentamientos Humanos"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=11777&param2=0"
 descargado: "2026-12-28"
+aclarado_por: "C-199-2011"
 ---
 # Dictamen C-096-2003
 

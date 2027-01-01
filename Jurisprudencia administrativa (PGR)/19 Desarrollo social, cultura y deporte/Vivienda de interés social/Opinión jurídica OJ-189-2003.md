@@ -14,6 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Los recursos del FONAVI pueden financiar mejoras de viviendas existentes, pero no la intermediación financiera del BANHVI ni la gestión municipal."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+aclarado_por: "OJ-009-2004"
 ---
 # Opinión jurídica OJ-189-2003
 

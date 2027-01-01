@@ -14,6 +14,7 @@ ratio: "La Caja paga el traslado de asegurados en ambulancia solo porque lo pact
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-01"
 clasificacion_duda: "ICE. El C-275-2000 atendió la solicitud de adición y aclaración. Ver también la OJ-022-2002."
+adicionado_por: "C-275-2000"
 ---
 # Opinión jurídica OJ-152-1999
 
