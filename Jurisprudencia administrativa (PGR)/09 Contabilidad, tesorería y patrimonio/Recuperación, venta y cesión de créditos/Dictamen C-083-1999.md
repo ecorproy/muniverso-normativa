@@ -14,6 +14,7 @@ ratio: "El Banco Central puede renegociar los créditos que los bancos estatales
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-31"
 clasificacion_duda: "Ley 3987, artículo 4. Adiciona el C-270-1998."
+aclarado_por: "C-093-1999"
 ---
 # Dictamen C-083-1999
 

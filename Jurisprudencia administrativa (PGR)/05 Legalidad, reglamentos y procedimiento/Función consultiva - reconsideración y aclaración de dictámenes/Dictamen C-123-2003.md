@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Se suspende la solicitud de reconsiderar el C-149-2002 hasta que los tribunales resuelvan el mismo asunto, porque la sentencia prevalece sobre el dictamen."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-01"
-clasificacion_duda: "JUDESUR, compras en el Depósito Libre. Ley 7012, artículos 16 y 19. El C-149-2002 sigue por clasificar."
+clasificacion_duda: "JUDESUR, compras en el Depósito Libre. Ley 7012, artículos 16 y 19."
 ---
 # Dictamen C-123-2003
 

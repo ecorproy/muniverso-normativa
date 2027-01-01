@@ -14,6 +14,7 @@ ratio: "La emisión de títulos de la Ley 7970 solo sirve para cambiar deuda int
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-30"
 clasificacion_duda: "Aclarado por el C-248-2002."
+aclarado_por: "C-248-2002"
 ---
 # Dictamen C-194-2002
 
