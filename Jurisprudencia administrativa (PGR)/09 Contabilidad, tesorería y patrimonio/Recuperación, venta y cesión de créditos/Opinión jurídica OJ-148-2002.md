@@ -14,6 +14,7 @@ ratio: "Un banco público puede no cobrar en juicio un crédito si los gastos su
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-31"
 clasificacion_duda: "Lo consultó la auditoría del Banco de Costa Rica, aunque la ficha indica Imprenta Nacional."
+aclarado_por: "C-294-2006"
 ---
 # Opinión jurídica OJ-148-2002
 

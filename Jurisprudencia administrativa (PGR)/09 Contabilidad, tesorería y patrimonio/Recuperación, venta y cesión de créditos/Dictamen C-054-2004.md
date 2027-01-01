@@ -14,6 +14,7 @@ ratio: "Una deuda puede declararse incobrable si está demostrado que cobrarla c
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-31"
 clasificacion_duda: "Remite a la OJ-148-2002 y a la OJ-126-2003."
+aclarado_por: "C-294-2006"
 ---
 # Dictamen C-054-2004
 
