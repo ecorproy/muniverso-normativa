@@ -14,7 +14,8 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "La Administración puede dar permisos para trabajar en otra institución, salvo que ambas estén vinculadas por jerarquía, desconcentración o convenio."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
-clasificacion_duda: "SINALEVI lo marca como reconsiderado de oficio en parte; no se identificó el dictamen que lo hizo."
+clasificacion_duda: "Reconsiderado de oficio en parte por el C-217-2010: la prohibición de dos cargos públicos remunerados solo opera si hay superposición horaria (Sala Constitucional 9363-2006)."
+reconsiderado_por: "C-217-2010 (en parte)"
 ---
 # Dictamen C-446-2006
 

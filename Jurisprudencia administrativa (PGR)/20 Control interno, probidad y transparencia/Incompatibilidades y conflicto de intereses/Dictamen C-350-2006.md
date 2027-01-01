@@ -14,7 +14,8 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Nadie puede tener dos cargos remunerados en la Administración, salvo excepción legal o situación consolidada; las dietas, solo fuera de horario."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
-clasificacion_duda: "SINALEVI lo marca como reconsiderado de oficio en parte; no se identificó el dictamen que lo hizo."
+clasificacion_duda: "Reconsiderado de oficio en parte por el C-217-2010: la prohibición de dos cargos públicos remunerados solo opera si hay superposición horaria (Sala Constitucional 9363-2006)."
+reconsiderado_por: "C-217-2010 (en parte)"
 ---
 # Dictamen C-350-2006
 

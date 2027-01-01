@@ -15,7 +15,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Dividir las vacaciones hasta en tres partes solo rige para el período mínimo de dos semanas del año en curso; el resto puede fraccionarse más."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
-clasificacion_duda: "Zarcero. Requiere acuerdo entre las partes. Reconsidera en parte el C-217-2008 y la OJ-206-2003, que no constan en el acervo."
+clasificacion_duda: "Zarcero. Requiere acuerdo entre las partes. Reconsidera en parte el C-217-2008 y la OJ-206-2003."
 ---
 # Dictamen C-209-2015
 
