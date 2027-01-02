@@ -14,6 +14,7 @@ ratio: "El reclamo de la indemnización por el nematicida DBCP prescribe en cuat
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
 clasificacion_duda: "Ley 8130. Unidad de extrabajadores bananeros."
+aclarado_por: "C-325-2014"
 ---
 # Dictamen C-251-2014
 
