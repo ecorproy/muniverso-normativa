@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El Ministerio de Cultura debe seguir organizando el Premio Claudia Poll, aunque la materia deportiva pasó al ICODER: las leyes no se contradicen."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-01"
-clasificacion_duda: "Leyes 7703 y 7800. Requisitos de la derogación tácita. Comparar con el C-023-2007, por clasificar."
+clasificacion_duda: "Leyes 7703 y 7800. Requisitos de la derogación tácita. Comparar con el C-023-2007."
 ---
 # Dictamen C-218-2010
 

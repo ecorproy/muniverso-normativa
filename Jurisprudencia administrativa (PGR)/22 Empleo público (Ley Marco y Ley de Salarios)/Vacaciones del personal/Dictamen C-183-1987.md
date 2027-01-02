@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El sábado cuenta como día de vacaciones solo si se trabaja de forma regular; con jornada acumulativa no se cuenta."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-01"
-clasificacion_duda: "INFOCOOP. Aplica el C-032-1986, todavía por clasificar."
+clasificacion_duda: "INFOCOOP. Aplica el C-032-1986."
 ---
 # Dictamen C-183-1987
 

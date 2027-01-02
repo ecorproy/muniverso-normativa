@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Se sostuvo que la SUPEN supervisa también el fondo con que la Junta de Pensiones del Magisterio paga su administración."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-01"
-clasificacion_duda: "SUPEN. Reconsiderado de oficio por el C-275-2004, todavía por clasificar: no citarlo en ese punto."
+clasificacion_duda: "SUPEN. Reconsiderado de oficio por el C-275-2004: no citarlo en ese punto."
 reconsiderado_por: "C-275-2004"
 ---
 # Dictamen C-152-2004

@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa en parte; inadmisible en lo demás"
 ratio: "No hay contradicción que unificar entre el C-221-2017 y el C-218-2018: los músicos pueden ocupar dos plazas si no se superponen los horarios ni se descuidan las funciones."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-01"
-clasificacion_duda: "Ministerio de Cultura. Inadmisible en lo que se refiere a un caso concreto. El C-221-2017 sigue por clasificar."
+clasificacion_duda: "Ministerio de Cultura. Inadmisible en lo que se refiere a un caso concreto. Ver el C-221-2017."
 ---
 # Dictamen C-487-2020
 

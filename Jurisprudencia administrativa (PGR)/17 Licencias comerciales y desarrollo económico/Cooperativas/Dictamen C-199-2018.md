@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El artículo 185 de la Ley de Asociaciones Cooperativas, adicionado en 1986, sigue vigente."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-01"
-clasificacion_duda: "INFOCOOP. Ley 4179; Ley 7040. Reitera el C-160-2018, todavía por clasificar."
+clasificacion_duda: "INFOCOOP. Ley 4179; Ley 7040. Reitera el C-160-2018."
 ---
 # Dictamen C-199-2018
 
