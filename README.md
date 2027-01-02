@@ -75,31 +75,31 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ### Jurisprudencia administrativa (PGR)
 
-- 01 Autonomía y régimen municipal: 105
+- 01 Autonomía y régimen municipal: 106
 - 02 Concejo Municipal: 338
 - 03 Alcaldía: 145
-- 04 Organización administrativa: 934
-- 05 Legalidad, reglamentos y procedimiento: 4600
+- 04 Organización administrativa: 936
+- 05 Legalidad, reglamentos y procedimiento: 4613
 - 06 Planificación y participación ciudadana: 17
-- 07 Presupuesto municipal: 303
-- 08 Tributación municipal: 788
-- 09 Contabilidad, tesorería y patrimonio: 449
-- 10 Contratación pública: 128
+- 07 Presupuesto municipal: 305
+- 08 Tributación municipal: 796
+- 09 Contabilidad, tesorería y patrimonio: 453
+- 10 Contratación pública: 131
 - 11 Empleo público municipal: 1081
-- 12 Servicios municipales: 146
-- 13 Gestión ambiental: 153
-- 14 Ordenamiento territorial y urbanismo: 555
-- 15 Infraestructura vial y obra pública: 299
+- 12 Servicios municipales: 147
+- 13 Gestión ambiental: 155
+- 14 Ordenamiento territorial y urbanismo: 563
+- 15 Infraestructura vial y obra pública: 302
 - 16 Catastro, valoración y bienes inmuebles: 101
-- 17 Licencias comerciales y desarrollo económico: 421
-- 18 Seguridad y gestión del riesgo: 354
-- 19 Desarrollo social, cultura y deporte: 497
-- 20 Control interno, probidad y transparencia: 342
+- 17 Licencias comerciales y desarrollo económico: 430
+- 18 Seguridad y gestión del riesgo: 364
+- 19 Desarrollo social, cultura y deporte: 518
+- 20 Control interno, probidad y transparencia: 345
 - 21 Gobierno digital y gestión documental: 44
-- 22 Empleo público (Ley Marco y Ley de Salarios): 894
-- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 409
+- 22 Empleo público (Ley Marco y Ley de Salarios): 900
+- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 419
 - 24 Ley 7789 (Empresa de Servicios Públicos de Heredia): 0
-- 25 Sector eléctrico: 36
+- 25 Sector eléctrico: 40
 
 ### Criterios de la Contraloría (CGR)
 

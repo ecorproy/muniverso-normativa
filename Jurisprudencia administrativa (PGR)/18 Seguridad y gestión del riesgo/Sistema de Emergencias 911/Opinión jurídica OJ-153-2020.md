@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La nueva ley del 9-1-1 da al comité coordinador funciones que son del consejo directivo, y eso crea un conflicto de competencias."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 20.471, texto sustitutivo. Sustituiría la Ley 7566. LGAP, artículo 90."
+clasificacion_duda: "Expediente 20.471, texto sustitutivo. Sobre textos anteriores, la OJ-083-2018 y la OJ-105-2018. Sustituiría la Ley 7566. LGAP, artículo 90."
 ---
 # Opinión jurídica OJ-153-2020
 
