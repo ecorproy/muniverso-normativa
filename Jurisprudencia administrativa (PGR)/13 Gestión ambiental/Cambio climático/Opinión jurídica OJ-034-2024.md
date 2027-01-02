@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede declarar al país libre de exploración y explotación de petróleo y gas: coincide con los compromisos climáticos asumidos."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 23.579, texto sustitutivo. Reitera la OJ-046-2023."
+clasificacion_duda: "Expediente 23.579, texto sustitutivo. Reitera la OJ-056-2023, que el texto cita por error como OJ-046-2023."
 ---
 # Opinión jurídica OJ-034-2024
 
