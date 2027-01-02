@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Sigue vigente la norma del reglamento de la Asamblea sobre la valoración de sus puestos."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Asamblea Legislativa. Mantiene un dictamen anterior. Ley 4556, artículos 7 y 23. Voto 3461-94."
+clasificacion_duda: "Asamblea Legislativa. Mantiene un dictamen anterior. Ley 4556, artículos 7 y 23. Voto 3461-94. El dictamen que mantiene es el C-144-2005."
 ---
 # Dictamen C-037-2006
 

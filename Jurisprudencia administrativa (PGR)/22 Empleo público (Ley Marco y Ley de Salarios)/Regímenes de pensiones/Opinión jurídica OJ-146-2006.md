@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede prohibir recibir a la vez pensión y salario público; la pensión solo se suspende y se recupera al dejar el cargo."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 16.197, Ley 7302, artículos 31 y 32. No puede afectar derechos adquiridos. Las dietas quedan fuera de la prohibición."
+clasificacion_duda: "Expediente 16.197, Ley 7302, artículos 31 y 32. No puede afectar derechos adquiridos. Las dietas quedan fuera de la prohibición. En igual línea, la OJ-150-2004."
 ---
 # Opinión jurídica OJ-146-2006
 

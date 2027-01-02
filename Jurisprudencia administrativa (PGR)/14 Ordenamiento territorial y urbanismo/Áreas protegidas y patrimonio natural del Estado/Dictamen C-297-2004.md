@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Las municipalidades no pueden dar concesiones sobre bosques ni terrenos forestales de la zona marítimo terrestre, porque son patrimonio natural del Estado y los administra el MINAE."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-30"
-clasificacion_duda: "Ley 7575, artículos 13 a 15. Ley 6043, artículo 73. Había una acción pendiente contra el Decreto 31750. En igual sentido, C-339-2004."
+clasificacion_duda: "Ley 7575, artículos 13 a 15. Ley 6043, artículo 73. Había una acción pendiente contra el Decreto 31750. En igual sentido, C-339-2004. En igual línea, la OJ-093-2004."
 ---
 # Dictamen C-297-2004
 

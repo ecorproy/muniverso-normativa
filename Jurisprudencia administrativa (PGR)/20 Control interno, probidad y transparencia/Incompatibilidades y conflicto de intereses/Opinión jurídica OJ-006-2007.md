@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Un diputado no puede ser dueño ni representante de una empresa que presta servicios a instituciones públicas; debe renunciar o traspasar sus acciones."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Consulta de un diputado. Ley 8422, artículo 18. En contratación, la Ley 7494, hoy derogada por la Ley 9986."
+clasificacion_duda: "Consulta de un diputado. Ley 8422, artículo 18. En contratación, la Ley 7494, hoy derogada por la Ley 9986. En igual línea, la OJ-072-2005."
 ---
 # Opinión jurídica OJ-006-2007
 

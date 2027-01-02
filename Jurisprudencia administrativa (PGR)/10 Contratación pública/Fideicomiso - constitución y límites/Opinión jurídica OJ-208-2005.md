@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley que permite al INFOCOOP comprar un edificio y cederlo a otras entidades debe fijar el plazo, el costo y cómo recuperarlo."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 15.719, texto sustitutivo. Cita el C-154-2005."
+clasificacion_duda: "Expediente 15.719, texto sustitutivo. Cita el C-154-2005. El C-154-2005 trata el texto original."
 ---
 # Opinión jurídica OJ-208-2005
 

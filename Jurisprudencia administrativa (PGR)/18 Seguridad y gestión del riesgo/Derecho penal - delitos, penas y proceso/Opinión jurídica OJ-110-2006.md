@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede excluir de la conciliación y otros beneficios los delitos graves contra personas menores de edad."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 15.375, texto sustitutivo."
+clasificacion_duda: "Expediente 15.375, texto sustitutivo. Sobre el texto original, la OJ-014-2005, que sí halló problemas."
 ---
 # Opinión jurídica OJ-110-2006
 

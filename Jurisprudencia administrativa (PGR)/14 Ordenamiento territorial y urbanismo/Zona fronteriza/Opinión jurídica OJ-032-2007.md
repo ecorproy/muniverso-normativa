@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "No conviene desafectar los dos mil metros de frontera; quienes los ocupan pueden recibir concesiones o permisos, o ser reubicados."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Consulta de un diputado. Ley 2825, artículo 7 inciso f. Ver la OJ-097-2008 y la OJ-113-2014."
+clasificacion_duda: "Consulta de un diputado. Ley 2825, artículo 7 inciso f. Ver la OJ-097-2008 y la OJ-113-2014. En igual línea, la OJ-027-2005."
 ---
 # Opinión jurídica OJ-032-2007
 

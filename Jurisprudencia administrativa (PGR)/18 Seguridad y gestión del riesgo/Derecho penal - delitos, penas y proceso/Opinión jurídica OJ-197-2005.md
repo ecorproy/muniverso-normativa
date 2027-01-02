@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley contra el terrorismo no puede imponer obligaciones a otros Estados ni sobrecargar al Instituto sobre Drogas sin recursos."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 15.546. Constitución Política, artículo 7. Ver la Ley 8719, posterior."
+clasificacion_duda: "Expediente 15.546. Constitución Política, artículo 7. Ver la Ley 8719, posterior. Sobre otro proyecto, la OJ-035-2005."
 ---
 # Opinión jurídica OJ-197-2005
 
