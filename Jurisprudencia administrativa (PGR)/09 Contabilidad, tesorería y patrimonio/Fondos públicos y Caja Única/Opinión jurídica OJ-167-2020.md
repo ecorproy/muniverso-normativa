@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede dar a la Inspección de Trabajo la potestad de sancionar, pero las multas deben ingresar a la caja única del Estado."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 21.706, texto sustitutivo, Código de Trabajo, artículo 679. Ley 8131, artículo 66. Reitera la OJ-009-2020."
+clasificacion_duda: "Expediente 21.706, texto sustitutivo, Código de Trabajo, artículo 679. Ley 8131, artículo 66. Reitera la OJ-009-2020, sobre otro proyecto (21.185). Sobre el texto base, la OJ-025-2020."
 ---
 # Opinión jurídica OJ-167-2020
 

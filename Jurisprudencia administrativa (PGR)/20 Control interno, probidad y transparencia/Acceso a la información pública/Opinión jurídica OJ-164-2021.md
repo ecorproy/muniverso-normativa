@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Un plazo menor de diez días para entregar información pública solo cabe si es información simple que ya está en los archivos."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 20.799. Ley 9097, artículo 6. Sobre textos anteriores, la OJ-027-2019 y la OJ-046-2020."
+clasificacion_duda: "Expediente 20.799. Ley 9097, artículo 6. Sobre un texto anterior, la OJ-027-2019. La OJ-046-2020 trata otro proyecto, sobre secretos de Estado (21.172)."
 ---
 # Opinión jurídica OJ-164-2021
 

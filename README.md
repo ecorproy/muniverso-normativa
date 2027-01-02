@@ -75,29 +75,29 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ### Jurisprudencia administrativa (PGR)
 
-- 01 Autonomía y régimen municipal: 102
+- 01 Autonomía y régimen municipal: 103
 - 02 Concejo Municipal: 338
 - 03 Alcaldía: 145
-- 04 Organización administrativa: 927
-- 05 Legalidad, reglamentos y procedimiento: 4562
+- 04 Organización administrativa: 929
+- 05 Legalidad, reglamentos y procedimiento: 4584
 - 06 Planificación y participación ciudadana: 17
-- 07 Presupuesto municipal: 299
-- 08 Tributación municipal: 775
-- 09 Contabilidad, tesorería y patrimonio: 439
+- 07 Presupuesto municipal: 300
+- 08 Tributación municipal: 779
+- 09 Contabilidad, tesorería y patrimonio: 446
 - 10 Contratación pública: 124
-- 11 Empleo público municipal: 1075
-- 12 Servicios municipales: 143
-- 13 Gestión ambiental: 141
-- 14 Ordenamiento territorial y urbanismo: 545
-- 15 Infraestructura vial y obra pública: 295
+- 11 Empleo público municipal: 1079
+- 12 Servicios municipales: 145
+- 13 Gestión ambiental: 145
+- 14 Ordenamiento territorial y urbanismo: 552
+- 15 Infraestructura vial y obra pública: 298
 - 16 Catastro, valoración y bienes inmuebles: 100
-- 17 Licencias comerciales y desarrollo económico: 403
-- 18 Seguridad y gestión del riesgo: 332
-- 19 Desarrollo social, cultura y deporte: 470
-- 20 Control interno, probidad y transparencia: 334
-- 21 Gobierno digital y gestión documental: 42
-- 22 Empleo público (Ley Marco y Ley de Salarios): 881
-- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 396
+- 17 Licencias comerciales y desarrollo económico: 411
+- 18 Seguridad y gestión del riesgo: 345
+- 19 Desarrollo social, cultura y deporte: 486
+- 20 Control interno, probidad y transparencia: 341
+- 21 Gobierno digital y gestión documental: 43
+- 22 Empleo público (Ley Marco y Ley de Salarios): 884
+- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 401
 - 24 Ley 7789 (Empresa de Servicios Públicos de Heredia): 0
 - 25 Sector eléctrico: 34
 

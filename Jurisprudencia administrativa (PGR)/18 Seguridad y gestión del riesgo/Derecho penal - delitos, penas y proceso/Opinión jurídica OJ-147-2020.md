@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley contra el trasiego de combustibles tiene poco efecto útil, porque el monopolio de RECOPE y la Ley 9852 ya prohíben y castigan esa conducta."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 21.441, texto sustitutivo. Ley 9852, artículos 7 y 19. Sobre el texto anterior, la OJ-044-2020."
+clasificacion_duda: "Expediente 21.441, texto sustitutivo. Ley 9852, artículos 7 y 19. Sobre otro proyecto parecido, el 21.447, la OJ-044-2020."
 ---
 # Opinión jurídica OJ-147-2020
 
