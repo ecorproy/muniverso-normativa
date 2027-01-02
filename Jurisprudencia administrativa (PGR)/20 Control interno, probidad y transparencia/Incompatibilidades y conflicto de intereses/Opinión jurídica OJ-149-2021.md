@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Publicar datos de los parientes de los altos funcionarios puede violar la intimidad, que solo cede ante un interés público."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 21.678, texto base. Sigue a la OJ-055-2021. El texto sustitutivo, en la OJ-086-2022."
+clasificacion_duda: "Expediente 21.678, texto base. Sigue a la OJ-055-2020, que el texto cita por error como OJ-55-2021. El texto sustitutivo, en la OJ-086-2022."
 ---
 # Opinión jurídica OJ-149-2021
 

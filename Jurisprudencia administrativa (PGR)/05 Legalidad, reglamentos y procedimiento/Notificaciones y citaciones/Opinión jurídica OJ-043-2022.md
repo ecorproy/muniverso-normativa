@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Notificar por correo electrónico el inicio de un procedimiento por hostigamiento sexual puede afectar la defensa de quienes no tienen acceso digital."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 22.832, Ley 7476, artículo 20 bis propuesto. Ver también la OJ-113-2021."
+clasificacion_duda: "Expediente 22.832, Ley 7476, artículo 20 bis propuesto. Ver también la OJ-222-2021 y la OJ-032-2021."
 ---
 # Opinión jurídica OJ-043-2022
 
