@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede poner tope a los intereses por mora y prohibir otros cobros por atraso, si el tope es razonable y proporcional."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 23.237. Propone dos puntos sobre la tasa corriente. Ley 7472, artículo 53, inciso g; debe oírse a la Comisión Nacional del Consumidor."
+clasificacion_duda: "Expediente 23.237. Propone dos puntos sobre la tasa corriente. Ley 7472, artículo 53, inciso g; debe oírse a la Comisión Nacional del Consumidor. En igual línea, la OJ-120-2008."
 ---
 # Opinión jurídica OJ-020-2023
 

@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La Ley Forestal debe fijar controles antes de talar árboles fuera del bosque, como ordenó la Sala Constitucional, sin desalentar las plantaciones."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 17.856, Ley 7575, artículos 3 inciso d) y 28. Voto 3923-2007. Ver la OJ-035-2020."
+clasificacion_duda: "Expediente 17.856, Ley 7575, artículos 3 inciso d) y 28. Voto 3923-2007. Ver la OJ-035-2020. Sobre un proyecto anterior, la OJ-118-2009."
 ---
 # Opinión jurídica OJ-050-2011
 

@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El permiso para instalar equipos de radio caducaba a los seis meses sin necesidad de acto que lo declarara; las frecuencias no exclusivas se otorgan de forma directa."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-30"
-clasificacion_duda: "Aclara y adiciona el C-151-2011. Ley 8642, artículo 19."
+clasificacion_duda: "Aclara y adiciona el C-151-2011. Ley 8642, artículo 19. Cita la OJ-073-2009."
 ---
 # Dictamen C-280-2011
 

@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede declarar que las ASADAS no están sujetas a tributos ni cánones, y conviene decir que no deben hacer ningún trámite para ello."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 23.164. Incluye el impuesto sobre bienes inmuebles y los cánones del MINAE y la ARESEP."
+clasificacion_duda: "Expediente 23.164. Incluye el impuesto sobre bienes inmuebles y los cánones del MINAE y la ARESEP. Sobre un proyecto anterior, la OJ-067-2009."
 ---
 # Opinión jurídica OJ-003-2023
 

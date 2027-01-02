@@ -78,28 +78,28 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - 01 Autonomía y régimen municipal: 120
 - 02 Concejo Municipal: 340
 - 03 Alcaldía: 145
-- 04 Organización administrativa: 980
-- 05 Legalidad, reglamentos y procedimiento: 4752
+- 04 Organización administrativa: 989
+- 05 Legalidad, reglamentos y procedimiento: 4769
 - 06 Planificación y participación ciudadana: 21
-- 07 Presupuesto municipal: 330
-- 08 Tributación municipal: 847
-- 09 Contabilidad, tesorería y patrimonio: 509
-- 10 Contratación pública: 157
-- 11 Empleo público municipal: 1103
-- 12 Servicios municipales: 178
-- 13 Gestión ambiental: 196
-- 14 Ordenamiento territorial y urbanismo: 634
-- 15 Infraestructura vial y obra pública: 350
-- 16 Catastro, valoración y bienes inmuebles: 111
-- 17 Licencias comerciales y desarrollo económico: 472
-- 18 Seguridad y gestión del riesgo: 450
-- 19 Desarrollo social, cultura y deporte: 663
-- 20 Control interno, probidad y transparencia: 369
-- 21 Gobierno digital y gestión documental: 47
-- 22 Empleo público (Ley Marco y Ley de Salarios): 954
-- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 456
+- 07 Presupuesto municipal: 335
+- 08 Tributación municipal: 852
+- 09 Contabilidad, tesorería y patrimonio: 515
+- 10 Contratación pública: 158
+- 11 Empleo público municipal: 1106
+- 12 Servicios municipales: 186
+- 13 Gestión ambiental: 208
+- 14 Ordenamiento territorial y urbanismo: 641
+- 15 Infraestructura vial y obra pública: 354
+- 16 Catastro, valoración y bienes inmuebles: 112
+- 17 Licencias comerciales y desarrollo económico: 477
+- 18 Seguridad y gestión del riesgo: 460
+- 19 Desarrollo social, cultura y deporte: 670
+- 20 Control interno, probidad y transparencia: 371
+- 21 Gobierno digital y gestión documental: 48
+- 22 Empleo público (Ley Marco y Ley de Salarios): 959
+- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 458
 - 24 Ley 7789 (Empresa de Servicios Públicos de Heredia): 0
-- 25 Sector eléctrico: 55
+- 25 Sector eléctrico: 58
 
 ### Criterios de la Contraloría (CGR)
 

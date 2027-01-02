@@ -15,7 +15,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El derecho a usar el espectro radioeléctrico exige concesión expresa: no nace del silencio, de la tolerancia ni de pagar el canon."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
-clasificacion_duda: "Adicionado, según la marca oficial, que no indica por cuál dictamen."
+clasificacion_duda: "Adicionado, según la marca oficial, que no indica por cuál dictamen. Cita la OJ-081-2009."
 ---
 # Dictamen C-151-2011
 

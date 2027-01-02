@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley que prohíbe las bolsas plásticas debe decir cuáles cubre, quién sanciona y si el decomiso es administrativo o penal."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 17.547. Sobre otro proyecto, la OJ-043-2013. Ver la Ley 9786, posterior."
+clasificacion_duda: "Expediente 17.547. Sobre otro proyecto, la OJ-043-2013. Ver la Ley 9786, posterior. Sobre un proyecto anterior, la OJ-088-2009."
 ---
 # Opinión jurídica OJ-085-2010
 

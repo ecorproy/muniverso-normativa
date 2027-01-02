@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa en parte; inadmisible en lo demás"
 ratio: "La Junta Administrativa de Migración no tiene poder disciplinario sobre el personal: comunica la falta al Director General. Los demás órganos deben colaborar con ella."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-30"
-clasificacion_duda: "Inadmisible en cuanto a la contratación administrativa, que le toca a la Contraloría."
+clasificacion_duda: "Inadmisible en cuanto a la contratación administrativa, que le toca a la Contraloría. Ver la OJ-047-2009 y la OJ-106-2009."
 ---
 # Dictamen C-113-2016
 

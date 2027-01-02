@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El personal de confianza que trabaja con fiscalización superior inmediata puede cobrar horas extra, pero solo después de doce horas diarias."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-01"
-clasificacion_duda: "MEIC. Código de Trabajo, artículos 139 y 143. Comparar con el C-142-1992."
+clasificacion_duda: "MEIC. Código de Trabajo, artículos 139 y 143. Comparar con el C-142-1992. Ver el C-407-2014."
 ---
 # Dictamen C-166-2010
 

@@ -14,6 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Los datos privados o sensibles de los funcionarios no pueden entregarse sin su consentimiento; la información de interés público sí es accesible."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
+clasificacion_duda: "Cita la OJ-062-2009."
 ---
 # Dictamen C-064-2022
 

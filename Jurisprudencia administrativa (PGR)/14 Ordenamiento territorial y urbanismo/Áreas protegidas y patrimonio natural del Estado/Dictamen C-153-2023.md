@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "En las áreas silvestres protegidas solo caben las actividades que permite la Ley Forestal; autorizar otras actividades tradicionales indígenas exige una ley con sustento técnico."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-01"
-clasificacion_duda: "Ley 7575, artículo 18; Convenio 169 de la OIT. Ampliado de oficio por el C-073-2025, sobre pesca."
+clasificacion_duda: "Ley 7575, artículo 18; Convenio 169 de la OIT. Ampliado de oficio por el C-073-2025, sobre pesca. Comparar con la OJ-030-2009, sobre pesca en refugios."
 adicionado_por: "C-073-2025"
 ---
 # Dictamen C-153-2023

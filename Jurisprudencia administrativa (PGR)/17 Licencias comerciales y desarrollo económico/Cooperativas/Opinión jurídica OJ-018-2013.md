@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Por mandato del transitorio, el INFOCOOP debe girar al CENECOOP incluso lo recibido antes de la ley interpretativa, menos lo ya entregado por convenio."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Ley 4179, artículo 80; Ley 8949, transitorio I. La aclara la OJ-045-2013, sobre el efecto retroactivo."
+clasificacion_duda: "Ley 4179, artículo 80; Ley 8949, transitorio I. La aclara la OJ-045-2013, sobre el efecto retroactivo. Sobre un proyecto de ley interpretativa, la OJ-131-2008."
 ---
 # Opinión jurídica OJ-018-2013
 
