@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Hace falta una norma sobre la caducidad del proceso contencioso por inactividad, porque hoy los tribunales suplen ese vacío con criterios distintos."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 19.835, texto sustitutivo, Código Procesal Contencioso Administrativo, artículo 112 bis."
+clasificacion_duda: "Expediente 19.835, texto sustitutivo, Código Procesal Contencioso Administrativo, artículo 112 bis. Sobre el texto base, la OJ-149-2017."
 ---
 # Opinión jurídica OJ-042-2019
 

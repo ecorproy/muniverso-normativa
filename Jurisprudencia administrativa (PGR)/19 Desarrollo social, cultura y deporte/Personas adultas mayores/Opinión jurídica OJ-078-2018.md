@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Crear un instituto de la persona adulta mayor con las mismas funciones del CONAPAM exige prever cómo se financiará."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 19.733, Ley 7935."
+clasificacion_duda: "Expediente 19.733, Ley 7935. Sobre el mismo expediente, la OJ-156-2017."
 ---
 # Opinión jurídica OJ-078-2018
 

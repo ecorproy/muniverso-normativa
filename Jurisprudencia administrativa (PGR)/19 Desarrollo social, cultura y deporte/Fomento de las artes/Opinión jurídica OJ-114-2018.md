@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede cambiar el nombre del Ministerio de Cultura y permitirle hacer convenios y usar los ingresos de sus servicios."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 19.891, texto sustitutivo, Ley 4788."
+clasificacion_duda: "Expediente 19.891, texto sustitutivo, Ley 4788. Sobre el texto base, la OJ-165-2017."
 ---
 # Opinión jurídica OJ-114-2018
 

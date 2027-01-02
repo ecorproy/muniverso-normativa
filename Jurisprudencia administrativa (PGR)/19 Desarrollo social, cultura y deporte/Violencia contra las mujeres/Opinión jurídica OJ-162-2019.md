@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley contra el acoso sexual callejero es viable, pero debe ajustar algunas penas y sacar lo que ocurre en Internet, que es otro tema."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 20.299, texto sustitutivo. Antecedente de la Ley 9877."
+clasificacion_duda: "Expediente 20.299, texto sustitutivo. Antecedente de la Ley 9877. Sobre el texto anterior, la OJ-150-2017."
 ---
 # Opinión jurídica OJ-162-2019
 

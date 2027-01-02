@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley contra el fraude fiscal deja al juez penal calcular el tributo, sin participación técnica de la Dirección General de Tributación."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 20.225, texto sustitutivo, Código Tributario, artículos 81, 90 y 92. No ve vicios de constitucionalidad."
+clasificacion_duda: "Expediente 20.225, texto sustitutivo, Código Tributario, artículos 81, 90 y 92. No ve vicios de constitucionalidad. Sobre textos anteriores, la OJ-114-2017 y la OJ-029-2018."
 ---
 # Opinión jurídica OJ-148-2019
 
