@@ -78,28 +78,28 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - 01 Autonomía y régimen municipal: 95
 - 02 Concejo Municipal: 338
 - 03 Alcaldía: 145
-- 04 Organización administrativa: 892
-- 05 Legalidad, reglamentos y procedimiento: 4390
-- 06 Planificación y participación ciudadana: 11
+- 04 Organización administrativa: 895
+- 05 Legalidad, reglamentos y procedimiento: 4411
+- 06 Planificación y participación ciudadana: 12
 - 07 Presupuesto municipal: 287
-- 08 Tributación municipal: 697
-- 09 Contabilidad, tesorería y patrimonio: 359
-- 10 Contratación pública: 114
-- 11 Empleo público municipal: 1056
-- 12 Servicios municipales: 116
-- 13 Gestión ambiental: 87
-- 14 Ordenamiento territorial y urbanismo: 488
-- 15 Infraestructura vial y obra pública: 253
+- 08 Tributación municipal: 703
+- 09 Contabilidad, tesorería y patrimonio: 369
+- 10 Contratación pública: 117
+- 11 Empleo público municipal: 1059
+- 12 Servicios municipales: 119
+- 13 Gestión ambiental: 93
+- 14 Ordenamiento territorial y urbanismo: 497
+- 15 Infraestructura vial y obra pública: 257
 - 16 Catastro, valoración y bienes inmuebles: 92
-- 17 Licencias comerciales y desarrollo económico: 351
-- 18 Seguridad y gestión del riesgo: 225
-- 19 Desarrollo social, cultura y deporte: 378
-- 20 Control interno, probidad y transparencia: 296
-- 21 Gobierno digital y gestión documental: 38
-- 22 Empleo público (Ley Marco y Ley de Salarios): 834
-- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 360
+- 17 Licencias comerciales y desarrollo económico: 356
+- 18 Seguridad y gestión del riesgo: 235
+- 19 Desarrollo social, cultura y deporte: 388
+- 20 Control interno, probidad y transparencia: 300
+- 21 Gobierno digital y gestión documental: 39
+- 22 Empleo público (Ley Marco y Ley de Salarios): 841
+- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 363
 - 24 Ley 7789 (Empresa de Servicios Públicos de Heredia): 0
-- 25 Sector eléctrico: 27
+- 25 Sector eléctrico: 28
 
 ### Criterios de la Contraloría (CGR)
 
