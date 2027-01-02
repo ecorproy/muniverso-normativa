@@ -13,7 +13,7 @@ sentido_del_dictamen: "Consulta inadmisible"
 ratio: "No se admite la reconsideración del C-234-2022 que pide un diputado; la municipalidad sí debe mantener todos sus caminos, aunque midan menos de catorce metros."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Lo que no puede usar en ellos es el impuesto a los combustibles de la Ley 8114. Ver la OJ-172-2022."
+clasificacion_duda: "Lo que no puede usar en ellos es el impuesto a los combustibles de la Ley 8114. Ver la OJ-172-2022. Anterior a la Ley 10343, que cambió la regla para los caminos ya inventariados: C-133-2024 y C-014-2026."
 ---
 # Opinión jurídica OJ-160-2022
 

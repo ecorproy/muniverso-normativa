@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Se mantiene que el impuesto a los combustibles no puede invertirse en caminos vecinales de menos de catorce metros, salvo que se reforme la ley."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Consulta de un diputado. Mantiene el C-234-2022 y la OJ-160-2022. La última palabra sobre esos fondos es de la Contraloría."
+clasificacion_duda: "Consulta de un diputado. Mantiene el C-234-2022 y la OJ-160-2022. La última palabra sobre esos fondos es de la Contraloría. Anterior a la Ley 10343, que permite invertirlos en los caminos ya inventariados: C-133-2024 y C-014-2026."
 ---
 # Opinión jurídica OJ-172-2022
 
