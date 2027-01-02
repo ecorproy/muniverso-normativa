@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "No se indemniza a los operadores de JAPDEVA por quitarles las horas extra permanentes, porque esa jornada es ilegal y no la causó la reestructuración."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-30"
-clasificacion_duda: "Decreto 31379."
+clasificacion_duda: "Decreto 31379. En igual línea, la OJ-110-2003."
 ---
 # Dictamen C-355-2003
 

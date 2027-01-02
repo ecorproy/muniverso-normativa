@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Los requisitos e impedimentos para ocupar un cargo público solo los fija la ley, y no pueden ampliarse por interpretación."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Comisión de Nombramientos de la Asamblea Legislativa, Regulador General. Ley 7593, artículos 48 y 50. Leer con la OJ-188-2003."
+clasificacion_duda: "Comisión de Nombramientos de la Asamblea Legislativa, Regulador General. Ley 7593, artículos 48 y 50. Leer con la OJ-188-2003. Cita la OJ-102-2002."
 ---
 # Opinión jurídica OJ-168-2003
 

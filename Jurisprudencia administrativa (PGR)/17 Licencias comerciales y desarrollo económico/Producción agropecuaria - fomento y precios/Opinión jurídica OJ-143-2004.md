@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede reformar el reparto de fondos de la Corporación Arrocera; no tiene vicios de constitucionalidad."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 15.213, texto sustitutivo, Ley 8285, artículo 57. La mantiene la OJ-095-2006."
+clasificacion_duda: "Expediente 15.213, texto sustitutivo, Ley 8285, artículo 57. La mantiene la OJ-095-2006. Sobre el texto original, la OJ-096-2003."
 ---
 # Opinión jurídica OJ-143-2004
 

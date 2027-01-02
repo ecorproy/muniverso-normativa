@@ -14,6 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Los subsidios por incapacidad de los diputados se calculan conforme al artículo 34 del Reglamento del Estatuto de Servicio Civil."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
+reconsiderado_por: "C-210-2003 (en parte)"
 ---
 # Dictamen C-124-2002
 

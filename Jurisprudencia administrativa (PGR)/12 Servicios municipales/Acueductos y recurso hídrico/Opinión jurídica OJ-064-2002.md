@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Estudio sobre el régimen de las aguas: cuándo se aplican las áreas de protección de la Ley de Aguas y las de la Ley Forestal."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-01"
-clasificacion_duda: "Comisión de Ambiente de la Asamblea Legislativa, expediente 14.598. Ley de Aguas, artículo 31; Ley Forestal, artículo 33. Muy citada sobre nacientes: C-173-2010 y C-157-2012."
+clasificacion_duda: "Comisión de Ambiente de la Asamblea Legislativa, expediente 14.598. Ley de Aguas, artículo 31; Ley Forestal, artículo 33. Muy citada sobre nacientes: C-173-2010 y C-157-2012. Sobre el mismo proyecto, la OJ-104-2002."
 ---
 # Opinión jurídica OJ-064-2002
 

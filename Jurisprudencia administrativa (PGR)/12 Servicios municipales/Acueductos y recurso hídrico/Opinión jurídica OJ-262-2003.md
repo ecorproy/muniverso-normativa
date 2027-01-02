@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley de aguas debe dejar claro que las nacientes que surten agua potable y las áreas rellenadas de los esteros son de dominio público."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 14.585. Responde muchos puntos. Sobre otros textos, la OJ-092-2002, la OJ-104-2002 y la OJ-179-2004."
+clasificacion_duda: "Expediente 14.585. Responde muchos puntos. Sobre otros textos, la OJ-092-2002 y la OJ-179-2004; sobre un proyecto parecido, el 14.598, la OJ-104-2002."
 ---
 # Opinión jurídica OJ-262-2003
 

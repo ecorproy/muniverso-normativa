@@ -15,6 +15,7 @@ considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-30"
 clasificacion_duda: "Reconsidera el C-080-1988 y el C-155-1990. Reconsiderado en parte por el C-094-2006: no toda aeronave militar es de guerra."
 reconsiderado_por: "C-094-2006 (en parte)"
+aclarado_por: "C-212-2003"
 ---
 # Dictamen C-209-2003
 

@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "No proceden permisos prolongados, con o sin salario, para el personal de confianza; en casos excepcionales cabe uno corto."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Directorio de la Asamblea Legislativa. Lo citan el C-167-2014 y el C-409-2014, sobre servidores temporales. Útil para el personal de confianza municipal."
+clasificacion_duda: "Directorio de la Asamblea Legislativa. Lo citan el C-167-2014 y el C-409-2014, sobre servidores temporales. Útil para el personal de confianza municipal. Cita la OJ-108-2002."
 ---
 # Dictamen C-030-2013
 

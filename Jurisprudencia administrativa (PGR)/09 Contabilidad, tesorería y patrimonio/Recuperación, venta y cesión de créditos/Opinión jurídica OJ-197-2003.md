@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El Estado no puede pagar con bonos las deudas de unas cooperativas alegando una compensación por fondos que no giró a sus organismos."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 15.190. Voto 4848-2002, según el cual esa omisión no fue inconstitucional."
+clasificacion_duda: "Expediente 15.190. Voto 4848-2002, según el cual esa omisión no fue inconstitucional. El texto escribe 4848-2002; la OJ-051-2003 y la OJ-083-2002 citan ese fallo como 4884-2002."
 ---
 # Opinión jurídica OJ-197-2003
 
