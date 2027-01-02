@@ -14,6 +14,12 @@ descriptores: "Prescripción mercantil, Letra de cambio, Pagaré"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-319375"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Comercial - letra de cambio"
+sentido_del_fallo: "Con lugar"
+ratio: "El abono que hace la deudora principal no interrumpe la prescripción para el avalista: hace falta un acto de él o que se le notifique."
+considerando_ratio: "V y VI"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-02"
+clasificacion_duda: "Código de Comercio, artículo 796. Sigue el voto 278-2000 de la Sala Primera, que no está en el acervo. Cita 700-2004. El recibo, además, no tenía firma."
 ---
 # Resolución N.° 951-2005 — Tribunal Primero Civil
 

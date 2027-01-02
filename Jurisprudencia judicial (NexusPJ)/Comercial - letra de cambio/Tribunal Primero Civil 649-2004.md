@@ -14,6 +14,12 @@ descriptores: "Letra de cambio, Título ejecutivo, Proceso ejecutivo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-262221"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Comercial - letra de cambio"
+sentido_del_fallo: "Sin lugar"
+ratio: "Si una deuda tiene facturas y letras, el acreedor escoge con cuál cobra, pero no puede cobrar dos veces; que la letra sea subsidiaria debe constar en ella."
+considerando_ratio: "III y IV"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-02"
+clasificacion_duda: "Cita el voto 59-2002. Lo reitera 597-2009."
 ---
 # Resolución N.° 649-2004 — Tribunal Primero Civil
 

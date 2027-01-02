@@ -14,6 +14,12 @@ descriptores: "Letra de cambio, Título ejecutivo, Proceso ejecutivo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-499100"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Comercial - letra de cambio"
+sentido_del_fallo: "Sin lugar"
+ratio: "La letra que garantiza una línea de crédito es título ejecutivo: al incumplirse, la suma es líquida y exigible, y el deudor debe probar que el saldo es menor."
+considerando_ratio: "III y siguientes"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-02"
+clasificacion_duda: "Por mayoría. El juez Hernández Aguilar salva el voto: niega fuerza ejecutiva a la letra dada en garantía. En igual línea, 662-2008."
 ---
 # Resolución N.° 1012-2008 — Tribunal Primero Civil
 

@@ -14,6 +14,12 @@ descriptores: "Letra de cambio, Título ejecutivo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-258405"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Comercial - letra de cambio"
+sentido_del_fallo: "Con lugar"
+ratio: "La letra que garantiza una línea de crédito conserva su fuerza ejecutiva; la confesión ficta prueba el saldo, y los intereses prescriben al año."
+considerando_ratio: "II y siguientes"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-02"
+clasificacion_duda: "Cita los votos 96-2002 y 921-2002. El considerando fija la prescripción de intereses antes del 11 de junio de 2000 y la parte dispositiva dice 11 de julio."
 ---
 # Resolución N.° 1121-2003 — Tribunal Primero Civil
 

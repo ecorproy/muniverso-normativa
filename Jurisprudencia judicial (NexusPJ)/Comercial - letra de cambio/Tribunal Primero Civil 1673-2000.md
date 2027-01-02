@@ -14,6 +14,12 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-148334"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Comercial - letra de cambio"
+sentido_del_fallo: "Sin lugar"
+ratio: "Un cónyuge puede cobrarle al otro una letra de cambio; que la deuda se discuta como bien ganancial en el divorcio no suspende el cobro."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-02"
+clasificacion_duda: "Código Procesal Civil anterior, artículos 130 y 203: la prejudicialidad civil no estaba prevista. Aunque no se pacten intereses, proceden los moratorios (artículo 788 del Código de Comercio)."
 ---
 # Resolución N.° 1673-2000 — Tribunal Primero Civil
 

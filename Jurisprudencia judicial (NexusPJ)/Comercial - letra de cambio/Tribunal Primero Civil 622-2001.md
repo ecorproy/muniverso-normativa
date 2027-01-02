@@ -14,6 +14,12 @@ descriptores: "Proceso ejecutivo, Letra de cambio, Título ejecutivo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-156588"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Comercial - letra de cambio"
+sentido_del_fallo: "Sin lugar"
+ratio: "Quien alega que la letra garantizaba una tarjeta de crédito y que la endosataria lo sabía debe probarlo; que sean empresas de un mismo grupo no lo demuestra."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-02"
+clasificacion_duda: "También rechaza la nulidad de la prueba confesional, porque el defecto no se reclamó a tiempo (considerando III)."
 ---
 # Resolución N.° 622-2001 — Tribunal Primero Civil
 

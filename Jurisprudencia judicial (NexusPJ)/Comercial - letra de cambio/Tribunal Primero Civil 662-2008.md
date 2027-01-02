@@ -14,6 +14,12 @@ descriptores: "Letra de cambio, Contrato de tarjeta de crédito, Proceso ejecuti
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-413795"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Comercial - letra de cambio"
+sentido_del_fallo: "Sin lugar"
+ratio: "Ceder las facturas a un fideicomiso no impide cobrar la letra que garantiza la línea de crédito, si el deudor no prueba que debe menos."
+considerando_ratio: "III y siguientes"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-02"
+clasificacion_duda: "Por mayoría. El voto salvado niega fuerza ejecutiva a la letra que garantiza un crédito revolutivo. En igual línea, 1012-2008."
 ---
 # Resolución N.° 662-2008 — Tribunal Primero Civil
 

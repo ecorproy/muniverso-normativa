@@ -14,6 +14,12 @@ descriptores: "Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-374084"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Comercial - letra de cambio"
+sentido_del_fallo: "Con lugar"
+ratio: "No hace falta repetir el nombre ni la firma si el librador y el librado son la misma persona y eso se deduce del texto de la letra."
+considerando_ratio: "IV"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-02"
+clasificacion_duda: "Código de Comercio, artículos 727 y 729. Por mayoría; el juez Hernández Aguilar salva el voto. Los intereses corrientes y moratorios no se cobran a la vez."
 ---
 # Resolución N.° 8-2007 — Tribunal Primero Civil
 

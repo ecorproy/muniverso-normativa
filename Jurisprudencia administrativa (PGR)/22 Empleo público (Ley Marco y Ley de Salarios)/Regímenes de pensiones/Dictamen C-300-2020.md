@@ -16,6 +16,7 @@ considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-24"
 clasificacion_duda: "También trata la cuota de la Sociedad de Seguros de Vida del Magisterio."
 marca_oficial: "Reconsidera de oficio parcialmente"
+aclarado_por: "C-201-2026"
 ---
 # Dictamen C-300-2020
 

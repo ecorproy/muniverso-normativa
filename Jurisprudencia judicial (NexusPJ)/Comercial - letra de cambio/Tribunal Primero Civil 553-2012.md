@@ -14,6 +14,12 @@ descriptores: "Letra de cambio, Principio de literalidad"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-548423"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Comercial - letra de cambio"
+sentido_del_fallo: "Con lugar"
+ratio: "La letra sin fecha de emisión clara pierde sus efectos cambiarios, pero si contiene una deuda líquida y exigible puede cobrarse en el proceso monitorio."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-02"
+clasificacion_duda: "Código de Comercio, artículos 727 y 728; Ley de Cobro Judicial, artículos 1.1 y 2.1. El lugar de emisión sí se subsana con el de aceptación. Con nota separada."
 ---
 # Resolución N.° 553-2012 — Tribunal Primero Civil
 

@@ -14,6 +14,12 @@ descriptores: "Letra de cambio, Contrato de tarjeta de crédito, Proceso ejecuti
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-397232"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Comercial - letra de cambio"
+sentido_del_fallo: "Sin lugar"
+ratio: "Quien niega su firma en la letra o el saldo cobrado debe probarlo con un peritaje; si abandona esa prueba, la letra se cobra por lo que dice."
+considerando_ratio: "VI y VII"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-02"
+clasificacion_duda: "Línea de crédito de una librería. Cita el voto 544-2007."
 ---
 # Resolución N.° 902-2007 — Tribunal Primero Civil
 

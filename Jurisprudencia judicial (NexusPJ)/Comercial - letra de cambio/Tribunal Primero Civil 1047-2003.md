@@ -14,6 +14,12 @@ descriptores: "Prescripción mercantil, Letra de cambio, Pagaré"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-244311"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Comercial - letra de cambio"
+sentido_del_fallo: "Sin lugar"
+ratio: "Notificar a quien emitió la letra no interrumpe la prescripción para el avalista, porque rige la norma especial de los títulos valores y no la de la solidaridad."
+considerando_ratio: "III a V"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-02"
+clasificacion_duda: "Por mayoría; el juez Rojas Schmit salva el voto. Código de Comercio, artículo 796. Sigue el voto 278-2000 de la Sala Primera, que no está en el acervo. Cambió el criterio anterior del Tribunal. Lo siguen 700-2004, 951-2005 y 313-2007."
 ---
 # Resolución N.° 1047-2003 — Tribunal Primero Civil
 

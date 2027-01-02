@@ -14,6 +14,12 @@ descriptores: "Prescripción mercantil, Letra de cambio, Pagaré"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-397199"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Comercial - letra de cambio"
+sentido_del_fallo: "Sin lugar"
+ratio: "Notificar a la deudora de la letra no interrumpe la prescripción para los avalistas, que responden de forma individual."
+considerando_ratio: "III y IV"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-02"
+clasificacion_duda: "Código de Comercio, artículo 796. Sigue el voto 278-2000 de la Sala Primera, que no está en el acervo. Reitera 165-2006, 622-2006 y 313-2007."
 ---
 # Resolución N.° 1234-2007 — Tribunal Primero Civil
 

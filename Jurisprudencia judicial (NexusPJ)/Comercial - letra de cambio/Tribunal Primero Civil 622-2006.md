@@ -14,6 +14,12 @@ descriptores: "Prescripción mercantil, Letra de cambio, Pagaré"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-350362"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Comercial - letra de cambio"
+sentido_del_fallo: "Sin lugar"
+ratio: "La prescripción que alegan los avalistas no favorece al deudor de la letra que no se opuso: cada obligado debe alegar la suya."
+considerando_ratio: "III a V"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-02"
+clasificacion_duda: "Código de Comercio, artículo 796. Sigue el voto 278-2000 de la Sala Primera, que no está en el acervo. Exime de costas porque la demanda se presentó a tiempo y el plazo venció por problemas de notificación."
 ---
 # Resolución N.° 622-2006 — Tribunal Primero Civil
 

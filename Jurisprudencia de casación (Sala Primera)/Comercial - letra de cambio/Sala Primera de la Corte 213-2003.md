@@ -14,6 +14,12 @@ descriptores: "Prescripción mercantil, Letra de cambio, Pagaré"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-233495"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Comercial - letra de cambio"
+sentido_del_fallo: "Sin lugar"
+ratio: "La prescripción de la letra se interrumpe por separado: lo que ocurra con el obligado principal no la interrumpe para el avalista, aunque haya solidaridad."
+considerando_ratio: "IV y V"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-02"
+clasificacion_duda: "Código de Comercio, artículo 796. Sigue el voto 278-2000 de la Sala Primera, que no está en el acervo. Prevalece sobre el artículo 980. El demandado se apersonó más de cuatro años después del vencimiento."
 ---
 # Resolución N.° 213-2003 — Sala Primera de la Corte
 

@@ -14,6 +14,12 @@ descriptores: "Letra de cambio, Título ejecutivo, Proceso monitorio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-451441"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Comercial - letra de cambio"
+sentido_del_fallo: "Sin lugar"
+ratio: "Garantizar una deuda de servicios no desnaturaliza la letra; con la Ley de Cobro Judicial ya no importa si el documento es ejecutivo para usar el proceso monitorio."
+considerando_ratio: "III y IV"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-02"
+clasificacion_duda: "Código de Comercio, artículo 460, sobre facturas. Reitera 649-2004 y 662-2008. Con nota separada."
 ---
 # Resolución N.° 597-2009 — Tribunal Primero Civil
 

@@ -14,6 +14,12 @@ descriptores: "Prescripción mercantil, Pagaré, Letra de cambio"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-387421"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Comercial - letra de cambio"
+sentido_del_fallo: "Con lugar"
+ratio: "La prescripción que alega el deudor del pagaré no beneficia al fiador solidario que no la opuso: las responsabilidades son independientes y el juez no la declara de oficio."
+considerando_ratio: "V"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-02"
+clasificacion_duda: "Código de Comercio, artículo 796. Sigue el voto 278-2000 de la Sala Primera, que no está en el acervo. Código de Comercio, artículos 972 y 973. Demanda de la Caja. Trata de un pagaré."
 ---
 # Resolución N.° 631-2007 — Sala Primera de la Corte
 

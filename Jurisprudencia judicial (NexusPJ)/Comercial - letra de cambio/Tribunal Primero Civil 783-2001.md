@@ -14,6 +14,12 @@ descriptores: "Letra de cambio, Título ejecutivo"
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-157432"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Comercial - letra de cambio"
+sentido_del_fallo: "Sin lugar"
+ratio: "La letra que las partes acordaron pagar en cuotas se desnaturaliza y pierde su fuerza ejecutiva; si no ha circulado, puede discutirse el negocio que le dio origen."
+considerando_ratio: "II"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-02"
+clasificacion_duda: "Financiamiento de clubes de viajes. Comparar con 680-2022, que la trata como préstamo mercantil."
 ---
 # Resolución N.° 783-2001 — Tribunal Primero Civil
 

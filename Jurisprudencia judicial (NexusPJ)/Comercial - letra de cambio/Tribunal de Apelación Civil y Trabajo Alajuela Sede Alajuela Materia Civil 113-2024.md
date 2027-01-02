@@ -14,6 +14,12 @@ descriptores: ""
 enlace: "https://nexuspj.poder-judicial.go.cr/document/sen-1-0034-1217746"
 descargado: "2027-01-01"
 fuente: "NexusPJ (Poder Judicial)"
+serie: "Comercial - letra de cambio"
+sentido_del_fallo: "Parcialmente con lugar"
+ratio: "Callar ante una pregunta directa sobre pagos parciales equivale a admitirlos; junto con recibos y estados de cuenta, obliga a rebajar lo cobrado en la letra."
+considerando_ratio: "V y VI"
+clasificacion: "Por ratio decidendi, lectura del 2027-01-02"
+clasificacion_duda: "Código Procesal Civil, artículos 42.1 y 42.2. Las partes sí pueden interrogarse entre ellas."
 ---
 # Resolución N.° 113-2024 — Tribunal de Apelación Civil y Trabajo Alajuela Sede Alajuela Materia Civil
 
