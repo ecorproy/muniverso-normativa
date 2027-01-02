@@ -14,7 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "La ley de estupefacientes ya permite el uso medicinal del cannabis en los supuestos de excepción, sin reformar la Ley General de Salud."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
-clasificacion_duda: "Reconsidera de oficio un criterio anterior propio."
+clasificacion_duda: "Reconsidera de oficio la OJ-130-2015, únicamente en cuanto al uso medicinal del cannabis."
 ---
 # Dictamen C-079-2018
 

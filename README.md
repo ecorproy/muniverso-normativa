@@ -78,28 +78,28 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 - 01 Autonomía y régimen municipal: 107
 - 02 Concejo Municipal: 339
 - 03 Alcaldía: 145
-- 04 Organización administrativa: 953
-- 05 Legalidad, reglamentos y procedimiento: 4663
-- 06 Planificación y participación ciudadana: 20
-- 07 Presupuesto municipal: 313
-- 08 Tributación municipal: 814
-- 09 Contabilidad, tesorería y patrimonio: 476
-- 10 Contratación pública: 141
-- 11 Empleo público municipal: 1088
-- 12 Servicios municipales: 158
-- 13 Gestión ambiental: 164
-- 14 Ordenamiento territorial y urbanismo: 579
-- 15 Infraestructura vial y obra pública: 323
+- 04 Organización administrativa: 959
+- 05 Legalidad, reglamentos y procedimiento: 4680
+- 06 Planificación y participación ciudadana: 21
+- 07 Presupuesto municipal: 315
+- 08 Tributación municipal: 819
+- 09 Contabilidad, tesorería y patrimonio: 483
+- 10 Contratación pública: 143
+- 11 Empleo público municipal: 1089
+- 12 Servicios municipales: 162
+- 13 Gestión ambiental: 171
+- 14 Ordenamiento territorial y urbanismo: 587
+- 15 Infraestructura vial y obra pública: 330
 - 16 Catastro, valoración y bienes inmuebles: 101
-- 17 Licencias comerciales y desarrollo económico: 447
-- 18 Seguridad y gestión del riesgo: 389
-- 19 Desarrollo social, cultura y deporte: 572
-- 20 Control interno, probidad y transparencia: 349
+- 17 Licencias comerciales y desarrollo económico: 449
+- 18 Seguridad y gestión del riesgo: 403
+- 19 Desarrollo social, cultura y deporte: 583
+- 20 Control interno, probidad y transparencia: 351
 - 21 Gobierno digital y gestión documental: 46
-- 22 Empleo público (Ley Marco y Ley de Salarios): 922
-- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 426
+- 22 Empleo público (Ley Marco y Ley de Salarios): 929
+- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 430
 - 24 Ley 7789 (Empresa de Servicios Públicos de Heredia): 0
-- 25 Sector eléctrico: 44
+- 25 Sector eléctrico: 47
 
 ### Criterios de la Contraloría (CGR)
 

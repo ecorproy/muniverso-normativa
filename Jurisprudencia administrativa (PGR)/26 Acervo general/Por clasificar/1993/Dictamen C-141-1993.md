@@ -7,6 +7,7 @@ institucion: "Asamblea Legislativa"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=3065&param2=0"
 descargado: "2026-12-28"
+reconsiderado_por: "OJ-109-2015 (en parte)"
 ---
 # Dictamen C-141-1993
 

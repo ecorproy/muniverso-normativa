@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El proyecto que permite a los padres elegir el orden de los apellidos es acorde con el derecho al nombre."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "La pidió la Asamblea Legislativa, no el Asilo Carlos María Ulloa. Expediente 20.304."
+clasificacion_duda: "La pidió la Asamblea Legislativa, no el Asilo Carlos María Ulloa. Expediente 20.304. Sobre un proyecto anterior muy similar, la OJ-057-2015."
 ---
 # Opinión jurídica OJ-004-2019
 
