@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La extinción de dominio no puede usar intervenciones de comunicaciones hechas en otro proceso, salvo que se reforme antes la norma que lo impide."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 19.571, texto sustitutivo. Sobre textos anteriores, la OJ-107-2015 y la OJ-005-2019."
+clasificacion_duda: "Expediente 19.571, texto sustitutivo. Sobre textos anteriores, la OJ-107-2015, la OJ-006-2016 y la OJ-005-2019."
 ---
 # Opinión jurídica OJ-056-2021
 

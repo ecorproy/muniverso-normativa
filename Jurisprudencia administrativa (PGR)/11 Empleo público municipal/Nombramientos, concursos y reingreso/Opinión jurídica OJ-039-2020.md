@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede reservar a personas afrodescendientes el siete por ciento de las plazas públicas; la Sala Constitucional descartó las dudas."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 21.499. Voto 6549-2018. Alcanza a las municipalidades. Sobre cómo se aplica la Ley 10001, el C-011-2022."
+clasificacion_duda: "Expediente 21.499. Voto 6549-2018. Sobre el proyecto anterior, la OJ-016-2016. Alcanza a las municipalidades. Sobre cómo se aplica la Ley 10001, el C-011-2022."
 ---
 # Opinión jurídica OJ-039-2020
 

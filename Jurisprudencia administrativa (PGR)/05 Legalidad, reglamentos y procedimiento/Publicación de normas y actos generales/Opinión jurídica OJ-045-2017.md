@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede dar a la Junta de la Imprenta Nacional más margen para fijar precios, pero conviene que la sujete a criterios técnicos."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 20.226, Ley 5394, artículos 2, 7 y 11."
+clasificacion_duda: "Expediente 20.226, Ley 5394, artículos 2, 7 y 11. Sobre la norma vigente, la OJ-093-2016."
 ---
 # Opinión jurídica OJ-045-2017
 

@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El cobro municipal a los visitantes de un parque nacional no es una contribución especial, y no puede alterar la regla de que esos ingresos van al fideicomiso de áreas protegidas."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 25.251, Pérez Zeledón y Parque Nacional Chirripó. Código Tributario, artículo 4; Ley de Biodiversidad, artículo 38."
+clasificacion_duda: "Expediente 25.251, Pérez Zeledón y Parque Nacional Chirripó. Código Tributario, artículo 4; Ley de Biodiversidad, artículo 38. Comparar con la OJ-028-2016, sobre el volcán Poás."
 ---
 # Opinión jurídica OJ-131-2026
 

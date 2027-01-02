@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "No conviene ampliar los plazos para regularizar construcciones en la zona restringida: las concesiones en islas exigen aprobación legislativa."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 19.582, Ley 9242, artículos 3 y 4. Votos 454-2006 y 10158-2013. Existían una moratoria, la Ley 9373, y otro proyecto, el 19.885."
+clasificacion_duda: "Expediente 19.582, Ley 9242, artículos 3 y 4. Votos 454-2006 y 10158-2013. Existían una moratoria, la Ley 9373, y otro proyecto, el 19.885, que trata la OJ-130-2016."
 ---
 # Opinión jurídica OJ-135-2016
 

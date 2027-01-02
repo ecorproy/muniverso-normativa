@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Perdió interés el proyecto para que el INS condone la deuda de un hogar de ancianos, porque otra ley ya lo autorizó."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 19.848. Ley 9410, que salió del expediente 19.894."
+clasificacion_duda: "Expediente 19.848. Ley 9410, que salió del expediente 19.894: ver la OJ-089-2016."
 ---
 # Opinión jurídica OJ-020-2017
 

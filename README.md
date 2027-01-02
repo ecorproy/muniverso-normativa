@@ -76,30 +76,30 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 ### Jurisprudencia administrativa (PGR)
 
 - 01 Autonomía y régimen municipal: 107
-- 02 Concejo Municipal: 338
+- 02 Concejo Municipal: 339
 - 03 Alcaldía: 145
-- 04 Organización administrativa: 949
-- 05 Legalidad, reglamentos y procedimiento: 4648
+- 04 Organización administrativa: 953
+- 05 Legalidad, reglamentos y procedimiento: 4663
 - 06 Planificación y participación ciudadana: 20
-- 07 Presupuesto municipal: 309
-- 08 Tributación municipal: 806
-- 09 Contabilidad, tesorería y patrimonio: 469
-- 10 Contratación pública: 138
-- 11 Empleo público municipal: 1087
-- 12 Servicios municipales: 154
-- 13 Gestión ambiental: 160
-- 14 Ordenamiento territorial y urbanismo: 574
-- 15 Infraestructura vial y obra pública: 316
+- 07 Presupuesto municipal: 313
+- 08 Tributación municipal: 814
+- 09 Contabilidad, tesorería y patrimonio: 476
+- 10 Contratación pública: 141
+- 11 Empleo público municipal: 1088
+- 12 Servicios municipales: 158
+- 13 Gestión ambiental: 164
+- 14 Ordenamiento territorial y urbanismo: 579
+- 15 Infraestructura vial y obra pública: 323
 - 16 Catastro, valoración y bienes inmuebles: 101
-- 17 Licencias comerciales y desarrollo económico: 444
-- 18 Seguridad y gestión del riesgo: 380
-- 19 Desarrollo social, cultura y deporte: 554
-- 20 Control interno, probidad y transparencia: 346
+- 17 Licencias comerciales y desarrollo económico: 447
+- 18 Seguridad y gestión del riesgo: 389
+- 19 Desarrollo social, cultura y deporte: 572
+- 20 Control interno, probidad y transparencia: 349
 - 21 Gobierno digital y gestión documental: 46
-- 22 Empleo público (Ley Marco y Ley de Salarios): 911
-- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 425
+- 22 Empleo público (Ley Marco y Ley de Salarios): 922
+- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 426
 - 24 Ley 7789 (Empresa de Servicios Públicos de Heredia): 0
-- 25 Sector eléctrico: 42
+- 25 Sector eléctrico: 44
 
 ### Criterios de la Contraloría (CGR)
 

@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Permitir que Hacienda pida a los bancos información periódica y general, sin orden de un juez, puede violar el derecho a la intimidad."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 24.657, Código Tributario, artículo 106 ter. Constitución Política, artículo 24."
+clasificacion_duda: "Expediente 24.657, Código Tributario, artículo 106 ter. Constitución Política, artículo 24. Comparar con la OJ-117-2016, que no vio vicios en un proyecto parecido."
 ---
 # Opinión jurídica OJ-129-2025
 
