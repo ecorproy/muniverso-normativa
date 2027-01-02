@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley de conservación en tierras privadas debe exigir el aval del Sistema de Áreas de Conservación antes de inscribir una reserva privada."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 14.924, texto sustitutivo. Reitera la OJ-022-2008. Sobre un texto posterior, la OJ-012-2010."
+clasificacion_duda: "Expediente 14.924, texto sustitutivo. Reitera la OJ-022-2008. Sobre un texto posterior, la OJ-012-2010. Sobre el texto original, la OJ-212-2003."
 ---
 # Opinión jurídica OJ-006-2009
 

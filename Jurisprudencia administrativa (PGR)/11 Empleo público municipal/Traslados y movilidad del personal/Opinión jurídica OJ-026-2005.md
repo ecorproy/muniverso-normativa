@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley de traslados de docentes no puede ser ambigua en lo que afecte las reglas de nombramiento del Servicio Civil."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 15.324, texto sustitutivo, Ministerio de Educación."
+clasificacion_duda: "Expediente 15.324, texto sustitutivo, Ministerio de Educación. Sobre el texto original, la OJ-085-2004."
 ---
 # Opinión jurídica OJ-026-2005
 

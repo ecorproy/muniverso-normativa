@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El convenio del Caribe contra el tráfico marítimo y aéreo de drogas no tiene vicios."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 15.348."
+clasificacion_duda: "Expediente 15.348. La OJ-007-2004 cita ese mismo número para otro proyecto."
 ---
 # Opinión jurídica OJ-018-2005
 

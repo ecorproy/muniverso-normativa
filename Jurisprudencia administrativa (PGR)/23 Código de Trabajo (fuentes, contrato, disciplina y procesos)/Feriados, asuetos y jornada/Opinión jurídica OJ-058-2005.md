@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede declarar un día nacional del pescador; solo pueden donarse bienes que no estén destinados por ley a un fin público."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 15.369, texto sustitutivo, Puntarenas. Cita la OJ-175-2001."
+clasificacion_duda: "Expediente 15.369, texto sustitutivo, Puntarenas. Cita la OJ-175-2001. Sobre el texto original, la OJ-265-2003."
 ---
 # Opinión jurídica OJ-058-2005
 

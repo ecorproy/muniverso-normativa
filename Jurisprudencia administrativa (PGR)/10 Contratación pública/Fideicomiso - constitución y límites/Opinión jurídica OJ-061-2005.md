@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley no puede prohibir a los bancos del Estado cobrar en juicio ni cambiar un fideicomiso vigente sin el acuerdo del fiduciario."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 15.061, texto sustitutivo, fideicomiso pesquero. Constitución Política, artículo 188."
+clasificacion_duda: "Expediente 15.061, texto sustitutivo, fideicomiso pesquero. Constitución Política, artículo 188. Sobre un texto anterior, la OJ-049-2004."
 ---
 # Opinión jurídica OJ-061-2005
 

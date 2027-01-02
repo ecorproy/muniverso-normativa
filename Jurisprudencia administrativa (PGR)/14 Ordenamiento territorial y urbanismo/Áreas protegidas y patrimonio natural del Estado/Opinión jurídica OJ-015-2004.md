@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La frase «aguas adentro» en la ley del Parque Las Baulas es un error, porque el límite termina en tierra; no se aplica y la línea corre por tierra."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-30"
-clasificacion_duda: "Ley 7524, artículo 1. Reiterada por el C-444-2005."
+clasificacion_duda: "Ley 7524, artículo 1. Reiterada por el C-444-2005. También la reitera la OJ-017-2004."
 ---
 # Opinión jurídica OJ-015-2004
 

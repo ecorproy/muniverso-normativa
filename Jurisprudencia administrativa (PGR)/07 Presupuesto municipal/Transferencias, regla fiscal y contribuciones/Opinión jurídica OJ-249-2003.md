@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El proyecto que creaba el aporte para emergencias alcanza a toda la Administración Pública y a las empresas públicas, pero no define bien el hecho generador ni la base."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-30"
-clasificacion_duda: "Expediente legislativo 14452, que reformaba la ley de emergencias."
+clasificacion_duda: "Expediente legislativo 14452, que reformaba la ley de emergencias. Sobre el texto sustitutivo, la OJ-209-2003."
 ---
 # Opinión jurídica OJ-249-2003
 

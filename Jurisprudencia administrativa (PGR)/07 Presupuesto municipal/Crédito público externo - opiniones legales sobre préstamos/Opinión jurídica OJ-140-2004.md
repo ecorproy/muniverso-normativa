@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El Estado no podía pagar un préstamo externo que la Asamblea no había aprobado, pero la tardanza aumentó el monto por pagar."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Consulta de un diputado. Expediente 15.000, dique seco de Caldera. Ver la OJ-010-2005."
+clasificacion_duda: "Consulta de un diputado. Expediente 15.000, dique seco de Caldera. Ver la OJ-010-2005. Cita la OJ-069-2004."
 ---
 # Opinión jurídica OJ-140-2004
 

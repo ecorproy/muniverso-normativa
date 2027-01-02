@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Las nacientes y sus áreas vecinas son de dominio público desde antes de la Ley de Aguas, y también los manantiales intermitentes."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 14.585, texto sustitutivo. Ley 11 de 1926. Sobre textos anteriores, la OJ-092-2002 y la OJ-104-2002."
+clasificacion_duda: "Expediente 14.585, texto sustitutivo. Ley 11 de 1926. Sobre textos anteriores, la OJ-092-2002 y la OJ-104-2002. También la OJ-262-2003."
 ---
 # Opinión jurídica OJ-179-2004
 

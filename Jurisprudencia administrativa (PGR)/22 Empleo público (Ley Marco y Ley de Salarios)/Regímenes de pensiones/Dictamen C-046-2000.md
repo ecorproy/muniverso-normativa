@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El tiempo servido en la empresa privada no cuenta para la pensión de Hacienda; a quienes ya se les había reconocido se les respeta el derecho adquirido."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-29"
-clasificacion_duda: "SINALEVI lo marca como reconsiderado en parte. El C-282-2003 lo cita entre los que reconsidera, pero sobre subsidios por incapacidad."
+clasificacion_duda: "SINALEVI lo marca como reconsiderado en parte. El C-282-2003 lo cita entre los que reconsidera, pero sobre subsidios por incapacidad. La mención es un error de número: el texto del C-282-2003 se refiere al C-046-2002, de 18 de febrero de 2002. Este dictamen no fue reconsiderado por el C-282-2003."
 ---
 # Dictamen C-046-2000
 

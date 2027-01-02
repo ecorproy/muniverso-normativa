@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Las concesiones en las islas deben seguir aprobándose en la Asamblea, porque la revisión legislativa ha detectado fallas del trámite municipal."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 15.665, golfo de Nicoya, Ley 6043, artículos 5, 37 y 42. Recomienda rechazarlo. La reitera la OJ-156-2006. Menciona el expediente 03-006587-0007-CO."
+clasificacion_duda: "Expediente 15.665, golfo de Nicoya, Ley 6043, artículos 5, 37 y 42. Recomienda rechazarlo. La reitera la OJ-156-2006. Menciona el expediente 03-006587-0007-CO. En igual línea, sobre un proyecto anterior, la OJ-006-2004."
 ---
 # Opinión jurídica OJ-050-2005
 
