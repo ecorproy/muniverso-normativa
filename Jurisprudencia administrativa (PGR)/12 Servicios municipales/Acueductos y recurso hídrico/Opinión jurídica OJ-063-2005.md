@@ -14,6 +14,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El proyecto sobre hidrantes debe definir quién los instala y mantiene: conviene que sea el ente que administra el acueducto y que la municipalidad solo fiscalice."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "Sobre otros proyectos, la OJ-023-2007 y la OJ-138-2007. Ver la Ley 8641, posterior."
 ---
 # Opinión jurídica OJ-063-2005
 

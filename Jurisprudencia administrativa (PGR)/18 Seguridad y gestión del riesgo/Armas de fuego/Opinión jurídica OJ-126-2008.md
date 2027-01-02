@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede agravar la pena del delito cometido con arma de fuego, porque protege la vida y el aumento es proporcionado."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 16.429, texto sustitutivo, Ley 7530. Pide precisar qué donaciones se autorizan y qué límites tienen los policías."
+clasificacion_duda: "Expediente 16.429, texto sustitutivo, Ley 7530. Pide precisar qué donaciones se autorizan y qué límites tienen los policías. Sobre un texto anterior, la OJ-142-2007."
 ---
 # Opinión jurídica OJ-126-2008
 

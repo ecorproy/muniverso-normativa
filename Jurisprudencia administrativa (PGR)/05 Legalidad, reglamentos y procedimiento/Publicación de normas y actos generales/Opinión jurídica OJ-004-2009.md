@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La Junta de la Imprenta Nacional puede fijar las tarifas de las publicaciones en los diarios oficiales: la Ley 5394 derogó tácitamente la regla de 1944."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Consulta de un diputado. Ley 5394, artículos 11 y 14. La siguen la OJ-093-2016 y la OJ-045-2017."
+clasificacion_duda: "Consulta de un diputado. Ley 5394, artículos 11 y 14. La siguen la OJ-093-2016 y la OJ-045-2017. Sobre la potestad disciplinaria, la OJ-030-2007."
 ---
 # Opinión jurídica OJ-004-2009
 

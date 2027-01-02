@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El Reglamento de la Asamblea no prevé el incidente de nulidad; los vicios del trámite se reclaman por apelación o revisión."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Consulta de un diputado. Reglamento de la Asamblea Legislativa, artículo 107."
+clasificacion_duda: "Consulta de un diputado. Reglamento de la Asamblea Legislativa, artículo 107. Cita la OJ-054-2007."
 ---
 # Opinión jurídica OJ-043-2015
 

@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Al crear un título de crímenes de guerra hay que derogar el artículo que ya los castiga, para no sancionar dos veces la misma conducta."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Proyecto de reforma al Código Penal, artículos 378 y 380. La consulta no indica el número de expediente."
+clasificacion_duda: "Proyecto de reforma al Código Penal, artículos 378 y 380. La consulta no indica el número de expediente. Sobre un proyecto anterior, la OJ-131-2007."
 ---
 # Opinión jurídica OJ-114-2009
 

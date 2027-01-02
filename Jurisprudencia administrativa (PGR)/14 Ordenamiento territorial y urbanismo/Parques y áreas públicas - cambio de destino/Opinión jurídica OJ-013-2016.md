@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Convertir una calle pública en mercado de artesanía cambia su destino sin desafectarla; la ley debe decir cómo se aprovechará el bien."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 19.690, calle 13 bis de San José. Cita el C-262-2010, el C-210-2002 y la OJ-089-2007."
+clasificacion_duda: "Expediente 19.690, calle 13 bis de San José. Cita el C-262-2010, el C-210-2002 y la OJ-089-2007. Ver también la OJ-106-2007, sobre revocar los permisos."
 ---
 # Opinión jurídica OJ-013-2016
 

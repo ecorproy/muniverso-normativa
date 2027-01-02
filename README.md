@@ -75,29 +75,29 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ### Jurisprudencia administrativa (PGR)
 
-- 01 Autonomía y régimen municipal: 121
+- 01 Autonomía y régimen municipal: 127
 - 02 Concejo Municipal: 340
 - 03 Alcaldía: 145
-- 04 Organización administrativa: 991
-- 05 Legalidad, reglamentos y procedimiento: 4786
+- 04 Organización administrativa: 997
+- 05 Legalidad, reglamentos y procedimiento: 4804
 - 06 Planificación y participación ciudadana: 22
-- 07 Presupuesto municipal: 340
-- 08 Tributación municipal: 856
-- 09 Contabilidad, tesorería y patrimonio: 526
+- 07 Presupuesto municipal: 343
+- 08 Tributación municipal: 859
+- 09 Contabilidad, tesorería y patrimonio: 532
 - 10 Contratación pública: 161
-- 11 Empleo público municipal: 1112
-- 12 Servicios municipales: 187
-- 13 Gestión ambiental: 213
-- 14 Ordenamiento territorial y urbanismo: 655
-- 15 Infraestructura vial y obra pública: 358
-- 16 Catastro, valoración y bienes inmuebles: 112
-- 17 Licencias comerciales y desarrollo económico: 483
-- 18 Seguridad y gestión del riesgo: 463
-- 19 Desarrollo social, cultura y deporte: 678
-- 20 Control interno, probidad y transparencia: 373
-- 21 Gobierno digital y gestión documental: 48
-- 22 Empleo público (Ley Marco y Ley de Salarios): 967
-- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 464
+- 11 Empleo público municipal: 1116
+- 12 Servicios municipales: 194
+- 13 Gestión ambiental: 215
+- 14 Ordenamiento territorial y urbanismo: 661
+- 15 Infraestructura vial y obra pública: 363
+- 16 Catastro, valoración y bienes inmuebles: 113
+- 17 Licencias comerciales y desarrollo económico: 486
+- 18 Seguridad y gestión del riesgo: 474
+- 19 Desarrollo social, cultura y deporte: 693
+- 20 Control interno, probidad y transparencia: 378
+- 21 Gobierno digital y gestión documental: 49
+- 22 Empleo público (Ley Marco y Ley de Salarios): 971
+- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 468
 - 24 Ley 7789 (Empresa de Servicios Públicos de Heredia): 0
 - 25 Sector eléctrico: 61
 

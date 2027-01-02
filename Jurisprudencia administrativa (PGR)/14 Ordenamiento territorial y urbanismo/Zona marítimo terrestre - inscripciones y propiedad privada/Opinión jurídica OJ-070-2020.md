@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley no puede convertir en propiedad privada toda la zona restringida ni las concesiones vigentes, porque son de dominio público."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 20.609. Voto 3113-2009. Objeta además que se inscriban sin orden de un juez."
+clasificacion_duda: "Expediente 20.609. Voto 3113-2009. Objeta además que se inscriban sin orden de un juez. En igual línea, la OJ-120-2007."
 ---
 # Opinión jurídica OJ-070-2020
 

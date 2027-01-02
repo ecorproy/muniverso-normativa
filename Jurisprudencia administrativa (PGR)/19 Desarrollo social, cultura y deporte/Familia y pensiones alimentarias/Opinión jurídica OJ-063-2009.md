@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "No demostrar la convivencia no basta para anular un matrimonio; la nulidad solo cabe si hay sospecha de que fue simulado."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 16.716, matrimonios por conveniencia migratoria. Advierte duplicidad con el artículo 178 del Código Penal. Voto 10734-2008."
+clasificacion_duda: "Expediente 16.716, matrimonios por conveniencia migratoria. Advierte duplicidad con el artículo 178 del Código Penal. Voto 10734-2008. Sobre el texto original, la OJ-122-2007."
 ---
 # Opinión jurídica OJ-063-2009
 

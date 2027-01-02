@@ -15,7 +15,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "La ESPH no puede preferir a familiares de sus empleados, pero sí contratarlos en igualdad y sin conflicto de intereses."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
-clasificacion_duda: "Aclara el C-201-2010."
+clasificacion_duda: "Aclara el C-201-2010. Menciona la OJ-065-2007."
 ---
 # Dictamen C-275-2012
 

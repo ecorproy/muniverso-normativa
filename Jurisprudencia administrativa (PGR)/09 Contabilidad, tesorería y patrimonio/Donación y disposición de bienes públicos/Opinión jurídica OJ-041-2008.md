@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El Estado no puede donarse a sí mismo: entre ministerios no hay donación. Un ente autónomo sí puede donar al Estado, con ley y acuerdo de su junta."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Consulta de un diputado. En igual línea, el C-208-1996, la OJ-173-2024 y el C-052-2007. La escritura va por la Notaría del Estado."
+clasificacion_duda: "Consulta de un diputado. En igual línea, el C-208-1996, la OJ-173-2024 y el C-052-2007. La escritura va por la Notaría del Estado. En igual línea, la OJ-042-2007."
 ---
 # Opinión jurídica OJ-041-2008
 

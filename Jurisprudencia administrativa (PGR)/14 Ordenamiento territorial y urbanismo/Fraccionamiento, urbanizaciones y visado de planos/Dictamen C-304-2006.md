@@ -14,6 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El INVU puede aplicar su norma experimental de urbanización en asentamientos en precario, si no contradice el plan regulador del cantón."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "Lo retoma la OJ-037-2007."
 ---
 # Dictamen C-304-2006
 

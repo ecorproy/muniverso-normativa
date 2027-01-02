@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede crear sociedades de convivencia para parejas del mismo sexo; no tiene vicios de constitucionalidad."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 16.390. Siguen la OJ-100-2012 y la OJ-045-2014. Superada por el voto 12782-2018, sobre el matrimonio entre personas del mismo sexo."
+clasificacion_duda: "Expediente 16.390. Siguen la OJ-100-2012 y la OJ-045-2014. Superada por el voto 12782-2018, sobre el matrimonio entre personas del mismo sexo. Sobre el texto anterior, la OJ-095-2007."
 ---
 # Opinión jurídica OJ-064-2009
 
