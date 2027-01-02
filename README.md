@@ -75,31 +75,31 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ### Jurisprudencia administrativa (PGR)
 
-- 01 Autonomía y régimen municipal: 107
+- 01 Autonomía y régimen municipal: 108
 - 02 Concejo Municipal: 339
 - 03 Alcaldía: 145
-- 04 Organización administrativa: 959
-- 05 Legalidad, reglamentos y procedimiento: 4680
+- 04 Organización administrativa: 962
+- 05 Legalidad, reglamentos y procedimiento: 4695
 - 06 Planificación y participación ciudadana: 21
-- 07 Presupuesto municipal: 315
-- 08 Tributación municipal: 819
-- 09 Contabilidad, tesorería y patrimonio: 483
-- 10 Contratación pública: 143
-- 11 Empleo público municipal: 1089
-- 12 Servicios municipales: 162
-- 13 Gestión ambiental: 171
-- 14 Ordenamiento territorial y urbanismo: 587
-- 15 Infraestructura vial y obra pública: 330
+- 07 Presupuesto municipal: 316
+- 08 Tributación municipal: 823
+- 09 Contabilidad, tesorería y patrimonio: 490
+- 10 Contratación pública: 147
+- 11 Empleo público municipal: 1091
+- 12 Servicios municipales: 165
+- 13 Gestión ambiental: 176
+- 14 Ordenamiento territorial y urbanismo: 602
+- 15 Infraestructura vial y obra pública: 335
 - 16 Catastro, valoración y bienes inmuebles: 101
-- 17 Licencias comerciales y desarrollo económico: 449
-- 18 Seguridad y gestión del riesgo: 403
-- 19 Desarrollo social, cultura y deporte: 583
-- 20 Control interno, probidad y transparencia: 351
+- 17 Licencias comerciales y desarrollo económico: 452
+- 18 Seguridad y gestión del riesgo: 410
+- 19 Desarrollo social, cultura y deporte: 602
+- 20 Control interno, probidad y transparencia: 353
 - 21 Gobierno digital y gestión documental: 46
-- 22 Empleo público (Ley Marco y Ley de Salarios): 929
-- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 430
+- 22 Empleo público (Ley Marco y Ley de Salarios): 933
+- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 437
 - 24 Ley 7789 (Empresa de Servicios Públicos de Heredia): 0
-- 25 Sector eléctrico: 47
+- 25 Sector eléctrico: 50
 
 ### Criterios de la Contraloría (CGR)
 

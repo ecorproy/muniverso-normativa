@@ -14,7 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El fideicomiso de la ruta San José-San Ramón no puede dictar los actos de expropiación ni el avalúo, que corresponden al Ministerio."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-25"
-clasificacion_duda: "Puede asumir costos y aportar personal. Ley 9292."
+clasificacion_duda: "Puede asumir costos y aportar personal. Ley 9292. Aclara que la OJ-098-2014 es anterior al texto que aprobó esa ley."
 ---
 # Dictamen C-326-2018
 
