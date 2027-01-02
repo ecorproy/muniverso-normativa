@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El tratado de extradición con Corea puede aprobarse."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 17.276. Votos 1760-2000, 3872-2009 y 4987-2009. Anterior a la Ley 10730."
+clasificacion_duda: "Expediente 17.276. Votos 1760-2000, 3872-2009 y 4987-2009. Anterior a la Ley 10730. Cita la OJ-095-2005."
 ---
 # Opinión jurídica OJ-105-2010
 

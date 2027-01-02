@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley que da al supervisor acceso a información de las entidades financieras necesita mayoría calificada, por la protección de los documentos privados."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 16.008, texto sustitutivo, Leyes 7558 y 1644. Constitución Política, artículo 24. Debe oírse al Poder Judicial."
+clasificacion_duda: "Expediente 16.008, texto sustitutivo, Leyes 7558 y 1644. Constitución Política, artículo 24. Debe oírse al Poder Judicial. Sobre el texto original, la OJ-200-2005."
 ---
 # Opinión jurídica OJ-141-2007
 

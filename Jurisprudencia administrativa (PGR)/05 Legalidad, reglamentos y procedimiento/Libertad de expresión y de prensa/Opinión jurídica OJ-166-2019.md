@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede quitar la pena a quien publique hechos de interés público, pero conviene exigir que no lo haga solo para ofender."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 20.362, Código Penal, artículos 151 y 152. Sugiere regular aparte el secreto de las fuentes."
+clasificacion_duda: "Expediente 20.362, Código Penal, artículos 151 y 152. Sugiere regular aparte el secreto de las fuentes. Cita la OJ-182-2005."
 ---
 # Opinión jurídica OJ-166-2019
 

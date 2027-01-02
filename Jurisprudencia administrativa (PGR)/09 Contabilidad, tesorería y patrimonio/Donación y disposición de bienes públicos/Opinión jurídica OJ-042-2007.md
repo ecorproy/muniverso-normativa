@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Entre dos ministerios no hay donación, porque el dueño es el Estado; basta que la ley cambie el destino del terreno."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Terreno en Heredia, de Seguridad Pública a Salud. La consulta no indica el número de expediente. En igual línea, la OJ-041-2008 y la OJ-173-2024."
+clasificacion_duda: "Terreno en Heredia, de Seguridad Pública a Salud. La consulta no indica el número de expediente. En igual línea, la OJ-041-2008 y la OJ-173-2024. Comparar con la OJ-006-2006 y la OJ-023-2006: basta un acuerdo si el bien no se afectó por ley."
 ---
 # Opinión jurídica OJ-042-2007
 

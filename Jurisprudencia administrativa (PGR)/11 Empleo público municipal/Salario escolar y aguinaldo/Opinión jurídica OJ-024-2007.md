@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El proyecto llama salario escolar a un ahorro voluntario del trabajador: el patrono no paga nada más y hace falta fiscalizar el fondo."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 15.171. No halla vicios de constitucionalidad."
+clasificacion_duda: "Expediente 15.171. No halla vicios de constitucionalidad. Sobre el texto anterior, la OJ-165-2005."
 ---
 # Opinión jurídica OJ-024-2007
 

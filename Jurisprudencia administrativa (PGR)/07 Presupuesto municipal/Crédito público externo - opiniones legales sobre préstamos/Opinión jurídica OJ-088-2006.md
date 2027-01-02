@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "No se justifica dar personalidad jurídica instrumental a la unidad que ejecuta un préstamo si no tendrá un presupuesto separado."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 16.154, préstamo CR-1615, cuenca del río Sixaola, Talamanca. Advierte que sus cuentas quedarían fuera de la caja única."
+clasificacion_duda: "Expediente 16.154, préstamo CR-1615, cuenca del río Sixaola, Talamanca. Advierte que sus cuentas quedarían fuera de la caja única. Comparar con la OJ-104-2005."
 ---
 # Opinión jurídica OJ-088-2006
 

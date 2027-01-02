@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "La Universidad puede hacer estudios para planes reguladores costeros, con acuerdo de la municipalidad y con donaciones privadas sin condiciones."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-01"
-clasificacion_duda: "Universidad de Costa Rica. Ley 6043. El plan no puede incluir patrimonio natural del Estado. Ver el C-091-2010: no cabe donar el plan ya hecho. Muy útil para municipalidades costeras."
+clasificacion_duda: "Universidad de Costa Rica. Ley 6043. El plan no puede incluir patrimonio natural del Estado. Ver el C-091-2010: no cabe donar el plan ya hecho. Muy útil para municipalidades costeras. Antes, la OJ-096-2005 rechazaba los planes costeros pagados por particulares."
 ---
 # Dictamen C-070-2009
 

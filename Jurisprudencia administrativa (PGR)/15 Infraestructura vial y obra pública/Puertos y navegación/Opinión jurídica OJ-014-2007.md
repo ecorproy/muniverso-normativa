@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La concesión de una marina no debe prorrogarse en forma automática; la municipalidad tiene que revisar antes si se cumplió el contrato."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 14.836, Ley 7744. Pide excluir los paseos costeros de Puntarenas. Sobre el texto siguiente, la OJ-025-2007."
+clasificacion_duda: "Expediente 14.836, Ley 7744. Pide excluir los paseos costeros de Puntarenas. Sobre el texto siguiente, la OJ-025-2007. Sobre un texto anterior, la OJ-186-2005."
 ---
 # Opinión jurídica OJ-014-2007
 

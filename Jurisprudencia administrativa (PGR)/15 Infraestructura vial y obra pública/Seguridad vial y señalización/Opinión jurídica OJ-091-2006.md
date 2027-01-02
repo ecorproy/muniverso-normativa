@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "No cabe una interpretación auténtica para intervenir en el contrato de la revisión técnica: sería retroactiva y le toca a los tribunales."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 15.888, Riteve. Constitución Política, artículos 9 y 34."
+clasificacion_duda: "Expediente 15.888, Riteve. Constitución Política, artículos 9 y 34. En igual línea, la OJ-124-2005."
 ---
 # Opinión jurídica OJ-091-2006
 
