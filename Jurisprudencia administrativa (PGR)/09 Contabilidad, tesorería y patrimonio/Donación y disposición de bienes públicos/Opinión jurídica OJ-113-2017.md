@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El Poder Ejecutivo puede donar al PIMA un terreno que no está afecto a un fin público, sin ley especial ni desafectación."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 19.879. Ley 7494, artículo 69, reformado por la Ley 9240. Anterior a la Ley 9986."
+clasificacion_duda: "Expediente 19.879. Ley 7494, artículo 69, reformado por la Ley 9240. Anterior a la Ley 9986. Sobre el mismo expediente, la OJ-141-2016."
 ---
 # Opinión jurídica OJ-113-2017
 

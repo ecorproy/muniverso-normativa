@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La reforma del Colegio de Periodistas debe aclarar cómo se elige al fiscal y cuánto duran los nombramientos."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 21.055, Ley 4420. Sigue a la OJ-090-2013. La colegiatura obligatoria de periodistas es inconstitucional: voto 2313-1995."
+clasificacion_duda: "Expediente 21.055, Ley 4420. Sigue a la OJ-090-2013 y a la OJ-076-2017. La colegiatura obligatoria de periodistas es inconstitucional: voto 2313-1995."
 ---
 # Opinión jurídica OJ-004-2020
 

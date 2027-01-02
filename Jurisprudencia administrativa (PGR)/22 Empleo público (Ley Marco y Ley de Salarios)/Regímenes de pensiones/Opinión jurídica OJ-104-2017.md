@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El aporte patronal del Poder Judicial a su fondo de pensiones, muy superior al de los demás patronos, puede ser inconstitucional."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 19.922, dictamen de mayoría, artículo 236. Antecedente de la Ley 9544. Votos 846-92 y 3052-2000. Pide estudios actuariales."
+clasificacion_duda: "Expediente 19.922, dictamen de mayoría, artículo 236. Antecedente de la Ley 9544. Votos 846-92 y 3052-2000. Pide estudios actuariales. Sobre el texto sustitutivo, la OJ-075-2017."
 ---
 # Opinión jurídica OJ-104-2017
 

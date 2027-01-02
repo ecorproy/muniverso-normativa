@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La moratoria a los organismos vivos modificados exige un criterio técnico de las autoridades y debe ser proporcional y revisable."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 21.376. Voto 15017-2014."
+clasificacion_duda: "Expediente 21.376. Voto 15017-2014. Sobre un proyecto anterior, la OJ-085-2017."
 ---
 # Opinión jurídica OJ-092-2021
 

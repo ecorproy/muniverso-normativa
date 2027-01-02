@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Una moratoria a los cultivos transgénicos de polinización abierta necesita respaldo técnico, debe revisarse cada cierto tiempo y definir qué abarca."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 22.789. Voto 15017-2014."
+clasificacion_duda: "Expediente 22.789. Voto 15017-2014. Sobre un proyecto anterior, la OJ-085-2017."
 ---
 # Opinión jurídica OJ-164-2022
 

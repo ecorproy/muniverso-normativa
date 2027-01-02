@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Antes de aprobar una ley nacional de sangre debe valorarse si basta reformar la Ley General de Salud, que ya regula la materia."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 22.413, texto sustitutivo. El artículo 14 puede invadir al Consejo Superior de Educación, y falta el régimen de sanciones."
+clasificacion_duda: "Expediente 22.413, texto sustitutivo. El artículo 14 puede invadir al Consejo Superior de Educación, y falta el régimen de sanciones. Sobre un proyecto anterior, la OJ-068-2017."
 ---
 # Opinión jurídica OJ-144-2022
 

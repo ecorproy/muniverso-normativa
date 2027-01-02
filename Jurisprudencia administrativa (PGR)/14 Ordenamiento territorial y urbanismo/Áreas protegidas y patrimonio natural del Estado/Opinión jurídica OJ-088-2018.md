@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "No se puede dar un régimen especial a los ocupantes del refugio fronterizo norte sin un estudio técnico previo."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 20.493. Suspender desalojos ordenados por un juez violaría la independencia judicial. En igual línea, la OJ-084-2015."
+clasificacion_duda: "Expediente 20.493. Suspender desalojos ordenados por un juez violaría la independencia judicial. En igual línea, la OJ-084-2015 y la OJ-047-2017."
 ---
 # Opinión jurídica OJ-088-2018
 
