@@ -5,7 +5,7 @@
 Sentencias del Tribunal Contencioso Administrativo como jerarca impropio de las municipalidades, bajadas de NexusPJ,
 clasificadas por serie; el resultado sale del «Por tanto».
 
-Total: 1 · actualizado 2027-01-01
+Total: 1 · actualizado 2027-01-02
 
 ### Veto municipal (1)
 
