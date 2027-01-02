@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El fideicomiso de un corredor vial no debe quedar exento de la publicidad y la participación en la evaluación ambiental."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 18.887, San José-San Ramón, texto sustitutivo. Las municipalidades tienen derecho a opinar: Ley Orgánica del Ambiente, artículo 22. El C-326-2018 aclara que es anterior al texto que aprobó la Ley 9292. Ver la OJ-028-2014 y la OJ-165-2014."
+clasificacion_duda: "Expediente 18.887, San José-San Ramón, texto sustitutivo. Las municipalidades tienen derecho a opinar: Ley Orgánica del Ambiente, artículo 22. El C-326-2018 aclara que es anterior al texto que aprobó la Ley 9292. Sobre los otros textos, la OJ-072-2014 y la OJ-165-2014."
 ---
 # Opinión jurídica OJ-098-2014
 

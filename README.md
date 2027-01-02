@@ -75,31 +75,31 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ### Jurisprudencia administrativa (PGR)
 
-- 01 Autonomía y régimen municipal: 108
+- 01 Autonomía y régimen municipal: 114
 - 02 Concejo Municipal: 339
 - 03 Alcaldía: 145
-- 04 Organización administrativa: 962
-- 05 Legalidad, reglamentos y procedimiento: 4695
+- 04 Organización administrativa: 966
+- 05 Legalidad, reglamentos y procedimiento: 4708
 - 06 Planificación y participación ciudadana: 21
-- 07 Presupuesto municipal: 316
+- 07 Presupuesto municipal: 318
 - 08 Tributación municipal: 823
-- 09 Contabilidad, tesorería y patrimonio: 490
-- 10 Contratación pública: 147
-- 11 Empleo público municipal: 1091
-- 12 Servicios municipales: 165
-- 13 Gestión ambiental: 176
-- 14 Ordenamiento territorial y urbanismo: 602
-- 15 Infraestructura vial y obra pública: 335
+- 09 Contabilidad, tesorería y patrimonio: 495
+- 10 Contratación pública: 152
+- 11 Empleo público municipal: 1096
+- 12 Servicios municipales: 174
+- 13 Gestión ambiental: 179
+- 14 Ordenamiento territorial y urbanismo: 609
+- 15 Infraestructura vial y obra pública: 339
 - 16 Catastro, valoración y bienes inmuebles: 101
-- 17 Licencias comerciales y desarrollo económico: 452
-- 18 Seguridad y gestión del riesgo: 410
-- 19 Desarrollo social, cultura y deporte: 602
-- 20 Control interno, probidad y transparencia: 353
+- 17 Licencias comerciales y desarrollo económico: 459
+- 18 Seguridad y gestión del riesgo: 423
+- 19 Desarrollo social, cultura y deporte: 615
+- 20 Control interno, probidad y transparencia: 358
 - 21 Gobierno digital y gestión documental: 46
-- 22 Empleo público (Ley Marco y Ley de Salarios): 933
-- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 437
+- 22 Empleo público (Ley Marco y Ley de Salarios): 936
+- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 441
 - 24 Ley 7789 (Empresa de Servicios Públicos de Heredia): 0
-- 25 Sector eléctrico: 50
+- 25 Sector eléctrico: 52
 
 ### Criterios de la Contraloría (CGR)
 
