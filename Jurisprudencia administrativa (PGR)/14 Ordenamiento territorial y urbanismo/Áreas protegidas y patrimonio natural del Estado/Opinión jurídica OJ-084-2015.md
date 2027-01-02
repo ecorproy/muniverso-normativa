@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Ampliar las actividades permitidas en el refugio Ostional exige estudios técnicos previos y que no pongan en riesgo el desove de tortugas."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 18.939, texto sustitutivo. Hacer opcional el estudio de impacto ambiental viola la no regresión. La fijación de la tasa no puede dejarse al reglamento. La sigue la OJ-088-2018."
+clasificacion_duda: "Expediente 18.939, texto sustitutivo. Hacer opcional el estudio de impacto ambiental viola la no regresión. La fijación de la tasa no puede dejarse al reglamento. La sigue la OJ-088-2018. Sobre un proyecto anterior, la OJ-014-2010."
 ---
 # Opinión jurídica OJ-084-2015
 

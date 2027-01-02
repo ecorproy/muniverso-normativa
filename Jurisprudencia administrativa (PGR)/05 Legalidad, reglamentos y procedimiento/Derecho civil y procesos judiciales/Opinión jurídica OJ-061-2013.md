@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Eliminar el plazo de caducidad en los procesos civiles de hacienda y tributarios podría ser inconstitucional, porque el derecho quedaría abierto sin límite."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 17.782, Código Procesal Contencioso Administrativo, artículo 41. También advierte que se eliminan normas sobre la demanda y las audiencias."
+clasificacion_duda: "Expediente 17.782, Código Procesal Contencioso Administrativo, artículo 41. También advierte que se eliminan normas sobre la demanda y las audiencias. Sobre un texto anterior, la OJ-006-2011."
 ---
 # Opinión jurídica OJ-061-2013
 

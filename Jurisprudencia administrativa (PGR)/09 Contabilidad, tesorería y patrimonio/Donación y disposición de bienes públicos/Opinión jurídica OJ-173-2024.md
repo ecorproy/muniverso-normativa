@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El Estado no puede donarse a sí mismo: para pasar un terreno a un ministerio basta cambiar su destino público y asignarle la administración."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 24.204, Ministerio de Educación."
+clasificacion_duda: "Expediente 24.204, Ministerio de Educación. En igual línea, la OJ-002-2010."
 ---
 # Opinión jurídica OJ-173-2024
 

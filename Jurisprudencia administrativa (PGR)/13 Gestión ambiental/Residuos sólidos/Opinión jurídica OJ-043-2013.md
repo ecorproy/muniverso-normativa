@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede prohibir las bolsas plásticas en los comercios, pero debe aclarar si alcanza solo la entrega al cliente y desde cuándo rige."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 18.349, Ley 8839, artículo 44 bis y transitorio XIII propuestos. Ver la Ley 9786, posterior."
+clasificacion_duda: "Expediente 18.349, Ley 8839, artículo 44 bis y transitorio XIII propuestos. Ver la Ley 9786, posterior. Sobre otro proyecto, la OJ-085-2010."
 ---
 # Opinión jurídica OJ-043-2013
 

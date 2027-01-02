@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La reforma sobre contaminación de aguas y alimentos repite delitos que el Código Penal ya castiga."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 17.560, Código Penal, artículo 261."
+clasificacion_duda: "Expediente 17.560, Código Penal, artículo 261. En tema cercano, la OJ-011-2011."
 ---
 # Opinión jurídica OJ-057-2011
 

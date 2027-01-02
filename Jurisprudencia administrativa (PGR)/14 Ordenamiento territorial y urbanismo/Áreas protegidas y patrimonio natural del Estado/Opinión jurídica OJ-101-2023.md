@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Los estudios técnicos para crear un parque natural deben hacerse antes de la ley, aunque lo administre la municipalidad por convenio."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 23.645, parque Lorne Ross, Santa Ana. La Contraloría: DFOE-SOS-0662-2023."
+clasificacion_duda: "Expediente 23.645, parque Lorne Ross, Santa Ana. La Contraloría: DFOE-SOS-0662-2023. Sobre un proyecto anterior en el mismo cantón, la OJ-010-2010."
 ---
 # Opinión jurídica OJ-101-2023
 

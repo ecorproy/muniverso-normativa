@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Pagar al expropiado el uso que el ICE dará al terreno le reconoce una plusvalía que la misma ley prohíbe."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 18.062, Ley 6313, artículo 3. La consulta cita además por error el expediente 18.256, que es el de la OJ-060-2012."
+clasificacion_duda: "Expediente 18.062, Ley 6313, artículo 3. La consulta cita además por error el expediente 18.256, que es el de la OJ-060-2012. En igual línea, la OJ-069-2010, sobre el costo de oportunidad."
 ---
 # Opinión jurídica OJ-051-2012
 

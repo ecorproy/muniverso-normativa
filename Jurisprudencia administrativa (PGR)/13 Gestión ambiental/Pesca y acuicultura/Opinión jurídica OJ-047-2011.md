@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Permitir la pesca en áreas protegidas donde hoy se prohíbe puede violar la Constitución y los tratados ambientales."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 17.715, Ley 8436, artículo 9. Constitución Política, artículos 7, 33, 50 y 89."
+clasificacion_duda: "Expediente 17.715, Ley 8436, artículo 9. Constitución Política, artículos 7, 33, 50 y 89. Sobre el mismo expediente, la OJ-091-2010."
 ---
 # Opinión jurídica OJ-047-2011
 

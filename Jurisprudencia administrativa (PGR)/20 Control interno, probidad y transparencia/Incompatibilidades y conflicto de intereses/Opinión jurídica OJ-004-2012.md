@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede obligar a los jueces a declarar su patrimonio, y conviene incluir otros cargos igualmente expuestos a la corrupción."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 17.470, Ley 8422, artículo 21. Ver la OJ-081-2012, sobre otra reforma de esa ley."
+clasificacion_duda: "Expediente 17.470, Ley 8422, artículo 21. Ver la OJ-081-2012, sobre otra reforma de esa ley. Sobre un proyecto anterior, la OJ-073-2010."
 ---
 # Opinión jurídica OJ-004-2012
 
