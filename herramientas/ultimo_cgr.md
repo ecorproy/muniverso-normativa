@@ -1,4 +1,4 @@
-# Documentos de la CGR · 2027-01-01
+# Documentos de la CGR · 2027-01-02
 
 Origen: Buscador de documentos de la CGR (https://cgrbuscador.cgr.go.cr/BuscadorWebCGR/buscar), exportación CSV.
 
