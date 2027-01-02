@@ -13,7 +13,7 @@ sentido_del_dictamen: "Devuelve sin dictamen favorable"
 ratio: "No se da el dictamen favorable si el acto inicial no dice cuál acto se anularía ni por qué sería nulo."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Asamblea Legislativa, reasignación de un puesto. En igual sentido, el C-134-2002."
+clasificacion_duda: "Asamblea Legislativa, reasignación de un puesto. En igual sentido, el C-134-2002. En igual sentido, el C-113-2002."
 ---
 # Dictamen C-162-2002
 

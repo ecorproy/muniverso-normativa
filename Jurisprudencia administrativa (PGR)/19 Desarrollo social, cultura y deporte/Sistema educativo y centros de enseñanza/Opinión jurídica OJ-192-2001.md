@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Le toca al Ministerio de Educación definir la situación del Conservatorio Castella; los centros privados no pasan a ser públicos por recibir apoyo estatal."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Conservatorio Castella. Decreto 29324-MEP."
+clasificacion_duda: "Conservatorio Castella. Decreto 29324-MEP. Sobre el mismo caso, la OJ-134-2001 y la OJ-135-2001."
 ---
 # Opinión jurídica OJ-192-2001
 

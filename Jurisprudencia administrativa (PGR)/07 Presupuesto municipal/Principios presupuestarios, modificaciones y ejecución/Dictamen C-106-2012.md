@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Las instituciones deben pautar con el SINART al menos el diez por ciento de su presupuesto de publicidad e información."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-01"
-clasificacion_duda: "INEC. Ley 8346, artículo 19, inciso c). Revisar si la norma alcanza a las municipalidades antes de aplicarlo."
+clasificacion_duda: "INEC. Ley 8346, artículo 19, inciso c). Revisar si la norma alcanza a las municipalidades antes de aplicarlo. En el proyecto, la OJ-188-2001 había dudado de que ese deber fuera constitucional."
 ---
 # Dictamen C-106-2012
 

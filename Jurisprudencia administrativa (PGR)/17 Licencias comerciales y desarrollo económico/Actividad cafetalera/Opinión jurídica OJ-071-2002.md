@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El tratado con Canadá solo afectaría el impuesto a la exportación de café que vaya a ese país; el valor de las notas de canje lo define la Sala Constitucional."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-01"
-clasificacion_duda: "El tratado estaba en trámite legislativo. Ley 2762, artículo 108."
+clasificacion_duda: "El tratado estaba en trámite legislativo. Ley 2762, artículo 108. Amplía la OJ-043-2002."
 ---
 # Opinión jurídica OJ-071-2002
 

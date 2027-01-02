@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Crear o desmembrar una provincia exige el trámite de una reforma constitucional; sus límites se cambian según la ley de división territorial."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 15.450, Nicoya. Constitución Política, artículo 168; Ley 4366. En igual línea, la OJ-050-2007 y la OJ-083-2014."
+clasificacion_duda: "Expediente 15.450, Nicoya. Constitución Política, artículo 168; Ley 4366. En igual línea, la OJ-050-2007 y la OJ-083-2014. Comparar con la OJ-186-2001, sobre pasar distritos de Puntarenas a Guanacaste."
 ---
 # Opinión jurídica OJ-059-2005
 

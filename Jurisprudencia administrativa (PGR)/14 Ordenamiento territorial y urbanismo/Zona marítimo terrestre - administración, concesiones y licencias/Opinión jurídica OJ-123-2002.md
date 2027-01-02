@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La Asamblea aprueba o rechaza las concesiones en islas, sin reformarlas; deben excluir la zona pública, ajustarse al plan regulador y ver quién está detrás."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 14.135, golfo de Nicoya. Mantiene la OJ-061-2001. Recomienda extender a las sociedades la prohibición de la Ley 6043, artículo 57. La citan el C-171-2006 y la OJ-052-2011."
+clasificacion_duda: "Expediente 14.135, golfo de Nicoya. Mantiene la OJ-061-2001. Recomienda extender a las sociedades la prohibición de la Ley 6043, artículo 57. La citan el C-171-2006 y la OJ-052-2011. La OJ-061-2001 trata el mismo proyecto."
 ---
 # Opinión jurídica OJ-123-2002
 

@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley no puede permitir que se titule la franja fronteriza, que incluye un refugio de vida silvestre; además, debe votarla el Plenario."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 14.681. Constitución Política, artículos 121 inciso 14 y 124; Decreto 22962. Recomienda desestimarlo. En igual línea, la OJ-032-2007."
+clasificacion_duda: "Expediente 14.681. Constitución Política, artículos 121 inciso 14 y 124; Decreto 22962. Recomienda desestimarlo. En igual línea, la OJ-032-2007. En igual línea, la OJ-139-2001."
 ---
 # Opinión jurídica OJ-027-2005
 

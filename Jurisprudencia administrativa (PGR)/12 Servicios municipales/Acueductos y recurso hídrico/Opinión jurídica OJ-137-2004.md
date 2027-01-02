@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Los cuatro años para anular una concesión de agua corren desde que se conocen los hechos ilegales, no desde que se otorgó."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Consulta de un diputado. Aclara la OJ-112-2004. LGAP, artículo 173, antes de la reforma de 2008. Leer con el C-026-2005 y el C-200-2005."
+clasificacion_duda: "Consulta de un diputado. Aclara la OJ-112-2004. LGAP, artículo 173, antes de la reforma de 2008. Leer con el C-026-2005 y el C-200-2005. Sigue la OJ-122-2001."
 ---
 # Opinión jurídica OJ-137-2004
 

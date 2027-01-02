@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede convertir en delito permitir que un menor entre a una casa de prostitución, si se coordina con las demás reformas."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 14.505, Código Penal, artículos 167 y 380."
+clasificacion_duda: "Expediente 14.505, Código Penal, artículos 167 y 380. Comparar con la OJ-105-2001."
 ---
 # Opinión jurídica OJ-082-2002
 

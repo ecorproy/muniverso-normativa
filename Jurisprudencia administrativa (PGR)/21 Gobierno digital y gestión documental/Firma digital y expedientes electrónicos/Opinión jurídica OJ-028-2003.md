@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley de firma digital debe ajustarse a las normas que ya existen, y no puede prever sanciones permanentes."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 14.276. Ver la Ley 8454, posterior. Responde muchos puntos."
+clasificacion_duda: "Expediente 14.276. Ver la Ley 8454, posterior. Responde muchos puntos. Sobre el mismo proyecto, la OJ-023-2002."
 ---
 # Opinión jurídica OJ-028-2003
 

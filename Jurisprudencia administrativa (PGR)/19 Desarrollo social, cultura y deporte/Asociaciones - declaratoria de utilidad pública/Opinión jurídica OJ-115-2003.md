@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Las fundaciones pueden recibir donaciones privadas y públicas; si son públicas, rinden cuentas a la Contraloría."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Comisión de Ingreso y Gasto Públicos de la Asamblea Legislativa. Ley 5338, artículos 15 y 18; voto 3816-2002."
+clasificacion_duda: "Comisión de Ingreso y Gasto Públicos de la Asamblea Legislativa. Ley 5338, artículos 15 y 18; voto 3816-2002. Leer con la OJ-067-2001."
 ---
 # Opinión jurídica OJ-115-2003
 

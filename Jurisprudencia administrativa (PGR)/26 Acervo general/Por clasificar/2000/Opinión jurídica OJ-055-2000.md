@@ -7,6 +7,7 @@ institucion: "Asamblea Legislativa"
 materia: "Acervo general de la PGR (por clasificar)"
 enlace: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=6195&param2=0"
 descargado: "2026-12-28"
+aclarado_por: "OJ-110-2001"
 ---
 # Opinión jurídica OJ-055-2000
 
