@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley no puede reducir un parque nacional ni pasarlo a refugio mixto sin un estudio técnico que demuestre que no daña el ecosistema."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 17.383, Parque Nacional Marino Las Baulas. Recomienda desestimar el proyecto. Ley 7554, artículo 38."
+clasificacion_duda: "Expediente 17.383, Parque Nacional Marino Las Baulas. Recomienda desestimar el proyecto. Ley 7554, artículo 38. Sobre un proyecto anterior, la OJ-100-2008."
 ---
 # Opinión jurídica OJ-122-2009
 

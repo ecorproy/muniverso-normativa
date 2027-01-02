@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede permitir cobrar a la vez el salario y la pensión de viudedad; limitarla a parejas heterosexuales podría discriminar por orientación sexual."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 16.315, Ley 7302, artículo 31. Cita la acción 08-008050-0007-CO. Ver el voto 12782-2018, posterior."
+clasificacion_duda: "Expediente 16.315, Ley 7302, artículo 31. Cita la acción 08-008050-0007-CO. Ver el voto 12782-2018, posterior. La OJ-034-2008 cita el mismo expediente para otro proyecto."
 ---
 # Opinión jurídica OJ-033-2009
 

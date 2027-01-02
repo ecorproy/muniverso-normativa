@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Un convenio de crédito del ICE con el BID no es un tratado, porque el ICE no es sujeto de derecho internacional; no exige consulta previa a la Sala Constitucional."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Consulta de un diputado. Ley 7135, artículo 96. Decide el Directorio de la Asamblea Legislativa."
+clasificacion_duda: "Consulta de un diputado. Ley 7135, artículo 96. Decide el Directorio de la Asamblea Legislativa. Sobre el mismo convenio, la OJ-113-2008."
 ---
 # Opinión jurídica OJ-036-2009
 

@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Una comisión creada para coordinar un préstamo no se convierte en jerarca de la municipalidad ni de los entes que la integran: cada uno conserva sus competencias."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Consulta de varios diputados. Expediente 17.017, Proyecto Limón Ciudad-Puerto. La unidad ejecutora desaparece al terminar el préstamo."
+clasificacion_duda: "Consulta de varios diputados. Expediente 17.017, Proyecto Limón Ciudad-Puerto. La unidad ejecutora desaparece al terminar el préstamo. Sobre el préstamo mismo, la OJ-061-2008."
 ---
 # Opinión jurídica OJ-042-2009
 

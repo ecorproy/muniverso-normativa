@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "La Municipalidad debe desalojar y demoler lo construido sin permiso en la zona marítimo terrestre, aunque haya un proceso ordinario, salvo que el juez suspenda el acto; la orden penal firme se cumple sin esperar."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-28"
-clasificacion_duda: "El C-080-2026 lo reconsideró solo en cuanto exigía prevenir al concesionario antes de iniciar la cancelación de la concesión."
+clasificacion_duda: "El C-080-2026 lo reconsideró solo en cuanto exigía prevenir al concesionario antes de iniciar la cancelación de la concesión. En igual línea, la OJ-088-2008."
 reconsiderado_por: "C-080-2026 (en parte)"
 ---
 # Dictamen C-094-2007

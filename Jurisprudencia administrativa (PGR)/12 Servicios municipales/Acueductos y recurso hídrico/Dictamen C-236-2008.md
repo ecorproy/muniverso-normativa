@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Un particular solo puede dar agua potable y alcantarillado con convenio de delegación del AyA y concesión de agua del MINAE."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-30"
-clasificacion_duda: "Para que el AyA asuma el sistema, antes hay que anular la concesión con debido proceso."
+clasificacion_duda: "Para que el AyA asuma el sistema, antes hay que anular la concesión con debido proceso. Lo reitera la OJ-091-2008."
 ---
 # Dictamen C-236-2008
 

@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El límite del Parque Marino Las Baulas corre por tierra, a ciento veinticinco metros de la pleamar, aunque la ley diga «aguas adentro»."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-30"
-clasificacion_duda: "Ley 7524, artículo 1. Mantiene la OJ-015-2004."
+clasificacion_duda: "Ley 7524, artículo 1. Mantiene la OJ-015-2004. Lo aclara la OJ-044-2008. Sobre los proyectos que lo siguieron, la OJ-098-2008 y la OJ-099-2008."
 ---
 # Dictamen C-444-2005
 

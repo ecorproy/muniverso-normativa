@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Quitar a la propina de saloneros su carácter salarial puede ser una medida regresiva contra el salario y la seguridad social."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 18.278, Ley 4946. Votos 10553-2009, 4806-2010 y 18725-2010."
+clasificacion_duda: "Expediente 18.278, Ley 4946. Votos 10553-2009, 4806-2010 y 18725-2010. Sobre un proyecto anterior, la OJ-150-2007."
 ---
 # Opinión jurídica OJ-037-2012
 

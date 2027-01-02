@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley de áreas protegidas no debe sugerir que se puedan titular otros bienes demaniales, ni dejar sin encargado la protección de las cuencas."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 17.211. Ley de Informaciones Posesorias, artículo 7; Ley 7788, artículo 22."
+clasificacion_duda: "Expediente 17.211. Ley de Informaciones Posesorias, artículo 7; Ley 7788, artículo 22. Menciona el proyecto de geotermia que trata la OJ-078-2008."
 ---
 # Opinión jurídica OJ-075-2009
 
