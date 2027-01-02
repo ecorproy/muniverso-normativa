@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La Asamblea puede cambiar por sí sola cómo se reparte el impuesto al cemento entre municipalidades, porque es un tributo nacional y no municipal."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 15.628, Ley 6849, artículo 3 inciso c, cantones de Cartago. Constitución Política, artículo 121 inciso 13."
+clasificacion_duda: "Expediente 15.628, Ley 6849, artículo 3 inciso c, cantones de Cartago. Constitución Política, artículo 121 inciso 13. Comparar con el C-259-1984, sobre impuestos municipales."
 ---
 # Opinión jurídica OJ-098-2004
 

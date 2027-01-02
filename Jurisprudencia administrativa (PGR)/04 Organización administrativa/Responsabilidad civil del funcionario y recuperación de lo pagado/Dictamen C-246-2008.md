@@ -13,6 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "La prescripción del artículo 208 de la LGAP se interrumpe cuando se notifica al funcionario el traslado de cargos, no cuando se nombra o juramenta al órgano director."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-28"
+clasificacion_duda: "En igual línea, la OJ-075-1998."
 ---
 # Dictamen C-246-2008
 

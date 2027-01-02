@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Ni siquiera en un puesto de confianza se despide a una trabajadora en período de lactancia sin causa y sin la autorización del Ministerio de Trabajo."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Consulta de una diputada. Código de Trabajo, artículos 94 y 94 bis. Procede reinstalarla y pagar los salarios, aunque haya recibido prestaciones."
+clasificacion_duda: "Consulta de una diputada. Código de Trabajo, artículos 94 y 94 bis. Procede reinstalarla y pagar los salarios, aunque haya recibido prestaciones. En igual línea, el C-169-1990."
 ---
 # Opinión jurídica OJ-047-2004
 

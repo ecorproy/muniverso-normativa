@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Los bienes del ferrocarril solo pueden desafectarse si ya no están en servicio; una suspensión temporal no basta."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 15.472, texto sustitutivo, Puntarenas. Constitución Política, artículo 121 inciso 14. Aclara la OJ-108-2004 y precisa el C-016-1997, el C-101-1997 y el C-207-1999."
+clasificacion_duda: "Expediente 15.472, texto sustitutivo, Puntarenas. Constitución Política, artículo 121 inciso 14. Aclara la OJ-108-2004 y precisa el C-016-1997, el C-101-1997 y el C-207-1999. En igual línea, la OJ-077-1999."
 ---
 # Opinión jurídica OJ-155-2004
 

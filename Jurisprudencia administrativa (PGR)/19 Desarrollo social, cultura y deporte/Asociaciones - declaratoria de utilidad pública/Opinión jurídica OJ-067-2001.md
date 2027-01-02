@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La Contraloría controla a las fundaciones solo por los fondos públicos que manejan; la ley no puede obligarlas a rendir cuentas de los privados."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 13.326, Ley 5338, artículos 15 y 18. Muy citada. Leer con la OJ-115-2003."
+clasificacion_duda: "Expediente 13.326, Ley 5338, artículos 15 y 18. Muy citada. Leer con la OJ-115-2003. Sobre otro momento del mismo proyecto, la OJ-068-1999."
 ---
 # Opinión jurídica OJ-067-2001
 

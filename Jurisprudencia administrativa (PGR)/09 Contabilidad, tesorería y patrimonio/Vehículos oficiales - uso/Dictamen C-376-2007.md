@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Los funcionarios de órganos desconcentrados no tienen vehículo discrecional, porque la lista de la ley es taxativa."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-01"
-clasificacion_duda: "Laboratorio de Metrología. Ley 7331, artículo 225. Reconsidera la OJ-111-2000. En igual línea, C-227-2010. Ver hoy la Ley 9078, artículo 238."
+clasificacion_duda: "Laboratorio de Metrología. Ley 7331, artículo 225. Reconsidera la OJ-111-2000. En igual línea, C-227-2010. Ver hoy la Ley 9078, artículo 238. En igual línea, la OJ-032-1998."
 ---
 # Dictamen C-376-2007
 

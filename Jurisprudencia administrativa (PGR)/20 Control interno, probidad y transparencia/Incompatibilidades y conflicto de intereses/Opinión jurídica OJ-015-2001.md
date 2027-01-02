@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Conviene crear una Procuraduría de la Ética Pública, pero la acusación penal debe quedar en la Fiscalía."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 13.985. También menciona la defensa penal de servidores. Ver la OJ-014-2001. Esa procuraduría la creó después la Ley 8242."
+clasificacion_duda: "Expediente 13.985. También menciona la defensa penal de servidores. Ver la OJ-014-2001. Esa procuraduría la creó después la Ley 8242. Sobre un proyecto anterior, la OJ-001-1998."
 ---
 # Opinión jurídica OJ-015-2001
 

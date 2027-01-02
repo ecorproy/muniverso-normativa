@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede encargar al AyA los hidrantes de los acueductos que administra y crear una tasa para pagarlos."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 16.219, Leyes 2726 y 4240. Las municipalidades tienen competencia residual. Ver la OJ-138-2007 y la Ley 8641, posterior."
+clasificacion_duda: "Expediente 16.219, Leyes 2726 y 4240. Las municipalidades tienen competencia residual. Ver la OJ-138-2007 y la Ley 8641, posterior. Sobre la situación anterior, la OJ-035-1999."
 ---
 # Opinión jurídica OJ-023-2007
 

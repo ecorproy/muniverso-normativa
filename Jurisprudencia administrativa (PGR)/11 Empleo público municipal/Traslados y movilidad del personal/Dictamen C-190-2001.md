@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "No pueden trasladarse puestos de Servicio Civil a las fracciones políticas para reasignarlos como de confianza: quita la estabilidad."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Asamblea Legislativa. El C-298-2001 aclara que no cubre los préstamos temporales de personal."
+clasificacion_duda: "Asamblea Legislativa. El C-298-2001 aclara que no cubre los préstamos temporales de personal. Ver también el C-133-1998."
 aclarado_por: "C-298-2001"
 ---
 # Dictamen C-190-2001

@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El proyecto de reforma constitucional sobre instituciones autónomas tiene problemas, como exigir la audiencia de toda empresa pública sin justificarlo."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-31"
-clasificacion_duda: "Reforma de los artículos 188, 189 y 190. Remite a la OJ-007-1999."
+clasificacion_duda: "Reforma de los artículos 188, 189 y 190. Remite a la OJ-007-1999. Sobre otros textos, la OJ-007-1999 y la OJ-038-1999."
 ---
 # Opinión jurídica OJ-023-1999
 

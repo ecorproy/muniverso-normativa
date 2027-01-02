@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El tope de crédito de los bancos al sector público sigue vigente, pero no comprende la inversión en sus valores, que se rige por la política de endeudamiento."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-01"
-clasificacion_duda: "Banco de Costa Rica. Ley 1644, artículo 61, inciso 5); Ley 8131, artículos 25 y 83. Reconsidera de oficio, en lo pertinente, el C-199-2007."
+clasificacion_duda: "Banco de Costa Rica. Ley 1644, artículo 61, inciso 5); Ley 8131, artículos 25 y 83. Reconsidera de oficio, en lo pertinente, el C-199-2007. Ver también la OJ-104-1999 y la OJ-117-1999."
 ---
 # Dictamen C-347-2007
 

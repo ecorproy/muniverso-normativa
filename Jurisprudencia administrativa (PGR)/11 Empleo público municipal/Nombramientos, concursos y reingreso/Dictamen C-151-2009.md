@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Los dos años del artículo 11 del reglamento del Estatuto se cuentan desde que rige la ley que incluyó el puesto en el Servicio Civil, no desde su asignación."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-29"
-clasificacion_duda: "Reconsidera de oficio el C-172-98."
+clasificacion_duda: "Reconsidera de oficio el C-172-98. Comparar con la OJ-033-1998."
 ---
 # Dictamen C-151-2009
 

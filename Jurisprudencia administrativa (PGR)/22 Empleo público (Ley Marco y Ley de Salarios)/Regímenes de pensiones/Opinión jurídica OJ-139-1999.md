@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El ICE no tenía base para financiar la pensión complementaria de quienes no cumplieron los requisitos antes de que venciera el laudo, el 31 de diciembre de 1993."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Consulta legislativa. Poco después, el C-267-2000 concluyó que la Ley 7983, artículo 75, sí da esa base. Citar los dos juntos."
+clasificacion_duda: "Consulta legislativa. Poco después, el C-267-2000 concluyó que la Ley 7983, artículo 75, sí da esa base. Citar los dos juntos. Ver también la OJ-092-1999 y la OJ-109-1999."
 ---
 # Opinión jurídica OJ-139-1999
 

@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede dar a las municipalidades parte del impuesto sobre las ventas, pero el dinero debe pasar por el presupuesto y la caja única."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 13.728. Constitución Política, artículos 170 y 185. Lo inconstitucional es que Tributación se lo gire directo. La cita el C-196-2001."
+clasificacion_duda: "Expediente 13.728. Constitución Política, artículos 170 y 185. Lo inconstitucional es que Tributación se lo gire directo. La cita el C-196-2001. En igual línea, la OJ-120-1999."
 ---
 # Opinión jurídica OJ-073-2001
 

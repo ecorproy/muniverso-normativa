@@ -13,6 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Quien recibió cesantía y vuelve a un cargo público remunerado, incluso de confianza o de elección popular, antes de que transcurra el tiempo que esa suma representa, debe devolver la parte no cubierta."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-28"
+clasificacion_duda: "En igual línea, el C-081-1990."
 ---
 # Dictamen C-035-2020
 
