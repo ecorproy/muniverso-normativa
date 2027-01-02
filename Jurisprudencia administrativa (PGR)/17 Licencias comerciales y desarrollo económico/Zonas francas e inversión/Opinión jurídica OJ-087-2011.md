@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Antes de crear un depósito libre en Pococí hay que valorar los problemas que la Contraloría y la Sala Constitucional vieron en el de Golfito."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 17.971. Ley 7012."
+clasificacion_duda: "Expediente 17.971. Ley 7012. En igual línea, la OJ-086-2000, sobre Nicoya."
 ---
 # Opinión jurídica OJ-087-2011
 

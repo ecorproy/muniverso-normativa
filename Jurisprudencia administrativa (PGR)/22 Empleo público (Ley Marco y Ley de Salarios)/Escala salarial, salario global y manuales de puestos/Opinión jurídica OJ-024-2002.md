@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El asesor que fundó el Colegio de Periodistas se paga como periodista aunque no tenga título universitario."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Fracción política de la Asamblea Legislativa. Tiene derecho a anualidades y prestaciones según la Ley de Personal de la Asamblea, artículo 47."
+clasificacion_duda: "Fracción política de la Asamblea Legislativa. Tiene derecho a anualidades y prestaciones según la Ley de Personal de la Asamblea, artículo 47. Comparar con la OJ-109-2000."
 ---
 # Opinión jurídica OJ-024-2002
 

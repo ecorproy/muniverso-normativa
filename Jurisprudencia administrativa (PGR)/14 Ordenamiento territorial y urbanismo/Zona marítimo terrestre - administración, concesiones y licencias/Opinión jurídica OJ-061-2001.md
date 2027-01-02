@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Las concesiones en islas necesitan aprobación legislativa y no pueden incluir la zona pública, aunque el plano llegue hasta el mar."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 14.135, Isla Caballo, Puntarenas. Ley 6043, artículos 9, 20, 39 y 42. La Asamblea valora legalidad, oportunidad y conveniencia. La mantiene la OJ-123-2002. Muy citada."
+clasificacion_duda: "Expediente 14.135, Isla Caballo, Puntarenas. Ley 6043, artículos 9, 20, 39 y 42. La Asamblea valora legalidad, oportunidad y conveniencia. La mantiene la OJ-123-2002. Muy citada. En igual línea, la OJ-115-2000."
 ---
 # Opinión jurídica OJ-061-2001
 

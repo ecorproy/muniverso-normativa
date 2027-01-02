@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Exigir mayoría absoluta para consultar un proyecto a la Sala Constitucional le quitaría ese control a la minoría."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 14.308, Ley 7135, artículos 96 y 97. La cita la OJ-079-2019."
+clasificacion_duda: "Expediente 14.308, Ley 7135, artículos 96 y 97. La cita la OJ-079-2019. Comparar con la OJ-010-2001."
 ---
 # Opinión jurídica OJ-112-2001
 

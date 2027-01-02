@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El espacio de parqueo en la institución es una tolerancia y no un derecho adquirido: puede quitarse sin procedimiento, con aviso y un plazo razonable."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-01"
-clasificacion_duda: "MIDEPLAN. LGAP, artículo 154."
+clasificacion_duda: "MIDEPLAN. LGAP, artículo 154. En igual sentido, la OJ-103-2000."
 ---
 # Dictamen C-213-1998
 

@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El ICE tiene base legal para aportar al régimen de pensiones complementarias de sus empleados."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-31"
-clasificacion_duda: "Ley 7983, artículo 75."
+clasificacion_duda: "Ley 7983, artículo 75. Cambia, por la Ley 7983, lo que había concluido la OJ-139-1999."
 ---
 # Dictamen C-267-2000
 

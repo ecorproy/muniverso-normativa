@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "El funcionario de carrera puede ser prestado al despacho de un diputado, si conserva su puesto y este no se reasigna."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Asamblea Legislativa. Aclara el alcance del C-190-2001."
+clasificacion_duda: "Asamblea Legislativa. Aclara el alcance del C-190-2001. Ver también el C-071-2001."
 ---
 # Dictamen C-298-2001
 

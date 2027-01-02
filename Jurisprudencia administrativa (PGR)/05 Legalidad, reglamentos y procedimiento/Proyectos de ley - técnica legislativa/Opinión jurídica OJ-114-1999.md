@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La reforma procesal penal debe limitar la suspensión del proceso a prueba y la conciliación a delitos con pena máxima de tres años."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-30"
-clasificacion_duda: "Código Procesal Penal, artículos 25 y 36."
+clasificacion_duda: "Código Procesal Penal, artículos 25 y 36. La mantiene la OJ-002-2001."
 ---
 # Opinión jurídica OJ-114-1999
 

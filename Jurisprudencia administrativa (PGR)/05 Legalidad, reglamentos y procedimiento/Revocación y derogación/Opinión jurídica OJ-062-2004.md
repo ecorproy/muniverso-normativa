@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Reformar una norma que ya estaba derogada no la hace renacer: el artículo 250 del Código Fiscal sigue derogado en su totalidad."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Asamblea Legislativa. Ley 6962, artículo 14; Ley 7345, artículos 8 y 9."
+clasificacion_duda: "Asamblea Legislativa. Ley 6962, artículo 14; Ley 7345, artículos 8 y 9. En igual línea, la OJ-142-2000."
 ---
 # Opinión jurídica OJ-062-2004
 

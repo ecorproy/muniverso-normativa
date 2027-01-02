@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede convertir la Oficina de Semillas en un ente público no estatal; no tiene vicios."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 14.581, Ley 6289. El C-217-2005 reconsideró de oficio una frase sobre la Autoridad Presupuestaria."
+clasificacion_duda: "Expediente 14.581, Ley 6289. El C-217-2005 reconsideró de oficio una frase sobre la Autoridad Presupuestaria. Sobre un proyecto anterior, la OJ-004-2000."
 reconsiderado_por: "C-217-2005 (en parte)"
 ---
 # Opinión jurídica OJ-027-2002

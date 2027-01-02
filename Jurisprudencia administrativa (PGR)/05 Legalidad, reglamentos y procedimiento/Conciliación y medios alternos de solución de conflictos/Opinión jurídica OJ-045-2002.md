@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La Administración puede ir a arbitraje solo sobre derechos de los que puede disponer, no sobre sus potestades de imperio."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Proyecto de ley sobre resolución de conflictos. LGAP, artículos 27 y 66. Cita el C-187-1996 (Liberia): el avalúo del canon de la zona marítimo terrestre no va a arbitraje."
+clasificacion_duda: "Proyecto de ley sobre resolución de conflictos. LGAP, artículos 27 y 66. Cita el C-187-1996 (Liberia): el avalúo del canon de la zona marítimo terrestre no va a arbitraje. En igual línea, la OJ-077-2000."
 ---
 # Opinión jurídica OJ-045-2002
 

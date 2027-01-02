@@ -14,6 +14,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Es inconstitucional prohibirle al Contralor postularse a cargos de elección popular después de dejar el puesto."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "En igual línea, la OJ-046-2001, sobre el Regulador General."
 ---
 # Opinión jurídica OJ-040-2000
 

@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "La ley de competencia no derogó la regulación del café: cada una rige supuestos distintos."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-01"
-clasificacion_duda: "COPROCOM. Ley 2762, artículo 15; Ley 7472. La libertad de empresa admite límites por solidaridad."
+clasificacion_duda: "COPROCOM. Ley 2762, artículo 15; Ley 7472. La libertad de empresa admite límites por solidaridad. En igual línea, la OJ-033-2001 y la OJ-034-2001."
 ---
 # Dictamen C-149-2001
 

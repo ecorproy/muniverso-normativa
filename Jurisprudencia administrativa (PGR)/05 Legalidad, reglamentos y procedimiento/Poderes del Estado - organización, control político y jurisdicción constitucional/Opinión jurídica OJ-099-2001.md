@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede exigir una mayoría más alta para elegir al Defensor de los Habitantes y repartir sus tareas con el Defensor Adjunto."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 13.432, Ley 7319, artículo 3."
+clasificacion_duda: "Expediente 13.432, Ley 7319, artículo 3. Sobre otro proyecto, la OJ-140-1999."
 ---
 # Opinión jurídica OJ-099-2001
 

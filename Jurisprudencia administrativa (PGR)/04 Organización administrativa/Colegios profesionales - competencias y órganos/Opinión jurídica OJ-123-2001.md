@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede exigir un examen para entrar a un colegio profesional; el reglamento no puede agregar más requisitos."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 14.316, texto sustitutivo. Muy citada. En igual línea, el C-134-2026 y la OJ-142-2004."
+clasificacion_duda: "Expediente 14.316, texto sustitutivo. Muy citada. En igual línea, el C-134-2026 y la OJ-142-2004. Sobre un texto anterior, la OJ-022-2001."
 ---
 # Opinión jurídica OJ-123-2001
 
