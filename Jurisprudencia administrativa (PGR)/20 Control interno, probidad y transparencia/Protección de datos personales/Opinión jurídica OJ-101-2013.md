@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede prohibir que se pidan datos genéticos para contratar o asegurar a alguien, salvo orden de un juez."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 17.486, artículos 7, 15 y 17."
+clasificacion_duda: "Expediente 17.486, artículos 7, 15 y 17. Sobre un texto anterior, la OJ-084-2012."
 ---
 # Opinión jurídica OJ-101-2013
 

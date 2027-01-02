@@ -13,6 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El país puede adherirse al Convenio sobre la Ciberdelincuencia, que ya está vigente, pero su ley penal tiene vacíos que el legislador debe resolver."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-31"
+clasificacion_duda: "La reitera la OJ-085-2012, sobre el expediente 18.484."
 ---
 # Opinión jurídica OJ-057-2006
 

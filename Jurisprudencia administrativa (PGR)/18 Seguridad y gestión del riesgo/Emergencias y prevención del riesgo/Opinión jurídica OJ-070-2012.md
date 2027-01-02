@@ -14,6 +14,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Una institución puede usar sus propios recursos en una emergencia declarada, dentro de la Ley 8488 y en coordinación con la Comisión."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "La reafirma la OJ-013-2013."
 ---
 # Opinión jurídica OJ-070-2012
 

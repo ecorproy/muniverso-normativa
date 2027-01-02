@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Si la ley elimina la Dirección de Inteligencia y Seguridad, debe decir si otro cuerpo policial asume sus funciones."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 19.330; en el texto también cita el 17.993. Ley 7410. Sobre otros proyectos, la OJ-028-2015 y la OJ-045-2016."
+clasificacion_duda: "Expediente 19.330; en el texto también cita el 17.993, de texto idéntico: OJ-042-2013. Ley 7410. Sobre otros proyectos, la OJ-028-2015 y la OJ-045-2016."
 ---
 # Opinión jurídica OJ-030-2015
 

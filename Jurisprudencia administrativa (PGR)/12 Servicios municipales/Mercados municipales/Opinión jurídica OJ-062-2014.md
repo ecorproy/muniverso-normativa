@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Las nuevas reglas para el alquiler de locales municipales no pueden aplicarse a los meses anteriores a la ley."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 18.505, Ley 2428, artículo 2. El proyecto quita las segundas plantas de los factores para recalificar el alquiler."
+clasificacion_duda: "Expediente 18.505, Ley 2428, artículo 2. El proyecto quita las segundas plantas de los factores para recalificar el alquiler. Sobre otro texto, la OJ-029-2013."
 ---
 # Opinión jurídica OJ-062-2014
 

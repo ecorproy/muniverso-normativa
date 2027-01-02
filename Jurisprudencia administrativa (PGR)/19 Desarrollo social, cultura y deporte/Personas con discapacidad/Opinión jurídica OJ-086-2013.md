@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede dar más puestos a las organizaciones de personas con discapacidad en el consejo rector."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 18.547, Ley 5347. Ley 7600, artículo 12. Sobre otro proyecto, la OJ-031-2013. Ver la Ley 9303."
+clasificacion_duda: "Expediente 18.547, Ley 5347. Ley 7600, artículo 12. Sobre el mismo expediente, la OJ-041-2013; sobre otro, la OJ-031-2013. Ver la Ley 9303."
 ---
 # Opinión jurídica OJ-086-2013
 

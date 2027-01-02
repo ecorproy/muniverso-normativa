@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Ampliar la prejubilación del INCOFER no es una interpretación auténtica, porque cambia el sentido de la ley y exige una reforma."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 18.938, Ley 8950. Constitución Política, artículo 34. Ver el C-325-2011 y el C-259-2012."
+clasificacion_duda: "Expediente 18.938, Ley 8950. Constitución Política, artículo 34. Ver el C-325-2011 y el C-259-2012. En igual línea, la OJ-033-2013."
 ---
 # Opinión jurídica OJ-069-2014
 
