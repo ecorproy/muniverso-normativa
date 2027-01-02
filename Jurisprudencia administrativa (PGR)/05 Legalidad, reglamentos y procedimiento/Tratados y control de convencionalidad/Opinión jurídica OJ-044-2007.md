@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Al aprobar la Convención de Antigua sobre el atún hay que prever el pago de la cuota anual: con dos años de atraso se pierde el voto."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 15.846. Ver la OJ-008-2008."
+clasificacion_duda: "Expediente 15.846. Ver la OJ-008-2008. En igual línea, la OJ-143-2006."
 ---
 # Opinión jurídica OJ-044-2007
 

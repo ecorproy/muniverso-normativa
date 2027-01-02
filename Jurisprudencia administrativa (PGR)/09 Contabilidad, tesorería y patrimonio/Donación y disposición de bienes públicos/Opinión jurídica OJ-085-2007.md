@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley que autoriza donar un inmueble público faculta, no obliga: falta la decisión del ente y la escritura."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 16.538, escuela de enseñanza especial. Cita el C-052-2007. En igual línea, el C-217-1998."
+clasificacion_duda: "Expediente 16.538, escuela de enseñanza especial. Cita el C-052-2007. En igual línea, el C-217-1998. En igual línea, la OJ-163-2006."
 ---
 # Opinión jurídica OJ-085-2007
 

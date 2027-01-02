@@ -13,7 +13,7 @@ sentido_del_dictamen: "Consulta inadmisible"
 ratio: "No se admite la consulta sobre un tratado que está sometido a referéndum, porque es materia electoral del Tribunal Supremo de Elecciones."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Consulta de una diputada. Ley 8492, artículo 13."
+clasificacion_duda: "Consulta de una diputada. Ley 8492, artículo 13. Antes, la OJ-055-2006 sostuvo que un tratado con aranceles no podía ir a referéndum."
 ---
 # Opinión jurídica OJ-090-2007
 

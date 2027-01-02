@@ -14,6 +14,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El proyecto para titular terrenos de JAPDEVA es innecesario y riesgoso para el demanio; basta cancelar la inscripción y usar la información posesoria."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "La complementa la OJ-155-2006."
 ---
 # Opinión jurídica OJ-142-2006
 

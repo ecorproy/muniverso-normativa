@@ -14,6 +14,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "El proyecto contra la ludopatía infantil tiene normas que podrían ser desproporcionadas y términos imprecisos."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2026-12-26"
+clasificacion_duda: "Sobre el texto sustitutivo, la OJ-116-2006."
 ---
 # Opinión jurídica OJ-010-2006
 

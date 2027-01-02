@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley no debe eximir de la aprobación legislativa a las concesiones en las islas del golfo de Nicoya."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 16.416, Ley 6043, artículos 5, 37, 42 y 80 bis. Recomienda no adoptarlo. En igual línea, la OJ-120-2007."
+clasificacion_duda: "Expediente 16.416, Ley 6043, artículos 5, 37, 42 y 80 bis. Recomienda no adoptarlo. En igual línea, la OJ-120-2007. Ver también la OJ-156-2006, sobre un proyecto anterior."
 ---
 # Opinión jurídica OJ-112-2007
 

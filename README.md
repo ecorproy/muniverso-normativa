@@ -75,31 +75,31 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ### Jurisprudencia administrativa (PGR)
 
-- 01 Autonomía y régimen municipal: 127
-- 02 Concejo Municipal: 340
+- 01 Autonomía y régimen municipal: 128
+- 02 Concejo Municipal: 342
 - 03 Alcaldía: 145
-- 04 Organización administrativa: 997
-- 05 Legalidad, reglamentos y procedimiento: 4804
+- 04 Organización administrativa: 1004
+- 05 Legalidad, reglamentos y procedimiento: 4816
 - 06 Planificación y participación ciudadana: 22
-- 07 Presupuesto municipal: 343
-- 08 Tributación municipal: 859
-- 09 Contabilidad, tesorería y patrimonio: 532
-- 10 Contratación pública: 161
-- 11 Empleo público municipal: 1116
+- 07 Presupuesto municipal: 347
+- 08 Tributación municipal: 863
+- 09 Contabilidad, tesorería y patrimonio: 547
+- 10 Contratación pública: 163
+- 11 Empleo público municipal: 1121
 - 12 Servicios municipales: 194
-- 13 Gestión ambiental: 215
-- 14 Ordenamiento territorial y urbanismo: 661
-- 15 Infraestructura vial y obra pública: 363
-- 16 Catastro, valoración y bienes inmuebles: 113
-- 17 Licencias comerciales y desarrollo económico: 486
-- 18 Seguridad y gestión del riesgo: 474
-- 19 Desarrollo social, cultura y deporte: 693
-- 20 Control interno, probidad y transparencia: 378
+- 13 Gestión ambiental: 218
+- 14 Ordenamiento territorial y urbanismo: 667
+- 15 Infraestructura vial y obra pública: 367
+- 16 Catastro, valoración y bienes inmuebles: 115
+- 17 Licencias comerciales y desarrollo económico: 503
+- 18 Seguridad y gestión del riesgo: 479
+- 19 Desarrollo social, cultura y deporte: 703
+- 20 Control interno, probidad y transparencia: 381
 - 21 Gobierno digital y gestión documental: 49
-- 22 Empleo público (Ley Marco y Ley de Salarios): 971
-- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 468
+- 22 Empleo público (Ley Marco y Ley de Salarios): 973
+- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 471
 - 24 Ley 7789 (Empresa de Servicios Públicos de Heredia): 0
-- 25 Sector eléctrico: 61
+- 25 Sector eléctrico: 64
 
 ### Criterios de la Contraloría (CGR)
 
