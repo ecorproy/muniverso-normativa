@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Los delitos contra los trabajadores repiten normas vigentes, y castigar dos veces lo mismo puede ser inconstitucional."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Código Penal, título XVIII propuesto. Recomienda llevar a delito solo las conductas más graves."
+clasificacion_duda: "Código Penal, título XVIII propuesto. Recomienda llevar a delito solo las conductas más graves. Comparar con la OJ-061-2011."
 ---
 # Opinión jurídica OJ-060-2019
 

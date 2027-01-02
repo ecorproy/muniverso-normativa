@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Autorizar un préstamo sin conocer sus condiciones limita el control de la Asamblea, que solo podría fijar los parámetros del contrato."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 18.508, puerto de Moín, JAPDEVA."
+clasificacion_duda: "Expediente 18.508, puerto de Moín, JAPDEVA. En igual línea, la OJ-042-2011."
 ---
 # Opinión jurídica OJ-072-2012
 

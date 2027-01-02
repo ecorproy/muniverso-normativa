@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede encargar al Tribunal Supremo de Elecciones el procedimiento contra alcaldes y regidores por faltas a la probidad que no lleve la Contraloría."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 18.348, Ley 8422. Hoy la ley no define quién instruye esos casos. Ley 8422, artículo 40."
+clasificacion_duda: "Expediente 18.348, Ley 8422. Hoy la ley no define quién instruye esos casos. Ley 8422, artículo 40. Sobre la reforma del artículo 21, la OJ-004-2012."
 ---
 # Opinión jurídica OJ-081-2012
 

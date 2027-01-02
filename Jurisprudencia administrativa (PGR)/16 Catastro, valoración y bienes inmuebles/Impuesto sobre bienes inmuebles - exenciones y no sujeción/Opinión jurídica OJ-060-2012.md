@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede excluir del impuesto sobre bienes inmuebles los que se usan para atender a personas adultas mayores."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 18.256, Ley 7509, artículo 4 inciso ñ) propuesto. Ley 7935, artículo 35."
+clasificacion_duda: "Expediente 18.256, Ley 7509, artículo 4 inciso ñ) propuesto. Ley 7935, artículo 35. Sobre otro proyecto, la OJ-049-2011."
 ---
 # Opinión jurídica OJ-060-2012
 

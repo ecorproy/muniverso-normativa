@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley puede dar a las municipalidades con aeropuerto parte del impuesto de salida, pero debe oírse antes a quienes perderían esos fondos."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 18.641, Ley 8316, artículos 1 y 2. Afecta al Poder Ejecutivo y a Aviación Civil."
+clasificacion_duda: "Expediente 18.641, Ley 8316, artículos 1 y 2. Afecta al Poder Ejecutivo y a Aviación Civil. Sobre otro proyecto, la OJ-038-2012."
 ---
 # Opinión jurídica OJ-028-2013
 

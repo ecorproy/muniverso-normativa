@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Sancionar en vía administrativa un contrabando menor no impide que un juez penal valore después esos hechos, porque no hay cosa juzgada."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 19.407, Ley General de Aduanas, artículos 211 y 214. Propone que la pena del contrabando agravado no dependa del valor de la mercancía."
+clasificacion_duda: "Expediente 19.407, Ley General de Aduanas, artículos 211 y 214. Propone que la pena del contrabando agravado no dependa del valor de la mercancía. Sobre un proyecto anterior, la OJ-023-2012."
 ---
 # Opinión jurídica OJ-096-2015
 

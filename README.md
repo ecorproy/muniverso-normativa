@@ -75,29 +75,29 @@ Acervo documental en Markdown: normas, dictámenes, criterios y sentencias, cada
 
 ### Jurisprudencia administrativa (PGR)
 
-- 01 Autonomía y régimen municipal: 116
-- 02 Concejo Municipal: 339
+- 01 Autonomía y régimen municipal: 118
+- 02 Concejo Municipal: 340
 - 03 Alcaldía: 145
-- 04 Organización administrativa: 971
-- 05 Legalidad, reglamentos y procedimiento: 4721
+- 04 Organización administrativa: 976
+- 05 Legalidad, reglamentos y procedimiento: 4734
 - 06 Planificación y participación ciudadana: 21
-- 07 Presupuesto municipal: 325
-- 08 Tributación municipal: 830
-- 09 Contabilidad, tesorería y patrimonio: 498
-- 10 Contratación pública: 155
-- 11 Empleo público municipal: 1098
+- 07 Presupuesto municipal: 328
+- 08 Tributación municipal: 839
+- 09 Contabilidad, tesorería y patrimonio: 503
+- 10 Contratación pública: 157
+- 11 Empleo público municipal: 1099
 - 12 Servicios municipales: 175
-- 13 Gestión ambiental: 183
-- 14 Ordenamiento territorial y urbanismo: 614
-- 15 Infraestructura vial y obra pública: 342
-- 16 Catastro, valoración y bienes inmuebles: 106
-- 17 Licencias comerciales y desarrollo económico: 466
-- 18 Seguridad y gestión del riesgo: 434
-- 19 Desarrollo social, cultura y deporte: 633
-- 20 Control interno, probidad y transparencia: 362
+- 13 Gestión ambiental: 189
+- 14 Ordenamiento territorial y urbanismo: 626
+- 15 Infraestructura vial y obra pública: 346
+- 16 Catastro, valoración y bienes inmuebles: 108
+- 17 Licencias comerciales y desarrollo económico: 472
+- 18 Seguridad y gestión del riesgo: 445
+- 19 Desarrollo social, cultura y deporte: 646
+- 20 Control interno, probidad y transparencia: 364
 - 21 Gobierno digital y gestión documental: 46
-- 22 Empleo público (Ley Marco y Ley de Salarios): 940
-- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 444
+- 22 Empleo público (Ley Marco y Ley de Salarios): 945
+- 23 Código de Trabajo (fuentes, contrato, disciplina y procesos): 452
 - 24 Ley 7789 (Empresa de Servicios Públicos de Heredia): 0
 - 25 Sector eléctrico: 55
 

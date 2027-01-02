@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "No conviene prorrogar la moratoria de desalojos en zonas especiales, porque impide ejecutar sentencias firmes y dictar medidas cautelares."
 considerando_ratio: "Sin apartado de conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 19.143, Ley 9073, artículos 1, 2 y 3. Si solo falta el plan regulador costero, la ley es innecesaria. La reitera la OJ-135-2014."
+clasificacion_duda: "Expediente 19.143, Ley 9073, artículos 1, 2 y 3. Si solo falta el plan regulador costero, la ley es innecesaria. La reitera la OJ-135-2014. Sobre el proyecto original, la OJ-052-2012."
 ---
 # Opinión jurídica OJ-118-2014
 

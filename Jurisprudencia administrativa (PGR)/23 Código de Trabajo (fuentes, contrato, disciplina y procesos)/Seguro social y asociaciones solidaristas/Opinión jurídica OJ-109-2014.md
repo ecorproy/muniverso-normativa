@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "La ley no puede someter los seguros sociales de la Caja al control de la Superintendencia, porque invade su gobierno y administración."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 17.908, Ley 7983. Constitución Política, artículo 73."
+clasificacion_duda: "Expediente 17.908, Ley 7983. Constitución Política, artículo 73. Sobre el mismo expediente, la OJ-076-2011."
 ---
 # Opinión jurídica OJ-109-2014
 

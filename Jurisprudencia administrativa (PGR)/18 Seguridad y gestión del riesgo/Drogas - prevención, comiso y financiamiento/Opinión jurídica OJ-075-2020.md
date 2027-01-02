@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "Si se baja la pena por introducir drogas en una cárcel, conviene un mínimo de cuatro años y excluir los centros de menores."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 20.322, texto sustitutivo, Ley 7786, artículos 58 bis y 77."
+clasificacion_duda: "Expediente 20.322, texto sustitutivo, Ley 7786, artículos 58 bis y 77. Sobre un proyecto anterior, la OJ-094-2011."
 ---
 # Opinión jurídica OJ-075-2020
 

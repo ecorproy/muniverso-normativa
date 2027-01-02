@@ -13,7 +13,7 @@ sentido_del_dictamen: "Emite opinión"
 ratio: "No cabe desconcentrar al máximo la policía en un órgano inferior, porque el mando corresponde al Presidente y al ministro."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Expediente 17.545, texto sustitutivo, Ley 7410. La policía municipal es válida si se limita a los servicios y bienes comunales. Ver también la OJ-103-2014."
+clasificacion_duda: "Expediente 17.545, texto sustitutivo, Ley 7410. La policía municipal es válida si se limita a los servicios y bienes comunales. Ver también la OJ-103-2014. Sobre textos anteriores, la OJ-044-2011 y la OJ-093-2011."
 ---
 # Opinión jurídica OJ-021-2013
 

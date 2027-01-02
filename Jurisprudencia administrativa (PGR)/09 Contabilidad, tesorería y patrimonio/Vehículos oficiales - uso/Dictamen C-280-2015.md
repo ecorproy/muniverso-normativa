@@ -13,7 +13,7 @@ sentido_del_dictamen: "Evacúa la consulta"
 ratio: "Los 500 litros de combustible que la ley da a cada diputado deben cubrir también las giras en vehículos administrativos de la Asamblea."
 considerando_ratio: "Conclusiones"
 clasificacion: "Por punto jurídico resuelto, lectura del 2027-01-02"
-clasificacion_duda: "Consulta del Directorio Legislativo. Reconsidera de oficio en parte el C-197-2001. Reitera la OJ-109-2015. Ley de Remuneración de los Diputados, artículo 5."
+clasificacion_duda: "Consulta del Directorio Legislativo. Reconsidera de oficio en parte el C-197-2001. Reitera la OJ-109-2015. Ley de Remuneración de los Diputados, artículo 5. Ver el C-021-2012, sobre la cuota al terminar el período."
 ---
 # Dictamen C-280-2015
 
